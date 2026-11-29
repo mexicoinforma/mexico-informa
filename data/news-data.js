@@ -1,15 +1,275 @@
 window.MEXICO_INFORMA_NEWS = [
   {
+    "title": "Preocupa a Iglesia bebés abandonados en vía pública en México; llama a defender su vida y reconocer su dignidad",
+    "summary": "La Iglesia católica llamó a implementar políticas públicas para acompañar a las mujeres que enfrentan un embarazo en circunstancias difíciles",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/preocupa-a-iglesia-bebes-abandonados-en-via-publica-en-mexico-llama-a-defender-su-vida-y-reconocer-su-dignidad/",
+    "category": "Nación",
+    "date": "2026-11-29 10:41",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/PYF6X3BNZVAJLBK2U4SGD2LASU.jpg?auth=319dac29255ebacaafce5d6c3fd1311ea6a48ca8d955a4be3f30a334c66dad65&smart=true&width=500",
+    "title_en": "The Church is concerned about public neglected babies in Mexico and calls for their lives and their dignity",
+    "summary_en": "The Catholic Church called for public policies to be put in place to assist women with pregnancy under difficult circumstances"
+  },
+  {
+    "title": "Amazon y el Black Friday están rematado el control ideal para XBOX y PC: PowerA Advantage Wired Controller",
+    "summary": "Si te gustan los videojuegos y te hace falta un control para XBOX o para jugar en PC, hay buenas noticias, pues el control PowerA Advantage Blue Wave tiene precio de remate gracias a las ofertas del Black Friday en Amazon México. Puedes conseguirlo por solo 659 pesos . Eso sí, esta oferta es por tiempo limitado y además es importado el producto, por lo que…",
+    "source": "Xataka México",
+    "url": "https://www.xataka.com.mx/seleccion/amazon-black-friday-estan-rematado-control-ideal-para-xbox-pc-powera-advantage-wired-controller",
+    "category": "Economía",
+    "date": "2026-11-29 10:30",
+    "image": "",
+    "title_en": "Amazon and the Black Friday are topped with an ideal control for XBOX and PC: PowerA Advantage Wired Controller",
+    "summary_en": "If you love video games and you have to have a check for XBOX or to play with PC, there's good news as PowerA Advantage Blue Wave has an outage price with offers from the Black Friday in Amazon Mexico. You can get it for only 659 pesos. That's right, this offer's for a limited time and also imported the product, so..."
+  },
+  {
+    "title": "Así estará el clima hoy en CDMX; continúa ambiente frío y condiciones limitadas para lluvia",
+    "summary": "La temperatura máxima será de 20°C, con una mínima de 14°C",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/asi-estara-el-clima-hoy-en-cdmx-continua-ambiente-frio-y-condiciones-limitadas-para-lluvia/",
+    "category": "Medio Ambiente",
+    "date": "2026-11-29 10:29",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/K5HTOCTP4NGYTGOJTKAZHXOOEA.jpg?auth=8adf945fd4856d23df38f67cdde2b534d996a64027435a34c01cc72a2621a193&smart=true&width=500",
+    "title_en": "That's how climate will be today at CDMX. It's still cold and low rain conditions.",
+    "summary_en": "The maximum temperature shall be 20 ° C with a minimum of 14 ° C"
+  },
+  {
+    "title": "¿Nos vamos a quedar ‘frozen’? Primera tormenta invernal tendrá efectos en el Valle de México este domingo",
+    "summary": "La primera tormenta invernal aún tendrá efectos este domingo sobre el Valle de México.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/cdmx/2026/11/29/clima-en-cdmx-y-edomex-domingo-29-de-noviembre-con-frio-intenso-y-cielo-despejado-source-ia/",
+    "category": "Medio Ambiente",
+    "date": "2026-11-29 10:28",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/zL7ZPWriB8d2kXiQyQrU1f0_a-c=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/E4ADYDW2RVC5PCCZBX6TJ23Q24.jpg",
+    "title_en": "Are we gonna get cold? First winter storm will have an effect on the Valle de México this Sunday",
+    "summary_en": "The first winter storm will still have an effect on Mexico's Valley this Sunday."
+  },
+  {
+    "title": "Frío en CDMX; organilleros y vendedores enfrentan bajas temperaturas en el Centro Histórico",
+    "summary": "Trabajadores de la zona de Bellas Artes recurren a ropa de abrigo para cumplir sus jornadas desde temprano",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/frio-en-cdmx-organilleros-y-vendedores-enfrentan-bajas-temperaturas-en-el-centro-historico/",
+    "category": "Estados",
+    "date": "2026-11-29 10:25",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/FZOGMK4MDVHJ7DUTYBYLDGXTY4.jpeg?auth=7c8fc06c9b40591ab1e2bacddcf490b927afcb9f421ed9fd6f7d008a4cd5abbc&smart=true&width=500",
+    "title_en": "Cold at CDMX, organilleros and vendors face low temperatures at the historic centre",
+    "summary_en": "Workers from the Fine Arts area have been using protective clothing to fulfill their jobs from an early date."
+  },
+  {
+    "title": "¿Cuánto cuesta patinar en estas 5 pistas de hielo en CDMX?",
+    "summary": "¿Qué tal te caería una tarde entre risas y piruetas sobre hielo? Te compartimos 5 pistas en CDMX para que vivas la experiencia",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/destinos/cuanto-cuesta-patinar-en-estas-5-pistas-de-hielo-en-cdmx/",
+    "category": "Estados",
+    "date": "2026-11-29 10:24",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/5NYCDLQN3FDUVJMTMET45AZRPE.png?auth=7485a44df2cd6d313ce0ba89e26e87ca752df4c506c60f4b0fece347a37d22e8&smart=true&width=500",
+    "title_en": "How much does it cost to skate on these 5 icebes at CDMX?",
+    "summary_en": "How about an afternoon with laughter and pipouletas on ice? We share with you 5 leads at CDMX for you to live the experience"
+  },
+  {
+    "title": "INE alista gasto de 200 mdp para vales y festejos en 2027",
+    "summary": "CIUDAD DE MÉXICO.- En medio de los señalamientos de corrupción que involucran al entorno de Guadalupe Taddei, el Instituto Nacional Electoral (INE) prepara una licitación para contratar el suministro de vales de despensa destinados a sus trabajadores, que incluyen prestaciones de fin de año y recursos para celebrar el Día de Reyes, del Niño, de […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/11/29/ine-alista-gasto-de-200-mdp-para-vales-y-festejos-en-2027.html",
+    "category": "Estados",
+    "date": "2026-11-29 10:17",
+    "image": "",
+    "title_en": "INE spending about 200 mdp for vouchers and celebrations in 2027",
+    "summary_en": "MÉXICO.- Amidst the information about corruption involving the Guadeloupe Taddei environment, the National Electoral Institute (INE) prepares an invitation to tender to hire the supply of pantry vouchers for its workers, including end-of-year benefits and resources to celebrate the Day of Kings and Children of [...]"
+  },
+  {
+    "title": "El Mundial femenil olvidado de México: La historia del torneo de 1971 que la FIFA no reconoció",
+    "summary": "En el torneo, la Selección Mexicana consiguió clasificar a la final, pero no consiguió la victoria.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/29/historia-del-mundial-femenil-de-1971-en-mexico-que-la-fifa-no-reconocio/",
+    "category": "Deportes",
+    "date": "2026-11-29 10:16",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/1AGWTEC-rmGDXg3FHyLZ6F8X4ts=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/KGL6O4HOOJDT3KE3YR4IUOGQSQ.jpeg",
+    "title_en": "Mexico's Forgotten Women's World: The History of The 1971 Tournament That FIFA did Not Recognize",
+    "summary_en": "At the tournament, the Mexican Team had been able to figure out the final but had been unsuccessful."
+  },
+  {
+    "title": "Confabulario; FIL Guadalajara: Voces de Italia e Iberoamérica",
+    "summary": "Letras italianas, entrevistas con Veronica Raimo, Federica Manzon y Claudia Durastanti. Autor incómodo, Martín Solares reflexiona sobre el caso Houellebecq y el islam.",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/grafico/especiales/confabulario-fil-guadalajara-voces-de-italia-e-iberoamerica/",
+    "category": "Nación",
+    "date": "2026-11-29 10:13",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/CIKPN5L7VVH5TLQBBDROBCZLZA.jpg?auth=38b6052fac5abbe388a9ec557f1f7a7dbb52a6fee6a297a7ae70cec19f8999a2&smart=true&width=500",
+    "title_en": "FIL Guadalajara: Voices from Italy and Iberoamerica",
+    "summary_en": "Italian letters, interviews with Veronica Raimo, Federica Manzon and Claudia Durastanti. Uneasy author, Martin Solares ponders about the Houellebecq and Islam case."
+  },
+  {
+    "title": "Cáele a la michiposada del Miau Fest 2026 en CDMX",
+    "summary": "¡El Miau Fest 2026 edición navideña está por llegar! Habrá talleres, presentaciones musicales, villancicos y más",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/destinos/caele-a-la-michiposada-del-miau-fest-2026-en-cdmx-talleres-y-productos-para-ti-y-tu-gato/",
+    "category": "Estados",
+    "date": "2026-11-29 10:13",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/7YNHMXDVQRBIXPPR7B3YCO6KUE.jpg?auth=fc4c6e84c3280cbcaf25f4e99b567b04b377721da6f9be37d0dd19ffd81ed797&smart=true&width=500",
+    "title_en": "Fail to Miau Fest 2026 Michiposada at CDMX",
+    "summary_en": "The Miau Fest 2026 Christmas issue's about to come! There will be workshops, musical performances, villancas and more"
+  },
+  {
+    "title": "Monterrey calma al ave de las tempestades y Toluca ‘revive’ contra Atlas para avanzar a semifinales",
+    "summary": "Además del América vs. Monterrey, este sábado se jugó el Toluca vs. Atlas. Te contamos quienes fueron los dos primeros semifinalistas del torneo.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/28/liga-mx-en-vivo-resultados-de-los-partidos-de-vuelta-de-cuartos-america-monterrey-toluca-atlas/",
+    "category": "Deportes",
+    "date": "2026-11-29 10:11",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/4tyFSCeFW-ZPfgUNU-cTG5oGhl4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/UCO5RQFFFFA7TCGYDLCIW5RBIY.jpg",
+    "resumen": "Además del América vs. Monterrey, este sábado se juega el Toluca vs. Atlas. Te contamos dónde ver los partidos de vuelta de cuartos de final de la Liga MX y a qué hora comienzan.",
+    "title_en": "America vs. Monterrey EN VIVO HOY: Where and at what time do we watch the MX League quarter back matches?",
+    "summary_en": "Besides the Americas vs. Monterrey, this Saturday we play Toluca vs. Atlas. We'll tell you where to watch the parties back and what time they start.",
+    "resumen_en": "Besides the Americas vs. Monterrey, this Saturday we play Toluca vs. Atlas. We'll tell you where to watch the quarter-end matches at MX League and what time they start."
+  },
+  {
+    "title": "Pensión en la Ley 73 y 97 del IMSS: así impactan las semanas cotizadas en tu retiro",
+    "summary": "Tener un número elevado de semanas cotizadas en el IMSS no garantiza recibir una buena pensión. En la Ley 73, el promedio salarial de las últimas 250 semanas cotizadas (4.8 años) y la edad de retiro son fundamentales para definir el monto final que te corresponde, mientras que en la Ley 97, la suma acumulada de recursos en la afore es un elemento importante.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/finanzaspersonales/pension-ley-73-97-imss-asi-impactan-semanas-cotizadas-retiro-20261129-845912.html",
+    "category": "Economía",
+    "date": "2026-11-29 10:00",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/02/26/69a0f2419402a.png",
+    "title_en": "IMSS Act 73 and 97: That's how they impact your retirement's listed weeks",
+    "summary_en": "Having a high number of weeks listed at the IMSS doesn't guarantee a good pension. Under Act 73, the average wage of the last 250 listed weeks (4.8 years) and retirement age are crucial to defining the final amount that corresponds to you, while under Act 97, the accumulated amount of resources at a time is an important factor."
+  },
+  {
+    "title": "Los fraudes digitales más comunes en México: ¿cómo identificarlos y evitar caer en ellos?",
+    "summary": "Desde llamadas bancarias falsas hasta ofertas de empleo engañosas, autoridades mexicanas advierten sobre distintas modalidades de fraude digital y recomiendan verificar cualquier solicitud de dinero o información personal.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/tecnologia/fraudes-digitales-comunes-mexico-identificarlos-evitar-caer-20261129-845798.html",
+    "category": "Tecnología",
+    "date": "2026-11-29 10:00",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/27/6ae151d23a602.jpeg",
+    "title_en": "The most common digital frauds in Mexico: how to identify them and avoid falling into them?",
+    "summary_en": "From fake phone calls to misleading job offers, Mexican authorities warn about different forms of digital fraud and recommend that they check any request for money or personal information."
+  },
+  {
+    "title": "Ataque armado en Escuinapa, Sinaloa, deja dos personas muertas y una adolescente herida; investigan violencia contra mujeres",
+    "summary": "Hombres armados asesinaron a una pareja en una vivienda de la colonia Santa Lucía y lesionaron a una menor de 14 años; el ataque ocurrió 24 horas después del homicidio de otra mujer en el Malecón del municipio",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/ataque-armado-en-escuinapa-sinaloa-deja-dos-personas-muertas-y-una-adolescente-herida-investigan-violencia-contra-mujeres/",
+    "category": "Seguridad",
+    "date": "2026-11-29 09:45",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/YHHUKTKPKFB3LH336OKXVBUNLQ.jpg?auth=ff969ff0c9468d142f588dff35141649d9826307b7113a98ce3ba6c34d05d748&smart=true&width=500",
+    "title_en": "Armed attack at Escuinapa, Sinaloa, leaves two people killed and a teenager wounded and they investigate violence against women",
+    "summary_en": "Armed men killed a couple in a St. Lucia colony house and injured a girl under 14 years of age. The attack occurred 24 hours after another woman's murder at the town's Malecon."
+  },
+  {
+    "title": "Liquidación en Amazon México: Silent Hill 2 ya cuesta menos de 399 pesos por las ofertas del Black Friday 2026",
+    "summary": "Si durante estas fechas compraste una PlayStation 5 y gozas de un lector de discos , esta oportunidad no la puedes dejar pasar, ya que Amazon México ahora está liquidando el juego de Silent Hill 2 por tan solo 397 pesos gracias a las ofertas del Black Friday 2026 . Silent Hill 2 para PlayStation 5 (PS5) Hoy en Amazon — $ 397.83 El precio podría variar.…",
+    "source": "Xataka México",
+    "url": "https://www.xataka.com.mx/seleccion/liquidacion-amazon-mexico-silent-hill-2-cuesta-399-pesos-ofertas-black-friday-2026",
+    "category": "Economía",
+    "date": "2026-11-29 09:35",
+    "image": "",
+    "title_en": "Settlement in Amazon Mexico: Silent Hill 2 already costs less than 399 pesos for offers from the Black Friday 2026",
+    "summary_en": "If you bought a PlayStation 5 and benefits from an album reader during these dates, this opportunity cannot be missed as Amazon Mexico's currently canceling the Silent Hill 2 game for only 397 pesos with the Black Friday 2026 offers. Silent Hill 2 for PlayStation 5 (PS5) Today in Amazon - $397.83 The price may vary...."
+  },
+  {
+    "title": "50 Best América Latina 2026: Todas las miradas puestas en los chefs mexicanos",
+    "summary": "Con Quintonil como cuarto mejor restaurante del mundo y Alcalde como referente de la cocina tapatía, México llega a la premiación latinoamericana con nueve establecimientos ya confirmados en la lista extendida.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/bistronomie/50-best-america-latina-2026-todas-miradas-puestas-chefs-mexicanos-20261129-846368.html",
+    "category": "Estados",
+    "date": "2026-11-29 09:31",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/05/6aecc09e092ad.jpeg",
+    "title_en": "50 Best Latin America 2026: All looks put on Mexican chefs",
+    "summary_en": "With Quintanil as the best restaurant and Mayor as a reference for tapathy cuisine, Mexico arrives at the Latin American award with nine establishments already confirmed on the extended list."
+  },
+  {
+    "title": "Eliminado de ‘Exatlón México’ HOY: ¿Dónde y a qué hora ver el Duelo por la supervivencia?",
+    "summary": "Durante la semana 14 son los hombres quienes están en riesgo de ser eliminados de 'Exatlón México' debido a la rotación.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/11/29/quien-es-el-eliminado-14-de-exatlon-mexico/",
+    "category": "Economía",
+    "date": "2026-11-29 09:00",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/SSwWC0JR9kawg02CmWvVtIfFmgE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/B4HGL4VWENCJNCJPVCP23STRPM.jpg",
+    "title_en": "Eliminated from 'Exatlón México' HOY: Where and at what time to see the Duel for survival?",
+    "summary_en": "At week 14, men are at risk of being eliminated from 'Exathlon Mexico' due to rotation."
+  },
+  {
+    "title": "Captura de “El Chapo Isidro”: cronología del operativo y la violencia que sacudió Sinaloa",
+    "summary": "La detención de Fausto Isidro Meza Flores provocó bloqueos carreteros y una movilización de las fuerzas federales en distintos municipios de Sinaloa.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/estados/captura-chapo-isidro-cronologia-operativo-violencia-sacudio-sinaloa-20261129-846242.html",
+    "category": "Seguridad",
+    "date": "2026-11-29 09:00",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/22/6b034abf99efb.webp",
+    "title_en": "Capture of \"El Chapo Isidro\": timeline of operation and violence that shook Sinaloa",
+    "summary_en": "The detention of Fausto Isidro Meza Flores caused car blocks and a mobilization of federal forces in different municipalities of Sinaloa."
+  },
+  {
+    "title": "Bait ya es la primera opción de quienes cambian de compañía celular en México. Telcel quedó en segundo lugar",
+    "summary": "A principios de 2026, casi uno de cada cuatro usuarios que cambiaban de compañía celular en México elegía Bait. Para septiembre ya eran tres de cada diez. El operador móvil virtual (OMV) de Walmart pasó de captar el 23.8% de esos usuarios en el primer trimestre al 30.2% en el tercero , suficiente para desplazar a Telcel, que se quedó con el 27.4%, según un…",
+    "source": "Xataka México",
+    "url": "https://www.xataka.com.mx/telecomunicaciones/bait-primera-opcion-quienes-cambian-compania-celular-mexico-telcel-quedo-segundo-lugar",
+    "category": "Tecnología",
+    "date": "2026-11-29 09:00",
+    "image": "",
+    "title_en": "Bait's already the first choice of those who change cell company in Mexico. That's right.",
+    "summary_en": "At the beginning of 2026, nearly one in four users who moved from his cell company to Mexico chose Bait. 3 out of 10 by September. Walmart's mobile virtual operator (MVO) moved from picking up 23.8% of these users in the first quarter to 30.2% in the third quarter, sufficient to move to Telcel, that stayed with 27.4%, according to a..."
+  },
+  {
+    "title": "Monterrey avanza a semifinales tras vencer al América en el Estadio Banorte",
+    "summary": "Toluca también logró su pase a la semifinal al remontar dos goles y empatar 2-2 en su visita al Atlas.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/deportes/monterrey-avanza-semifinales-vencer-america-estadio-banorte-20261129-846367.html",
+    "category": "Deportes",
+    "date": "2026-11-29 08:59",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/29/6b0c3cf3d1dfc.jpeg",
+    "title_en": "Monterrey advances to semifinals after beating America at Banorte Stadium",
+    "summary_en": "Toluca also achieved his pass to the semifinal by reassembling two goals and tipping 2-2 at his Atlas visit."
+  },
+  {
+    "title": "Horario y dónde ver EN VIVO la vuelta de los Cuartos de Final del Apertura 2026; HOY domingo 29 de noviembre",
+    "summary": "Hoy se definen a los últimos dos semifinalistas del torneo mexicano",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/horario-y-donde-ver-en-vivo-la-vuelta-de-los-cuartos-de-final-del-apertura-2026-hoy-domingo-29-de-noviembre/",
+    "category": "Nación",
+    "date": "2026-11-29 08:58",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/BAJBSFHJMJBHJLVO6HRJE3IGMA.jpg?auth=c7d0c13772de76a77fe348e7c945449eded12108f090ef598f0109b839047a66&smart=true&width=500",
+    "title_en": "The time and place to watch the turn of the quarter at the end of the 2026 opening, and Sunday, November 29th",
+    "summary_en": "Today they define the last two semifinalists of the Mexican tournament"
+  },
+  {
     "title": "‘Es difícil estar lejos de la familia’: Así entrenan Los Lobos, fuerza élite que tumbó al ‘Chapo Isidro’",
     "summary": "¿Quiénes son los Lobos de la Guardia Nacional? Conoce qué es la FERI, cómo entrenan y qué papel tuvieron en el operativo contra ‘El Chapo Isidro’ en Guasave, Sinaloa",
     "source": "El Financiero",
     "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/quienes-son-y-como-entrenan-los-lobos-fuerza-elite-del-ejercito-mexicano/",
     "category": "Seguridad",
-    "date": "2026-11-29 08:30",
+    "date": "2026-11-29 08:42",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/B_xu3AObFZGt36Xs4hQacXJE9zQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/F7CT3XXOYFDSZABWPUFDITSA34.jpeg",
     "resumen": "Detrás del operativo que detuvo a «El Chapo Isidro» en Guasave hay una fuerza de élite que entrena al límite y lejos de casa. Así se preparan Los Lobos de la Guardia Nacional y este es el papel que jugaron en Sinaloa.",
     "title_en": "'It's hard to be far from family ': That's how they train The Lobos, an elite force that toppled the Isidro Chapo",
-    "summary_en": "Who are the National Guard wolves? He knows what the FER is, how they train and what role they had in the operation against \"El Chapo Isidro\" in Guasave, Sinaloa"
+    "summary_en": "Who are the National Guard wolves? He knows what the FER is, how they train and what role they had in the operation against \"El Chapo Isidro\" in Guasave, Sinaloa",
+    "resumen_en": "Behind the operation that stopped \"El Chapo Isidro\" at Guasave there's an elite force that trains to the border and far from home. That's how they prepare The Lobos of the National Guard and this is the role they played at Sinaloa."
+  },
+  {
+    "title": "¿Crisis en aeropuerto de Tulum pega a vacaciones de fin de año? Fechas del adiós de Volaris y United",
+    "summary": "Aeroméxico, Volaris y United Airlines dejarán de volar a Tulum en distintas fechas. Conoce qué aerolíneas mantendrán sus rutas durante las vacaciones de fin de año.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/empresas/2026/11/29/crisis-en-aeropuerto-de-tulum-pega-a-vacaciones-de-fin-de-ano-fechas-del-adios-de-volaris-y-united/",
+    "category": "Economía",
+    "date": "2026-11-29 08:42",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/s9JGxpet7qXGmR8fyfAQc1ygf9c=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/A6MOFPOQLREFFAHJILLEO5CITQ.jpeg",
+    "resumen": "Aeroméxico, Volaris y United dejarán de volar a Tulum en distintas fechas, justo cuando se acercan las vacaciones de fin de año. Aquí te contamos qué aerolíneas seguirán operando y cuáles se despiden.",
+    "title_en": "Tulum airport crisis hits year-end leave? Farewell dates of Volaris and United",
+    "summary_en": "Aeromexic, Volaris and United Airlines will stop flying to Tulum at different times. Know what airlines will maintain their routes during year-end holidays.",
+    "resumen_en": "Aeromexic, Volaris and United will stop flying to Tulum at different dates, just as their year-end leave approaches. We'll tell you what airlines will continue to operate and what they say good-bye."
+  },
+  {
+    "title": "¿Por qué Tlalnepantla está dividido en dos y que tiene que ver Porfirio Díaz? Esta es la razón histórica",
+    "summary": "Tlalnepantla colinda con Ecatepec, en el Edomex, y con las alcaldías Gustavo A. Madero y Azcapotzalco, en CDMX; esta es la razón por la que permanece dividido en zona oriente y poniente.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/cdmx/2026/11/29/por-que-tlalnepantla-esta-dividido-en-dos-y-que-tiene-que-ver-porfirio-diaz-esta-es-la-razon-historica/",
+    "category": "Estados",
+    "date": "2026-11-29 08:41",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/T1Td9anabL1aM6JchL1f_JdVqSQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/PHDE2I2SQVHPPFM4MKX3BBZB3I.jpeg",
+    "resumen": "Tlalnepantla vive partida en dos, entre oriente y poniente, y la historia detrás de esa división llega hasta Porfirio Díaz. Esta es la razón histórica que explica por qué el municipio nunca volvió a ser uno solo.",
+    "title_en": "Why's Tlalnepantla divided into two and that's about Porfirio Díaz? That's the historic reason",
+    "summary_en": "Tlalnepantla collates with Ecatepec, at Edomex, and with mayors Gustavo A. Madero and Azapotzalco, at CDMX. That's why it remains divided into an eastern and poniente area.",
+    "resumen_en": "Tlalnepantla lives in two, between the east and the west, and the story behind that division goes to Porfirio Díaz. That's the historic reason why the town never became one again."
   },
   {
     "title": "Primera tormenta invernal aún tendrá efectos en Yucatán este domingo: este es el pronóstico",
@@ -21,31 +281,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "La primera tormenta invernal sigue dejando huella en Yucatán este domingo, con lluvias que podrían ser muy fuertes en el norte y el este del estado. El Servicio Meteorológico Nacional prevé acumulados de 50 a 75 milímetros, así que conviene no bajar la guardia.",
     "title_en": "First winter storm will still have an effect on Yucatan this Sunday: this is the prognosis",
-    "summary_en": "MÉRID.- The possibility of rain continues for Yucatan, according to reports from the National Meteorological Service (SMN), which expects heavy rain in the north and east of the state. The SMN forecasts strong rain with very strong points, from 50 to 75 millimeters, in the north and east of Yucatan. These conditions are related [...]"
-  },
-  {
-    "title": "¿Crisis en aeropuerto de Tulum pega a vacaciones de fin de año? Fechas del adiós de Volaris y United",
-    "summary": "Aeroméxico, Volaris y United Airlines dejarán de volar a Tulum en distintas fechas. Conoce qué aerolíneas mantendrán sus rutas durante las vacaciones de fin de año.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/empresas/2026/11/29/crisis-en-aeropuerto-de-tulum-pega-a-vacaciones-de-fin-de-ano-fechas-del-adios-de-volaris-y-united/",
-    "category": "Economía",
-    "date": "2026-11-29 07:45",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/s9JGxpet7qXGmR8fyfAQc1ygf9c=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/A6MOFPOQLREFFAHJILLEO5CITQ.jpeg",
-    "resumen": "Aeroméxico, Volaris y United dejarán de volar a Tulum en distintas fechas, justo cuando se acercan las vacaciones de fin de año. Aquí te contamos qué aerolíneas seguirán operando y cuáles se despiden.",
-    "title_en": "Tulum airport crisis hits year-end leave? Farewell dates of Volaris and United",
-    "summary_en": "Aeromexic, Volaris and United Airlines will stop flying to Tulum at different times. Know what airlines will maintain their routes during year-end holidays."
-  },
-  {
-    "title": "¿Por qué Tlalnepantla está dividido en dos y que tiene que ver Porfirio Díaz? Esta es la razón histórica",
-    "summary": "Tlalnepantla colinda con Ecatepec, en el Edomex, y con las alcaldías Gustavo A. Madero y Azcapotzalco, en CDMX; esta es la razón por la que permanece dividido en zona oriente y poniente.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/cdmx/2026/11/29/por-que-tlalnepantla-esta-dividido-en-dos-y-que-tiene-que-ver-porfirio-diaz-esta-es-la-razon-historica/",
-    "category": "Estados",
-    "date": "2026-11-29 07:00",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/T1Td9anabL1aM6JchL1f_JdVqSQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/PHDE2I2SQVHPPFM4MKX3BBZB3I.jpeg",
-    "resumen": "Tlalnepantla vive partida en dos, entre oriente y poniente, y la historia detrás de esa división llega hasta Porfirio Díaz. Esta es la razón histórica que explica por qué el municipio nunca volvió a ser uno solo.",
-    "title_en": "Why's Tlalnepantla divided into two and that's about Porfirio Díaz? That's the historic reason",
-    "summary_en": "Tlalnepantla collates with Ecatepec, at Edomex, and with mayors Gustavo A. Madero and Azapotzalco, at CDMX. That's why it remains divided into an eastern and poniente area."
+    "summary_en": "MÉRID.- The possibility of rain continues for Yucatan, according to reports from the National Meteorological Service (SMN), which expects heavy rain in the north and east of the state. The SMN forecasts strong rain with very strong points, from 50 to 75 millimeters, in the north and east of Yucatan. These conditions are related [...]",
+    "resumen_en": "The first winter storm continues to leave a mark at Yucatan this Sunday with rains that could be very strong in the north and east of the state. The National Meteorological Service expects an accumulation of 50 to 75 millimeters, so we have to keep our guard up."
   },
   {
     "title": "México requiere proyectos concretos y presupuesto para adaptarse al cambio climático",
@@ -57,7 +294,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/27/6b09d4e660847.png",
     "resumen": "México presentó su plan de adaptación climática en la COP31, pero los especialistas advierten que sin proyectos regionales, presupuesto sostenido e indicadores claros, la estrategia se quedará en papel. Esto es lo que falta para que funcione.",
     "title_en": "Mexico requires concrete projects and budget to adapt to climate change",
-    "summary_en": "Specialists note that the implementation of ADAPTAMX 1.0 submitted by the Mexican government at COP31 requires a portfolio of regional projects, sustained financing and indicators to evaluate its results."
+    "summary_en": "Specialists note that the implementation of ADAPTAMX 1.0 submitted by the Mexican government at COP31 requires a portfolio of regional projects, sustained financing and indicators to evaluate its results.",
+    "resumen_en": "Mexico submitted its climate adaptation plan at COP31 but specialists note that without regional projects, sustained budget and clear indicators, the strategy will be put into paper. That's what's missing for it to work."
   },
   {
     "title": "Avengers: Doomsday supera los 100 millones de dólares en preventa y apunta a un estreno millonario",
@@ -69,7 +307,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/28/6b0afb77e9d29.jpeg",
     "resumen": "Avengers: Doomsday ya superó los 100 millones de dólares en preventa y apunta a un estreno millonario, con más de 270 millones estimados en sus primeros tres días en Estados Unidos y Canadá. En México llegará a los cines el 16 de diciembre.",
     "title_en": "Avengers: Doomsday outweighs $100 million in advance and points to a million-dollar premiere",
-    "summary_en": "The new Marvel Studios film could raise $270 million or more during its first 3 days of display in the U.S. and Canada. His premiere in Mexico is scheduled for December 16."
+    "summary_en": "The new Marvel Studios film could raise $270 million or more during its first 3 days of display in the U.S. and Canada. His premiere in Mexico is scheduled for December 16.",
+    "resumen_en": "Avengers: Doomsday already outweighs $100 million and points to a million-dollar premiere with more than $270 million estimated in his first three days in the U.S. and Canada. He will be at his cinema in Mexico on December 16."
   },
   {
     "title": "¿Cuánto aumentará el salario mínimo en 2027? Esto adelanta Sheinbaum",
@@ -81,7 +320,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/26/6b08d2d06dcae.png",
     "resumen": "El aumento al salario mínimo para 2027 ya se está cocinando: la Conasami tiene listos los estudios técnicos para definir el incremento que entrará en vigor el 1 de enero. Esto es lo que adelantó Sheinbaum.",
     "title_en": "How much will the minimum wage increase by 2027? That goes ahead with Sheinbaum",
-    "summary_en": "Conasami already has technical studies to define the wage increase that will come into force on 1 January."
+    "summary_en": "Conasami already has technical studies to define the wage increase that will come into force on 1 January.",
+    "resumen_en": "The minimum wage increase by 2027 is currently being cooked: Conasami has technical studies ready to define the increase that will come into effect on 1 January. That's what Sheinbaum advanced."
   },
   {
     "title": "Claudio Suárez lamenta falta de gol de Chivas; sugiere que mejore defensivamente",
@@ -92,7 +332,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-11-29 06:21",
     "image": "https://www.eluniversal.com.mx/resizer/v2/LFEVAV2VOFF3FG73E6HPPND7B4.jpg?auth=4cdea10cb66c9e62963c9a1d2b7463785a0b2dcfdd6271276c6bb695f55c6bea&smart=true&width=500",
     "resumen": "Claudio Suárez no escondió su molestia por la falta de gol de Chivas y apuntó a la defensa como la zona a corregir. El exjugador dejó claro qué debería mejorar el Rebaño.",
-    "title_en": "Claudio Suárez regrets Chivas's lack of goal and suggests that she improve defensively"
+    "title_en": "Claudio Suárez regrets Chivas's lack of goal and suggests that she improve defensively",
+    "resumen_en": "Claudio Suárez did not hide his nuisance about Chivas's lack of goal and pointed to the defense as the area to be corrected. The former player made clear what should improve the Rebel."
   },
   {
     "title": "Clima hoy domingo 29 de noviembre: primera tormenta invernal se debilita y entra el frente frío 9",
@@ -104,7 +345,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/08/6af0c0a174ac8.webp",
     "resumen": "La primera tormenta invernal se debilita, pero el frío no da tregua: el frente frío 9 entra este domingo con temperaturas de hasta -10 grados, posibles nevadas en tres estados y lluvias muy fuertes en la península de Yucatán. También se esperan rachas de viento de hasta 80 kilómetros por hora.",
     "title_en": "Climate today Sunday November 29th: First winter storm weakens and enters cold front 9",
-    "summary_en": "The National Weather Service expects temperatures up to -10 degrees, potential snow in three states, very strong rain on the Yucatan peninsula and wind pits up to 80 km an hour."
+    "summary_en": "The National Weather Service expects temperatures up to -10 degrees, potential snow in three states, very strong rain on the Yucatan peninsula and wind pits up to 80 km an hour.",
+    "resumen_en": "The first winter storm weakens but the cold doesn't give truce: cold front 9 enters this Sunday with temperatures up to -10 degrees, potential snow in three states and very strong rains on the Yucatan peninsula. Wind pits up to 80 km an hour are also expected."
   },
   {
     "title": "Temporada invernal e invierno astronómico, ¿cuándo empieza cada uno en México?",
@@ -116,7 +358,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2011/11/30/66e95c2c86f15.jpeg",
     "resumen": "El frío ya se siente en casi todo México, pero la temporada invernal y el invierno astronómico no empiezan el mismo día. Aquí te explicamos cuándo arranca cada uno y por qué el ambiente se puso tan gélido.",
     "title_en": "Winter season and astronomical winter, when does each start in Mexico?",
-    "summary_en": "The cold's warming up most of Mexico, and it's due to the mix of atmospheric conditions at year's end."
+    "summary_en": "The cold's warming up most of Mexico, and it's due to the mix of atmospheric conditions at year's end.",
+    "resumen_en": "The cold's already felt in most of Mexico, but winter and astronomical winter don't start the same day. That's how we explain to you how to start each and why the atmosphere became so hot."
   },
   {
     "title": "Liguilla MX 2026: ¿A qué hora y dónde ver los partidos de cuartos de final de este domingo 29 de noviembre?",
@@ -128,7 +371,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/25/6b077b40eeedc.jpeg",
     "resumen": "La Liguilla MX llega a su momento decisivo este domingo 29 de noviembre: Chivas intentará remontar ante Pachuca y Cruz Azul buscará sellar su pase a semifinales tras golear al León en la ida. Toluca y Monterrey ya tienen su boleto asegurado.",
     "title_en": "Liguilla MX 2026: What time and where to watch the quarter matches at the end of this Sunday November 29th?",
-    "summary_en": "Chivas will seek to get back to pachuca while Cruz Azul will try to seal his pass to the semifinals of the 2026 Opening after beating the Lion at the once party. Toluca and Monterrey have their ticket secure."
+    "summary_en": "Chivas will seek to get back to pachuca while Cruz Azul will try to seal his pass to the semifinals of the 2026 Opening after beating the Lion at the once party. Toluca and Monterrey have their ticket secure.",
+    "resumen_en": "The MX Liguilla arrives at its decisive moment on Sunday November 29: Chivas will try to ride back to pachuca and Cruz Azul will seek to seal his pass to semifinals after beating the Lion at once. Toluca and Monterrey have their ticket secure."
   },
   {
     "title": "Silverio Palacios: el cine se ha convertido en una mentira",
@@ -140,18 +384,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.eluniversal.com.mx/resizer/v2/FP67YYGUL5CIROHIBWPPI7XYME.jpg?auth=f912871c62722ac1e7cd5bd672536e9e64b18736a44e2912f52c382496fd6f5d&smart=true&width=500",
     "resumen": "Silverio Palacios se alejó del cine con una frase que no deja indiferente: dice que el séptimo arte se ha convertido en una mentira. El actor asegura que la pantalla ha perpetuado la imagen de los mexicanos como víctimas.",
     "title_en": "Silverio Palacios: cinema has become a lie",
-    "summary_en": "The actor has been far from the seventh art because, she claims, she perpetuates the character as a victim of Mexicans"
-  },
-  {
-    "title": "Los 49ers enfrentan a Seahawks tras su visita a México; buscan su décima victoria en la temporada",
-    "summary": "",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/los-49ers-enfrentan-a-seahawks-tras-su-visita-a-mexico-buscan-su-decima-victoria-en-la-temporada/",
-    "category": "Nación",
-    "date": "2026-11-29 05:44",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/IGDJ2TNJQJERLMDL5NXIEFWWWE.jpg?auth=909ea333652af01dc3c973262933cddc925079607b5b9ccc67e5d4ca7b53864b&smart=true&width=500",
-    "resumen": "Después de su visita a México, los 49ers se medirán con los Seahawks con un objetivo claro en la mira: su décima victoria de la temporada. Un duelo que promete emociones de principio a fin.",
-    "title_en": "The 49ers face Seahawks after his visit to Mexico and seek his tenth victory in the season"
+    "summary_en": "The actor has been far from the seventh art because, she claims, she perpetuates the character as a victim of Mexicans",
+    "resumen_en": "Silverio Palacios moved away from the cinema with a phrase that doesn't leave indifferent: He says that the seventh art has become a lie. The actor claims that the screen perpetuates the image of Mexicans as victims."
   },
   {
     "title": "Chivas vs. Pachuca: ¿Dónde ver y a qué hora EN VIVO los partidos de vuelta de cuartos de la Liga MX?",
@@ -163,7 +397,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/93o1QPxeSgTrZIUQrUVy_u71JaM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3CV3KLD63BHCTKAGXFNBPEKFYM.png",
     "resumen": "Chivas necesita remontar ante Pachuca y Cruz Azul quiere cerrar su clasificación frente al León en los partidos de vuelta de los cuartos de final. Consulta aquí los horarios y dónde verlos en vivo.",
     "title_en": "Chivas vs. pachuca: Where to see and at what time EN VIVO the quarter back matches of the MX League?",
-    "summary_en": "Chivas wants to get back to Pachuca and Cruz Azul seal his classification with León. Check out the schedule and transmission of the parties back from the final rooms."
+    "summary_en": "Chivas wants to get back to Pachuca and Cruz Azul seal his classification with León. Check out the schedule and transmission of the parties back from the final rooms.",
+    "resumen_en": "Chivas needs to get back to pachuca and Cruz Azul wants to close his classification in front of the Lion at the back matches of the final quarter. Check our schedules and place to watch them live."
   },
   {
     "title": "Explican riesgos de amebas en el medio ambiente en Yucatán",
@@ -175,7 +410,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Las amebas que viven en el medio ambiente pueden representar un riesgo para la salud en Yucatán, y especialistas explican cuáles son esos peligros. Esto es lo que debes saber para cuidarte.",
     "title_en": "They explain risks of amebas in the environment in Yucatan",
-    "summary_en": "They explain risks of amids in the environment"
+    "summary_en": "They explain risks of amids in the environment",
+    "resumen_en": "Amebas living in the environment can represent a health risk in Yucatan and specialists explain what these dangers are. That's what you have to know to care for yourself."
   },
   {
     "title": "Admite la Codhey que son graves las quejas de reclusas en Yucatán",
@@ -187,55 +423,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "La Codhey reconoció que las quejas de las reclusas en Yucatán son graves, un señalamiento que pone el foco en las condiciones dentro de los penales. La admisión abre la puerta a que se revisen los casos denunciados.",
     "title_en": "Admit Codhey that complaints from inmates in Yucatan are serious",
-    "summary_en": "The Codhey admits that the complaints of inmates are serious"
-  },
-  {
-    "title": "La semana hace 50 años. Suspenden la compra-venta de divisas en Mérida",
-    "summary": "Del domingo 21 al sábado 27 de noviembre de 1976 Suspenden temporalmente la compra y venta de divisas en los bancos para evitar la fuga de moneda nacional.— Autorizan que haya nuevo cementerio en Mérida.— Expandirán la red de telefonía en Yucatán.— Irresponsable actitud de vecinos de Caucel ante “El pozo de Carlota” Domingo 21 […]",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/central-9/2026/11/29/la-semana-hace-50-anos-suspenden-la-compra-venta-de-divisas-en-merida.html",
-    "category": "Estados",
-    "date": "2026-11-29 04:37",
-    "image": "",
-    "resumen": "Un viaje al pasado: en la semana del 21 al 27 de noviembre de 1976, Mérida suspendió temporalmente la compra y venta de divisas para frenar la fuga de moneda nacional. También se autorizó un nuevo cementerio y se anunció la expansión de la red telefónica en Yucatán.",
-    "title_en": "The week 50 years ago. Suspend the purchase - sale of currency in Mérida",
-    "summary_en": "From Sunday 21 to Saturday 27 November 1976 they temporarily suspend the purchase and sale of currency at banks to avoid the escape of national currency. They have authorized that there be new cemetery at Mérida. - they will extend the phone network at Yucatan. - Irresponsible attitude of Caucasians to \"The well of Carlota\" Sunday 21 [...]"
-  },
-  {
-    "title": "Alza de un 41% en la hepatitis en la Península de Yucatán",
-    "summary": "Se registran 643 casos de la A, B y C, entre otras",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/merida/2026/11/29/alza-de-un-41-en-la-hepatitis-en-la-peninsula-de-yucatan.html",
-    "category": "Estados",
-    "date": "2026-11-29 04:30",
-    "image": "",
-    "resumen": "Los casos de hepatitis en la Península de Yucatán subieron 41%, con 643 contagios registrados de los tipos A, B y C, entre otros. Un aumento que enciende las alertas de salud en la región.",
-    "title_en": "A 41% rise in hepatitis at Yucatan Peninsula",
-    "summary_en": "643 A, B and C cases are registered, among other"
-  },
-  {
-    "title": "Hallan a catarina devoradora de plagas en cítricos de Yucatán",
-    "summary": "Hallan a catarina devoradora de plagas en cítricos",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/merida/2026/11/29/hallan-a-catarina-devoradora-de-plagas-en-citricos-de-yucatan.html",
-    "category": "Estados",
-    "date": "2026-11-29 04:30",
-    "image": "",
-    "resumen": "Una catarina devoradora de plagas fue hallada en los cítricos de Yucatán, un pequeño aliado natural contra las plagas que amenazan los cultivos. El hallazgo podría ser una buena noticia para los productores.",
-    "title_en": "Yucatan citrus catarine found",
-    "summary_en": "They have catarine devour of citrus pines"
-  },
-  {
-    "title": "Combis viejitas, el transporte público en el Oriente",
-    "summary": "Unidades con más de tres décadas de antigüedad aún dan servicio en Edomex, pese a que la norma establece una vida útil de 13 años",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/metropoli/combis-viejitas-el-transporte-publico-en-el-oriente/",
-    "category": "Nación",
-    "date": "2026-11-29 03:45",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/7C4AZCQXYBCWXO4M7FFLSFK3NY.jpg?auth=879814892c53d2d68a380483c43c09ea718beacf10dfd010248a7035e5d0a3ba&smart=true&width=500",
-    "resumen": "En el oriente del Estado de México todavía circulan combis con más de tres décadas de antigüedad, aunque la norma marca una vida útil de apenas 13 años. Así viajan todos los días miles de personas en unidades viejitas.",
-    "title_en": "Old men and women, public transport in the East",
-    "summary_en": "Units with more than three decades old still serve at Edomex, though the norm lays down a useful life of 13 years"
+    "summary_en": "The Codhey admits that the complaints of inmates are serious",
+    "resumen_en": "The Codhey recognized that the complaints of the inmates at Yucatan are serious, a note that puts an emphasis on conditions within the prisons. The admission opens the door to a review of reported cases."
   },
   {
     "title": "Editorial: Albanese: símbolo de la humanidad",
@@ -247,7 +436,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Francesca Albanese, relatora especial de la ONU sobre los territorios palestinos ocupados, llegó ayer a la Ciudad de México, donde activistas la recibieron con muestras de solidaridad y gratitud. Su visita pone el foco en su labor de denuncia sobre la situación del pueblo palestino.",
     "title_en": "Editorial: Albanian: symbol of humanity",
-    "summary_en": "The Special Rapporteur of the UN Human Rights Council about the occupied Palestinian territories, Francesca Albanese, arrived yesterday at Mexico City, where she was received by activists who expressed his solidarity and gratitude for his tireless work in denouncing Israel's genocide against the Palestinian people. At his first..."
+    "summary_en": "The Special Rapporteur of the UN Human Rights Council about the occupied Palestinian territories, Francesca Albanese, arrived yesterday at Mexico City, where she was received by activists who expressed his solidarity and gratitude for his tireless work in denouncing Israel's genocide against the Palestinian people. At his first...",
+    "resumen_en": "Francesca Albanese, Special Rapporteur of the UN on the occupied Palestinian territories, arrived yesterday at Mexico City, where activists received her with their solidarity and gratitude. His visit focused on his denouncing the situation of the Palestinian people."
   },
   {
     "title": "Pena de 14 años a 7 de Los Salazar",
@@ -259,7 +449,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Un juez federal sentenció a más de 14 años de prisión a siete integrantes de Los Salazar, grupo vinculado al cártel de Sinaloa. En 2015, el grupo buscó que partidos políticos postularan a familiares de Adán Salazar Zamorano a cargos de elección popular en Chihuahua.",
     "title_en": "Penalty from 14 to 7 of The Salazar",
-    "summary_en": "A federal judge sentenced more than 14 years of imprisonment to seven members of the crime organization known as Los Salazar, a group linked to the Sinaloa cartel, who in 2015 purported that political parties put their families of Azo Salazar Zamoran, Don Adan, to popular office in Chihuahua state."
+    "summary_en": "A federal judge sentenced more than 14 years of imprisonment to seven members of the crime organization known as Los Salazar, a group linked to the Sinaloa cartel, who in 2015 purported that political parties put their families of Azo Salazar Zamoran, Don Adan, to popular office in Chihuahua state.",
+    "resumen_en": "A federal judge sentenced to more than 14 years imprisonment seven members of Los Salazar, a group linked to the Sinaloa cartel. In 2015, the group sought to have political parties applying to families of Adam Salazar Zamorano to popular elected office in Chihuahua."
   },
   {
     "title": "Con apoyo de EU, bots de Cerimedo aún atacan a México y otros gobiernos",
@@ -271,7 +462,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Desde una cárcel de Bolivia, Fernando Cerimedo seguiría controlando un imperio de bots que ataca a México y a otros gobiernos, con apoyo de Estados Unidos. La historia la cuenta Nadia Shirley Beller Delgadillo, sobreviviente de un intento de feminicidio perpetrado por su expareja.",
     "title_en": "With support from the US, Cerimedo's bots are still attacking Mexico and other governments",
-    "summary_en": "Nadia Shirley Beller Delgadillo knows about the fisted breath of death. Pregnant, she was a survivor of femicide, an attack by her former partner, consultant, entrepreneur and influence Argentina Fernando Cerimedo, owner of the largest bozo empire that she still controls from Bolivian jail to remove or put president and..."
+    "summary_en": "Nadia Shirley Beller Delgadillo knows about the fisted breath of death. Pregnant, she was a survivor of femicide, an attack by her former partner, consultant, entrepreneur and influence Argentina Fernando Cerimedo, owner of the largest bozo empire that she still controls from Bolivian jail to remove or put president and...",
+    "resumen_en": "From a prison in Bolivia, Fernando Cerimedo would continue to control an empire of bots that attacks Mexico and other governments with U.S. support. The story was told by Nadia Shirley Beller Delgadillo, a survivor of an attempt at femicide by his former partner."
   },
   {
     "title": "Alcaldesa Micaela Manzano, coludida con Los Ardillos, en Guerrero: policía comunitaria",
@@ -283,7 +475,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "La policía comunitaria de Guerrero acusó a la alcaldesa de José Joaquín de Herrera, Micaela Manzano Martínez, de estar coludida con el grupo criminal Los Ardillos. También denunciaron que la edil pretende desarticular a la policía comunitaria en la comunidad.",
     "title_en": "Mayor Micaela Apple, Colluded with Los Ardillos, Guerrero: Community police",
-    "summary_en": "Chilpancingo, Gro., La Coordinador Regional de Administraciones Communitaria -Policía Communitaria -Pueblos Founding (CRAC-pc-PF) accused José Joaquín de Herrera's local president Micaela Panzano Martínez of being colluded with the crime group Los Ardillos and reported that the edil purports to disarticulate the community police in the community of..."
+    "summary_en": "Chilpancingo, Gro., La Coordinador Regional de Administraciones Communitaria -Policía Communitaria -Pueblos Founding (CRAC-pc-PF) accused José Joaquín de Herrera's local president Micaela Panzano Martínez of being colluded with the crime group Los Ardillos and reported that the edil purports to disarticulate the community police in the community of...",
+    "resumen_en": "The Guerrero community police accused the mayor of José Joaquín de Herrera, Micaela Manzano Martínez, of being colluded with the crime group Los Ardillos. They also reported that the edil purports to disarticulate community police into the community."
   },
   {
     "title": "En Zacatecas gobiernan las mineras y el crimen, acusan",
@@ -295,7 +488,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "En Zacatecas gobiernan las mineras y el crimen organizado, denunció Roberto de la Rosa Dávila, exdelegado de Salaverna, un poblado que desapareció hace una década tras el desplazamiento forzado de sus habitantes. La denuncia apunta a Minera Grupo Frisco, de Carlos Slim Helú.",
     "title_en": "The mining and crime rule at Zacatecas",
-    "summary_en": "Zacatecas, Zac., A Zacatecas are ruled by mining companies and organized crime, Roberto de la Rosa Dávila, former municipal delegate of the community of Salaverna, municipality of Mazapil, whose town literally disappeared a decade ago as personnel of Minera Grupo Frisco, by Carlos Slim Helú, forced his..."
+    "summary_en": "Zacatecas, Zac., A Zacatecas are ruled by mining companies and organized crime, Roberto de la Rosa Dávila, former municipal delegate of the community of Salaverna, municipality of Mazapil, whose town literally disappeared a decade ago as personnel of Minera Grupo Frisco, by Carlos Slim Helú, forced his...",
+    "resumen_en": "In Zacatecas mining and organized crime are ruled, Roberto de la Rosa Dávila, a former delegate of Salaverna, a town that disappeared a decade ago after his people's forced displacement. The complaint points to Minera Grupo Frisco, by Carlos Slim Helú."
   },
   {
     "title": "Cateos a 5 residencias, por testimonios “voluntarios” de operadores de Taddei",
@@ -307,7 +501,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Testimonios «voluntarios» y «desinteresados» de operadores financieros y jurídicos de la red de corrupción del INE cierran el cerco sobre Guadalupe Taddei, expresidenta del instituto, y los hermanos Hernández Casillas. Los cateos a cinco residencias son parte de esa investigación.",
     "title_en": "Retirement to 5 residences for \"voluntary\" testimony from Taddei operators",
-    "summary_en": "\"Voluntary\" and \"uninterested\" testimony from financial and legal operators from participants in the corruption network of the National Electoral Institute (INE) close the fence to set up the responsibilities of Guadalupe Taddei, former president of the institute, and brothers José Alfredo and Raymundo Francisco Hernández Casillas as well as ex..."
+    "summary_en": "\"Voluntary\" and \"uninterested\" testimony from financial and legal operators from participants in the corruption network of the National Electoral Institute (INE) close the fence to set up the responsibilities of Guadalupe Taddei, former president of the institute, and brothers José Alfredo and Raymundo Francisco Hernández Casillas as well as ex...",
+    "resumen_en": "\"Voluntary\" and \"uninterested\" testimony from financial and legal operators of the INE's corruption network close the fence about Guadeloupe Taddei, an institute's former president and brothers Hernández Casillas. The catereos to five residences are part of that research."
   },
   {
     "title": "Cae banda de tráfico de personas de Brasil a EU a través de México",
@@ -319,7 +514,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Cayó una banda de tráfico de personas que movía migrantes de Brasil a Estados Unidos a través de México. En Querétaro y Baja California, fuerzas federales catearon inmuebles ligados a esta organización delictiva trasnacional.",
     "title_en": "Falling traffic band from Brazil to US through Mexico",
-    "summary_en": "In Querétaro and Baja California, elements of the secretariats of Marina- Mocorro de México, Seguridad and Protección Ciudadana and of the Public Prosecutor's Office of the Republic catered for properties related to a transnational crime organization dedicated to human traffic with operations in the United States."
+    "summary_en": "In Querétaro and Baja California, elements of the secretariats of Marina- Mocorro de México, Seguridad and Protección Ciudadana and of the Public Prosecutor's Office of the Republic catered for properties related to a transnational crime organization dedicated to human traffic with operations in the United States.",
+    "resumen_en": "A traffic band of people that moved migrants from Brazil to the United States through Mexico fell. At Querétaro and Baja California, federal forces catered for real estate linked to this transnational crime organization."
   },
   {
     "title": "José Antonio Rojas Nieto: Las controvertidas renovables: la última",
@@ -331,7 +527,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Las energías renovables, en especial la solar, abren un debate: frente a sus virtudes y sus complejidades, el Estado mexicano tiene un papel fundamental. A través de la CFE, debe garantizar el suministro básico de energía a la nación.",
     "title_en": "José Antonio Rojas Nieto: The controversial renewable: the last",
-    "summary_en": "To face all the virtuous and complex characteristics of renewable products, especially photovoltaics, that we have documented, the role of the Mexican state is crucial. Through its public enterprise, the Federal Electricity Commission, the State has a responsibility to secure basic supply to the nation. And his..."
+    "summary_en": "To face all the virtuous and complex characteristics of renewable products, especially photovoltaics, that we have documented, the role of the Mexican state is crucial. Through its public enterprise, the Federal Electricity Commission, the State has a responsibility to secure basic supply to the nation. And his...",
+    "resumen_en": "Renewable energies, especially solar energies, open up a debate: with their virtues and complexities, the Mexican state has a vital role to play. Through the CFE, you have to secure the basic supply of energy to the nation."
   },
   {
     "title": "Anticipación, la clave para hallar empleo de temporada navideña",
@@ -343,7 +540,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "La demanda de empleos temporales en México es la más alta desde 2018, pero muchos solicitantes llegan cuando la mayoría de las vacantes ya se ocuparon. La anticipación es la clave para conseguir un trabajo de temporada navideña, según un análisis de Indeed Hiring Lab.",
     "title_en": "Advance, the key to finding Christmas season jobs",
-    "summary_en": "The demand for temporary jobs in Mexico has been highest since 2018, but applicants come after most jobs have been filled, an analysis by Inked Honing Lab attested."
+    "summary_en": "The demand for temporary jobs in Mexico has been highest since 2018, but applicants come after most jobs have been filled, an analysis by Inked Honing Lab attested.",
+    "resumen_en": "The demand for temporary jobs in Mexico has been highest since 2018, but many applicants come after most jobs have been filled. The advance is the key to a Christmas season job, according to an analysis by Indeed Honing Lab."
   },
   {
     "title": "Nevadas y temperaturas de menos 10 grados por tormenta invernal",
@@ -355,7 +553,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "La primera tormenta invernal pintó de blanco las partes altas de varios municipios mexiquenses, además de dos demarcaciones de Michoacán y una de Querétaro. También cayó aguanieve en las zonas serranas del norte de Morelos, con temperaturas por debajo de los 10 grados bajo cero.",
     "title_en": "Dairy and temperatures of less than 10 degrees by winter storm",
-    "summary_en": "The upper parts of the Mexiquens of Jocottlan, Isidro Fabela, Jilotzingo, Zinacantipec and San José del Rincón were spotted at an early date yesterday at the passing of the first winter storm and similar landscapes appeared in two demarcations of Michoacan and one of Querétaro. Also, they fell awawawnings in Serbian areas of north Morelos."
+    "summary_en": "The upper parts of the Mexiquens of Jocottlan, Isidro Fabela, Jilotzingo, Zinacantipec and San José del Rincón were spotted at an early date yesterday at the passing of the first winter storm and similar landscapes appeared in two demarcations of Michoacan and one of Querétaro. Also, they fell awawawnings in Serbian areas of north Morelos.",
+    "resumen_en": "The first winter storm spotted the high parts of several Mexiquens and two denunciations from Michoacan and one from Querétaro. It also fell seawater in the Serbian areas of northern Morelos with temperatures below 10 degrees under zero."
   },
   {
     "title": "Falta de urnas electrónicas eleva el costo de elecciones",
@@ -367,7 +566,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Votar en México sigue siendo un proceso casi totalmente tradicional, sin alternativas electrónicas, y eso encarece las elecciones. Para organizarlas, el INE debe contratar a poco más de 51 mil trabajadores que visitarán y prepararán a los funcionarios de casilla.",
     "title_en": "Lack of electronic polls increases the cost of elections",
-    "summary_en": "The traditional method of voting in Mexico, with practically no electronic alternatives to cover, represents an opportunity for the National Electoral Institute (INE) to conduct a thorough recruitment process with little more than 51 thousand workers, with the task of visiting, convincing and, if necessary, preparing citizens who will be office officials."
+    "summary_en": "The traditional method of voting in Mexico, with practically no electronic alternatives to cover, represents an opportunity for the National Electoral Institute (INE) to conduct a thorough recruitment process with little more than 51 thousand workers, with the task of visiting, convincing and, if necessary, preparing citizens who will be office officials.",
+    "resumen_en": "Voting in Mexico remains an almost completely traditional process with no electronic alternatives and that challenges elections. To organize them, the INE should hire just over 51 thousand workers to visit and prepare box officials."
   },
   {
     "title": "Regreso de ensueño: Tri rumbo al Mundial y Juegos Olímpicos",
@@ -379,7 +579,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "El Tricolor femenil hizo historia: terminó con una racha negativa y selló su regreso a un Mundial y a unos Juegos Olímpicos después de una larga espera. Jacqueline Ovalle brilló con un doblete en una generación dirigida por Pedro López.",
     "title_en": "Dreamed back: Trig to the World and Olympic Games",
-    "summary_en": "The Feminine Tricolor ended with a negative streak to free up the celebration of a historic feat: a return after a long wait for a World Cup and an Olympic Games. With a generation led by international stars such as Jacqueline Ovalle, who deployed his talent with a dubbed, the Mexican ones, directed by Pedro López, have achieved..."
+    "summary_en": "The Feminine Tricolor ended with a negative streak to free up the celebration of a historic feat: a return after a long wait for a World Cup and an Olympic Games. With a generation led by international stars such as Jacqueline Ovalle, who deployed his talent with a dubbed, the Mexican ones, directed by Pedro López, have achieved...",
+    "resumen_en": "The Women's Tricolor made history: it ended with a negative streak and sealed his return to a World Cup and some Olympic Games after a long wait. Jacqueline Ovalle shines with a double in a generation directed by Pedro López."
   },
   {
     "title": "Logra México récord en refinación de crudo: 1.4 millones de barriles al día",
@@ -391,7 +592,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "México alcanzó un récord histórico en refinación de crudo: 1.4 millones de barriles al día en las ocho refinerías del país. La presidenta Claudia Sheinbaum lo anunció desde Paraíso, Tabasco, como un avance en la recuperación de la soberanía energética.",
     "title_en": "Mexico's record Refiner Refiner: 1.4 million barrels a day",
-    "summary_en": "From Paraíso, Tabasco, President Claudia Sheinbaum emphasized that progress was made with the recovery of the country's energy sovereignty after reversing the privatization process of Mexican Petróleos (pemex) and reported that an \"historic high\" of processing was reached at the eight refineries of the country's 1.4 million barrels of crude oil daily."
+    "summary_en": "From Paraíso, Tabasco, President Claudia Sheinbaum emphasized that progress was made with the recovery of the country's energy sovereignty after reversing the privatization process of Mexican Petróleos (pemex) and reported that an \"historic high\" of processing was reached at the eight refineries of the country's 1.4 million barrels of crude oil daily.",
+    "resumen_en": "Mexico reached an historic record in crude refiner: 1.4 million barrels a day at the eight refineries of the country. President Claudia Sheinbaum announced that from Paradise, Tabasco, as an advance in recovering energy sovereignty."
   },
   {
     "title": "Rolando Cordera Campos: México: del vuelco estructural al insuficiente crecimiento",
@@ -403,7 +605,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "El trabajo de José Casar es un aporte valioso para entender el rumbo económico de México en los últimos 40 años, del vuelco estructural al crecimiento insuficiente. Rolando Cordera Campos repasa una obra que describe la economía mexicana actual y cómo llegó hasta aquí.",
     "title_en": "Rolando Cordera Campos: Mexico: from structural turn to insufficient growth",
-    "summary_en": "José Casar's work is a valuable contribution to our (necessary) understanding of the economic course followed by the country for the last 40 years. \"Instead of offering an explanation of the phenomena,\" writes Casar, \"what we are looking for here is a description of today's Mexican economy and, in some cases, how it has evolved to its..."
+    "summary_en": "José Casar's work is a valuable contribution to our (necessary) understanding of the economic course followed by the country for the last 40 years. \"Instead of offering an explanation of the phenomena,\" writes Casar, \"what we are looking for here is a description of today's Mexican economy and, in some cases, how it has evolved to its...",
+    "resumen_en": "José Casar's work is a valuable contribution to understanding Mexico's economic direction over the last 40 years, from structural turn to insufficient growth. Rolando Cordera Campos reviews a work that describes today's Mexican economy and how it got here."
   },
   {
     "title": "Aplaza el EZLN su viaje de Chiapas a la CDMX; “faltaron camiones”",
@@ -415,7 +618,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "El EZLN aplazó su viaje de Chiapas a la Ciudad de México: la delegación de mil 551 integrantes, que partiría en 35 autobuses para reunirse con madres buscadoras, se quedó sin vehículos suficientes. La salida se retrasó por la falta de camiones.",
     "title_en": "The EZLN puts his journey from Chiapas to the CDMX and \"trucks have been missing\"",
-    "summary_en": "San Cristóbal de Las Casas, Chis., The delegation of a thousand 551 members of the Zapatista National Liberation Army (EZLN) that was scheduled to leave yesterday afternoon at 35 buses to Mexico City to meet with search mothers, delayed his journey as a result of a lack of vehicles, reported sources from Fairy Bartolomé's Human Rights Center of..."
+    "summary_en": "San Cristóbal de Las Casas, Chis., The delegation of a thousand 551 members of the Zapatista National Liberation Army (EZLN) that was scheduled to leave yesterday afternoon at 35 buses to Mexico City to meet with search mothers, delayed his journey as a result of a lack of vehicles, reported sources from Fairy Bartolomé's Human Rights Center of...",
+    "resumen_en": "The EZLN postponed his journey from Chiapas to Mexico City: the delegation of a thousand 551 members, who would leave on 35 buses to meet with search mothers, remained without sufficient vehicles. The exit was delayed by a lack of trucks."
   },
   {
     "title": "Españoles eligen hoy un gobierno de continuidad o uno nuevo de derecha",
@@ -427,7 +631,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Este domingo, más de 38 millones de ciudadanos españoles están llamados a las urnas para elegir a los 350 diputados y 209 senadores de las próximas Cortes Generales. La elección definirá si continúa el gobierno actual o llega uno nuevo de derecha.",
     "title_en": "Spaniards today choose a continuity government or a new right-wing government",
-    "summary_en": "Madrid. The mittens, discussions, party events and messages that have flooded social networks have been put to an end in recent weeks. On Sunday, 38 million 616 thousand 949 Spanish citizens have been summoned to the polls and will be responsible for choosing the 350 deputies and 209 senators who will join the Cortes General of the next..."
+    "summary_en": "Madrid. The mittens, discussions, party events and messages that have flooded social networks have been put to an end in recent weeks. On Sunday, 38 million 616 thousand 949 Spanish citizens have been summoned to the polls and will be responsible for choosing the 350 deputies and 209 senators who will join the Cortes General of the next...",
+    "resumen_en": "On Sunday, more than 38 million Spanish citizens are called to the polls to select the 350 deputies and 209 senators from the next Civil Court. The election will define whether the current government continues or a new right-wing one arrives."
   },
   {
     "title": "El R2 es ingresado a El Altiplano tras su alta del hospital",
@@ -439,7 +644,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Rafael Álvarez Ayala, «El R2», fue ingresado la madrugada de ayer al penal federal de máxima seguridad de El Altiplano, en Almoloya de Juárez. El presunto capo de una célula del cártel Jalisco Nueva Generación enfrenta acusaciones por homicidio, delitos contra la salud y delincuencia organizada.",
     "title_en": "The R2 is admitted to El Altiplano after his hospital leave",
-    "summary_en": "Almoloya de Juárez, Méx., Rafael Álvarez Ayala, El R2, identified by authorities as the head of a Jalisco Nueva Generation cartel cell and charged with murder, health crimes and organized crime, was entered yesterday morning at the high-security federal prison at El Altiplano, at Almoloya de Juárez."
+    "summary_en": "Almoloya de Juárez, Méx., Rafael Álvarez Ayala, El R2, identified by authorities as the head of a Jalisco Nueva Generation cartel cell and charged with murder, health crimes and organized crime, was entered yesterday morning at the high-security federal prison at El Altiplano, at Almoloya de Juárez.",
+    "resumen_en": "Rafael Alvarez Ayala, \"El R2,\" was admitted yesterday morning to the high-security federal prison at El Altiplano, at Almoloya de Juárez. The alleged head of a Jalisco New Generation cartel cell faces charges of murder, health and organized crime."
   },
   {
     "title": "Aún sin acuerdo, proyecto de ley contra feminicidio",
@@ -451,7 +657,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "El tiempo se agota para el proyecto de ley contra el feminicidio: el Senado cierra su periodo ordinario el 10 de diciembre y todavía no hay acuerdo sobre el dictamen. La iniciativa presidencial busca crear una ley general para prevenir, investigar y sancionar este delito.",
     "title_en": "Even without agreement, bill against femicide",
-    "summary_en": "Although time goes by, as the Senate closed its current regular session on 10 December, there was still no agreement about the decision of the presidential initiative that established the General Act to Prevent, Investigate and Punish Feminicidio's Crime, as the preliminary draft submitted by lawmakers was still analysed among the..."
+    "summary_en": "Although time goes by, as the Senate closed its current regular session on 10 December, there was still no agreement about the decision of the presidential initiative that established the General Act to Prevent, Investigate and Punish Feminicidio's Crime, as the preliminary draft submitted by lawmakers was still analysed among the...",
+    "resumen_en": "The time was up for the bill against femicide: the Senate closed its regular period on 10 December and there was still no agreement about the report. The presidential initiative aims at creating a comprehensive law to prevent, investigate and punish this crime."
   },
   {
     "title": "Megafuga inunda 30 viviendas en dos colonias de la alcaldía Tláhuac",
@@ -463,7 +670,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Una megafuga en un ducto de 48 pulgadas en Tláhuac inundó unas 30 viviendas de las colonias Del Mar y Agrícola Metropolitana. La ruptura, en avenida La Turba y calle Langosta, también fracturó el pavimento de la vialidad.",
     "title_en": "Megafga inunda 30 houses in two colonies of the town hall Tláhuac",
-    "summary_en": "A huge water leak in a 48-inch diameter pipeline, at La Turba Avenue and Langosta Street, mayor Tláhuac, flooded about 30 houses from the Del Mar and Metropolitan Agricultural colonies and fractured the pavement of the road."
+    "summary_en": "A huge water leak in a 48-inch diameter pipeline, at La Turba Avenue and Langosta Street, mayor Tláhuac, flooded about 30 houses from the Del Mar and Metropolitan Agricultural colonies and fractured the pavement of the road.",
+    "resumen_en": "A mega-escape at a 48-inch pipeline in Tláhuac flooded about 30 houses from the Del Mar and Metropolitan Agricultural colonies. The breakup, at La Turba Avenue and Langosta Street, also fractured the paving of the road."
   },
   {
     "title": "Pide sector agropecuario evitar cambios de fondo al T-MEC durante 10 años",
@@ -475,42 +683,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "El sector agroalimentario mexicano pidió que durante los 10 años de revisiones anuales del T-MEC no se firmen acuerdos de largo plazo con Estados Unidos que cambien de fondo el tratado. La petición se hizo desde Guadalajara.",
     "title_en": "Requests an agricultural sector to avoid background changes to the T-MEC for 10 years",
-    "summary_en": "Guadalajara, Jal., The Mexican food and food industry requested that, during the 10 years of an annual review of the T-MEC, long-term agreements with the US have been signed to structural change the treaty."
-  },
-  {
-    "title": "Mazatlán, de destino turístico a centro de enfrentamientos",
-    "summary": "",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/estados/mazatlan-de-destino-turistico-a-centro-de-enfrentamientos/",
-    "category": "Nación",
-    "date": "2026-11-29 03:06",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/NIZ7DUNJ3ZHM3NP3AWA5GWVM5Y.jpg?auth=ea2cf4ff3bfe3580a10f84468e0a87dfab6ac7ad57c1166cbfbe665ecc83495c&smart=true&width=500",
-    "resumen": "Mazatlán, conocido como destino turístico, se ha convertido en escenario de enfrentamientos que han transformado la vida de la ciudad. Un retrato de cómo la violencia cambió el rostro de este puerto sinaloense.",
-    "title_en": "Mazatlan, from tourist destination to centre of confrontations"
-  },
-  {
-    "title": "Violencia institucional frena búsquedas en Oaxaca",
-    "summary": "Entre la revictimización, el racismo y omisiones por parte de las autoridades de justicia, Norma, así como cientos de madres, mantiene la esperanza de encontrar a su hija Yeimy Zulen",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/estados/violencia-institucional-frena-busquedas-en-oaxaca/",
-    "category": "Seguridad",
-    "date": "2026-11-29 02:49",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/2BRURUAZV5B6PBGGLW4YNCFTGM.jpg?auth=bfc34ce85195adf49f0ba5479896378537bfa7ffe50eb2b14742ae8e4a26949c&smart=true&width=500",
-    "resumen": "Entre la revictimización, el racismo y las omisiones de las autoridades de justicia, las búsquedas de personas desaparecidas en Oaxaca se topan con violencia institucional. Norma, como cientos de madres, mantiene la esperanza de encontrar a su hija Yeimy Zulen.",
-    "title_en": "Institutional violence challenges searches in Oaxaca",
-    "summary_en": "Between revictimization, racism and omissions by justice authorities, Norma as well as hundreds of mothers remains hopeful about finding his daughter Yeimy Zulen"
-  },
-  {
-    "title": "Cupón Amazon en Noviembre 2026",
-    "summary": "Código de descuento Amazon: 15% con Santander, 10% con Banamex y BBVA, 30% con Kueski Pay, $100 en la app y hasta 60% en marcas internacionales.",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/descubre-y-compra/amazon-cupones-y-codigos-de-descuento-100-mxn-en-tu-primera-compra-desde-la-app/",
-    "category": "Nación",
-    "date": "2026-11-29 02:17",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/6FFJ3YMYXZDW7ONJAYGKZFBUTE.jpg?auth=2578f25ec969f890de769dd692192c67cfb58732428d82eb10454860f2e89e26&smart=true&width=500",
-    "resumen": "Noviembre trae descuentos de Amazon para aprovechar: 15% con Santander, 10% con Banamex y BBVA, 30% con Kueski Pay, 100 pesos en la app y hasta 60% en marcas internacionales. Aquí están los códigos para tu primera compra desde la app.",
-    "title_en": "Amazon Coupon at November 2026",
-    "summary_en": "Amazon discount code: 15% with Santander, 10% with Banamex and BBVA, 30% with Kueski Pay, $100 at app and up to 60% at international brands."
+    "summary_en": "Guadalajara, Jal., The Mexican food and food industry requested that, during the 10 years of an annual review of the T-MEC, long-term agreements with the US have been signed to structural change the treaty.",
+    "resumen_en": "The Mexican food industry requested that during the 10-year review of the T-MEC, long-term agreements with the US have been signed and that the treaty be completely transformed. The request was made from Guadalajara."
   },
   {
     "title": "Temblor hoy en México: noticias actividad sísmica 29 de noviembre de 2026",
@@ -521,7 +695,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-11-29 00:40",
     "image": "https://www.infobae.com/resizer/v2/FRALXZ6MDFAQZBY4IKR3FB6TBY.jpg?auth=aaed1e58cab45d918e75e9c68d26d5d0d989f04b6e71d2cc696a2ff6195049fa&smart=true&width=1920&height=1080",
     "resumen": "Sigue aquí la actividad sísmica de este domingo 29 de noviembre en México, con las noticias y actualizaciones del día sobre los temblores registrados en el país.",
-    "title_en": "Today's earthquake in Mexico: news seismic activity November 29, 2026"
+    "title_en": "Today's earthquake in Mexico: news seismic activity November 29, 2026",
+    "resumen_en": "The seismic activity of this Sunday November 29th in Mexico remains here with news and updates of the day about the quakes registered in the country."
   },
   {
     "title": "Graban a alumno que dispara contra un perrito dentro de universidad de Puebla: comunidad se manifestaría",
@@ -533,7 +708,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/76DFL3BFMNBS5LHYJGATDXEACE.jpg?auth=9f4d8c535f6ecc70389567b7d3b44b822dbbeecee7500b72c9529ef4270519e0&smart=true&width=1920&height=1080",
     "resumen": "Un alumno fue grabado disparando contra un perrito dentro de una universidad de Puebla, un caso que provocó indignación y movilizó a colectivos animalistas. Exigen justicia y una investigación penal, y la comunidad se manifestaría.",
     "title_en": "They record a student shooting at a dog inside the University of Puebla: community will manifest",
-    "summary_en": "The case provoked outrage and mobilized animalist groups, who demand justice and a criminal investigation"
+    "summary_en": "The case provoked outrage and mobilized animalist groups, who demand justice and a criminal investigation",
+    "resumen_en": "A student was recorded shooting at a dog inside a university of Puebla, a case that provoked outrage and mobilized animalist communities. They demand justice and a criminal investigation and the community will manifest itself."
   },
   {
     "title": "Temblor hoy en México 28 de noviembre de 2027: Se registra sismo de magnitud 4.0 en Chiapas",
@@ -558,7 +734,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/DBIZH7H5HZDAHEWC5IP3RNH3QA.jpg?auth=33d18606f8f803ec93eaa8aa791736c5557767ba419e189f713768b1d85e98df&smart=true&width=1920&height=1080",
     "resumen": "El frío extremo se mantiene este domingo 29 de noviembre en la Ciudad de México y el resto del país. Sigue en tiempo real las actualizaciones, alertas y reportes sobre las condiciones meteorológicas.",
     "title_en": "EN VIVO À124; Climate CDMX and the rest of Mexico today Sunday November 29th: maintenance of extreme cold conditions",
-    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country"
+    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country",
+    "resumen_en": "The extreme cold remains this Sunday November 29th in Mexico City and the rest of the country. Following in real time updates, alerts and reports about weather conditions."
   },
   {
     "title": "Alfonso Cuarón celebra 65 años, entre la UNAM, Hollywood y cinco premios Óscar",
@@ -570,7 +747,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Alfonso Cuarón celebra 65 años con una carrera que va de la UNAM a Hollywood y cinco premios Óscar en su haber. Un recorrido por la vida del director mexicano que conquistó los grandes escenarios internacionales.",
     "title_en": "Alfonso Cuadron celebrates 65 years, between UNAM, Hollywood and five Óscar Awards",
-    "summary_en": "The Mexican director built a race that has been passing Mexico and the great international scenarios from his first films to today"
+    "summary_en": "The Mexican director built a race that has been passing Mexico and the great international scenarios from his first films to today",
+    "resumen_en": "Alfonso Cuadron celebrates 65 years with a race that goes from UNAM to Hollywood and five Óscar awards at his time. A tour of the Mexican director's life that conquered the great international scenarios."
   },
   {
     "title": "América vs Rayados: Marcador final de 2-0 en el Azteca a favor de los norteños",
@@ -595,7 +773,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/KTTKONHFTJB6NIUYKEKKUFCDTE.jpg?auth=b4c9d23544b9abf839aa18710797a109a0a82c663908ddd8407db45b024745bd&smart=true&width=1920&height=1080",
     "resumen": "Mariana Rodríguez se deslindó de una presunta red de corrupción en el DIF de Nuevo León, tras un reportaje sobre posibles irregularidades en la contratación de proveedores. La titular de Amar a Nuevo León reaccionó a los señalamientos.",
     "title_en": "Mariana Rodriguez gets rid of an alleged corruption network at DIF Nuevo León",
-    "summary_en": "The incumbent of Amar a Nuevo León responded to a report about potential irregularities in the recruitment of vendors"
+    "summary_en": "The incumbent of Amar a Nuevo León responded to a report about potential irregularities in the recruitment of vendors",
+    "resumen_en": "Mariana Rodriguez broke up with an alleged corruption network at DIF Nuevo León after a report about potential irregularities in the recruitment of vendors. The incumbent of Amar a Nuevo León responded to the statements."
   },
   {
     "title": "Se retrasa llegada de EZLN a CDMX; falta de autobuses impide salida de mil 551 integrantes",
@@ -607,7 +786,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.eluniversal.com.mx/resizer/v2/4EV6WV6A2NDPTD3PJQRHBS3ISM.jpg?auth=f8b0e430a817d6f5b044ad3d25210153da11d71359fae979f49b5cdb0c167f51&smart=true&width=500",
     "resumen": "La llegada del EZLN a la Ciudad de México se retrasa: la falta de autobuses impide la salida de los mil 551 integrantes de la delegación. La caravana zapatista aún no ha emitido comunicado, aunque la Segob aseguró que garantizaría su viaje a través del país.",
     "title_en": "Retiring from EZLN to CDMX and a lack of buses prevents a million 551 members from leaving",
-    "summary_en": "The Zapatista caravan has yet to issue a statement. The Segob stated that it would guarantee his journey across the country"
+    "summary_en": "The Zapatista caravan has yet to issue a statement. The Segob stated that it would guarantee his journey across the country",
+    "resumen_en": "The arrival of the EZLN into Mexico City was delayed: the lack of buses prevented the leave of the 1 .551 members of the delegation. The Zapatista caravan has yet to issue a statement, but the Segob stated that it would guarantee his journey across the country."
   },
   {
     "title": "Clima en Mazatlán: conoce el pronóstico y prepárate antes de salir",
@@ -619,7 +799,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/HJMB5EHFXJAFVEP6G54S6MDVPY.png?auth=1b59a030acc815aa514a55a1b77809e853ea9b5212908a05b00164551ecc8fa8&smart=true&width=1920&height=1080",
     "resumen": "Este es el pronóstico del clima para Mazatlán este domingo 29 de noviembre: consulta cómo estará el tiempo antes de salir y prepárate para el día.",
     "title_en": "Climate in Mazatlan: Know the prognosis and get ready before you leave",
-    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen_en": "That's the climate forecast for Mazatlan this Sunday, November 29th: check how you'll be with them before you leave and get ready for the day."
   },
   {
     "title": "Culiacán Rosales: el pronóstico del clima para este 29 de noviembre",
@@ -631,7 +812,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/JBGQ64QU3BHW3LGQIKUYF4MR6A.png?auth=7e459f2359a2809d8e4dc020cfe3c0610dd07ef45f132d3e08be422b878a6dde&smart=true&width=1920&height=1080",
     "resumen": "Este es el pronóstico del clima para Culiacán Rosales este domingo 29 de noviembre: revisa cómo estará el tiempo antes de salir de casa.",
     "title_en": "Culiacan Rosales: climate prognosis for this November 29",
-    "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees"
+    "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees",
+    "resumen_en": "That's the climate prognosis for Culiacan Rosales this Sunday, November 29: check how his time will be before his leave his place."
   },
   {
     "title": "Clima en Santiago Ixcuintla: conoce el pronóstico y prepárate antes de salir",
@@ -643,7 +825,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/EKS25HWKZFA6LHHRU5CTA4AOUI.png?auth=a5a45c97e24ed26ebec75a093465867db0f6ea114bbf7efb88d9a3b907e4e8b7&smart=true&width=1920&height=1080",
     "resumen": "Este es el pronóstico del clima para Santiago Ixcuintla este domingo 29 de noviembre: consulta cómo estará el tiempo antes de salir y prepárate para el día.",
     "title_en": "Climate at Santiago Ixcuintla: Know the prognosis and get ready before leaving",
-    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen_en": "That's the climate prognosis for Santiago Ixcuintla this Sunday November 29th: check how time will be before you leave and get ready for the day."
   },
   {
     "title": "Clima en Bahía de Banderas: conoce el pronóstico y prepárate antes de salir",
@@ -655,7 +838,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/S5HFHQC36VE5FH5WFIHNN5YN7M.png?auth=4ff57b8de6a2a109af6a88da68b784ef117bc54d49c5d96823c5db1f30f2ef32&smart=true&width=1920&height=1080",
     "resumen": "Este es el pronóstico del clima para Bahía de Banderas este domingo 29 de noviembre: consulta cómo estará el tiempo antes de salir y prepárate para el día.",
     "title_en": "Climate at Bahia de Banderas: Know the prognosis and get ready before you leave",
-    "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees"
+    "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees",
+    "resumen_en": "That's the climate forecast for Bahia de Banderas this Sunday November 29th: check how time will be before you leave and get ready for the day."
   },
   {
     "title": "¿Cómo estará el clima en Ecatepec este 29 de noviembre?",
@@ -667,7 +851,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/FX6332MQ2FGB3PWRU2BGD6TNGA.png?auth=d39486afde159e5feac8cad4c720549ff9e7a4b49acbd607a3af99a07b7343b2&smart=true&width=1920&height=1080",
     "resumen": "¿Cómo estará el clima en Ecatepec este domingo 29 de noviembre? Aquí está el pronóstico del día para que sepas qué esperar antes de salir.",
     "title_en": "How will climate be at Ecatepec this November 29th?",
-    "summary_en": "The lowest recorded temperature in the Mexican territory was that of December 27, 1997, as the thermometer declined to the -25 degrees."
+    "summary_en": "The lowest recorded temperature in the Mexican territory was that of December 27, 1997, as the thermometer declined to the -25 degrees.",
+    "resumen_en": "How will the climate be at Ecatepec this Sunday, November 29th? Here's the prognosis of the day so you know what to expect before we leave."
   },
   {
     "title": "Temperaturas en Acapulco de Juárez: prepárate antes de salir de casa",
@@ -679,7 +864,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/HRPQWVLYDZG3RKI4YHN7MIO6NA.png?auth=cbfc7aa98d13ded8124e8165fc74a0c5a64081e0d8e97701ad20e042517e51fe&smart=true&width=1920&height=1080",
     "resumen": "Estas son las temperaturas en Acapulco de Juárez para este domingo 29 de noviembre: prepárate antes de salir de casa y consulta el pronóstico completo.",
     "title_en": "Temperatures in Acapulco de Juárez: get ready before you leave the house",
-    "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees"
+    "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees",
+    "resumen_en": "These are the temperatures at Acapulco de Juárez for this Sunday November 29th: get ready before you leave the house and check out the complete prognosis."
   },
   {
     "title": "Prepárese antes de salir: Este es el pronóstico del clima en Mérida este 29 de noviembre",
@@ -691,7 +877,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/IBCQMKDY7RBY5IOO7CIQIBRRCE.png?auth=1537d0bef91f48fd7045e1465362a121f7836c6138d83a18462c989bfe8cdd1a&smart=true&width=1920&height=1080",
     "resumen": "Prepárate antes de salir: este es el pronóstico del clima en Mérida para este domingo 29 de noviembre.",
     "title_en": "Be ready before you leave: That's the climate forecast in Merida this November 29th.",
-    "summary_en": "The lowest temperature in the country was that of 27 December 1997, when the thermometer decreased to -25 degrees"
+    "summary_en": "The lowest temperature in the country was that of 27 December 1997, when the thermometer decreased to -25 degrees",
+    "resumen_en": "Prepare before you leave: this is the climate forecast in Mérida for this Sunday, November 29."
   },
   {
     "title": "Prepárese antes de salir: Este es el pronóstico del clima en Puebla de Zaragoza este 29 de noviembre",
@@ -703,7 +890,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/UMVB6YJHXREWLMURQ2RN6TI5RE.png?auth=889b2f921b01b0ff085938147cfa6ce1539245ffcb91bcd737724b868ac057d7&smart=true&width=1920&height=1080",
     "resumen": "Prepárate antes de salir: este es el pronóstico del clima en Puebla de Zaragoza para este domingo 29 de noviembre.",
     "title_en": "Prepare before you leave: That's the climate forecast in Puebla de Zaragoza this November 29",
-    "summary_en": "The lowest recorded temperature in the Mexican territory was that of December 27, 1997, as the thermometer declined to the -25 degrees."
+    "summary_en": "The lowest recorded temperature in the Mexican territory was that of December 27, 1997, as the thermometer declined to the -25 degrees.",
+    "resumen_en": "Prepare before you leave: this is the climate forecast in Puebla de Zaragoza for this Sunday, November 29."
   },
   {
     "title": "Clima en Monterrey: temperatura y probabilidad de lluvia para este domingo 29 de noviembre",
@@ -715,7 +903,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/H3VVX23BAFAUXMSL4DO4PCCFAY.png?auth=388ad03c4736ab179f6fda5d75c8dd8efbaa7960a4c8984c3c355ab7bd08aab2&smart=true&width=1920&height=1080",
     "resumen": "Este es el clima en Monterrey para este domingo 29 de noviembre, con la temperatura y la probabilidad de lluvia del día: consúltalo antes de salir.",
     "title_en": "Climate at Monterrey: Rain temperature and probability for this Sunday November 29th",
-    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen_en": "That's the climate at Monterrey for this Sunday, November 29th with the temperature and probability of rain of the day."
   },
   {
     "title": "Clima en Tijuana: cuál será la temperatura máxima y mínima este 29 de noviembre",
@@ -727,7 +916,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/34EAZEPS2RHHVDCVTGRIMPTNVA.png?auth=b11bcef2ef67c5bc32a5f912818c308b6c339bd6f3a663b55d05f24133866889&smart=true&width=1920&height=1080",
     "resumen": "Este es el clima en Tijuana para este domingo 29 de noviembre: consulta cuál será la temperatura máxima y la mínima del día antes de salir.",
     "title_en": "Climate in Tijuana: what will be the maximum and minimum temperature this November 29th",
-    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen_en": "That's the climate at Tijuana for this Sunday, November 29th: check out the maximum and minimum temperature of the day before leaving."
   },
   {
     "title": "Predicción del estado del tiempo en Guadalajara para este domingo 29 de noviembre",
@@ -739,7 +929,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/AJQMDJWGKVBWDAFMZMAXMVZZ2E.png?auth=5204c9e38625f5ac79b15a1130194f6f99698f50bf9468e54fc89450b5941176&smart=true&width=1920&height=1080",
     "resumen": "Esta es la predicción del estado del tiempo en Guadalajara para este domingo 29 de noviembre: consulta el pronóstico antes de salir.",
     "title_en": "Projection of the state of time in Guadalajara for this Sunday, November 29",
-    "summary_en": "The highest temperature in Mexico was that of 6 July 1966, as the thermometer increased to 58.5 degrees"
+    "summary_en": "The highest temperature in Mexico was that of 6 July 1966, as the thermometer increased to 58.5 degrees",
+    "resumen_en": "That's the prediction of the state of time in Guadalajara for this Sunday, November 29: check the prognosis before leaving."
   },
   {
     "title": "Perú: el pronóstico del tiempo para Cancún este 29 de noviembre",
@@ -751,7 +942,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/4AL5PWA3E5DI7EPR6JF6Z3NAPI.png?auth=06fddb4478a20df16db0ad60d3fdd8dbc108d20b776716821e510833dd830488&smart=true&width=1920&height=1080",
     "resumen": "Este es el pronóstico del tiempo para Cancún este domingo 29 de noviembre: consulta cómo estará el clima antes de salir y prepárate para el día.",
     "title_en": "Peru: Weather and meteo conditions for Cancún on November 29",
-    "summary_en": "The highest temperature in Mexico was that of 6 July 1966, as the thermometer increased to 58.5 degrees"
+    "summary_en": "The highest temperature in Mexico was that of 6 July 1966, as the thermometer increased to 58.5 degrees",
+    "resumen_en": "That's the weather forecast for Cancún this Sunday November 29th: check out how the climate will be before we leave and get ready for the day."
   },
   {
     "title": "Prepárese antes de salir: Este es el pronóstico del clima en Ciudad de México este 29 de noviembre",
@@ -763,7 +955,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/7YAFWMTASNGPDASGPRZ377LB2Y.jpg?auth=66982fd17607f9d23de1c94c8e04384e142749486a5a1160fd21753b7abd56b5&smart=true&width=1456&height=816",
     "resumen": "Prepárate antes de salir: este es el pronóstico del clima en la Ciudad de México para este domingo 29 de noviembre.",
     "title_en": "Prepare to leave: That's the climate forecast in Mexico City this November 29",
-    "summary_en": "The lowest recorded temperature in the Mexican territory was that of December 27, 1997, as the thermometer declined to the -25 degrees."
+    "summary_en": "The lowest recorded temperature in the Mexican territory was that of December 27, 1997, as the thermometer declined to the -25 degrees.",
+    "resumen_en": "Be ready before you leave: this is the climate forecast in Mexico City for this Sunday November 29th."
   },
   {
     "title": "¿El final del cabildeo?",
@@ -775,7 +968,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/xQSPlFVMUGIgxweiEanI5tjrTww=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/WLPY7A2U5NHH3CWIIH64OACRNM.jpg",
     "resumen": "¿Se acaba el cabildeo? Lo que está en riesgo es que la causa legítima de esta actividad se trunque con la medida con la que Sheinbaum quiere despedirse: eliminar a los legisladores plurinominales en 2030.",
     "title_en": "The end of the lobbying?",
-    "summary_en": "What's at risk is that the legitimate cause of lobbying will be trvil with the extent with which the doctor wants to say good-bye. Claudia Sheinbaum to destroy the plurinominal lawmakers by 2030."
+    "summary_en": "What's at risk is that the legitimate cause of lobbying will be trvil with the extent with which the doctor wants to say good-bye. Claudia Sheinbaum to destroy the plurinominal lawmakers by 2030.",
+    "resumen_en": "The lobbying's over? What's at risk is that the legitimate cause of this activity will be broken with the extent with which Sheinbaum wants to say good-bye: to eliminate plurinominal lawmakers by 2030."
   },
   {
     "title": "Puebla: detiene a “El Negro” y 16 personas más tras ocho cateos simultáneos en Guadalupe Victoria",
@@ -787,7 +981,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/JHF4ZT3GJVCA3OVT6NIGNQWEMY.jpg?auth=3aa5dc91b08caf2c89b403375a7f6a89536e0342bad73020d0a9a0aa761dee7a&smart=true&width=1920&height=1080",
     "resumen": "En Puebla detuvieron a «El Negro» y a 16 personas más tras ocho cateos simultáneos en Guadalupe Victoria. En los despliegues resultaron lesionados cinco agentes investigadores, tres por proyectil de arma de fuego y dos por esquirlas.",
     "title_en": "Puebla: stop \"El Negro\" and 16 more after eight simultaneous catereos at Guadalupe Victoria",
-    "summary_en": "Five investigating agents were wounded at the deployments, three by fire shells and two by scabs"
+    "summary_en": "Five investigating agents were wounded at the deployments, three by fire shells and two by scabs",
+    "resumen_en": "In Puebla they arrested \"El Negro\" and 16 more after eight simultaneous catereos at Guadalupe Victoria. The deployments have been damaged by five police officers, three by fire shells and two by scabs."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy sábado 28 de noviembre: cae aguanieve en el Ajusco",
@@ -825,7 +1020,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/6G5TEMUVWNBJXADU3RCHKWPINQ.jpg?auth=ad01be8001e065e4d6607b88e59779a57500debffc0fad1a6fc3e1025322876c&smart=true&width=1920&height=1080",
     "resumen": "Alito Moreno cuestionó la evasión fiscal de Noroña y se lanzó contra Morena: «Desprecian a quienes les pagan». El senador morenista admitió haber evadido el pago de impuestos por «resistencia civil».",
     "title_en": "Alito Moreno challenges Noroña's tax evasion and challenges Brunette: \"They despise those who pay them\"",
-    "summary_en": "Brunette Senator admitted to evading tax payments for \"civil resistance\""
+    "summary_en": "Brunette Senator admitted to evading tax payments for \"civil resistance\"",
+    "resumen_en": "Alito Moreno questioned Noroña's tax evasion and was launched against Brunette: \"They despise those who pay them.\" The Morenist Senator admitted to evading tax payments for \"civil resistance.\""
   },
   {
     "title": "PAN y Somos acusan al INE de “engañar” con los criterios de sobrerrepresentación que aprobó en comisiones",
@@ -837,20 +1033,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/ZKA54QJS5RDF3FKHVS3PYCXSBI.jpg?auth=0678f7fb47fbbc2e6965c3310b4a46ce3a80f584d12029155bd14807fada38ce&smart=true&width=1920&height=1080",
     "resumen": "El PAN y Somos acusaron al INE de «engañar» con los criterios de sobrerrepresentación que aprobó en comisiones. Los representantes de ambos partidos de oposición rechazan el reparto de plurinominales que busca mantener vigente el árbitro electoral.",
     "title_en": "PAN and We accuse the INE of \"misrepresenting\" with the criteria of overrepresentation that it adopted in commissions",
-    "summary_en": "Representatives of both opposition parties expressed their disagreement with the share of plurinomines that the electoral arbitrator seeks to keep in place"
-  },
-  {
-    "title": "América vs. Monterrey EN VIVO HOY: ¿Dónde y a qué hora ver los partidos de vuelta de cuartos de la Liga MX?",
-    "summary": "Además del América vs. Monterrey, este sábado se juega el Toluca vs. Atlas. Te contamos dónde ver los partidos de vuelta y a qué hora comienzan.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/28/liga-mx-en-vivo-resultados-de-los-partidos-de-vuelta-de-cuartos-america-monterrey-toluca-atlas/",
-    "category": "Deportes",
-    "date": "2026-11-28 21:40",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/4tyFSCeFW-ZPfgUNU-cTG5oGhl4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/UCO5RQFFFFA7TCGYDLCIW5RBIY.jpg",
-    "resumen": "Además del América vs. Monterrey, este sábado se juega el Toluca vs. Atlas. Te contamos dónde ver los partidos de vuelta de cuartos de final de la Liga MX y a qué hora comienzan.",
-    "title_en": "America vs. Monterrey EN VIVO HOY: Where and at what time do we watch the MX League quarter back matches?",
-    "summary_en": "Besides the Americas vs. Monterrey, this Saturday we play Toluca vs. Atlas. We'll tell you where to watch the parties back and what time they start.",
-    "resumen_en": "Besides the Americas vs. Monterrey, this Saturday we play Toluca vs. Atlas. We'll tell you where to watch the quarter-end matches at MX League and what time they start."
+    "summary_en": "Representatives of both opposition parties expressed their disagreement with the share of plurinomines that the electoral arbitrator seeks to keep in place",
+    "resumen_en": "The PAN and We accused the INE of \"cheating\" with the criteria of overrepresentation that they approved in committees. The representatives of both opposition parties rejected the division of plurinomerals that the electoral arbitrator sought to maintain."
   },
   {
     "title": "Los robots pueden pegar a la ventaja manufacturera de México",
@@ -862,7 +1046,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/quFZYtP9v5xL1KCjHyrS0Q4h0J0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/SB54JKLXTFHY5K3TN4EO3MGJNI.png",
     "resumen": "Los robots pueden pegar a la ventaja manufacturera de México: cada vez se necesitan menos horas de trabajo humano para producir lo mismo. La pregunta es dónde instalará el país su siguiente planta en este nuevo escenario.",
     "title_en": "Roots can stick to Mexico's manufacturing advantage",
-    "summary_en": "Where will Mexico install its next plant a company that increasingly needs less and less hours of human work to produce the same?"
+    "summary_en": "Where will Mexico install its next plant a company that increasingly needs less and less hours of human work to produce the same?",
+    "resumen_en": "Robots can stick to Mexico's manufacturing advantage: fewer and more human work hours are needed to produce the same. The question is where the country will install its next plant at this new stage."
   },
   {
     "title": "Las películas contra las que Soy Frankelda tendrá que luchar para llegar a los Oscars 2027",
@@ -874,7 +1059,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/EORMDJXE5JD2HFYHLWEN4S2GX4.jpg?auth=b36b681a47c8413720d4655b3142613e80075f6e7154ad3a0d25490b93313fe3&smart=true&width=1920&height=1080",
     "resumen": "Soy Frankelda tendrá que luchar contra 37 cintas para llegar a los Oscars 2027: la Academia confirmó un récord de 38 largometrajes elegibles para Mejor Película Animada. La cinta mexicana de stop-motion enfrenta favoritas como Wildwood y Toy Story 5.",
     "title_en": "The films I'm Frankelda will have to fight to get to the Oscars 2027",
-    "summary_en": "The Academy confirmed a record 38 feature films eligible for Best Animated Movie at the 99th edition of the awards. The Mexican stop-motion tape faces favorites as Wildwood and Toy Story 5."
+    "summary_en": "The Academy confirmed a record 38 feature films eligible for Best Animated Movie at the 99th edition of the awards. The Mexican stop-motion tape faces favorites as Wildwood and Toy Story 5.",
+    "resumen_en": "I'm Frankelda will have to fight 37 tapes to get to the Oscars 2027: The Academy confirmed a record of 38 feature films eligible for Best Animated Movie. The Mexican stop-motion tape faces favorites as Wildwood and Toy Story 5."
   },
   {
     "title": "‘Welcome to America’: Exdirector de la DEA pide a México entregar a ‘Chapo Isidro’ y Rocha Moya a EU",
@@ -899,7 +1085,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/RLTMjOUR9kILPmSoB6CHOxaYD7s=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/5EBURZJIJNE6DI6JGLUUI5XIV4.jpg",
     "resumen": "Mariana Rodríguez respondió a la polémica por presuntos sobreprecios en el DIF de Nuevo León y negó intervenir en las compras. La titular de Amar a Nuevo León explicó qué funciones desempeña en el organismo.",
     "title_en": "Mariana Rodriguez responded to challenges about prices and prices at DIF Nuevo León:",
-    "summary_en": "Mariana Rodriguez responded to the statements about alleged price outlays at the DIF of Nuevo León and explained what his functions are at Amar a Nuevo León."
+    "summary_en": "Mariana Rodriguez responded to the statements about alleged price outlays at the DIF of Nuevo León and explained what his functions are at Amar a Nuevo León.",
+    "resumen_en": "Mariana Rodriguez responded to the controversy about alleged prices outlays at DIF Nuevo León and refused to participate in purchases. The incumbent of Amar a Nuevo León explained what functions she plays in the body."
   },
   {
     "title": "‘El Chapo Isidro’ se queda preso en México: Es vinculado a proceso por narcotráfico y posesión de armas",
@@ -911,7 +1098,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/hPpZW8vhwgMNbum6KbrQti_rCAI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ZEKF35PTQRDM3JEXRU6MDSJVCU.jpeg",
     "resumen": "«El Chapo Isidro» se queda preso en México: fue vinculado a proceso por narcotráfico y posesión de armas, tras su detención en Guasave. Se le acusa de posesión de arma de fuego, cartuchos y cargadores de uso exclusivo de las fuerzas armadas.",
     "title_en": "'El Chapo Isidro 'remains in jail in Mexico: He's linked to prosecution for drug trafficking and possession of arms",
-    "summary_en": "'El Chapo isidro 'was arrested at Guasave and will be linked to prosecution for the offences of possession of a firearm, cartridges and loaders all for the exclusive use of the Armed Forces."
+    "summary_en": "'El Chapo isidro 'was arrested at Guasave and will be linked to prosecution for the offences of possession of a firearm, cartridges and loaders all for the exclusive use of the Armed Forces.",
+    "resumen_en": "\"El Chapo Isidro\" remains in jail in Mexico: he was linked to prosecution for drug trafficking and possession of arms after his detention at Guasave. He was charged with possession of a firearm, cartridges and loaders for the sole use of the Armed Forces."
   },
   {
     "title": "“El Chapo Isidro” se queda en México por ahora: fue vinculado a proceso",
@@ -962,7 +1150,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/28/6b0b94fd719c2.jpeg",
     "resumen": "La Bodega Nacional de Arte abrió en Chapultepec con 43 mil obras bajo resguardo, en un complejo de la Cuarta Sección del Bosque inaugurado por la presidenta Claudia Sheinbaum. El recinto concentra 60% del acervo del INBAL en 11 bóvedas especializadas y abrirá al público el miércoles 2 de diciembre, con entrada libre.",
     "title_en": "The National Art Winery opens at Chapultepec with 43 thousand works under care",
-    "summary_en": "The 4th Section of the Chapultepec Forest complex, opened this Friday by President Claudia Sheinbaum from the National Palace, concentrates 60% of INBAL's collection into 11 specialized vaults and will open to the public on Wednesday, December 2 with free entrance."
+    "summary_en": "The 4th Section of the Chapultepec Forest complex, opened this Friday by President Claudia Sheinbaum from the National Palace, concentrates 60% of INBAL's collection into 11 specialized vaults and will open to the public on Wednesday, December 2 with free entrance.",
+    "resumen_en": "The National Art Winery opened at Chapultepec with 43 thousand works under care, at a complex of the 4th Section of the Forest that was inaugurated by President Claudia Sheinbaum. The complex concentrates 60% of INBAL's collection into 11 specialized vaults and will open up to the public on Wednesday, December 2nd with free entrance."
   },
   {
     "title": "Adriana Figueroa presenta El intercambio fallido, una comedia navideña inmersiva en Cazafrán Condesa",
@@ -974,7 +1163,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/3O2YMRQNVVALHF43RWNPNMJE3Q.JPG?auth=7c57635e36c61364909884da2a3922251b107cf84d5db92c4b4c051197a6af91&smart=true&width=1498&height=1050",
     "resumen": "Adriana Figueroa presenta El intercambio fallido, una comedia navideña inmersiva en Cazafrán Condesa. La actriz y dramaturga habló de la nueva temporada de la puesta en escena.",
     "title_en": "Adriana Figueroa presents Failed Exchange, an immersive Christmas comedy at Cazafran Countessa",
-    "summary_en": "In an interview with Infobae Mexico, the actress and playwright told us about the new staging season"
+    "summary_en": "In an interview with Infobae Mexico, the actress and playwright told us about the new staging season",
+    "resumen_en": "Adriana Figueroa presents The Failed Exchange, an immersive Christmas comedy at Cazafran Countessa. The actress and playwright spoke about the new season of staging."
   },
   {
     "title": "Aseguradoras solicitan a Ricardo Monreal negociar reforma que busca evitar abusos en el cobro de las primas por cobertura médica",
@@ -986,7 +1176,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/U4F34VRR7NE7ZLXRVL2MWKBTPE.jpg?auth=98f3e0e50965a3630d2e8214f939e172db8848b4d7afa0bbc0ea90ac7049e461&smart=true&width=1920&height=1080",
     "resumen": "Las aseguradoras pidieron a Ricardo Monreal negociar la reforma que busca evitar abusos en el cobro de las primas por cobertura médica. La AMIS consideró que la iniciativa debe tomar en cuenta diferentes puntos de vista.",
     "title_en": "Insurers demand Ricardo Monreal to negotiate reform that aims to avoid abuses in collection of premiums for medical cover",
-    "summary_en": "The Mexican Association of Insurance Institutions (AMIS) felt that the initiative should take different views into account"
+    "summary_en": "The Mexican Association of Insurance Institutions (AMIS) felt that the initiative should take different views into account",
+    "resumen_en": "The insurers have asked Ricardo Monreal to negotiate the reform that aims to avoid abuses with respect to the collection of medical cover premiums. AMIS felt that the initiative should take into account different views."
   },
   {
     "title": "Felipe Calderón cuestiona los intereses cupulares del PAN rumbo al 2027 y Morena le recuerda su salida del partido",
@@ -998,7 +1189,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/FXIZDGMDRVE3JJKP2KIHGR57FU.png?auth=13a77e4724b91552224f3b09795b25c42899e01f06ceb0c05c9381b922c8cd84&smart=true&width=1920&height=1080",
     "resumen": "Felipe Calderón cuestionó los intereses cupulares del PAN rumbo a 2027, y Morena le recordó su salida del partido. El expresidente advirtió al blanquiazul sobre los efectos de las postulaciones rumbo a los comicios del próximo año.",
     "title_en": "Felipe Calderon challenges the collective interests of the PAN to 2027 and Morena reminds him of his departure from the party",
-    "summary_en": "The Expressor from Mexico warned the blue whiteness about the effects of the postulations to next year's elections"
+    "summary_en": "The Expressor from Mexico warned the blue whiteness about the effects of the postulations to next year's elections",
+    "resumen_en": "Felipe Calderon questioned the collective interests of the PAN leading to 2027, and Brunette reminded him of his departure from the party. The expressor warned the blue whiteness about the effects of the postulations leading to next year's elections."
   },
   {
     "title": "¡Boletos al 2X1! México vence a Haití ; clasifica al Mundial Femenil 2027 y a los Juegos Olímpicos",
@@ -1287,6 +1479,431 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "Amazon offers up to 15% additional discount with \"Suma and save\" this Black Friday: an option to reaccommodate super expenses after so many offers."
   },
   {
+    "title": "LG lleva a México un proyecto universitario que nació en Corea del Sur: Another Campus en el Tec de Monterrey",
+    "summary": "LG Electronics y el Tecnológico de Monterrey inauguraron Another Campus en el Campus Estado de México . Se trata de un espacio diseñado para que los estudiantes tengan un punto de encuentro fuera de las aulas, con zonas de convivencia y distintas soluciones tecnológicas de la compañía surcoreana. La iniciativa tiene un antecedente en Corea del Sur, donde LG…",
+    "source": "Xataka México",
+    "url": "https://www.xataka.com.mx/investigacion/lg-lleva-a-mexico-proyecto-universitario-que-nacio-corea-sur-another-campus-tec-monterrey",
+    "category": "Tecnología",
+    "date": "2026-11-28 15:02",
+    "image": "",
+    "resumen": "LG y el Tec de Monterrey inauguraron Another Campus en el Campus Estado de México: un espacio para que los estudiantes convivan fuera de las aulas, con soluciones tecnológicas de la compañía surcoreana. El proyecto nació en Corea del Sur.",
+    "title_en": "LG brings to Mexico a university project that was born in South Korea: Another Campus at Monterrey's Tec",
+    "summary_en": "LG Electronics and Monterrey's Technology have been inaugurated by another Campus at the Campus State of Mexico. It's a space designed to have a meeting place outside the classroom with living areas and different technological solutions from South Korea's company. The initiative has a background in South Korea, where LG...",
+    "resumen_en": "LG and Monterrey's Tec have been inaugurated by another campus at the Mexican State Campus: a space for students to live with outside the classroom with technological solutions from South Korea's company. The project was born in South Korea."
+  },
+  {
+    "title": "Black Friday 2026: los espectaculares audífonos Sony WH-CH720N ya tienen precio de remate y MSI en Amazon y Mercado Libre",
+    "summary": "El Black Friday 2026 continúa su curso, y así como previamente te mostramos unos audífonos premium de Sony a precio de remate, hoy es momento de hablar de un modelo más económico, pero que su calidad de audio también te sorprenderá. Estamos hablando de los Sony WH-CH720N , que por cierto ya tienen un precio de oferta de únicamente 1,329 pesos en Amazon…",
+    "source": "Xataka México",
+    "url": "https://www.xataka.com.mx/seleccion/black-friday-2026-espectaculares-audifonos-sony-wh-ch720n-tienen-precio-remate-msi-amazon-mercado-libre",
+    "category": "Economía",
+    "date": "2026-11-28 14:32",
+    "image": "",
+    "title_en": "Black Friday 2026: The spectacular Sony WHO-CH720N hearing aids have been put up with MSI and pounding prices at Amazon and Free Market",
+    "summary_en": "The Black Friday 2026 continues its course, and as we have previously shown you some premium Sony hearing aids at an outstanding price, today's time to discuss a more economic model but its audio quality will also surprise you. We are talking about the Sony WHO-CH720N, which by the way already have an offer price of only 1.329 pesos on Amazon..."
+  },
+  {
+    "title": "Camioneta de \"Fierro Viejo\" estrena su propio juguete con voz original; ¿qué precio tiene y dónde comprarlo?",
+    "summary": "Esta propuesta busca reconocer y rendir homenaje a uno de los sonidos de las calles de México más reconocibles entre la población",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/tendencias/camioneta-de-fierro-viejo-estrena-su-propio-juguete-con-voz-original-que-precio-tiene-y-donde-comprarlo/",
+    "category": "Economía",
+    "date": "2026-11-28 14:27",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/PUYCUXWLINEY3ERWRKAW2E2XIE.png?auth=c7be35b5fde53a33e2ff79a7af5697e6a9502977d0d313538d3d9e0524f8cc4d&smart=true&width=500",
+    "title_en": "A \"Old Iron\" tent sets up his own toy with an original voice and what's his price and where to buy it?",
+    "summary_en": "That proposal aims to recognize and pay tribute to one of Mexico's most recognizable street sounds among the population"
+  },
+  {
+    "title": "¿Te quedarás sin agua? Fuga en acueducto afecta el suministro en Tláhuac e Iztapalapa",
+    "summary": "Fuga de agua en Tláhuac e Iztapalapa: conoce las zonas afectadas, cuándo volverá el servicio y cómo solicitar una pipa gratis.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/cdmx/2026/11/28/te-quedaras-sin-agua-fuga-en-acueducto-afecta-el-suministro-en-tlahuac-e-iztapalapa/",
+    "category": "Economía",
+    "date": "2026-11-28 14:22",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/sv__s7gdfuri6VyKRBr3eadvtQ4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/DK7YRJU5GRBNFPUWJBE3THWPPM.jpeg",
+    "title_en": "Are you gonna run out of water? Aqueduct flea affects supply at Tláhuac and Iztapalapa",
+    "summary_en": "Water flea at Tláhuac and Iztapalapa: you know the affected areas, how to get back to service and how to demand a free pipe."
+  },
+  {
+    "title": "Alejandra Guzmán se luxa la cadera y suspende concierto en CDMX: ¿Cuál es su estado de salud?",
+    "summary": "Alejandra Guzmán sufrió otro problema de cadera en pleno concierto, poco más de 2 meses después de su lesión en Veracruz.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/espectaculos/2026/11/28/alejandra-guzman-suspende-su-concierto-en-la-arena-cdmx-tras-un-problema-de-cadera/",
+    "category": "Salud",
+    "date": "2026-11-28 14:14",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/AZChtUtyvn-iiSqsKIhYDjhRIVY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/SZNBQDQ7QRGTPNU3ER5JGSVHIY.jpg",
+    "title_en": "Alejandra Guzmán holds his hip and suspends his CDMX concert: What's his health status?",
+    "summary_en": "Alejandra Guzmán suffered another hip problem at the heart of his concert, just more than 2 months after his injuries at Veracruz."
+  },
+  {
+    "title": "Nissan quiere mandar más Sentra y Kicks fabricados en México a Estados Unidos, pero hay un problema: los aranceles de Trump",
+    "summary": "Estados Unidos necesita autos más baratos , Nissan tiene fábricas en México capaces de producirlos y, aun así, vender más Sentra y Kicks al otro lado de la frontera no es tan sencillo. El obstáculo no está en las líneas de ensamblaje ni en encontrar compradores, sino en los aranceles que impuso el gobierno de Donald Trump. Iván Espinosa, director ejecutivo…",
+    "source": "Xataka México",
+    "url": "https://www.xataka.com.mx/automovil/nissan-quiere-mandar-sentra-kicks-fabricados-mexico-a-estados-unidos-hay-problema-aranceles-trump",
+    "category": "Economía",
+    "date": "2026-11-28 14:02",
+    "image": "",
+    "title_en": "Nissan wants to send more Sentra and Kicks built in Mexico to the U.S. but there's a problem: Trump's tariffs",
+    "summary_en": "The U.S. needs cheaper cars, Nissan has factories in Mexico capable of production them and yet selling more Sentra and Kicks across the border isn't as simple. The obstacle isn't at the assembly lines or at finding buyers but at the tariffs imposed by Donald Trump's government. Ivan Espinosa, executive director..."
+  },
+  {
+    "title": "Iluminan como un láser: Así son y trabajan las balas trazadoras que usaron contra ‘El Chapo Isidro’",
+    "summary": "Durante el operativo para detener a ‘El Chapo Isidro’ en Sinaloa, las ráfagas desde helicópteros Black Hawk sorprendieron; así funcionan las balas trazadoras.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/nacional/2026/11/28/iluminan-como-un-laser-asi-son-y-trabajan-las-balas-trazadoras-que-usaron-contra-el-chapo-isidro/",
+    "category": "Estados",
+    "date": "2026-11-28 13:20",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ldJtHt-PYayC16XhE7GGVZJ4wdE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/6SXS2CPWIJGO3CPA2VHZRHDRJQ.png",
+    "title_en": "They light up as a laser: That's how they get and work with the tracer bullets they used against 'The Isidro Chapo'",
+    "summary_en": "During an operation to stop 'El Chapo Isidro' at Sinaloa, the bursts from Black Hawk helicopters were surprising and so the tracer bullets work."
+  },
+  {
+    "title": "Cinépolis lanzó promoción de palomitas y usuarios llevaron hasta un tinaco a la dulcería para aprovecharla",
+    "summary": "Por 169 pesos, Cinépolis servía hasta dos canastas de palomitas en el recipiente que llevara cada cliente. El ingenio mexicano llevó la promoción de la dulcería a TikTok.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/mercadotecnia/2026/11/28/cinepolis-promocion-palomitas-trae-tu-canasta",
+    "category": "Economía",
+    "date": "2026-11-28 12:30",
+    "image": "https://cdn-3.expansion.mx/dims4/default/9b966d6/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fa8%2F7f%2F28a8936c4c138be2e44ddb0bf839%2Fcinepolis-palomitas-trae-tu-canasta-collage.jpg",
+    "title_en": "Cinebpolis launched promotion of Popcorn and users brought up a dill to the sweetener's place to take advantage of it",
+    "summary_en": "For 169 pesos, Cinebpoles served up to two baskets of Popcorn in the container that each client had. The Mexican wit brought the promotion of sweetness to TikTok."
+  },
+  {
+    "title": "Placas para bicicletas eléctricas en CDMX; ¿cuánto cuestan y cómo obtenerlas?",
+    "summary": "¡Atención! El registro obligatorio de vehículos eléctricos personales sigue en marcha en la CDMX. Conoce el precio de sus placas",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/autopistas/cuanto-cuestan-las-placas-para-bicicletas-electricas-en-cdmx/",
+    "category": "Estados",
+    "date": "2026-11-28 09:00",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/NIP7PFTWZZBEZB2W25SDR3N26A.jpg?auth=b9da611c0c9a7977eba9f16a3ed7ed306beccebb28d3621a9767031b3b75e6da&smart=true&width=500",
+    "title_en": "Plates for electrical bikes at CDMX, how much and how to get them?",
+    "summary_en": "Attention! The required registration of personal electrical vehicles remains under way at the CDMX. Know the price of your plates"
+  },
+  {
+    "title": "Hacienda cobrará 6.70 pesos de IEPS a gasolina Magna; va por su segunda semana sin subsidio",
+    "summary": "Por tercera semana consecutiva, la gasolina Premium no tendrá estímulo fiscal; se le cobrarán 5.66 pesos de IEPS por litro. Al diésel se le cobrará un IEPS doblemente mayor al que pagó hasta hoy viernes 27 de noviembre.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/11/27/gasolina-magna-premium-diesel-hacienda-subsidio-ieps",
+    "category": "Economía",
+    "date": "2026-11-27 18:08",
+    "image": "https://cdn-3.expansion.mx/dims4/default/ec2ecb3/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fc7%2F64%2F8a66929a4b0f8890790ce1819002%2F1-gasolina-201706021825010xpa-oxxogasmty-4-2.jpeg",
+    "title_en": "Finance will be charged 6.70 pesos of IEPS to Magna gasoline and goes for his second week without subsidy",
+    "summary_en": "For the third consecutive week, premium petrol will have no fiscal stimulus and will be charged 5.66 pesos of IPS per litre. The diesel will be charged an IEPS twice as high as it paid up to today Friday, November 27."
+  },
+  {
+    "title": "A los 70 años puedes quedarte sin ahorros en la Afore aunque no los retires: esta es la razón y cómo reclamarlos al IMSS",
+    "summary": "La situación laboral del titular determina si procede el traspaso de sus ahorros para el retiro, que cuentan con un mecanismo permanente de devolución.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/finanzas-personales/2026/11/27/afore-ahorros-70-anos-como-recuperar-dinero-imss",
+    "category": "Economía",
+    "date": "2026-11-27 17:05",
+    "image": "https://cdn-3.expansion.mx/dims4/default/9ac052c/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fa3%2F25%2F0dbb0db6444693994949ed18eed5%2Frecursos-afore.png",
+    "title_en": "At age 70 you can run out of savings at Afore even if you don't withdraw them: that's why and how to claim them from the IMSS",
+    "summary_en": "The incumbent's employment status lays down whether his retirement savings have been transferred and have a permanent refund mechanism."
+  },
+  {
+    "title": "El campo mexicano quiere evitar una guerra comercial si EU limita la fresa",
+    "summary": "Productores alertan que el caso de la fresa de invierno podría provocar represalias. Tras las elecciones en EU, el CNA ve margen para negociar, aunque duda de que Trump ceda.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/11/27/campo-mexicano-guerra-comercial-si-eu-limita-fresa",
+    "category": "Política",
+    "date": "2026-11-27 15:08",
+    "image": "https://cdn-3.expansion.mx/dims4/default/d20a47d/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F33%2Fb3%2F7aeb69674c7f80a5e12ef75ca67d%2Fjulio-berdegue.jpeg",
+    "title_en": "The Mexican countryside wants to avoid a commercial war if we restrict strawberry",
+    "summary_en": "Producer warns that the case of winter strawberry could provoke retaliations. Following the US elections, the CNA sees room to negotiate, but challenges that Trump will give up."
+  },
+  {
+    "title": "Aguinaldo del ISSSTE 2026: cuándo cae el depósito y qué pensionados pueden recibirlo",
+    "summary": "Los pensionados del instituto verán reflejado en su cuenta el deposito de la gratificación anual y las últimas mensualidades.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/finanzas-personales/2026/11/27/pago-aguinaldo-issste-2026-pensionados-fecha-deposito",
+    "category": "Economía",
+    "date": "2026-11-27 13:39",
+    "image": "https://cdn-3.expansion.mx/dims4/default/126c335/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F27%2F85%2Fcaa9c3634b7fa2ae74d10b102876%2Fpago-aguinaldo-issste-pensionados-fecha-2026.jpg",
+    "title_en": "IsSSTE 2026's Aguinald: When the Deposit Fits and What Pensiones Can Take It",
+    "summary_en": "The Institute's pensioners will have their account reflected the deposit of the annual gratification and the last monthly."
+  },
+  {
+    "title": "¿Por qué es tan improbable que vuelva a nevar en la CDMX como ocurrió en 1967?",
+    "summary": "La llegada de aire polar al Valle de México puede provocar nevadas en las zonas montañosas, pero el frío por sí solo no basta para cubrir de blanco la capital.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/tendencias/2026/11/27/por-que-no-vuelve-a-nevar-en-cdmx-nevada-1967",
+    "category": "Estados",
+    "date": "2026-11-27 13:27",
+    "image": "https://cdn-3.expansion.mx/dims4/default/ff66664/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F64%2Fcb%2F6738751e445c8341680d9c64f5f6%2Falertas-cdmx-lluvias-frio.png",
+    "title_en": "Why is it as unlikely that it will snow again at the CDMX as happened in 1967?",
+    "summary_en": "The arrival of polar air to the Valle de México can lead to snow in mountainous areas but cold alone isn't enough to cover the capital with target."
+  },
+  {
+    "title": "Tendencias globales que perfilan el futuro de las inversiones en México",
+    "summary": "La transición hacia un mundo fragmentado, los ajustes en la política monetaria en Estados Unidos y el avance de la inteligencia artificial redefinen la gestión de portafolios en el entorno local.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/11/27/tendencias-globales-que-perfilan-el-futuro-de-las-inversiones-en-mexico",
+    "category": "Tecnología",
+    "date": "2026-11-27 13:14",
+    "image": "https://cdn-3.expansion.mx/dims4/default/aa4cde0/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fb4%2F6c%2F355f6c9c440bb379dd272ef0bcd5%2Ftendencias-globales-inversiones-hsbc.jpg",
+    "title_en": "Overall trends shaping the future of investment in Mexico",
+    "summary_en": "The transition to a fragmented world, adjustments to US monetary policy and advanced artificial intelligence redefine carrier management at local level."
+  },
+  {
+    "title": "El Diario íntimo del papa Francisco sale a la venta: dónde comprar el libro desde México",
+    "summary": "El libro reúne anotaciones de Jorge Mario Bergoglio entre 1992 y 2024, en las que escribió sobre sus temores, crisis espirituales, experiencias religiosas y su relación con Dios.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/tendencias/2026/11/27/diario-papa-francisco-donde-comprar-mexico",
+    "category": "Cultura",
+    "date": "2026-11-27 13:05",
+    "image": "https://cdn-3.expansion.mx/dims4/default/fd756d2/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F7a%2F4b%2F519aa6a4423a9adae94ecd2415fc%2Fel-diario-del-papa-francisco-que-revela-como-fue-estar-al-frente-del-vaticano.jpg",
+    "title_en": "The Intimate Diary of Pope Francis goes for sale: where to buy the book from Mexico",
+    "summary_en": "The book gathers notes by Jorge Mario Bergoglio from 1992 to 2024, and wrote about his fears, spiritual crises, religious experiences and his relationship with God."
+  },
+  {
+    "title": "HSBC Travel One te acerca a tu próximo destino",
+    "summary": "HSBC México lanzó Tarjetas de Crédito para viajeros que permiten volar con diferentes aerolíneas, sin atarse a marcas, ofreciendo puntos acelerados, salas VIP, vuelos redondos de bienvenida y más.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/tendencias/2026/11/27/hsbc-travel-one-te-acerca-a-tu-proximo-destino",
+    "category": "Economía",
+    "date": "2026-11-27 10:45",
+    "image": "https://cdn-3.expansion.mx/dims4/default/6d9a6da/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F36%2F4b%2Fdfcea7f441f7b0f3e7e1fcb228a7%2F82a8303-1.jpg",
+    "title_en": "HSBC Travel One brings you closer to your next destination",
+    "summary_en": "HSBC Mexico launched Fairy Credit Cards that allow them to fly with different airlines, without tying themselves to brands, offering advanced points, VIP rooms, round welcome flights and more."
+  },
+  {
+    "title": "Anthropic ya está en la BMV, cómo invertir desde México en la empresa detrás de Claude y qué debes saber antes",
+    "summary": "El SIC permite operar valores internacionales en pesos y sin abrir una cuenta en el extranjero, aunque hay costos y riesgos que conviene considerar.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/11/27/anthropic-bmv-como-invertir-en-acciones-desde-mexico",
+    "category": "Economía",
+    "date": "2026-11-27 10:06",
+    "image": "https://cdn-3.expansion.mx/dims4/default/e1ba7a8/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F90%2F39%2F5ce9740c4c089f4c05f13ad6c296%2Fclaude-anthropic-afp-20261111-d76l3lm-v1-highres-indiatechnologyai.jpeg",
+    "title_en": "Anthropic's already at BMV, how to invest from Mexico to the company behind Claude and what you should know earlier",
+    "summary_en": "The SIC allows international values to be operated in pesos and without opening an account abroad, but there are costs and risks to be considered."
+  },
+  {
+    "title": "México supera en octubre sus exportaciones de todo 2025 y alcanza 713,203 mdd",
+    "summary": "Las ventas al exterior crecieron 30.3% de enero a octubre, impulsadas por las manufacturas. México pasó del déficit a un superávit comercial de 9,552.5 mdd.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/11/27/exportaciones-mexico-record-octubre-2026",
+    "category": "Economía",
+    "date": "2026-11-27 07:59",
+    "image": "https://cdn-3.expansion.mx/dims4/default/1a636e8/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F43%2F96%2F5be56c434dbebb92ceddcc9e8170%2Fexportaciones-mexico-octubre-2026.jpeg",
+    "title_en": "Mexico's export outweighs 2025 by October and reached 713,203 mdd",
+    "summary_en": "Sales abroad increased by 30.3% from January to October and have been driven by manufacturing. Mexico moved from deficit to trade surplus of 9.552.5 mdd."
+  },
+  {
+    "title": "México gana primera batalla pero no la guerra en aranceles con Donald Trump",
+    "summary": "Si bien la presidenta Sheinbaum busca cerrar un acuerdo con Donald Trump en Mar-a-Lago, Kenneth Smith recomienda pactar una exclusión de la Sección 232 para evitar nuevos aranceles por seguridad nacional.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/11/27/mexico-blindar-t-mec-cheque-blanco-arancelario",
+    "category": "Economía",
+    "date": "2026-11-27 05:55",
+    "image": "https://cdn-3.expansion.mx/dims4/default/00d8080/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F52%2Faa%2F2c5beefb48c398422a2ac4c36960%2Fsheinbaum-trump-acuerdo-aranceles-tmec.jpeg",
+    "title_en": "Mexico Wins First Battle but Do Not War On Duties with Donald Trump",
+    "summary_en": "Although President Sheinbaum seeks to close an agreement with Donald Trump at Mar-a-Lake, Kenneth Smith recommends an exclusion from Section 232 to avoid new national security tariffs."
+  },
+  {
+    "title": "Moisés Chaves deja Consejo de Bankaool ante imposibilidad de que CNBV autorice su cargo como dueño mayoritario",
+    "summary": "Bradley C. Hanson retoma sus funciones como Presidente del Consejo; el regulador mexicano le negó tomar la totalidad del banco en febrero pasado",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/11/26/moises-chaves-deja-consejo-de-bankaool-ante-imposibilidad-de-que-cnbv-autorice-su-cargo-como-dueno-mayoritario",
+    "category": "Economía",
+    "date": "2026-11-26 20:09",
+    "image": "https://cdn-3.expansion.mx/dims4/default/916021b/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F4e%2F35%2F05efce6c4aa1a70a757c7874357c%2Fcambio-consejo-bankaool.jpeg",
+    "title_en": "Moses Chaves leaves Bankaool's Council with his office as his majority owner impossible",
+    "summary_en": "Bradley C. Hanson regains his office as President of the Council and his Mexican regulator refused to take up his entire bench last February"
+  },
+  {
+    "title": "Venden Ozempic falsificado en México, Cofepris identifica lotes irregulares",
+    "summary": "Novo Nordisk México reportó productos falsificados que presentan lotes no reconocidos, plumas de otros laboratorios y empaques con anomalías.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/tendencias/2026/11/26/venden-ozempic-falsificado-cofepris-irregulares",
+    "category": "Economía",
+    "date": "2026-11-26 19:42",
+    "image": "https://cdn-3.expansion.mx/dims4/default/d4bd69a/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F4e%2Faa%2F0e58ee9847e4961c8f152aac7936%2F000-36na2z9.jpg",
+    "title_en": "They sell fake Ozempic in Mexico, Coffopris identifies irregular lots",
+    "summary_en": "Novo Nordisk Mexico reported counterfeit products with unrecognized batches, pens from other laboratories and abnormal packaging."
+  },
+  {
+    "title": "LG quiere aprender de los mexicanos para diseñar sus próximos productos",
+    "summary": "La compañía surcoreana inauguró en el Tec de Monterrey la primera sede del Another Campus fuera de Corea del Sur, una iniciativa que también le permitirá conocer los hábitos y necesidades de los consumidores locales.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/tecnologia/2026/11/26/lg-mexico-another-campus-desarrollo-productos-tecnologicos",
+    "category": "Economía",
+    "date": "2026-11-26 18:00",
+    "image": "https://cdn-3.expansion.mx/dims4/default/5dd78b9/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F50%2F58%2Fe47a10f44094867a8bad3550d623%2Fcolaboracion-creativa-en-el-campus-tecnologico.png",
+    "title_en": "LG wants to learn from Mexicans to design their next products",
+    "summary_en": "The South Korean company launched at Monterrey's Tec the first headquarters of the Another Campus outside South Korea, an initiative that will also allow them to gain an understanding of local consumers' habits and needs."
+  },
+  {
+    "title": "El hospital del Tec de Monterrey que impulsó el empresario detrás de Cemex y atiende más de 100,000 pacientes",
+    "summary": "Más allá de su trayectoria al frente de Cemex, Lorenzo Zambrano también participó en el impulso de proyectos educativos y médicos del Tecnológico de Monterrey.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/empresas/2026/11/26/hospital-empresario-cemex-tec-monterrey-atiende-100-000",
+    "category": "Salud",
+    "date": "2026-11-26 17:02",
+    "image": "https://cdn-3.expansion.mx/dims4/default/e88e7e0/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F24%2Fbe%2Fd884f091499d941b1e2c8d15fdc4%2Fquien-es-el-dueno-del-hospital-zambrano-hellion-tecsalud-y-que-tiene-que-ver-el-director-de-cemex.jpg",
+    "title_en": "The Monterrey Tec hospital that advanced the entrepreneur after Cemex and care for more than 100,000 patients",
+    "summary_en": "Beyond his conduct at the head of Cemex, Lorenzo Zambrano also participated in the development of educational and medical projects at Monterrey Technology."
+  },
+  {
+    "title": "Gobernadora de Banxico descarta inicio de ciclo de reducciones en la tasa de referencia",
+    "summary": "De acuerdo con Victoria Rodríguez, la decisión de la Junta de Gobierno de noviembre se sustentó en la continuación de un proceso de menor inflación en el país.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/11/26/gobernadora-banxico-descarta-reducciones-tasa-interes",
+    "category": "Estados",
+    "date": "2026-11-26 16:15",
+    "image": "https://cdn-3.expansion.mx/dims4/default/14d0c1c/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fc8%2Faa%2F8f43b8a9499cbb50c875684339e7%2Fvictoria-rodriguez-ceja-gobernadora-de-banxico.jpeg",
+    "title_en": "Governor of Banxico discard start cycle of reductions in reference rate",
+    "summary_en": "According to Victoria Rodriguez, the decision of the November Board of Government was supported by a continuation of a lower inflation process in the country."
+  },
+  {
+    "title": "México registra su quinta mayor salida trimestral de inversión de cartera",
+    "summary": "Si bien durante el tercer trimestre del año se reportó una salida de 11,696 mdd en inversiones de bonos y acciones; analistas atribuyen el ajuste al alza de tasas en EU y a que más mexicanos invirtieron en el extranjero",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/11/26/mexico-registra-su-quinta-mayor-salida-trimestral-de-inversion-de-cartera",
+    "category": "Economía",
+    "date": "2026-11-26 15:25",
+    "image": "https://cdn-3.expansion.mx/dims4/default/c7d225a/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Ff1%2F64%2Ffbb618064b15b9c59e1b4082dc4d%2Fsalida-capitales-mexico.jpeg",
+    "title_en": "Mexico's fifth largest share of portfolio investment",
+    "summary_en": "Although an outlays of 11,696 mdd have been reported during the third quarter of the year in equity and bonds and share investments, analysts have attributed an upward adjustment of U.S. and more Mexicans have invested abroad"
+  },
+  {
+    "title": "Tiendas 3B deja de lado los comerciales y apuesta por una publicidad difícil de comprar, que sus clientes la recomienden",
+    "summary": "En lugar de pagar comerciales de televisión, radio o anuncios impresos, Tiendas 3B utiliza herramientas de bajo costo que lo ha llevado a abrir más de 3,000 tiendas en México.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/mercadotecnia/2026/11/26/tiendas-3b-estrategia-competir-sin-gastar-comerciales",
+    "category": "Economía",
+    "date": "2026-11-26 15:21",
+    "image": "https://cdn-3.expansion.mx/dims4/default/3734c33/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F65%2F2d%2F268c675547b3b9536f93b82395f6%2Flos-propios-clientes-de-tiendas-3b-le-hacen-publicidad-y-asi-el-negocio-se-ahorra-gastos-en-comerciales-para-la-tv.jpeg",
+    "title_en": "3B Stores puts out commercials and bets on an advertising difficult to buy, that their customers recommend",
+    "summary_en": "Instead of paying commercial television, radio or print ads, 3B Stores uses low-cost tools that have led them to open more than 3,000 stores in Mexico."
+  },
+  {
+    "title": "PIB de México crecerá más, Banxico sube expectativa a 1.9% para el cierre de 2026",
+    "summary": "El banco central indicó que esta mejora se debió al crecimiento que mostró el sector de servicios y a la reactivación continua de las actividades industriales en el país",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/11/26/banxico-expectativa-pib-economia-2026-2027",
+    "category": "Economía",
+    "date": "2026-11-26 12:47",
+    "image": "https://cdn-3.expansion.mx/dims4/default/92fb998/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F3c%2F8d%2F3df5495c44d284f86a14fde59bc5%2F26.11.26.MediaPrincipal.1.jpg",
+    "title_en": "Mexico's GDP will grow more, Banxico increases expectations to 1.9% by 2026's closure",
+    "summary_en": "The central Bank stated that this improvement was due to the growth shown by the service sector and to the continuous reactivation of industrial activities in the country"
+  },
+  {
+    "title": "Los 49ers enfrentan a Seahawks tras su visita a México; buscan su décima victoria en la temporada",
+    "summary": "",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/los-49ers-enfrentan-a-seahawks-tras-su-visita-a-mexico-buscan-su-decima-victoria-en-la-temporada/",
+    "category": "Nación",
+    "date": "2026-11-29 05:44",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/IGDJ2TNJQJERLMDL5NXIEFWWWE.jpg?auth=909ea333652af01dc3c973262933cddc925079607b5b9ccc67e5d4ca7b53864b&smart=true&width=500",
+    "resumen": "Después de su visita a México, los 49ers se medirán con los Seahawks con un objetivo claro en la mira: su décima victoria de la temporada. Un duelo que promete emociones de principio a fin.",
+    "title_en": "The 49ers face Seahawks after his visit to Mexico and seek his tenth victory in the season",
+    "resumen_en": "After his visit to Mexico, the 49er will be measured with the Seahawks with a clear goal in his face: his tenth victory of the season. A duel that promises emotions from beginning to end."
+  },
+  {
+    "title": "La semana hace 50 años. Suspenden la compra-venta de divisas en Mérida",
+    "summary": "Del domingo 21 al sábado 27 de noviembre de 1976 Suspenden temporalmente la compra y venta de divisas en los bancos para evitar la fuga de moneda nacional.— Autorizan que haya nuevo cementerio en Mérida.— Expandirán la red de telefonía en Yucatán.— Irresponsable actitud de vecinos de Caucel ante “El pozo de Carlota” Domingo 21 […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/central-9/2026/11/29/la-semana-hace-50-anos-suspenden-la-compra-venta-de-divisas-en-merida.html",
+    "category": "Estados",
+    "date": "2026-11-29 04:37",
+    "image": "",
+    "resumen": "Un viaje al pasado: en la semana del 21 al 27 de noviembre de 1976, Mérida suspendió temporalmente la compra y venta de divisas para frenar la fuga de moneda nacional. También se autorizó un nuevo cementerio y se anunció la expansión de la red telefónica en Yucatán.",
+    "title_en": "The week 50 years ago. Suspend the purchase - sale of currency in Mérida",
+    "summary_en": "From Sunday 21 to Saturday 27 November 1976 they temporarily suspend the purchase and sale of currency at banks to avoid the escape of national currency. They have authorized that there be new cemetery at Mérida. - they will extend the phone network at Yucatan. - Irresponsible attitude of Caucasians to \"The well of Carlota\" Sunday 21 [...]",
+    "resumen_en": "A journey to the past: in the week from 21 to 27 November 1976, Mérida temporarily suspended the purchase and sale of currency to stop the escape of national currency. A new cemetery was also authorized and an expansion of the phone network was announced at Yucatan."
+  },
+  {
+    "title": "Alza de un 41% en la hepatitis en la Península de Yucatán",
+    "summary": "Se registran 643 casos de la A, B y C, entre otras",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/merida/2026/11/29/alza-de-un-41-en-la-hepatitis-en-la-peninsula-de-yucatan.html",
+    "category": "Estados",
+    "date": "2026-11-29 04:30",
+    "image": "",
+    "resumen": "Los casos de hepatitis en la Península de Yucatán subieron 41%, con 643 contagios registrados de los tipos A, B y C, entre otros. Un aumento que enciende las alertas de salud en la región.",
+    "title_en": "A 41% rise in hepatitis at Yucatan Peninsula",
+    "summary_en": "643 A, B and C cases are registered, among other",
+    "resumen_en": "The cases of hepatitis in the Yucatan Peninsula increased by 41% with 643 registered A, B and C infections, among others. A rise that lights up health warnings in the region."
+  },
+  {
+    "title": "Hallan a catarina devoradora de plagas en cítricos de Yucatán",
+    "summary": "Hallan a catarina devoradora de plagas en cítricos",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/merida/2026/11/29/hallan-a-catarina-devoradora-de-plagas-en-citricos-de-yucatan.html",
+    "category": "Estados",
+    "date": "2026-11-29 04:30",
+    "image": "",
+    "resumen": "Una catarina devoradora de plagas fue hallada en los cítricos de Yucatán, un pequeño aliado natural contra las plagas que amenazan los cultivos. El hallazgo podría ser una buena noticia para los productores.",
+    "title_en": "Yucatan citrus catarine found",
+    "summary_en": "They have catarine devour of citrus pines",
+    "resumen_en": "A seedling catarine was found in Yucatan citrus trees, a small natural ally against the pestives that threaten crops. The finding could be good news for producers."
+  },
+  {
+    "title": "Combis viejitas, el transporte público en el Oriente",
+    "summary": "Unidades con más de tres décadas de antigüedad aún dan servicio en Edomex, pese a que la norma establece una vida útil de 13 años",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/combis-viejitas-el-transporte-publico-en-el-oriente/",
+    "category": "Nación",
+    "date": "2026-11-29 03:45",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/7C4AZCQXYBCWXO4M7FFLSFK3NY.jpg?auth=879814892c53d2d68a380483c43c09ea718beacf10dfd010248a7035e5d0a3ba&smart=true&width=500",
+    "resumen": "En el oriente del Estado de México todavía circulan combis con más de tres décadas de antigüedad, aunque la norma marca una vida útil de apenas 13 años. Así viajan todos los días miles de personas en unidades viejitas.",
+    "title_en": "Old men and women, public transport in the East",
+    "summary_en": "Units with more than three decades old still serve at Edomex, though the norm lays down a useful life of 13 years",
+    "resumen_en": "In the eastern part of the state of Mexico they still circulate with more than three decades old, but the norm signifies a useful life of barely 13 years. That's how thousands of people travel every day in old units."
+  },
+  {
+    "title": "Mazatlán, de destino turístico a centro de enfrentamientos",
+    "summary": "",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/mazatlan-de-destino-turistico-a-centro-de-enfrentamientos/",
+    "category": "Nación",
+    "date": "2026-11-29 03:06",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/NIZ7DUNJ3ZHM3NP3AWA5GWVM5Y.jpg?auth=ea2cf4ff3bfe3580a10f84468e0a87dfab6ac7ad57c1166cbfbe665ecc83495c&smart=true&width=500",
+    "resumen": "Mazatlán, conocido como destino turístico, se ha convertido en escenario de enfrentamientos que han transformado la vida de la ciudad. Un retrato de cómo la violencia cambió el rostro de este puerto sinaloense.",
+    "title_en": "Mazatlan, from tourist destination to centre of confrontations",
+    "resumen_en": "Mazatlan, known as a tourist destination, has become a scene of confrontations that have transformed the town's life. A picture of how violence changed the face of this Sinalean port."
+  },
+  {
+    "title": "Violencia institucional frena búsquedas en Oaxaca",
+    "summary": "Entre la revictimización, el racismo y omisiones por parte de las autoridades de justicia, Norma, así como cientos de madres, mantiene la esperanza de encontrar a su hija Yeimy Zulen",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/violencia-institucional-frena-busquedas-en-oaxaca/",
+    "category": "Seguridad",
+    "date": "2026-11-29 02:49",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/2BRURUAZV5B6PBGGLW4YNCFTGM.jpg?auth=bfc34ce85195adf49f0ba5479896378537bfa7ffe50eb2b14742ae8e4a26949c&smart=true&width=500",
+    "resumen": "Entre la revictimización, el racismo y las omisiones de las autoridades de justicia, las búsquedas de personas desaparecidas en Oaxaca se topan con violencia institucional. Norma, como cientos de madres, mantiene la esperanza de encontrar a su hija Yeimy Zulen.",
+    "title_en": "Institutional violence challenges searches in Oaxaca",
+    "summary_en": "Between revictimization, racism and omissions by justice authorities, Norma as well as hundreds of mothers remains hopeful about finding his daughter Yeimy Zulen",
+    "resumen_en": "Between the revictiization, racism and omissions of the justice authorities, searches for missing persons in Oaxaca run into institutional violence. Norma, as hundreds of mothers, remains hopeful about finding his daughter Yeimy Zulen."
+  },
+  {
+    "title": "Cupón Amazon en Noviembre 2026",
+    "summary": "Código de descuento Amazon: 15% con Santander, 10% con Banamex y BBVA, 30% con Kueski Pay, $100 en la app y hasta 60% en marcas internacionales.",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/descubre-y-compra/amazon-cupones-y-codigos-de-descuento-100-mxn-en-tu-primera-compra-desde-la-app/",
+    "category": "Nación",
+    "date": "2026-11-29 02:17",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/6FFJ3YMYXZDW7ONJAYGKZFBUTE.jpg?auth=2578f25ec969f890de769dd692192c67cfb58732428d82eb10454860f2e89e26&smart=true&width=500",
+    "resumen": "Noviembre trae descuentos de Amazon para aprovechar: 15% con Santander, 10% con Banamex y BBVA, 30% con Kueski Pay, 100 pesos en la app y hasta 60% en marcas internacionales. Aquí están los códigos para tu primera compra desde la app.",
+    "title_en": "Amazon Coupon at November 2026",
+    "summary_en": "Amazon discount code: 15% with Santander, 10% with Banamex and BBVA, 30% with Kueski Pay, $100 at app and up to 60% at international brands.",
+    "resumen_en": "November brings discounts from Amazon to take advantage: 15% with Santander, 10% with Banamex and BBVA, 30% with Kueski Pay, 100 pesos at the app and up to 60% at international brands. Here are the code for your first purchase from the app."
+  },
+  {
+    "title": "América vs. Monterrey EN VIVO HOY: ¿Dónde y a qué hora ver los partidos de vuelta de cuartos de la Liga MX?",
+    "summary": "Además del América vs. Monterrey, este sábado se juega el Toluca vs. Atlas. Te contamos dónde ver los partidos de vuelta y a qué hora comienzan.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/28/liga-mx-en-vivo-resultados-de-los-partidos-de-vuelta-de-cuartos-america-monterrey-toluca-atlas/",
+    "category": "Deportes",
+    "date": "2026-11-28 21:40",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/4tyFSCeFW-ZPfgUNU-cTG5oGhl4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/UCO5RQFFFFA7TCGYDLCIW5RBIY.jpg",
+    "resumen": "Además del América vs. Monterrey, este sábado se juega el Toluca vs. Atlas. Te contamos dónde ver los partidos de vuelta de cuartos de final de la Liga MX y a qué hora comienzan.",
+    "title_en": "America vs. Monterrey EN VIVO HOY: Where and at what time do we watch the MX League quarter back matches?",
+    "summary_en": "Besides the Americas vs. Monterrey, this Saturday we play Toluca vs. Atlas. We'll tell you where to watch the parties back and what time they start.",
+    "resumen_en": "Besides the Americas vs. Monterrey, this Saturday we play Toluca vs. Atlas. We'll tell you where to watch the quarter-end matches at MX League and what time they start."
+  },
+  {
     "title": "“Welcome to America”: Exjefe de la DEA pide entregar a Rocha Moya y al “Chapo Isidro” a Estados Unidos",
     "summary": "El exdirector interino de la DEA expresó su deseo de que ambos sean enviados a territorio estadounidense para enfrentar los cargos en su contra. Su publicación ocurre en medio de las tensiones entre México y Estados Unidos por la cooperación en materia de seguridad.",
     "source": "El Economista",
@@ -1311,19 +1928,6 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "They activate cold and frost alerts at 11 CDMX mayors, with temperatures up to 1 degree expected",
     "summary_en": "Civil Protection activated the Yellow and Orange alerts for low temperatures for the night of Saturday 28 November and the first hours of Sunday 29. Five mayors will have the coolest conditions.",
     "resumen_en": "Civil Protection activated Yellow and Orange alerts for cold and frost at 11 CDMX mayors. Temperatures up to 1 degree are expected on this Saturday and first hours of Sunday."
-  },
-  {
-    "title": "LG lleva a México un proyecto universitario que nació en Corea del Sur: Another Campus en el Tec de Monterrey",
-    "summary": "LG Electronics y el Tecnológico de Monterrey inauguraron Another Campus en el Campus Estado de México . Se trata de un espacio diseñado para que los estudiantes tengan un punto de encuentro fuera de las aulas, con zonas de convivencia y distintas soluciones tecnológicas de la compañía surcoreana. La iniciativa tiene un antecedente en Corea del Sur, donde LG…",
-    "source": "Xataka México",
-    "url": "https://www.xataka.com.mx/investigacion/lg-lleva-a-mexico-proyecto-universitario-que-nacio-corea-sur-another-campus-tec-monterrey",
-    "category": "Tecnología",
-    "date": "2026-11-28 15:02",
-    "image": "",
-    "resumen": "LG y el Tec de Monterrey inauguraron Another Campus en el Campus Estado de México: un espacio para que los estudiantes convivan fuera de las aulas, con soluciones tecnológicas de la compañía surcoreana. El proyecto nació en Corea del Sur.",
-    "title_en": "LG brings to Mexico a university project that was born in South Korea: Another Campus at Monterrey's Tec",
-    "summary_en": "LG Electronics and Monterrey's Technology have been inaugurated by another Campus at the Campus State of Mexico. It's a space designed to have a meeting place outside the classroom with living areas and different technological solutions from South Korea's company. The initiative has a background in South Korea, where LG...",
-    "resumen_en": "LG and Monterrey's Tec have been inaugurated by another campus at the Mexican State Campus: a space for students to live with outside the classroom with technological solutions from South Korea's company. The project was born in South Korea."
   },
   {
     "title": "Violencia laboral contra las mujeres: la discriminación comienza en el reclutamiento",
