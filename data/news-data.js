@@ -1,5 +1,71 @@
 window.MEXICO_INFORMA_NEWS = [
   {
+    "title": "Descubrir la bodega del INBAL y pinturas de Caravaggio: agenda cultural de la semana",
+    "summary": "Acá propuestas de actividades culturales gratis en CDMX y Guadalajara",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/cultura/descubrir-la-bodega-del-inbal-y-pinturas-de-caravaggio-agenda-cultural-de-la-semana/",
+    "category": "Estados",
+    "date": "2026-11-29 12:04",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/VXNWQUXVWZDHZBN6ZZTT46ACMI.png?auth=64542d8ae6cafc2e86baf10c5f08e5f6e37b93fc2494007a36b25ebb677016c2&smart=true&width=500",
+    "title_en": "Discover INBAL's winery and Caravaggio's paintings: cultural agenda of the week",
+    "summary_en": "Here are proposals for free cultural activities at CDMX and Guadalajara"
+  },
+  {
+    "title": "Localizan sin vida a Roxana Madaí tras desaparecer en Ixmiquilpan, Hidalgo; sigue la búsqueda de Ashley Angely, estudiante de la UAEH",
+    "summary": "El caso se suma al de Dania Nallely, también localizada sin vida",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/localizan-sin-vida-a-roxana-madai-tras-desaparecer-en-ixmiquilpan-hidalgo-sigue-la-busqueda-de-ashley-angely-estudiante-de-la-uaeh/",
+    "category": "Estados",
+    "date": "2026-11-29 12:02",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/RE67IYA4VZBN3JQIQQJ4VYIWW4.jpg?auth=83b60343847e76bd7357f3f4e06fed534c704a0ad00526af234bd3e3510ab409&smart=true&width=500",
+    "title_en": "They have found Roxana Madai alive after his disappearance at Ixmiquilpan, Hidalgo and his search for Ashley Angely, an UAEH student",
+    "summary_en": "The case adds to that of Dania Nairy, also found with no life"
+  },
+  {
+    "title": "Horario y dónde ver EN VIVO la vuelta de Cuartos de Final del Apertura 2026; Cruz Azul vs León, HOY",
+    "summary": "La Máquina tiene pie y medio en semifinales tras golear en la ida",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/horario-y-donde-ver-en-vivo-la-vuelta-de-cuartos-de-final-del-apertura-2026-cruz-azul-vs-leon-hoy/",
+    "category": "Deportes",
+    "date": "2026-11-29 12:00",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/63YIYJ4KN5FQNKVKBZTQOB4M5A.jpg?auth=ba98b0df9b4d08744fae6f9313f4cd692ea61a8139667e66efcc98579e5d825c&smart=true&width=500",
+    "title_en": "The time and place to watch the turn of The End of Opening 2026 and the Blue Cross vs. Lion and HOY",
+    "summary_en": "The Machine has foot and half in semifinals after beating at once"
+  },
+  {
+    "title": "Verificación en CDMX y Edomex; ¿a qué autos les toca este diciembre 2026?",
+    "summary": "Revisa el calendario de verificación de diciembre 2026, y evita multas por no realizar este procedimiento a tiempo",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/autopistas/a-estos-autos-les-toca-verificacion-en-diciembre-2026-en-cdmx-y-edomex/",
+    "category": "Estados",
+    "date": "2026-11-29 12:00",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/5UIKFHJQQRFBBFRWPJF23PNHOY.jpg?auth=84a7e320f863417570f0bc514b06b3e6c6c2901152b99f06f8d474fa253c355a&smart=true&width=500",
+    "title_en": "Verification at CDMX and Edomex and what cars are they with this December 2026?",
+    "summary_en": "Review the December 2026 verification schedule and avoid fines for failure to conduct this procedure on time"
+  },
+  {
+    "title": "Mientras en México ponemos un billete en el zapato para atraer dinero, en Filipinas agitan monedas a medianoche para recibir el Año Nuevo",
+    "summary": "Cuando el reloj marca la medianoche del 31 de diciembre, hay quienes se abrazan, comen las últimas uvas o salen corriendo con una maleta para pedir que el siguiente año vengan acompañados de viajes. En Filipinas, algunas familias tienen otro ritual: llenar los bolsillos de monedas y agitarlas justo cuando comienza el Año Nuevo , con la esperanza de atraer…",
+    "source": "Xataka México",
+    "url": "https://www.xataka.com.mx/otros-1/mexico-ponemos-billete-zapato-para-atraer-dinero-filipinas-agitan-monedas-a-medianoche-para-recibir-ano-nuevo",
+    "category": "Tecnología",
+    "date": "2026-11-29 12:00",
+    "image": "",
+    "title_en": "While we put a ticket in Mexico's shoes to attract money, in the Philippines they shake coins at midnight to get New Year's",
+    "summary_en": "When the clock sets at midnight on 31 December, there are those who hold, eat the last grapes or run with a suitcase to demand that the following year come with trips. In the Philippines, some families have another ritual: to fill their pockets with coins and shake them up just as the New Year begins, with the hope of bringing them..."
+  },
+  {
+    "title": "Deportaciones a Quintana Roo aumentan 22%: Tulum recibe hasta 300 mexicanos por semana",
+    "summary": "QUINTANA ROO.- La llegada de mexicanos deportados de Estados Unidos a Quintana Roo aumentó 22%, en un contexto de cambios en la política migratoria estadounidense que ha intensificado el retorno de connacionales. Entre los principales puntos de recepción se encuentra el Aeropuerto Internacional de Tulum, Felipe Carrillo Puerto, donde pueden arribar hasta…",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/11/29/deportaciones-a-quintana-roo-aumentan-22-tulum-recibe-hasta-300-mexicanos-por-semana.html",
+    "category": "Estados",
+    "date": "2026-11-29 11:57",
+    "image": "",
+    "title_en": "Deportations to Quintana Roo increase 22%: Tulum gets up to 300 Mexicans a week",
+    "summary_en": "QUINTANA ROO. - The arrival of Mexicans deported from the U.S. to Quintana Roo increased 22%, in a context of changes in U.S. migration policy that have increased the return of connationals. Among the main reception points are Tulum International Airport, Felipe Carrillo Puerto, where they can get to..."
+  },
+  {
     "title": "Mariana Rodríguez se deslinda de compras y licitaciones del DIF de Nuevo León tras presuntas irregularidades",
     "summary": "MONTERREY.- La titular de Amar a Nuevo León y esposa del gobernador Samuel García, Mariana Rodríguez, negó haber intervenido en la contratación de proveedores o en el manejo de recursos públicos del Sistema para el Desarrollo Integral de la Familia (DIF) estatal. Esto luego de las publicaciones de El Norte sobre presuntos sobreprecios e irregularidades […]",
     "source": "Diario de Yucatán",
@@ -515,19 +581,6 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Chivas vs. pachuca: Where to see and at what time EN VIVO the quarter back matches of the MX League?",
     "summary_en": "Chivas wants to get back to Pachuca and Cruz Azul seal his classification with León. Check out the schedule and transmission of the parties back from the final rooms.",
     "resumen_en": "Chivas needs to get back to pachuca and Cruz Azul wants to close his classification in front of the Lion at the back matches of the final quarter. Check our schedules and place to watch them live."
-  },
-  {
-    "title": "Explican riesgos de amebas en el medio ambiente en Yucatán",
-    "summary": "Explican riesgos de amibas en el medio ambiente",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/merida/2026/11/29/explican-riesgos-de-amebas-en-el-medio-ambiente-en-yucatan.html",
-    "category": "Medio Ambiente",
-    "date": "2026-11-29 05:00",
-    "image": "",
-    "resumen": "Las amebas que viven en el medio ambiente pueden representar un riesgo para la salud en Yucatán, y especialistas explican cuáles son esos peligros. Esto es lo que debes saber para cuidarte.",
-    "title_en": "They explain risks of amebas in the environment in Yucatan",
-    "summary_en": "They explain risks of amids in the environment",
-    "resumen_en": "Amebas living in the environment can represent a health risk in Yucatan and specialists explain what these dangers are. That's what you have to know to care for yourself."
   },
   {
     "title": "Editorial: Albanese: símbolo de la humanidad",
@@ -1517,19 +1570,6 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "\"We rescue pemex\": Sheinbaum expects that the oil company's debt will be less than 70 billion dollars at the end of 2026, as opposed to 90 billion dollars earlier."
   },
   {
-    "title": "Cierran Nevado de Toluca, accesos al Ajusco y otras zonas montañosas por tormenta invernal",
-    "summary": "Las autoridades restringieron el acceso a distintos destinos turísticos de alta montaña para prevenir accidentes ante las condiciones climáticas que prevalecen este fin de semana.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/politica/cierran-nevado-toluca-accesos-ajusco-zonas-montanosas-tormenta-invernal-20261128-846340.html",
-    "category": "Medio Ambiente",
-    "date": "2026-11-28 16:09",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/28/6b0b73ece7dd7.jpeg",
-    "resumen": "Cerraron el Nevado de Toluca, los accesos al Ajusco y otras zonas montañosas por la tormenta invernal. Las autoridades buscan prevenir accidentes ante el clima de este fin de semana.",
-    "title_en": "Closed Nevado de Toluca, access to Ajusco and other mountainous areas by winter storm",
-    "summary_en": "The authorities restricted access to different high mountain tourist destinations to prevent accidents with climate conditions that prevail this weekend.",
-    "resumen_en": "They closed the Nevado de Toluca, the accesses to the Ajusco and other mountain areas by the winter storm. The authorities are trying to prevent climate accidents this weekend."
-  },
-  {
     "title": "FGR asegura 4 casas ligadas a Taddei y a presunta red de corrupción del INE en CDMX: Esto encontraron",
     "summary": "La FGR aseguró cuatro inmuebles en la Ciudad de México como parte de las investigaciones por posibles irregularidades en contratos del INE.",
     "source": "El Financiero",
@@ -1567,19 +1607,6 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "LG brings to Mexico a university project that was born in South Korea: Another Campus at Monterrey's Tec",
     "summary_en": "LG Electronics and Monterrey's Technology have been inaugurated by another Campus at the Campus State of Mexico. It's a space designed to have a meeting place outside the classroom with living areas and different technological solutions from South Korea's company. The initiative has a background in South Korea, where LG...",
     "resumen_en": "LG and Monterrey's Tec have been inaugurated by another campus at the Mexican State Campus: a space for students to live with outside the classroom with technological solutions from South Korea's company. The project was born in South Korea."
-  },
-  {
-    "title": "Black Friday 2026: los espectaculares audífonos Sony WH-CH720N ya tienen precio de remate y MSI en Amazon y Mercado Libre",
-    "summary": "El Black Friday 2026 continúa su curso, y así como previamente te mostramos unos audífonos premium de Sony a precio de remate, hoy es momento de hablar de un modelo más económico, pero que su calidad de audio también te sorprenderá. Estamos hablando de los Sony WH-CH720N , que por cierto ya tienen un precio de oferta de únicamente 1,329 pesos en Amazon…",
-    "source": "Xataka México",
-    "url": "https://www.xataka.com.mx/seleccion/black-friday-2026-espectaculares-audifonos-sony-wh-ch720n-tienen-precio-remate-msi-amazon-mercado-libre",
-    "category": "Economía",
-    "date": "2026-11-28 14:32",
-    "image": "",
-    "resumen": "El Black Friday 2026 sigue: los audífonos Sony WH-CH720N ya tienen precio de remate, solo 1,329 pesos en Amazon, con buena calidad de audio a precio accesible.",
-    "title_en": "Black Friday 2026: The spectacular Sony WHO-CH720N hearing aids have been put up with MSI and pounding prices at Amazon and Free Market",
-    "summary_en": "The Black Friday 2026 continues its course, and as we have previously shown you some premium Sony hearing aids at an outstanding price, today's time to discuss a more economic model but its audio quality will also surprise you. We are talking about the Sony WHO-CH720N, which by the way already have an offer price of only 1.329 pesos on Amazon...",
-    "resumen_en": "The Black Friday 2026 goes on: Sony WH-CH720N hearing aids have been charged with pounding prices and only 1.329 pesos at Amazon with good audio quality at an affordable price."
   },
   {
     "title": "Camioneta de \"Fierro Viejo\" estrena su propio juguete con voz original; ¿qué precio tiene y dónde comprarlo?",
@@ -1705,7 +1732,7 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://expansion.mx/tendencias/2026/11/27/por-que-no-vuelve-a-nevar-en-cdmx-nevada-1967",
     "category": "Estados",
     "date": "2026-11-27 13:27",
-    "image": "https://cdn-3.expansion.mx/dims4/default/3ba10c8/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F7f%2F70%2Fd90de7234f95a59089604b07debb%2Ffrio-cdmx.png",
+    "image": "https://cdn-3.expansion.mx/dims4/default/ff66664/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F64%2Fcb%2F6738751e445c8341680d9c64f5f6%2Falertas-cdmx-lluvias-frio.png",
     "resumen": "¿Volverá a nevar en la CDMX como en 1967? La llegada de aire polar puede traer nieve a las zonas montañosas del Valle de México, pero el frío por sí solo no basta para cubrir de blanco a la capital.",
     "title_en": "Why is it as unlikely that it will snow again at the CDMX as happened in 1967?",
     "summary_en": "The arrival of polar air to the Valle de México can lead to snow in mountainous areas but cold alone isn't enough to cover the capital with target.",
@@ -1892,6 +1919,45 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Mexico's GDP will grow more, Banxico increases expectations to 1.9% by 2026's closure",
     "summary_en": "The central Bank stated that this improvement was due to the growth shown by the service sector and to the continuous reactivation of industrial activities in the country",
     "resumen_en": "Mexico's GDP will grow more than expected: Banxico increased its expectations to 1.9% by 2026. The improvement was due to the growth of the service sector and to the continuous renewal of industrial activities."
+  },
+  {
+    "title": "Explican riesgos de amebas en el medio ambiente en Yucatán",
+    "summary": "Explican riesgos de amibas en el medio ambiente",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/merida/2026/11/29/explican-riesgos-de-amebas-en-el-medio-ambiente-en-yucatan.html",
+    "category": "Medio Ambiente",
+    "date": "2026-11-29 05:00",
+    "image": "",
+    "resumen": "Las amebas que viven en el medio ambiente pueden representar un riesgo para la salud en Yucatán, y especialistas explican cuáles son esos peligros. Esto es lo que debes saber para cuidarte.",
+    "title_en": "They explain risks of amebas in the environment in Yucatan",
+    "summary_en": "They explain risks of amids in the environment",
+    "resumen_en": "Amebas living in the environment can represent a health risk in Yucatan and specialists explain what these dangers are. That's what you have to know to care for yourself."
+  },
+  {
+    "title": "Cierran Nevado de Toluca, accesos al Ajusco y otras zonas montañosas por tormenta invernal",
+    "summary": "Las autoridades restringieron el acceso a distintos destinos turísticos de alta montaña para prevenir accidentes ante las condiciones climáticas que prevalecen este fin de semana.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/cierran-nevado-toluca-accesos-ajusco-zonas-montanosas-tormenta-invernal-20261128-846340.html",
+    "category": "Medio Ambiente",
+    "date": "2026-11-28 16:09",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/28/6b0b73ece7dd7.jpeg",
+    "resumen": "Cerraron el Nevado de Toluca, los accesos al Ajusco y otras zonas montañosas por la tormenta invernal. Las autoridades buscan prevenir accidentes ante el clima de este fin de semana.",
+    "title_en": "Closed Nevado de Toluca, access to Ajusco and other mountainous areas by winter storm",
+    "summary_en": "The authorities restricted access to different high mountain tourist destinations to prevent accidents with climate conditions that prevail this weekend.",
+    "resumen_en": "They closed the Nevado de Toluca, the accesses to the Ajusco and other mountain areas by the winter storm. The authorities are trying to prevent climate accidents this weekend."
+  },
+  {
+    "title": "Black Friday 2026: los espectaculares audífonos Sony WH-CH720N ya tienen precio de remate y MSI en Amazon y Mercado Libre",
+    "summary": "El Black Friday 2026 continúa su curso, y así como previamente te mostramos unos audífonos premium de Sony a precio de remate, hoy es momento de hablar de un modelo más económico, pero que su calidad de audio también te sorprenderá. Estamos hablando de los Sony WH-CH720N , que por cierto ya tienen un precio de oferta de únicamente 1,329 pesos en Amazon…",
+    "source": "Xataka México",
+    "url": "https://www.xataka.com.mx/seleccion/black-friday-2026-espectaculares-audifonos-sony-wh-ch720n-tienen-precio-remate-msi-amazon-mercado-libre",
+    "category": "Economía",
+    "date": "2026-11-28 14:32",
+    "image": "",
+    "resumen": "El Black Friday 2026 sigue: los audífonos Sony WH-CH720N ya tienen precio de remate, solo 1,329 pesos en Amazon, con buena calidad de audio a precio accesible.",
+    "title_en": "Black Friday 2026: The spectacular Sony WHO-CH720N hearing aids have been put up with MSI and pounding prices at Amazon and Free Market",
+    "summary_en": "The Black Friday 2026 continues its course, and as we have previously shown you some premium Sony hearing aids at an outstanding price, today's time to discuss a more economic model but its audio quality will also surprise you. We are talking about the Sony WHO-CH720N, which by the way already have an offer price of only 1.329 pesos on Amazon...",
+    "resumen_en": "The Black Friday 2026 goes on: Sony WH-CH720N hearing aids have been charged with pounding prices and only 1.329 pesos at Amazon with good audio quality at an affordable price."
   },
   {
     "title": "Pensión IMSS e ISSSTE de diciembre: cuándo depositan el último pago del año y quiénes recibirán el aguinaldo",
