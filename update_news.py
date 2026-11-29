@@ -78,13 +78,34 @@ def main():
     # Carga previa primero: los resúmenes reescritos ("resumen") viven en
     # news-data.js y deben conservarse cuando una nota se reconstruye
     # desde el feed; si no, cada actualización borraría el trabajo hecho.
-    try:
-        txt=(ROOT/'data'/'news-data.js').read_text(encoding='utf-8') if (ROOT/'data'/'news-data.js').exists() else ''
+    # Si el archivo existe pero no se puede leer, FALLAR en vez de seguir
+    # con una lista vacía: seguir borraría todos los resúmenes de un golpe.
+    txt=(ROOT/'data'/'news-data.js').read_text(encoding='utf-8') if (ROOT/'data'/'news-data.js').exists() else ''
+    if txt.strip():
+        body=txt.strip().lstrip('\ufeff')
         prefix='window.MEXICO_INFORMA_NEWS = '
-        previous=json.loads(txt[len(prefix):].rsplit(';\n',1)[0]) if txt.startswith(prefix) else []
-    except Exception:
+        if body.startswith(prefix):
+            body=body[len(prefix):].strip()
+        if body.endswith(';'):
+            body=body[:-1].strip()
+        try:
+            previous=json.loads(body)
+        except Exception as exc:
+            raise SystemExit(f'news-data.js inválido, no se sobrescribe: {exc!r}')
+        if not isinstance(previous,list):
+            raise SystemExit('news-data.js inválido: no es una lista, no se sobrescribe')
+    else:
         previous=[]
+    # Mapa persistente de resúmenes reescritos (url -> resumen), mantenido
+    # por la tarea de resúmenes. Es la segunda red de seguridad: aunque una
+    # nota ya no esté en el archivo previo, su resumen se reincorpora por URL.
+    try:
+        resumen_map=json.loads((ROOT/'data'/'resumenes.json').read_text(encoding='utf-8')) if (ROOT/'data'/'resumenes.json').exists() else {}
+        if not isinstance(resumen_map,dict): resumen_map={}
+    except Exception:
+        resumen_map={}
     prev_by_url={i.get('url'):i for i in previous if i.get('url')}
+    prev_by_key={re.sub(r'[^a-z0-9]','',i.get('title','').lower())[:90]:i for i in previous}
     prev_by_key={re.sub(r'[^a-z0-9]','',i.get('title','').lower())[:90]:i for i in previous}
     for source, category, url in FEEDS:
         try:
@@ -118,13 +139,15 @@ def main():
                 # falla en esta corrida, la versión en inglés no se pierde.
                 for f in ('title_en','summary_en','resumen_en'):
                     if old.get(f): items[-1][f]=old[f]
+            if not items[-1].get('resumen') and link in resumen_map:
+                items[-1]['resumen']=resumen_map[link]
     items.sort(key=lambda x:x['date'],reverse=True)
     known={re.sub(r'[^a-z0-9]','',i.get('title','').lower())[:90] for i in previous}
     items += [i for i in previous if re.sub(r'[^a-z0-9]','',i.get('title','').lower())[:90] not in seen]
-    data='window.MEXICO_INFORMA_NEWS = '+json.dumps(items[:110],ensure_ascii=False,indent=1)+';\n'
+    data='window.MEXICO_INFORMA_NEWS = '+json.dumps(items[:200],ensure_ascii=False,indent=1)+';\n'
     h=hashlib.sha256(data.encode()).hexdigest()[:12]
     (ROOT/'data').mkdir(exist_ok=True)
     (ROOT/'data'/'news-data.js').write_text(data,encoding='utf-8')
-    print('Guardadas',len(items[:110]),'noticias')
+    print('Guardadas',len(items[:200]),'noticias')
     print('Filtradas (no México):',filtered)
 if __name__=='__main__':main()
