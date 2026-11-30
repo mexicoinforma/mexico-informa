@@ -1,5 +1,106 @@
 window.MEXICO_INFORMA_NEWS = [
   {
+    "title": "Chivas vs Pachuca EN VIVO cuartos de final de vuelta de la liguilla Apertura 2026: Ricardo Marín firmó el 2 - 0 del juego",
+    "summary": "El equipo de Gabriel Milito está obligado a ganar si se quiere mantener en la pelea por el título",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/deportes/2026/11/30/chivas-vs-pachuca-en-vivo-sigue-los-cuartos-de-final-de-vuelta-de-la-liguilla-apertura-2026/",
+    "category": "Deportes",
+    "date": "2026-11-29 19:55",
+    "image": "https://www.infobae.com/resizer/v2/LAKDBZ46LVB5HNLWMNRJNA73VM.JPG?auth=12f30a2de51f913993ff72b2c24d48d5883678a18172db2a254e68050cdbf348&smart=true&width=3266&height=2307",
+    "title_en": "Chivas vs pachuca EN VIVO quarter end back from the Liguilla Opening 2026: first time begins",
+    "summary_en": "Gabriel Milito's team's forced to gain if they're to hold onto their title fight."
+  },
+  {
+    "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 29 de noviembre: Cercan al Cártel de Los Reyes en Michoacán",
+    "summary": "Sigue en Infobae México las noticias más importantes sobre los acontecimientos violentos que ocurren en el país",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/29/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-29-de-noviembre/",
+    "category": "Seguridad",
+    "date": "2026-11-29 19:51",
+    "image": "https://www.infobae.com/resizer/v2/J3GQBBYN25CVFMSHFD3PKI67DA.jpg?auth=276f0aef41d8141b4be5ed6e5b822c6eb8464103e1f3283ace13551d9a58e3f2&smart=true&width=3200&height=2225",
+    "title_en": "EN VIVO) 124; Security, drug trafficking and crime in Mexico today November 29: They are at the Los Reyes cartel at Michoacan",
+    "summary_en": "The most important news about violent events occurring in Mexico remains at Infantae Mexico"
+  },
+  {
+    "title": "Acusan en EEUU a un ciudadano mexicano de matar a un detective mientras manejaba ebrio",
+    "summary": "Raul Jonathan Espinoza Martinez conducía ebrio en sentido contrario durante Acción de Gracias, cuando colisionó contra el automóvil del oficial Alan Smith, quien perdió la vida",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/30/acusan-en-eeuu-a-un-ciudadano-mexicano-de-matar-a-un-detective-mientras-manejaba-ebrio/",
+    "category": "Nación",
+    "date": "2026-11-29 19:50",
+    "image": "https://www.infobae.com/resizer/v2/JL4BUM5JLNBZZND4OMYAD4CDI4.jpg?auth=21b75049ab31525803a1acaed9e272fa9adc82e3e3da3f9d367365f4cb1b106a&smart=true&width=1920&height=1080",
+    "title_en": "A Mexican citizen was accused of killing a detective while driving drunk",
+    "summary_en": "Raul Jonathan Espinoza Martinez was leading drunk to the contrary during Thanksgiving, while colliding with the car of Officer Alan Smith, who lost his life"
+  },
+  {
+    "title": "Chivas vs. Pachuca: Marcador EN VIVO y goles del partido de cuartos de final de Liga MX",
+    "summary": "Chivas busca remontar ante Pachuca y Cruz Azul sellar su clasificación frente a León. Consulta los horarios y las transmisiones de los partidos de vuelta de los cuartos de final.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/29/liga-mx-en-vivo-resultados-de-los-partidos-de-vuelta-de-cuartos-chivas-pachuca-cruz-azul-leon/",
+    "category": "Deportes",
+    "date": "2026-11-29 19:49",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/93o1QPxeSgTrZIUQrUVy_u71JaM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3CV3KLD63BHCTKAGXFNBPEKFYM.png",
+    "resumen": "Chivas necesita remontar ante Pachuca y Cruz Azul quiere cerrar su clasificación frente al León en los partidos de vuelta de los cuartos de final. Consulta aquí los horarios y dónde verlos en vivo.",
+    "title_en": "Chivas vs. pachuca: Where to see and at what time EN VIVO the quarter back matches of the MX League?",
+    "summary_en": "Chivas wants to get back to Pachuca and Cruz Azul seal his classification with León. Check out the schedule and transmission of the parties back from the final rooms.",
+    "resumen_en": "Chivas needs to get back to pachuca and Cruz Azul wants to close his classification in front of the Lion at the back matches of the final quarter. Check our schedules and place to watch them live."
+  },
+  {
+    "title": "Toro escapa de la Feria Yucatán Xmatkuil 2026 y causa alarma entre asistentes; suman tres casos durante evento",
+    "summary": "Según imágenes difundidas en redes sociales, el animal presuntamente salió del área del lienzo charro y deambuló de forma libre",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/toro-escapa-de-la-feria-yucatan-xmatkuil-2026-y-causa-alarma-entre-asistentes-suman-tres-casos-durante-evento/",
+    "category": "Tecnología",
+    "date": "2026-11-29 19:45",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/E6Q4F34EXRDLBB4S7OG6HIIQAE.jpg?auth=bd98a55e499b0d43093087d28ca816a61012465e98f0cc08803612d7c63d3fb3&smart=true&width=500",
+    "title_en": "Toro escapes from the Yucatan fair Xmatkuil 2026 and causes alarm among attendees and adds up to three cases during an event",
+    "summary_en": "According to images published on social networks, the animal allegedly came out of the area of the charro canvas and wanked free"
+  },
+  {
+    "title": "¿Realmente podría nevar en la CDMX?; esto dice la ciencia respecto a la altitud de la capital",
+    "summary": "Aunque la posibilidad existe, la caída de nieve en la zona urbana de la Ciudad de México es un fenómeno extremadamente inusual",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/tendencias/realmente-podria-nevar-en-la-cdmx-esto-dice-la-ciencia-respecto-a-la-altitud-de-la-capital/",
+    "category": "Estados",
+    "date": "2026-11-29 19:39",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/RZ27VB6F65AANG7YC5XX6TNNRQ.png?auth=5b7d3e99df7b3ba6918eed8f27861ad91948a1a4a95081ec03ac15066254793b&smart=true&width=500",
+    "title_en": "Can it really snow at the CDMX? That's what science says about the altitude of the capital",
+    "summary_en": "Although the possibility exists, snow fall in Mexico City's urban area is an extremely unusual phenomenon"
+  },
+  {
+    "title": "VIDEO: Ernesto Zedillo muestra su faceta ciclista a sus 74 años; está por cumplir 75",
+    "summary": "El expresidente de México fue captado por su hijo mientras practicaba ciclismo de montaña. Zedillo cumplirá 75 años el próximo 27 de diciembre.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/video-ernesto-zedillo-muestra-su-faceta-ciclista-a-sus-74-anos-esta-por-cumplir-75/",
+    "category": "Economía",
+    "date": "2026-11-29 19:35",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/18OtfYChTU3qO5XRCeVQDuG9HiE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/NTZ6XJXZHJHZLCGCT37HV5VM4Q.jpg",
+    "title_en": "VIDEO: Ernesto Zedillo shows his biker face at his age 74 and his age's about to turn 75",
+    "summary_en": "The former president of Mexico was caught by his son while performing mountain biking. Zedillo will be 75 next December 27."
+  },
+  {
+    "title": "¿Prohibido bañarse esta semana? Dos frentes fríos afectarán a México con lluvias y heladas de -10 grados",
+    "summary": "Las bajas temperaturas en México afectarán especialmente a estados del norte y con costas en el Golfo de México.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/mexico-espera-dos-frentes-frios-esta-semana-asi-estara-el-pronostico-de-heladas-y-lluvias/",
+    "category": "Economía",
+    "date": "2026-11-29 19:21",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/AaMJ5v1Qbu7I4kG-r0z3FLTgoU0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/CJLE45VIGZHLHAWGXQONH6B77I.jpg",
+    "title_en": "No bathing this week? Two cold fronts will affect Mexico with rain and frost of -10 degrees",
+    "summary_en": "The low temperatures in Mexico will especially affect states of the north and with coasts in the Gulf of Mexico."
+  },
+  {
+    "title": "André Jardine se queda sin equipo; ¿regresa a la Liga MX?",
+    "summary": "El técnico brasileño habría sido despedido por perder su último juego",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/andre-jardine-se-queda-sin-equipo-regresa-a-la-liga-mx/",
+    "category": "Deportes",
+    "date": "2026-11-29 19:18",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/RL5OFVQDUFEN3MWAITYI3FNBZA.jpg?auth=6ac9c9488c88a64d492f64028dfe65eaf86c930152771bf97f21787251f5fe95&smart=true&width=500",
+    "title_en": "André Jardines runs out of equipment.",
+    "summary_en": "The Brazilian technician would have been fired for losing his last game"
+  },
+  {
     "title": "Resultados del Sorteo Zodiaco Especial 1770 de la Lotería Nacional domingo 29 de noviembre: Premio mayor y ganadores",
     "summary": "MÉXICO.- La Lotería Nacional para la Asistencia Pública realizará este domingo 29 de noviembre de 2026 el Sorteo Zodiaco Especial 1770, con un billete dedicado a Puebla, “el Estado de las Montañas”. El Sorteo Zodiaco Especial se realiza un domingo al mes y ofrece una recompensa mayor. Además, conserva el tradicional y formato inspirado en los doce signos…",
     "source": "Diario de Yucatán",
@@ -11,17 +112,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "MÉXICO.- The National Lottery for Public Assistance will conduct the Special Zodiac Sorting 1770 with a ticket dedicated to Puebla, \"The State of the Mountains.\" The Special Zodiac Sorting takes place on a Sunday and offers a higher reward. Also, it retains the traditional and format inspired by the twelve signs..."
   },
   {
-    "title": "Chivas vs Pachuca EN VIVO cuartos de final de vuelta de la liguilla Apertura 2026: empieza el primer tiempo",
-    "summary": "El equipo de Gabriel Milito está obligado a ganar si se quiere mantener en la pelea por el título",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/deportes/2026/11/30/chivas-vs-pachuca-en-vivo-sigue-los-cuartos-de-final-de-vuelta-de-la-liguilla-apertura-2026/",
-    "category": "Deportes",
-    "date": "2026-11-29 19:07",
-    "image": "https://www.infobae.com/resizer/v2/5NRMLC5MCVF3XPEWFN3I7YZ2RM.jpg?auth=6b45d069c5198f46c5d489e0ed0c12ddfc885a8131cd6ac668da23e0236d426f&smart=true&width=6727&height=4485",
-    "title_en": "Chivas vs pachuca EN VIVO quarter end back from the Liguilla Opening 2026: first time begins",
-    "summary_en": "Gabriel Milito's team's forced to gain if they're to hold onto their title fight."
-  },
-  {
     "title": "Alberto Núñez Feijóo gana en España: así reaccionaron políticos mexicanos",
     "summary": "El Partido Popular superó la mayoría absoluta junto con Vox, poniendo fin a ocho años de gobierno de Pedro Sánchez",
     "source": "Infobae México",
@@ -31,19 +121,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/XABVA2HFLBA47C7VI5U42LWKSM.jpg?auth=2424ca0f2d7b3470c54c7474756dfbdb9016babe6221005593a60ab8883bc65d&smart=true&width=1920&height=1080",
     "title_en": "Alberto Núñez Feijóo wins in Spain: Mexican politicians responded",
     "summary_en": "The People's Party exceeded an absolute majority with Vox and put an end to eight years of Pedro Sánchez's rule"
-  },
-  {
-    "title": "Chivas vs. Pachuca: Marcador EN VIVO y goles del partido de cuartos de final de Liga MX",
-    "summary": "Chivas busca remontar ante Pachuca y Cruz Azul sellar su clasificación frente a León. Consulta los horarios y las transmisiones de los partidos de vuelta de los cuartos de final.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/29/liga-mx-en-vivo-resultados-de-los-partidos-de-vuelta-de-cuartos-chivas-pachuca-cruz-azul-leon/",
-    "category": "Deportes",
-    "date": "2026-11-29 19:01",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/93o1QPxeSgTrZIUQrUVy_u71JaM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3CV3KLD63BHCTKAGXFNBPEKFYM.png",
-    "resumen": "Chivas necesita remontar ante Pachuca y Cruz Azul quiere cerrar su clasificación frente al León en los partidos de vuelta de los cuartos de final. Consulta aquí los horarios y dónde verlos en vivo.",
-    "title_en": "Chivas vs. pachuca: Where to see and at what time EN VIVO the quarter back matches of the MX League?",
-    "summary_en": "Chivas wants to get back to Pachuca and Cruz Azul seal his classification with León. Check out the schedule and transmission of the parties back from the final rooms.",
-    "resumen_en": "Chivas needs to get back to pachuca and Cruz Azul wants to close his classification in front of the Lion at the back matches of the final quarter. Check our schedules and place to watch them live."
   },
   {
     "title": "Clima en la Península de Yucatán en la primera semana de diciembre de 2026: lluvias y tormentas",
@@ -66,17 +143,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.eluniversal.com.mx/resizer/v2/VZYY47CTXRH5JN6KLOSL5RKPKI.png?auth=8a854b1ac16addd2653a6918d46e6e3992b1009bee97a2325f183bddc07e8cb2&smart=true&width=500",
     "title_en": "How high can your income be at CDMX and Edomex? these are the legal rules and an annual ceiling",
     "summary_en": "Know the maximum percentages allowed by local civil code in 2026 and what lays down the law on price adjustment for 2027"
-  },
-  {
-    "title": "¿Prohibido bañarse esta semana? Dos frentes fríos afectarán a México con lluvias y heladas de -10 grados",
-    "summary": "Las bajas temperaturas en México afectarán especialmente a estados del norte y con costas en el Golfo de México.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/mexico-espera-dos-frentes-frios-esta-semana-asi-estara-el-pronostico-de-heladas-y-lluvias/",
-    "category": "Economía",
-    "date": "2026-11-29 18:52",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/AaMJ5v1Qbu7I4kG-r0z3FLTgoU0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/CJLE45VIGZHLHAWGXQONH6B77I.jpg",
-    "title_en": "No bathing this week? Two cold fronts will affect Mexico with rain and frost of -10 degrees",
-    "summary_en": "The low temperatures in Mexico will especially affect states of the north and with coasts in the Gulf of Mexico."
   },
   {
     "title": "Seguros de gastos médicos mayores en México: ¿Qué cambiaría con la reforma que impulsa el Congreso?",
@@ -165,17 +231,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/FKT7YVAIRNBKDLRCIVXJAMJGDU.jpg?auth=05b346f0708b4e5581b19755aa891ef944fdee73a3680ed9a968edaa24ecf428&smart=true&width=1920&height=1080",
     "title_en": "EN VIVO-124, Blocks and Protests November 29: Reestablished circulation in Reformation, Patriotism and Internal Circuit after Cycloton",
     "summary_en": "Keep up with real-time information about occurring in the Valle de México"
-  },
-  {
-    "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 29 de noviembre: Cercan al Cártel de Los Reyes en Michoacán",
-    "summary": "Sigue en Infobae México las noticias más importantes sobre los acontecimientos violentos que ocurren en el país",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-29-de-noviembre/",
-    "category": "Seguridad",
-    "date": "2026-11-29 18:19",
-    "image": "https://www.infobae.com/resizer/v2/J3GQBBYN25CVFMSHFD3PKI67DA.jpg?auth=276f0aef41d8141b4be5ed6e5b822c6eb8464103e1f3283ace13551d9a58e3f2&smart=true&width=3200&height=2225",
-    "title_en": "EN VIVO) 124; Security, drug trafficking and crime in Mexico today November 29: They are at the Los Reyes cartel at Michoacan",
-    "summary_en": "The most important news about violent events occurring in Mexico remains at Infantae Mexico"
   },
   {
     "title": "Confiscan casi cuatro millones de pesos en calzado presuntamente pirata en Texcoco: hay tres detenidos",
@@ -599,17 +654,6 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "The extreme cold remains this Sunday November 29th in Mexico City and the rest of the country. Following in real time updates, alerts and reports about weather conditions."
   },
   {
-    "title": "Maltrato animal en Puebla: alumno de la Universidad Politécnica es expulsado tras disparar a un perro",
-    "summary": "PUEBLA.- Un caso de maltrato animal en la Universidad Politécnica de Puebla (UPPue) derivó en la expulsión definitiva de un estudiante, luego de que se difundiera un video en redes sociales en el que presuntamente disparó contra un perro dentro de las instalaciones del plantel. El caso de maltrato animal generó indignación luego de que […]",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/mexico/2026/11/29/maltrato-animal-en-puebla-alumno-de-la-universidad-politecnica-es-expulsado-tras-disparar-a-un-perro.html",
-    "category": "Tecnología",
-    "date": "2026-11-29 16:37",
-    "image": "",
-    "title_en": "Animal abuse in Puebla: pupil at Polytechnic University gets expelled after shooting a dog",
-    "summary_en": "_ A case of animal maltreatment at the Polytechnic University of Puebla (UPPue) resulted in a student's final expulsion after a video was released on social networks and allegedly fired at a dog inside his or her headquarters. The case of animal abuse provoked outrage after [...]"
-  },
-  {
     "title": "“México está para grandes cosas”: Selección Femenil de Futbol",
     "summary": "Jugadoras y cuerpo técnico aplaudieron el boleto al Mundial 2027 y Juegos Olímpicos 2028, pero aseguraron que van por más objetivos, empezando por la propia CONCACAF",
     "source": "El Economista",
@@ -785,17 +829,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "Consumers who bought at least 250 pesos at El Bueno Fin will be eligible for some of the SAT awards."
   },
   {
-    "title": "De Peso Pluma a Luis Miguel: los únicos artistas mexicanos en el ‘Billions Club’ de Spotify",
-    "summary": "Quince canciones con intérpretes mexicanos alcanzaron mil millones de reproducciones en Spotify, el catálogo nacional se reparte entre la irrupción global de los corridos y la permanencia de clásicos",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/de-peso-pluma-a-luis-miguel-los-unicos-artistas-mexicanos-en-el-billions-club-de-spotify/",
-    "category": "Nación",
-    "date": "2026-11-29 15:38",
-    "image": "https://www.infobae.com/resizer/v2/6WJNBOFB3ZANZFJY7YQOFHLME4.png?auth=29d6d60efc04a85226185a2b4cb321df814181e9e1ee19964852e6d996bda9e0&smart=true&width=1920&height=1080",
-    "title_en": "From Pluma Peso to Luis Miguel: The only Mexican artists at the 'Billions Club' in Spotify",
-    "summary_en": "Fifteen songs with Mexican interpreters reached a billion reproductions at Spotify, the national catalogue spreads between the global eruption and the permanence of classics"
-  },
-  {
     "title": "Elecciones en España: Conservadores y ultraderecha logran la mayoría absoluta",
     "summary": "Entre el PP, Vox y UPN conseguirían hasta 186 diputados.",
     "source": "El Financiero",
@@ -807,17 +840,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "Between the PP, Vox and UPN they would get up to 186 deputies."
   },
   {
-    "title": "CDMX implementa operativo \"Estadio Seguro\" por el partido Cruz Azul-León; despliega más de 2 mil policías",
-    "summary": "A través de un comunicado, la Secretaría de Seguridad Ciudadana detalló que además participarán 52 vehículos",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/metropoli/cdmx-implementa-operativo-estadio-seguro-por-el-partido-cruz-azul-leon-despliega-mas-de-2-mil-policias/",
-    "category": "Deportes",
-    "date": "2026-11-29 15:33",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/JCYVONP7OFB23LH6RM2EXPNDMU.jpg?auth=e066f694b411f463dd8b2305fa4ff79df8fa4c64a9a34f67d972f32d4d75c719&smart=true&width=500",
-    "title_en": "CDMX implements \"Safe Stadium\" by Cruz Azul-León party and deployes more than 2,000 police officers",
-    "summary_en": "Through a statement, the Civil Security Secretariat detailed that 52 vehicles will also participate"
-  },
-  {
     "title": "Así impactan las semanas cotizadas en tu retiro",
     "summary": "Tener un número elevado de semanas cotizadas en el IMSS no garantiza recibir una buena pensión. En la Ley 73, el promedio salarial de las últimas 250 semanas cotizadas (4.8 años) y la edad de retiro son fundamentales para definir el monto final que te corresponde, mientras que en la Ley 97, la suma acumulada de recursos en la afore es un elemento importante.",
     "source": "El Economista",
@@ -827,17 +849,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/29/6b0c9a37418cb.webp",
     "title_en": "That's how they impact your retirement's listed weeks.",
     "summary_en": "Having a high number of weeks listed at the IMSS doesn't guarantee a good pension. Under Act 73, the average wage of the last 250 listed weeks (4.8 years) and retirement age are crucial to defining the final amount that corresponds to you, while under Act 97, the accumulated amount of resources at a time is an important factor."
-  },
-  {
-    "title": "¿En dónde se respira el peor oxígeno en CDMX y zona conurbada? Aquí el reporte",
-    "summary": "El reporte del estado del oxígeno es publicado cada hora y diariamente por la Dirección de Monitoreo Atmosférico de la capital del país",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/en-donde-se-respira-el-peor-oxigeno-en-cdmx-y-zona-conurbada-aqui-el-reporte/",
-    "category": "Estados",
-    "date": "2026-11-29 15:30",
-    "image": "https://www.infobae.com/resizer/v2/QO2RDTS3RFD6NLDLPU32II3HHE.jpg?auth=74d9b0f318e17da16b7353f140da6516c331d938b63a0b1ec6aba402103ea3f1&smart=true&width=1456&height=816",
-    "title_en": "Where do you breathe the worse oxygen at CDMX and conurban area? Here's the report.",
-    "summary_en": "The report of the state of oxygen is published every hour and daily by the Atmospheric Monitoring Unit of the capital of the country"
   },
   {
     "title": "Cámara de seguridad super pequeña con resolución 2K y detección de movimiento. En solo 200 pesos por el Black Friday",
@@ -862,17 +873,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "The devils will share the Intercontinental Cup with the Liguilla of the 2026 Opening after beating the Atlas in quarter finals. The 'Turk' had that experience seven years ago."
   },
   {
-    "title": "\"Rara vez la gente que se dedica a los libros es de derecha\": Salman Rushdie",
-    "summary": "El escritor dio su opinión acerca de las declaraciones que califican a la FIL Guadalajara como \"vocera de la derecha\"",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/cultura/rara-vez-la-gente-que-se-dedica-a-los-libros-es-de-derecha-salman-rushdie/",
-    "category": "Nación",
-    "date": "2026-11-29 15:16",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/YJAUZ4ZU75B7VEJUHC7KGYJG6A.png?auth=a5bbb5173c8c300e05a9bf8245c5847b1f443496533fab865a751d48cb461884&smart=true&width=500",
-    "title_en": "\"rarely people dedicated to books are right\": Salman Rushdie",
-    "summary_en": "The writer gave his opinion about the statements that call FIL Guadalajara a \"right speaker\""
-  },
-  {
     "title": "Del ‘Chapo Isidro’ al ‘Chapo Félix’: Los golpes que asestó el Gobierno a ‘Los Mayos’ en una semana",
     "summary": "La lucha contra el crimen organizado en México ha logrado importantes capturas y detenciones.",
     "source": "El Economista",
@@ -882,16 +882,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/01/6a44cc551deeb.jpeg",
     "title_en": "From the 'Chapo Isidro' to the 'Chapo Félix': The Government's blow to 'The Mayes' in a week",
     "summary_en": "The fight against organized crime in Mexico has achieved important catches and detentions."
-  },
-  {
-    "title": "Turco Mohamed sueña con “una final navideña”; advierte que Toluca sólo piensa en el título",
-    "summary": "",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/turco-mohamed-suena-con-una-final-navidena-advierte-que-toluca-solo-piensa-en-el-titulo/",
-    "category": "Nación",
-    "date": "2026-11-29 14:59",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/PFMNDQKDO5EZVB77HSZASX4QXI.jpg?auth=c804321531112be3ce669f5cccddcc238bebea07e3078c2d214e14fc73830aec&smart=true&width=500",
-    "title_en": "Turkey Mohamed dreams about \"a Christmas final\" and warns that Toluca only thinks about the title"
   },
   {
     "title": "Atlético Morelia es campeón mientras protagoniza batalla legal por el ascenso",
@@ -1580,19 +1570,6 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "The FIA president ignited the dispute by questioning whether it's more dangerous to run in Qatar or Mexico, a comparison that earned his critics from pilots and amateurs."
   },
   {
-    "title": "Camioneta de \"Fierro Viejo\" estrena su propio juguete con voz original; ¿qué precio tiene y dónde comprarlo?",
-    "summary": "Esta propuesta busca reconocer y rendir homenaje a uno de los sonidos de las calles de México más reconocibles entre la población",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/tendencias/camioneta-de-fierro-viejo-estrena-su-propio-juguete-con-voz-original-que-precio-tiene-y-donde-comprarlo/",
-    "category": "Economía",
-    "date": "2026-11-28 14:27",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/PUYCUXWLINEY3ERWRKAW2E2XIE.png?auth=c7be35b5fde53a33e2ff79a7af5697e6a9502977d0d313538d3d9e0524f8cc4d&smart=true&width=500",
-    "resumen": "El inconfundible sonido de \"Fierro Viejo\" que recorre las calles de México ahora tiene su propio juguete, con voz original. Es un homenaje a uno de los pregones más reconocibles del país: aquí te contamos su precio y dónde comprarlo.",
-    "title_en": "A \"Old Iron\" tent sets up his own toy with an original voice and what's his price and where to buy it?",
-    "summary_en": "That proposal aims to recognize and pay tribute to one of Mexico's most recognizable street sounds among the population",
-    "resumen_en": "The clear sound of \"Fierro Viejo\" passing through Mexico's streets now has its own toy with an original voice. It's a tribute to one of the most recognizable challenges of the country: here we tell you his price and where to buy it."
-  },
-  {
     "title": "Cinépolis lanzó promoción de palomitas y usuarios llevaron hasta un tinaco a la dulcería para aprovecharla",
     "summary": "Por 169 pesos, Cinépolis servía hasta dos canastas de palomitas en el recipiente que llevara cada cliente. El ingenio mexicano llevó la promoción de la dulcería a TikTok.",
     "source": "Expansión",
@@ -1838,6 +1815,95 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "3B Stores puts out commercials and bets on an advertising difficult to buy, that their customers recommend",
     "summary_en": "Instead of paying commercial television, radio or print ads, 3B Stores uses low-cost tools that have led them to open more than 3,000 stores in Mexico.",
     "resumen_en": "3B Stores put aside commercial television, radio and print and challenges an advertising that cannot be bought: that its customers recommend. With low-cost tools, the network has already opened more than 3,000 stores in Mexico."
+  },
+  {
+    "title": "Chivas vs Pachuca EN VIVO cuartos de final de vuelta de la liguilla Apertura 2026: empieza el primer tiempo",
+    "summary": "El equipo de Gabriel Milito está obligado a ganar si se quiere mantener en la pelea por el título",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/deportes/2026/11/30/chivas-vs-pachuca-en-vivo-sigue-los-cuartos-de-final-de-vuelta-de-la-liguilla-apertura-2026/",
+    "category": "Deportes",
+    "date": "2026-11-29 19:07",
+    "image": "https://www.infobae.com/resizer/v2/5NRMLC5MCVF3XPEWFN3I7YZ2RM.jpg?auth=6b45d069c5198f46c5d489e0ed0c12ddfc885a8131cd6ac668da23e0236d426f&smart=true&width=6727&height=4485",
+    "title_en": "Chivas vs pachuca EN VIVO quarter end back from the Liguilla Opening 2026: first time begins",
+    "summary_en": "Gabriel Milito's team's forced to gain if they're to hold onto their title fight."
+  },
+  {
+    "title": "Maltrato animal en Puebla: alumno de la Universidad Politécnica es expulsado tras disparar a un perro",
+    "summary": "PUEBLA.- Un caso de maltrato animal en la Universidad Politécnica de Puebla (UPPue) derivó en la expulsión definitiva de un estudiante, luego de que se difundiera un video en redes sociales en el que presuntamente disparó contra un perro dentro de las instalaciones del plantel. El caso de maltrato animal generó indignación luego de que […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/11/29/maltrato-animal-en-puebla-alumno-de-la-universidad-politecnica-es-expulsado-tras-disparar-a-un-perro.html",
+    "category": "Tecnología",
+    "date": "2026-11-29 16:37",
+    "image": "",
+    "title_en": "Animal abuse in Puebla: pupil at Polytechnic University gets expelled after shooting a dog",
+    "summary_en": "_ A case of animal maltreatment at the Polytechnic University of Puebla (UPPue) resulted in a student's final expulsion after a video was released on social networks and allegedly fired at a dog inside his or her headquarters. The case of animal abuse provoked outrage after [...]"
+  },
+  {
+    "title": "De Peso Pluma a Luis Miguel: los únicos artistas mexicanos en el ‘Billions Club’ de Spotify",
+    "summary": "Quince canciones con intérpretes mexicanos alcanzaron mil millones de reproducciones en Spotify, el catálogo nacional se reparte entre la irrupción global de los corridos y la permanencia de clásicos",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/29/de-peso-pluma-a-luis-miguel-los-unicos-artistas-mexicanos-en-el-billions-club-de-spotify/",
+    "category": "Nación",
+    "date": "2026-11-29 15:38",
+    "image": "https://www.infobae.com/resizer/v2/6WJNBOFB3ZANZFJY7YQOFHLME4.png?auth=29d6d60efc04a85226185a2b4cb321df814181e9e1ee19964852e6d996bda9e0&smart=true&width=1920&height=1080",
+    "title_en": "From Pluma Peso to Luis Miguel: The only Mexican artists at the 'Billions Club' in Spotify",
+    "summary_en": "Fifteen songs with Mexican interpreters reached a billion reproductions at Spotify, the national catalogue spreads between the global eruption and the permanence of classics"
+  },
+  {
+    "title": "CDMX implementa operativo \"Estadio Seguro\" por el partido Cruz Azul-León; despliega más de 2 mil policías",
+    "summary": "A través de un comunicado, la Secretaría de Seguridad Ciudadana detalló que además participarán 52 vehículos",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/cdmx-implementa-operativo-estadio-seguro-por-el-partido-cruz-azul-leon-despliega-mas-de-2-mil-policias/",
+    "category": "Deportes",
+    "date": "2026-11-29 15:33",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/JCYVONP7OFB23LH6RM2EXPNDMU.jpg?auth=e066f694b411f463dd8b2305fa4ff79df8fa4c64a9a34f67d972f32d4d75c719&smart=true&width=500",
+    "title_en": "CDMX implements \"Safe Stadium\" by Cruz Azul-León party and deployes more than 2,000 police officers",
+    "summary_en": "Through a statement, the Civil Security Secretariat detailed that 52 vehicles will also participate"
+  },
+  {
+    "title": "¿En dónde se respira el peor oxígeno en CDMX y zona conurbada? Aquí el reporte",
+    "summary": "El reporte del estado del oxígeno es publicado cada hora y diariamente por la Dirección de Monitoreo Atmosférico de la capital del país",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/29/en-donde-se-respira-el-peor-oxigeno-en-cdmx-y-zona-conurbada-aqui-el-reporte/",
+    "category": "Estados",
+    "date": "2026-11-29 15:30",
+    "image": "https://www.infobae.com/resizer/v2/QO2RDTS3RFD6NLDLPU32II3HHE.jpg?auth=74d9b0f318e17da16b7353f140da6516c331d938b63a0b1ec6aba402103ea3f1&smart=true&width=1456&height=816",
+    "title_en": "Where do you breathe the worse oxygen at CDMX and conurban area? Here's the report.",
+    "summary_en": "The report of the state of oxygen is published every hour and daily by the Atmospheric Monitoring Unit of the capital of the country"
+  },
+  {
+    "title": "\"Rara vez la gente que se dedica a los libros es de derecha\": Salman Rushdie",
+    "summary": "El escritor dio su opinión acerca de las declaraciones que califican a la FIL Guadalajara como \"vocera de la derecha\"",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/cultura/rara-vez-la-gente-que-se-dedica-a-los-libros-es-de-derecha-salman-rushdie/",
+    "category": "Nación",
+    "date": "2026-11-29 15:16",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/YJAUZ4ZU75B7VEJUHC7KGYJG6A.png?auth=a5bbb5173c8c300e05a9bf8245c5847b1f443496533fab865a751d48cb461884&smart=true&width=500",
+    "title_en": "\"rarely people dedicated to books are right\": Salman Rushdie",
+    "summary_en": "The writer gave his opinion about the statements that call FIL Guadalajara a \"right speaker\""
+  },
+  {
+    "title": "Turco Mohamed sueña con “una final navideña”; advierte que Toluca sólo piensa en el título",
+    "summary": "",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/turco-mohamed-suena-con-una-final-navidena-advierte-que-toluca-solo-piensa-en-el-titulo/",
+    "category": "Nación",
+    "date": "2026-11-29 14:59",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/PFMNDQKDO5EZVB77HSZASX4QXI.jpg?auth=c804321531112be3ce669f5cccddcc238bebea07e3078c2d214e14fc73830aec&smart=true&width=500",
+    "title_en": "Turkey Mohamed dreams about \"a Christmas final\" and warns that Toluca only thinks about the title"
+  },
+  {
+    "title": "Camioneta de \"Fierro Viejo\" estrena su propio juguete con voz original; ¿qué precio tiene y dónde comprarlo?",
+    "summary": "Esta propuesta busca reconocer y rendir homenaje a uno de los sonidos de las calles de México más reconocibles entre la población",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/tendencias/camioneta-de-fierro-viejo-estrena-su-propio-juguete-con-voz-original-que-precio-tiene-y-donde-comprarlo/",
+    "category": "Economía",
+    "date": "2026-11-28 14:27",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/PUYCUXWLINEY3ERWRKAW2E2XIE.png?auth=c7be35b5fde53a33e2ff79a7af5697e6a9502977d0d313538d3d9e0524f8cc4d&smart=true&width=500",
+    "resumen": "El inconfundible sonido de \"Fierro Viejo\" que recorre las calles de México ahora tiene su propio juguete, con voz original. Es un homenaje a uno de los pregones más reconocibles del país: aquí te contamos su precio y dónde comprarlo.",
+    "title_en": "A \"Old Iron\" tent sets up his own toy with an original voice and what's his price and where to buy it?",
+    "summary_en": "That proposal aims to recognize and pay tribute to one of Mexico's most recognizable street sounds among the population",
+    "resumen_en": "The clear sound of \"Fierro Viejo\" passing through Mexico's streets now has its own toy with an original voice. It's a tribute to one of the most recognizable challenges of the country: here we tell you his price and where to buy it."
   },
   {
     "title": "Tragedia en Aguascalientes: choque entre camión de pasajeros y tráiler deja cinco muertos",
@@ -2344,82 +2410,5 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Chivas vs. pachuca: Where to see and at what time EN VIVO the quarter back matches of the MX League?",
     "summary_en": "Chivas wants to get back to Pachuca and Cruz Azul seal his classification with León. Check out the schedule and transmission of the parties back from the final rooms.",
     "resumen_en": "Chivas needs to get back to pachuca and Cruz Azul wants to close his classification in front of the Lion at the back matches of the final quarter. Check our schedules and place to watch them live."
-  },
-  {
-    "title": "Temblor hoy en México: noticias actividad sísmica 29 de noviembre de 2026",
-    "summary": "",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/temblor-hoy-en-mexico-noticias-actividad-sismica-29-de-noviembre-de-2026/",
-    "category": "Nación",
-    "date": "2026-11-29 00:40",
-    "image": "https://www.infobae.com/resizer/v2/FRALXZ6MDFAQZBY4IKR3FB6TBY.jpg?auth=aaed1e58cab45d918e75e9c68d26d5d0d989f04b6e71d2cc696a2ff6195049fa&smart=true&width=1920&height=1080",
-    "resumen": "Sigue aquí la actividad sísmica de este domingo 29 de noviembre en México, con las noticias y actualizaciones del día sobre los temblores registrados en el país.",
-    "title_en": "Today's earthquake in Mexico: news seismic activity November 29, 2026",
-    "resumen_en": "The seismic activity of this Sunday November 29th in Mexico remains here with news and updates of the day about the quakes registered in the country."
-  },
-  {
-    "title": "Graban a alumno que dispara contra un perrito dentro de universidad de Puebla: comunidad se manifestaría",
-    "summary": "El caso provocó indignación y movilizó a colectivos animalistas, que exigen justicia y una investigación penal",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/graban-a-alumno-que-dispara-contra-un-perrito-dentro-de-universidad-de-puebla-comunidad-se-manifestaria/",
-    "category": "Ciencia",
-    "date": "2026-11-29 00:34",
-    "image": "https://www.infobae.com/resizer/v2/76DFL3BFMNBS5LHYJGATDXEACE.jpg?auth=9f4d8c535f6ecc70389567b7d3b44b822dbbeecee7500b72c9529ef4270519e0&smart=true&width=1920&height=1080",
-    "resumen": "Un alumno fue grabado disparando contra un perrito dentro de una universidad de Puebla, un caso que provocó indignación y movilizó a colectivos animalistas. Exigen justicia y una investigación penal, y la comunidad se manifestaría.",
-    "title_en": "They record a student shooting at a dog inside the University of Puebla: community will manifest",
-    "summary_en": "The case provoked outrage and mobilized animalist groups, who demand justice and a criminal investigation",
-    "resumen_en": "A student was recorded shooting at a dog inside a university of Puebla, a case that provoked outrage and mobilized animalist communities. They demand justice and a criminal investigation and the community will manifest itself."
-  },
-  {
-    "title": "Temblor hoy en México 28 de noviembre de 2027: Se registra sismo de magnitud 4.0 en Chiapas",
-    "summary": "Sigue en vivo todas las actualizaciones sobre movimientos telúricos a lo largo y ancho del país",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/28/temblor-hoy-en-mexico-noticias-actividad-sismica-28-de-noviembre-de-2027/",
-    "category": "Estados",
-    "date": "2026-11-29 00:19",
-    "image": "https://www.infobae.com/resizer/v2/PS4BWDDURJCCJO36HT7B3P7BCE.png?auth=5361b99e0a7af6e968f040bc29b1fa11deb78c2dfc2a6d3190460f18779a737b&smart=true&width=1672&height=941",
-    "resumen": "Se registró un sismo de magnitud 3.9 en Acapulco, Guerrero. Sigue en vivo todas las actualizaciones sobre movimientos telúricos en el país.",
-    "title_en": "Today's Tremor in Mexico November 28, 2027: Seism of magnitude 4.0 in Oaxaca",
-    "summary_en": "Keep up with all updates about telepast movements throughout the country",
-    "resumen_en": "A magnitude 3.9 earthquake was registered at Acapulco, Guerrero. Keep up with all updates about telepast movements in the country."
-  },
-  {
-    "title": "EN VIVO | Clima CDMX y resto de México hoy domingo 29 de noviembre: se mantienen condiciones de frío extremo",
-    "summary": "Consulta en tiempo real actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en el país",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/en-vivo-clima-cdmx-y-resto-de-mexico-hoy-domingo-29-de-noviembre-se-mantienen-condiciones-de-frio-extremo/",
-    "category": "Medio Ambiente",
-    "date": "2026-11-29 00:09",
-    "image": "https://www.infobae.com/resizer/v2/DBIZH7H5HZDAHEWC5IP3RNH3QA.jpg?auth=33d18606f8f803ec93eaa8aa791736c5557767ba419e189f713768b1d85e98df&smart=true&width=1920&height=1080",
-    "resumen": "El frío extremo se mantiene este domingo 29 de noviembre en la Ciudad de México y el resto del país. Sigue en tiempo real las actualizaciones, alertas y reportes sobre las condiciones meteorológicas.",
-    "title_en": "EN VIVO À124; Climate CDMX and the rest of Mexico today Sunday November 29th: maintenance of extreme cold conditions",
-    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country",
-    "resumen_en": "The extreme cold remains this Sunday November 29th in Mexico City and the rest of the country. Following in real time updates, alerts and reports about weather conditions."
-  },
-  {
-    "title": "Alfonso Cuarón celebra 65 años, entre la UNAM, Hollywood y cinco premios Óscar",
-    "summary": "El director mexicano construyó una carrera que ha transitado México y los grandes escenarios internacionales desde sus primeros filmes hasta la actualidad",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/alfonso-cuaron-celebra-65-anos-entre-la-unam-hollywood-y-cinco-premios-oscar/",
-    "category": "Nación",
-    "date": "2026-11-28 23:43",
-    "image": "",
-    "resumen": "Alfonso Cuarón celebra 65 años con una carrera que va de la UNAM a Hollywood y cinco premios Óscar en su haber. Un recorrido por la vida del director mexicano que conquistó los grandes escenarios internacionales.",
-    "title_en": "Alfonso Cuadron celebrates 65 years, between UNAM, Hollywood and five Óscar Awards",
-    "summary_en": "The Mexican director built a race that has been passing Mexico and the great international scenarios from his first films to today",
-    "resumen_en": "Alfonso Cuadron celebrates 65 years with a race that goes from UNAM to Hollywood and five Óscar awards at his time. A tour of the Mexican director's life that conquered the great international scenarios."
-  },
-  {
-    "title": "América vs Rayados: Marcador final de 2-0 en el Azteca a favor de los norteños",
-    "summary": "El Estadio Banorte será el escenario donde ambos equipos disputarán su pase a la siguiente ronda",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/deportes/2026/11/27/america-vs-rayados-en-vivo-donde-y-a-que-hora-ver-el-partido-de-vuelta-de-los-cuartos-de-final-del-apertura-2026/",
-    "category": "Deportes",
-    "date": "2026-11-28 23:23",
-    "image": "https://www.infobae.com/resizer/v2/O4Q466IQMBHIVM5PNHNHQSSI3I.png?auth=dff316599dbf58e5300c910b54b06755c713800cd85c4ebe373b4b98ca54c882&smart=true&width=2752&height=1536",
-    "resumen": "América y Rayados se juegan el pase a la siguiente ronda en el partido de vuelta de los Cuartos de Final del Apertura 2026. El Estadio Banorte será el escenario del encuentro: aquí te decimos dónde y a qué hora verlo en vivo.",
-    "title_en": "America vs. Rhyadas EN VIVO: Following the minute by minute of the party back of the 4th of Final",
-    "summary_en": "The Banorte Stadium will be the stage where both teams will contest their passing to the next round",
-    "resumen_en": "America and Rayados play the pass to the next round at the back match of the 2026 Opening Final Quartings. The Banorte Stadium will be the stage for the meeting: here we tell you where and at what time to watch them live."
   }
 ];
