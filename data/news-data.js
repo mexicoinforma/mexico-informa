@@ -1,5 +1,265 @@
 window.MEXICO_INFORMA_NEWS = [
   {
+    "title": "Chivas vs Pachuca EN VIVO cuartos de final de vuelta de la liguilla Apertura 2026: Sepúlveda anota para el Rebaño",
+    "summary": "El equipo de Gabriel Milito está obligado a ganar si se quiere mantener en la pelea por el título",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/deportes/2026/11/30/chivas-vs-pachuca-en-vivo-sigue-los-cuartos-de-final-de-vuelta-de-la-liguilla-apertura-2026/",
+    "category": "Deportes",
+    "date": "2026-11-29 20:53",
+    "image": "https://www.infobae.com/resizer/v2/EFBZPXUTYJGI7NXUXCT5MK7XWQ.JPG?auth=f284a942b03a578210de630f98b3cae183bc68882363b04a3cd37c79f2b76872&smart=true&width=5063&height=3234",
+    "resumen": "El Estadio Akron es el escenario donde Chivas y Pachuca definen al tercer semifinalista del Apertura 2026, en el partido de vuelta de los cuartos de final. Los Tuzos llegaron a Guadalajara con ventaja: ganaron 2-1 el partido de ida en su casa, así que un empate o una victoria les bastaba para asegurar su lugar en semifinales. Chivas, el equipo dirigido por Gabriel Milito, estaba obligado a ganar si quería mantenerse en la pelea por el título, y esa obligación se sentía desde el primer minuto en un Akron lleno y con la afición empujando al Rebaño. Antes de este duelo, Rayados y Toluca ya habían clasificado a la siguiente ronda y esperaban conocer a sus rivales, así que el ganador de esta noche se sumaría a ellos en la antesala de la final.\n\nLa eliminatoria se puso cuesta arriba para el Guadalajara desde la ida, y la vuelta empezó con el Rebaño volcado al ataque, buscando el gol que igualara la serie. Al descanso, Chivas ya se había ido con ventaja, y al minuto 56 del segundo tiempo el marcador era de 2-0 a favor del equipo tapatío, con el global 3-2 también a su favor. El segundo gol del partido lo marcó Ricardo Marín al minuto 39, en una jugada que empezó por la banda con Santiago Sandoval y que Marín definió mandando el balón al fondo de la portería. El gol cambió el ánimo del estadio: Chivas ya no solo empataba la serie, la ganaba, y Pachuca estaba obligado a reaccionar.\n\nAntes del gol de Marín, el partido ya había tenido tensión y pausas. Al minuto 44, las acciones se detuvieron para que Alan Bautista recibiera atención médica por protocolo de conmoción, y se agregaron cuatro minutos de compensación al primer tiempo. Pachuca no se rindió y arrancó mejor la parte complementaria: al minuto 48, Salomón Rondón disparó con dirección a portería y el portero Tala Rangel impidió la anotación con una gran atajada; dos minutos después, Kenedy cabeceó un centro al área y de nuevo Rangel salvó a Chivas. Al minuto 56, los Tuzos vivían sus mejores momentos en la cancha, mantenían la pelota y generaban jugadas de ataque, buscando el gol que les devolviera la ventaja en el global y la clasificación. El partido se había convertido en un duelo de nervios: Chivas defendiendo la ventaja con el alma y Pachuca empujando con todo lo que tenía.\n\nLa eliminatoria quedaba abierta y con todo por decidirse en los minutos restantes. Chivas necesitaba sostener su ventaja y Pachuca un solo gol para cambiar el rumbo de la serie, en una noche de liguilla en la que cada jugada podía definir quién sigue en la pelea por el título y quién se despide del torneo. El ganador se unirá a Rayados y a Toluca entre los cuatro mejores del Apertura 2026, y las parejas de semifinales se terminarán de definir cuando se jueguen todas las vueltas de cuartos de final. La cobertura en vivo seguía minuto a minuto las acciones del Akron, donde el Rebaño defendía su ventaja y los Tuzos empujaban por la remontada, con la afición rojiblanca soñando con unas semifinales que hace unas horas parecían lejanas.",
+    "title_en": "Chivas vs pachuca EN VIVO quarter end back from the Liguilla Opening 2026: first time begins",
+    "summary_en": "Gabriel Milito's team's forced to gain if they're to hold onto their title fight.",
+    "resumen_en": "The Akron Stadius is the stage where Chivas and pachuca define the third semifinalist of the 2026 Opening, at the party back of the final quarter. The Tuzo came to Guadalajara with an advantage: they earned 2-1 the one-way match at their house, so a tie or a victory was enough to secure their place in semifinals. Chivas, the team run by Gabriel Milito, was bound to gain if she wanted to stay in the fight for the title, and that obligation felt from the first minute on an Akron full and with his hobby pushing the Reb. Before this duel, Rayados and Toluca had already classified to the next round and they were hoping to meet their Rivals, so tonight's winner would join them at his final stage.\n\nThe phase-out was put up for Guadalajara from the way, and the turn began with the Rebound turned to the attack, looking for the goal that matching the series. At rest, Chivas had already gone with an advantage, and at 56 minutes of the second time the score was 2-0 for the cover, with global 3-2 also for his favor. The second goal of the party was marked by Ricardo Marín at the 39th minute, in a play that began with his band with Santiago Sandoval and that Marín defined by sending his ball to the bottom of his tent. The goal changed the mood of the stadium: Chivas no longer only tied up the series, earned it, and pachuca was forced to react.\n\nBefore Marin's goal, the party had already had tension and pauses. At the 44th minute, actions were stopped for Alan Bautista to get medical care by commotion protocol and four minutes of compensation were added at first time. pachuca did not surrender and better tipped up his supplementary part: at minute 48, Salomon Rondon fired with his way to his doorstep and carrier Tala Rangel prevented his notation with a big shortcut. Two minutes later, Kenedy focused an area centre and again Rangel saved Chivas. At 56 minutes, the Tuzo lived their best moments at the court, held the ball and generated attack plays, looking for the goal that gave them back their advantage at global and classification. The party had become a duel of nerves: Chivas defending the advantage with his soul and pachuca pushing with everything he had.\n\nThe phase-out was open and all but to be decided in the remaining minutes. Chivas needed to hold his lead and pachuca a single goal to change the course of the series, on a leguilla night in which every play could define who's still in the fight for the title and who's fired from the tournament. The winner will join Rayados and Toluca among the best four of the 2026 Opening and the semifinal partners will end up defining as they play all quarter final turns. The live cover followed the actions of the Akron, where the Reband defended its advantage and the Tuzo pitted back and forth with a rough and white hobby dreaming about some semifinals that a few hours ago seemed far."
+  },
+  {
+    "title": "Auto choca contra unidad de transporte público en Iztapalapa; conductora fallece",
+    "summary": "A través de una tarjeta informativa, la Secretaría de Movilidad de la Ciudad de México detalló que el accidente de tránsito ocurrió en el Eje 5 Sur",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/auto-choca-contra-unidad-de-transporte-publico-en-iztapalapa-conductora-fallece/",
+    "category": "Estados",
+    "date": "2026-11-29 20:43",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/UQ3SB5FTKBFO3PAAFAATTEJ5YU.jpg?auth=03a388a43f0c433a1d704e41aa158a4504f35f6d98db6d5da644ce469f5bab83&smart=true&width=500",
+    "title_en": "Auto hit public transport unit at Iztapalapa and drivers die",
+    "summary_en": "Through an information card, the Ministry of Mobility of Mexico City detailed that the traffic incident occurred at South Axis 5"
+  },
+  {
+    "title": "Coparmex pide al INE cerrar la puerta a la sobrerrepresentación \"artificial\"; exige establecer criterios claros y objetivos",
+    "summary": "Por medio de un comunicado, la Confederación Patronal de la República Mexicana dijo que este hecho distorsiona el principio de igualdad del sufragio",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/cartera/coparmex-pide-al-ine-cerrar-la-puerta-a-la-sobrerrepresentacion-artificial-exige-establecer-criterios-claros-y-objetivos/",
+    "category": "Nación",
+    "date": "2026-11-29 20:43",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/C7U5XVWOQRG5LFLPFYRUA5X5FU.jpg?auth=a7cafdbfe1aac915d7d7ffd8f240a2def63e0d3dce1c633efa3a58be0e3fb7bd&smart=true&width=500",
+    "title_en": "Coparmex asks the INE to close the door to \"artificial\" overrepresentation and requires clear and objective criteria",
+    "summary_en": "By means of a statement, the Civil Confederation of the Mexican Republic stated that that fact distorted the principle of equal suffrage"
+  },
+  {
+    "title": "¿Hay suspensión de clases en diciembre por Consejo Técnico?; así quedan las fechas oficiales de la SEP antes del cierre de año",
+    "summary": "Consulta el calendario oficial de la Secretaría de Educación Pública para el ciclo escolar 2026 a 2027, los días de actividad normal y el inicio de las vacaciones de invierno",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/tendencias/hay-suspension-de-clases-en-diciembre-por-consejo-tecnico-asi-quedan-las-fechas-oficiales-de-la-sep-antes-del-cierre-de-ano/",
+    "category": "Nación",
+    "date": "2026-11-29 20:42",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/CAVKKI3K5NGYVCI2YZRSLG35WA.png?auth=b178332252fe78e79090f9caadb9398f56b8fb911dcc2df68526a6f9b476fb82&smart=true&width=500",
+    "title_en": "Do we have a class suspension in December by technical council? That's how we have an official date for the SEP before year's end.",
+    "summary_en": "See the official calendar of the Secretariat of Public Education for the 2026 to 2027 school cycle, regular activity and start of winter leave"
+  },
+  {
+    "title": "Chivas vs. Pachuca: Marcador EN VIVO y goles del partido de cuartos de final de Liga MX",
+    "summary": "Chivas busca remontar ante Pachuca y Cruz Azul sellar su clasificación frente a León. Consulta los horarios y las transmisiones de los partidos de vuelta de los cuartos de final.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/29/liga-mx-en-vivo-resultados-de-los-partidos-de-vuelta-de-cuartos-chivas-pachuca-cruz-azul-leon/",
+    "category": "Deportes",
+    "date": "2026-11-29 20:41",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/93o1QPxeSgTrZIUQrUVy_u71JaM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3CV3KLD63BHCTKAGXFNBPEKFYM.png",
+    "resumen": "Chivas necesita remontar ante Pachuca y Cruz Azul quiere cerrar su clasificación frente al León en los partidos de vuelta de los cuartos de final. Consulta aquí los horarios y dónde verlos en vivo.",
+    "title_en": "Chivas vs. pachuca: Where to see and at what time EN VIVO the quarter back matches of the MX League?",
+    "summary_en": "Chivas wants to get back to Pachuca and Cruz Azul seal his classification with León. Check out the schedule and transmission of the parties back from the final rooms.",
+    "resumen_en": "Chivas needs to get back to pachuca and Cruz Azul wants to close his classification in front of the Lion at the back matches of the final quarter. Check our schedules and place to watch them live."
+  },
+  {
+    "title": "Gobierno de la CDMX refuerza estrategia de atención ante frío extremo y heladas en zonas altas",
+    "summary": "Derivado del frío extremo y las heladas en zonas altas de la Ciudad de México, se refuerza la estrategia integral de atención \"La Ciudad te Cuida y te abraza 2026-2027\", a partir del viernes 27 de noviembre, desplegando al equipo de la SEBIEN y la Secretaría de Gestión Integral del Riesgo y Protección Civil, para ampliar la cobertura de los recorridos…",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/gobierno-cdmx-refuerza-estrategia-atencion-frio-extremo-heladas-zonas-altas-20261129-846415.html",
+    "category": "Estados",
+    "date": "2026-11-29 20:36",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/29/6b0ce0f1bfd2b.jpeg",
+    "title_en": "CDMX's Government strengthens high-end cold and frosted care strategy",
+    "summary_en": "Derived from the extreme cold and frost in high areas of Mexico City, the comprehensive care strategy \"La Ciudad Te Cuida and te abrega 2026-2027,\" as of Friday November 27, deploying to the SEBIEN and to the Secretariat for Comprehensive Risk Management and Civil Protection, to extend the coverage of the tours..."
+  },
+  {
+    "title": "Sakly planea recabar hasta 1,200 millones de pesos con dos bonos",
+    "summary": "La compañía destinará los recursos de estas colocaciones para el refinanciamiento de pasivos previamente adquiridos.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/mercados/sakly-planea-recabar-1-200-millones-pesos-dos-bonos-20261129-846413.html",
+    "category": "Economía",
+    "date": "2026-11-29 20:36",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/11/09/69114b74be698.jpeg",
+    "title_en": "Sakly plans to get up to 1.2 billion pesos with two bonds",
+    "summary_en": "The company will assign the resources of these locations for refinancing previously acquired liabilities."
+  },
+  {
+    "title": "Grupo Radio Centro anuncia alianza contra el abuso infantil tras denuncia de Ximena Santaolalla",
+    "summary": "Grupo Radio Centro reconoció el testimonio de Ximena Santaolalla y anunció la creación de una alianza contra la violencia hacia menores, a través de un programa permanente que operará desde enero de 2027. Esto ocurre luego de que la escritora mexicana Ximena Santaolalla hiciera públicos los abusos sexuales que sufrió durante nueve años por parte […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/11/29/grupo-radio-centro-alianza-contra-abuso-infantil-denuncia-ximena-santaolalla.html",
+    "category": "Seguridad",
+    "date": "2026-11-29 20:28",
+    "image": "",
+    "title_en": "Grupo Radio Centro Announces Alliance against Child Abuse after Ximena Santaolalla's Reported",
+    "summary_en": "Grupo Radio Centro recognized Ximena Santaolalla's testimony and announced the creation of an alliance against violence against children through a continuous program that will have been operating since January 2027. That happened after Mexican writer Ximena Santaolalla made public the sexual abuses she suffered for 9 years by [...]"
+  },
+  {
+    "title": "EN VIVO | Bloqueos y manifestaciones 29 de noviembre: se restablece la circulación en Reforma, Patriotismo y Circuito Interior tras Ciclotón",
+    "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/29/en-vivo-bloqueos-y-manifestaciones-29-de-noviembre/",
+    "category": "Nación",
+    "date": "2026-11-29 20:26",
+    "image": "https://www.infobae.com/resizer/v2/FKT7YVAIRNBKDLRCIVXJAMJGDU.jpg?auth=05b346f0708b4e5581b19755aa891ef944fdee73a3680ed9a968edaa24ecf428&smart=true&width=1920&height=1080",
+    "title_en": "EN VIVO-124, Blocks and Protests November 29: Reestablished circulation in Reformation, Patriotism and Internal Circuit after Cycloton",
+    "summary_en": "Keep up with real-time information about occurring in the Valle de México"
+  },
+  {
+    "title": "Cruz Azul vs León EN VIVO; sigue el minuto a minuto del partido de vuelta de los cuartos de final",
+    "summary": "El Cruz Azul juega en casa con una gran ventaja sobre el León, que luce sentenciado",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/cruz-azul-vs-leon-en-vivo-sigue-el-minuto-a-minuto-del-partido-de-vuelta-de-los-cuartos-de-final/",
+    "category": "Deportes",
+    "date": "2026-11-29 20:24",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/D4O5AFTKJBAABIAZ5WZYVKQFX4.jpg?auth=4660959140632b8d245e39d9e917e0839de17b900412a8d871486cc325007f4c&smart=true&width=500",
+    "title_en": "Blue Cross vs. Lion EN VIVO, following the minute by minute of the party back from the final quarter",
+    "summary_en": "The Blue Cross plays at home with a great advantage over the Lion, that looks sentenced"
+  },
+  {
+    "title": "INE pone sobre la mesa el reparto de diputados plurinominales: ¿Qué reglas discutirá este lunes?",
+    "summary": "El INE analizará cómo será el reparto de diputados plurinominales para las elecciones de 2027, ante los reclamos de oposición y la propuesta de Morena de eliminarlos.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/ine-pone-sobre-la-mesa-el-reparto-de-diputados-plurinominales-que-reglas-discutira-este-lunes/",
+    "category": "Política",
+    "date": "2026-11-29 20:23",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/VY947HNy9_vJjF0VSblIqZPS3qk=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JZBD4UKDHNGJZCUEZARDTFQ254.jpg",
+    "title_en": "INN puts to the table the distribution of plurinominal deputies: What rules will you discuss this Monday?",
+    "summary_en": "The INE will discuss how the distribution of plurinominal deputies will be for the 2027 elections, face opposition challenges and Brunette's proposal to eliminate them."
+  },
+  {
+    "title": "Temblor hoy en México 29 de noviembre de 2026: Se registran 19 sismos este domingo por la tarde",
+    "summary": "",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/29/temblor-hoy-en-mexico-noticias-actividad-sismica-29-de-noviembre-de-2026/",
+    "category": "Nación",
+    "date": "2026-11-29 20:14",
+    "image": "https://www.infobae.com/resizer/v2/FRALXZ6MDFAQZBY4IKR3FB6TBY.jpg?auth=aaed1e58cab45d918e75e9c68d26d5d0d989f04b6e71d2cc696a2ff6195049fa&smart=true&width=1920&height=1080",
+    "resumen": "Sigue aquí la actividad sísmica de este domingo 29 de noviembre en México, con las noticias y actualizaciones del día sobre los temblores registrados en el país.",
+    "title_en": "Today's earthquake in Mexico: news seismic activity November 29, 2026",
+    "resumen_en": "The seismic activity of this Sunday November 29th in Mexico remains here with news and updates of the day about the quakes registered in the country."
+  },
+  {
+    "title": "Christian Nodal reaparece en concierto de Edén Muñoz tras anunciar su retiro de los escenarios en México",
+    "summary": "El cantante sorprende al público de la Arena Guadalajara apenas días después de despedirse de los escenarios mexicanos, mientras sostiene un litigio con su padre por el control de su nombre artístico",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/30/christian-nodal-reaparece-en-concierto-de-eden-munoz-tras-anunciar-su-retiro-de-los-escenarios-en-mexico/",
+    "category": "Cultura",
+    "date": "2026-11-29 20:05",
+    "image": "https://www.infobae.com/resizer/v2/EASYAA2HSRARFLJDKGXN3LMXYE.jpg?auth=2de6f2de18f80365aba6b3a46cc05f47b73818ba553593fed8341e12829b300a&smart=true&width=1200&height=675",
+    "title_en": "Christian Nodal Reappears at Edén Muñoz's concert after announcing his retirement from Mexico's stage",
+    "summary_en": "The singer surprising the public of the Arena Guadalajara just days after his farewell to Mexican stage while his father holds a dispute with his father for his artistic name's control"
+  },
+  {
+    "title": "Primera tormenta invernal deja más de 61.5 millones de metros cúbicos de lluvia en CDMX; no hay afectaciones",
+    "summary": "La Secretaría de Gestión Integral del Agua dio a conocer que sus brigadas atendieron 100% de encharcamientos registrados en alcaldías",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/primera-tormenta-invernal-deja-mas-de-615-millones-de-metros-cubicos-de-lluvia-en-cdmx-no-hay-afectaciones/",
+    "category": "Medio Ambiente",
+    "date": "2026-11-29 19:58",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/WMSYYRVX2RCO7IRKKTJ2LLWPGQ.jpg?auth=7dbfbbe2abfb37c7005b3d1e1536bf5380da425e392ccc7319ccd4f08c780750&smart=true&width=500",
+    "title_en": "First winter storm leaves more than 61.5 million cubic metres of rain at CDMX. No damage",
+    "summary_en": "The Secretariat of Comprehensive Water Management reported that its brigades responded to 100% of challenges registered at mayors"
+  },
+  {
+    "title": "Coyoacán rehabilita y restaura Puente de Panzacola; data de la época virreinal",
+    "summary": "De acuerdo con la alcaldía, las labores son autorizadas y supervisadas por el Instituto Nacional de Antropología e Historia (INAH)",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/coyoacan-rehabilita-y-restaura-puente-de-panzacola-data-de-la-epoca-virreinal/",
+    "category": "Nación",
+    "date": "2026-11-29 19:55",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/3YSCOKH2OBAXTL4EMWIQPKVIG4.jpg?auth=07a1f7e8d732da01daaed5347a05f4431dab4fe677028c2c1c58ba7c852cb440&smart=true&width=500",
+    "title_en": "Coyoacan Rehabilitates and Reforms Panzacola Bridge and dates from the Vireinal Age",
+    "summary_en": "According to the mayor's office, jobs are authorized and monitored by the National Institute of Anthropology and History (INAH)"
+  },
+  {
+    "title": "Aficionados del América se ponen agresivos tras victoria de Monterrey; se registran peleas en el estadio",
+    "summary": "La eliminación del América ante Monterrey terminó con una pelea entre aficionados en el Estadio Banorte y la detención de 23 personas por otra riña.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/29/aficionados-del-america-se-ponen-agresivos-tras-victoria-de-monterrey-se-registran-peleas-en-el-estadio/",
+    "category": "Deportes",
+    "date": "2026-11-29 19:55",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/JGegicexJuoX9gQA8nrDJEMFmtg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/I7Q72OOUKRAYLJ4PADLFHXXYUY.jpg",
+    "title_en": "Fans from the Americas get aggressive after Monterrey's victory and fight at the stadium",
+    "summary_en": "The elimination of the Americas before Monterrey ended with an amateurs fight at Banorte Stadium and the detention of 23 people by another fight."
+  },
+  {
+    "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 29 de noviembre: Cercan al Cártel de Los Reyes en Michoacán",
+    "summary": "Sigue en Infobae México las noticias más importantes sobre los acontecimientos violentos que ocurren en el país",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/29/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-29-de-noviembre/",
+    "category": "Seguridad",
+    "date": "2026-11-29 19:51",
+    "image": "https://www.infobae.com/resizer/v2/J3GQBBYN25CVFMSHFD3PKI67DA.jpg?auth=276f0aef41d8141b4be5ed6e5b822c6eb8464103e1f3283ace13551d9a58e3f2&smart=true&width=3200&height=2225",
+    "title_en": "EN VIVO) 124; Security, drug trafficking and crime in Mexico today November 29: They are at the Los Reyes cartel at Michoacan",
+    "summary_en": "The most important news about violent events occurring in Mexico remains at Infantae Mexico"
+  },
+  {
+    "title": "Acusan en EEUU a un ciudadano mexicano de matar a un detective mientras manejaba ebrio",
+    "summary": "Raul Jonathan Espinoza Martinez conducía ebrio en sentido contrario durante Acción de Gracias, cuando colisionó contra el automóvil del oficial Alan Smith, quien perdió la vida",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/30/acusan-en-eeuu-a-un-ciudadano-mexicano-de-matar-a-un-detective-mientras-manejaba-ebrio/",
+    "category": "Nación",
+    "date": "2026-11-29 19:50",
+    "image": "https://www.infobae.com/resizer/v2/JL4BUM5JLNBZZND4OMYAD4CDI4.jpg?auth=21b75049ab31525803a1acaed9e272fa9adc82e3e3da3f9d367365f4cb1b106a&smart=true&width=1920&height=1080",
+    "title_en": "A Mexican citizen was accused of killing a detective while driving drunk",
+    "summary_en": "Raul Jonathan Espinoza Martinez was leading drunk to the contrary during Thanksgiving, while colliding with the car of Officer Alan Smith, who lost his life"
+  },
+  {
+    "title": "Toro escapa de la Feria Yucatán Xmatkuil 2026 y causa alarma entre asistentes; suman tres casos durante evento",
+    "summary": "Según imágenes difundidas en redes sociales, el animal presuntamente salió del área del lienzo charro y deambuló de forma libre",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/toro-escapa-de-la-feria-yucatan-xmatkuil-2026-y-causa-alarma-entre-asistentes-suman-tres-casos-durante-evento/",
+    "category": "Tecnología",
+    "date": "2026-11-29 19:45",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/E6Q4F34EXRDLBB4S7OG6HIIQAE.jpg?auth=bd98a55e499b0d43093087d28ca816a61012465e98f0cc08803612d7c63d3fb3&smart=true&width=500",
+    "title_en": "Toro escapes from the Yucatan fair Xmatkuil 2026 and causes alarm among attendees and adds up to three cases during an event",
+    "summary_en": "According to images published on social networks, the animal allegedly came out of the area of the charro canvas and wanked free"
+  },
+  {
+    "title": "¿Realmente podría nevar en la CDMX?; esto dice la ciencia respecto a la altitud de la capital",
+    "summary": "Aunque la posibilidad existe, la caída de nieve en la zona urbana de la Ciudad de México es un fenómeno extremadamente inusual",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/tendencias/realmente-podria-nevar-en-la-cdmx-esto-dice-la-ciencia-respecto-a-la-altitud-de-la-capital/",
+    "category": "Estados",
+    "date": "2026-11-29 19:39",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/RZ27VB6F65AANG7YC5XX6TNNRQ.png?auth=5b7d3e99df7b3ba6918eed8f27861ad91948a1a4a95081ec03ac15066254793b&smart=true&width=500",
+    "title_en": "Can it really snow at the CDMX? That's what science says about the altitude of the capital",
+    "summary_en": "Although the possibility exists, snow fall in Mexico City's urban area is an extremely unusual phenomenon"
+  },
+  {
+    "title": "VIDEO: Ernesto Zedillo muestra su faceta ciclista a sus 74 años; está por cumplir 75",
+    "summary": "El expresidente de México fue captado por su hijo mientras practicaba ciclismo de montaña. Zedillo cumplirá 75 años el próximo 27 de diciembre.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/video-ernesto-zedillo-muestra-su-faceta-ciclista-a-sus-74-anos-esta-por-cumplir-75/",
+    "category": "Economía",
+    "date": "2026-11-29 19:35",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/18OtfYChTU3qO5XRCeVQDuG9HiE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/NTZ6XJXZHJHZLCGCT37HV5VM4Q.jpg",
+    "title_en": "VIDEO: Ernesto Zedillo shows his biker face at his age 74 and his age's about to turn 75",
+    "summary_en": "The former president of Mexico was caught by his son while performing mountain biking. Zedillo will be 75 next December 27."
+  },
+  {
+    "title": "¿Prohibido bañarse esta semana? Dos frentes fríos afectarán a México con lluvias y heladas de -10 grados",
+    "summary": "Las bajas temperaturas en México afectarán especialmente a estados del norte y con costas en el Golfo de México.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/mexico-espera-dos-frentes-frios-esta-semana-asi-estara-el-pronostico-de-heladas-y-lluvias/",
+    "category": "Economía",
+    "date": "2026-11-29 19:21",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/AaMJ5v1Qbu7I4kG-r0z3FLTgoU0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/CJLE45VIGZHLHAWGXQONH6B77I.jpg",
+    "resumen": "México se prepara para una semana de frío intenso, lluvias fuertes y hasta nieve en algunas sierras. El Servicio Meteorológico de la Comisión Nacional del Agua informó que la primera tormenta invernal de la temporada ya se debilitó a una vaguada en niveles medios y altos de la atmósfera, pero el frente frío 9 ya ingresó este domingo 29 de noviembre y el frente frío 10 entrará el miércoles 2 de diciembre junto con una circulación ciclónica en niveles medios y altos. Entre los dos sistemas, buena parte del país sentirá el invierno de golpe.\n\nEl frente frío 9 afecta principalmente el norte de México y en los próximos días se desplazará sobre el noreste y oriente. Su masa de aire frío generará un evento de norte con rachas de viento de hasta 80 kilómetros por hora, y Tamaulipas y Veracruz serán de los estados más afectados. Se espera que su desplazamiento sobre el Golfo de México ocurra el martes 1 de diciembre, cuando interactúe con una vaguada en niveles medios y altos de la atmósfera, por lo que Veracruz, Oaxaca, Chiapas, Tabasco, Campeche, Yucatán y Quintana Roo recibirán lluvias fuertes.\n\nEl frente frío 10 llegará con más agua. A partir del miércoles 2 de diciembre se prevén lluvias intensas en Baja California, muy fuertes en Sonora, fuertes en Baja California Sur, algunos chubascos en Chihuahua y Sinaloa, así como caída de nieve y aguanieve desde ese día. El miércoles 2 será el peor día de las lluvias: se esperan lluvias muy fuertes con puntuales intensas de 75 a 150 milímetros en Sonora, Chihuahua y Sinaloa; lluvias fuertes con puntuales muy fuertes de 50 a 75 milímetros en Baja California y Durango; chubascos con lluvias puntuales fuertes de 25 a 50 milímetros en Baja California Sur; intervalos de chubascos de 5 a 25 milímetros en Veracruz, Oaxaca, Chiapas, Tabasco, Campeche, Yucatán y Quintana Roo; y lluvias aisladas de 0.1 a 5 milímetros en Coahuila y Nayarit, con probabilidad de caída de nieve o aguanieve en las sierras de Sonora y Chihuahua. La Ciudad de México y el Estado de México únicamente esperan chubascos aislados el lunes 30 de noviembre.\n\nLas temperaturas más bajas se registrarán en las mañanas. De acuerdo con Conagua, entre el lunes y el miércoles las zonas serranas de Chihuahua y Durango esperan mínimas de menos 10 a menos 5 grados; las zonas serranas de Baja California, Sonora y Estado de México, de menos 5 a 0 grados; y las zonas serranas de Coahuila, Nuevo León, San Luis Potosí, Zacatecas, Aguascalientes, Jalisco, Michoacán, Guanajuato, Querétaro, Hidalgo, Tlaxcala, Ciudad de México, Morelos, Puebla, Veracruz y Oaxaca, de 0 a 5 grados con posibles heladas. La recomendación es abrigarse bien, proteger a niños y adultos mayores, resguardar las tuberías y mantenerse atentos a los avisos de Protección Civil y de Conagua, porque esta semana el frío no dará tregua.",
+    "title_en": "No bathing this week? Two cold fronts will affect Mexico with rain and frost of -10 degrees",
+    "summary_en": "The low temperatures in Mexico will especially affect states of the north and with coasts in the Gulf of Mexico.",
+    "resumen_en": "Mexico prepares for a week of intense cold, heavy rain and even snow in some saws. The National Water Commission's Weather Service reported that the first winter storm of the season was already weakened to a vague at medium and high levels of the atmosphere, but cold front 9 entered this Sunday, November 29 and cold front 10 will enter Wednesday, December 2 with a cyclonic circulation at medium and high levels. Between the two systems, much of the country will feel winter at once.\n\nThe cold front 9 mainly affects northern Mexico and will be moved to the northeast and east in the next few days. Its cold air mass will generate an event from North with wind pits up to 80 km an hour and Tamaulipas and Veracruz will be from the most affected states. It is expected that its displacement onto the Gulf of Mexico will occur on Tuesday, December 1, as it interacts with an avaguada at medium and high levels of the atmosphere, so that Veracruz, Oaxaca, Chiapas, Tabasco, Campeche, Yucatan and Quintana Roo will get heavy rain.\n\nThe cold front 10 will come with more water. From Wednesday, December 2, we have been planning heavy rain in Baja California, very strong in Sonora, strong in Baja California Sur, some hot spots in Chihuahua and Sinaloa as well as snow and water fall from that day. Wednesday will be the worst day of the rain: very strong rain with intense spots of 75 to 150 mm in Sonora, Chihuahua and Sinaloa, strong rain with very strong spots of 50 to 75 mm in Baja California and Durango, hot spots with high points of rain of 25 to 50 mm in Baja California South and hot spots of 5 to 25 mm in Veracruz, Oaxaca, Chiapas, Tabasco, Campeche, Yucatan and Quintana Roo, and isolated rain from 0.1 to 5 mm in Coahuila and Nayarit, with a probability of falling from and from Argentina and from Argentina. The Mexico City and the State of Mexico are only waiting for insulates on Monday, November 30.\n\nThe lower temperatures will be recorded in the mornings. According to Conagua, between Monday and Wednesday the Serbian zones of Chihuahua and Durango have been expecting minimum from less than 10 to less than 5 degrees, and the Serbian zones of Baja California, Sonora and Estados de México from less than 5 to 0 degrees and the Serbian zones of Coahuila, Nuevo León, San Luis Potosí, Zacatecas, Aguascalientes, Jalisco, Michoacan, Guanajuato, Querétaro, Hidalgo, Tlaxcala, Ciudad de México, Morelos, Puebla, Veracruz and Oaxaca have been found to 5 degrees. The recommendation is to have a good care, to protect children and older persons, to secure pipes and to keep an eye on Civil and Conagua Protection warnings, because this week cold will give no truce."
+  },
+  {
+    "title": "André Jardine se queda sin equipo; ¿regresa a la Liga MX?",
+    "summary": "El técnico brasileño habría sido despedido por perder su último juego",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/andre-jardine-se-queda-sin-equipo-regresa-a-la-liga-mx/",
+    "category": "Deportes",
+    "date": "2026-11-29 19:18",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/RL5OFVQDUFEN3MWAITYI3FNBZA.jpg?auth=6ac9c9488c88a64d492f64028dfe65eaf86c930152771bf97f21787251f5fe95&smart=true&width=500",
+    "title_en": "André Jardines runs out of equipment.",
+    "summary_en": "The Brazilian technician would have been fired for losing his last game"
+  },
+  {
     "title": "Resultados del Sorteo Zodiaco Especial 1770 de la Lotería Nacional domingo 29 de noviembre: Premio mayor y ganadores",
     "summary": "MÉXICO.- La Lotería Nacional para la Asistencia Pública realizará este domingo 29 de noviembre de 2026 el Sorteo Zodiaco Especial 1770, con un billete dedicado a Puebla, “el Estado de las Montañas”. El Sorteo Zodiaco Especial se realiza un domingo al mes y ofrece una recompensa mayor. Además, conserva el tradicional y formato inspirado en los doce signos…",
     "source": "Diario de Yucatán",
@@ -7,21 +267,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-11-29 19:09",
     "image": "",
+    "resumen": "Este domingo 29 de noviembre de 2026 se celebra el Sorteo Zodiaco Especial 1770 de la Lotería Nacional para la Asistencia Pública, una de las citas más esperadas del mes para quienes siguen los sorteos en México. El billete de esta edición está dedicado a Puebla, presentado como «el Estado de las Montañas», y el sorteo se realiza en vivo a las 20:00 horas. El formato del Zodiaco se juega un domingo al mes y conserva su sello inconfundible: los doce signos zodiacales, que lo han convertido en uno de los sorteos más populares de la Lotería Nacional, porque cada participante juega con su número y con su signo.\n\nLa bolsa total de este sorteo asciende a 43 millones 384 mil 300 pesos, con un Premio Mayor de 11 millones de pesos en una serie. En total se reparten 22 mil 622 premios y reintegros: 600 son premios directos, visibles en las Listas de Premios, y 20 mil 799 son reintegros, marcados en la parte inferior derecha de esas listas. El premio principal es para el número y el signo zodiacal que se den a conocer durante el evento, así que la suerte depende de acertar la combinación completa que salga de la urna.\n\n¿Cuánto se puede ganar? Con un cachito, que cuesta 35 pesos, el premio es de 550 mil pesos, mientras que con una serie completa, de 700 pesos, el ganador se lleva los 11 millones del Premio Mayor. Quien resulte ganador tiene un plazo de 60 días para reclamar su premio, y debe saber que no recibirá la suma completa: las autoridades tributarias descuentan por ley una parte del monto. Para revisar los resultados, la Lotería Nacional publica la lista de premios en su sitio oficial y cuenta con un buscador de boletos para comprobar cada cachito.\n\nLos sorteos de la Lotería Nacional se reparten a lo largo de la semana: el Sorteo Mayor se juega los martes, el Sorteo Superior los viernes y el Sorteo del Zodiaco los domingos, con su calendario disponible en el portal oficial. Los cachitos se venden en las sucursales de la Lotería Nacional y también en línea, y un lote aleatorio de números de este sorteo se encuentra a la venta exclusivamente por medios electrónicos. Para miles de personas en todo el país, el sorteo del domingo es un ritual familiar: revisar el número, cruzar los dedos por el signo y soñar, aunque sea por unas horas, con lo que cambiaría una vida con el premio mayor.",
     "title_en": "Results of Special Zodiac Sorting 1770 from the National Lottery Sunday November 29th: jackpot and winners",
     "summary_en": "MÉXICO.- The National Lottery for Public Assistance will conduct the Special Zodiac Sorting 1770 with a ticket dedicated to Puebla, \"The State of the Mountains.\" The Special Zodiac Sorting takes place on a Sunday and offers a higher reward. Also, it retains the traditional and format inspired by the twelve signs...",
-    "resumen": "Este domingo 29 de noviembre de 2026 se celebra el Sorteo Zodiaco Especial 1770 de la Lotería Nacional para la Asistencia Pública, una de las citas más esperadas del mes para quienes siguen los sorteos en México. El billete de esta edición está dedicado a Puebla, presentado como «el Estado de las Montañas», y el sorteo se realiza en vivo a las 20:00 horas. El formato del Zodiaco se juega un domingo al mes y conserva su sello inconfundible: los doce signos zodiacales, que lo han convertido en uno de los sorteos más populares de la Lotería Nacional, porque cada participante juega con su número y con su signo.\n\nLa bolsa total de este sorteo asciende a 43 millones 384 mil 300 pesos, con un Premio Mayor de 11 millones de pesos en una serie. En total se reparten 22 mil 622 premios y reintegros: 600 son premios directos, visibles en las Listas de Premios, y 20 mil 799 son reintegros, marcados en la parte inferior derecha de esas listas. El premio principal es para el número y el signo zodiacal que se den a conocer durante el evento, así que la suerte depende de acertar la combinación completa que salga de la urna.\n\n¿Cuánto se puede ganar? Con un cachito, que cuesta 35 pesos, el premio es de 550 mil pesos, mientras que con una serie completa, de 700 pesos, el ganador se lleva los 11 millones del Premio Mayor. Quien resulte ganador tiene un plazo de 60 días para reclamar su premio, y debe saber que no recibirá la suma completa: las autoridades tributarias descuentan por ley una parte del monto. Para revisar los resultados, la Lotería Nacional publica la lista de premios en su sitio oficial y cuenta con un buscador de boletos para comprobar cada cachito.\n\nLos sorteos de la Lotería Nacional se reparten a lo largo de la semana: el Sorteo Mayor se juega los martes, el Sorteo Superior los viernes y el Sorteo del Zodiaco los domingos, con su calendario disponible en el portal oficial. Los cachitos se venden en las sucursales de la Lotería Nacional y también en línea, y un lote aleatorio de números de este sorteo se encuentra a la venta exclusivamente por medios electrónicos. Para miles de personas en todo el país, el sorteo del domingo es un ritual familiar: revisar el número, cruzar los dedos por el signo y soñar, aunque sea por unas horas, con lo que cambiaría una vida con el premio mayor."
-  },
-  {
-    "title": "Chivas vs Pachuca EN VIVO cuartos de final de vuelta de la liguilla Apertura 2026: empieza el primer tiempo",
-    "summary": "El equipo de Gabriel Milito está obligado a ganar si se quiere mantener en la pelea por el título",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/deportes/2026/11/30/chivas-vs-pachuca-en-vivo-sigue-los-cuartos-de-final-de-vuelta-de-la-liguilla-apertura-2026/",
-    "category": "Deportes",
-    "date": "2026-11-29 19:07",
-    "image": "https://www.infobae.com/resizer/v2/5NRMLC5MCVF3XPEWFN3I7YZ2RM.jpg?auth=6b45d069c5198f46c5d489e0ed0c12ddfc885a8131cd6ac668da23e0236d426f&smart=true&width=6727&height=4485",
-    "title_en": "Chivas vs pachuca EN VIVO quarter end back from the Liguilla Opening 2026: first time begins",
-    "summary_en": "Gabriel Milito's team's forced to gain if they're to hold onto their title fight.",
-    "resumen": "El Estadio Akron es el escenario donde Chivas y Pachuca definen al tercer semifinalista del Apertura 2026, en el partido de vuelta de los cuartos de final. Los Tuzos llegaron a Guadalajara con ventaja: ganaron 2-1 el partido de ida en su casa, así que un empate o una victoria les bastaba para asegurar su lugar en semifinales. Chivas, el equipo dirigido por Gabriel Milito, estaba obligado a ganar si quería mantenerse en la pelea por el título, y esa obligación se sentía desde el primer minuto en un Akron lleno y con la afición empujando al Rebaño. Antes de este duelo, Rayados y Toluca ya habían clasificado a la siguiente ronda y esperaban conocer a sus rivales, así que el ganador de esta noche se sumaría a ellos en la antesala de la final.\n\nLa eliminatoria se puso cuesta arriba para el Guadalajara desde la ida, y la vuelta empezó con el Rebaño volcado al ataque, buscando el gol que igualara la serie. Al descanso, Chivas ya se había ido con ventaja, y al minuto 56 del segundo tiempo el marcador era de 2-0 a favor del equipo tapatío, con el global 3-2 también a su favor. El segundo gol del partido lo marcó Ricardo Marín al minuto 39, en una jugada que empezó por la banda con Santiago Sandoval y que Marín definió mandando el balón al fondo de la portería. El gol cambió el ánimo del estadio: Chivas ya no solo empataba la serie, la ganaba, y Pachuca estaba obligado a reaccionar.\n\nAntes del gol de Marín, el partido ya había tenido tensión y pausas. Al minuto 44, las acciones se detuvieron para que Alan Bautista recibiera atención médica por protocolo de conmoción, y se agregaron cuatro minutos de compensación al primer tiempo. Pachuca no se rindió y arrancó mejor la parte complementaria: al minuto 48, Salomón Rondón disparó con dirección a portería y el portero Tala Rangel impidió la anotación con una gran atajada; dos minutos después, Kenedy cabeceó un centro al área y de nuevo Rangel salvó a Chivas. Al minuto 56, los Tuzos vivían sus mejores momentos en la cancha, mantenían la pelota y generaban jugadas de ataque, buscando el gol que les devolviera la ventaja en el global y la clasificación. El partido se había convertido en un duelo de nervios: Chivas defendiendo la ventaja con el alma y Pachuca empujando con todo lo que tenía.\n\nLa eliminatoria quedaba abierta y con todo por decidirse en los minutos restantes. Chivas necesitaba sostener su ventaja y Pachuca un solo gol para cambiar el rumbo de la serie, en una noche de liguilla en la que cada jugada podía definir quién sigue en la pelea por el título y quién se despide del torneo. El ganador se unirá a Rayados y a Toluca entre los cuatro mejores del Apertura 2026, y las parejas de semifinales se terminarán de definir cuando se jueguen todas las vueltas de cuartos de final. La cobertura en vivo seguía minuto a minuto las acciones del Akron, donde el Rebaño defendía su ventaja y los Tuzos empujaban por la remontada, con la afición rojiblanca soñando con unas semifinales que hace unas horas parecían lejanas."
+    "resumen_en": "On Sunday November 29, 2026, the Special Zodiac Sorting 1770 of the National Lottery for Public Assistance was held, one of the most awaited dates of the month for those following the Sortings in Mexico. The ticket for this issue is dedicated to Puebla, presented as \"The State of the Mountains,\" and the drawing takes place live at 8: 00 p.m. The format of the Zodiac will be played on a Sunday and will preserve its clear seal: the twelve Zodiac signs, that have made it one of the most popular draws of the National Lotteries, because each participant plays with his number and sign.\n\nThe total stock exchange of this draw amounts to 43 million 384 thousand 300 pesos with an 11 million pesos jackpot in a series. A total of 22,000 622 awards and reintegrations are awarded: 600 are direct prizes, visible at the prize lists, and 20,000 799 are reintegrations, marked at the bottom right of those lists. The main prize is for the number and zodiac sign that are made known during the event, so luck depends on matching the complete combination that comes out of the urn.\n\nHow much can you gain? With a picket, with 35 pesos, the prize is 550,000 pesos while with a complete series of 700 pesos, the winner takes 11 million of the jackpot. A winner has a 60-day term to claim his prize and should be aware that his or her full sum will be paid: tax authorities have a share of the amount by law. To review the results, the National Lottery publishes the list of awards at its official site and has a ticket search machine to check every pat.\n\nThe National Lottery draws are distributed throughout the week: The Major Sorting takes place on Tuesdays, the Highest Sorting on Fridays and the Zodiac Sorting on Sundays with its schedule available from the official portal. The cachits are sold at branches of the National Lotteries and also online, and a random batch of numbers of this draw are available for sale exclusively by electronic means. For thousands of people throughout the country, Sunday's draw is a family ritual: to check the number, to cross his fingers by sign and to dream, even for a few hours, with what would change a life with the jackpot."
   },
   {
     "title": "Alberto Núñez Feijóo gana en España: así reaccionaron políticos mexicanos",
@@ -31,22 +280,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-11-29 19:06",
     "image": "https://www.infobae.com/resizer/v2/XABVA2HFLBA47C7VI5U42LWKSM.jpg?auth=2424ca0f2d7b3470c54c7474756dfbdb9016babe6221005593a60ab8883bc65d&smart=true&width=1920&height=1080",
+    "resumen": "El Partido Popular de Alberto Núñez Feijóo ganó las elecciones generales de España de este 29 de noviembre con 134 diputados y, junto con el avance de Vox, superó la mayoría absoluta necesaria para poner fin a ocho años de gobierno de Pedro Sánchez. Con el 80 por ciento de las actas contabilizadas, el partido dio por certificada su victoria en redes sociales con el mensaje de que el PP iba a ganar las elecciones y Núñez Feijóo iba a ser presidente del Gobierno de España. Minutos después, Sánchez llamó por teléfono al candidato popular para felicitarlo, según fuentes del PP, en una conversación entre el presidente del Gobierno y el jefe de la oposición que no ocurría desde hacía dos años.\n\nLos números explican el tamaño del cambio. El PP obtuvo tres escaños menos que en 2023, pero Vox sumó 19 representantes adicionales, una combinación que dejó sin opciones de gobierno al bloque progresista, pues hace tres años Feijóo se había quedado a cuatro diputados de poder formar gobierno. La jornada registró una participación de 68.15 por ciento a las 18:00 horas locales, superior al récord previo de 1993, y el PP esperaba que esa movilización ayudara a contener los llamados del PSOE y del Frente Amplio a concentrar el voto progresista. Feijóo emitió su voto en el IES Ramiro de Maeztu, la escuela en la que estudió Sánchez, y afirmó que podía haber un antes y un después de la política española, porque los españoles iban a decidir el futuro, el destino y la orientación de España no solo para los próximos cuatro años, sino probablemente para la próxima década.\n\nEl resultado abre la posibilidad de que la extrema derecha entre al gobierno español por primera vez desde el retorno del país a la democracia tras la muerte de Francisco Franco, hace cinco décadas, aunque esa opción depende de los acuerdos para formar el nuevo Ejecutivo. La diputada del PP por Madrid, Cayetana Álvarez de Toledo, valoró los datos previos al escrutinio y declaró que eran buenos datos para la democracia.\n\nEn México, las reacciones de la oposición no se hicieron esperar. Alejandro «Alito» Moreno, presidente del PRI, felicitó al pueblo de España por una jornada democrática que, según afirmó, registra la segunda participación electoral más alta de su historia, y sostuvo que México y España comparten lazos históricos, culturales y de amistad que deben fortalecerse mediante el diálogo, el respeto y la cooperación. La diputada del PAN Kenia López Rabadán celebró el resultado, afirmó que la derecha ganó y que Núñez Feijóo será presidente acompañado por Cayetana Álvarez de Toledo en el Congreso, y aprovechó para señalar que en México deben atenderse la sobrerrepresentación legislativa y la falta de elección de la presidencia del INE con perspectiva institucional, porque «cooptar al árbitro electoral no es democrático». También vinculó la alternancia en España con señalamientos de corrupción contra integrantes de la izquierda gobernante, irregularidades en contratos públicos y abusos en el ejercicio del poder, y añadió que la democracia depende de que los ciudadanos puedan premiar o castigar a sus gobernantes mediante el voto libre. Felipe Calderón felicitó a la diputada Cayetana con un «¡Que viva España!», el empresario Ricardo Salinas Pliego celebró lo que describió como un triunfo de la derecha, afirmó que la participación ciudadana alcanzó 80 por ciento y felicitó a Santiago Abascal y a los españoles, mientras que Acción Nacional felicitó al Partido Popular y señaló que ambas fuerzas comparten los valores de libertad, democracia y defensa de las familias, y Margarita Zavala escribió: «Felicidades España. La democracia se abre paso».",
     "title_en": "Alberto Núñez Feijóo wins in Spain: Mexican politicians responded",
     "summary_en": "The People's Party exceeded an absolute majority with Vox and put an end to eight years of Pedro Sánchez's rule",
-    "resumen": "El Partido Popular de Alberto Núñez Feijóo ganó las elecciones generales de España de este 29 de noviembre con 134 diputados y, junto con el avance de Vox, superó la mayoría absoluta necesaria para poner fin a ocho años de gobierno de Pedro Sánchez. Con el 80 por ciento de las actas contabilizadas, el partido dio por certificada su victoria en redes sociales con el mensaje de que el PP iba a ganar las elecciones y Núñez Feijóo iba a ser presidente del Gobierno de España. Minutos después, Sánchez llamó por teléfono al candidato popular para felicitarlo, según fuentes del PP, en una conversación entre el presidente del Gobierno y el jefe de la oposición que no ocurría desde hacía dos años.\n\nLos números explican el tamaño del cambio. El PP obtuvo tres escaños menos que en 2023, pero Vox sumó 19 representantes adicionales, una combinación que dejó sin opciones de gobierno al bloque progresista, pues hace tres años Feijóo se había quedado a cuatro diputados de poder formar gobierno. La jornada registró una participación de 68.15 por ciento a las 18:00 horas locales, superior al récord previo de 1993, y el PP esperaba que esa movilización ayudara a contener los llamados del PSOE y del Frente Amplio a concentrar el voto progresista. Feijóo emitió su voto en el IES Ramiro de Maeztu, la escuela en la que estudió Sánchez, y afirmó que podía haber un antes y un después de la política española, porque los españoles iban a decidir el futuro, el destino y la orientación de España no solo para los próximos cuatro años, sino probablemente para la próxima década.\n\nEl resultado abre la posibilidad de que la extrema derecha entre al gobierno español por primera vez desde el retorno del país a la democracia tras la muerte de Francisco Franco, hace cinco décadas, aunque esa opción depende de los acuerdos para formar el nuevo Ejecutivo. La diputada del PP por Madrid, Cayetana Álvarez de Toledo, valoró los datos previos al escrutinio y declaró que eran buenos datos para la democracia.\n\nEn México, las reacciones de la oposición no se hicieron esperar. Alejandro «Alito» Moreno, presidente del PRI, felicitó al pueblo de España por una jornada democrática que, según afirmó, registra la segunda participación electoral más alta de su historia, y sostuvo que México y España comparten lazos históricos, culturales y de amistad que deben fortalecerse mediante el diálogo, el respeto y la cooperación. La diputada del PAN Kenia López Rabadán celebró el resultado, afirmó que la derecha ganó y que Núñez Feijóo será presidente acompañado por Cayetana Álvarez de Toledo en el Congreso, y aprovechó para señalar que en México deben atenderse la sobrerrepresentación legislativa y la falta de elección de la presidencia del INE con perspectiva institucional, porque «cooptar al árbitro electoral no es democrático». También vinculó la alternancia en España con señalamientos de corrupción contra integrantes de la izquierda gobernante, irregularidades en contratos públicos y abusos en el ejercicio del poder, y añadió que la democracia depende de que los ciudadanos puedan premiar o castigar a sus gobernantes mediante el voto libre. Felipe Calderón felicitó a la diputada Cayetana con un «¡Que viva España!», el empresario Ricardo Salinas Pliego celebró lo que describió como un triunfo de la derecha, afirmó que la participación ciudadana alcanzó 80 por ciento y felicitó a Santiago Abascal y a los españoles, mientras que Acción Nacional felicitó al Partido Popular y señaló que ambas fuerzas comparten los valores de libertad, democracia y defensa de las familias, y Margarita Zavala escribió: «Felicidades España. La democracia se abre paso»."
-  },
-  {
-    "title": "Chivas vs. Pachuca: Marcador EN VIVO y goles del partido de cuartos de final de Liga MX",
-    "summary": "Chivas busca remontar ante Pachuca y Cruz Azul sellar su clasificación frente a León. Consulta los horarios y las transmisiones de los partidos de vuelta de los cuartos de final.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/29/liga-mx-en-vivo-resultados-de-los-partidos-de-vuelta-de-cuartos-chivas-pachuca-cruz-azul-leon/",
-    "category": "Deportes",
-    "date": "2026-11-29 19:01",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/93o1QPxeSgTrZIUQrUVy_u71JaM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3CV3KLD63BHCTKAGXFNBPEKFYM.png",
-    "resumen": "Chivas necesita remontar ante Pachuca y Cruz Azul quiere cerrar su clasificación frente al León en los partidos de vuelta de los cuartos de final. Consulta aquí los horarios y dónde verlos en vivo.",
-    "title_en": "Chivas vs. pachuca: Where to see and at what time EN VIVO the quarter back matches of the MX League?",
-    "summary_en": "Chivas wants to get back to Pachuca and Cruz Azul seal his classification with León. Check out the schedule and transmission of the parties back from the final rooms.",
-    "resumen_en": "Chivas needs to get back to pachuca and Cruz Azul wants to close his classification in front of the Lion at the back matches of the final quarter. Check our schedules and place to watch them live."
+    "resumen_en": "The People's Party of Alberto Núñez Feijóo won the Spanish general elections on November 29 with 134 deputies and, with Vox's advance, exceeded the absolute majority necessary to put an end to eight years of Pedro Sánchez's rule. With 80 percent of the record, the party attested its victory on social networks with a message that the PP was about to gain the elections and Núñez Feijóo was about to be president of the Spanish Government. Minutos later, Sánchez called the popular candidate and congratulated him, according to PP sources, at a conversation between the president and the opposition's head that had been missing for two years.\n\nThe numbers explain the size of the change. The PP earned three seats less than in 2023, but Vox added up to 19 additional representatives, a combination that left the progressive bloc with no government options, as Feijóo had been held up by four deputies to form government three years ago. The day had a participation of 68.15 percent at 18: 00 local hours, higher than the previous 1993 record, and the PP hoped that this mobilization would help to contain the calls of the PSOE and the Expand Front to concentrate the progressive vote. Feijóo gave his vote at the IES Ramiro de Maeztu, the school at which she studied Sánchez, and stated that there could be a before and after Spanish politics, because the Spanish were to decide the future, destination and direction of Spain not only for the next four years but probably for the next decade.\n\nThe result has been an opportunity for the far right to join the Spanish government for the first time since the country's return to democracy after the death of Francisco Franco five decades ago, but that option depends on the arrangements to form the new executive. The MEP for Madrid, Cayetana Álvarez de Toledo, valued the data prior to his examination and stated that they were good data for democracy.\n\nIn Mexico, opposition reactions did not come to an end. Alejandro \"Alito\" Moreno, president of the PRI, congratulated the people of Spain for a democratic day that, she stated, holds the second highest electoral participation in his history and held that Mexico and Spain share historic, cultural and friendship ties that have to be strengthened through dialogue, respect and cooperation. Núñez Feijóo will be president accompanied by Cayetana Álvarez de Toledo at the Congress and she noted that in Mexico they have to care about the high level of legislative representation and the lack of institutional choice of the INE's president, because \"co-opting an electoral arbitrator isn't democratic.\" He also linked the alternance in Spain with statements of corruption against members of the ruling Left, irregularities in public contracts and abuses in the exercise of power and added that democracy depends on how citizens can reward or punish their rulers through free vote. Felipe Calderon congratulated Congressman Cayetana with a \"Viva España!\" entrepreneur Ricardo Salinas Pliego welcomed what she described as a right-wing triumph, stated that citizen participation reached 80% and congratulated Santiago Abascal and the Spanish while Action National congratulated the Popular Party and noted that both forces share the values of liberty, democracy and defence of families, and Margarita Zavala wrote: \"Spanish Congratulations. Democracy paves its way.\""
   },
   {
     "title": "Clima en la Península de Yucatán en la primera semana de diciembre de 2026: lluvias y tormentas",
@@ -56,9 +293,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-11-29 18:57",
     "image": "",
+    "resumen": "El clima en la Península de Yucatán durante el cierre de noviembre y los primeros días de diciembre de 2026 estará marcado por lluvias importantes, sin un descenso significativo en las temperaturas, advirtió el meteorólogo Juan Antonio Palma Solís. De acuerdo con el pronóstico que compartió el especialista, la interacción entre una vaguada de nivel superior en la tropósfera y otra inducida por un sistema frontal ubicado en el Golfo de México, que no ingresará a la región, generará lluvias y tormentas eléctricas de fuertes a muy fuertes durante el inicio de esta semana.\n\nEl coordinador de Meteored México recomendó tomar precauciones y detalló la intensidad de las lluvias: al inicio de la semana se prevén acumulados de entre 25 y 75 milímetros, acompañados de abundante actividad eléctrica, rachas de viento fuerte y la posible formación de trombas marinas en zonas costeras. En los puntos con mayor intensidad de lluvia existe un alto riesgo de encharcamientos e inundaciones, por lo que se exhorta a la población a tomar medidas preventivas. Las lluvias continuarán hasta mitad de semana, disminuyendo gradualmente en intensidad, aunque la presencia de una nueva vaguada el fin de semana volverá a incrementar el potencial de tormentas fuertes, con acumulados de 25 a 50 milímetros.\n\nLa buena noticia, dentro de lo que cabe, es que no se esperan bajas temperaturas en los próximos días. Debido a que el sistema frontal permanecerá estacionado sobre el Golfo de México sin avanzar hacia territorio peninsular, el ambiente seguirá siendo caluroso durante las tardes. Palma Solís indicó que se esperan temperaturas máximas de entre 30 y 35 grados, mientras que las mínimas al amanecer oscilarán entre los 20 y 23 grados, un panorama muy distinto al frío que afecta al norte y al centro del país en estos mismos días.\n\nMirando más adelante, los pronósticos de largo plazo anticipan un cambio en el patrón atmosférico a partir de la próxima semana, que permitiría el retorno del aire frío hacia el Golfo de México y la región. Para todo el mes de diciembre se pronostica el posible arribo de hasta cinco frentes fríos a la península de Yucatán. En el balance general de la temporada invernal se esperan 25 sistemas frontales en total, de los cuales hasta el momento solo cuatro han tenido efectos leves en la zona, por lo que restan alrededor de 21 sistemas por llegar entre diciembre y marzo. La recomendación para quienes viven en la península es mantenerse atentos a los avisos oficiales, sobre todo ante las lluvias fuertes de estos días y la llegada del frío que se prevé para las próximas semanas.",
     "title_en": "Climate at Yucatan Peninsula in first week of December 2026: Rain and storms",
     "summary_en": "The climate at the Yucatan Peninsula at the close of November and the first few days of December 2026 will be marked by significant rain, with no significant fall in temperatures, warns the meteorologist Juan Antonio Palma Solís. According to the weather prognosis that the specialist shared, the interplay between a level vague...",
-    "resumen": "El clima en la Península de Yucatán durante el cierre de noviembre y los primeros días de diciembre de 2026 estará marcado por lluvias importantes, sin un descenso significativo en las temperaturas, advirtió el meteorólogo Juan Antonio Palma Solís. De acuerdo con el pronóstico que compartió el especialista, la interacción entre una vaguada de nivel superior en la tropósfera y otra inducida por un sistema frontal ubicado en el Golfo de México, que no ingresará a la región, generará lluvias y tormentas eléctricas de fuertes a muy fuertes durante el inicio de esta semana.\n\nEl coordinador de Meteored México recomendó tomar precauciones y detalló la intensidad de las lluvias: al inicio de la semana se prevén acumulados de entre 25 y 75 milímetros, acompañados de abundante actividad eléctrica, rachas de viento fuerte y la posible formación de trombas marinas en zonas costeras. En los puntos con mayor intensidad de lluvia existe un alto riesgo de encharcamientos e inundaciones, por lo que se exhorta a la población a tomar medidas preventivas. Las lluvias continuarán hasta mitad de semana, disminuyendo gradualmente en intensidad, aunque la presencia de una nueva vaguada el fin de semana volverá a incrementar el potencial de tormentas fuertes, con acumulados de 25 a 50 milímetros.\n\nLa buena noticia, dentro de lo que cabe, es que no se esperan bajas temperaturas en los próximos días. Debido a que el sistema frontal permanecerá estacionado sobre el Golfo de México sin avanzar hacia territorio peninsular, el ambiente seguirá siendo caluroso durante las tardes. Palma Solís indicó que se esperan temperaturas máximas de entre 30 y 35 grados, mientras que las mínimas al amanecer oscilarán entre los 20 y 23 grados, un panorama muy distinto al frío que afecta al norte y al centro del país en estos mismos días.\n\nMirando más adelante, los pronósticos de largo plazo anticipan un cambio en el patrón atmosférico a partir de la próxima semana, que permitiría el retorno del aire frío hacia el Golfo de México y la región. Para todo el mes de diciembre se pronostica el posible arribo de hasta cinco frentes fríos a la península de Yucatán. En el balance general de la temporada invernal se esperan 25 sistemas frontales en total, de los cuales hasta el momento solo cuatro han tenido efectos leves en la zona, por lo que restan alrededor de 21 sistemas por llegar entre diciembre y marzo. La recomendación para quienes viven en la península es mantenerse atentos a los avisos oficiales, sobre todo ante las lluvias fuertes de estos días y la llegada del frío que se prevé para las próximas semanas."
+    "resumen_en": "The climate at the Yucatan Peninsula during the close of November and the first few days of December 2026 will be marked by significant rain, without a significant fall in temperatures, warns the meteorologist Juan Antonio Palma Solís. According to the specialist's shared prognosis, the interplay between an upper level vague in the troposphere and an interplay induced by a frontal system located in the Gulf of Mexico, that will not get into the region, will generate rain and electrical storms from strong to very strong at the start of this week.\n\nThe coordinator of Metied Mexico recommended that care be taken and that the intensity of the rain be detailed: at the beginning of the week, an accumulation of 25 to 75 mm and with abundant electrical activity, high wind shells and the potential formation of seabirds in coastal areas are expected. At points with high rainfall intensity, there is a high risk of seizures and flooding and people are called upon to take preventive measures. The rain will continue up to half a week, gradually decreasing in intensity, but the presence of a new pits at the weekend will again increase the potential for strong storms with an accumulation of 25 to 50 mm.\n\nThe good news, as far as we are concerned, is that low temperatures are not expected in the next few days. Due to the fact that the front system will be parked on the Gulf of Mexico without advanced to peninsular territory, the atmosphere will continue to be hot throughout the afternoons. Palma Solís indicated that maximum temperatures of 30 to 35 degrees are expected, while the minimum temperatures at dawn will range from 20 to 23 degrees, a very different picture to the cold that affects the north and centre of the country these same days.\n\nAt a later stage, long-term forecasts anticipate a shift in atmospheric patterns as from next week, enabling cold air to return to the Gulf of Mexico and the region. The potential arrival of up to five cold fronts to the Yucatan peninsula will be expected throughout December. A total of 25 front systems are expected from the winter season's overall balance sheet, with only four of them so far with minor impact in the area and about 21 systems remaining to be reached between December and March. The recommendation for those living on the peninsula is to keep an eye on official warnings, especially as a result of the heavy rains these days and the cold that are scheduled for the next few weeks."
   },
   {
     "title": "¿Cuánto te pueden subir la renta en CDMX y Edomex?; estas son las reglas legales y el tope anual",
@@ -68,21 +306,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-11-29 18:54",
     "image": "https://www.eluniversal.com.mx/resizer/v2/VZYY47CTXRH5JN6KLOSL5RKPKI.png?auth=8a854b1ac16addd2653a6918d46e6e3992b1009bee97a2325f183bddc07e8cb2&smart=true&width=500",
+    "resumen": "En el centro del país, las leyes civiles regulan el incremento anual del costo de arrendamiento de vivienda para proteger la economía de las familias frente a cobros desproporcionados. Tanto en la Ciudad de México como en el Estado de México existen criterios específicos que delimitan cuánto dinero adicional puede solicitar un propietario al momento de renovar un contrato de casa habitación, y conocerlos es la diferencia entre pagar lo justo o aceptar un aumento que la ley no permite.\n\nEn la Ciudad de México, el tope lo marca la inflación. De acuerdo con el artículo 2448-D del Código Civil para el Distrito Federal, avalado por la Suprema Corte de Justicia de la Nación en febrero de 2026, el propietario tiene facultad para incrementar el costo de la vivienda únicamente una vez al año y el ajuste nunca supera la inflación reportada el año anterior. Con una tasa inflacionaria de 3.69 por ciento en 2026, una persona que paga 6 mil 500 pesos mensuales recibe un aumento máximo de 239.85 pesos al renovar su acuerdo, por lo que el arrendador carece de sustento legal para exigir montos arbitrarios mayores.\n\nEn el Estado de México rige una normativa distinta, que permite un ajuste más alto. Según el artículo 7.698 del Código Civil del Estado de México, el propietario tiene facultad para incrementar hasta un 10 por ciento sobre el monto anterior, únicamente al novar o renovar el contrato de casa habitación. De acuerdo con el portal especializado Alquitech, en ambas jurisdicciones este ajuste aplica solo a inmuebles habitacionales en moneda nacional, y exige revisar por escrito las condiciones de pago, la duración del contrato y las responsabilidades sobre mantenimiento, servicios y reparaciones.\n\nPara 2027, el mecanismo legal en cada entidad mantiene su estructura vigente sin requerir reformas adicionales para su cálculo automático. En la capital, el porcentaje máximo de incremento depende de la tasa de inflación general anual correspondiente a 2026 que publiquen el Instituto Nacional de Estadística y Geografía y el Banco de México durante los primeros días de enero de 2027: por ejemplo, si la inflación anual cierra en 4 por ciento, una renta mensual de 10 mil pesos sube como máximo a 10 mil 400 pesos al cumplirse la anualidad del contrato. En territorio mexiquense, el parámetro para 2027 conserva el techo fijo del 10 por ciento estipulado en su Código Civil estatal al concretar una renovación, sin importar las variaciones inflacionarias del periodo previo. Y si un arrendador exige un porcentaje superior al permitido por la ley, el inquilino conserva el derecho de cubrir únicamente el monto legal correspondiente y acudir ante instancias de mediación o juzgados civiles para consignar el pago sin incurrir en morosidad, conforme a la información difundida por la Procuraduría Social de la Ciudad de México y los lineamientos civiles estatales.",
     "title_en": "How high can your income be at CDMX and Edomex? these are the legal rules and an annual ceiling",
     "summary_en": "Know the maximum percentages allowed by local civil code in 2026 and what lays down the law on price adjustment for 2027",
-    "resumen": "En el centro del país, las leyes civiles regulan el incremento anual del costo de arrendamiento de vivienda para proteger la economía de las familias frente a cobros desproporcionados. Tanto en la Ciudad de México como en el Estado de México existen criterios específicos que delimitan cuánto dinero adicional puede solicitar un propietario al momento de renovar un contrato de casa habitación, y conocerlos es la diferencia entre pagar lo justo o aceptar un aumento que la ley no permite.\n\nEn la Ciudad de México, el tope lo marca la inflación. De acuerdo con el artículo 2448-D del Código Civil para el Distrito Federal, avalado por la Suprema Corte de Justicia de la Nación en febrero de 2026, el propietario tiene facultad para incrementar el costo de la vivienda únicamente una vez al año y el ajuste nunca supera la inflación reportada el año anterior. Con una tasa inflacionaria de 3.69 por ciento en 2026, una persona que paga 6 mil 500 pesos mensuales recibe un aumento máximo de 239.85 pesos al renovar su acuerdo, por lo que el arrendador carece de sustento legal para exigir montos arbitrarios mayores.\n\nEn el Estado de México rige una normativa distinta, que permite un ajuste más alto. Según el artículo 7.698 del Código Civil del Estado de México, el propietario tiene facultad para incrementar hasta un 10 por ciento sobre el monto anterior, únicamente al novar o renovar el contrato de casa habitación. De acuerdo con el portal especializado Alquitech, en ambas jurisdicciones este ajuste aplica solo a inmuebles habitacionales en moneda nacional, y exige revisar por escrito las condiciones de pago, la duración del contrato y las responsabilidades sobre mantenimiento, servicios y reparaciones.\n\nPara 2027, el mecanismo legal en cada entidad mantiene su estructura vigente sin requerir reformas adicionales para su cálculo automático. En la capital, el porcentaje máximo de incremento depende de la tasa de inflación general anual correspondiente a 2026 que publiquen el Instituto Nacional de Estadística y Geografía y el Banco de México durante los primeros días de enero de 2027: por ejemplo, si la inflación anual cierra en 4 por ciento, una renta mensual de 10 mil pesos sube como máximo a 10 mil 400 pesos al cumplirse la anualidad del contrato. En territorio mexiquense, el parámetro para 2027 conserva el techo fijo del 10 por ciento estipulado en su Código Civil estatal al concretar una renovación, sin importar las variaciones inflacionarias del periodo previo. Y si un arrendador exige un porcentaje superior al permitido por la ley, el inquilino conserva el derecho de cubrir únicamente el monto legal correspondiente y acudir ante instancias de mediación o juzgados civiles para consignar el pago sin incurrir en morosidad, conforme a la información difundida por la Procuraduría Social de la Ciudad de México y los lineamientos civiles estatales."
-  },
-  {
-    "title": "¿Prohibido bañarse esta semana? Dos frentes fríos afectarán a México con lluvias y heladas de -10 grados",
-    "summary": "Las bajas temperaturas en México afectarán especialmente a estados del norte y con costas en el Golfo de México.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/mexico-espera-dos-frentes-frios-esta-semana-asi-estara-el-pronostico-de-heladas-y-lluvias/",
-    "category": "Economía",
-    "date": "2026-11-29 18:52",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/AaMJ5v1Qbu7I4kG-r0z3FLTgoU0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/CJLE45VIGZHLHAWGXQONH6B77I.jpg",
-    "title_en": "No bathing this week? Two cold fronts will affect Mexico with rain and frost of -10 degrees",
-    "summary_en": "The low temperatures in Mexico will especially affect states of the north and with coasts in the Gulf of Mexico.",
-    "resumen": "México se prepara para una semana de frío intenso, lluvias fuertes y hasta nieve en algunas sierras. El Servicio Meteorológico de la Comisión Nacional del Agua informó que la primera tormenta invernal de la temporada ya se debilitó a una vaguada en niveles medios y altos de la atmósfera, pero el frente frío 9 ya ingresó este domingo 29 de noviembre y el frente frío 10 entrará el miércoles 2 de diciembre junto con una circulación ciclónica en niveles medios y altos. Entre los dos sistemas, buena parte del país sentirá el invierno de golpe.\n\nEl frente frío 9 afecta principalmente el norte de México y en los próximos días se desplazará sobre el noreste y oriente. Su masa de aire frío generará un evento de norte con rachas de viento de hasta 80 kilómetros por hora, y Tamaulipas y Veracruz serán de los estados más afectados. Se espera que su desplazamiento sobre el Golfo de México ocurra el martes 1 de diciembre, cuando interactúe con una vaguada en niveles medios y altos de la atmósfera, por lo que Veracruz, Oaxaca, Chiapas, Tabasco, Campeche, Yucatán y Quintana Roo recibirán lluvias fuertes.\n\nEl frente frío 10 llegará con más agua. A partir del miércoles 2 de diciembre se prevén lluvias intensas en Baja California, muy fuertes en Sonora, fuertes en Baja California Sur, algunos chubascos en Chihuahua y Sinaloa, así como caída de nieve y aguanieve desde ese día. El miércoles 2 será el peor día de las lluvias: se esperan lluvias muy fuertes con puntuales intensas de 75 a 150 milímetros en Sonora, Chihuahua y Sinaloa; lluvias fuertes con puntuales muy fuertes de 50 a 75 milímetros en Baja California y Durango; chubascos con lluvias puntuales fuertes de 25 a 50 milímetros en Baja California Sur; intervalos de chubascos de 5 a 25 milímetros en Veracruz, Oaxaca, Chiapas, Tabasco, Campeche, Yucatán y Quintana Roo; y lluvias aisladas de 0.1 a 5 milímetros en Coahuila y Nayarit, con probabilidad de caída de nieve o aguanieve en las sierras de Sonora y Chihuahua. La Ciudad de México y el Estado de México únicamente esperan chubascos aislados el lunes 30 de noviembre.\n\nLas temperaturas más bajas se registrarán en las mañanas. De acuerdo con Conagua, entre el lunes y el miércoles las zonas serranas de Chihuahua y Durango esperan mínimas de menos 10 a menos 5 grados; las zonas serranas de Baja California, Sonora y Estado de México, de menos 5 a 0 grados; y las zonas serranas de Coahuila, Nuevo León, San Luis Potosí, Zacatecas, Aguascalientes, Jalisco, Michoacán, Guanajuato, Querétaro, Hidalgo, Tlaxcala, Ciudad de México, Morelos, Puebla, Veracruz y Oaxaca, de 0 a 5 grados con posibles heladas. La recomendación es abrigarse bien, proteger a niños y adultos mayores, resguardar las tuberías y mantenerse atentos a los avisos de Protección Civil y de Conagua, porque esta semana el frío no dará tregua."
+    "resumen_en": "At the centre of the country, civil laws regulate an annual increase in rental costs to protect families' economy from disproportionate charges. Both in Mexico City and in the State of Mexico there are specific criteria that clear how much additional money an owner can demand at the time of renewal of a house rental contract and knowing them is the difference between pay fair or accept an increase that law does not allow.\n\nIn Mexico City, inflation's high. According to article 2448-D of the Civil Code for the Federal District, as confirmed by the Supreme Court of Justice of the Nation in February 2026, the owner has the power to increase housing costs only once a year and the adjustment never exceed the inflation reported earlier year. At an inflationary rate of 3.69 percent in 2026, a person who pays 6 thousand 500 pesos a month receives a maximum gain of 239.85 pesos with his or her renewal of his or her agreement and thus his or her tenant lacks the legal support to demand more arbitrary amounts.\n\nThe State of Mexico lays down different regulations that allow for a higher adjustment. According to article 7.698 of the Civil Code of the State of Mexico, the owner has the power to increase up to 10% of the previous amount only after his or her house rental contract has been renewed or renewed. According to the specialized portal Alňh, in both jurisdictions this adjustment applies only to housing properties in national currency and requires a written review of terms and conditions of payment, duration of contract and maintenance, service and repair responsibilities.\n\nBy 2027, the legal mechanism at each entity keeps its current structure without requiring additional reforms for its automatic calculation. In the capital, the maximum percentage of increase depends on the general annual inflation rate of 2026 published by the National Institute of Statistics and Geography and the Bank of Mexico during the first days of January 2027: for instance, if the annual inflation close by 4 percent, a monthly income of 10,000 pesos goes up to a maximum of 10,000 pesos after the contract's anntionality. On Mexiquense territory, the 2027 parameter preserves the 10 percent fixed ceiling as set out in its Civil Civil Code by applying a renewal, regardless of the inflationary variations of the previous period. And if a tenant requires a higher percentage as permitted by law, the tenant retains the right to cover only his or her statutory amount and to have his or her place referred to mediation or civil courts to register his or her payment without delay, as reported by the Social Prosecutor's Office of Mexico City and his or her civil guidelines."
   },
   {
     "title": "Seguros de gastos médicos mayores en México: ¿Qué cambiaría con la reforma que impulsa el Congreso?",
@@ -92,9 +319,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Salud",
     "date": "2026-11-29 18:51",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/09/22/66f29e62cf80a.jpeg",
+    "resumen": "Los seguros de gastos médicos mayores en México entraron al ojo del huracán. La Cámara de Diputados discutirá una iniciativa del morenista Ricardo Monreal Ávila que busca modificar cinco ordenamientos jurídicos, 34 artículos y cuatro transitorios para proteger al usuario, al derechohabiente y al portador de uno de estos contratos que respalda los costos de atención médica ante una enfermedad o un accidente. La iniciativa será turnada a la Comisión de Hacienda y Crédito Público, y llega en un momento en el que el tema ya no se puede postergar: el mercado asegurador mexicano ha crecido de forma sostenida y en 2025 alcanzó una participación de 2.94 por ciento del PIB, frente al 1.95 por ciento de hace una década, pero la Encuesta Nacional de Inclusión Financiera deja en claro que una proporción importante de la población aún carece de cobertura.\n\nEl problema es doble y lo sufren millones de familias. Quienes no tienen póliza suelen terminar endeudadas ante una emergencia médica, porque pagan de su bolsillo de manera caótica y desordenada, y muchas veces una sola intervención en un hospital privado basta para desestabilizar la economía del hogar. Pero quienes sí cuentan con un seguro de gastos médicos tampoco salen bien librados: las pólizas se han encarecido y muchos usuarios descubren los incrementos al momento de querer renovar sus contratos, así que en vez de darle continuidad a la cobertura, optan por la cancelación. La decisión de contratar un seguro, además, no depende únicamente de tener recursos o de conocer los riesgos, sino también de creencias y sesgos que influyen en cómo se perciben los seguros, las amenazas y el valor del dinero en el tiempo.\n\nLa reforma propone diez claves. La primera es la portabilidad: el derecho a cambiar de aseguradora sin perder la antigüedad, el derecho a renovación ni los periodos de espera cumplidos, cuando se contrate un producto equivalente o análogo, con una constancia de portabilidad que las aseguradoras deberán entregar en 10 días hábiles. La segunda pone reglas a los aumentos: las compañías deberán informar en los contratos la metodología para el ajuste de las primas, con sustento técnico, variables, rangos de edad y montos máximos, y habrá multas para quienes realicen ajustes sin justificación técnica, cambios unilaterales de cobertura o cancelaciones no previstas. La tercera protege a los asegurados de 60 años o más, que podrán modificar deducible, coaseguro, suma asegurada y red hospitalaria sin perder su antigüedad ni sus beneficios. La cuarta garantiza la libertad de elegir médico y hospital, incluso fuera de la red de la aseguradora, conforme a las condiciones de la póliza y con tabuladores registrados, y prohíbe retrasar autorizaciones, dar información engañosa o condicionar la cobertura para presionar a los asegurados; en urgencias o riesgo para la vida, los gastos deberán cubrirse sin restricciones de red.\n\nLas siguientes claves apuntan a la transparencia y a la defensa del usuario. Los hospitales privados estarán obligados a publicar y mantener actualizados catálogos de precios de sus servicios, insumos y paquetes, y a entregar diariamente a los pacientes un estado de cuenta desglosado de los gastos generados, con habitación, honorarios, medicamentos, materiales, estudios y cualquier cargo adicional. Los agentes de seguros deberán informar por escrito el monto y porcentaje de las comisiones que reciben, también en recibos y estados de cuenta. Las controversias médicas en riesgo para la vida se resolverán ante la Condusef en un máximo de 48 horas, con notificación a la aseguradora en cuatro horas y audiencia de conciliación dentro de las 16 horas siguientes, y la Condusef podrá autorizar la atención urgente mientras se resuelve el fondo, previa opinión técnica de la Conamed. Las aseguradoras deberán ofrecer un producto básico estandarizado para facilitar la comparación, y la Comisión Nacional de Seguros y Fianzas publicará indicadores de reclamaciones, negativas, tiempos de respuesta y gastos no cubiertos. También se regulan los medicamentos, insumos y dispositivos médicos, que solo podrán utilizarse o prescribirse para cobro directo, reembolso o pago por aseguradoras cuando cuenten con registro sanitario vigente y provengan de establecimientos autorizados, y los pacientes tendrán derecho a conocer su origen y proveedor. Por último, las aseguradoras deberán establecer programas voluntarios de medicina preventiva, sin que no participar pueda subir el precio de la póliza ni afectar la cobertura o la renovación. De aprobarse la reforma, las autoridades tendrán 180 días naturales para emitir las disposiciones regulatorias, y las aseguradoras y hospitales 120 días para adecuar sus contratos y sistemas.",
     "title_en": "Mexico's Health Expenses Insurance: What Can Change with the Reforms that Congress Propels?",
     "summary_en": "Mexican families without an insurance policy often end up in debt with a medical emergency but those with an insurance with higher medical expenses are also bad.",
-    "resumen": "Los seguros de gastos médicos mayores en México entraron al ojo del huracán. La Cámara de Diputados discutirá una iniciativa del morenista Ricardo Monreal Ávila que busca modificar cinco ordenamientos jurídicos, 34 artículos y cuatro transitorios para proteger al usuario, al derechohabiente y al portador de uno de estos contratos que respalda los costos de atención médica ante una enfermedad o un accidente. La iniciativa será turnada a la Comisión de Hacienda y Crédito Público, y llega en un momento en el que el tema ya no se puede postergar: el mercado asegurador mexicano ha crecido de forma sostenida y en 2025 alcanzó una participación de 2.94 por ciento del PIB, frente al 1.95 por ciento de hace una década, pero la Encuesta Nacional de Inclusión Financiera deja en claro que una proporción importante de la población aún carece de cobertura.\n\nEl problema es doble y lo sufren millones de familias. Quienes no tienen póliza suelen terminar endeudadas ante una emergencia médica, porque pagan de su bolsillo de manera caótica y desordenada, y muchas veces una sola intervención en un hospital privado basta para desestabilizar la economía del hogar. Pero quienes sí cuentan con un seguro de gastos médicos tampoco salen bien librados: las pólizas se han encarecido y muchos usuarios descubren los incrementos al momento de querer renovar sus contratos, así que en vez de darle continuidad a la cobertura, optan por la cancelación. La decisión de contratar un seguro, además, no depende únicamente de tener recursos o de conocer los riesgos, sino también de creencias y sesgos que influyen en cómo se perciben los seguros, las amenazas y el valor del dinero en el tiempo.\n\nLa reforma propone diez claves. La primera es la portabilidad: el derecho a cambiar de aseguradora sin perder la antigüedad, el derecho a renovación ni los periodos de espera cumplidos, cuando se contrate un producto equivalente o análogo, con una constancia de portabilidad que las aseguradoras deberán entregar en 10 días hábiles. La segunda pone reglas a los aumentos: las compañías deberán informar en los contratos la metodología para el ajuste de las primas, con sustento técnico, variables, rangos de edad y montos máximos, y habrá multas para quienes realicen ajustes sin justificación técnica, cambios unilaterales de cobertura o cancelaciones no previstas. La tercera protege a los asegurados de 60 años o más, que podrán modificar deducible, coaseguro, suma asegurada y red hospitalaria sin perder su antigüedad ni sus beneficios. La cuarta garantiza la libertad de elegir médico y hospital, incluso fuera de la red de la aseguradora, conforme a las condiciones de la póliza y con tabuladores registrados, y prohíbe retrasar autorizaciones, dar información engañosa o condicionar la cobertura para presionar a los asegurados; en urgencias o riesgo para la vida, los gastos deberán cubrirse sin restricciones de red.\n\nLas siguientes claves apuntan a la transparencia y a la defensa del usuario. Los hospitales privados estarán obligados a publicar y mantener actualizados catálogos de precios de sus servicios, insumos y paquetes, y a entregar diariamente a los pacientes un estado de cuenta desglosado de los gastos generados, con habitación, honorarios, medicamentos, materiales, estudios y cualquier cargo adicional. Los agentes de seguros deberán informar por escrito el monto y porcentaje de las comisiones que reciben, también en recibos y estados de cuenta. Las controversias médicas en riesgo para la vida se resolverán ante la Condusef en un máximo de 48 horas, con notificación a la aseguradora en cuatro horas y audiencia de conciliación dentro de las 16 horas siguientes, y la Condusef podrá autorizar la atención urgente mientras se resuelve el fondo, previa opinión técnica de la Conamed. Las aseguradoras deberán ofrecer un producto básico estandarizado para facilitar la comparación, y la Comisión Nacional de Seguros y Fianzas publicará indicadores de reclamaciones, negativas, tiempos de respuesta y gastos no cubiertos. También se regulan los medicamentos, insumos y dispositivos médicos, que solo podrán utilizarse o prescribirse para cobro directo, reembolso o pago por aseguradoras cuando cuenten con registro sanitario vigente y provengan de establecimientos autorizados, y los pacientes tendrán derecho a conocer su origen y proveedor. Por último, las aseguradoras deberán establecer programas voluntarios de medicina preventiva, sin que no participar pueda subir el precio de la póliza ni afectar la cobertura o la renovación. De aprobarse la reforma, las autoridades tendrán 180 días naturales para emitir las disposiciones regulatorias, y las aseguradoras y hospitales 120 días para adecuar sus contratos y sistemas."
+    "resumen_en": "Mexico's largest health care insurance entered the hurricane's eye. The House of Deputies will discuss an initiative by the morenist Ricardo Monreal Ávila that aims to amend five legal systems, 34 articles and four transitions to protect the user, the right person and the carrier of one of these contracts that supports the costs of health care with a disease or an accident. The initiative will be dedicated to the Commission of Finance and Public Credit and come at a time when the issue can no longer be postponed: the Mexican insurance market has grown steadily and by 2025 reached a share of 2.94 percent of GDP, up from 1.95 percent a decade ago, but the National Survey of Financial Inclusion makes clear that a significant proportion of the population still lacks cover.\n\nThe problem was double and suffered by millions of families. Those with no policies often end up in debt with a medical emergency, because they pay their pockets chaotic and tipsy and often a single intervention at a private hospital will be sufficient to destabilize their home economy. But those with a health care insurance are also bad: policies have been increased and many users discover increases at the time they want to renew their contracts, so instead of continuing their coverage, they choose to cancel. The decision to hire an insurance, moreover, depends not only on having resources or knowing risks but also on beliefs and bias that influence how insurance, threats and money value are perceived over time.\n\nReforms propose ten keys. The first is portability: the right to change from an insurer without losing his age, his right to renewal and his or her retirement periods, if an equivalent or similar product is contracted with a sign of portability that an insurer will have to give within 10 working days. The second lays down rules for increases: companies will have to report in contracts the methodology for adjusting premiums with technical support, variables, age ranges and maximum amounts and there will be fines for those who make adjustments without technical justification, unilateral changes of coverage or unintended cancellations. The third party protects insured persons aged 60 and older, who may modify deductible, co-insurance, insured sum and hospital network without losing their age and benefits. The fourth guarantees the freedom to choose a doctor and hospital, including outside the insurer's network, under the terms of the policy and with registered tabulators and prohibits delays of authorisations, misinformation or conditions of coverage to put an end to the challenges and challenges and risks to their lives.\n\nThe following key points to transparency and user defence. Private hospitals will be required to publish and maintain up-to-date price catalogs for their services, inputs and packages and to give patients a daily account statement broken down from the costs generated, with room, fees, medicines, materials, studies and any additional charges. The amount and percentage of the fees they receive shall be reported by an insurance agent in writing as well as by receipt and statement. Medical disputes at risk for life will be resolved before the Condusef within a maximum of 48 hours with notification to the insurer within 4 hours and a conciliation hearing within 16 hours and the Condusef may authorize urgent care while the fund is settled, with technical advice from the Conamed. Insurers will have to offer a standardized commodities to facilitate comparison and the National Insurance and Loan Commission will issue claims, negative, response times and uncovered expenses. Medicines, inputs and medical devices are also regulated and can be used or prescribed for direct collection, reimbursement or payment by insurers only if they have an existing health register and come from authorized establishments and patients have the right to know their origin and supplier. Finally, an insurer will have to put in place voluntary preventive medicine programs without his or her participation being able to raise the price of the policy and have an impact on cover or renewal. If the reform is adopted, the authorities will have 180 calendar days to issue the regulatory provisions and the insurers and hospitals 120 days to adapt their contracts and systems."
   },
   {
     "title": "Hallan piezas arqueológicas en un paquete enviado de Estados Unidos al AICM",
@@ -104,9 +332,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-11-29 18:45",
     "image": "",
+    "resumen": "La Agencia Nacional de Aduanas de México detectó tres piezas arqueológicas pertenecientes al patrimonio cultural de la nación en un envío postal procedente de Estados Unidos con destino a México, en la Aduana del Aeropuerto Internacional de la Ciudad de México. El Gabinete de Seguridad informó que el hallazgo ocurrió durante una inspección visual y física de un paquete que Correos de México presentó para su despacho aduanero, una revisión de rutina que terminó destapando un intento de mover patrimonio mexicano por correo.\n\nDurante la revisión, los uniformados localizaron dos estuches de cartón que contenían las tres piezas: dos cabezas con rasgos humanos y un cuerpo sin cabeza. Las figuras presentaban tonalidades beige y café oscuro, además de superficies irregulares y porosas. En el operativo participaron elementos de la Secretaría de Seguridad y Protección Ciudadana, y la revisión se hizo con el cuidado que exige este tipo de objetos, porque cada pieza arqueológica es única e irreemplazable.\n\nTras el hallazgo, la ANAM solicitó la intervención del Instituto Nacional de Antropología e Historia, que realizó el dictamen correspondiente y determinó que las tres piezas constituyen monumentos arqueológicos. El instituto confirmó que los objetos forman parte del patrimonio cultural de la nación, por lo que la legislación mexicana los considera inalienables e imprescriptibles: no se pueden vender, no se pueden regalar y el paso del tiempo no borra su carácter de patrimonio. Su protección se encuentra establecida en la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, la norma que resguarda el legado material del país.\n\nA partir del dictamen del INAH, las autoridades presentarán la denuncia correspondiente ante la Fiscalía General de la República, para que se investigue cómo salieron las piezas y quiénes están detrás del envío. Mientras tanto, las piezas permanecen bajo la guarda y custodia de Correos de México. La ANAM y las instituciones que integran el Gabinete de Seguridad reiteraron su compromiso con la defensa y preservación del patrimonio cultural e histórico de México, y destacaron el fortalecimiento de la vigilancia aduanera y la colaboración entre dependencias para proteger la identidad y riqueza cultural del país. El caso se suma a los esfuerzos recientes de México por recuperar su patrimonio, como la solicitud que logró retirar de subasta en Nueva York un cuadro de Frida Kahlo, y recuerda que detrás de cada pieza que intenta cruzar la frontera hay siglos de historia que pertenecen a todas y todos los mexicanos.",
     "title_en": "Archeological pieces found in a package sent from the U.S. to SAICM",
     "summary_en": "MÉXICO.- The National Customs Agency of Mexico (ANAM) spotted three archaeological pieces that belong to the nation's cultural heritage at a postal dispatch from the United States to Mexico at the Customs of Mexico City International Airport (SAICM). The Security Cabinet reported that the finding happened during a [...]",
-    "resumen": "La Agencia Nacional de Aduanas de México detectó tres piezas arqueológicas pertenecientes al patrimonio cultural de la nación en un envío postal procedente de Estados Unidos con destino a México, en la Aduana del Aeropuerto Internacional de la Ciudad de México. El Gabinete de Seguridad informó que el hallazgo ocurrió durante una inspección visual y física de un paquete que Correos de México presentó para su despacho aduanero, una revisión de rutina que terminó destapando un intento de mover patrimonio mexicano por correo.\n\nDurante la revisión, los uniformados localizaron dos estuches de cartón que contenían las tres piezas: dos cabezas con rasgos humanos y un cuerpo sin cabeza. Las figuras presentaban tonalidades beige y café oscuro, además de superficies irregulares y porosas. En el operativo participaron elementos de la Secretaría de Seguridad y Protección Ciudadana, y la revisión se hizo con el cuidado que exige este tipo de objetos, porque cada pieza arqueológica es única e irreemplazable.\n\nTras el hallazgo, la ANAM solicitó la intervención del Instituto Nacional de Antropología e Historia, que realizó el dictamen correspondiente y determinó que las tres piezas constituyen monumentos arqueológicos. El instituto confirmó que los objetos forman parte del patrimonio cultural de la nación, por lo que la legislación mexicana los considera inalienables e imprescriptibles: no se pueden vender, no se pueden regalar y el paso del tiempo no borra su carácter de patrimonio. Su protección se encuentra establecida en la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, la norma que resguarda el legado material del país.\n\nA partir del dictamen del INAH, las autoridades presentarán la denuncia correspondiente ante la Fiscalía General de la República, para que se investigue cómo salieron las piezas y quiénes están detrás del envío. Mientras tanto, las piezas permanecen bajo la guarda y custodia de Correos de México. La ANAM y las instituciones que integran el Gabinete de Seguridad reiteraron su compromiso con la defensa y preservación del patrimonio cultural e histórico de México, y destacaron el fortalecimiento de la vigilancia aduanera y la colaboración entre dependencias para proteger la identidad y riqueza cultural del país. El caso se suma a los esfuerzos recientes de México por recuperar su patrimonio, como la solicitud que logró retirar de subasta en Nueva York un cuadro de Frida Kahlo, y recuerda que detrás de cada pieza que intenta cruzar la frontera hay siglos de historia que pertenecen a todas y todos los mexicanos."
+    "resumen_en": "The National Customs Agency of Mexico spotted three archaeological pieces of the nation's cultural heritage from a postal letter from the United States to Mexico at the Customs of Mexico City International Airport. The Security Cabinet reported that the finding occurred during a visual and physical inspection of a package that Correos de México submitted for his customs office, a routine review that ended up with an attempt to move Mexican heritage by mail.\n\nDuring the review, the uniformed have found two cardboard cases containing the three pieces: two heads with human traits and a body with no head. The figures had beige and dark coffee tones as well as irregular and porous surfaces. The operation involved elements of the Secretariat of Security and Civil Protection and the review was with the care required by this type of objects, because every archaeological piece is unique and irreplaceable.\n\nFollowing the finding, ANAM requested an intervention from the National Institute of Anthropology and History, which made its decision and determined that the three pieces constitute archaeological monuments. The institute confirmed that objects are an integral part of the nation's cultural heritage and that Mexican law considers them inalienable and imprescriptible: they cannot be sold, they cannot be given and the passage of time does not erase their heritage character. His protection was established by the Federal Act on Monuments and Archaeological, Archaeological and Historical Areas, the norm that preserves his material legacy.\n\nFollowing INAH's decision, the authorities will report them to the Public Prosecutor's Office to investigate how the pieces came out and who are behind them. Meanwhile, the pieces are currently under the care and custody of Correos de México. The ANAM and the Security Cabinet have reiterated their commitment to the defence and preservation of Mexico's cultural and historic heritage and have emphasized the strengthening of customs surveillance and interdepartmental collaboration to protect Mexico's cultural diversity and diversity. The case adds to Mexico's recent efforts to recover its heritage, such as his demand to withdraw a photo of Frida Kahlo from an auction in New York and recalls that after every piece that tries to cross the border there are centuries of history that belong to all and all Mexicans."
   },
   {
     "title": "Pluris, discusión inútil",
@@ -116,9 +345,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-11-29 18:37",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/06/18/685303d58f033.r_d.258-236-0.png",
+    "resumen": "Desde la semana pasada, en la mesa de los miércoles en Fórmula, se criticó a los personajes de oposición o quienes solo disienten de políticas del Gobierno de la República y su partido, diciéndoles que el tema de la sobrerrepresentación y de los diputados plurinominales era trampa oficial. A pesar de las discusiones públicas sobre el tema, que fueron desde diálogos ejemplares e inteligentes en el espacio de López Dóriga entre dos personalidades como Diego Valadés y Ricardo Monreal, hasta ramplones despropósitos entre personajes diversos de los partidos, las discusiones resultaron ociosas, sostiene esta columna de opinión. La noche del pasado viernes, el INE confirmó su decisión de que para 2027 estará vigente la fórmula para diputaciones nominales, «basada en criterios de la Suprema Corte y el Tribunal Electoral que datan de 1996», lo que probó, según la columna, la formidable capacidad de «la revolución de las conciencias» para tender celadas que distraen a sus adversarios. El argumento central es que el debate sobre los plurinominales fue una discusión inútil: mientras la oposición discutía, la fórmula que regirá en 2027 ya estaba decidida.\n\nLa columna pasa después a la salud, con una pregunta provocadora: ¿replicar el modelo chino? El texto recuerda que el cambio de modelo económico que impulsó Deng Xiaoping desde 1978 logró tal éxito que, 48 años después, dos generaciones más tarde, los mil 500 millones de ciudadanos chinos tienen una expectativa de vida de 78 años, mayor a los 75 años que es la expectativa de vida de los mexicanos. Es un hecho, dice la columna, que tal modelo de sistema de salud pública ha exigido planes adaptados a la realidad de la nación asiática, pero también ha diseñado programas que han exigido continuidad y, sobre todo, una permanente inversión de grandes recursos. Aquí, tristemente, como en muchos otros temas, cada uno de los gobiernos neoliberales pretendió aplicar su propio modelo, distinto al del sexenio anterior. En cambio, tras ocho años de gobierno «progresista» de la 4T, han dedicado todo su tiempo a demoler el sistema de salud que tenía México hasta 2018, según el autor.\n\nEl tercer tema de la columna es la pospuesta aparición del «Capitán Insurgente». Estaría en México la delegación del Ejército Zapatista de Liberación Nacional, al frente de la cual vendría el antes subcomandante Marcos, hoy autodesignado «Capitán Insurgente», para reunirse con las buscadoras de familiares desaparecidos en 27 estados, una causa que la columna describe como taquillera para incursionar en el escenario político nacional. Intentaba capitalizar que la secretaria de Gobernación, Rosa Icela Rodríguez, y la Fiscalía General de la República se reunieron el pasado noviembre con familiares de los desaparecidos de Tamaulipas, Nuevo León, Coahuila y San Luis Potosí, que exigían demandas que, en el actual clima de austeridad, el régimen no está en condiciones de satisfacer, según el texto. Pero ni Marcos ni el EZLN contaban con reservaciones y no encontraron disponibles los mil 551 lugares necesarios para que todos viajaran a la Ciudad de México, por lo que se vieron forzados a posponer su viaje al Altiplano. Una falta de planeación de la que no faltará quien culpe al Gobierno, ironiza la columna.\n\nLa columna cierra con sus «notas en remolino». Informó la FGR que cateó domicilios en las colonias Hipódromo Condesa, Jardines del Pedregal y Polanco, especialmente la de Jardines del Pedregal, donde el cateo duró 10 horas e incautaron documentos que, presumiblemente, son prueba de la corrupción creada por la exconsejera presidenta del INE, Guadalupe Taddei. Sigue la disputa de la empresa Vulcano, que reclama el cierre de Calica, la zona de extracción de material pétreo al sur de Playa del Carmen, acogiéndose a un tratado comercial firmado por México con Países Bajos en 1998. El empresario mexicano Juan Pablo Olivares Martínez fue asesinado en el municipio colombiano de Jericó, donde actúan grupos armados ilegales y hay una disputa entre la comunidad del lugar y una minera sudafricana que ha tenido dificultades para desarrollar sus operaciones y extorsiones, reportó ese viernes la prensa local. Fue hackeada la Fuerza Aérea de Estados Unidos, en un ataque contra la plataforma «Cloud One», que controla la defensa aérea y rastrea misiles. Y el politólogo italiano Antonio Negri legó esta profunda reflexión: «La corrupción ya no tiene que ver con la moral, ni tampoco se trata de una patología, sino que es una parte estructural del sistema y puede resultar explosiva».",
     "title_en": "Pluris, bad fight",
     "summary_en": "Since last week, at the Wednesday table at Formula, opposition characters or those who have only been dispelled from policies of the Government and their party have been criticized and told that the issue of overrepresentation and plurinominal deputies was an official trap.",
-    "resumen": "Desde la semana pasada, en la mesa de los miércoles en Fórmula, se criticó a los personajes de oposición o quienes solo disienten de políticas del Gobierno de la República y su partido, diciéndoles que el tema de la sobrerrepresentación y de los diputados plurinominales era trampa oficial. A pesar de las discusiones públicas sobre el tema, que fueron desde diálogos ejemplares e inteligentes en el espacio de López Dóriga entre dos personalidades como Diego Valadés y Ricardo Monreal, hasta ramplones despropósitos entre personajes diversos de los partidos, las discusiones resultaron ociosas, sostiene esta columna de opinión. La noche del pasado viernes, el INE confirmó su decisión de que para 2027 estará vigente la fórmula para diputaciones nominales, «basada en criterios de la Suprema Corte y el Tribunal Electoral que datan de 1996», lo que probó, según la columna, la formidable capacidad de «la revolución de las conciencias» para tender celadas que distraen a sus adversarios. El argumento central es que el debate sobre los plurinominales fue una discusión inútil: mientras la oposición discutía, la fórmula que regirá en 2027 ya estaba decidida.\n\nLa columna pasa después a la salud, con una pregunta provocadora: ¿replicar el modelo chino? El texto recuerda que el cambio de modelo económico que impulsó Deng Xiaoping desde 1978 logró tal éxito que, 48 años después, dos generaciones más tarde, los mil 500 millones de ciudadanos chinos tienen una expectativa de vida de 78 años, mayor a los 75 años que es la expectativa de vida de los mexicanos. Es un hecho, dice la columna, que tal modelo de sistema de salud pública ha exigido planes adaptados a la realidad de la nación asiática, pero también ha diseñado programas que han exigido continuidad y, sobre todo, una permanente inversión de grandes recursos. Aquí, tristemente, como en muchos otros temas, cada uno de los gobiernos neoliberales pretendió aplicar su propio modelo, distinto al del sexenio anterior. En cambio, tras ocho años de gobierno «progresista» de la 4T, han dedicado todo su tiempo a demoler el sistema de salud que tenía México hasta 2018, según el autor.\n\nEl tercer tema de la columna es la pospuesta aparición del «Capitán Insurgente». Estaría en México la delegación del Ejército Zapatista de Liberación Nacional, al frente de la cual vendría el antes subcomandante Marcos, hoy autodesignado «Capitán Insurgente», para reunirse con las buscadoras de familiares desaparecidos en 27 estados, una causa que la columna describe como taquillera para incursionar en el escenario político nacional. Intentaba capitalizar que la secretaria de Gobernación, Rosa Icela Rodríguez, y la Fiscalía General de la República se reunieron el pasado noviembre con familiares de los desaparecidos de Tamaulipas, Nuevo León, Coahuila y San Luis Potosí, que exigían demandas que, en el actual clima de austeridad, el régimen no está en condiciones de satisfacer, según el texto. Pero ni Marcos ni el EZLN contaban con reservaciones y no encontraron disponibles los mil 551 lugares necesarios para que todos viajaran a la Ciudad de México, por lo que se vieron forzados a posponer su viaje al Altiplano. Una falta de planeación de la que no faltará quien culpe al Gobierno, ironiza la columna.\n\nLa columna cierra con sus «notas en remolino». Informó la FGR que cateó domicilios en las colonias Hipódromo Condesa, Jardines del Pedregal y Polanco, especialmente la de Jardines del Pedregal, donde el cateo duró 10 horas e incautaron documentos que, presumiblemente, son prueba de la corrupción creada por la exconsejera presidenta del INE, Guadalupe Taddei. Sigue la disputa de la empresa Vulcano, que reclama el cierre de Calica, la zona de extracción de material pétreo al sur de Playa del Carmen, acogiéndose a un tratado comercial firmado por México con Países Bajos en 1998. El empresario mexicano Juan Pablo Olivares Martínez fue asesinado en el municipio colombiano de Jericó, donde actúan grupos armados ilegales y hay una disputa entre la comunidad del lugar y una minera sudafricana que ha tenido dificultades para desarrollar sus operaciones y extorsiones, reportó ese viernes la prensa local. Fue hackeada la Fuerza Aérea de Estados Unidos, en un ataque contra la plataforma «Cloud One», que controla la defensa aérea y rastrea misiles. Y el politólogo italiano Antonio Negri legó esta profunda reflexión: «La corrupción ya no tiene que ver con la moral, ni tampoco se trata de una patología, sino que es una parte estructural del sistema y puede resultar explosiva»."
+    "resumen_en": "Since last week, at the Wednesday table at Formula, opposition figures or those who have only been dissipated from policies of the Government and their party have been criticized and told that the issue of overrepresentation and plurinominal deputies was an official trap. Despite public discussions about the issue, ranging from exemplary and intelligent dialogues in the space of López Dóriga between two personalities such as Diego Valadés and Ricardo Monreal, to ramples of misdirection between different characters of the parties, these discussions have been idle, and this figure of opinion holds. Last Friday night, the INE confirmed its decision that by 2027 will be valid the formula for nomadic deputies, \"based on criteria of the Supreme Court and the Electoral Court dating from 1996,\" attested, according to the column, to the formidable capacity to \"the revolution of consciences\" to get jealous that distracted their adversaries. The central argument is that the debate about the plurinomines was an unnecessary discussion: as the opposition argued, the formula that will govern by 2027 was already decided.\n\nThe column later goes to health with a provocative question: replicate the Chinese model? The text recalls that the economic model shift that Deng Xiaoping had been leading since 1978 had been so successful that, 48 years later, two generations later, the billion Chinese citizens have a life expectancy of 78 years, more than 75 years old as the life expectancy of Mexicans. It's a fact, says the column, that such a public health system model has required plans adapted to the reality of the Asian nation but has also designed programs that have required continuity and, above all, a continuous investment of great resources. Here, sadly, as with many other issues, each of the neoliberal governments intended to apply its own model, different from that of the previous sexenium. Instead, after eight years of \"progressive\" government at 4T, they have dedicated their whole time to demolish Mexico's health system up to 2018, according to the complainant.\n\nThe third issue in the column is the late appearance of Captain Insurgente. The delegation of the Zapatista National Liberation Army, with former Sub-Commander Marcos, today autodesignated \"Captain Insurgente,\" to meet with the search engines of missing families in 27 states, a cause that the column describes as a dresser to penetrate the national political stage. He was trying to capitalize that the secretary of the Government, Rosa Icela Rodriguez, and the Office of the Prosecutor General of the Republic met last November with families of the missing from Tamaulipas, Nuevo León, Coahuila and San Luis Potosí, who demand demand that, in the current climate of austerity, the regime cannot satisfy, according to the text. But neither Marcos nor the EZLN had reservations and they did not find available the 1.551 locations necessary for them to all to travel to Mexico City and they were forced to postpone their journey to the Altiplano. A lack of planning that will have to be put to blame by the government, ironizes the column.\n\nThe column closes with its \"beet notes.\" The FGR reported that it catered for homes in the Hipodrome Countess, Jardines del Pedregal and Polanco colonies, especially that of Jardines del Pedregal, where the catereo lasted 10 hours and confiscated documents that are presumably evidence of corruption created by former INE president Guadeloupe Taddei. The Vulcano company's dispute remains with Calica's demand for closure, the peterous material mining area south of Playa del Carmen, and with a commercial treaty signed by Mexico with the Netherlands in 1998. The Mexican entrepreneur Juan Pablo Olivares Martínez was killed in the Colombian municipality of Jericho, where illegal armed groups are performing and there's a dispute between the local community and a South African mining company that has had difficulties with his operations and extortion, local press reported that Friday. The U.S. Air Force was hacked into an attack on the \"Cloud One\" platform that controls air defence and steals missiles. And the Italian politologist Antonio Negri leaked this profound reflection: \"Corruption has no more to do with morality, nor is it a pathology, but it's a structural part of the system and can be explosive.\""
   },
   {
     "title": "Inversión regenerativa gana terreno en México, pero aún enfrenta retos de financiamiento",
@@ -128,9 +358,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-11-29 18:36",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/02/16/67b2a578807f5.jpeg",
+    "resumen": "En México, uno de cada siete dólares del mercado de inversión de impacto ya está etiquetado para proyectos regenerativos, mientras que el resto se destina a emprendimientos sociales, sustentables y otras iniciativas. El dato surge del estudio «Monitor del Ecosistema de Regeneración Empresarial en México 2026», que encontró además que existen 10 fondos de inversión enfocados a este tipo de iniciativas. La Asociación de Inversión de Impacto en México estima que el mercado nacional de inversión de impacto tiene un valor de entre mil 700 y 2 mil 200 millones de dólares, una cifra que muestra que el sector todavía es pequeño, pero que la regeneración va tomando fuerza dentro de él.\n\n«Estamos en una etapa inicial, en una etapa de pioneros», consideró David Pérez, profesor investigador del Tecnológico de Monterrey y especialista en emprendimiento socioambiental y economía circular. El estudio, presentado por Natura, una multinacional brasileña de higiene y cosmética, y elaborado por el Tecnológico de Monterrey con participación del Centro de Empresas Conscientes, encontró 357 actores del ecosistema regenerativo en México, entre empresas, organismos e instituciones. El especialista consideró que esos 357 actores son los pioneros de la regeneración en México y estimó que en los próximos cinco o diez años más empresas podrían sumarse a este modelo al conocer y replicar las experiencias de quienes ya comenzaron. Actualmente, la mayoría de las empresas con enfoque regenerativo se concentran en la Ciudad de México y en el sureste del país, y grandes empresas como PepsiCo, Ingredion, Bimbo, Nestlé y Danone ya reportan proyectos bajo este enfoque, lo que muestra que la regeneración dejó de ser un tema exclusivo de pequeños productores agrícolas. En México, aproximadamente el 10 por ciento de la superficie cultivable ya tiene una parte de producción bajo enfoque regenerativo: como ejemplo, la superficie que PepsiCo e Ingredion manejan con prácticas regenerativas equivale aproximadamente a la mitad de la Ciudad de México.\n\nNatura plantea que la regeneración va más allá de reducir el impacto ambiental: busca restaurar la vida de las personas, las comunidades y la naturaleza, así como mejorar la relación entre ellas. Para la empresa, la sustentabilidad es el punto de partida para avanzar hacia ese modelo, que también implica cambiar la forma de consumir y de relacionarse con el entorno. El profesor del Tecnológico de Monterrey sostuvo que las prácticas regenerativas no solo contribuyen a proteger los recursos naturales, sino que también representan una oportunidad de negocio y están siendo rentables, con dos lógicas: la defensa ante eventos climáticos y el aumento de la rentabilidad. Griselda Ramos, directora de Sustentabilidad de Natura en México, mencionó que la regeneración también es rentable porque genera beneficios económicos y sociales compartidos, «Hoy, por cada real que estamos obteniendo de ganancia, estamos generando cuatro reales de ganancia para estos tres impactos, el capital humano, el capital social y el capital natural», aseguró. «¿Cómo podemos comprobar que hay un negocio que realmente puede ser regenerativo? Para mí creo que la primera parte es cuando lo mides. No puedes saber si tu negocio es regenerativo y si te conviene ser regenerativo si no lo mides», añadió.\n\nSin embargo, todavía falta avanzar. El estudio encontró 40 instrumentos que ya incluyen la palabra regeneración, entre leyes federales, estatales y decretos, y uno de los principales es la Ley General de Economía Circular, publicada este año y cuyo reglamento aún está pendiente. Otro punto importante es el decreto para los polos de desarrollo de economía circular, que también habla explícitamente de la regeneración y de impulsar estas prácticas con respaldo legislativo. No obstante, en la legislación todavía hay varios retos: la fragmentación regulatoria, porque se están generando reglamentos por separado sin una coordinación general; la ambigüedad conceptual sobre qué se considera regeneración y qué no; un desfinanciamiento crónico y políticas contrapuestas, porque por un lado se busca impulsar la regeneración pero por otro se destinan recursos a proyectos productivos sin criterios de sostenibilidad; y la presión de los mercados internacionales, principalmente de la Unión Europea, para que la regeneración deje de ser la excepción y se convierta en la regla, además del trabajo para regular el greenwashing, los mensajes engañosos sobre prácticas ambientales. El especialista consideró que el sector agropecuario seguirá creciendo bajo este enfoque, pero también otros como la construcción, la moda, las finanzas, el turismo y la biotecnología, que comienzan a adoptar el esquema de la regeneración.",
     "title_en": "Regenerative Investment Gains Ground in Mexico but Still Faces Finance challenges",
     "summary_en": "The Association for Impact Investment in Mexico (AIIMx) estimates that the national market for impact investment has a value of between $1.7 billion and $2.2 billion.",
-    "resumen": "En México, uno de cada siete dólares del mercado de inversión de impacto ya está etiquetado para proyectos regenerativos, mientras que el resto se destina a emprendimientos sociales, sustentables y otras iniciativas. El dato surge del estudio «Monitor del Ecosistema de Regeneración Empresarial en México 2026», que encontró además que existen 10 fondos de inversión enfocados a este tipo de iniciativas. La Asociación de Inversión de Impacto en México estima que el mercado nacional de inversión de impacto tiene un valor de entre mil 700 y 2 mil 200 millones de dólares, una cifra que muestra que el sector todavía es pequeño, pero que la regeneración va tomando fuerza dentro de él.\n\n«Estamos en una etapa inicial, en una etapa de pioneros», consideró David Pérez, profesor investigador del Tecnológico de Monterrey y especialista en emprendimiento socioambiental y economía circular. El estudio, presentado por Natura, una multinacional brasileña de higiene y cosmética, y elaborado por el Tecnológico de Monterrey con participación del Centro de Empresas Conscientes, encontró 357 actores del ecosistema regenerativo en México, entre empresas, organismos e instituciones. El especialista consideró que esos 357 actores son los pioneros de la regeneración en México y estimó que en los próximos cinco o diez años más empresas podrían sumarse a este modelo al conocer y replicar las experiencias de quienes ya comenzaron. Actualmente, la mayoría de las empresas con enfoque regenerativo se concentran en la Ciudad de México y en el sureste del país, y grandes empresas como PepsiCo, Ingredion, Bimbo, Nestlé y Danone ya reportan proyectos bajo este enfoque, lo que muestra que la regeneración dejó de ser un tema exclusivo de pequeños productores agrícolas. En México, aproximadamente el 10 por ciento de la superficie cultivable ya tiene una parte de producción bajo enfoque regenerativo: como ejemplo, la superficie que PepsiCo e Ingredion manejan con prácticas regenerativas equivale aproximadamente a la mitad de la Ciudad de México.\n\nNatura plantea que la regeneración va más allá de reducir el impacto ambiental: busca restaurar la vida de las personas, las comunidades y la naturaleza, así como mejorar la relación entre ellas. Para la empresa, la sustentabilidad es el punto de partida para avanzar hacia ese modelo, que también implica cambiar la forma de consumir y de relacionarse con el entorno. El profesor del Tecnológico de Monterrey sostuvo que las prácticas regenerativas no solo contribuyen a proteger los recursos naturales, sino que también representan una oportunidad de negocio y están siendo rentables, con dos lógicas: la defensa ante eventos climáticos y el aumento de la rentabilidad. Griselda Ramos, directora de Sustentabilidad de Natura en México, mencionó que la regeneración también es rentable porque genera beneficios económicos y sociales compartidos, «Hoy, por cada real que estamos obteniendo de ganancia, estamos generando cuatro reales de ganancia para estos tres impactos, el capital humano, el capital social y el capital natural», aseguró. «¿Cómo podemos comprobar que hay un negocio que realmente puede ser regenerativo? Para mí creo que la primera parte es cuando lo mides. No puedes saber si tu negocio es regenerativo y si te conviene ser regenerativo si no lo mides», añadió.\n\nSin embargo, todavía falta avanzar. El estudio encontró 40 instrumentos que ya incluyen la palabra regeneración, entre leyes federales, estatales y decretos, y uno de los principales es la Ley General de Economía Circular, publicada este año y cuyo reglamento aún está pendiente. Otro punto importante es el decreto para los polos de desarrollo de economía circular, que también habla explícitamente de la regeneración y de impulsar estas prácticas con respaldo legislativo. No obstante, en la legislación todavía hay varios retos: la fragmentación regulatoria, porque se están generando reglamentos por separado sin una coordinación general; la ambigüedad conceptual sobre qué se considera regeneración y qué no; un desfinanciamiento crónico y políticas contrapuestas, porque por un lado se busca impulsar la regeneración pero por otro se destinan recursos a proyectos productivos sin criterios de sostenibilidad; y la presión de los mercados internacionales, principalmente de la Unión Europea, para que la regeneración deje de ser la excepción y se convierta en la regla, además del trabajo para regular el greenwashing, los mensajes engañosos sobre prácticas ambientales. El especialista consideró que el sector agropecuario seguirá creciendo bajo este enfoque, pero también otros como la construcción, la moda, las finanzas, el turismo y la biotecnología, que comienzan a adoptar el esquema de la regeneración."
+    "resumen_en": "In Mexico, one out of every seven dollars of the impact investment market is already tagged for regenerative projects while the rest goes to social, sustainable and other initiatives. The data come from the study \"Monitoring the Enterprise Regeneration Ecosystem in Mexico 2026,\" which also found that there are 10 investment funds focused on this type of initiative. The Association for Impact Investment in Mexico estimates that the national market for impact investment has a value of between $700 and $2.2 billion, a figure that shows that the sector is still small but that regeneration is growing strong within it.\n\n\"We are at an initial stage, at a stage of pioneers,\" said David Pérez, a research professor at Monterrey's Technology and specialist in social and environmental entrepreneurship and circular economy. The study, submitted by natura, a Brazilian hygiene and cosmetic multinational and prepared by Monterrey's Technology with participation from the Center of Consectient Companies, found 357 actors from the regenerative ecosystem in Mexico, among companies, agencies and institutions. The specialist felt that these 357 actors are pioneers of regeneration in Mexico and felt that in the next five to ten years more companies could join this model by knowing and replying the experiences of those who have already begun. Currently, most companies with a regenerative approach are focused in Mexico City and South-Eastern Mexico and large companies such as Pepsico, Ingredion, Bimbo, Nestlé and Danone have already reported projects under this approach, showing that regeneration was no longer an exclusive issue for small agricultural producers. In Mexico, about 10 percent of the arable area already has a production share under a regenerative approach: as an example, the area that Pepsico and Ingredion manage with regenerative practices equals about half of Mexico City.\n\nNatura argues that regeneration goes beyond reducing the environmental impact: it aims to restore people's lives, communities and nature and to improve their relationship. To the company, sustainability is the starting point for progress with this model, which also means changing how to consume and relate with the environment. The Monterrey technologie teacher argued that regresative practices do not only contribute to protecting natural resources but also represent a business opportunity and are being profitable with two logic: climate defence and increased profitability. Griselda Ramos, director of Natura's Sustainability in Mexico, mentioned that regeneration is also profitable because it generates shared economic and social benefits, \"Today, for every real we are earning from gain, we are generating four real gain for these three challenges, human capital, social capital and natural capital,\" she said. \"How can we prove that there's a business that can really be regenerative? To me, I think the first part's when you measure it. Can't know if your business's regenerative and if you better be regenerative if you don't measure it,\" she added.\n\nNevertheless, progress remains. The study found 40 instruments that already include the word \"regeneration,\" among federal and state laws and decrees, and one of the main are the General Circular Economics Act, published this year and whose regulations are still pending. Another important point was the Decree for the development poles of circular economy, which also referred explicitly to regeneration and to promoting these practices with legislative support. Nevertheless, there are still a number of challenges in legislation: regulatory fragmentation, because regulations are being generated separately without general co-ordination, conceptual ambiguity about what's thought of as regeneration and what isn't, chronic and contrasting policies, because on the one hand we are trying to boost regeneration but on the other hand we are dedicated resources to production projects with no criteria of sustainability and the pressures of international markets, especially of the European Union, so that regeneration will stop being an exception and become the rule, as well as work to regulate greenwashing, misleading messages about environmental practices. The specialist felt that the agricultural sector will continue to grow with this approach but also with other jobs such as construction, fashion, finance, tourism and biotechnology, and that they are beginning to adopt the regeneration scheme."
   },
   {
     "title": "Segunda edición de \"La Carrera del Ring\" reúne a más de 3 mil 700 personas en Revolución; participa Kemonito",
@@ -140,9 +371,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-11-29 18:27",
     "image": "https://www.eluniversal.com.mx/resizer/v2/RGKIZL26B5GSVBEKAY7H4J45J4.jpg?auth=83fc561b3116fbf8204956e1089b4343796d9babb03fb473e373a7c843cd2269&smart=true&width=500",
+    "resumen": "La Secretaría de Turismo de la Ciudad de México, en colaboración con el Consejo Mundial de Lucha Libre y Asdeporte, celebró este domingo la segunda edición de «La Carrera del Ring», que reunió a más de tres mil 700 corredores en el Monumento a la Revolución. Desde temprano, las y los participantes recorrieron algunas de las vialidades más emblemáticas de la capital del país, como Avenida Paseo de la Reforma, Bucareli y de la República, en las modalidades de 5 y 10 kilómetros, durante una jornada que combinó el deporte con una de las expresiones culturales más representativas de México: la lucha libre.\n\nEsta segunda edición contó con la participación de corredores internacionales provenientes de países como Alemania, Brasil y Estados Unidos, quienes encontraron en la Ciudad de México la oportunidad de vivir una experiencia deportiva única: correr a más de dos mil metros sobre el nivel del mar, recorrer sus emblemáticas avenidas y disfrutar de la tradición y espectacularidad de la lucha libre mexicana. El evento busca consolidarse como un motivo de viaje para visitantes nacionales e internacionales, invitándolos a disfrutar de un fin de semana en la capital del país y descubrir su amplia oferta cultural, histórica, gastronómica y de entretenimiento a través del deporte.\n\nUno de los principales atractivos de esta jornada fue la participación de Kemonito y Kemalito, personajes emblemáticos de la lucha libre mexicana, quienes representaron a los bandos técnico y rudo, de manera respectiva, y formaron parte de la celebración deportiva. Al concluir la competencia, las y los asistentes disfrutaron de un espectáculo de lucha libre a cargo del CMLL, que trasladó la emoción del cuadrilátero a uno de los espacios públicos más representativos de la CDMX. La primera lucha estuvo protagonizada por Kira, Olympia y Candela, quienes ofrecieron un emocionante encuentro ante corredores, turistas, aficionados y familias.\n\nEn la lucha estelar, Soberano Jr., Calavera I y Calavera II se enfrentaron a Templario, Capitán Suicida y Dulce Gardenia, cerrando una jornada que permitió a los asistentes disfrutar de una experiencia que fusionó el deporte, el entretenimiento y la identidad cultural mexicana. «La Carrera del Ring» ya no es solo una carrera: es una fiesta en la que el asfalto se convierte en pasarela de la lucha libre, los corredores llegan a la meta entre máscaras y aplausos, y el Monumento a la Revolución se llena de familias que vienen por el deporte y se quedan por el espectáculo.",
     "title_en": "The second edition of \"La Carrera del Ring\" brings together more than 3 thousand 700 people in Revolution and Kemonito participates",
     "summary_en": "The participants, national and international, visited some of Mexico City's most iconic roads",
-    "resumen": "La Secretaría de Turismo de la Ciudad de México, en colaboración con el Consejo Mundial de Lucha Libre y Asdeporte, celebró este domingo la segunda edición de «La Carrera del Ring», que reunió a más de tres mil 700 corredores en el Monumento a la Revolución. Desde temprano, las y los participantes recorrieron algunas de las vialidades más emblemáticas de la capital del país, como Avenida Paseo de la Reforma, Bucareli y de la República, en las modalidades de 5 y 10 kilómetros, durante una jornada que combinó el deporte con una de las expresiones culturales más representativas de México: la lucha libre.\n\nEsta segunda edición contó con la participación de corredores internacionales provenientes de países como Alemania, Brasil y Estados Unidos, quienes encontraron en la Ciudad de México la oportunidad de vivir una experiencia deportiva única: correr a más de dos mil metros sobre el nivel del mar, recorrer sus emblemáticas avenidas y disfrutar de la tradición y espectacularidad de la lucha libre mexicana. El evento busca consolidarse como un motivo de viaje para visitantes nacionales e internacionales, invitándolos a disfrutar de un fin de semana en la capital del país y descubrir su amplia oferta cultural, histórica, gastronómica y de entretenimiento a través del deporte.\n\nUno de los principales atractivos de esta jornada fue la participación de Kemonito y Kemalito, personajes emblemáticos de la lucha libre mexicana, quienes representaron a los bandos técnico y rudo, de manera respectiva, y formaron parte de la celebración deportiva. Al concluir la competencia, las y los asistentes disfrutaron de un espectáculo de lucha libre a cargo del CMLL, que trasladó la emoción del cuadrilátero a uno de los espacios públicos más representativos de la CDMX. La primera lucha estuvo protagonizada por Kira, Olympia y Candela, quienes ofrecieron un emocionante encuentro ante corredores, turistas, aficionados y familias.\n\nEn la lucha estelar, Soberano Jr., Calavera I y Calavera II se enfrentaron a Templario, Capitán Suicida y Dulce Gardenia, cerrando una jornada que permitió a los asistentes disfrutar de una experiencia que fusionó el deporte, el entretenimiento y la identidad cultural mexicana. «La Carrera del Ring» ya no es solo una carrera: es una fiesta en la que el asfalto se convierte en pasarela de la lucha libre, los corredores llegan a la meta entre máscaras y aplausos, y el Monumento a la Revolución se llena de familias que vienen por el deporte y se quedan por el espectáculo."
+    "resumen_en": "The South American Tourism Secretariat, in collaboration with the World Council for Free Fight and Sport, held the second edition of \"La Carrera del Ring\" this Sunday, bringing together more than 3 thousand 700 corridors at the Monument to the Revolution. From earlier onwards, the participants visited some of the most iconic roads of the capital of Mexico, as Avenida Paseo de la Reforma, Bucharest and the Republic, with a range of 5 and 10 km, during a day that combined sports with one of Mexico's most representative cultural expressions: free fight.\n\nThe second edition was with the participation of international corridors from countries such as Germany, Brazil and the United States, who found in Mexico City an opportunity to have a unique sports experience: run more than two thousand metres above sea level, conduct their iconic avenues and enjoy the tradition and spectacle of Mexican free struggle. The event aims to consolidate itself as a travel opportunity for national and international visitors, inviting them to enjoy a weekend in the capital and discover their extensive cultural, historic, gastronomic and entertainment offer through sports.\n\nOne of the main attractions of this day was the participation of Kemonito and Kemalito, iconic characters from the Mexican free fight, who represented the technical and rough sides accordingly and became part of the sports celebration. At the end of his competition, his and his assistants enjoyed a free fight show by CMLL, which moved his thrill to one of the most representative public spaces of the CDMX. The first fight was startled by Kira, Olympia and Candela, who offered an exciting meeting with corridors, tourists, amateurs and families.\n\nIn the star fight, Sovereign Jr., Skull I and Skull II faced Template, Captain Suicide and Dulce Gardenia, closing a day that allowed attendees to enjoy an experience that merged Mexican sports, entertainment and cultural identity. \"The Ring Race\" is no longer just a race: it's a party at which the asphalt becomes a free fight catwalk, the runners get to the goal with masks and applause and the Monument to the Revolution gets filled with families that come by sport and stay by the show."
   },
   {
     "title": "Arrancan actividades decembrinas en Pilares; presentan adaptación de \"El Cascanueces\"",
@@ -152,9 +384,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-11-29 18:26",
     "image": "https://www.eluniversal.com.mx/resizer/v2/PU36ILYA5RC4FKU44RJPWO5KQE.jpg?auth=b5981e0571d6de05478da32e983c4612709865f70ffca063d1ad8e68ff9828c2&smart=true&width=500",
+    "resumen": "En la Ciudad de México arrancó «El Cascanueces Comunitario Pilares 2026», una labor conjunta de las academias de danza, música, teatro y arte urbano, en colaboración con el área deportiva Ponte Pila, para dar inicio a las actividades de la temporada decembrina. El evento tuvo lugar en el Teatro del Pueblo del Centro Histórico de la Ciudad de México, donde talleristas, usuarias y usuarios y agrupaciones del área de Cultura de Pilares se reunieron para reinterpretar colectivamente «El Cascanueces», fomentando la inclusión y la diversidad de expresiones artísticas.\n\nLa puesta en escena tuvo como objetivo mostrar la colaboración interdisciplinaria entre quienes forman parte de los Puntos de Innovación, Libertad, Arte, Educación y Saberse, conocidos como Pilares. A través de la resignificación del arte clásico al contexto de la urbe de la capital del país, las academias propusieron una creación colectiva de reconocimiento a la diversidad de corporalidades, fortaleciendo el sentido de pertenencia y reivindicando la danza como expresión de identidad, encuentro y transformación social. No se trata solo de montar un clásico navideño: la propuesta es que las comunidades se apropien de esta historia y la reinventen desde sus barrios, sus saberes y sus expresiones corporales.\n\nLa propuesta escénica se desarrolló en 12 cuadros acompañados de música en vivo por la Orquesta Opus 94 de Pilares, ejecutados por medio del ballet, la danza aérea, las artes circenses, la danza folclórica mexicana, la danza árabe, el break dance, la danza africana y el rap, expresiones artísticas que se enseñan en los talleres de sus 300 sedes de la Ciudad de México. «El Cascanueces Comunitario Pilares 2026» se vivió a través de los 12 cuadros siguientes: Marcha, Danza de Muñecos, Batalla de Ratones, Copos de Nieve, Mirlitones, Folclore, Danza Árabe, Jengibre, Trepak, Africano, Vals de las Flores y el Coda, un recorrido que va del cuento clásico a los ritmos y las danzas de los barrios de la capital.\n\nCon este arranque, Pilares da inicio a sus actividades decembrinas en la Ciudad de México, con una propuesta que pone en el centro a las comunidades: son las vecinas y los vecinos, las talleristas y los talleristas, quienes suben al escenario y cuentan el cuento con su propio cuerpo y su propia música. En una ciudad donde diciembre se vive en las calles, en las plazas y en los centros comunitarios, «El Cascanueces Comunitario» es una muestra de cómo el arte puede nacer del barrio y volver a él, con la Orquesta Opus 94 tocando en vivo y con doce cuadros que celebran que la cultura no se mira desde lejos, se baila, se canta y se comparte.",
     "title_en": "Decembrine activities have been launched at Pillares and they have an adaptation of \"The Nipples\"",
     "summary_en": "The play was held at the Teatro del Pueblo at the historic centre of Mexico City and combined theater, music, dance and urban art",
-    "resumen": "En la Ciudad de México arrancó «El Cascanueces Comunitario Pilares 2026», una labor conjunta de las academias de danza, música, teatro y arte urbano, en colaboración con el área deportiva Ponte Pila, para dar inicio a las actividades de la temporada decembrina. El evento tuvo lugar en el Teatro del Pueblo del Centro Histórico de la Ciudad de México, donde talleristas, usuarias y usuarios y agrupaciones del área de Cultura de Pilares se reunieron para reinterpretar colectivamente «El Cascanueces», fomentando la inclusión y la diversidad de expresiones artísticas.\n\nLa puesta en escena tuvo como objetivo mostrar la colaboración interdisciplinaria entre quienes forman parte de los Puntos de Innovación, Libertad, Arte, Educación y Saberse, conocidos como Pilares. A través de la resignificación del arte clásico al contexto de la urbe de la capital del país, las academias propusieron una creación colectiva de reconocimiento a la diversidad de corporalidades, fortaleciendo el sentido de pertenencia y reivindicando la danza como expresión de identidad, encuentro y transformación social. No se trata solo de montar un clásico navideño: la propuesta es que las comunidades se apropien de esta historia y la reinventen desde sus barrios, sus saberes y sus expresiones corporales.\n\nLa propuesta escénica se desarrolló en 12 cuadros acompañados de música en vivo por la Orquesta Opus 94 de Pilares, ejecutados por medio del ballet, la danza aérea, las artes circenses, la danza folclórica mexicana, la danza árabe, el break dance, la danza africana y el rap, expresiones artísticas que se enseñan en los talleres de sus 300 sedes de la Ciudad de México. «El Cascanueces Comunitario Pilares 2026» se vivió a través de los 12 cuadros siguientes: Marcha, Danza de Muñecos, Batalla de Ratones, Copos de Nieve, Mirlitones, Folclore, Danza Árabe, Jengibre, Trepak, Africano, Vals de las Flores y el Coda, un recorrido que va del cuento clásico a los ritmos y las danzas de los barrios de la capital.\n\nCon este arranque, Pilares da inicio a sus actividades decembrinas en la Ciudad de México, con una propuesta que pone en el centro a las comunidades: son las vecinas y los vecinos, las talleristas y los talleristas, quienes suben al escenario y cuentan el cuento con su propio cuerpo y su propia música. En una ciudad donde diciembre se vive en las calles, en las plazas y en los centros comunitarios, «El Cascanueces Comunitario» es una muestra de cómo el arte puede nacer del barrio y volver a él, con la Orquesta Opus 94 tocando en vivo y con doce cuadros que celebran que la cultura no se mira desde lejos, se baila, se canta y se comparte."
+    "resumen_en": "In Mexico City, \"El Cascanueces Comunidad Pillares 2026\" was launched, a joint work of the academies of dance, music, theater and urban art, in collaboration with the sports area Ponte Pla, to start the activities of the Decembrine season. The event was held at the Teatro del Pueblo of the historic centre of Mexico City, where tallerists, users and users and groups from the area of Culture of Pillares met to collectively reinterpret \"El Cascueces,\" promoting the inclusion and diversity of artistic expressions.\n\nThe aim was to show interdisciplinary collaboration among those who are part of the Points of Innovation, Freedom, Art, Education and Know, known as Pillares. Through the renewal of classical art to the context of the town of the capital of the country, the academies propose a collective creation of recognition of diversity of corporalities, strengthening the sense of belonging and claiming dance as an expression of identity, encounter and social transformation. It isn't just about setting up a Christmas classic: the proposal is that communities have been apprised and re-invented from their neighborhoods, their knowledge and their body expressions.\n\nThe stage proposal was put forward in 12 films accompanied by live music by the Orquesta Opus 94 of Pillares, performed by means of ballet, aerial dance, circus arts, Mexican folk dance, Arabic dance, break dance, African dance and rap, artistic expressions that are taught at his 300 headquarters workshops in Mexico City. \"The Community Castoutias Pillares 2026\" was lived through the following 12 pictures: March, Dance of Fairy, Battle of Rathons, Snowes, Mills, Folklore, Arabic Dance, Jengibre, Tebak, African, Vales de las Flores and Coda, a journey that goes from classical tale to the rhythms and dances of the capital's neighborhoods.\n\nWith this start, Pillares begins his Decembin activities in Mexico City with a proposal that puts communities at the centre: they are his neighbours and his neighbours, his tallerists and his tallerists, who come up to stage and have his own body and his own music. In a town where December lives in the streets, squares and community centers, \"The Community Cascanueces\" is a sign of how art can be born and returned to the neighborhood, with the Orquesta Opus 94 playing live and with twelve paintings that celebrate that culture isn't seen from far, danced, sung and shared."
   },
   {
     "title": "Chivas vs Pachuca EN VIVO; sigue el minuto a minuto del partido de vuelta de los cuartos de final",
@@ -163,31 +396,9 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/deportes/chivas-vs-pachuca-en-vivo-sigue-el-minuto-a-minuto-del-partido-de-vuelta-de-los-cuartos-de-final/",
     "category": "Deportes",
     "date": "2026-11-29 18:20",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/QUW5QKRMV5B2PLK724ZXZAOEH4.jpg?auth=0065c5deced5989a4e5481763ee91a1eef6476178990ad3b3f9ad67f3656f487&smart=true&width=500",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/BMVNIYKNMJAYNEXYZLZRENIKBY.jpg?auth=eef9782fb1321324e5b399b92f878b41740654ec8bd61a0cd3e24a977960952e&smart=true&width=500",
     "title_en": "Chivas vs. pachuca EN VIVO, following the minute by minute of the final quarter back match",
     "summary_en": "The Rebbe and the Tuzo face onto the Akron stage court for the third ticket for the semifinals of the 2026 MX League Opening"
-  },
-  {
-    "title": "EN VIVO | Bloqueos y manifestaciones 29 de noviembre: se restablece la circulación en Reforma, Patriotismo y Circuito Interior tras Ciclotón",
-    "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/en-vivo-bloqueos-y-manifestaciones-29-de-noviembre/",
-    "category": "Nación",
-    "date": "2026-11-29 18:20",
-    "image": "https://www.infobae.com/resizer/v2/FKT7YVAIRNBKDLRCIVXJAMJGDU.jpg?auth=05b346f0708b4e5581b19755aa891ef944fdee73a3680ed9a968edaa24ecf428&smart=true&width=1920&height=1080",
-    "title_en": "EN VIVO-124, Blocks and Protests November 29: Reestablished circulation in Reformation, Patriotism and Internal Circuit after Cycloton",
-    "summary_en": "Keep up with real-time information about occurring in the Valle de México"
-  },
-  {
-    "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 29 de noviembre: Cercan al Cártel de Los Reyes en Michoacán",
-    "summary": "Sigue en Infobae México las noticias más importantes sobre los acontecimientos violentos que ocurren en el país",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-29-de-noviembre/",
-    "category": "Seguridad",
-    "date": "2026-11-29 18:19",
-    "image": "https://www.infobae.com/resizer/v2/J3GQBBYN25CVFMSHFD3PKI67DA.jpg?auth=276f0aef41d8141b4be5ed6e5b822c6eb8464103e1f3283ace13551d9a58e3f2&smart=true&width=3200&height=2225",
-    "title_en": "EN VIVO) 124; Security, drug trafficking and crime in Mexico today November 29: They are at the Los Reyes cartel at Michoacan",
-    "summary_en": "The most important news about violent events occurring in Mexico remains at Infantae Mexico"
   },
   {
     "title": "Confiscan casi cuatro millones de pesos en calzado presuntamente pirata en Texcoco: hay tres detenidos",
@@ -354,18 +565,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "One of the great problems of today's life is washing up the armchairs and carpet. When we were kids, our parents had spacious houses and they could let them dry up with the sun and we have to look for options such as this Bisell Little Green cover steam cleaner with a cost of 1.709 pesos. Bisell Little Green, cleaner..."
   },
   {
-    "title": "Temblor hoy en México 29 de noviembre de 2026: Se registra sismo en el Estado de México",
-    "summary": "",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/temblor-hoy-en-mexico-noticias-actividad-sismica-29-de-noviembre-de-2026/",
-    "category": "Estados",
-    "date": "2026-11-29 17:24",
-    "image": "https://www.infobae.com/resizer/v2/FRALXZ6MDFAQZBY4IKR3FB6TBY.jpg?auth=aaed1e58cab45d918e75e9c68d26d5d0d989f04b6e71d2cc696a2ff6195049fa&smart=true&width=1920&height=1080",
-    "resumen": "Sigue aquí la actividad sísmica de este domingo 29 de noviembre en México, con las noticias y actualizaciones del día sobre los temblores registrados en el país.",
-    "title_en": "Today's earthquake in Mexico: news seismic activity November 29, 2026",
-    "resumen_en": "The seismic activity of this Sunday November 29th in Mexico remains here with news and updates of the day about the quakes registered in the country."
-  },
-  {
     "title": "¿Habrá clases mañana 30 de noviembre en el CCH Azcapotzalco? Esto se sabe de la suspensión tras detectar un brote de varicela",
     "summary": "Un brote de varicela dentro del plantel alertó a las autoridades escolares por lo que el colegio suspendió clases la semana pasada",
     "source": "Infobae México",
@@ -464,17 +663,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "The Secretariat of Comprehensive Water Management detailed that pipes are replaced, while the mayor accused that they have been gone several weeks without jobs."
   },
   {
-    "title": "Mazatlán registra dos asesinatos y un lesionado; uno ocurrió en una fiesta de XV años",
-    "summary": "CULIACÁN.- Dos personas muertas y un hombre herido dejaron distintos hechos violentos registrados en Mazatlán, Sinaloa, entre ellos un homicidio durante una fiesta de XV años en la colonia Lomas del Ébano. Los reportes de detonaciones de armas de fuego movilizaron a las corporaciones de seguridad y a los cuerpos de auxilio en distintos puntos […]",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/mexico/2026/11/29/mazatlan-registra-dos-asesinatos-y-un-lesionado-uno-ocurrio-en-una-fiesta-de-xv-anos.html",
-    "category": "Seguridad",
-    "date": "2026-11-29 17:12",
-    "image": "",
-    "title_en": "Mazatlan records two murders and an injured person; one happened at a XV-year party",
-    "summary_en": "_ Two people killed and a wounded man leave different violent events registered at Mazatlan, Sinaloa, including a homicide at a XV-year party at Lomas del Ébano colony. The report of weapons detonations mobilized security corporations and relief agencies at different points [...]"
-  },
-  {
     "title": "Encuentran en el AICM piezas señaladas como patrimonio cultural mexicano ocultas en un paquete postal procedente de EEUU",
     "summary": "Los inspectores interceptaron tres figuras que peritos del instituto antropológico catalogaron como patrimonio inalienable",
     "source": "Infobae México",
@@ -486,17 +674,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "The inspectors intercepted three figures that experts from the anthropological institute listed as an inalienable heritage"
   },
   {
-    "title": "Laura Ballesteros acusa a Morena de preparar fraude para mantener sobrerrepresentación; pide al INE frenar campañas anticipadas",
-    "summary": "La diputada de MC afirmó que su partido fue el más afectado por la asignación de plurinominales y pidió al INE frenar las campañas anticipadas",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/laura-ballesteros-acusa-a-morena-de-preparar-fraude-para-mantener-sobrerrepresentacion-pide-al-ine-frenar-campanas-anticipadas/",
-    "category": "Política",
-    "date": "2026-11-29 17:04",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/CMVIGO3HAZC3LFZR4E67UAEQLI.jpg?auth=0a0c8718146bd15011789727bae81a52a6c3ad815098ef0ba9cccb6655814456&smart=true&width=500",
-    "title_en": "Laura Ballesteros accused Brunette of preparing fraud to maintain overrepresentation and asked the INE to stop earlier campaigns",
-    "summary_en": "MC's deputy stated that her party was most affected by the assignment of plurinomines and asked INE to stop earlier campaigns"
-  },
-  {
     "title": "Industria de autobuses en México cerraría 2026 con una caída del 20%: Mercedes-Benz",
     "summary": "Pese al repunte de la electromovilidad, la armadora advierte que los altos costos financieros y la falta de incentivos dificultan la renovación del parque vehicular en el país",
     "source": "El Economista",
@@ -506,17 +683,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/02/12/698dccae42267.jpeg",
     "title_en": "Bus industry in Mexico will close 2026 with a fall of 20%: Mercedes-Benz",
     "summary_en": "Despite an electromobility rebound, the shipowner warns that high financial costs and lack of incentives make it difficult to renovate the car fleet in the country"
-  },
-  {
-    "title": "¿Quién es Víctor Castro y por qué se volvió viral su discurso a favor de Palestina?; el gobernador de Baja California Sur encendió el debate en redes",
-    "summary": "Un video difundido en plataformas digitales muestra al mandatario estatal pronunciándose contra la violencia hacia la población civil palestina durante un evento público",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/tendencias/quien-es-victor-castro-y-por-que-se-volvio-viral-su-discurso-a-favor-de-palestina-el-gobernador-de-baja-california-sur-encendio-el-debate-en-redes/",
-    "category": "Seguridad",
-    "date": "2026-11-29 17:03",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/SQVTBB4MNVAYJCNC5RZ73M7KVM.jpg?auth=1f7546b9f7a17d40f8e01388fd41614d4c1d845fa57074075f90bd6b67aa9593&smart=true&width=500",
-    "title_en": "Who's Víctor Castro and why did his speech for Palestine get viral? The Governor of Baja California South put up the networking debate",
-    "summary_en": "A video broadcast on digital platforms shows state president pronouncing against violence against Palestinian civilian population at a public event"
   },
   {
     "title": "Iglesia pide al INE evitar sobrerrepresentación en el Congreso; ‘No conoce la Constitución’: Noroña",
@@ -576,17 +742,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "Check how the Liguilla of the Opening 2026 remains: Toluca and Monterrey have advanced and Cruz Azul and pachuca seek to confirm their passage to semifinals."
   },
   {
-    "title": "UIF denuncia en FGR a Taddei y exfuncionarios por sobornos, lavado de dinero y corrupción",
-    "summary": "La UIF denunció ante la FGR a Guadalupe Taddei, expresidenta del INE, y a otras 42 personas, entre familiares, exfuncionarios electorales, empresarios y representantes de compañías, por presuntos delitos de lavado de dinero y delitos fiscales. De acuerdo con Reforma, la Fiscalía Especializada en Materia de Delincuencia Organizada (FEMDO) inició una carpeta…",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/mexico/2026/11/29/uif-denuncia-fgr-taddei-exfuncionarios-lavado-de-dinero-corrupcion-sobornos.html",
-    "category": "Seguridad",
-    "date": "2026-11-29 16:44",
-    "image": "",
-    "title_en": "UIF's FGR denouncing Taddei and former officials for bribes, money laundering and corruption",
-    "summary_en": "The FIF reported to FGR Guadeloupe Taddei, an INE president and 42 other persons, including family members, former electoral officials, entrepreneurs and company representatives, for alleged money laundering and fiscal offences. According to Reforms, the Special Prosecutor's Office for Organized Crime (FEMDO) has initiated a..."
-  },
-  {
     "title": "¿Qué pasó con KATSEYE? Integrante sufre conmoción cerebral y grupo cancela concierto en México",
     "summary": "Katseye dio un primer concierto en la Ciudad de México, donde Megan Skiendiel tuvo una participación limitada, pues venía de padecer una conmoción cerebral.",
     "source": "El Financiero",
@@ -611,17 +766,6 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "The extreme cold remains this Sunday November 29th in Mexico City and the rest of the country. Following in real time updates, alerts and reports about weather conditions."
   },
   {
-    "title": "Maltrato animal en Puebla: alumno de la Universidad Politécnica es expulsado tras disparar a un perro",
-    "summary": "PUEBLA.- Un caso de maltrato animal en la Universidad Politécnica de Puebla (UPPue) derivó en la expulsión definitiva de un estudiante, luego de que se difundiera un video en redes sociales en el que presuntamente disparó contra un perro dentro de las instalaciones del plantel. El caso de maltrato animal generó indignación luego de que […]",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/mexico/2026/11/29/maltrato-animal-en-puebla-alumno-de-la-universidad-politecnica-es-expulsado-tras-disparar-a-un-perro.html",
-    "category": "Tecnología",
-    "date": "2026-11-29 16:37",
-    "image": "",
-    "title_en": "Animal abuse in Puebla: pupil at Polytechnic University gets expelled after shooting a dog",
-    "summary_en": "_ A case of animal maltreatment at the Polytechnic University of Puebla (UPPue) resulted in a student's final expulsion after a video was released on social networks and allegedly fired at a dog inside his or her headquarters. The case of animal abuse provoked outrage after [...]"
-  },
-  {
     "title": "“México está para grandes cosas”: Selección Femenil de Futbol",
     "summary": "Jugadoras y cuerpo técnico aplaudieron el boleto al Mundial 2027 y Juegos Olímpicos 2028, pero aseguraron que van por más objetivos, empezando por la propia CONCACAF",
     "source": "El Economista",
@@ -631,17 +775,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/29/6b0ca77a54401.jpeg",
     "title_en": "\"Mexico Is For Great Things\": Women's Football Selection",
     "summary_en": "Players and technical body applauded the ticket to the 2027 World Cup and 2028 Olympic Games, but they assured that they are going for more targets, starting with CONCACAF itself"
-  },
-  {
-    "title": "Acusan a taxista de robar una cartera a adulto mayor en Mérida; realizan compras por 9 mil 500 pesos",
-    "summary": "De acuerdo con su hija, comenzaron a recibir notificaciones de compras, por lo que empezaron a rastrear al presunto responsable, que estaba acompañado",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/estados/acusan-a-taxista-de-robar-una-cartera-a-adulto-mayor-en-merida-realizan-compras-por-9-mil-500-pesos/",
-    "category": "Nación",
-    "date": "2026-11-29 16:27",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/KGR3N7RZTNG2ZNR3OJ3HJOWYHQ.jpg?auth=64608d5fb48114841fa17e2d5048ff40fc387919422e633201c5c86a145adbc5&smart=true&width=500",
-    "title_en": "They accuse taxi driver of robbing an older adult's wallet at Mérida and buy for 9 thousand 500 pesos",
-    "summary_en": "According to his daughter, they began to get purchase notifications, and so they began to track down the alleged person with them."
   },
   {
     "title": "Gobierno entrega vales Mercomuna a más de 50 mil familias: este el día límite para poder cambiarlos",
@@ -699,28 +832,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "ETC Metro authorities have put in place a special operation to meet high demand from users scheduled throughout the day"
   },
   {
-    "title": "Reportan 23 aficionados del América detenidos; habrían participado en riñas en el Estadio Banorte",
-    "summary": "Los incidentes ocurrieron al finalizar el partido frente a Rayados",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/reportan-23-aficionados-del-america-detenidos-habrian-participado-en-rinas-en-el-estadio-banorte/",
-    "category": "Deportes",
-    "date": "2026-11-29 16:09",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/KYVAU37SMBAYVDVUT63ZMOYDH4.jpg?auth=cc0bcee3ee603d9323d84daf0b58c7271a3eabd327a9ce1930887cb9c1bfb041&smart=true&width=500",
-    "title_en": "Reportan 23 amateurs from the Americas detenidos, habrían participado en ruñas en el Stadio Banorte",
-    "summary_en": "The incidents occurred at the end of the party versus Rayados"
-  },
-  {
-    "title": "Internas del Cereso Femenil de Mérida acusan maltrato; Comisión de Derechos Humanos de Yucatán abre expediente",
-    "summary": "En un comunicado, anunció que algunos funcionarios acudieron al Centro de Reinserción Social Femenil a analizar los hechos",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/estados/internas-del-cereso-femenil-de-merida-acusan-maltrato-comision-de-derechos-humanos-de-yucatan-abre-expediente/",
-    "category": "Estados",
-    "date": "2026-11-29 16:08",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/35MNHGNDPZHF5OXRUWNXSLZMYM.jpg?auth=21dab8e783adbb67a3c648b34d15f12acfe53c25b724bfc7ac6f67c6102ae829&smart=true&width=500",
-    "title_en": "Interns of Mérida's Women's Cereal have been charged with ill-treatment and Yucatan's Commission for Human Rights has been opening proceedings.",
-    "summary_en": "In a statement, she announced that some officials came to the Women's Social Reinsertion Centre to discuss the facts"
-  },
-  {
     "title": "Riña tras el América vs Monterrey termina con 23 detenidos en la CDMX",
     "summary": "Un hombre de 21 años resultó policontundido durante los hechos",
     "source": "Infobae México",
@@ -743,71 +854,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "Virtual videos of Americans at CDMX have renewed the debate about gentification, income and so-called \"gringo racism.\""
   },
   {
-    "title": "Semifinales del México Major Premier Padel cambian de horario; ésta es la nueva programación",
-    "summary": "",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/semifinales-del-mexico-major-premier-padel-cambian-de-horario-esta-es-la-nueva-programacion/",
-    "category": "Nación",
-    "date": "2026-11-29 15:54",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/VA7IWDED3BGMRMZRHASNMYKEDA.jpg?auth=d65820227759449b899148f466f929ef0594c01c933e688356fdd955ffbfc184&smart=true&width=500",
-    "title_en": "Semifinals of Mexico Major Premier Padel change his schedule and this is the new program"
-  },
-  {
-    "title": "CDMX activa alertas naranja y amarilla por frío y heladas para este lunes 30 de noviembre: estas son las alcaldías afectadas",
-    "summary": "La dependencia prevé temperaturas de hasta 1 grado y formación de hielo durante madrugada en siete demarcaciones",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/cdmx-activa-alertas-naranja-y-amarilla-por-frio-y-heladas-para-este-lunes-30-de-noviembre-estas-son-las-alcaldias-afectadas/",
-    "category": "Estados",
-    "date": "2026-11-29 15:54",
-    "image": "https://www.infobae.com/resizer/v2/4AHN3C6E5RG3LM3FPH6AP3MM7A.png?auth=f53ab2b70ca9e692158cad45a1a747f883fca2b7fa21ce09f27e7551185dcfb3&smart=true&width=1536&height=1024",
-    "title_en": "CDMX activates orange and yellow alerts for cold and frosted for this Monday November 30: these are the affected mayors",
-    "summary_en": "Dependency expects temperatures up to 1 degree and fringes at morning at seven demarcations"
-  },
-  {
-    "title": "FGR incinera más de 300 kilos de narcóticos en el Edomex; 110 era de metanfetamina",
-    "summary": "Además, fueron destruidos otros narcóticos relacionados con la integración de 246 investigaciones",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/fgr-incinera-mas-de-300-kilos-de-narcoticos-en-el-edomex-110-era-de-metanfetamina/",
-    "category": "Nación",
-    "date": "2026-11-29 15:52",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/U2NWZYOZ3JD65FHMTOKFZW44CQ.jpg?auth=dd00913ecb4d78b88999149f2690e64dba0476fc4118885f90d87a663e9a84f0&smart=true&width=500",
-    "title_en": "FGR incinerates more than 300 kilos of narcotics at Edomex and 110 was of methamphetamine",
-    "summary_en": "Other narcotics related to the integration of 246 research have been destroyed."
-  },
-  {
-    "title": "Violencia económica contra las mujeres: Profeco y Condusef recomiendan cómo proteger tus finanzas",
-    "summary": "Una de cada cuatro mexicanas experimentó violencia económica o patrimonial, de acuerdo con el INEGI",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/violencia-economica-contra-las-mujeres-profeco-y-condusef-recomiendan-como-proteger-tus-finanzas/",
-    "category": "Seguridad",
-    "date": "2026-11-29 15:47",
-    "image": "https://www.infobae.com/resizer/v2/QSSXLPYGRRCUFAN4EOOOMNJD2Q.jpg?auth=d213116e90d772091068f01be7a0f693e67bec5031c36261eb591372669f8164&smart=true&width=1920&height=1080",
-    "title_en": "Economic violence against women: Profect and Condusef recommend how to protect your finances",
-    "summary_en": "One in four Mexicans experienced economic or property violence, according to INEGI"
-  },
-  {
-    "title": "SAT sorteará millones de pesos entre consumidores que participaron en El Buen Fin 2026",
-    "summary": "Los consumidores que realizaron compras mínimas de 250 pesos durante El Buen Fin podrán participar por alguno de los premios del SAT.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/finanzas-personales/2026/11/29/sat-sorteara-millones-de-pesos-el-buen-fin-2026",
-    "category": "Economía",
-    "date": "2026-11-29 15:45",
-    "image": "https://cdn-3.expansion.mx/dims4/default/6276bb5/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F01%2Fac%2Fc9cb07d749428a039038a6de460e%2Fbuen-fin-2026-ofertas.png",
-    "title_en": "SAT will scattering million pesos among consumers that participated in The Good Fin 2026",
-    "summary_en": "Consumers who bought at least 250 pesos at El Bueno Fin will be eligible for some of the SAT awards."
-  },
-  {
-    "title": "De Peso Pluma a Luis Miguel: los únicos artistas mexicanos en el ‘Billions Club’ de Spotify",
-    "summary": "Quince canciones con intérpretes mexicanos alcanzaron mil millones de reproducciones en Spotify, el catálogo nacional se reparte entre la irrupción global de los corridos y la permanencia de clásicos",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/de-peso-pluma-a-luis-miguel-los-unicos-artistas-mexicanos-en-el-billions-club-de-spotify/",
-    "category": "Nación",
-    "date": "2026-11-29 15:38",
-    "image": "https://www.infobae.com/resizer/v2/6WJNBOFB3ZANZFJY7YQOFHLME4.png?auth=29d6d60efc04a85226185a2b4cb321df814181e9e1ee19964852e6d996bda9e0&smart=true&width=1920&height=1080",
-    "title_en": "From Pluma Peso to Luis Miguel: The only Mexican artists at the 'Billions Club' in Spotify",
-    "summary_en": "Fifteen songs with Mexican interpreters reached a billion reproductions at Spotify, the national catalogue spreads between the global eruption and the permanence of classics"
-  },
-  {
     "title": "Elecciones en España: Conservadores y ultraderecha logran la mayoría absoluta",
     "summary": "Entre el PP, Vox y UPN conseguirían hasta 186 diputados.",
     "source": "El Financiero",
@@ -819,17 +865,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "Between the PP, Vox and UPN they would get up to 186 deputies."
   },
   {
-    "title": "CDMX implementa operativo \"Estadio Seguro\" por el partido Cruz Azul-León; despliega más de 2 mil policías",
-    "summary": "A través de un comunicado, la Secretaría de Seguridad Ciudadana detalló que además participarán 52 vehículos",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/metropoli/cdmx-implementa-operativo-estadio-seguro-por-el-partido-cruz-azul-leon-despliega-mas-de-2-mil-policias/",
-    "category": "Deportes",
-    "date": "2026-11-29 15:33",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/JCYVONP7OFB23LH6RM2EXPNDMU.jpg?auth=e066f694b411f463dd8b2305fa4ff79df8fa4c64a9a34f67d972f32d4d75c719&smart=true&width=500",
-    "title_en": "CDMX implements \"Safe Stadium\" by Cruz Azul-León party and deployes more than 2,000 police officers",
-    "summary_en": "Through a statement, the Civil Security Secretariat detailed that 52 vehicles will also participate"
-  },
-  {
     "title": "Así impactan las semanas cotizadas en tu retiro",
     "summary": "Tener un número elevado de semanas cotizadas en el IMSS no garantiza recibir una buena pensión. En la Ley 73, el promedio salarial de las últimas 250 semanas cotizadas (4.8 años) y la edad de retiro son fundamentales para definir el monto final que te corresponde, mientras que en la Ley 97, la suma acumulada de recursos en la afore es un elemento importante.",
     "source": "El Economista",
@@ -839,17 +874,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/29/6b0c9a37418cb.webp",
     "title_en": "That's how they impact your retirement's listed weeks.",
     "summary_en": "Having a high number of weeks listed at the IMSS doesn't guarantee a good pension. Under Act 73, the average wage of the last 250 listed weeks (4.8 years) and retirement age are crucial to defining the final amount that corresponds to you, while under Act 97, the accumulated amount of resources at a time is an important factor."
-  },
-  {
-    "title": "¿En dónde se respira el peor oxígeno en CDMX y zona conurbada? Aquí el reporte",
-    "summary": "El reporte del estado del oxígeno es publicado cada hora y diariamente por la Dirección de Monitoreo Atmosférico de la capital del país",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/en-donde-se-respira-el-peor-oxigeno-en-cdmx-y-zona-conurbada-aqui-el-reporte/",
-    "category": "Estados",
-    "date": "2026-11-29 15:30",
-    "image": "https://www.infobae.com/resizer/v2/QO2RDTS3RFD6NLDLPU32II3HHE.jpg?auth=74d9b0f318e17da16b7353f140da6516c331d938b63a0b1ec6aba402103ea3f1&smart=true&width=1456&height=816",
-    "title_en": "Where do you breathe the worse oxygen at CDMX and conurban area? Here's the report.",
-    "summary_en": "The report of the state of oxygen is published every hour and daily by the Atmospheric Monitoring Unit of the capital of the country"
   },
   {
     "title": "Cámara de seguridad super pequeña con resolución 2K y detección de movimiento. En solo 200 pesos por el Black Friday",
@@ -874,17 +898,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "The devils will share the Intercontinental Cup with the Liguilla of the 2026 Opening after beating the Atlas in quarter finals. The 'Turk' had that experience seven years ago."
   },
   {
-    "title": "\"Rara vez la gente que se dedica a los libros es de derecha\": Salman Rushdie",
-    "summary": "El escritor dio su opinión acerca de las declaraciones que califican a la FIL Guadalajara como \"vocera de la derecha\"",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/cultura/rara-vez-la-gente-que-se-dedica-a-los-libros-es-de-derecha-salman-rushdie/",
-    "category": "Nación",
-    "date": "2026-11-29 15:16",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/YJAUZ4ZU75B7VEJUHC7KGYJG6A.png?auth=a5bbb5173c8c300e05a9bf8245c5847b1f443496533fab865a751d48cb461884&smart=true&width=500",
-    "title_en": "\"rarely people dedicated to books are right\": Salman Rushdie",
-    "summary_en": "The writer gave his opinion about the statements that call FIL Guadalajara a \"right speaker\""
-  },
-  {
     "title": "Del ‘Chapo Isidro’ al ‘Chapo Félix’: Los golpes que asestó el Gobierno a ‘Los Mayos’ en una semana",
     "summary": "La lucha contra el crimen organizado en México ha logrado importantes capturas y detenciones.",
     "source": "El Economista",
@@ -894,16 +907,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/01/6a44cc551deeb.jpeg",
     "title_en": "From the 'Chapo Isidro' to the 'Chapo Félix': The Government's blow to 'The Mayes' in a week",
     "summary_en": "The fight against organized crime in Mexico has achieved important catches and detentions."
-  },
-  {
-    "title": "Turco Mohamed sueña con “una final navideña”; advierte que Toluca sólo piensa en el título",
-    "summary": "",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/turco-mohamed-suena-con-una-final-navidena-advierte-que-toluca-solo-piensa-en-el-titulo/",
-    "category": "Nación",
-    "date": "2026-11-29 14:59",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/PFMNDQKDO5EZVB77HSZASX4QXI.jpg?auth=c804321531112be3ce669f5cccddcc238bebea07e3078c2d214e14fc73830aec&smart=true&width=500",
-    "title_en": "Turkey Mohamed dreams about \"a Christmas final\" and warns that Toluca only thinks about the title"
   },
   {
     "title": "Atlético Morelia es campeón mientras protagoniza batalla legal por el ascenso",
@@ -983,17 +986,6 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "The most common digital frauds in Mexico: how to identify them and avoid falling into them?",
     "summary_en": "From fake phone calls to misleading job offers, Mexican authorities warn about different forms of digital fraud and recommend that they check any request for money or personal information.",
     "resumen_en": "From fake phone calls to misleading job offers, digital frauds in Mexico take many forms. The authorities warn: always check any request for money or personal data before responding."
-  },
-  {
-    "title": "Matías Almeyda se ríe de aficionados del América en el estadio Banorte; avanzó a semis con Rayados",
-    "summary": "Seguidores de las Águilas fueron captados gritándole al técnico argentino",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/matias-almeyda-se-rie-de-aficionados-del-america-en-el-estadio-banorte-avanzo-a-semis-con-rayados/",
-    "category": "Deportes",
-    "date": "2026-11-29 13:50",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/RM6S44V75ZBD7FJG2E42DZQHMM.jpg?auth=4414701fbda5c2a85b8f6c4343472ef9876af5a927eb607f91ad125b1ae78729&smart=true&width=500",
-    "title_en": "Matías Almeyda laughs at American amateurs at Banorte stage and advanced to semis with Rayados",
-    "summary_en": "Folkers of the Eagles were caught shouting at Argentina's technical"
   },
   {
     "title": "El SAT puede considerar tus depósitos bancarios como ingresos y cobrarte impuestos",
@@ -1083,19 +1075,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/c91416b/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Ff8%2Fee%2F6f03384c406aae6ea4b148775222%2Fliga-premier-partidos-en-mexico-horarios-de-la-semana-1-de-diciembre-y-donde-verlos.jpg",
     "title_en": "Where to see the Premier League in Mexico? Hours, days and matches that you can enjoy this week",
     "summary_en": "The english league will have an agenda loaded from 1 to 6 December with meetings from Tuesday and till Sunday."
-  },
-  {
-    "title": "México desestima evaluación de EU y exonera a Carolina Performance Fabrics tras queja laboral en el T-MEC",
-    "summary": "La COCENA, encabezada por Víctor Mendoza Pantoja y promotora del recurso ante Estados Unidos, rechazó las conclusiones de la autoridad y cuestionó el dictamen.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/empresas/mexico-desestima-evaluacion-eu-exonera-carolina-performance-fabrics-queja-laboral-t-mec-20261129-846374.html",
-    "category": "Economía",
-    "date": "2026-11-29 12:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/29/6b0c6259939e2.jpeg",
-    "resumen": "El gobierno de México le cerró la puerta a la queja laboral que Estados Unidos presentó contra la empresa Carolina Performance Fabrics, ubicada en Salvatierra, Guanajuato. Después de 45 días de revisión bajo el Mecanismo Laboral de Respuesta Rápida del T-MEC, la Secretaría del Trabajo y Previsión Social concluyó que no existen elementos para sustentar violaciones a los derechos de libertad de asociación y negociación colectiva, y rechazó uno por uno los seis argumentos que el sindicato promovente había presentado. Con esa resolución, México desestimó también la evaluación previa de treinta días que había hecho la autoridad estadounidense y que había dado pie a activar el mecanismo del tratado.\n\nEl caso había escalado porque, antes de enviar la petición a México, el Comité Interagencial Laboral de Estados Unidos analizó la queja durante un mes y concluyó que había elementos de prueba suficientes y creíbles sobre una presunta denegación de derechos sindicales. La queja señalaba presuntos actos de injerencia patronal, despidos y hostigamiento contra trabajadores que simpatizaban con un sindicato distinto al titular. Con esa conclusión, Washington activó el mecanismo de respuesta rápida y ordenó al Departamento del Tesoro suspender la liquidación aduanera de las mercancías fabricadas en la planta, una medida que sigue vigente y que pone presión económica sobre la empresa mientras el caso no se cierre del todo.\n\nLa Secretaría del Trabajo, sin embargo, llegó a la conclusión opuesta. En su resolución señaló que no identificó elementos que permitieran acreditar que la empresa hubiera designado a los delegados del sindicato titular ni que vigilara a los simpatizantes del sindicato promovente. Tampoco encontró indicios de que los despidos de dos personas trabajadoras estuvieran relacionados con sus actividades o preferencias sindicales, y apuntó que, en el juicio de titularidad que sigue vigente, el sindicato promovente no ha solicitado ante el Tribunal Laboral el acceso al centro de trabajo para realizar actividades de proselitismo. Sobre la prestación de previsión social equivalente al 13 por ciento, la dependencia explicó que, por decisión del sindicato titular, esos recursos son distribuidos directamente por la empresa a las personas trabajadoras. Además, destacó que la empresa difundió una Carta de Neutralidad y capacitó al personal durante el periodo de investigación. Para cerrar cuatro de los seis puntos evaluados, la autoridad asentó que el sindicato peticionario no proporcionó evidencia que sustentara su señalamiento.\n\nLa resolución no cayó bien del otro lado. La Confederación Central Nacional, encabezada por Víctor Mendoza Pantoja y promotora del recurso ante Estados Unidos, rechazó las conclusiones de la autoridad y cuestionó el dictamen con una frase directa: las autoridades laborales de México no investigan a profundidad las quejas laborales. La organización sostuvo que la dependencia cerró el expediente sin ingresar al piso de producción ni entrevistar al personal de las áreas denunciadas, a pesar de haber documentado temor a represalias, amenazas por parte de la delegación sindical en funciones y omisiones en prestaciones escolares durante incapacidades. Su coordinadora, Lourdes Sevilla Villa, señaló además que la dependencia trasladó la carga de la prueba a los trabajadores, en lugar de requerir los expedientes laborales, los registros contables, las comunicaciones de los supervisores y los videos que están bajo resguardo de la compañía.\n\nEl caso no termina aquí. El gobierno mexicano informó que entablará un diálogo con el gobierno de Estados Unidos, en el marco de lo previsto en el Mecanismo Laboral de Respuesta Rápida, para el cierre del caso. Si las discrepancias persisten, ambos países abrirán una fase de consultas intergubernamentales de diez días, o Estados Unidos podrá solicitar un panel laboral bajo el Anexo 31-A del tratado. Mientras tanto, la suspensión de la liquidación aduanera de las mercancías sigue en pie. El diferendo muestra, una vez más, lo delicado que es el capítulo laboral del T-MEC: lo que para un gobierno es una investigación concluida sin violaciones, para el otro es un expediente cerrado antes de tiempo, y la última palabra podría terminar en manos de un panel binacional.",
-    "title_en": "Mexico rejects U.S. and exonerate Carolina Performance Fabrics after employment complaint at T-MEC",
-    "summary_en": "The COCEN, headed by Víctor Mendoza Pantoja and a promoter of his appeal to the United States, rejected his findings and questioned his report.",
-    "resumen_en": "The Mexican government closed the door to his employment complaint against the company Carolina Performance Fabrics, located in Salvatierra, Guanajuato. After 45 days of review under the T-MEC Rapid Labour Response Mechanism, the Labour and Social Security Secretariat concluded that there are no elements to support violations of the rights to freedom of association and collective bargaining and rejected once and for all the six arguments that the promotional union had put forward. With that resolution, Mexico also rejected the 30-day prior assessment by the American authority and that had led to an activated treaty mechanism.\n\nThe case had been escalated because, before sending the petition to Mexico, the U.S. Labour Interagency Committee analysed the complaint for a month and concluded that there were sufficient and credible evidence about an alleged denial of trade union rights. The complaint referred to alleged acts of employer interference, dismissal and harassment against workers who sympathized with a union other than the incumbent. With that conclusion, Washington activated the Rapid Response Mechanism and ordered the Treasury Department to suspend the customs clearance of the goods made at the plant, a measure that remains in place and puts economic pressure on the company while the case isn't completely closed.\n\nThe Labour Secretariat, however, reached an opposite conclusion. The decision stated that it did not identify elements to prove that the company had appointed its members and that it had been monitoring its supporters. He also found no evidence that the dismissals of two working persons were related to his trade union activities or preferences and noted that, at his currently valid title trial, his association had been applying to the Labour Court for access to his work centre to conduct proselytism. On the provision of social care amounting to 13%, the Unit explained that, by decision of the incumbent union, these resources are directly distributed by the company to workers. He also emphasized that the company published a letter of Neutrality and trained personnel during the IP. To close four of the six points evaluated, the authority stated that the petitioner union did not provide evidence to support his statement.\n\nThe resolution did not fall well from the other end. The National Central Confederation, headed by Víctor Mendoza Pantoja and promoter of his appeal with the United States, rejected his findings and questioned his report with a direct sentence: the labor authorities of Mexico do not fully investigate labour complaints. The organization argued that the Unit closed the file without entering the production floor or interviewing the personnel of the reported areas, despite documenting fear of reprisals, threats by the union's office and omissions in school benefits during disability. The co-ordinator, Lourdes Sevilla Villa, also noted that the Unit moved the burden of proof to the workers, rather than requiring employment records, accounting records, communications from supervisors and videos under protection from the company.\n\nThe case doesn't end here. The Mexican government reported that it will engage in a dialogue with the U.S. government, as envisaged by the Rapid Labour Response Mechanism, to close the case. If discrepancies persist, both countries will open a ten-day phase of intergovernmental consultations, or the U.S. will be able to apply for an employment panel under Annex 31- A to the treaty. The suspension of the customs clearance of goods remains pending. The differential once again shows how delicate the T-MEC's employment chapter is: what for one government is an investigation concluded without violations, for the other a file closed earlier, and the last word could end up with a binational panel."
   },
   {
     "title": "Mientras en México ponemos un billete en el zapato para atraer dinero, en Filipinas agitan monedas a medianoche para recibir el Año Nuevo",
@@ -1566,45 +1545,6 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "\"El Chapo Isidro\" remains in jail in Mexico: he was linked to prosecution for drug trafficking and possession of arms after his detention at Guasave. He was charged with possession of a firearm, cartridges and loaders for the sole use of the Armed Forces."
   },
   {
-    "title": "¡Boletos al 2X1! México vence a Haití ; clasifica al Mundial Femenil 2027 y a los Juegos Olímpicos",
-    "summary": "México venció 4-2 a Haití y clasificó al Mundial Femenil de Brasil 2027 y a los Juegos Olímpicos 2028. Revive los goles y las jugadas clave del partido.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/28/mexico-vs-haiti-femenil-en-vivo-resultado-del-partido-por-el-boleto-al-mundial-2027/",
-    "category": "Deportes",
-    "date": "2026-11-28 20:13",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/3Bks0JMIez6RFWZd60J4vIEeNho=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/5DZ5JGRKDRD5FGNHVGOJ4UOFEU.png",
-    "resumen": "México venció 4-2 a Haití y clasificó al Mundial Femenil 2027 y a los Juegos Olímpicos. Revive los goles y las jugadas clave del partido.",
-    "title_en": "Mexico vs. Women's Haiti EN VIVO: What time and where to watch the party for the 2027 World Cup?",
-    "summary_en": "Mexico vs. Haiti Fesmenil: schedule, broadcast, summoned and what to play with the Mexican Team at the Concacaf W 2026 Championship.",
-    "resumen_en": "Mexico beat 4-2 to Haiti and ranked the 2027 Women's World and the Olympic Games. Relives the goals and key challenges of the party."
-  },
-  {
-    "title": "La polémica pregunta del presidente de la FIA: ‘¿Es más peligroso correr en Qatar o en México?",
-    "summary": "Mohammed Ben Sulayem, presidente de la FIA, desató críticas por comparar la seguridad de Qatar con la de México y Brasil frente a George Russell y Lando Norris.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/28/la-polemica-pregunta-del-presidente-de-la-fia-es-mas-peligroso-correr-en-qatar-o-en-mexico/",
-    "category": "Política",
-    "date": "2026-11-28 20:05",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Rs9QSdLkLMavX_IXs2cLdlG4ybc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/KIDX55CEFFHEDIMXKXMSLFZYYA.jpg",
-    "resumen": "El presidente de la FIA encendió la polémica al poner en duda si es más peligroso correr en Qatar o en México, una comparación que le valió críticas de pilotos y aficionados.",
-    "title_en": "The FIA president's controversial question: 'Is it more dangerous to run in Qatar or Mexico?",
-    "summary_en": "Mohammed Ben Sulayem, FIA president, gave rise to criticism for comparing Qatar's security with that of Mexico and Brazil with George Russell and Lando Norris.",
-    "resumen_en": "The FIA president ignited the dispute by questioning whether it's more dangerous to run in Qatar or Mexico, a comparison that earned his critics from pilots and amateurs."
-  },
-  {
-    "title": "Camioneta de \"Fierro Viejo\" estrena su propio juguete con voz original; ¿qué precio tiene y dónde comprarlo?",
-    "summary": "Esta propuesta busca reconocer y rendir homenaje a uno de los sonidos de las calles de México más reconocibles entre la población",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/tendencias/camioneta-de-fierro-viejo-estrena-su-propio-juguete-con-voz-original-que-precio-tiene-y-donde-comprarlo/",
-    "category": "Economía",
-    "date": "2026-11-28 14:27",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/PUYCUXWLINEY3ERWRKAW2E2XIE.png?auth=c7be35b5fde53a33e2ff79a7af5697e6a9502977d0d313538d3d9e0524f8cc4d&smart=true&width=500",
-    "resumen": "El inconfundible sonido de \"Fierro Viejo\" que recorre las calles de México ahora tiene su propio juguete, con voz original. Es un homenaje a uno de los pregones más reconocibles del país: aquí te contamos su precio y dónde comprarlo.",
-    "title_en": "A \"Old Iron\" tent sets up his own toy with an original voice and what's his price and where to buy it?",
-    "summary_en": "That proposal aims to recognize and pay tribute to one of Mexico's most recognizable street sounds among the population",
-    "resumen_en": "The clear sound of \"Fierro Viejo\" passing through Mexico's streets now has its own toy with an original voice. It's a tribute to one of the most recognizable challenges of the country: here we tell you his price and where to buy it."
-  },
-  {
     "title": "Cinépolis lanzó promoción de palomitas y usuarios llevaron hasta un tinaco a la dulcería para aprovecharla",
     "summary": "Por 169 pesos, Cinépolis servía hasta dos canastas de palomitas en el recipiente que llevara cada cliente. El ingenio mexicano llevó la promoción de la dulcería a TikTok.",
     "source": "Expansión",
@@ -1850,6 +1790,290 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "3B Stores puts out commercials and bets on an advertising difficult to buy, that their customers recommend",
     "summary_en": "Instead of paying commercial television, radio or print ads, 3B Stores uses low-cost tools that have led them to open more than 3,000 stores in Mexico.",
     "resumen_en": "3B Stores put aside commercial television, radio and print and challenges an advertising that cannot be bought: that its customers recommend. With low-cost tools, the network has already opened more than 3,000 stores in Mexico."
+  },
+  {
+    "title": "Chivas vs Pachuca EN VIVO cuartos de final de vuelta de la liguilla Apertura 2026: empieza el primer tiempo",
+    "summary": "El equipo de Gabriel Milito está obligado a ganar si se quiere mantener en la pelea por el título",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/deportes/2026/11/30/chivas-vs-pachuca-en-vivo-sigue-los-cuartos-de-final-de-vuelta-de-la-liguilla-apertura-2026/",
+    "category": "Deportes",
+    "date": "2026-11-29 19:07",
+    "image": "https://www.infobae.com/resizer/v2/5NRMLC5MCVF3XPEWFN3I7YZ2RM.jpg?auth=6b45d069c5198f46c5d489e0ed0c12ddfc885a8131cd6ac668da23e0236d426f&smart=true&width=6727&height=4485",
+    "title_en": "Chivas vs pachuca EN VIVO quarter end back from the Liguilla Opening 2026: first time begins",
+    "summary_en": "Gabriel Milito's team's forced to gain if they're to hold onto their title fight.",
+    "resumen": "El Estadio Akron es el escenario donde Chivas y Pachuca definen al tercer semifinalista del Apertura 2026, en el partido de vuelta de los cuartos de final. Los Tuzos llegaron a Guadalajara con ventaja: ganaron 2-1 el partido de ida en su casa, así que un empate o una victoria les bastaba para asegurar su lugar en semifinales. Chivas, el equipo dirigido por Gabriel Milito, estaba obligado a ganar si quería mantenerse en la pelea por el título, y esa obligación se sentía desde el primer minuto en un Akron lleno y con la afición empujando al Rebaño. Antes de este duelo, Rayados y Toluca ya habían clasificado a la siguiente ronda y esperaban conocer a sus rivales, así que el ganador de esta noche se sumaría a ellos en la antesala de la final.\n\nLa eliminatoria se puso cuesta arriba para el Guadalajara desde la ida, y la vuelta empezó con el Rebaño volcado al ataque, buscando el gol que igualara la serie. Al descanso, Chivas ya se había ido con ventaja, y al minuto 56 del segundo tiempo el marcador era de 2-0 a favor del equipo tapatío, con el global 3-2 también a su favor. El segundo gol del partido lo marcó Ricardo Marín al minuto 39, en una jugada que empezó por la banda con Santiago Sandoval y que Marín definió mandando el balón al fondo de la portería. El gol cambió el ánimo del estadio: Chivas ya no solo empataba la serie, la ganaba, y Pachuca estaba obligado a reaccionar.\n\nAntes del gol de Marín, el partido ya había tenido tensión y pausas. Al minuto 44, las acciones se detuvieron para que Alan Bautista recibiera atención médica por protocolo de conmoción, y se agregaron cuatro minutos de compensación al primer tiempo. Pachuca no se rindió y arrancó mejor la parte complementaria: al minuto 48, Salomón Rondón disparó con dirección a portería y el portero Tala Rangel impidió la anotación con una gran atajada; dos minutos después, Kenedy cabeceó un centro al área y de nuevo Rangel salvó a Chivas. Al minuto 56, los Tuzos vivían sus mejores momentos en la cancha, mantenían la pelota y generaban jugadas de ataque, buscando el gol que les devolviera la ventaja en el global y la clasificación. El partido se había convertido en un duelo de nervios: Chivas defendiendo la ventaja con el alma y Pachuca empujando con todo lo que tenía.\n\nLa eliminatoria quedaba abierta y con todo por decidirse en los minutos restantes. Chivas necesitaba sostener su ventaja y Pachuca un solo gol para cambiar el rumbo de la serie, en una noche de liguilla en la que cada jugada podía definir quién sigue en la pelea por el título y quién se despide del torneo. El ganador se unirá a Rayados y a Toluca entre los cuatro mejores del Apertura 2026, y las parejas de semifinales se terminarán de definir cuando se jueguen todas las vueltas de cuartos de final. La cobertura en vivo seguía minuto a minuto las acciones del Akron, donde el Rebaño defendía su ventaja y los Tuzos empujaban por la remontada, con la afición rojiblanca soñando con unas semifinales que hace unas horas parecían lejanas.",
+    "resumen_en": "The Akron Stadius is the stage where Chivas and pachuca define the third semifinalist of the 2026 Opening, at the party back of the final quarter. The Tuzo came to Guadalajara with an advantage: they earned 2-1 the one-way match at their house, so a tie or a victory was enough to secure their place in semifinals. Chivas, the team run by Gabriel Milito, was bound to gain if she wanted to stay in the fight for the title, and that obligation felt from the first minute on an Akron full and with his hobby pushing the Reb. Before this duel, Rayados and Toluca had already classified to the next round and they were hoping to meet their Rivals, so tonight's winner would join them at his final stage.\n\nThe phase-out was put up for Guadalajara from the way, and the turn began with the Rebound turned to the attack, looking for the goal that matching the series. At rest, Chivas had already gone with an advantage, and at 56 minutes of the second time the score was 2-0 for the cover, with global 3-2 also for his favor. The second goal of the party was marked by Ricardo Marín at the 39th minute, in a play that began with his band with Santiago Sandoval and that Marín defined by sending his ball to the bottom of his tent. The goal changed the mood of the stadium: Chivas no longer only tied up the series, earned it, and pachuca was forced to react.\n\nBefore Marin's goal, the party had already had tension and pauses. At the 44th minute, actions were stopped for Alan Bautista to get medical care by commotion protocol and four minutes of compensation were added at first time. pachuca did not surrender and better tipped up his supplementary part: at minute 48, Salomon Rondon fired with his way to his doorstep and carrier Tala Rangel prevented his notation with a big shortcut. Two minutes later, Kenedy focused an area centre and again Rangel saved Chivas. At 56 minutes, the Tuzo lived their best moments at the court, held the ball and generated attack plays, looking for the goal that gave them back their advantage at global and classification. The party had become a duel of nerves: Chivas defending the advantage with his soul and pachuca pushing with everything he had.\n\nThe phase-out was open and all but to be decided in the remaining minutes. Chivas needed to hold his lead and pachuca a single goal to change the course of the series, on a leguilla night in which every play could define who's still in the fight for the title and who's fired from the tournament. The winner will join Rayados and Toluca among the best four of the 2026 Opening and the semifinal partners will end up defining as they play all quarter final turns. The live cover followed the actions of the Akron, where the Reband defended its advantage and the Tuzo pitted back and forth with a rough and white hobby dreaming about some semifinals that a few hours ago seemed far."
+  },
+  {
+    "title": "Temblor hoy en México 29 de noviembre de 2026: Se registra sismo en el Estado de México",
+    "summary": "",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/29/temblor-hoy-en-mexico-noticias-actividad-sismica-29-de-noviembre-de-2026/",
+    "category": "Estados",
+    "date": "2026-11-29 17:24",
+    "image": "https://www.infobae.com/resizer/v2/FRALXZ6MDFAQZBY4IKR3FB6TBY.jpg?auth=aaed1e58cab45d918e75e9c68d26d5d0d989f04b6e71d2cc696a2ff6195049fa&smart=true&width=1920&height=1080",
+    "resumen": "Sigue aquí la actividad sísmica de este domingo 29 de noviembre en México, con las noticias y actualizaciones del día sobre los temblores registrados en el país.",
+    "title_en": "Today's earthquake in Mexico: news seismic activity November 29, 2026",
+    "resumen_en": "The seismic activity of this Sunday November 29th in Mexico remains here with news and updates of the day about the quakes registered in the country."
+  },
+  {
+    "title": "Mazatlán registra dos asesinatos y un lesionado; uno ocurrió en una fiesta de XV años",
+    "summary": "CULIACÁN.- Dos personas muertas y un hombre herido dejaron distintos hechos violentos registrados en Mazatlán, Sinaloa, entre ellos un homicidio durante una fiesta de XV años en la colonia Lomas del Ébano. Los reportes de detonaciones de armas de fuego movilizaron a las corporaciones de seguridad y a los cuerpos de auxilio en distintos puntos […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/11/29/mazatlan-registra-dos-asesinatos-y-un-lesionado-uno-ocurrio-en-una-fiesta-de-xv-anos.html",
+    "category": "Seguridad",
+    "date": "2026-11-29 17:12",
+    "image": "",
+    "title_en": "Mazatlan records two murders and an injured person; one happened at a XV-year party",
+    "summary_en": "_ Two people killed and a wounded man leave different violent events registered at Mazatlan, Sinaloa, including a homicide at a XV-year party at Lomas del Ébano colony. The report of weapons detonations mobilized security corporations and relief agencies at different points [...]"
+  },
+  {
+    "title": "Laura Ballesteros acusa a Morena de preparar fraude para mantener sobrerrepresentación; pide al INE frenar campañas anticipadas",
+    "summary": "La diputada de MC afirmó que su partido fue el más afectado por la asignación de plurinominales y pidió al INE frenar las campañas anticipadas",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/laura-ballesteros-acusa-a-morena-de-preparar-fraude-para-mantener-sobrerrepresentacion-pide-al-ine-frenar-campanas-anticipadas/",
+    "category": "Política",
+    "date": "2026-11-29 17:04",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/CMVIGO3HAZC3LFZR4E67UAEQLI.jpg?auth=0a0c8718146bd15011789727bae81a52a6c3ad815098ef0ba9cccb6655814456&smart=true&width=500",
+    "title_en": "Laura Ballesteros accused Brunette of preparing fraud to maintain overrepresentation and asked the INE to stop earlier campaigns",
+    "summary_en": "MC's deputy stated that her party was most affected by the assignment of plurinomines and asked INE to stop earlier campaigns"
+  },
+  {
+    "title": "¿Quién es Víctor Castro y por qué se volvió viral su discurso a favor de Palestina?; el gobernador de Baja California Sur encendió el debate en redes",
+    "summary": "Un video difundido en plataformas digitales muestra al mandatario estatal pronunciándose contra la violencia hacia la población civil palestina durante un evento público",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/tendencias/quien-es-victor-castro-y-por-que-se-volvio-viral-su-discurso-a-favor-de-palestina-el-gobernador-de-baja-california-sur-encendio-el-debate-en-redes/",
+    "category": "Seguridad",
+    "date": "2026-11-29 17:03",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/SQVTBB4MNVAYJCNC5RZ73M7KVM.jpg?auth=1f7546b9f7a17d40f8e01388fd41614d4c1d845fa57074075f90bd6b67aa9593&smart=true&width=500",
+    "title_en": "Who's Víctor Castro and why did his speech for Palestine get viral? The Governor of Baja California South put up the networking debate",
+    "summary_en": "A video broadcast on digital platforms shows state president pronouncing against violence against Palestinian civilian population at a public event"
+  },
+  {
+    "title": "UIF denuncia en FGR a Taddei y exfuncionarios por sobornos, lavado de dinero y corrupción",
+    "summary": "La UIF denunció ante la FGR a Guadalupe Taddei, expresidenta del INE, y a otras 42 personas, entre familiares, exfuncionarios electorales, empresarios y representantes de compañías, por presuntos delitos de lavado de dinero y delitos fiscales. De acuerdo con Reforma, la Fiscalía Especializada en Materia de Delincuencia Organizada (FEMDO) inició una carpeta…",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/11/29/uif-denuncia-fgr-taddei-exfuncionarios-lavado-de-dinero-corrupcion-sobornos.html",
+    "category": "Seguridad",
+    "date": "2026-11-29 16:44",
+    "image": "",
+    "title_en": "UIF's FGR denouncing Taddei and former officials for bribes, money laundering and corruption",
+    "summary_en": "The FIF reported to FGR Guadeloupe Taddei, an INE president and 42 other persons, including family members, former electoral officials, entrepreneurs and company representatives, for alleged money laundering and fiscal offences. According to Reforms, the Special Prosecutor's Office for Organized Crime (FEMDO) has initiated a..."
+  },
+  {
+    "title": "Maltrato animal en Puebla: alumno de la Universidad Politécnica es expulsado tras disparar a un perro",
+    "summary": "PUEBLA.- Un caso de maltrato animal en la Universidad Politécnica de Puebla (UPPue) derivó en la expulsión definitiva de un estudiante, luego de que se difundiera un video en redes sociales en el que presuntamente disparó contra un perro dentro de las instalaciones del plantel. El caso de maltrato animal generó indignación luego de que […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/11/29/maltrato-animal-en-puebla-alumno-de-la-universidad-politecnica-es-expulsado-tras-disparar-a-un-perro.html",
+    "category": "Tecnología",
+    "date": "2026-11-29 16:37",
+    "image": "",
+    "title_en": "Animal abuse in Puebla: pupil at Polytechnic University gets expelled after shooting a dog",
+    "summary_en": "_ A case of animal maltreatment at the Polytechnic University of Puebla (UPPue) resulted in a student's final expulsion after a video was released on social networks and allegedly fired at a dog inside his or her headquarters. The case of animal abuse provoked outrage after [...]"
+  },
+  {
+    "title": "Acusan a taxista de robar una cartera a adulto mayor en Mérida; realizan compras por 9 mil 500 pesos",
+    "summary": "De acuerdo con su hija, comenzaron a recibir notificaciones de compras, por lo que empezaron a rastrear al presunto responsable, que estaba acompañado",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/acusan-a-taxista-de-robar-una-cartera-a-adulto-mayor-en-merida-realizan-compras-por-9-mil-500-pesos/",
+    "category": "Nación",
+    "date": "2026-11-29 16:27",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/KGR3N7RZTNG2ZNR3OJ3HJOWYHQ.jpg?auth=64608d5fb48114841fa17e2d5048ff40fc387919422e633201c5c86a145adbc5&smart=true&width=500",
+    "title_en": "They accuse taxi driver of robbing an older adult's wallet at Mérida and buy for 9 thousand 500 pesos",
+    "summary_en": "According to his daughter, they began to get purchase notifications, and so they began to track down the alleged person with them."
+  },
+  {
+    "title": "Reportan 23 aficionados del América detenidos; habrían participado en riñas en el Estadio Banorte",
+    "summary": "Los incidentes ocurrieron al finalizar el partido frente a Rayados",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/reportan-23-aficionados-del-america-detenidos-habrian-participado-en-rinas-en-el-estadio-banorte/",
+    "category": "Deportes",
+    "date": "2026-11-29 16:09",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/KYVAU37SMBAYVDVUT63ZMOYDH4.jpg?auth=cc0bcee3ee603d9323d84daf0b58c7271a3eabd327a9ce1930887cb9c1bfb041&smart=true&width=500",
+    "title_en": "Reportan 23 amateurs from the Americas detenidos, habrían participado en ruñas en el Stadio Banorte",
+    "summary_en": "The incidents occurred at the end of the party versus Rayados"
+  },
+  {
+    "title": "Internas del Cereso Femenil de Mérida acusan maltrato; Comisión de Derechos Humanos de Yucatán abre expediente",
+    "summary": "En un comunicado, anunció que algunos funcionarios acudieron al Centro de Reinserción Social Femenil a analizar los hechos",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/internas-del-cereso-femenil-de-merida-acusan-maltrato-comision-de-derechos-humanos-de-yucatan-abre-expediente/",
+    "category": "Estados",
+    "date": "2026-11-29 16:08",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/35MNHGNDPZHF5OXRUWNXSLZMYM.jpg?auth=21dab8e783adbb67a3c648b34d15f12acfe53c25b724bfc7ac6f67c6102ae829&smart=true&width=500",
+    "title_en": "Interns of Mérida's Women's Cereal have been charged with ill-treatment and Yucatan's Commission for Human Rights has been opening proceedings.",
+    "summary_en": "In a statement, she announced that some officials came to the Women's Social Reinsertion Centre to discuss the facts"
+  },
+  {
+    "title": "Semifinales del México Major Premier Padel cambian de horario; ésta es la nueva programación",
+    "summary": "",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/semifinales-del-mexico-major-premier-padel-cambian-de-horario-esta-es-la-nueva-programacion/",
+    "category": "Nación",
+    "date": "2026-11-29 15:54",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/VA7IWDED3BGMRMZRHASNMYKEDA.jpg?auth=d65820227759449b899148f466f929ef0594c01c933e688356fdd955ffbfc184&smart=true&width=500",
+    "title_en": "Semifinals of Mexico Major Premier Padel change his schedule and this is the new program"
+  },
+  {
+    "title": "CDMX activa alertas naranja y amarilla por frío y heladas para este lunes 30 de noviembre: estas son las alcaldías afectadas",
+    "summary": "La dependencia prevé temperaturas de hasta 1 grado y formación de hielo durante madrugada en siete demarcaciones",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/29/cdmx-activa-alertas-naranja-y-amarilla-por-frio-y-heladas-para-este-lunes-30-de-noviembre-estas-son-las-alcaldias-afectadas/",
+    "category": "Estados",
+    "date": "2026-11-29 15:54",
+    "image": "https://www.infobae.com/resizer/v2/4AHN3C6E5RG3LM3FPH6AP3MM7A.png?auth=f53ab2b70ca9e692158cad45a1a747f883fca2b7fa21ce09f27e7551185dcfb3&smart=true&width=1536&height=1024",
+    "title_en": "CDMX activates orange and yellow alerts for cold and frosted for this Monday November 30: these are the affected mayors",
+    "summary_en": "Dependency expects temperatures up to 1 degree and fringes at morning at seven demarcations"
+  },
+  {
+    "title": "FGR incinera más de 300 kilos de narcóticos en el Edomex; 110 era de metanfetamina",
+    "summary": "Además, fueron destruidos otros narcóticos relacionados con la integración de 246 investigaciones",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/fgr-incinera-mas-de-300-kilos-de-narcoticos-en-el-edomex-110-era-de-metanfetamina/",
+    "category": "Nación",
+    "date": "2026-11-29 15:52",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/U2NWZYOZ3JD65FHMTOKFZW44CQ.jpg?auth=dd00913ecb4d78b88999149f2690e64dba0476fc4118885f90d87a663e9a84f0&smart=true&width=500",
+    "title_en": "FGR incinerates more than 300 kilos of narcotics at Edomex and 110 was of methamphetamine",
+    "summary_en": "Other narcotics related to the integration of 246 research have been destroyed."
+  },
+  {
+    "title": "Violencia económica contra las mujeres: Profeco y Condusef recomiendan cómo proteger tus finanzas",
+    "summary": "Una de cada cuatro mexicanas experimentó violencia económica o patrimonial, de acuerdo con el INEGI",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/29/violencia-economica-contra-las-mujeres-profeco-y-condusef-recomiendan-como-proteger-tus-finanzas/",
+    "category": "Seguridad",
+    "date": "2026-11-29 15:47",
+    "image": "https://www.infobae.com/resizer/v2/QSSXLPYGRRCUFAN4EOOOMNJD2Q.jpg?auth=d213116e90d772091068f01be7a0f693e67bec5031c36261eb591372669f8164&smart=true&width=1920&height=1080",
+    "title_en": "Economic violence against women: Profect and Condusef recommend how to protect your finances",
+    "summary_en": "One in four Mexicans experienced economic or property violence, according to INEGI"
+  },
+  {
+    "title": "SAT sorteará millones de pesos entre consumidores que participaron en El Buen Fin 2026",
+    "summary": "Los consumidores que realizaron compras mínimas de 250 pesos durante El Buen Fin podrán participar por alguno de los premios del SAT.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/finanzas-personales/2026/11/29/sat-sorteara-millones-de-pesos-el-buen-fin-2026",
+    "category": "Economía",
+    "date": "2026-11-29 15:45",
+    "image": "https://cdn-3.expansion.mx/dims4/default/6276bb5/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F01%2Fac%2Fc9cb07d749428a039038a6de460e%2Fbuen-fin-2026-ofertas.png",
+    "title_en": "SAT will scattering million pesos among consumers that participated in The Good Fin 2026",
+    "summary_en": "Consumers who bought at least 250 pesos at El Bueno Fin will be eligible for some of the SAT awards."
+  },
+  {
+    "title": "De Peso Pluma a Luis Miguel: los únicos artistas mexicanos en el ‘Billions Club’ de Spotify",
+    "summary": "Quince canciones con intérpretes mexicanos alcanzaron mil millones de reproducciones en Spotify, el catálogo nacional se reparte entre la irrupción global de los corridos y la permanencia de clásicos",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/29/de-peso-pluma-a-luis-miguel-los-unicos-artistas-mexicanos-en-el-billions-club-de-spotify/",
+    "category": "Nación",
+    "date": "2026-11-29 15:38",
+    "image": "https://www.infobae.com/resizer/v2/6WJNBOFB3ZANZFJY7YQOFHLME4.png?auth=29d6d60efc04a85226185a2b4cb321df814181e9e1ee19964852e6d996bda9e0&smart=true&width=1920&height=1080",
+    "title_en": "From Pluma Peso to Luis Miguel: The only Mexican artists at the 'Billions Club' in Spotify",
+    "summary_en": "Fifteen songs with Mexican interpreters reached a billion reproductions at Spotify, the national catalogue spreads between the global eruption and the permanence of classics"
+  },
+  {
+    "title": "CDMX implementa operativo \"Estadio Seguro\" por el partido Cruz Azul-León; despliega más de 2 mil policías",
+    "summary": "A través de un comunicado, la Secretaría de Seguridad Ciudadana detalló que además participarán 52 vehículos",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/cdmx-implementa-operativo-estadio-seguro-por-el-partido-cruz-azul-leon-despliega-mas-de-2-mil-policias/",
+    "category": "Deportes",
+    "date": "2026-11-29 15:33",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/JCYVONP7OFB23LH6RM2EXPNDMU.jpg?auth=e066f694b411f463dd8b2305fa4ff79df8fa4c64a9a34f67d972f32d4d75c719&smart=true&width=500",
+    "title_en": "CDMX implements \"Safe Stadium\" by Cruz Azul-León party and deployes more than 2,000 police officers",
+    "summary_en": "Through a statement, the Civil Security Secretariat detailed that 52 vehicles will also participate"
+  },
+  {
+    "title": "¿En dónde se respira el peor oxígeno en CDMX y zona conurbada? Aquí el reporte",
+    "summary": "El reporte del estado del oxígeno es publicado cada hora y diariamente por la Dirección de Monitoreo Atmosférico de la capital del país",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/29/en-donde-se-respira-el-peor-oxigeno-en-cdmx-y-zona-conurbada-aqui-el-reporte/",
+    "category": "Estados",
+    "date": "2026-11-29 15:30",
+    "image": "https://www.infobae.com/resizer/v2/QO2RDTS3RFD6NLDLPU32II3HHE.jpg?auth=74d9b0f318e17da16b7353f140da6516c331d938b63a0b1ec6aba402103ea3f1&smart=true&width=1456&height=816",
+    "title_en": "Where do you breathe the worse oxygen at CDMX and conurban area? Here's the report.",
+    "summary_en": "The report of the state of oxygen is published every hour and daily by the Atmospheric Monitoring Unit of the capital of the country"
+  },
+  {
+    "title": "\"Rara vez la gente que se dedica a los libros es de derecha\": Salman Rushdie",
+    "summary": "El escritor dio su opinión acerca de las declaraciones que califican a la FIL Guadalajara como \"vocera de la derecha\"",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/cultura/rara-vez-la-gente-que-se-dedica-a-los-libros-es-de-derecha-salman-rushdie/",
+    "category": "Nación",
+    "date": "2026-11-29 15:16",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/YJAUZ4ZU75B7VEJUHC7KGYJG6A.png?auth=a5bbb5173c8c300e05a9bf8245c5847b1f443496533fab865a751d48cb461884&smart=true&width=500",
+    "title_en": "\"rarely people dedicated to books are right\": Salman Rushdie",
+    "summary_en": "The writer gave his opinion about the statements that call FIL Guadalajara a \"right speaker\""
+  },
+  {
+    "title": "Turco Mohamed sueña con “una final navideña”; advierte que Toluca sólo piensa en el título",
+    "summary": "",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/turco-mohamed-suena-con-una-final-navidena-advierte-que-toluca-solo-piensa-en-el-titulo/",
+    "category": "Nación",
+    "date": "2026-11-29 14:59",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/PFMNDQKDO5EZVB77HSZASX4QXI.jpg?auth=c804321531112be3ce669f5cccddcc238bebea07e3078c2d214e14fc73830aec&smart=true&width=500",
+    "title_en": "Turkey Mohamed dreams about \"a Christmas final\" and warns that Toluca only thinks about the title"
+  },
+  {
+    "title": "Matías Almeyda se ríe de aficionados del América en el estadio Banorte; avanzó a semis con Rayados",
+    "summary": "Seguidores de las Águilas fueron captados gritándole al técnico argentino",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/matias-almeyda-se-rie-de-aficionados-del-america-en-el-estadio-banorte-avanzo-a-semis-con-rayados/",
+    "category": "Deportes",
+    "date": "2026-11-29 13:50",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/RM6S44V75ZBD7FJG2E42DZQHMM.jpg?auth=4414701fbda5c2a85b8f6c4343472ef9876af5a927eb607f91ad125b1ae78729&smart=true&width=500",
+    "title_en": "Matías Almeyda laughs at American amateurs at Banorte stage and advanced to semis with Rayados",
+    "summary_en": "Folkers of the Eagles were caught shouting at Argentina's technical"
+  },
+  {
+    "title": "México desestima evaluación de EU y exonera a Carolina Performance Fabrics tras queja laboral en el T-MEC",
+    "summary": "La COCENA, encabezada por Víctor Mendoza Pantoja y promotora del recurso ante Estados Unidos, rechazó las conclusiones de la autoridad y cuestionó el dictamen.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/empresas/mexico-desestima-evaluacion-eu-exonera-carolina-performance-fabrics-queja-laboral-t-mec-20261129-846374.html",
+    "category": "Economía",
+    "date": "2026-11-29 12:00",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/29/6b0c6259939e2.jpeg",
+    "resumen": "El gobierno de México le cerró la puerta a la queja laboral que Estados Unidos presentó contra la empresa Carolina Performance Fabrics, ubicada en Salvatierra, Guanajuato. Después de 45 días de revisión bajo el Mecanismo Laboral de Respuesta Rápida del T-MEC, la Secretaría del Trabajo y Previsión Social concluyó que no existen elementos para sustentar violaciones a los derechos de libertad de asociación y negociación colectiva, y rechazó uno por uno los seis argumentos que el sindicato promovente había presentado. Con esa resolución, México desestimó también la evaluación previa de treinta días que había hecho la autoridad estadounidense y que había dado pie a activar el mecanismo del tratado.\n\nEl caso había escalado porque, antes de enviar la petición a México, el Comité Interagencial Laboral de Estados Unidos analizó la queja durante un mes y concluyó que había elementos de prueba suficientes y creíbles sobre una presunta denegación de derechos sindicales. La queja señalaba presuntos actos de injerencia patronal, despidos y hostigamiento contra trabajadores que simpatizaban con un sindicato distinto al titular. Con esa conclusión, Washington activó el mecanismo de respuesta rápida y ordenó al Departamento del Tesoro suspender la liquidación aduanera de las mercancías fabricadas en la planta, una medida que sigue vigente y que pone presión económica sobre la empresa mientras el caso no se cierre del todo.\n\nLa Secretaría del Trabajo, sin embargo, llegó a la conclusión opuesta. En su resolución señaló que no identificó elementos que permitieran acreditar que la empresa hubiera designado a los delegados del sindicato titular ni que vigilara a los simpatizantes del sindicato promovente. Tampoco encontró indicios de que los despidos de dos personas trabajadoras estuvieran relacionados con sus actividades o preferencias sindicales, y apuntó que, en el juicio de titularidad que sigue vigente, el sindicato promovente no ha solicitado ante el Tribunal Laboral el acceso al centro de trabajo para realizar actividades de proselitismo. Sobre la prestación de previsión social equivalente al 13 por ciento, la dependencia explicó que, por decisión del sindicato titular, esos recursos son distribuidos directamente por la empresa a las personas trabajadoras. Además, destacó que la empresa difundió una Carta de Neutralidad y capacitó al personal durante el periodo de investigación. Para cerrar cuatro de los seis puntos evaluados, la autoridad asentó que el sindicato peticionario no proporcionó evidencia que sustentara su señalamiento.\n\nLa resolución no cayó bien del otro lado. La Confederación Central Nacional, encabezada por Víctor Mendoza Pantoja y promotora del recurso ante Estados Unidos, rechazó las conclusiones de la autoridad y cuestionó el dictamen con una frase directa: las autoridades laborales de México no investigan a profundidad las quejas laborales. La organización sostuvo que la dependencia cerró el expediente sin ingresar al piso de producción ni entrevistar al personal de las áreas denunciadas, a pesar de haber documentado temor a represalias, amenazas por parte de la delegación sindical en funciones y omisiones en prestaciones escolares durante incapacidades. Su coordinadora, Lourdes Sevilla Villa, señaló además que la dependencia trasladó la carga de la prueba a los trabajadores, en lugar de requerir los expedientes laborales, los registros contables, las comunicaciones de los supervisores y los videos que están bajo resguardo de la compañía.\n\nEl caso no termina aquí. El gobierno mexicano informó que entablará un diálogo con el gobierno de Estados Unidos, en el marco de lo previsto en el Mecanismo Laboral de Respuesta Rápida, para el cierre del caso. Si las discrepancias persisten, ambos países abrirán una fase de consultas intergubernamentales de diez días, o Estados Unidos podrá solicitar un panel laboral bajo el Anexo 31-A del tratado. Mientras tanto, la suspensión de la liquidación aduanera de las mercancías sigue en pie. El diferendo muestra, una vez más, lo delicado que es el capítulo laboral del T-MEC: lo que para un gobierno es una investigación concluida sin violaciones, para el otro es un expediente cerrado antes de tiempo, y la última palabra podría terminar en manos de un panel binacional.",
+    "title_en": "Mexico rejects U.S. and exonerate Carolina Performance Fabrics after employment complaint at T-MEC",
+    "summary_en": "The COCEN, headed by Víctor Mendoza Pantoja and a promoter of his appeal to the United States, rejected his findings and questioned his report.",
+    "resumen_en": "The Mexican government closed the door to his employment complaint against the company Carolina Performance Fabrics, located in Salvatierra, Guanajuato. After 45 days of review under the T-MEC Rapid Labour Response Mechanism, the Labour and Social Security Secretariat concluded that there are no elements to support violations of the rights to freedom of association and collective bargaining and rejected once and for all the six arguments that the promotional union had put forward. With that resolution, Mexico also rejected the 30-day prior assessment by the American authority and that had led to an activated treaty mechanism.\n\nThe case had been escalated because, before sending the petition to Mexico, the U.S. Labour Interagency Committee analysed the complaint for a month and concluded that there were sufficient and credible evidence about an alleged denial of trade union rights. The complaint referred to alleged acts of employer interference, dismissal and harassment against workers who sympathized with a union other than the incumbent. With that conclusion, Washington activated the Rapid Response Mechanism and ordered the Treasury Department to suspend the customs clearance of the goods made at the plant, a measure that remains in place and puts economic pressure on the company while the case isn't completely closed.\n\nThe Labour Secretariat, however, reached an opposite conclusion. The decision stated that it did not identify elements to prove that the company had appointed its members and that it had been monitoring its supporters. He also found no evidence that the dismissals of two working persons were related to his trade union activities or preferences and noted that, at his currently valid title trial, his association had been applying to the Labour Court for access to his work centre to conduct proselytism. On the provision of social care amounting to 13%, the Unit explained that, by decision of the incumbent union, these resources are directly distributed by the company to workers. He also emphasized that the company published a letter of Neutrality and trained personnel during the IP. To close four of the six points evaluated, the authority stated that the petitioner union did not provide evidence to support his statement.\n\nThe resolution did not fall well from the other end. The National Central Confederation, headed by Víctor Mendoza Pantoja and promoter of his appeal with the United States, rejected his findings and questioned his report with a direct sentence: the labor authorities of Mexico do not fully investigate labour complaints. The organization argued that the Unit closed the file without entering the production floor or interviewing the personnel of the reported areas, despite documenting fear of reprisals, threats by the union's office and omissions in school benefits during disability. The co-ordinator, Lourdes Sevilla Villa, also noted that the Unit moved the burden of proof to the workers, rather than requiring employment records, accounting records, communications from supervisors and videos under protection from the company.\n\nThe case doesn't end here. The Mexican government reported that it will engage in a dialogue with the U.S. government, as envisaged by the Rapid Labour Response Mechanism, to close the case. If discrepancies persist, both countries will open a ten-day phase of intergovernmental consultations, or the U.S. will be able to apply for an employment panel under Annex 31- A to the treaty. The suspension of the customs clearance of goods remains pending. The differential once again shows how delicate the T-MEC's employment chapter is: what for one government is an investigation concluded without violations, for the other a file closed earlier, and the last word could end up with a binational panel."
+  },
+  {
+    "title": "¡Boletos al 2X1! México vence a Haití ; clasifica al Mundial Femenil 2027 y a los Juegos Olímpicos",
+    "summary": "México venció 4-2 a Haití y clasificó al Mundial Femenil de Brasil 2027 y a los Juegos Olímpicos 2028. Revive los goles y las jugadas clave del partido.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/28/mexico-vs-haiti-femenil-en-vivo-resultado-del-partido-por-el-boleto-al-mundial-2027/",
+    "category": "Deportes",
+    "date": "2026-11-28 20:13",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/3Bks0JMIez6RFWZd60J4vIEeNho=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/5DZ5JGRKDRD5FGNHVGOJ4UOFEU.png",
+    "resumen": "México venció 4-2 a Haití y clasificó al Mundial Femenil 2027 y a los Juegos Olímpicos. Revive los goles y las jugadas clave del partido.",
+    "title_en": "Mexico vs. Women's Haiti EN VIVO: What time and where to watch the party for the 2027 World Cup?",
+    "summary_en": "Mexico vs. Haiti Fesmenil: schedule, broadcast, summoned and what to play with the Mexican Team at the Concacaf W 2026 Championship.",
+    "resumen_en": "Mexico beat 4-2 to Haiti and ranked the 2027 Women's World and the Olympic Games. Relives the goals and key challenges of the party."
+  },
+  {
+    "title": "La polémica pregunta del presidente de la FIA: ‘¿Es más peligroso correr en Qatar o en México?",
+    "summary": "Mohammed Ben Sulayem, presidente de la FIA, desató críticas por comparar la seguridad de Qatar con la de México y Brasil frente a George Russell y Lando Norris.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/28/la-polemica-pregunta-del-presidente-de-la-fia-es-mas-peligroso-correr-en-qatar-o-en-mexico/",
+    "category": "Política",
+    "date": "2026-11-28 20:05",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Rs9QSdLkLMavX_IXs2cLdlG4ybc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/KIDX55CEFFHEDIMXKXMSLFZYYA.jpg",
+    "resumen": "El presidente de la FIA encendió la polémica al poner en duda si es más peligroso correr en Qatar o en México, una comparación que le valió críticas de pilotos y aficionados.",
+    "title_en": "The FIA president's controversial question: 'Is it more dangerous to run in Qatar or Mexico?",
+    "summary_en": "Mohammed Ben Sulayem, FIA president, gave rise to criticism for comparing Qatar's security with that of Mexico and Brazil with George Russell and Lando Norris.",
+    "resumen_en": "The FIA president ignited the dispute by questioning whether it's more dangerous to run in Qatar or Mexico, a comparison that earned his critics from pilots and amateurs."
+  },
+  {
+    "title": "Camioneta de \"Fierro Viejo\" estrena su propio juguete con voz original; ¿qué precio tiene y dónde comprarlo?",
+    "summary": "Esta propuesta busca reconocer y rendir homenaje a uno de los sonidos de las calles de México más reconocibles entre la población",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/tendencias/camioneta-de-fierro-viejo-estrena-su-propio-juguete-con-voz-original-que-precio-tiene-y-donde-comprarlo/",
+    "category": "Economía",
+    "date": "2026-11-28 14:27",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/PUYCUXWLINEY3ERWRKAW2E2XIE.png?auth=c7be35b5fde53a33e2ff79a7af5697e6a9502977d0d313538d3d9e0524f8cc4d&smart=true&width=500",
+    "resumen": "El inconfundible sonido de \"Fierro Viejo\" que recorre las calles de México ahora tiene su propio juguete, con voz original. Es un homenaje a uno de los pregones más reconocibles del país: aquí te contamos su precio y dónde comprarlo.",
+    "title_en": "A \"Old Iron\" tent sets up his own toy with an original voice and what's his price and where to buy it?",
+    "summary_en": "That proposal aims to recognize and pay tribute to one of Mexico's most recognizable street sounds among the population",
+    "resumen_en": "The clear sound of \"Fierro Viejo\" passing through Mexico's streets now has its own toy with an original voice. It's a tribute to one of the most recognizable challenges of the country: here we tell you his price and where to buy it."
   },
   {
     "title": "Tragedia en Aguascalientes: choque entre camión de pasajeros y tráiler deja cinco muertos",
@@ -2187,251 +2411,5 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "IMSS Act 73 and 97: That's how they impact your retirement's listed weeks",
     "summary_en": "Having a high number of weeks listed at the IMSS doesn't guarantee a good pension. Under Act 73, the average wage of the last 250 listed weeks (4.8 years) and retirement age are crucial to defining the final amount that corresponds to you, while under Act 97, the accumulated amount of resources at a time is an important factor.",
     "resumen_en": "To have many weeks listed at the IMSS doesn't by itself guarantee a good pension. Act 73 weighs the average wage of the last 250 weeks and retirement age, while Act 97 lays down what's been built up with you."
-  },
-  {
-    "title": "Ataque armado en Escuinapa, Sinaloa, deja dos personas muertas y una adolescente herida; investigan violencia contra mujeres",
-    "summary": "Hombres armados asesinaron a una pareja en una vivienda de la colonia Santa Lucía y lesionaron a una menor de 14 años; el ataque ocurrió 24 horas después del homicidio de otra mujer en el Malecón del municipio",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/estados/ataque-armado-en-escuinapa-sinaloa-deja-dos-personas-muertas-y-una-adolescente-herida-investigan-violencia-contra-mujeres/",
-    "category": "Seguridad",
-    "date": "2026-11-29 09:45",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/YHHUKTKPKFB3LH336OKXVBUNLQ.jpg?auth=ff969ff0c9468d142f588dff35141649d9826307b7113a98ce3ba6c34d05d748&smart=true&width=500",
-    "resumen": "Un ataque armado en Escuinapa dejó dos personas muertas y una adolescente de 14 años herida, luego de que hombres armados entraran a una vivienda de la colonia Santa Lucía. El hecho ocurrió apenas 24 horas después del homicidio de otra mujer en el Malecón, y las autoridades investigan la violencia contra las mujeres en el municipio.",
-    "title_en": "Armed attack at Escuinapa, Sinaloa, leaves two people killed and a teenager wounded and they investigate violence against women",
-    "summary_en": "Armed men killed a couple in a St. Lucia colony house and injured a girl under 14 years of age. The attack occurred 24 hours after another woman's murder at the town's Malecon.",
-    "resumen_en": "An armed attack at Escuinapa killed two people and a 14-year-old teenager wounded after armed men entered a St. Lucia colony housing. The event happened only 24 hours after another woman was killed at the Malecon and violence against women was investigated by the authorities in the municipality."
-  },
-  {
-    "title": "50 Best América Latina 2026: Todas las miradas puestas en los chefs mexicanos",
-    "summary": "Con Quintonil como cuarto mejor restaurante del mundo y Alcalde como referente de la cocina tapatía, México llega a la premiación latinoamericana con nueve establecimientos ya confirmados en la lista extendida.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/bistronomie/50-best-america-latina-2026-todas-miradas-puestas-chefs-mexicanos-20261129-846368.html",
-    "category": "Estados",
-    "date": "2026-11-29 09:31",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/05/6aecc09e092ad.jpeg",
-    "resumen": "Con Quintonil como cuarto mejor restaurante del mundo y Alcalde como referente de la cocina tapatía, México llega con todo a la premiación latinoamericana. Nueve establecimientos mexicanos ya están confirmados en la lista extendida.",
-    "title_en": "50 Best Latin America 2026: All looks put on Mexican chefs",
-    "summary_en": "With Quintanil as the best restaurant and Mayor as a reference for tapathy cuisine, Mexico arrives at the Latin American award with nine establishments already confirmed on the extended list.",
-    "resumen_en": "With Quintionil as the best restaurant and Mayor as a reference for tapathy cuisine, Mexico goes all the way to the Latin American award. Nine Mexican establishments have been confirmed on an extended list."
-  },
-  {
-    "title": "Captura de “El Chapo Isidro”: cronología del operativo y la violencia que sacudió Sinaloa",
-    "summary": "La detención de Fausto Isidro Meza Flores provocó bloqueos carreteros y una movilización de las fuerzas federales en distintos municipios de Sinaloa.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/estados/captura-chapo-isidro-cronologia-operativo-violencia-sacudio-sinaloa-20261129-846242.html",
-    "category": "Seguridad",
-    "date": "2026-11-29 09:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/22/6b034abf99efb.webp",
-    "resumen": "La captura de Fausto Isidro Meza Flores, \"El Chapo Isidro\", desató bloqueos carreteros y una fuerte movilización federal en distintos municipios de Sinaloa. Esta es la cronología del operativo y de la violencia que sacudió al estado.",
-    "title_en": "Capture of \"El Chapo Isidro\": timeline of operation and violence that shook Sinaloa",
-    "summary_en": "The detention of Fausto Isidro Meza Flores caused car blocks and a mobilization of federal forces in different municipalities of Sinaloa.",
-    "resumen_en": "The capture of Fausto Isidro Meza Flores, \"El Chapo Isidro,\" unleashed car blocks and a strong federal mobilization in different municipalities of Sinaloa. That's the timeline of operation and violence that shook the state."
-  },
-  {
-    "title": "Bait ya es la primera opción de quienes cambian de compañía celular en México. Telcel quedó en segundo lugar",
-    "summary": "A principios de 2026, casi uno de cada cuatro usuarios que cambiaban de compañía celular en México elegía Bait. Para septiembre ya eran tres de cada diez. El operador móvil virtual (OMV) de Walmart pasó de captar el 23.8% de esos usuarios en el primer trimestre al 30.2% en el tercero , suficiente para desplazar a Telcel, que se quedó con el 27.4%, según un…",
-    "source": "Xataka México",
-    "url": "https://www.xataka.com.mx/telecomunicaciones/bait-primera-opcion-quienes-cambian-compania-celular-mexico-telcel-quedo-segundo-lugar",
-    "category": "Tecnología",
-    "date": "2026-11-29 09:00",
-    "image": "",
-    "resumen": "Bait ya es la primera opción de quienes cambian de compañía celular en México: pasó de captar el 23.8% de esos usuarios a principios de 2026 al 30.2% en septiembre. Con eso desplazó a Telcel, que se quedó en segundo lugar con el 27.4%.",
-    "title_en": "Bait's already the first choice of those who change cell company in Mexico. That's right.",
-    "summary_en": "At the beginning of 2026, nearly one in four users who moved from his cell company to Mexico chose Bait. 3 out of 10 by September. Walmart's mobile virtual operator (MVO) moved from picking up 23.8% of these users in the first quarter to 30.2% in the third quarter, sufficient to move to Telcel, that stayed with 27.4%, according to a...",
-    "resumen_en": "Bait is already the first choice of those who change mobile company in Mexico: from picking up 23.8% of these users at the beginning of 2026 to 30.2% in September. That's how she moved Telcel, who stayed second with 27.4%."
-  },
-  {
-    "title": "Monterrey avanza a semifinales tras vencer al América en el Estadio Banorte",
-    "summary": "Toluca también logró su pase a la semifinal al remontar dos goles y empatar 2-2 en su visita al Atlas.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/deportes/monterrey-avanza-semifinales-vencer-america-estadio-banorte-20261129-846367.html",
-    "category": "Deportes",
-    "date": "2026-11-29 08:59",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/29/6b0c3cf3d1dfc.jpeg",
-    "resumen": "Monterrey está en semifinales tras vencer al América en el Estadio Banorte. Toluca también logró su pase: remontó dos goles y empató 2-2 en su visita al Atlas.",
-    "title_en": "Monterrey advances to semifinals after beating America at Banorte Stadium",
-    "summary_en": "Toluca also achieved his pass to the semifinal by reassembling two goals and tipping 2-2 at his Atlas visit.",
-    "resumen_en": "Monterrey is in semifinals after beating America at Banorte Stadium. Toluca also achieved his pass: she advanced two goals and tied 2-2 at his Atlas visit."
-  },
-  {
-    "title": "Horario y dónde ver EN VIVO la vuelta de los Cuartos de Final del Apertura 2026; HOY domingo 29 de noviembre",
-    "summary": "Hoy se definen a los últimos dos semifinalistas del torneo mexicano",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/horario-y-donde-ver-en-vivo-la-vuelta-de-los-cuartos-de-final-del-apertura-2026-hoy-domingo-29-de-noviembre/",
-    "category": "Nación",
-    "date": "2026-11-29 08:58",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/BAJBSFHJMJBHJLVO6HRJE3IGMA.jpg?auth=c7d0c13772de76a77fe348e7c945449eded12108f090ef598f0109b839047a66&smart=true&width=500",
-    "resumen": "Hoy se definen los últimos dos semifinalistas del torneo mexicano, con la vuelta de los cuartos de final del Apertura 2026. Aquí te decimos el horario y dónde ver los partidos en vivo.",
-    "title_en": "The time and place to watch the turn of the quarter at the end of the 2026 opening, and Sunday, November 29th",
-    "summary_en": "Today they define the last two semifinalists of the Mexican tournament",
-    "resumen_en": "Today they define the last two semifinalists of the Mexican tournament, with the turn of the quarter finals of the 2026 Opening. That's how we tell you the schedule and where to watch the live matches."
-  },
-  {
-    "title": "México requiere proyectos concretos y presupuesto para adaptarse al cambio climático",
-    "summary": "Especialistas advierten que la implementación de la ADAPTAMX 1.0 presentada por el gobierno mexicano en la COP31, exige una cartera de proyectos regionales, financiamiento sostenido e indicadores que permitan evaluar sus resultados.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/politica/mexico-requiere-proyectos-concretos-presupuesto-adaptarse-cambio-climatico-20261129-846359.html",
-    "category": "Medio Ambiente",
-    "date": "2026-11-29 07:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/27/6b09d4e660847.png",
-    "resumen": "México presentó su plan de adaptación climática en la COP31, pero los especialistas advierten que sin proyectos regionales, presupuesto sostenido e indicadores claros, la estrategia se quedará en papel. Esto es lo que falta para que funcione.",
-    "title_en": "Mexico requires concrete projects and budget to adapt to climate change",
-    "summary_en": "Specialists note that the implementation of ADAPTAMX 1.0 submitted by the Mexican government at COP31 requires a portfolio of regional projects, sustained financing and indicators to evaluate its results.",
-    "resumen_en": "Mexico submitted its climate adaptation plan at COP31 but specialists note that without regional projects, sustained budget and clear indicators, the strategy will be put into paper. That's what's missing for it to work."
-  },
-  {
-    "title": "Avengers: Doomsday supera los 100 millones de dólares en preventa y apunta a un estreno millonario",
-    "summary": "La nueva película de Marvel Studios podría recaudar 270 millones de dólares o más durante sus primeros tres días de exhibición en Estados Unidos y Canadá. Su estreno en México está programado para el 16 de diciembre.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/arteseideas/avengers-doomsday-supera-100-millones-dolares-preventa-apunta-estreno-millonario-20261129-846358.html",
-    "category": "Cultura",
-    "date": "2026-11-29 07:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/28/6b0afb77e9d29.jpeg",
-    "resumen": "Avengers: Doomsday ya superó los 100 millones de dólares en preventa y apunta a un estreno millonario, con más de 270 millones estimados en sus primeros tres días en Estados Unidos y Canadá. En México llegará a los cines el 16 de diciembre.",
-    "title_en": "Avengers: Doomsday outweighs $100 million in advance and points to a million-dollar premiere",
-    "summary_en": "The new Marvel Studios film could raise $270 million or more during its first 3 days of display in the U.S. and Canada. His premiere in Mexico is scheduled for December 16.",
-    "resumen_en": "Avengers: Doomsday already outweighs $100 million and points to a million-dollar premiere with more than $270 million estimated in his first three days in the U.S. and Canada. He will be at his cinema in Mexico on December 16."
-  },
-  {
-    "title": "¿Cuánto aumentará el salario mínimo en 2027? Esto adelanta Sheinbaum",
-    "summary": "La Conasami ya cuenta con los estudios técnicos para definir el incremento salarial que entrará en vigor el próximo 1 de enero.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/capital-humano/cuanto-aumentara-salario-minimo-2027-esto-adelanta-sheinbaum-20261129-846233.html",
-    "category": "Economía",
-    "date": "2026-11-29 07:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/26/6b08d2d06dcae.png",
-    "resumen": "El aumento al salario mínimo para 2027 ya se está cocinando: la Conasami tiene listos los estudios técnicos para definir el incremento que entrará en vigor el 1 de enero. Esto es lo que adelantó Sheinbaum.",
-    "title_en": "How much will the minimum wage increase by 2027? That goes ahead with Sheinbaum",
-    "summary_en": "Conasami already has technical studies to define the wage increase that will come into force on 1 January.",
-    "resumen_en": "The minimum wage increase by 2027 is currently being cooked: Conasami has technical studies ready to define the increase that will come into effect on 1 January. That's what Sheinbaum advanced."
-  },
-  {
-    "title": "Clima hoy domingo 29 de noviembre: primera tormenta invernal se debilita y entra el frente frío 9",
-    "summary": "El Servicio Meteorológico Nacional prevé temperaturas de hasta -10 grados, posibles nevadas en tres estados, lluvias muy fuertes en la península de Yucatán y rachas de viento de hasta 80 kilómetros por hora.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/estados/clima-hoy-domingo-29-noviembre-primera-tormenta-invernal-debilita-entra-frente-frio-20261129-846363.html",
-    "category": "Medio Ambiente",
-    "date": "2026-11-29 06:19",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/08/6af0c0a174ac8.webp",
-    "resumen": "La primera tormenta invernal se debilita, pero el frío no da tregua: el frente frío 9 entra este domingo con temperaturas de hasta -10 grados, posibles nevadas en tres estados y lluvias muy fuertes en la península de Yucatán. También se esperan rachas de viento de hasta 80 kilómetros por hora.",
-    "title_en": "Climate today Sunday November 29th: First winter storm weakens and enters cold front 9",
-    "summary_en": "The National Weather Service expects temperatures up to -10 degrees, potential snow in three states, very strong rain on the Yucatan peninsula and wind pits up to 80 km an hour.",
-    "resumen_en": "The first winter storm weakens but the cold doesn't give truce: cold front 9 enters this Sunday with temperatures up to -10 degrees, potential snow in three states and very strong rains on the Yucatan peninsula. Wind pits up to 80 km an hour are also expected."
-  },
-  {
-    "title": "Temporada invernal e invierno astronómico, ¿cuándo empieza cada uno en México?",
-    "summary": "El frío está calando en casi todo México, y se debe a la mezcla de condiciones atmosféricas correspondientes al fin de año.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/politica/temporada-invernal-e-invierno-astronomico-empieza-mexico-20261129-846361.html",
-    "category": "Economía",
-    "date": "2026-11-29 06:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2011/11/30/66e95c2c86f15.jpeg",
-    "resumen": "El frío ya se siente en casi todo México, pero la temporada invernal y el invierno astronómico no empiezan el mismo día. Aquí te explicamos cuándo arranca cada uno y por qué el ambiente se puso tan gélido.",
-    "title_en": "Winter season and astronomical winter, when does each start in Mexico?",
-    "summary_en": "The cold's warming up most of Mexico, and it's due to the mix of atmospheric conditions at year's end.",
-    "resumen_en": "The cold's already felt in most of Mexico, but winter and astronomical winter don't start the same day. That's how we explain to you how to start each and why the atmosphere became so hot."
-  },
-  {
-    "title": "Liguilla MX 2026: ¿A qué hora y dónde ver los partidos de cuartos de final de este domingo 29 de noviembre?",
-    "summary": "Chivas buscará remontar ante Pachuca, mientras que Cruz Azul intentará sellar su pase a las semifinales del Apertura 2026 tras golear al León en el partido de ida. Toluca y Monterrey ya tienen asegurado su boleto.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/deportes/liguilla-mx-2026-hora-ver-partidos-cuartos-final-domingo-29-noviembre-20261129-846360.html",
-    "category": "Deportes",
-    "date": "2026-11-29 06:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/25/6b077b40eeedc.jpeg",
-    "resumen": "La Liguilla MX llega a su momento decisivo este domingo 29 de noviembre: Chivas intentará remontar ante Pachuca y Cruz Azul buscará sellar su pase a semifinales tras golear al León en la ida. Toluca y Monterrey ya tienen su boleto asegurado.",
-    "title_en": "Liguilla MX 2026: What time and where to watch the quarter matches at the end of this Sunday November 29th?",
-    "summary_en": "Chivas will seek to get back to pachuca while Cruz Azul will try to seal his pass to the semifinals of the 2026 Opening after beating the Lion at the once party. Toluca and Monterrey have their ticket secure.",
-    "resumen_en": "The MX Liguilla arrives at its decisive moment on Sunday November 29: Chivas will try to ride back to pachuca and Cruz Azul will seek to seal his pass to semifinals after beating the Lion at once. Toluca and Monterrey have their ticket secure."
-  },
-  {
-    "title": "Chivas vs. Pachuca: ¿Dónde ver y a qué hora EN VIVO los partidos de vuelta de cuartos de la Liga MX?",
-    "summary": "Chivas busca remontar ante Pachuca y Cruz Azul sellar su clasificación frente a León. Consulta los horarios y las transmisiones de los partidos de vuelta de los cuartos de final.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/29/liga-mx-en-vivo-resultados-de-los-partidos-de-vuelta-de-cuartos-chivas-pachuca-cruz-azul-leon/",
-    "category": "Deportes",
-    "date": "2026-11-29 05:00",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/93o1QPxeSgTrZIUQrUVy_u71JaM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3CV3KLD63BHCTKAGXFNBPEKFYM.png",
-    "resumen": "Chivas necesita remontar ante Pachuca y Cruz Azul quiere cerrar su clasificación frente al León en los partidos de vuelta de los cuartos de final. Consulta aquí los horarios y dónde verlos en vivo.",
-    "title_en": "Chivas vs. pachuca: Where to see and at what time EN VIVO the quarter back matches of the MX League?",
-    "summary_en": "Chivas wants to get back to Pachuca and Cruz Azul seal his classification with León. Check out the schedule and transmission of the parties back from the final rooms.",
-    "resumen_en": "Chivas needs to get back to pachuca and Cruz Azul wants to close his classification in front of the Lion at the back matches of the final quarter. Check our schedules and place to watch them live."
-  },
-  {
-    "title": "Temblor hoy en México: noticias actividad sísmica 29 de noviembre de 2026",
-    "summary": "",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/temblor-hoy-en-mexico-noticias-actividad-sismica-29-de-noviembre-de-2026/",
-    "category": "Nación",
-    "date": "2026-11-29 00:40",
-    "image": "https://www.infobae.com/resizer/v2/FRALXZ6MDFAQZBY4IKR3FB6TBY.jpg?auth=aaed1e58cab45d918e75e9c68d26d5d0d989f04b6e71d2cc696a2ff6195049fa&smart=true&width=1920&height=1080",
-    "resumen": "Sigue aquí la actividad sísmica de este domingo 29 de noviembre en México, con las noticias y actualizaciones del día sobre los temblores registrados en el país.",
-    "title_en": "Today's earthquake in Mexico: news seismic activity November 29, 2026",
-    "resumen_en": "The seismic activity of this Sunday November 29th in Mexico remains here with news and updates of the day about the quakes registered in the country."
-  },
-  {
-    "title": "Graban a alumno que dispara contra un perrito dentro de universidad de Puebla: comunidad se manifestaría",
-    "summary": "El caso provocó indignación y movilizó a colectivos animalistas, que exigen justicia y una investigación penal",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/graban-a-alumno-que-dispara-contra-un-perrito-dentro-de-universidad-de-puebla-comunidad-se-manifestaria/",
-    "category": "Ciencia",
-    "date": "2026-11-29 00:34",
-    "image": "https://www.infobae.com/resizer/v2/76DFL3BFMNBS5LHYJGATDXEACE.jpg?auth=9f4d8c535f6ecc70389567b7d3b44b822dbbeecee7500b72c9529ef4270519e0&smart=true&width=1920&height=1080",
-    "resumen": "Un alumno fue grabado disparando contra un perrito dentro de una universidad de Puebla, un caso que provocó indignación y movilizó a colectivos animalistas. Exigen justicia y una investigación penal, y la comunidad se manifestaría.",
-    "title_en": "They record a student shooting at a dog inside the University of Puebla: community will manifest",
-    "summary_en": "The case provoked outrage and mobilized animalist groups, who demand justice and a criminal investigation",
-    "resumen_en": "A student was recorded shooting at a dog inside a university of Puebla, a case that provoked outrage and mobilized animalist communities. They demand justice and a criminal investigation and the community will manifest itself."
-  },
-  {
-    "title": "Temblor hoy en México 28 de noviembre de 2027: Se registra sismo de magnitud 4.0 en Chiapas",
-    "summary": "Sigue en vivo todas las actualizaciones sobre movimientos telúricos a lo largo y ancho del país",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/28/temblor-hoy-en-mexico-noticias-actividad-sismica-28-de-noviembre-de-2027/",
-    "category": "Estados",
-    "date": "2026-11-29 00:19",
-    "image": "https://www.infobae.com/resizer/v2/PS4BWDDURJCCJO36HT7B3P7BCE.png?auth=5361b99e0a7af6e968f040bc29b1fa11deb78c2dfc2a6d3190460f18779a737b&smart=true&width=1672&height=941",
-    "resumen": "Se registró un sismo de magnitud 3.9 en Acapulco, Guerrero. Sigue en vivo todas las actualizaciones sobre movimientos telúricos en el país.",
-    "title_en": "Today's Tremor in Mexico November 28, 2027: Seism of magnitude 4.0 in Oaxaca",
-    "summary_en": "Keep up with all updates about telepast movements throughout the country",
-    "resumen_en": "A magnitude 3.9 earthquake was registered at Acapulco, Guerrero. Keep up with all updates about telepast movements in the country."
-  },
-  {
-    "title": "EN VIVO | Clima CDMX y resto de México hoy domingo 29 de noviembre: se mantienen condiciones de frío extremo",
-    "summary": "Consulta en tiempo real actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en el país",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/en-vivo-clima-cdmx-y-resto-de-mexico-hoy-domingo-29-de-noviembre-se-mantienen-condiciones-de-frio-extremo/",
-    "category": "Medio Ambiente",
-    "date": "2026-11-29 00:09",
-    "image": "https://www.infobae.com/resizer/v2/DBIZH7H5HZDAHEWC5IP3RNH3QA.jpg?auth=33d18606f8f803ec93eaa8aa791736c5557767ba419e189f713768b1d85e98df&smart=true&width=1920&height=1080",
-    "resumen": "El frío extremo se mantiene este domingo 29 de noviembre en la Ciudad de México y el resto del país. Sigue en tiempo real las actualizaciones, alertas y reportes sobre las condiciones meteorológicas.",
-    "title_en": "EN VIVO À124; Climate CDMX and the rest of Mexico today Sunday November 29th: maintenance of extreme cold conditions",
-    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country",
-    "resumen_en": "The extreme cold remains this Sunday November 29th in Mexico City and the rest of the country. Following in real time updates, alerts and reports about weather conditions."
-  },
-  {
-    "title": "Alfonso Cuarón celebra 65 años, entre la UNAM, Hollywood y cinco premios Óscar",
-    "summary": "El director mexicano construyó una carrera que ha transitado México y los grandes escenarios internacionales desde sus primeros filmes hasta la actualidad",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/alfonso-cuaron-celebra-65-anos-entre-la-unam-hollywood-y-cinco-premios-oscar/",
-    "category": "Nación",
-    "date": "2026-11-28 23:43",
-    "image": "",
-    "resumen": "Alfonso Cuarón celebra 65 años con una carrera que va de la UNAM a Hollywood y cinco premios Óscar en su haber. Un recorrido por la vida del director mexicano que conquistó los grandes escenarios internacionales.",
-    "title_en": "Alfonso Cuadron celebrates 65 years, between UNAM, Hollywood and five Óscar Awards",
-    "summary_en": "The Mexican director built a race that has been passing Mexico and the great international scenarios from his first films to today",
-    "resumen_en": "Alfonso Cuadron celebrates 65 years with a race that goes from UNAM to Hollywood and five Óscar awards at his time. A tour of the Mexican director's life that conquered the great international scenarios."
-  },
-  {
-    "title": "América vs Rayados: Marcador final de 2-0 en el Azteca a favor de los norteños",
-    "summary": "El Estadio Banorte será el escenario donde ambos equipos disputarán su pase a la siguiente ronda",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/deportes/2026/11/27/america-vs-rayados-en-vivo-donde-y-a-que-hora-ver-el-partido-de-vuelta-de-los-cuartos-de-final-del-apertura-2026/",
-    "category": "Deportes",
-    "date": "2026-11-28 23:23",
-    "image": "https://www.infobae.com/resizer/v2/O4Q466IQMBHIVM5PNHNHQSSI3I.png?auth=dff316599dbf58e5300c910b54b06755c713800cd85c4ebe373b4b98ca54c882&smart=true&width=2752&height=1536",
-    "resumen": "América y Rayados se juegan el pase a la siguiente ronda en el partido de vuelta de los Cuartos de Final del Apertura 2026. El Estadio Banorte será el escenario del encuentro: aquí te decimos dónde y a qué hora verlo en vivo.",
-    "title_en": "America vs. Rhyadas EN VIVO: Following the minute by minute of the party back of the 4th of Final",
-    "summary_en": "The Banorte Stadium will be the stage where both teams will contest their passing to the next round",
-    "resumen_en": "America and Rayados play the pass to the next round at the back match of the 2026 Opening Final Quartings. The Banorte Stadium will be the stage for the meeting: here we tell you where and at what time to watch them live."
   }
 ];
