@@ -1,14 +1,182 @@
 window.MEXICO_INFORMA_NEWS = [
   {
-    "title": "Chivas vs Pachuca EN VIVO cuartos de final de vuelta de la liguilla Apertura 2026: Ricardo Marín firmó el 2 - 0 del juego",
+    "title": "Chivas vs Pachuca EN VIVO cuartos de final de vuelta de la liguilla Apertura 2026: Sepúlveda anota para el Rebaño",
     "summary": "El equipo de Gabriel Milito está obligado a ganar si se quiere mantener en la pelea por el título",
     "source": "Infobae México",
     "url": "https://www.infobae.com/mexico/deportes/2026/11/30/chivas-vs-pachuca-en-vivo-sigue-los-cuartos-de-final-de-vuelta-de-la-liguilla-apertura-2026/",
     "category": "Deportes",
-    "date": "2026-11-29 19:55",
+    "date": "2026-11-29 20:47",
     "image": "https://www.infobae.com/resizer/v2/LAKDBZ46LVB5HNLWMNRJNA73VM.JPG?auth=12f30a2de51f913993ff72b2c24d48d5883678a18172db2a254e68050cdbf348&smart=true&width=3266&height=2307",
     "title_en": "Chivas vs pachuca EN VIVO quarter end back from the Liguilla Opening 2026: first time begins",
     "summary_en": "Gabriel Milito's team's forced to gain if they're to hold onto their title fight."
+  },
+  {
+    "title": "Auto choca contra unidad de transporte público en Iztapalapa; conductora fallece",
+    "summary": "A través de una tarjeta informativa, la Secretaría de Movilidad de la Ciudad de México detalló que el accidente de tránsito ocurrió en el Eje 5 Sur",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/auto-choca-contra-unidad-de-transporte-publico-en-iztapalapa-conductora-fallece/",
+    "category": "Estados",
+    "date": "2026-11-29 20:43",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/UQ3SB5FTKBFO3PAAFAATTEJ5YU.jpg?auth=03a388a43f0c433a1d704e41aa158a4504f35f6d98db6d5da644ce469f5bab83&smart=true&width=500",
+    "title_en": "Auto hit public transport unit at Iztapalapa and drivers die",
+    "summary_en": "Through an information card, the Ministry of Mobility of Mexico City detailed that the traffic incident occurred at South Axis 5"
+  },
+  {
+    "title": "Coparmex pide al INE cerrar la puerta a la sobrerrepresentación \"artificial\"; exige establecer criterios claros y objetivos",
+    "summary": "Por medio de un comunicado, la Confederación Patronal de la República Mexicana dijo que este hecho distorsiona el principio de igualdad del sufragio",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/cartera/coparmex-pide-al-ine-cerrar-la-puerta-a-la-sobrerrepresentacion-artificial-exige-establecer-criterios-claros-y-objetivos/",
+    "category": "Nación",
+    "date": "2026-11-29 20:43",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/C7U5XVWOQRG5LFLPFYRUA5X5FU.jpg?auth=a7cafdbfe1aac915d7d7ffd8f240a2def63e0d3dce1c633efa3a58be0e3fb7bd&smart=true&width=500",
+    "title_en": "Coparmex asks the INE to close the door to \"artificial\" overrepresentation and requires clear and objective criteria",
+    "summary_en": "By means of a statement, the Civil Confederation of the Mexican Republic stated that that fact distorted the principle of equal suffrage"
+  },
+  {
+    "title": "¿Hay suspensión de clases en diciembre por Consejo Técnico?; así quedan las fechas oficiales de la SEP antes del cierre de año",
+    "summary": "Consulta el calendario oficial de la Secretaría de Educación Pública para el ciclo escolar 2026 a 2027, los días de actividad normal y el inicio de las vacaciones de invierno",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/tendencias/hay-suspension-de-clases-en-diciembre-por-consejo-tecnico-asi-quedan-las-fechas-oficiales-de-la-sep-antes-del-cierre-de-ano/",
+    "category": "Nación",
+    "date": "2026-11-29 20:42",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/CAVKKI3K5NGYVCI2YZRSLG35WA.png?auth=b178332252fe78e79090f9caadb9398f56b8fb911dcc2df68526a6f9b476fb82&smart=true&width=500",
+    "title_en": "Do we have a class suspension in December by technical council? That's how we have an official date for the SEP before year's end.",
+    "summary_en": "See the official calendar of the Secretariat of Public Education for the 2026 to 2027 school cycle, regular activity and start of winter leave"
+  },
+  {
+    "title": "Chivas vs. Pachuca: Marcador EN VIVO y goles del partido de cuartos de final de Liga MX",
+    "summary": "Chivas busca remontar ante Pachuca y Cruz Azul sellar su clasificación frente a León. Consulta los horarios y las transmisiones de los partidos de vuelta de los cuartos de final.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/29/liga-mx-en-vivo-resultados-de-los-partidos-de-vuelta-de-cuartos-chivas-pachuca-cruz-azul-leon/",
+    "category": "Deportes",
+    "date": "2026-11-29 20:41",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/93o1QPxeSgTrZIUQrUVy_u71JaM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3CV3KLD63BHCTKAGXFNBPEKFYM.png",
+    "resumen": "Chivas necesita remontar ante Pachuca y Cruz Azul quiere cerrar su clasificación frente al León en los partidos de vuelta de los cuartos de final. Consulta aquí los horarios y dónde verlos en vivo.",
+    "title_en": "Chivas vs. pachuca: Where to see and at what time EN VIVO the quarter back matches of the MX League?",
+    "summary_en": "Chivas wants to get back to Pachuca and Cruz Azul seal his classification with León. Check out the schedule and transmission of the parties back from the final rooms.",
+    "resumen_en": "Chivas needs to get back to pachuca and Cruz Azul wants to close his classification in front of the Lion at the back matches of the final quarter. Check our schedules and place to watch them live."
+  },
+  {
+    "title": "Gobierno de la CDMX refuerza estrategia de atención ante frío extremo y heladas en zonas altas",
+    "summary": "Derivado del frío extremo y las heladas en zonas altas de la Ciudad de México, se refuerza la estrategia integral de atención \"La Ciudad te Cuida y te abraza 2026-2027\", a partir del viernes 27 de noviembre, desplegando al equipo de la SEBIEN y la Secretaría de Gestión Integral del Riesgo y Protección Civil, para ampliar la cobertura de los recorridos…",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/gobierno-cdmx-refuerza-estrategia-atencion-frio-extremo-heladas-zonas-altas-20261129-846415.html",
+    "category": "Estados",
+    "date": "2026-11-29 20:36",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/29/6b0ce0f1bfd2b.jpeg",
+    "title_en": "CDMX's Government strengthens high-end cold and frosted care strategy",
+    "summary_en": "Derived from the extreme cold and frost in high areas of Mexico City, the comprehensive care strategy \"La Ciudad Te Cuida and te abrega 2026-2027,\" as of Friday November 27, deploying to the SEBIEN and to the Secretariat for Comprehensive Risk Management and Civil Protection, to extend the coverage of the tours..."
+  },
+  {
+    "title": "Sakly planea recabar hasta 1,200 millones de pesos con dos bonos",
+    "summary": "La compañía destinará los recursos de estas colocaciones para el refinanciamiento de pasivos previamente adquiridos.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/mercados/sakly-planea-recabar-1-200-millones-pesos-dos-bonos-20261129-846413.html",
+    "category": "Economía",
+    "date": "2026-11-29 20:36",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/11/09/69114b74be698.jpeg",
+    "title_en": "Sakly plans to get up to 1.2 billion pesos with two bonds",
+    "summary_en": "The company will assign the resources of these locations for refinancing previously acquired liabilities."
+  },
+  {
+    "title": "Grupo Radio Centro anuncia alianza contra el abuso infantil tras denuncia de Ximena Santaolalla",
+    "summary": "Grupo Radio Centro reconoció el testimonio de Ximena Santaolalla y anunció la creación de una alianza contra la violencia hacia menores, a través de un programa permanente que operará desde enero de 2027. Esto ocurre luego de que la escritora mexicana Ximena Santaolalla hiciera públicos los abusos sexuales que sufrió durante nueve años por parte […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/11/29/grupo-radio-centro-alianza-contra-abuso-infantil-denuncia-ximena-santaolalla.html",
+    "category": "Seguridad",
+    "date": "2026-11-29 20:28",
+    "image": "",
+    "title_en": "Grupo Radio Centro Announces Alliance against Child Abuse after Ximena Santaolalla's Reported",
+    "summary_en": "Grupo Radio Centro recognized Ximena Santaolalla's testimony and announced the creation of an alliance against violence against children through a continuous program that will have been operating since January 2027. That happened after Mexican writer Ximena Santaolalla made public the sexual abuses she suffered for 9 years by [...]"
+  },
+  {
+    "title": "EN VIVO | Bloqueos y manifestaciones 29 de noviembre: se restablece la circulación en Reforma, Patriotismo y Circuito Interior tras Ciclotón",
+    "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/29/en-vivo-bloqueos-y-manifestaciones-29-de-noviembre/",
+    "category": "Nación",
+    "date": "2026-11-29 20:26",
+    "image": "https://www.infobae.com/resizer/v2/FKT7YVAIRNBKDLRCIVXJAMJGDU.jpg?auth=05b346f0708b4e5581b19755aa891ef944fdee73a3680ed9a968edaa24ecf428&smart=true&width=1920&height=1080",
+    "title_en": "EN VIVO-124, Blocks and Protests November 29: Reestablished circulation in Reformation, Patriotism and Internal Circuit after Cycloton",
+    "summary_en": "Keep up with real-time information about occurring in the Valle de México"
+  },
+  {
+    "title": "Cruz Azul vs León EN VIVO; sigue el minuto a minuto del partido de vuelta de los cuartos de final",
+    "summary": "El Cruz Azul juega en casa con una gran ventaja sobre el León, que luce sentenciado",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/cruz-azul-vs-leon-en-vivo-sigue-el-minuto-a-minuto-del-partido-de-vuelta-de-los-cuartos-de-final/",
+    "category": "Deportes",
+    "date": "2026-11-29 20:24",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/D4O5AFTKJBAABIAZ5WZYVKQFX4.jpg?auth=4660959140632b8d245e39d9e917e0839de17b900412a8d871486cc325007f4c&smart=true&width=500",
+    "title_en": "Blue Cross vs. Lion EN VIVO, following the minute by minute of the party back from the final quarter",
+    "summary_en": "The Blue Cross plays at home with a great advantage over the Lion, that looks sentenced"
+  },
+  {
+    "title": "INE pone sobre la mesa el reparto de diputados plurinominales: ¿Qué reglas discutirá este lunes?",
+    "summary": "El INE analizará cómo será el reparto de diputados plurinominales para las elecciones de 2027, ante los reclamos de oposición y la propuesta de Morena de eliminarlos.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/nacional/2026/11/29/ine-pone-sobre-la-mesa-el-reparto-de-diputados-plurinominales-que-reglas-discutira-este-lunes/",
+    "category": "Política",
+    "date": "2026-11-29 20:23",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/VY947HNy9_vJjF0VSblIqZPS3qk=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JZBD4UKDHNGJZCUEZARDTFQ254.jpg",
+    "title_en": "INN puts to the table the distribution of plurinominal deputies: What rules will you discuss this Monday?",
+    "summary_en": "The INE will discuss how the distribution of plurinominal deputies will be for the 2027 elections, face opposition challenges and Brunette's proposal to eliminate them."
+  },
+  {
+    "title": "Temblor hoy en México 29 de noviembre de 2026: Se registran 19 sismos este domingo por la tarde",
+    "summary": "",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/29/temblor-hoy-en-mexico-noticias-actividad-sismica-29-de-noviembre-de-2026/",
+    "category": "Nación",
+    "date": "2026-11-29 20:14",
+    "image": "https://www.infobae.com/resizer/v2/FRALXZ6MDFAQZBY4IKR3FB6TBY.jpg?auth=aaed1e58cab45d918e75e9c68d26d5d0d989f04b6e71d2cc696a2ff6195049fa&smart=true&width=1920&height=1080",
+    "resumen": "Sigue aquí la actividad sísmica de este domingo 29 de noviembre en México, con las noticias y actualizaciones del día sobre los temblores registrados en el país.",
+    "title_en": "Today's earthquake in Mexico: news seismic activity November 29, 2026",
+    "resumen_en": "The seismic activity of this Sunday November 29th in Mexico remains here with news and updates of the day about the quakes registered in the country."
+  },
+  {
+    "title": "Christian Nodal reaparece en concierto de Edén Muñoz tras anunciar su retiro de los escenarios en México",
+    "summary": "El cantante sorprende al público de la Arena Guadalajara apenas días después de despedirse de los escenarios mexicanos, mientras sostiene un litigio con su padre por el control de su nombre artístico",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/30/christian-nodal-reaparece-en-concierto-de-eden-munoz-tras-anunciar-su-retiro-de-los-escenarios-en-mexico/",
+    "category": "Cultura",
+    "date": "2026-11-29 20:05",
+    "image": "https://www.infobae.com/resizer/v2/EASYAA2HSRARFLJDKGXN3LMXYE.jpg?auth=2de6f2de18f80365aba6b3a46cc05f47b73818ba553593fed8341e12829b300a&smart=true&width=1200&height=675",
+    "title_en": "Christian Nodal Reappears at Edén Muñoz's concert after announcing his retirement from Mexico's stage",
+    "summary_en": "The singer surprising the public of the Arena Guadalajara just days after his farewell to Mexican stage while his father holds a dispute with his father for his artistic name's control"
+  },
+  {
+    "title": "Primera tormenta invernal deja más de 61.5 millones de metros cúbicos de lluvia en CDMX; no hay afectaciones",
+    "summary": "La Secretaría de Gestión Integral del Agua dio a conocer que sus brigadas atendieron 100% de encharcamientos registrados en alcaldías",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/primera-tormenta-invernal-deja-mas-de-615-millones-de-metros-cubicos-de-lluvia-en-cdmx-no-hay-afectaciones/",
+    "category": "Medio Ambiente",
+    "date": "2026-11-29 19:58",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/WMSYYRVX2RCO7IRKKTJ2LLWPGQ.jpg?auth=7dbfbbe2abfb37c7005b3d1e1536bf5380da425e392ccc7319ccd4f08c780750&smart=true&width=500",
+    "title_en": "First winter storm leaves more than 61.5 million cubic metres of rain at CDMX. No damage",
+    "summary_en": "The Secretariat of Comprehensive Water Management reported that its brigades responded to 100% of challenges registered at mayors"
+  },
+  {
+    "title": "Coyoacán rehabilita y restaura Puente de Panzacola; data de la época virreinal",
+    "summary": "De acuerdo con la alcaldía, las labores son autorizadas y supervisadas por el Instituto Nacional de Antropología e Historia (INAH)",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/coyoacan-rehabilita-y-restaura-puente-de-panzacola-data-de-la-epoca-virreinal/",
+    "category": "Nación",
+    "date": "2026-11-29 19:55",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/3YSCOKH2OBAXTL4EMWIQPKVIG4.jpg?auth=07a1f7e8d732da01daaed5347a05f4431dab4fe677028c2c1c58ba7c852cb440&smart=true&width=500",
+    "title_en": "Coyoacan Rehabilitates and Reforms Panzacola Bridge and dates from the Vireinal Age",
+    "summary_en": "According to the mayor's office, jobs are authorized and monitored by the National Institute of Anthropology and History (INAH)"
+  },
+  {
+    "title": "Aficionados del América se ponen agresivos tras victoria de Monterrey; se registran peleas en el estadio",
+    "summary": "La eliminación del América ante Monterrey terminó con una pelea entre aficionados en el Estadio Banorte y la detención de 23 personas por otra riña.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/29/aficionados-del-america-se-ponen-agresivos-tras-victoria-de-monterrey-se-registran-peleas-en-el-estadio/",
+    "category": "Deportes",
+    "date": "2026-11-29 19:55",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/JGegicexJuoX9gQA8nrDJEMFmtg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/I7Q72OOUKRAYLJ4PADLFHXXYUY.jpg",
+    "title_en": "Fans from the Americas get aggressive after Monterrey's victory and fight at the stadium",
+    "summary_en": "The elimination of the Americas before Monterrey ended with an amateurs fight at Banorte Stadium and the detention of 23 people by another fight."
   },
   {
     "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 29 de noviembre: Cercan al Cártel de Los Reyes en Michoacán",
@@ -31,19 +199,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/JL4BUM5JLNBZZND4OMYAD4CDI4.jpg?auth=21b75049ab31525803a1acaed9e272fa9adc82e3e3da3f9d367365f4cb1b106a&smart=true&width=1920&height=1080",
     "title_en": "A Mexican citizen was accused of killing a detective while driving drunk",
     "summary_en": "Raul Jonathan Espinoza Martinez was leading drunk to the contrary during Thanksgiving, while colliding with the car of Officer Alan Smith, who lost his life"
-  },
-  {
-    "title": "Chivas vs. Pachuca: Marcador EN VIVO y goles del partido de cuartos de final de Liga MX",
-    "summary": "Chivas busca remontar ante Pachuca y Cruz Azul sellar su clasificación frente a León. Consulta los horarios y las transmisiones de los partidos de vuelta de los cuartos de final.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/29/liga-mx-en-vivo-resultados-de-los-partidos-de-vuelta-de-cuartos-chivas-pachuca-cruz-azul-leon/",
-    "category": "Deportes",
-    "date": "2026-11-29 19:49",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/93o1QPxeSgTrZIUQrUVy_u71JaM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3CV3KLD63BHCTKAGXFNBPEKFYM.png",
-    "resumen": "Chivas necesita remontar ante Pachuca y Cruz Azul quiere cerrar su clasificación frente al León en los partidos de vuelta de los cuartos de final. Consulta aquí los horarios y dónde verlos en vivo.",
-    "title_en": "Chivas vs. pachuca: Where to see and at what time EN VIVO the quarter back matches of the MX League?",
-    "summary_en": "Chivas wants to get back to Pachuca and Cruz Azul seal his classification with León. Check out the schedule and transmission of the parties back from the final rooms.",
-    "resumen_en": "Chivas needs to get back to pachuca and Cruz Azul wants to close his classification in front of the Lion at the back matches of the final quarter. Check our schedules and place to watch them live."
   },
   {
     "title": "Toro escapa de la Feria Yucatán Xmatkuil 2026 y causa alarma entre asistentes; suman tres casos durante evento",
@@ -217,20 +372,9 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/deportes/chivas-vs-pachuca-en-vivo-sigue-el-minuto-a-minuto-del-partido-de-vuelta-de-los-cuartos-de-final/",
     "category": "Deportes",
     "date": "2026-11-29 18:20",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/QUW5QKRMV5B2PLK724ZXZAOEH4.jpg?auth=0065c5deced5989a4e5481763ee91a1eef6476178990ad3b3f9ad67f3656f487&smart=true&width=500",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/BMVNIYKNMJAYNEXYZLZRENIKBY.jpg?auth=eef9782fb1321324e5b399b92f878b41740654ec8bd61a0cd3e24a977960952e&smart=true&width=500",
     "title_en": "Chivas vs. pachuca EN VIVO, following the minute by minute of the final quarter back match",
     "summary_en": "The Rebbe and the Tuzo face onto the Akron stage court for the third ticket for the semifinals of the 2026 MX League Opening"
-  },
-  {
-    "title": "EN VIVO | Bloqueos y manifestaciones 29 de noviembre: se restablece la circulación en Reforma, Patriotismo y Circuito Interior tras Ciclotón",
-    "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/en-vivo-bloqueos-y-manifestaciones-29-de-noviembre/",
-    "category": "Nación",
-    "date": "2026-11-29 18:20",
-    "image": "https://www.infobae.com/resizer/v2/FKT7YVAIRNBKDLRCIVXJAMJGDU.jpg?auth=05b346f0708b4e5581b19755aa891ef944fdee73a3680ed9a968edaa24ecf428&smart=true&width=1920&height=1080",
-    "title_en": "EN VIVO-124, Blocks and Protests November 29: Reestablished circulation in Reformation, Patriotism and Internal Circuit after Cycloton",
-    "summary_en": "Keep up with real-time information about occurring in the Valle de México"
   },
   {
     "title": "Confiscan casi cuatro millones de pesos en calzado presuntamente pirata en Texcoco: hay tres detenidos",
@@ -397,18 +541,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "One of the great problems of today's life is washing up the armchairs and carpet. When we were kids, our parents had spacious houses and they could let them dry up with the sun and we have to look for options such as this Bisell Little Green cover steam cleaner with a cost of 1.709 pesos. Bisell Little Green, cleaner..."
   },
   {
-    "title": "Temblor hoy en México 29 de noviembre de 2026: Se registra sismo en el Estado de México",
-    "summary": "",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/temblor-hoy-en-mexico-noticias-actividad-sismica-29-de-noviembre-de-2026/",
-    "category": "Estados",
-    "date": "2026-11-29 17:24",
-    "image": "https://www.infobae.com/resizer/v2/FRALXZ6MDFAQZBY4IKR3FB6TBY.jpg?auth=aaed1e58cab45d918e75e9c68d26d5d0d989f04b6e71d2cc696a2ff6195049fa&smart=true&width=1920&height=1080",
-    "resumen": "Sigue aquí la actividad sísmica de este domingo 29 de noviembre en México, con las noticias y actualizaciones del día sobre los temblores registrados en el país.",
-    "title_en": "Today's earthquake in Mexico: news seismic activity November 29, 2026",
-    "resumen_en": "The seismic activity of this Sunday November 29th in Mexico remains here with news and updates of the day about the quakes registered in the country."
-  },
-  {
     "title": "¿Habrá clases mañana 30 de noviembre en el CCH Azcapotzalco? Esto se sabe de la suspensión tras detectar un brote de varicela",
     "summary": "Un brote de varicela dentro del plantel alertó a las autoridades escolares por lo que el colegio suspendió clases la semana pasada",
     "source": "Infobae México",
@@ -507,17 +639,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "The Secretariat of Comprehensive Water Management detailed that pipes are replaced, while the mayor accused that they have been gone several weeks without jobs."
   },
   {
-    "title": "Mazatlán registra dos asesinatos y un lesionado; uno ocurrió en una fiesta de XV años",
-    "summary": "CULIACÁN.- Dos personas muertas y un hombre herido dejaron distintos hechos violentos registrados en Mazatlán, Sinaloa, entre ellos un homicidio durante una fiesta de XV años en la colonia Lomas del Ébano. Los reportes de detonaciones de armas de fuego movilizaron a las corporaciones de seguridad y a los cuerpos de auxilio en distintos puntos […]",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/mexico/2026/11/29/mazatlan-registra-dos-asesinatos-y-un-lesionado-uno-ocurrio-en-una-fiesta-de-xv-anos.html",
-    "category": "Seguridad",
-    "date": "2026-11-29 17:12",
-    "image": "",
-    "title_en": "Mazatlan records two murders and an injured person; one happened at a XV-year party",
-    "summary_en": "_ Two people killed and a wounded man leave different violent events registered at Mazatlan, Sinaloa, including a homicide at a XV-year party at Lomas del Ébano colony. The report of weapons detonations mobilized security corporations and relief agencies at different points [...]"
-  },
-  {
     "title": "Encuentran en el AICM piezas señaladas como patrimonio cultural mexicano ocultas en un paquete postal procedente de EEUU",
     "summary": "Los inspectores interceptaron tres figuras que peritos del instituto antropológico catalogaron como patrimonio inalienable",
     "source": "Infobae México",
@@ -529,17 +650,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "The inspectors intercepted three figures that experts from the anthropological institute listed as an inalienable heritage"
   },
   {
-    "title": "Laura Ballesteros acusa a Morena de preparar fraude para mantener sobrerrepresentación; pide al INE frenar campañas anticipadas",
-    "summary": "La diputada de MC afirmó que su partido fue el más afectado por la asignación de plurinominales y pidió al INE frenar las campañas anticipadas",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/laura-ballesteros-acusa-a-morena-de-preparar-fraude-para-mantener-sobrerrepresentacion-pide-al-ine-frenar-campanas-anticipadas/",
-    "category": "Política",
-    "date": "2026-11-29 17:04",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/CMVIGO3HAZC3LFZR4E67UAEQLI.jpg?auth=0a0c8718146bd15011789727bae81a52a6c3ad815098ef0ba9cccb6655814456&smart=true&width=500",
-    "title_en": "Laura Ballesteros accused Brunette of preparing fraud to maintain overrepresentation and asked the INE to stop earlier campaigns",
-    "summary_en": "MC's deputy stated that her party was most affected by the assignment of plurinomines and asked INE to stop earlier campaigns"
-  },
-  {
     "title": "Industria de autobuses en México cerraría 2026 con una caída del 20%: Mercedes-Benz",
     "summary": "Pese al repunte de la electromovilidad, la armadora advierte que los altos costos financieros y la falta de incentivos dificultan la renovación del parque vehicular en el país",
     "source": "El Economista",
@@ -549,17 +659,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/02/12/698dccae42267.jpeg",
     "title_en": "Bus industry in Mexico will close 2026 with a fall of 20%: Mercedes-Benz",
     "summary_en": "Despite an electromobility rebound, the shipowner warns that high financial costs and lack of incentives make it difficult to renovate the car fleet in the country"
-  },
-  {
-    "title": "¿Quién es Víctor Castro y por qué se volvió viral su discurso a favor de Palestina?; el gobernador de Baja California Sur encendió el debate en redes",
-    "summary": "Un video difundido en plataformas digitales muestra al mandatario estatal pronunciándose contra la violencia hacia la población civil palestina durante un evento público",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/tendencias/quien-es-victor-castro-y-por-que-se-volvio-viral-su-discurso-a-favor-de-palestina-el-gobernador-de-baja-california-sur-encendio-el-debate-en-redes/",
-    "category": "Seguridad",
-    "date": "2026-11-29 17:03",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/SQVTBB4MNVAYJCNC5RZ73M7KVM.jpg?auth=1f7546b9f7a17d40f8e01388fd41614d4c1d845fa57074075f90bd6b67aa9593&smart=true&width=500",
-    "title_en": "Who's Víctor Castro and why did his speech for Palestine get viral? The Governor of Baja California South put up the networking debate",
-    "summary_en": "A video broadcast on digital platforms shows state president pronouncing against violence against Palestinian civilian population at a public event"
   },
   {
     "title": "Iglesia pide al INE evitar sobrerrepresentación en el Congreso; ‘No conoce la Constitución’: Noroña",
@@ -619,17 +718,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "Check how the Liguilla of the Opening 2026 remains: Toluca and Monterrey have advanced and Cruz Azul and pachuca seek to confirm their passage to semifinals."
   },
   {
-    "title": "UIF denuncia en FGR a Taddei y exfuncionarios por sobornos, lavado de dinero y corrupción",
-    "summary": "La UIF denunció ante la FGR a Guadalupe Taddei, expresidenta del INE, y a otras 42 personas, entre familiares, exfuncionarios electorales, empresarios y representantes de compañías, por presuntos delitos de lavado de dinero y delitos fiscales. De acuerdo con Reforma, la Fiscalía Especializada en Materia de Delincuencia Organizada (FEMDO) inició una carpeta…",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/mexico/2026/11/29/uif-denuncia-fgr-taddei-exfuncionarios-lavado-de-dinero-corrupcion-sobornos.html",
-    "category": "Seguridad",
-    "date": "2026-11-29 16:44",
-    "image": "",
-    "title_en": "UIF's FGR denouncing Taddei and former officials for bribes, money laundering and corruption",
-    "summary_en": "The FIF reported to FGR Guadeloupe Taddei, an INE president and 42 other persons, including family members, former electoral officials, entrepreneurs and company representatives, for alleged money laundering and fiscal offences. According to Reforms, the Special Prosecutor's Office for Organized Crime (FEMDO) has initiated a..."
-  },
-  {
     "title": "¿Qué pasó con KATSEYE? Integrante sufre conmoción cerebral y grupo cancela concierto en México",
     "summary": "Katseye dio un primer concierto en la Ciudad de México, donde Megan Skiendiel tuvo una participación limitada, pues venía de padecer una conmoción cerebral.",
     "source": "El Financiero",
@@ -663,17 +751,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/29/6b0ca77a54401.jpeg",
     "title_en": "\"Mexico Is For Great Things\": Women's Football Selection",
     "summary_en": "Players and technical body applauded the ticket to the 2027 World Cup and 2028 Olympic Games, but they assured that they are going for more targets, starting with CONCACAF itself"
-  },
-  {
-    "title": "Acusan a taxista de robar una cartera a adulto mayor en Mérida; realizan compras por 9 mil 500 pesos",
-    "summary": "De acuerdo con su hija, comenzaron a recibir notificaciones de compras, por lo que empezaron a rastrear al presunto responsable, que estaba acompañado",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/estados/acusan-a-taxista-de-robar-una-cartera-a-adulto-mayor-en-merida-realizan-compras-por-9-mil-500-pesos/",
-    "category": "Nación",
-    "date": "2026-11-29 16:27",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/KGR3N7RZTNG2ZNR3OJ3HJOWYHQ.jpg?auth=64608d5fb48114841fa17e2d5048ff40fc387919422e633201c5c86a145adbc5&smart=true&width=500",
-    "title_en": "They accuse taxi driver of robbing an older adult's wallet at Mérida and buy for 9 thousand 500 pesos",
-    "summary_en": "According to his daughter, they began to get purchase notifications, and so they began to track down the alleged person with them."
   },
   {
     "title": "Gobierno entrega vales Mercomuna a más de 50 mil familias: este el día límite para poder cambiarlos",
@@ -731,28 +808,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "ETC Metro authorities have put in place a special operation to meet high demand from users scheduled throughout the day"
   },
   {
-    "title": "Reportan 23 aficionados del América detenidos; habrían participado en riñas en el Estadio Banorte",
-    "summary": "Los incidentes ocurrieron al finalizar el partido frente a Rayados",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/reportan-23-aficionados-del-america-detenidos-habrian-participado-en-rinas-en-el-estadio-banorte/",
-    "category": "Deportes",
-    "date": "2026-11-29 16:09",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/KYVAU37SMBAYVDVUT63ZMOYDH4.jpg?auth=cc0bcee3ee603d9323d84daf0b58c7271a3eabd327a9ce1930887cb9c1bfb041&smart=true&width=500",
-    "title_en": "Reportan 23 amateurs from the Americas detenidos, habrían participado en ruñas en el Stadio Banorte",
-    "summary_en": "The incidents occurred at the end of the party versus Rayados"
-  },
-  {
-    "title": "Internas del Cereso Femenil de Mérida acusan maltrato; Comisión de Derechos Humanos de Yucatán abre expediente",
-    "summary": "En un comunicado, anunció que algunos funcionarios acudieron al Centro de Reinserción Social Femenil a analizar los hechos",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/estados/internas-del-cereso-femenil-de-merida-acusan-maltrato-comision-de-derechos-humanos-de-yucatan-abre-expediente/",
-    "category": "Estados",
-    "date": "2026-11-29 16:08",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/35MNHGNDPZHF5OXRUWNXSLZMYM.jpg?auth=21dab8e783adbb67a3c648b34d15f12acfe53c25b724bfc7ac6f67c6102ae829&smart=true&width=500",
-    "title_en": "Interns of Mérida's Women's Cereal have been charged with ill-treatment and Yucatan's Commission for Human Rights has been opening proceedings.",
-    "summary_en": "In a statement, she announced that some officials came to the Women's Social Reinsertion Centre to discuss the facts"
-  },
-  {
     "title": "Riña tras el América vs Monterrey termina con 23 detenidos en la CDMX",
     "summary": "Un hombre de 21 años resultó policontundido durante los hechos",
     "source": "Infobae México",
@@ -773,60 +828,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/VqbaSOn82jZuGHAAE-YCTquet1g=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XIW4DY53UZGKJNB3KGQPJA4O5Q.jpg",
     "title_en": "'Learn Spanish, Dog ': Cases of Gringo racism are increased at CDMX",
     "summary_en": "Virtual videos of Americans at CDMX have renewed the debate about gentification, income and so-called \"gringo racism.\""
-  },
-  {
-    "title": "Semifinales del México Major Premier Padel cambian de horario; ésta es la nueva programación",
-    "summary": "",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/semifinales-del-mexico-major-premier-padel-cambian-de-horario-esta-es-la-nueva-programacion/",
-    "category": "Nación",
-    "date": "2026-11-29 15:54",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/VA7IWDED3BGMRMZRHASNMYKEDA.jpg?auth=d65820227759449b899148f466f929ef0594c01c933e688356fdd955ffbfc184&smart=true&width=500",
-    "title_en": "Semifinals of Mexico Major Premier Padel change his schedule and this is the new program"
-  },
-  {
-    "title": "CDMX activa alertas naranja y amarilla por frío y heladas para este lunes 30 de noviembre: estas son las alcaldías afectadas",
-    "summary": "La dependencia prevé temperaturas de hasta 1 grado y formación de hielo durante madrugada en siete demarcaciones",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/cdmx-activa-alertas-naranja-y-amarilla-por-frio-y-heladas-para-este-lunes-30-de-noviembre-estas-son-las-alcaldias-afectadas/",
-    "category": "Estados",
-    "date": "2026-11-29 15:54",
-    "image": "https://www.infobae.com/resizer/v2/4AHN3C6E5RG3LM3FPH6AP3MM7A.png?auth=f53ab2b70ca9e692158cad45a1a747f883fca2b7fa21ce09f27e7551185dcfb3&smart=true&width=1536&height=1024",
-    "title_en": "CDMX activates orange and yellow alerts for cold and frosted for this Monday November 30: these are the affected mayors",
-    "summary_en": "Dependency expects temperatures up to 1 degree and fringes at morning at seven demarcations"
-  },
-  {
-    "title": "FGR incinera más de 300 kilos de narcóticos en el Edomex; 110 era de metanfetamina",
-    "summary": "Además, fueron destruidos otros narcóticos relacionados con la integración de 246 investigaciones",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/fgr-incinera-mas-de-300-kilos-de-narcoticos-en-el-edomex-110-era-de-metanfetamina/",
-    "category": "Nación",
-    "date": "2026-11-29 15:52",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/U2NWZYOZ3JD65FHMTOKFZW44CQ.jpg?auth=dd00913ecb4d78b88999149f2690e64dba0476fc4118885f90d87a663e9a84f0&smart=true&width=500",
-    "title_en": "FGR incinerates more than 300 kilos of narcotics at Edomex and 110 was of methamphetamine",
-    "summary_en": "Other narcotics related to the integration of 246 research have been destroyed."
-  },
-  {
-    "title": "Violencia económica contra las mujeres: Profeco y Condusef recomiendan cómo proteger tus finanzas",
-    "summary": "Una de cada cuatro mexicanas experimentó violencia económica o patrimonial, de acuerdo con el INEGI",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/11/29/violencia-economica-contra-las-mujeres-profeco-y-condusef-recomiendan-como-proteger-tus-finanzas/",
-    "category": "Seguridad",
-    "date": "2026-11-29 15:47",
-    "image": "https://www.infobae.com/resizer/v2/QSSXLPYGRRCUFAN4EOOOMNJD2Q.jpg?auth=d213116e90d772091068f01be7a0f693e67bec5031c36261eb591372669f8164&smart=true&width=1920&height=1080",
-    "title_en": "Economic violence against women: Profect and Condusef recommend how to protect your finances",
-    "summary_en": "One in four Mexicans experienced economic or property violence, according to INEGI"
-  },
-  {
-    "title": "SAT sorteará millones de pesos entre consumidores que participaron en El Buen Fin 2026",
-    "summary": "Los consumidores que realizaron compras mínimas de 250 pesos durante El Buen Fin podrán participar por alguno de los premios del SAT.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/finanzas-personales/2026/11/29/sat-sorteara-millones-de-pesos-el-buen-fin-2026",
-    "category": "Economía",
-    "date": "2026-11-29 15:45",
-    "image": "https://cdn-3.expansion.mx/dims4/default/6276bb5/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F01%2Fac%2Fc9cb07d749428a039038a6de460e%2Fbuen-fin-2026-ofertas.png",
-    "title_en": "SAT will scattering million pesos among consumers that participated in The Good Fin 2026",
-    "summary_en": "Consumers who bought at least 250 pesos at El Bueno Fin will be eligible for some of the SAT awards."
   },
   {
     "title": "Elecciones en España: Conservadores y ultraderecha logran la mayoría absoluta",
@@ -928,17 +929,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "SSA Mexico seeks to expand its terminal to get bigger cruises after the Semarnat's rejection of its first proposal for environmental risks to the Cozumel Reef ecosystem"
   },
   {
-    "title": "Antes de comprar tus regalos en línea, esta es la estafa que 57% de los mexicanos ya vio o vivió",
-    "summary": "El crecimiento de las compras en línea y las nuevas modalidades de fraude están cambiando la relación de los consumidores con la tecnología.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/tecnologia/2026/11/29/comprar-regalos-en-linea-estafa-57-mexicanos-ya-vivio",
-    "category": "Tecnología",
-    "date": "2026-11-29 14:08",
-    "image": "https://cdn-3.expansion.mx/dims4/default/88c9490/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F55%2Fa9%2F13ec464a4324be4c8e5e3f44ab93%2Ffraudes-en-linea-con-ia-en-mexico-modalidade-y-cuantas-personas-han-sido-estafadas.jpg",
-    "title_en": "Before you buy your gifts online, this is the scammer that 57% of Mexicans have already seen or lived",
-    "summary_en": "The growth of online purchases and new forms of fraud are changing consumers' relationship with technology."
-  },
-  {
     "title": "Los taxistas de Jalisco quieren competir con Uber y DiDi: lanzan su propia aplicación para conseguir más viajes",
     "summary": "Los taxis amarillos de Jalisco quieren competir por los pasajeros que hoy prefieren pedir un viaje desde Uber o DiDi. Para conseguirlo, el gremio presentó Mi Taxi Jalisco , una aplicación que permitirá solicitar unidades de sitio desde el celular. La apuesta es sencilla: si los usuarios ya no buscan una base de taxis, los taxis tendrán que aparecer en la…",
     "source": "Xataka México",
@@ -961,17 +951,6 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "The most common digital frauds in Mexico: how to identify them and avoid falling into them?",
     "summary_en": "From fake phone calls to misleading job offers, Mexican authorities warn about different forms of digital fraud and recommend that they check any request for money or personal information.",
     "resumen_en": "From fake phone calls to misleading job offers, digital frauds in Mexico take many forms. The authorities warn: always check any request for money or personal data before responding."
-  },
-  {
-    "title": "Matías Almeyda se ríe de aficionados del América en el estadio Banorte; avanzó a semis con Rayados",
-    "summary": "Seguidores de las Águilas fueron captados gritándole al técnico argentino",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/matias-almeyda-se-rie-de-aficionados-del-america-en-el-estadio-banorte-avanzo-a-semis-con-rayados/",
-    "category": "Deportes",
-    "date": "2026-11-29 13:50",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/RM6S44V75ZBD7FJG2E42DZQHMM.jpg?auth=4414701fbda5c2a85b8f6c4343472ef9876af5a927eb607f91ad125b1ae78729&smart=true&width=500",
-    "title_en": "Matías Almeyda laughs at American amateurs at Banorte stage and advanced to semis with Rayados",
-    "summary_en": "Folkers of the Eagles were caught shouting at Argentina's technical"
   },
   {
     "title": "El SAT puede considerar tus depósitos bancarios como ingresos y cobrarte impuestos",
@@ -1061,19 +1040,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/c91416b/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Ff8%2Fee%2F6f03384c406aae6ea4b148775222%2Fliga-premier-partidos-en-mexico-horarios-de-la-semana-1-de-diciembre-y-donde-verlos.jpg",
     "title_en": "Where to see the Premier League in Mexico? Hours, days and matches that you can enjoy this week",
     "summary_en": "The english league will have an agenda loaded from 1 to 6 December with meetings from Tuesday and till Sunday."
-  },
-  {
-    "title": "México desestima evaluación de EU y exonera a Carolina Performance Fabrics tras queja laboral en el T-MEC",
-    "summary": "La COCENA, encabezada por Víctor Mendoza Pantoja y promotora del recurso ante Estados Unidos, rechazó las conclusiones de la autoridad y cuestionó el dictamen.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/empresas/mexico-desestima-evaluacion-eu-exonera-carolina-performance-fabrics-queja-laboral-t-mec-20261129-846374.html",
-    "category": "Economía",
-    "date": "2026-11-29 12:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/29/6b0c6259939e2.jpeg",
-    "resumen": "El gobierno de México le cerró la puerta a la queja laboral que Estados Unidos presentó contra la empresa Carolina Performance Fabrics, ubicada en Salvatierra, Guanajuato. Después de 45 días de revisión bajo el Mecanismo Laboral de Respuesta Rápida del T-MEC, la Secretaría del Trabajo y Previsión Social concluyó que no existen elementos para sustentar violaciones a los derechos de libertad de asociación y negociación colectiva, y rechazó uno por uno los seis argumentos que el sindicato promovente había presentado. Con esa resolución, México desestimó también la evaluación previa de treinta días que había hecho la autoridad estadounidense y que había dado pie a activar el mecanismo del tratado.\n\nEl caso había escalado porque, antes de enviar la petición a México, el Comité Interagencial Laboral de Estados Unidos analizó la queja durante un mes y concluyó que había elementos de prueba suficientes y creíbles sobre una presunta denegación de derechos sindicales. La queja señalaba presuntos actos de injerencia patronal, despidos y hostigamiento contra trabajadores que simpatizaban con un sindicato distinto al titular. Con esa conclusión, Washington activó el mecanismo de respuesta rápida y ordenó al Departamento del Tesoro suspender la liquidación aduanera de las mercancías fabricadas en la planta, una medida que sigue vigente y que pone presión económica sobre la empresa mientras el caso no se cierre del todo.\n\nLa Secretaría del Trabajo, sin embargo, llegó a la conclusión opuesta. En su resolución señaló que no identificó elementos que permitieran acreditar que la empresa hubiera designado a los delegados del sindicato titular ni que vigilara a los simpatizantes del sindicato promovente. Tampoco encontró indicios de que los despidos de dos personas trabajadoras estuvieran relacionados con sus actividades o preferencias sindicales, y apuntó que, en el juicio de titularidad que sigue vigente, el sindicato promovente no ha solicitado ante el Tribunal Laboral el acceso al centro de trabajo para realizar actividades de proselitismo. Sobre la prestación de previsión social equivalente al 13 por ciento, la dependencia explicó que, por decisión del sindicato titular, esos recursos son distribuidos directamente por la empresa a las personas trabajadoras. Además, destacó que la empresa difundió una Carta de Neutralidad y capacitó al personal durante el periodo de investigación. Para cerrar cuatro de los seis puntos evaluados, la autoridad asentó que el sindicato peticionario no proporcionó evidencia que sustentara su señalamiento.\n\nLa resolución no cayó bien del otro lado. La Confederación Central Nacional, encabezada por Víctor Mendoza Pantoja y promotora del recurso ante Estados Unidos, rechazó las conclusiones de la autoridad y cuestionó el dictamen con una frase directa: las autoridades laborales de México no investigan a profundidad las quejas laborales. La organización sostuvo que la dependencia cerró el expediente sin ingresar al piso de producción ni entrevistar al personal de las áreas denunciadas, a pesar de haber documentado temor a represalias, amenazas por parte de la delegación sindical en funciones y omisiones en prestaciones escolares durante incapacidades. Su coordinadora, Lourdes Sevilla Villa, señaló además que la dependencia trasladó la carga de la prueba a los trabajadores, en lugar de requerir los expedientes laborales, los registros contables, las comunicaciones de los supervisores y los videos que están bajo resguardo de la compañía.\n\nEl caso no termina aquí. El gobierno mexicano informó que entablará un diálogo con el gobierno de Estados Unidos, en el marco de lo previsto en el Mecanismo Laboral de Respuesta Rápida, para el cierre del caso. Si las discrepancias persisten, ambos países abrirán una fase de consultas intergubernamentales de diez días, o Estados Unidos podrá solicitar un panel laboral bajo el Anexo 31-A del tratado. Mientras tanto, la suspensión de la liquidación aduanera de las mercancías sigue en pie. El diferendo muestra, una vez más, lo delicado que es el capítulo laboral del T-MEC: lo que para un gobierno es una investigación concluida sin violaciones, para el otro es un expediente cerrado antes de tiempo, y la última palabra podría terminar en manos de un panel binacional.",
-    "title_en": "Mexico rejects U.S. and exonerate Carolina Performance Fabrics after employment complaint at T-MEC",
-    "summary_en": "The COCEN, headed by Víctor Mendoza Pantoja and a promoter of his appeal to the United States, rejected his findings and questioned his report.",
-    "resumen_en": "The Mexican government closed the door to his employment complaint against the company Carolina Performance Fabrics, located in Salvatierra, Guanajuato. After 45 days of review under the T-MEC Rapid Labour Response Mechanism, the Labour and Social Security Secretariat concluded that there are no elements to support violations of the rights to freedom of association and collective bargaining and rejected once and for all the six arguments that the promotional union had put forward. With that resolution, Mexico also rejected the 30-day prior assessment by the American authority and that had led to an activated treaty mechanism.\n\nThe case had been escalated because, before sending the petition to Mexico, the U.S. Labour Interagency Committee analysed the complaint for a month and concluded that there were sufficient and credible evidence about an alleged denial of trade union rights. The complaint referred to alleged acts of employer interference, dismissal and harassment against workers who sympathized with a union other than the incumbent. With that conclusion, Washington activated the Rapid Response Mechanism and ordered the Treasury Department to suspend the customs clearance of the goods made at the plant, a measure that remains in place and puts economic pressure on the company while the case isn't completely closed.\n\nThe Labour Secretariat, however, reached an opposite conclusion. The decision stated that it did not identify elements to prove that the company had appointed its members and that it had been monitoring its supporters. He also found no evidence that the dismissals of two working persons were related to his trade union activities or preferences and noted that, at his currently valid title trial, his association had been applying to the Labour Court for access to his work centre to conduct proselytism. On the provision of social care amounting to 13%, the Unit explained that, by decision of the incumbent union, these resources are directly distributed by the company to workers. He also emphasized that the company published a letter of Neutrality and trained personnel during the IP. To close four of the six points evaluated, the authority stated that the petitioner union did not provide evidence to support his statement.\n\nThe resolution did not fall well from the other end. The National Central Confederation, headed by Víctor Mendoza Pantoja and promoter of his appeal with the United States, rejected his findings and questioned his report with a direct sentence: the labor authorities of Mexico do not fully investigate labour complaints. The organization argued that the Unit closed the file without entering the production floor or interviewing the personnel of the reported areas, despite documenting fear of reprisals, threats by the union's office and omissions in school benefits during disability. The co-ordinator, Lourdes Sevilla Villa, also noted that the Unit moved the burden of proof to the workers, rather than requiring employment records, accounting records, communications from supervisors and videos under protection from the company.\n\nThe case doesn't end here. The Mexican government reported that it will engage in a dialogue with the U.S. government, as envisaged by the Rapid Labour Response Mechanism, to close the case. If discrepancies persist, both countries will open a ten-day phase of intergovernmental consultations, or the U.S. will be able to apply for an employment panel under Annex 31- A to the treaty. The suspension of the customs clearance of goods remains pending. The differential once again shows how delicate the T-MEC's employment chapter is: what for one government is an investigation concluded without violations, for the other a file closed earlier, and the last word could end up with a binational panel."
   },
   {
     "title": "Mientras en México ponemos un billete en el zapato para atraer dinero, en Filipinas agitan monedas a medianoche para recibir el Año Nuevo",
@@ -1544,32 +1510,6 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "\"El Chapo Isidro\" remains in jail in Mexico: he was linked to prosecution for drug trafficking and possession of arms after his detention at Guasave. He was charged with possession of a firearm, cartridges and loaders for the sole use of the Armed Forces."
   },
   {
-    "title": "¡Boletos al 2X1! México vence a Haití ; clasifica al Mundial Femenil 2027 y a los Juegos Olímpicos",
-    "summary": "México venció 4-2 a Haití y clasificó al Mundial Femenil de Brasil 2027 y a los Juegos Olímpicos 2028. Revive los goles y las jugadas clave del partido.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/28/mexico-vs-haiti-femenil-en-vivo-resultado-del-partido-por-el-boleto-al-mundial-2027/",
-    "category": "Deportes",
-    "date": "2026-11-28 20:13",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/3Bks0JMIez6RFWZd60J4vIEeNho=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/5DZ5JGRKDRD5FGNHVGOJ4UOFEU.png",
-    "resumen": "México venció 4-2 a Haití y clasificó al Mundial Femenil 2027 y a los Juegos Olímpicos. Revive los goles y las jugadas clave del partido.",
-    "title_en": "Mexico vs. Women's Haiti EN VIVO: What time and where to watch the party for the 2027 World Cup?",
-    "summary_en": "Mexico vs. Haiti Fesmenil: schedule, broadcast, summoned and what to play with the Mexican Team at the Concacaf W 2026 Championship.",
-    "resumen_en": "Mexico beat 4-2 to Haiti and ranked the 2027 Women's World and the Olympic Games. Relives the goals and key challenges of the party."
-  },
-  {
-    "title": "La polémica pregunta del presidente de la FIA: ‘¿Es más peligroso correr en Qatar o en México?",
-    "summary": "Mohammed Ben Sulayem, presidente de la FIA, desató críticas por comparar la seguridad de Qatar con la de México y Brasil frente a George Russell y Lando Norris.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/28/la-polemica-pregunta-del-presidente-de-la-fia-es-mas-peligroso-correr-en-qatar-o-en-mexico/",
-    "category": "Política",
-    "date": "2026-11-28 20:05",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Rs9QSdLkLMavX_IXs2cLdlG4ybc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/KIDX55CEFFHEDIMXKXMSLFZYYA.jpg",
-    "resumen": "El presidente de la FIA encendió la polémica al poner en duda si es más peligroso correr en Qatar o en México, una comparación que le valió críticas de pilotos y aficionados.",
-    "title_en": "The FIA president's controversial question: 'Is it more dangerous to run in Qatar or Mexico?",
-    "summary_en": "Mohammed Ben Sulayem, FIA president, gave rise to criticism for comparing Qatar's security with that of Mexico and Brazil with George Russell and Lando Norris.",
-    "resumen_en": "The FIA president ignited the dispute by questioning whether it's more dangerous to run in Qatar or Mexico, a comparison that earned his critics from pilots and amateurs."
-  },
-  {
     "title": "Cinépolis lanzó promoción de palomitas y usuarios llevaron hasta un tinaco a la dulcería para aprovecharla",
     "summary": "Por 169 pesos, Cinépolis servía hasta dos canastas de palomitas en el recipiente que llevara cada cliente. El ingenio mexicano llevó la promoción de la dulcería a TikTok.",
     "source": "Expansión",
@@ -1815,6 +1755,221 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "3B Stores puts out commercials and bets on an advertising difficult to buy, that their customers recommend",
     "summary_en": "Instead of paying commercial television, radio or print ads, 3B Stores uses low-cost tools that have led them to open more than 3,000 stores in Mexico.",
     "resumen_en": "3B Stores put aside commercial television, radio and print and challenges an advertising that cannot be bought: that its customers recommend. With low-cost tools, the network has already opened more than 3,000 stores in Mexico."
+  },
+  {
+    "title": "Chivas vs Pachuca EN VIVO cuartos de final de vuelta de la liguilla Apertura 2026: Ricardo Marín firmó el 2 - 0 del juego",
+    "summary": "El equipo de Gabriel Milito está obligado a ganar si se quiere mantener en la pelea por el título",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/deportes/2026/11/30/chivas-vs-pachuca-en-vivo-sigue-los-cuartos-de-final-de-vuelta-de-la-liguilla-apertura-2026/",
+    "category": "Deportes",
+    "date": "2026-11-29 19:55",
+    "image": "https://www.infobae.com/resizer/v2/LAKDBZ46LVB5HNLWMNRJNA73VM.JPG?auth=12f30a2de51f913993ff72b2c24d48d5883678a18172db2a254e68050cdbf348&smart=true&width=3266&height=2307",
+    "title_en": "Chivas vs pachuca EN VIVO quarter end back from the Liguilla Opening 2026: first time begins",
+    "summary_en": "Gabriel Milito's team's forced to gain if they're to hold onto their title fight."
+  },
+  {
+    "title": "Temblor hoy en México 29 de noviembre de 2026: Se registra sismo en el Estado de México",
+    "summary": "",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/29/temblor-hoy-en-mexico-noticias-actividad-sismica-29-de-noviembre-de-2026/",
+    "category": "Estados",
+    "date": "2026-11-29 17:24",
+    "image": "https://www.infobae.com/resizer/v2/FRALXZ6MDFAQZBY4IKR3FB6TBY.jpg?auth=aaed1e58cab45d918e75e9c68d26d5d0d989f04b6e71d2cc696a2ff6195049fa&smart=true&width=1920&height=1080",
+    "resumen": "Sigue aquí la actividad sísmica de este domingo 29 de noviembre en México, con las noticias y actualizaciones del día sobre los temblores registrados en el país.",
+    "title_en": "Today's earthquake in Mexico: news seismic activity November 29, 2026",
+    "resumen_en": "The seismic activity of this Sunday November 29th in Mexico remains here with news and updates of the day about the quakes registered in the country."
+  },
+  {
+    "title": "Mazatlán registra dos asesinatos y un lesionado; uno ocurrió en una fiesta de XV años",
+    "summary": "CULIACÁN.- Dos personas muertas y un hombre herido dejaron distintos hechos violentos registrados en Mazatlán, Sinaloa, entre ellos un homicidio durante una fiesta de XV años en la colonia Lomas del Ébano. Los reportes de detonaciones de armas de fuego movilizaron a las corporaciones de seguridad y a los cuerpos de auxilio en distintos puntos […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/11/29/mazatlan-registra-dos-asesinatos-y-un-lesionado-uno-ocurrio-en-una-fiesta-de-xv-anos.html",
+    "category": "Seguridad",
+    "date": "2026-11-29 17:12",
+    "image": "",
+    "title_en": "Mazatlan records two murders and an injured person; one happened at a XV-year party",
+    "summary_en": "_ Two people killed and a wounded man leave different violent events registered at Mazatlan, Sinaloa, including a homicide at a XV-year party at Lomas del Ébano colony. The report of weapons detonations mobilized security corporations and relief agencies at different points [...]"
+  },
+  {
+    "title": "Laura Ballesteros acusa a Morena de preparar fraude para mantener sobrerrepresentación; pide al INE frenar campañas anticipadas",
+    "summary": "La diputada de MC afirmó que su partido fue el más afectado por la asignación de plurinominales y pidió al INE frenar las campañas anticipadas",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/laura-ballesteros-acusa-a-morena-de-preparar-fraude-para-mantener-sobrerrepresentacion-pide-al-ine-frenar-campanas-anticipadas/",
+    "category": "Política",
+    "date": "2026-11-29 17:04",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/CMVIGO3HAZC3LFZR4E67UAEQLI.jpg?auth=0a0c8718146bd15011789727bae81a52a6c3ad815098ef0ba9cccb6655814456&smart=true&width=500",
+    "title_en": "Laura Ballesteros accused Brunette of preparing fraud to maintain overrepresentation and asked the INE to stop earlier campaigns",
+    "summary_en": "MC's deputy stated that her party was most affected by the assignment of plurinomines and asked INE to stop earlier campaigns"
+  },
+  {
+    "title": "¿Quién es Víctor Castro y por qué se volvió viral su discurso a favor de Palestina?; el gobernador de Baja California Sur encendió el debate en redes",
+    "summary": "Un video difundido en plataformas digitales muestra al mandatario estatal pronunciándose contra la violencia hacia la población civil palestina durante un evento público",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/tendencias/quien-es-victor-castro-y-por-que-se-volvio-viral-su-discurso-a-favor-de-palestina-el-gobernador-de-baja-california-sur-encendio-el-debate-en-redes/",
+    "category": "Seguridad",
+    "date": "2026-11-29 17:03",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/SQVTBB4MNVAYJCNC5RZ73M7KVM.jpg?auth=1f7546b9f7a17d40f8e01388fd41614d4c1d845fa57074075f90bd6b67aa9593&smart=true&width=500",
+    "title_en": "Who's Víctor Castro and why did his speech for Palestine get viral? The Governor of Baja California South put up the networking debate",
+    "summary_en": "A video broadcast on digital platforms shows state president pronouncing against violence against Palestinian civilian population at a public event"
+  },
+  {
+    "title": "UIF denuncia en FGR a Taddei y exfuncionarios por sobornos, lavado de dinero y corrupción",
+    "summary": "La UIF denunció ante la FGR a Guadalupe Taddei, expresidenta del INE, y a otras 42 personas, entre familiares, exfuncionarios electorales, empresarios y representantes de compañías, por presuntos delitos de lavado de dinero y delitos fiscales. De acuerdo con Reforma, la Fiscalía Especializada en Materia de Delincuencia Organizada (FEMDO) inició una carpeta…",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/11/29/uif-denuncia-fgr-taddei-exfuncionarios-lavado-de-dinero-corrupcion-sobornos.html",
+    "category": "Seguridad",
+    "date": "2026-11-29 16:44",
+    "image": "",
+    "title_en": "UIF's FGR denouncing Taddei and former officials for bribes, money laundering and corruption",
+    "summary_en": "The FIF reported to FGR Guadeloupe Taddei, an INE president and 42 other persons, including family members, former electoral officials, entrepreneurs and company representatives, for alleged money laundering and fiscal offences. According to Reforms, the Special Prosecutor's Office for Organized Crime (FEMDO) has initiated a..."
+  },
+  {
+    "title": "Acusan a taxista de robar una cartera a adulto mayor en Mérida; realizan compras por 9 mil 500 pesos",
+    "summary": "De acuerdo con su hija, comenzaron a recibir notificaciones de compras, por lo que empezaron a rastrear al presunto responsable, que estaba acompañado",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/acusan-a-taxista-de-robar-una-cartera-a-adulto-mayor-en-merida-realizan-compras-por-9-mil-500-pesos/",
+    "category": "Nación",
+    "date": "2026-11-29 16:27",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/KGR3N7RZTNG2ZNR3OJ3HJOWYHQ.jpg?auth=64608d5fb48114841fa17e2d5048ff40fc387919422e633201c5c86a145adbc5&smart=true&width=500",
+    "title_en": "They accuse taxi driver of robbing an older adult's wallet at Mérida and buy for 9 thousand 500 pesos",
+    "summary_en": "According to his daughter, they began to get purchase notifications, and so they began to track down the alleged person with them."
+  },
+  {
+    "title": "Reportan 23 aficionados del América detenidos; habrían participado en riñas en el Estadio Banorte",
+    "summary": "Los incidentes ocurrieron al finalizar el partido frente a Rayados",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/reportan-23-aficionados-del-america-detenidos-habrian-participado-en-rinas-en-el-estadio-banorte/",
+    "category": "Deportes",
+    "date": "2026-11-29 16:09",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/KYVAU37SMBAYVDVUT63ZMOYDH4.jpg?auth=cc0bcee3ee603d9323d84daf0b58c7271a3eabd327a9ce1930887cb9c1bfb041&smart=true&width=500",
+    "title_en": "Reportan 23 amateurs from the Americas detenidos, habrían participado en ruñas en el Stadio Banorte",
+    "summary_en": "The incidents occurred at the end of the party versus Rayados"
+  },
+  {
+    "title": "Internas del Cereso Femenil de Mérida acusan maltrato; Comisión de Derechos Humanos de Yucatán abre expediente",
+    "summary": "En un comunicado, anunció que algunos funcionarios acudieron al Centro de Reinserción Social Femenil a analizar los hechos",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/internas-del-cereso-femenil-de-merida-acusan-maltrato-comision-de-derechos-humanos-de-yucatan-abre-expediente/",
+    "category": "Estados",
+    "date": "2026-11-29 16:08",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/35MNHGNDPZHF5OXRUWNXSLZMYM.jpg?auth=21dab8e783adbb67a3c648b34d15f12acfe53c25b724bfc7ac6f67c6102ae829&smart=true&width=500",
+    "title_en": "Interns of Mérida's Women's Cereal have been charged with ill-treatment and Yucatan's Commission for Human Rights has been opening proceedings.",
+    "summary_en": "In a statement, she announced that some officials came to the Women's Social Reinsertion Centre to discuss the facts"
+  },
+  {
+    "title": "Semifinales del México Major Premier Padel cambian de horario; ésta es la nueva programación",
+    "summary": "",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/semifinales-del-mexico-major-premier-padel-cambian-de-horario-esta-es-la-nueva-programacion/",
+    "category": "Nación",
+    "date": "2026-11-29 15:54",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/VA7IWDED3BGMRMZRHASNMYKEDA.jpg?auth=d65820227759449b899148f466f929ef0594c01c933e688356fdd955ffbfc184&smart=true&width=500",
+    "title_en": "Semifinals of Mexico Major Premier Padel change his schedule and this is the new program"
+  },
+  {
+    "title": "CDMX activa alertas naranja y amarilla por frío y heladas para este lunes 30 de noviembre: estas son las alcaldías afectadas",
+    "summary": "La dependencia prevé temperaturas de hasta 1 grado y formación de hielo durante madrugada en siete demarcaciones",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/29/cdmx-activa-alertas-naranja-y-amarilla-por-frio-y-heladas-para-este-lunes-30-de-noviembre-estas-son-las-alcaldias-afectadas/",
+    "category": "Estados",
+    "date": "2026-11-29 15:54",
+    "image": "https://www.infobae.com/resizer/v2/4AHN3C6E5RG3LM3FPH6AP3MM7A.png?auth=f53ab2b70ca9e692158cad45a1a747f883fca2b7fa21ce09f27e7551185dcfb3&smart=true&width=1536&height=1024",
+    "title_en": "CDMX activates orange and yellow alerts for cold and frosted for this Monday November 30: these are the affected mayors",
+    "summary_en": "Dependency expects temperatures up to 1 degree and fringes at morning at seven demarcations"
+  },
+  {
+    "title": "FGR incinera más de 300 kilos de narcóticos en el Edomex; 110 era de metanfetamina",
+    "summary": "Además, fueron destruidos otros narcóticos relacionados con la integración de 246 investigaciones",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/fgr-incinera-mas-de-300-kilos-de-narcoticos-en-el-edomex-110-era-de-metanfetamina/",
+    "category": "Nación",
+    "date": "2026-11-29 15:52",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/U2NWZYOZ3JD65FHMTOKFZW44CQ.jpg?auth=dd00913ecb4d78b88999149f2690e64dba0476fc4118885f90d87a663e9a84f0&smart=true&width=500",
+    "title_en": "FGR incinerates more than 300 kilos of narcotics at Edomex and 110 was of methamphetamine",
+    "summary_en": "Other narcotics related to the integration of 246 research have been destroyed."
+  },
+  {
+    "title": "Violencia económica contra las mujeres: Profeco y Condusef recomiendan cómo proteger tus finanzas",
+    "summary": "Una de cada cuatro mexicanas experimentó violencia económica o patrimonial, de acuerdo con el INEGI",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/11/29/violencia-economica-contra-las-mujeres-profeco-y-condusef-recomiendan-como-proteger-tus-finanzas/",
+    "category": "Seguridad",
+    "date": "2026-11-29 15:47",
+    "image": "https://www.infobae.com/resizer/v2/QSSXLPYGRRCUFAN4EOOOMNJD2Q.jpg?auth=d213116e90d772091068f01be7a0f693e67bec5031c36261eb591372669f8164&smart=true&width=1920&height=1080",
+    "title_en": "Economic violence against women: Profect and Condusef recommend how to protect your finances",
+    "summary_en": "One in four Mexicans experienced economic or property violence, according to INEGI"
+  },
+  {
+    "title": "SAT sorteará millones de pesos entre consumidores que participaron en El Buen Fin 2026",
+    "summary": "Los consumidores que realizaron compras mínimas de 250 pesos durante El Buen Fin podrán participar por alguno de los premios del SAT.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/finanzas-personales/2026/11/29/sat-sorteara-millones-de-pesos-el-buen-fin-2026",
+    "category": "Economía",
+    "date": "2026-11-29 15:45",
+    "image": "https://cdn-3.expansion.mx/dims4/default/6276bb5/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F01%2Fac%2Fc9cb07d749428a039038a6de460e%2Fbuen-fin-2026-ofertas.png",
+    "title_en": "SAT will scattering million pesos among consumers that participated in The Good Fin 2026",
+    "summary_en": "Consumers who bought at least 250 pesos at El Bueno Fin will be eligible for some of the SAT awards."
+  },
+  {
+    "title": "Antes de comprar tus regalos en línea, esta es la estafa que 57% de los mexicanos ya vio o vivió",
+    "summary": "El crecimiento de las compras en línea y las nuevas modalidades de fraude están cambiando la relación de los consumidores con la tecnología.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/tecnologia/2026/11/29/comprar-regalos-en-linea-estafa-57-mexicanos-ya-vivio",
+    "category": "Tecnología",
+    "date": "2026-11-29 14:08",
+    "image": "https://cdn-3.expansion.mx/dims4/default/88c9490/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F55%2Fa9%2F13ec464a4324be4c8e5e3f44ab93%2Ffraudes-en-linea-con-ia-en-mexico-modalidade-y-cuantas-personas-han-sido-estafadas.jpg",
+    "title_en": "Before you buy your gifts online, this is the scammer that 57% of Mexicans have already seen or lived",
+    "summary_en": "The growth of online purchases and new forms of fraud are changing consumers' relationship with technology."
+  },
+  {
+    "title": "Matías Almeyda se ríe de aficionados del América en el estadio Banorte; avanzó a semis con Rayados",
+    "summary": "Seguidores de las Águilas fueron captados gritándole al técnico argentino",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/matias-almeyda-se-rie-de-aficionados-del-america-en-el-estadio-banorte-avanzo-a-semis-con-rayados/",
+    "category": "Deportes",
+    "date": "2026-11-29 13:50",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/RM6S44V75ZBD7FJG2E42DZQHMM.jpg?auth=4414701fbda5c2a85b8f6c4343472ef9876af5a927eb607f91ad125b1ae78729&smart=true&width=500",
+    "title_en": "Matías Almeyda laughs at American amateurs at Banorte stage and advanced to semis with Rayados",
+    "summary_en": "Folkers of the Eagles were caught shouting at Argentina's technical"
+  },
+  {
+    "title": "México desestima evaluación de EU y exonera a Carolina Performance Fabrics tras queja laboral en el T-MEC",
+    "summary": "La COCENA, encabezada por Víctor Mendoza Pantoja y promotora del recurso ante Estados Unidos, rechazó las conclusiones de la autoridad y cuestionó el dictamen.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/empresas/mexico-desestima-evaluacion-eu-exonera-carolina-performance-fabrics-queja-laboral-t-mec-20261129-846374.html",
+    "category": "Economía",
+    "date": "2026-11-29 12:00",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/29/6b0c6259939e2.jpeg",
+    "resumen": "El gobierno de México le cerró la puerta a la queja laboral que Estados Unidos presentó contra la empresa Carolina Performance Fabrics, ubicada en Salvatierra, Guanajuato. Después de 45 días de revisión bajo el Mecanismo Laboral de Respuesta Rápida del T-MEC, la Secretaría del Trabajo y Previsión Social concluyó que no existen elementos para sustentar violaciones a los derechos de libertad de asociación y negociación colectiva, y rechazó uno por uno los seis argumentos que el sindicato promovente había presentado. Con esa resolución, México desestimó también la evaluación previa de treinta días que había hecho la autoridad estadounidense y que había dado pie a activar el mecanismo del tratado.\n\nEl caso había escalado porque, antes de enviar la petición a México, el Comité Interagencial Laboral de Estados Unidos analizó la queja durante un mes y concluyó que había elementos de prueba suficientes y creíbles sobre una presunta denegación de derechos sindicales. La queja señalaba presuntos actos de injerencia patronal, despidos y hostigamiento contra trabajadores que simpatizaban con un sindicato distinto al titular. Con esa conclusión, Washington activó el mecanismo de respuesta rápida y ordenó al Departamento del Tesoro suspender la liquidación aduanera de las mercancías fabricadas en la planta, una medida que sigue vigente y que pone presión económica sobre la empresa mientras el caso no se cierre del todo.\n\nLa Secretaría del Trabajo, sin embargo, llegó a la conclusión opuesta. En su resolución señaló que no identificó elementos que permitieran acreditar que la empresa hubiera designado a los delegados del sindicato titular ni que vigilara a los simpatizantes del sindicato promovente. Tampoco encontró indicios de que los despidos de dos personas trabajadoras estuvieran relacionados con sus actividades o preferencias sindicales, y apuntó que, en el juicio de titularidad que sigue vigente, el sindicato promovente no ha solicitado ante el Tribunal Laboral el acceso al centro de trabajo para realizar actividades de proselitismo. Sobre la prestación de previsión social equivalente al 13 por ciento, la dependencia explicó que, por decisión del sindicato titular, esos recursos son distribuidos directamente por la empresa a las personas trabajadoras. Además, destacó que la empresa difundió una Carta de Neutralidad y capacitó al personal durante el periodo de investigación. Para cerrar cuatro de los seis puntos evaluados, la autoridad asentó que el sindicato peticionario no proporcionó evidencia que sustentara su señalamiento.\n\nLa resolución no cayó bien del otro lado. La Confederación Central Nacional, encabezada por Víctor Mendoza Pantoja y promotora del recurso ante Estados Unidos, rechazó las conclusiones de la autoridad y cuestionó el dictamen con una frase directa: las autoridades laborales de México no investigan a profundidad las quejas laborales. La organización sostuvo que la dependencia cerró el expediente sin ingresar al piso de producción ni entrevistar al personal de las áreas denunciadas, a pesar de haber documentado temor a represalias, amenazas por parte de la delegación sindical en funciones y omisiones en prestaciones escolares durante incapacidades. Su coordinadora, Lourdes Sevilla Villa, señaló además que la dependencia trasladó la carga de la prueba a los trabajadores, en lugar de requerir los expedientes laborales, los registros contables, las comunicaciones de los supervisores y los videos que están bajo resguardo de la compañía.\n\nEl caso no termina aquí. El gobierno mexicano informó que entablará un diálogo con el gobierno de Estados Unidos, en el marco de lo previsto en el Mecanismo Laboral de Respuesta Rápida, para el cierre del caso. Si las discrepancias persisten, ambos países abrirán una fase de consultas intergubernamentales de diez días, o Estados Unidos podrá solicitar un panel laboral bajo el Anexo 31-A del tratado. Mientras tanto, la suspensión de la liquidación aduanera de las mercancías sigue en pie. El diferendo muestra, una vez más, lo delicado que es el capítulo laboral del T-MEC: lo que para un gobierno es una investigación concluida sin violaciones, para el otro es un expediente cerrado antes de tiempo, y la última palabra podría terminar en manos de un panel binacional.",
+    "title_en": "Mexico rejects U.S. and exonerate Carolina Performance Fabrics after employment complaint at T-MEC",
+    "summary_en": "The COCEN, headed by Víctor Mendoza Pantoja and a promoter of his appeal to the United States, rejected his findings and questioned his report.",
+    "resumen_en": "The Mexican government closed the door to his employment complaint against the company Carolina Performance Fabrics, located in Salvatierra, Guanajuato. After 45 days of review under the T-MEC Rapid Labour Response Mechanism, the Labour and Social Security Secretariat concluded that there are no elements to support violations of the rights to freedom of association and collective bargaining and rejected once and for all the six arguments that the promotional union had put forward. With that resolution, Mexico also rejected the 30-day prior assessment by the American authority and that had led to an activated treaty mechanism.\n\nThe case had been escalated because, before sending the petition to Mexico, the U.S. Labour Interagency Committee analysed the complaint for a month and concluded that there were sufficient and credible evidence about an alleged denial of trade union rights. The complaint referred to alleged acts of employer interference, dismissal and harassment against workers who sympathized with a union other than the incumbent. With that conclusion, Washington activated the Rapid Response Mechanism and ordered the Treasury Department to suspend the customs clearance of the goods made at the plant, a measure that remains in place and puts economic pressure on the company while the case isn't completely closed.\n\nThe Labour Secretariat, however, reached an opposite conclusion. The decision stated that it did not identify elements to prove that the company had appointed its members and that it had been monitoring its supporters. He also found no evidence that the dismissals of two working persons were related to his trade union activities or preferences and noted that, at his currently valid title trial, his association had been applying to the Labour Court for access to his work centre to conduct proselytism. On the provision of social care amounting to 13%, the Unit explained that, by decision of the incumbent union, these resources are directly distributed by the company to workers. He also emphasized that the company published a letter of Neutrality and trained personnel during the IP. To close four of the six points evaluated, the authority stated that the petitioner union did not provide evidence to support his statement.\n\nThe resolution did not fall well from the other end. The National Central Confederation, headed by Víctor Mendoza Pantoja and promoter of his appeal with the United States, rejected his findings and questioned his report with a direct sentence: the labor authorities of Mexico do not fully investigate labour complaints. The organization argued that the Unit closed the file without entering the production floor or interviewing the personnel of the reported areas, despite documenting fear of reprisals, threats by the union's office and omissions in school benefits during disability. The co-ordinator, Lourdes Sevilla Villa, also noted that the Unit moved the burden of proof to the workers, rather than requiring employment records, accounting records, communications from supervisors and videos under protection from the company.\n\nThe case doesn't end here. The Mexican government reported that it will engage in a dialogue with the U.S. government, as envisaged by the Rapid Labour Response Mechanism, to close the case. If discrepancies persist, both countries will open a ten-day phase of intergovernmental consultations, or the U.S. will be able to apply for an employment panel under Annex 31- A to the treaty. The suspension of the customs clearance of goods remains pending. The differential once again shows how delicate the T-MEC's employment chapter is: what for one government is an investigation concluded without violations, for the other a file closed earlier, and the last word could end up with a binational panel."
+  },
+  {
+    "title": "¡Boletos al 2X1! México vence a Haití ; clasifica al Mundial Femenil 2027 y a los Juegos Olímpicos",
+    "summary": "México venció 4-2 a Haití y clasificó al Mundial Femenil de Brasil 2027 y a los Juegos Olímpicos 2028. Revive los goles y las jugadas clave del partido.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/28/mexico-vs-haiti-femenil-en-vivo-resultado-del-partido-por-el-boleto-al-mundial-2027/",
+    "category": "Deportes",
+    "date": "2026-11-28 20:13",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/3Bks0JMIez6RFWZd60J4vIEeNho=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/5DZ5JGRKDRD5FGNHVGOJ4UOFEU.png",
+    "resumen": "México venció 4-2 a Haití y clasificó al Mundial Femenil 2027 y a los Juegos Olímpicos. Revive los goles y las jugadas clave del partido.",
+    "title_en": "Mexico vs. Women's Haiti EN VIVO: What time and where to watch the party for the 2027 World Cup?",
+    "summary_en": "Mexico vs. Haiti Fesmenil: schedule, broadcast, summoned and what to play with the Mexican Team at the Concacaf W 2026 Championship.",
+    "resumen_en": "Mexico beat 4-2 to Haiti and ranked the 2027 Women's World and the Olympic Games. Relives the goals and key challenges of the party."
+  },
+  {
+    "title": "La polémica pregunta del presidente de la FIA: ‘¿Es más peligroso correr en Qatar o en México?",
+    "summary": "Mohammed Ben Sulayem, presidente de la FIA, desató críticas por comparar la seguridad de Qatar con la de México y Brasil frente a George Russell y Lando Norris.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/28/la-polemica-pregunta-del-presidente-de-la-fia-es-mas-peligroso-correr-en-qatar-o-en-mexico/",
+    "category": "Política",
+    "date": "2026-11-28 20:05",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Rs9QSdLkLMavX_IXs2cLdlG4ybc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/KIDX55CEFFHEDIMXKXMSLFZYYA.jpg",
+    "resumen": "El presidente de la FIA encendió la polémica al poner en duda si es más peligroso correr en Qatar o en México, una comparación que le valió críticas de pilotos y aficionados.",
+    "title_en": "The FIA president's controversial question: 'Is it more dangerous to run in Qatar or Mexico?",
+    "summary_en": "Mohammed Ben Sulayem, FIA president, gave rise to criticism for comparing Qatar's security with that of Mexico and Brazil with George Russell and Lando Norris.",
+    "resumen_en": "The FIA president ignited the dispute by questioning whether it's more dangerous to run in Qatar or Mexico, a comparison that earned his critics from pilots and amateurs."
   },
   {
     "title": "Chivas vs Pachuca EN VIVO cuartos de final de vuelta de la liguilla Apertura 2026: empieza el primer tiempo",
@@ -2228,187 +2383,5 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Fail to Miau Fest 2026 Michiposada at CDMX",
     "summary_en": "The Miau Fest 2026 Christmas issue's about to come! There will be workshops, musical performances, villancas and more",
     "resumen_en": "The Miau Fest 2026 Mipposada is about to reach the CDMX with its Christmas edition. There will be workshops, musical performances, carols and more for you and your cat."
-  },
-  {
-    "title": "Pensión en la Ley 73 y 97 del IMSS: así impactan las semanas cotizadas en tu retiro",
-    "summary": "Tener un número elevado de semanas cotizadas en el IMSS no garantiza recibir una buena pensión. En la Ley 73, el promedio salarial de las últimas 250 semanas cotizadas (4.8 años) y la edad de retiro son fundamentales para definir el monto final que te corresponde, mientras que en la Ley 97, la suma acumulada de recursos en la afore es un elemento importante.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/finanzaspersonales/pension-ley-73-97-imss-asi-impactan-semanas-cotizadas-retiro-20261129-845912.html",
-    "category": "Economía",
-    "date": "2026-11-29 10:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/02/26/69a0f2419402a.png",
-    "resumen": "Tener muchas semanas cotizadas en el IMSS no garantiza por sí sola una buena pensión. En la Ley 73 pesan el promedio salarial de las últimas 250 semanas y la edad de retiro, mientras que en la Ley 97 lo decisivo es lo acumulado en tu afore.",
-    "title_en": "IMSS Act 73 and 97: That's how they impact your retirement's listed weeks",
-    "summary_en": "Having a high number of weeks listed at the IMSS doesn't guarantee a good pension. Under Act 73, the average wage of the last 250 listed weeks (4.8 years) and retirement age are crucial to defining the final amount that corresponds to you, while under Act 97, the accumulated amount of resources at a time is an important factor.",
-    "resumen_en": "To have many weeks listed at the IMSS doesn't by itself guarantee a good pension. Act 73 weighs the average wage of the last 250 weeks and retirement age, while Act 97 lays down what's been built up with you."
-  },
-  {
-    "title": "Ataque armado en Escuinapa, Sinaloa, deja dos personas muertas y una adolescente herida; investigan violencia contra mujeres",
-    "summary": "Hombres armados asesinaron a una pareja en una vivienda de la colonia Santa Lucía y lesionaron a una menor de 14 años; el ataque ocurrió 24 horas después del homicidio de otra mujer en el Malecón del municipio",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/estados/ataque-armado-en-escuinapa-sinaloa-deja-dos-personas-muertas-y-una-adolescente-herida-investigan-violencia-contra-mujeres/",
-    "category": "Seguridad",
-    "date": "2026-11-29 09:45",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/YHHUKTKPKFB3LH336OKXVBUNLQ.jpg?auth=ff969ff0c9468d142f588dff35141649d9826307b7113a98ce3ba6c34d05d748&smart=true&width=500",
-    "resumen": "Un ataque armado en Escuinapa dejó dos personas muertas y una adolescente de 14 años herida, luego de que hombres armados entraran a una vivienda de la colonia Santa Lucía. El hecho ocurrió apenas 24 horas después del homicidio de otra mujer en el Malecón, y las autoridades investigan la violencia contra las mujeres en el municipio.",
-    "title_en": "Armed attack at Escuinapa, Sinaloa, leaves two people killed and a teenager wounded and they investigate violence against women",
-    "summary_en": "Armed men killed a couple in a St. Lucia colony house and injured a girl under 14 years of age. The attack occurred 24 hours after another woman's murder at the town's Malecon.",
-    "resumen_en": "An armed attack at Escuinapa killed two people and a 14-year-old teenager wounded after armed men entered a St. Lucia colony housing. The event happened only 24 hours after another woman was killed at the Malecon and violence against women was investigated by the authorities in the municipality."
-  },
-  {
-    "title": "50 Best América Latina 2026: Todas las miradas puestas en los chefs mexicanos",
-    "summary": "Con Quintonil como cuarto mejor restaurante del mundo y Alcalde como referente de la cocina tapatía, México llega a la premiación latinoamericana con nueve establecimientos ya confirmados en la lista extendida.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/bistronomie/50-best-america-latina-2026-todas-miradas-puestas-chefs-mexicanos-20261129-846368.html",
-    "category": "Estados",
-    "date": "2026-11-29 09:31",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/05/6aecc09e092ad.jpeg",
-    "resumen": "Con Quintonil como cuarto mejor restaurante del mundo y Alcalde como referente de la cocina tapatía, México llega con todo a la premiación latinoamericana. Nueve establecimientos mexicanos ya están confirmados en la lista extendida.",
-    "title_en": "50 Best Latin America 2026: All looks put on Mexican chefs",
-    "summary_en": "With Quintanil as the best restaurant and Mayor as a reference for tapathy cuisine, Mexico arrives at the Latin American award with nine establishments already confirmed on the extended list.",
-    "resumen_en": "With Quintionil as the best restaurant and Mayor as a reference for tapathy cuisine, Mexico goes all the way to the Latin American award. Nine Mexican establishments have been confirmed on an extended list."
-  },
-  {
-    "title": "Captura de “El Chapo Isidro”: cronología del operativo y la violencia que sacudió Sinaloa",
-    "summary": "La detención de Fausto Isidro Meza Flores provocó bloqueos carreteros y una movilización de las fuerzas federales en distintos municipios de Sinaloa.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/estados/captura-chapo-isidro-cronologia-operativo-violencia-sacudio-sinaloa-20261129-846242.html",
-    "category": "Seguridad",
-    "date": "2026-11-29 09:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/22/6b034abf99efb.webp",
-    "resumen": "La captura de Fausto Isidro Meza Flores, \"El Chapo Isidro\", desató bloqueos carreteros y una fuerte movilización federal en distintos municipios de Sinaloa. Esta es la cronología del operativo y de la violencia que sacudió al estado.",
-    "title_en": "Capture of \"El Chapo Isidro\": timeline of operation and violence that shook Sinaloa",
-    "summary_en": "The detention of Fausto Isidro Meza Flores caused car blocks and a mobilization of federal forces in different municipalities of Sinaloa.",
-    "resumen_en": "The capture of Fausto Isidro Meza Flores, \"El Chapo Isidro,\" unleashed car blocks and a strong federal mobilization in different municipalities of Sinaloa. That's the timeline of operation and violence that shook the state."
-  },
-  {
-    "title": "Bait ya es la primera opción de quienes cambian de compañía celular en México. Telcel quedó en segundo lugar",
-    "summary": "A principios de 2026, casi uno de cada cuatro usuarios que cambiaban de compañía celular en México elegía Bait. Para septiembre ya eran tres de cada diez. El operador móvil virtual (OMV) de Walmart pasó de captar el 23.8% de esos usuarios en el primer trimestre al 30.2% en el tercero , suficiente para desplazar a Telcel, que se quedó con el 27.4%, según un…",
-    "source": "Xataka México",
-    "url": "https://www.xataka.com.mx/telecomunicaciones/bait-primera-opcion-quienes-cambian-compania-celular-mexico-telcel-quedo-segundo-lugar",
-    "category": "Tecnología",
-    "date": "2026-11-29 09:00",
-    "image": "",
-    "resumen": "Bait ya es la primera opción de quienes cambian de compañía celular en México: pasó de captar el 23.8% de esos usuarios a principios de 2026 al 30.2% en septiembre. Con eso desplazó a Telcel, que se quedó en segundo lugar con el 27.4%.",
-    "title_en": "Bait's already the first choice of those who change cell company in Mexico. That's right.",
-    "summary_en": "At the beginning of 2026, nearly one in four users who moved from his cell company to Mexico chose Bait. 3 out of 10 by September. Walmart's mobile virtual operator (MVO) moved from picking up 23.8% of these users in the first quarter to 30.2% in the third quarter, sufficient to move to Telcel, that stayed with 27.4%, according to a...",
-    "resumen_en": "Bait is already the first choice of those who change mobile company in Mexico: from picking up 23.8% of these users at the beginning of 2026 to 30.2% in September. That's how she moved Telcel, who stayed second with 27.4%."
-  },
-  {
-    "title": "Monterrey avanza a semifinales tras vencer al América en el Estadio Banorte",
-    "summary": "Toluca también logró su pase a la semifinal al remontar dos goles y empatar 2-2 en su visita al Atlas.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/deportes/monterrey-avanza-semifinales-vencer-america-estadio-banorte-20261129-846367.html",
-    "category": "Deportes",
-    "date": "2026-11-29 08:59",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/29/6b0c3cf3d1dfc.jpeg",
-    "resumen": "Monterrey está en semifinales tras vencer al América en el Estadio Banorte. Toluca también logró su pase: remontó dos goles y empató 2-2 en su visita al Atlas.",
-    "title_en": "Monterrey advances to semifinals after beating America at Banorte Stadium",
-    "summary_en": "Toluca also achieved his pass to the semifinal by reassembling two goals and tipping 2-2 at his Atlas visit.",
-    "resumen_en": "Monterrey is in semifinals after beating America at Banorte Stadium. Toluca also achieved his pass: she advanced two goals and tied 2-2 at his Atlas visit."
-  },
-  {
-    "title": "Horario y dónde ver EN VIVO la vuelta de los Cuartos de Final del Apertura 2026; HOY domingo 29 de noviembre",
-    "summary": "Hoy se definen a los últimos dos semifinalistas del torneo mexicano",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/horario-y-donde-ver-en-vivo-la-vuelta-de-los-cuartos-de-final-del-apertura-2026-hoy-domingo-29-de-noviembre/",
-    "category": "Nación",
-    "date": "2026-11-29 08:58",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/BAJBSFHJMJBHJLVO6HRJE3IGMA.jpg?auth=c7d0c13772de76a77fe348e7c945449eded12108f090ef598f0109b839047a66&smart=true&width=500",
-    "resumen": "Hoy se definen los últimos dos semifinalistas del torneo mexicano, con la vuelta de los cuartos de final del Apertura 2026. Aquí te decimos el horario y dónde ver los partidos en vivo.",
-    "title_en": "The time and place to watch the turn of the quarter at the end of the 2026 opening, and Sunday, November 29th",
-    "summary_en": "Today they define the last two semifinalists of the Mexican tournament",
-    "resumen_en": "Today they define the last two semifinalists of the Mexican tournament, with the turn of the quarter finals of the 2026 Opening. That's how we tell you the schedule and where to watch the live matches."
-  },
-  {
-    "title": "México requiere proyectos concretos y presupuesto para adaptarse al cambio climático",
-    "summary": "Especialistas advierten que la implementación de la ADAPTAMX 1.0 presentada por el gobierno mexicano en la COP31, exige una cartera de proyectos regionales, financiamiento sostenido e indicadores que permitan evaluar sus resultados.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/politica/mexico-requiere-proyectos-concretos-presupuesto-adaptarse-cambio-climatico-20261129-846359.html",
-    "category": "Medio Ambiente",
-    "date": "2026-11-29 07:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/27/6b09d4e660847.png",
-    "resumen": "México presentó su plan de adaptación climática en la COP31, pero los especialistas advierten que sin proyectos regionales, presupuesto sostenido e indicadores claros, la estrategia se quedará en papel. Esto es lo que falta para que funcione.",
-    "title_en": "Mexico requires concrete projects and budget to adapt to climate change",
-    "summary_en": "Specialists note that the implementation of ADAPTAMX 1.0 submitted by the Mexican government at COP31 requires a portfolio of regional projects, sustained financing and indicators to evaluate its results.",
-    "resumen_en": "Mexico submitted its climate adaptation plan at COP31 but specialists note that without regional projects, sustained budget and clear indicators, the strategy will be put into paper. That's what's missing for it to work."
-  },
-  {
-    "title": "Avengers: Doomsday supera los 100 millones de dólares en preventa y apunta a un estreno millonario",
-    "summary": "La nueva película de Marvel Studios podría recaudar 270 millones de dólares o más durante sus primeros tres días de exhibición en Estados Unidos y Canadá. Su estreno en México está programado para el 16 de diciembre.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/arteseideas/avengers-doomsday-supera-100-millones-dolares-preventa-apunta-estreno-millonario-20261129-846358.html",
-    "category": "Cultura",
-    "date": "2026-11-29 07:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/28/6b0afb77e9d29.jpeg",
-    "resumen": "Avengers: Doomsday ya superó los 100 millones de dólares en preventa y apunta a un estreno millonario, con más de 270 millones estimados en sus primeros tres días en Estados Unidos y Canadá. En México llegará a los cines el 16 de diciembre.",
-    "title_en": "Avengers: Doomsday outweighs $100 million in advance and points to a million-dollar premiere",
-    "summary_en": "The new Marvel Studios film could raise $270 million or more during its first 3 days of display in the U.S. and Canada. His premiere in Mexico is scheduled for December 16.",
-    "resumen_en": "Avengers: Doomsday already outweighs $100 million and points to a million-dollar premiere with more than $270 million estimated in his first three days in the U.S. and Canada. He will be at his cinema in Mexico on December 16."
-  },
-  {
-    "title": "¿Cuánto aumentará el salario mínimo en 2027? Esto adelanta Sheinbaum",
-    "summary": "La Conasami ya cuenta con los estudios técnicos para definir el incremento salarial que entrará en vigor el próximo 1 de enero.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/capital-humano/cuanto-aumentara-salario-minimo-2027-esto-adelanta-sheinbaum-20261129-846233.html",
-    "category": "Economía",
-    "date": "2026-11-29 07:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/26/6b08d2d06dcae.png",
-    "resumen": "El aumento al salario mínimo para 2027 ya se está cocinando: la Conasami tiene listos los estudios técnicos para definir el incremento que entrará en vigor el 1 de enero. Esto es lo que adelantó Sheinbaum.",
-    "title_en": "How much will the minimum wage increase by 2027? That goes ahead with Sheinbaum",
-    "summary_en": "Conasami already has technical studies to define the wage increase that will come into force on 1 January.",
-    "resumen_en": "The minimum wage increase by 2027 is currently being cooked: Conasami has technical studies ready to define the increase that will come into effect on 1 January. That's what Sheinbaum advanced."
-  },
-  {
-    "title": "Clima hoy domingo 29 de noviembre: primera tormenta invernal se debilita y entra el frente frío 9",
-    "summary": "El Servicio Meteorológico Nacional prevé temperaturas de hasta -10 grados, posibles nevadas en tres estados, lluvias muy fuertes en la península de Yucatán y rachas de viento de hasta 80 kilómetros por hora.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/estados/clima-hoy-domingo-29-noviembre-primera-tormenta-invernal-debilita-entra-frente-frio-20261129-846363.html",
-    "category": "Medio Ambiente",
-    "date": "2026-11-29 06:19",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/08/6af0c0a174ac8.webp",
-    "resumen": "La primera tormenta invernal se debilita, pero el frío no da tregua: el frente frío 9 entra este domingo con temperaturas de hasta -10 grados, posibles nevadas en tres estados y lluvias muy fuertes en la península de Yucatán. También se esperan rachas de viento de hasta 80 kilómetros por hora.",
-    "title_en": "Climate today Sunday November 29th: First winter storm weakens and enters cold front 9",
-    "summary_en": "The National Weather Service expects temperatures up to -10 degrees, potential snow in three states, very strong rain on the Yucatan peninsula and wind pits up to 80 km an hour.",
-    "resumen_en": "The first winter storm weakens but the cold doesn't give truce: cold front 9 enters this Sunday with temperatures up to -10 degrees, potential snow in three states and very strong rains on the Yucatan peninsula. Wind pits up to 80 km an hour are also expected."
-  },
-  {
-    "title": "Temporada invernal e invierno astronómico, ¿cuándo empieza cada uno en México?",
-    "summary": "El frío está calando en casi todo México, y se debe a la mezcla de condiciones atmosféricas correspondientes al fin de año.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/politica/temporada-invernal-e-invierno-astronomico-empieza-mexico-20261129-846361.html",
-    "category": "Economía",
-    "date": "2026-11-29 06:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2011/11/30/66e95c2c86f15.jpeg",
-    "resumen": "El frío ya se siente en casi todo México, pero la temporada invernal y el invierno astronómico no empiezan el mismo día. Aquí te explicamos cuándo arranca cada uno y por qué el ambiente se puso tan gélido.",
-    "title_en": "Winter season and astronomical winter, when does each start in Mexico?",
-    "summary_en": "The cold's warming up most of Mexico, and it's due to the mix of atmospheric conditions at year's end.",
-    "resumen_en": "The cold's already felt in most of Mexico, but winter and astronomical winter don't start the same day. That's how we explain to you how to start each and why the atmosphere became so hot."
-  },
-  {
-    "title": "Liguilla MX 2026: ¿A qué hora y dónde ver los partidos de cuartos de final de este domingo 29 de noviembre?",
-    "summary": "Chivas buscará remontar ante Pachuca, mientras que Cruz Azul intentará sellar su pase a las semifinales del Apertura 2026 tras golear al León en el partido de ida. Toluca y Monterrey ya tienen asegurado su boleto.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/deportes/liguilla-mx-2026-hora-ver-partidos-cuartos-final-domingo-29-noviembre-20261129-846360.html",
-    "category": "Deportes",
-    "date": "2026-11-29 06:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/25/6b077b40eeedc.jpeg",
-    "resumen": "La Liguilla MX llega a su momento decisivo este domingo 29 de noviembre: Chivas intentará remontar ante Pachuca y Cruz Azul buscará sellar su pase a semifinales tras golear al León en la ida. Toluca y Monterrey ya tienen su boleto asegurado.",
-    "title_en": "Liguilla MX 2026: What time and where to watch the quarter matches at the end of this Sunday November 29th?",
-    "summary_en": "Chivas will seek to get back to pachuca while Cruz Azul will try to seal his pass to the semifinals of the 2026 Opening after beating the Lion at the once party. Toluca and Monterrey have their ticket secure.",
-    "resumen_en": "The MX Liguilla arrives at its decisive moment on Sunday November 29: Chivas will try to ride back to pachuca and Cruz Azul will seek to seal his pass to semifinals after beating the Lion at once. Toluca and Monterrey have their ticket secure."
-  },
-  {
-    "title": "Chivas vs. Pachuca: ¿Dónde ver y a qué hora EN VIVO los partidos de vuelta de cuartos de la Liga MX?",
-    "summary": "Chivas busca remontar ante Pachuca y Cruz Azul sellar su clasificación frente a León. Consulta los horarios y las transmisiones de los partidos de vuelta de los cuartos de final.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/deportes/2026/11/29/liga-mx-en-vivo-resultados-de-los-partidos-de-vuelta-de-cuartos-chivas-pachuca-cruz-azul-leon/",
-    "category": "Deportes",
-    "date": "2026-11-29 05:00",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/93o1QPxeSgTrZIUQrUVy_u71JaM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3CV3KLD63BHCTKAGXFNBPEKFYM.png",
-    "resumen": "Chivas necesita remontar ante Pachuca y Cruz Azul quiere cerrar su clasificación frente al León en los partidos de vuelta de los cuartos de final. Consulta aquí los horarios y dónde verlos en vivo.",
-    "title_en": "Chivas vs. pachuca: Where to see and at what time EN VIVO the quarter back matches of the MX League?",
-    "summary_en": "Chivas wants to get back to Pachuca and Cruz Azul seal his classification with León. Check out the schedule and transmission of the parties back from the final rooms.",
-    "resumen_en": "Chivas needs to get back to pachuca and Cruz Azul wants to close his classification in front of the Lion at the back matches of the final quarter. Check our schedules and place to watch them live."
   }
 ];
