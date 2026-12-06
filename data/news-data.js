@@ -1,510 +1,5 @@
 window.MEXICO_INFORMA_NEWS = [
   {
-    "title": "Incendio forestal en Huatulco consume 15 hectáreas: Marina y bomberos logran sofocar las llamas",
-    "summary": "La autoridades reportaron saldo blanco tras el siniestro en la costa de Oaxaca",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/incendio-forestal-en-huatulco-consume-15-hectareas-marina-y-bomberos-logran-sofocar-las-llamas/",
-    "category": "Estados",
-    "date": "2026-12-06 13:11",
-    "image": "https://www.infobae.com/resizer/v2/Q6MNAJPAVNGAZCA6KYOVBJL2GQ.jpg?auth=35b60bbe8f2bd945cab98b536970b003c0cec02293c3716c7986e7d5150b540f&smart=true&width=1600&height=900",
-    "title_en": "Forest fire at Huatulco consumes 15 hectares: Navy and fire can put an end to flames",
-    "summary_en": "The authorities reported a white balance after the sinister at Oaxaca's coast"
-  },
-  {
-    "title": "La dulcería mexicana con raíces italianas que lleva desde los 50 apostando por fabricar sus chocolates en CDMX",
-    "summary": "La empresa mexicana nació en la década de 1950 con chocolates inspirados en la tradición confitera europea y amplió su catálogo hasta incluir mazapanes, caramelos y productos para repostería.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/empresas/2026/12/06/laposse-dulceria-mexicana-chocolates-fabrica-cdmx",
-    "category": "Estados",
-    "date": "2026-12-06 13:06",
-    "image": "https://cdn-3.expansion.mx/dims4/default/12e91ce/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F2e%2F4a%2Fdb19bfd34e61b28a58d0d56ac3c5%2Fla-historia-de-la-marca-mexicana-de-chocolates-que-sigue-fabricando-en-cdmx.jpg",
-    "summary_en": "The Mexican company was born in the 1950s with chocolates inspired by the European confessional tradition and expanded its catalogue to include mazapan, candy and pastry products."
-  },
-  {
-    "title": "Descarta alcaldía Álvaro Obregón riesgos por llamas en coladera; se originó por escurrimiento de combustible",
-    "summary": "El alcalde reconoció que esta situación generó angustia y preocupación entre los vecinos",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/metropoli/descarta-alcaldia-alvaro-obregon-riesgos-por-llamas-en-coladera-se-origino-por-escurrimiento-de-combustible/",
-    "category": "Estados",
-    "date": "2026-12-06 13:02",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/ORH3JFHNCVFJRCG3BMWAAOIEDM.jpeg?auth=0800b10722a00dec7da1ed3b95ee96a9b39847dc59789eccf45b0e177fc8c166&smart=true&width=500",
-    "title_en": "Alvaro Obregón's letter of office and his name and his name and his name and his name and his name and his name and his name and his name and his name and his name and his name and his name and his name and his name and his name and his name and his name and his name.",
-    "summary_en": "The mayor recognized that this situation generated anxiety and concern among neighbours"
-  },
-  {
-    "title": "Pagar con tu celular haría que gastes de más: Profeco exhibe riesgos y lanza advertencia",
-    "summary": "Los pagos sin contacto ya son una opción que facilitan las transacciones a través de dispositivos digitales como teléfonos y relojes inteligentes, pero al mismo tiempo representan un riesgo sobre la percepción de los gastos, ya que algunas compras pequeñas pueden pasar inadvertidas. Por ello, Ia Procuraduría Federal del Consumidor (Profeco) enlistó una…",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/mexico/2026/12/06/pagar-con-celular-gastar-de-mas-profeco-riesgos-advertencia.html",
-    "category": "Estados",
-    "date": "2026-12-06 13:00",
-    "image": "",
-    "title_en": "To pay with your phone would make you spend more: Profect puts risks and throws warning",
-    "summary_en": "Non-contact payments are already an option that facilitates transactions through digital devices such as phones and smart watches but at the same time represent a risk about the perception of expenses as some small purchases may pass unnoticed. That's why the Federal Consumer Prosecutor's Office (Profeso) listed a..."
-  },
-  {
-    "title": "Maratón Guadalupe-Reyes 2026: cuándo empieza, qué día termina; el origen de esta popular tradición mexicana",
-    "summary": "Con el paso del tiempo, el nombre del operativo comenzó a utilizarse para identificar las fiestas decembrinas",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/tendencias/maraton-guadalupe-reyes-2026-cuando-empieza-que-dia-termina-este-es-el-origen-de-esta-popular-tradicion-mexicana/",
-    "category": "Nación",
-    "date": "2026-12-06 12:59",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/BCRTMCJQCBCVDMBY55GCLNQYZM.png?auth=2953dd5e9c072807021c3e84c60a0271f2569d731ac00dcf3364dfa8f465fa9b&smart=true&width=500",
-    "title_en": "Guadeloupeo Marathon - Kings 2026: When it begins, what day ends, the origin of this popular Mexican tradition",
-    "summary_en": "Over time, the operative's name began to be used to identify Decembrine parties"
-  },
-  {
-    "title": "Detienen a dos adolescentes y un joven por presunta extorsión a comerciante en la colonia Morelos; exigían dinero para dejarla trabajar",
-    "summary": "Elementos de la SSC CDMX arrestaron a los tres sospechosos en la alcaldía Cuauhtémoc; les aseguraron dos réplicas de armas de fuego y dinero que la víctima reconoció como suyo",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/metropoli/detienen-a-dos-adolescentes-y-un-joven-por-presunta-extorsion-a-comerciante-en-la-colonia-morelos-exigian-dinero-para-dejarla-trabajar/",
-    "category": "Seguridad",
-    "date": "2026-12-06 12:56",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/WF5OD4724JFV5CS2SDYVX4XRT4.jpg?auth=ef3206af83fa374a55ba24a7f54262ad1eca98091a1e9fecc9f2ee23546affa9&smart=true&width=500",
-    "title_en": "Two teens and a youth have been arrested for alleged extortion of merchants at the Morelos colony and demand money to let them work",
-    "summary_en": "elements of the CDMX SSC arrested the three suspects at Cuauhtémoc mayor's office and guaranteed them two copies of guns and money that the victim recognized as his"
-  },
-  {
-    "title": "Captan a Vicente Fox con andadera y gorra “Make Mexico Safe Again” en la marcha por el INE",
-    "summary": "El exmandatario difundió en redes sociales un llamado dirigido a ciudadanos y militantes de diversos partidos, sin distinguir preferencias políticas, para sumarse al acto organizado por Marea Mexicana a las 10 de la mañana",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/captan-a-vicente-fox-con-andadera-y-gorra-make-mexico-safe-again-en-la-marcha-por-el-ine/",
-    "category": "Tecnología",
-    "date": "2026-12-06 12:52",
-    "image": "https://www.infobae.com/resizer/v2/7HYCRH6E3RBMLAD6QYT4UMHWZE.jpeg?auth=9e7c39483b83f59d6e41a3fbf7c1a60499268f3e6301467f717245232a0baa4c&smart=true&width=2688&height=1600",
-    "title_en": "Vicente Fox gets caught with a walk and a \"Make Mexico Safe Again\" hat at the INE march",
-    "summary_en": "The former president published a call on social networks for citizens and activists from different parties, without distinction of political preferences, to join the event organized by Matea Mexicana at 10 a.m."
-  },
-  {
-    "title": "Choque en el Circuito Exterior Mexiquense cobra la vida de dos personas: mueren calcinadas tras incendio",
-    "summary": "Las labores de emergencia y el peritaje interrumpieron el tránsito rumbo a la autopista México-Querétaro, cerca de Las Américas, durante las primeras horas del domingo",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/choque-en-el-circuito-exterior-mexiquense-cobra-la-vida-de-dos-personas-mueren-calcinadas-tras-incendio/",
-    "category": "Estados",
-    "date": "2026-12-06 12:48",
-    "image": "https://www.infobae.com/resizer/v2/T75KWCB3KRAV7MSCXAFINKNF4E.jpg?auth=f2b10da72c02c8a36298223b330568b8094a0f343b871540faea220ea5510979&smart=true&width=1920&height=1080",
-    "title_en": "A clash at the Mexiquense Exterior Circuit takes the lives of two people: they die calcined after fire",
-    "summary_en": "The emergency work and the survey stopped traffic to the Médico-Querétaro highway, close to the Americas, during the first few hours of Sunday"
-  },
-  {
-    "title": "Ximena Santaolalla pide no revictimizar a sobrevivientes de abuso sexual: “Hablar libera”",
-    "summary": "Las imágenes difundidas en redes sociales no han sido verificadas de forma independiente y el exmandatario no ha explicado el uso del apoyo ni la leyenda “Make Mexico Safe Again”",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/ximena-santaolalla-pide-no-revictimizar-a-sobrevivientes-de-abuso-sexual-hablar-libera/",
-    "category": "Tecnología",
-    "date": "2026-12-06 12:45",
-    "image": "https://www.infobae.com/resizer/v2/46PM5RJ4LFH77FAVVG3BEJOU44.png?auth=b727ef01980069f556eb20d68192b2cde2d61d407f3615f527c192a039819b1d&smart=true&width=2752&height=1536",
-    "title_en": "Ximena Santaolalla's demand to avoid revictializing survivors of sexual abuse: \"To speak free\"",
-    "summary_en": "The images spread on social networks have been independently verified and the former president did not explain the use of support and legend \"Make Mexico Safe Again\""
-  },
-  {
-    "title": "Sinaloa registra cinco homicidios en un fin de semana violento en Mazatlán y Culiacán",
-    "summary": "CULIACÁN.- Una serie de ataques armados registrados en Mazatlán y Culiacán dejó cinco personas sin vida durante el fin de semana, entre ellas una mujer y un adolescente. Los hechos ocurrieron en distintos puntos de ambos municipios de Sinaloa y movilizaron a las autoridades de seguridad y a los cuerpos de auxilio. Entre las víctimas […]",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/mexico/2026/12/06/sinaloa-registra-cinco-homicidios-en-un-fin-de-semana-violento-en-mazatlan-y-culiacan.html",
-    "category": "Seguridad",
-    "date": "2026-12-06 12:43",
-    "image": "",
-    "title_en": "Sinaloa records five murders at a violent weekend at Mazatlan and Culiacan",
-    "summary_en": "_ A number of registered armed attacks at Mazatlan and Culiacan have killed five people throughout the weekend, including a woman and an adolescent. The events occurred at different points in both municipalities of Sinaloa and mobilized the security authorities and relief agencies. The [...]"
-  },
-  {
-    "title": "Protesta por autonomía del INE llega a España; \"Sin INE autónomo no hay democracia\"",
-    "summary": "Había previstas concentraciones en al menos cinco ciudades del mundo",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/mundo/protesta-por-autonomia-del-ine-llega-a-espana-sin-ine-autonomo-no-hay-democracia/",
-    "category": "Nación",
-    "date": "2026-12-06 12:34",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/DUGK2KFRMFDE5NBYZG7JNDKSJ4.jpg?auth=121b0d1af8acd57fd8d82d35998b3d251c18eb4eba602142c6d518be07df22e1&smart=true&width=500",
-    "title_en": "Protest for INE autonomy arrives in Spain. \"Without an independent INE there's no democracy\"",
-    "summary_en": "It had been planning concentrations in at least five cities around the world"
-  },
-  {
-    "title": "Detienen a \"El General\", operador de un cártel en Mazatlán; autoridades decomisan drogas y una moto",
-    "summary": "El Gabinete de Seguridad informó que este operativo contó con elementos de Semar y la SSPC",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/detienen-a-el-general-operador-de-un-cartel-en-mazatlan-autoridades-decomisan-drogas-y-una-moto/",
-    "category": "Seguridad",
-    "date": "2026-12-06 12:32",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/JBZ4RTMOEVBYROXRZJEUSCVP4Y.jpg?auth=480682b700a3425123517aaaa25e03f3eeceddd8f6ebd98ef8477f8a0547c44b&smart=true&width=500",
-    "title_en": "They stop \"The General,\" an operator of a cartel in Mazatlan, and authorities have been seizing drugs and a motorbike",
-    "summary_en": "The Security Cabinet reported that this operation had elements from Semar and SSPC"
-  },
-  {
-    "title": "Yuridia sorprende con Alejandro Fernández y conmueve al recordar a su hermano: “Todo mi esfuerzo por ser feliz, es todo para él”",
-    "summary": "La intérprete vivió una noche de duetos, bromas y recuerdos personales durante su presentación en Guadalajara",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/yuridia-sorprende-con-alejandro-fernandez-y-conmueve-al-recordar-a-su-hermano-todo-mi-esfuerzo-por-ser-feliz-es-todo-para-el/",
-    "category": "Nación",
-    "date": "2026-12-06 12:32",
-    "image": "https://www.infobae.com/resizer/v2/5OHBGRO6HFD7RABQ6XGIXO2CKY.jpg?auth=97dcb831502f0cf7ce4952827c16690c85b43c17280ec391654f56458e51ecf2&smart=true&width=1920&height=1080",
-    "title_en": "Yuridia surprising with Alejandro Fernández and moved as she reminded his brother: \"All my efforts to be happy are all for him.\"",
-    "summary_en": "The interpreter lived a night of duets, jokes and personal memories while performing at Guadalajara"
-  },
-  {
-    "title": "Bruno Mars en la Arena Coliseo; testigo de la victoria de Blue Panther en contra de Averno",
-    "summary": "Y, por la noche, el cantante aprovechó para dar un paseo por las calles de CDMX",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/espectaculos/bruno-mars-en-la-arena-coliseo-testigo-de-la-victoria-de-blue-panther-en-contra-de-averno/",
-    "category": "Estados",
-    "date": "2026-12-06 12:30",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/MU5LVEHWGFG7TMCXZMVRXM4SC4.png?auth=27c14b39b6397167f6ab4fd35d81f6b982378ed4ea5ecbb2b06763abb0f029f3&smart=true&width=500",
-    "title_en": "Bruno Mars at the Coliseum Sand, witness to Blue Panther's victory against Averno",
-    "summary_en": "And at night, the singer seduced to have a walk through the streets of CDMX"
-  },
-  {
-    "title": "Crece en 2025 el trabajo no renumerado; representa 24.3% del PIB de México",
-    "summary": "Las mujeres generaron un valor económico 2.6 veces mayor que los hombres en las labores domésticas y de cuidados.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/capital-humano/crece-2025-trabajo-renumerado-representa-24-3-pib-mexico-20261206-847518.html",
-    "category": "Economía",
-    "date": "2026-12-06 12:30",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/27/6b09e91d53a89.png",
-    "title_en": "Unrenewed jobs grew in 2025 and represented 243% of Mexico's GDP",
-    "summary_en": "Women generated an economic value 2.6 times as high as men in domestic and care work."
-  },
-  {
-    "title": "Córdova marcha por el INE; \"Fuerza de votos y movilizaciones ciudadanas tumban regímenes autoritarios\", dice",
-    "summary": "El exconsejero presidente del INE hizo un llamado a votar masivamente en 2027",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/cordova-marcha-por-el-ine-fuerza-de-votos-y-movilizaciones-ciudadanas-tumban-regimenes-autoritarios/",
-    "category": "Política",
-    "date": "2026-12-06 12:22",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/3I2O2XP7RFC5FL7AEGYREHMCZ4.jpg?auth=ebf74c0d2f0371784dfa12187a8a546313ae72c4b616a812d3472813fba638c1&smart=true&width=500",
-    "title_en": "Cordova marches through the INE, \"Forces of votes and citizen mobilizations overthrow authoritarian regimes,\" says",
-    "summary_en": "The former president of the INE called for a massive vote in 2027"
-  },
-  {
-    "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy domingo 6 de diciembre: cerrado Paseo de la Reforma en ambos sentidos",
-    "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-domingo-6-de-diciembre/",
-    "category": "Nación",
-    "date": "2026-12-06 12:22",
-    "image": "https://www.infobae.com/resizer/v2/5W5BTENXJZFKVPR7BAARLQAWSY.jpg?auth=6b54f2dc21b221a8907d312c5ad5b66f7cc70060a47847c25619930f06753187&smart=true&width=1920&height=1080",
-    "title_en": "EN VIVO) 124; Blocks, accidents and demonstrations today Sunday 6 December: Closed Reformation Paseo in both senses",
-    "summary_en": "Keep up with real-time information about occurring in the Valle de México"
-  },
-  {
-    "title": "MILPA’MÍ: jóvenes chiapanecos del IPN crean una sopa instantánea con ingredientes ancestrales de México",
-    "summary": "El prototipo MILPA’MÍ se prepara con agua caliente en cinco minutos, pesa 17 gramos y no contiene aditivos artificiales, tras tres meses de pruebas en laboratorios del campus chiapaneco",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/milpami-jovenes-chiapanecos-del-ipn-crean-una-sopa-instantanea-con-ingredientes-ancestrales-de-mexico/",
-    "category": "Nación",
-    "date": "2026-12-06 12:21",
-    "image": "https://www.infobae.com/resizer/v2/SQ4E3BJ5F5B77DKVDGVMNNQD5A.png?auth=53644fdc95883cf46622fe4adcb93ee24a472b2128d2c253ba97b8d8286e1a9e&smart=true&width=2752&height=1536",
-    "title_en": "MILPA'MI: Young Chiapanecas from the IPN create an instant soup with ancient ingredients from Mexico",
-    "summary_en": "The prototype MILPA 'MSI is prepared with hot water in five minutes, weighs 17 grams and contains no artificial additives after three months of testing at the Chiapaneco campus"
-  },
-  {
-    "title": "Sectores de la producción y gobierno perfilan anuncio del salario mínimo 2027 para este lunes",
-    "summary": "El incremento salarial podría ubicarse entre 9 y 12%, tras siete días de negociaciones entre representantes empresariales, sindicales y del gobierno federal",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/capital-humano/sectores-produccion-gobierno-perfilan-anuncio-salario-minimo-2027-lunes-20261206-847538.html",
-    "category": "Política",
-    "date": "2026-12-06 12:17",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/25/6b0782ad85fc6.png",
-    "title_en": "Production and government sectors feature 2027 minimum wage announcement for this Monday",
-    "summary_en": "The wage increase could be 9 to 12% after seven days of negotiations between corporate and trade union and federal government representatives"
-  },
-  {
-    "title": "K-pop en México: las 10 canciones que dominan el ranking en iTunes",
-    "summary": "La industria del K-Pop genera ganancias de miles de millones de dólares para Corea del Sur y ha catapultado las exportaciones televisivas y musicales",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/k-pop-en-mexico-las-10-canciones-que-dominan-el-ranking-en-itunes/",
-    "category": "Nación",
-    "date": "2026-12-06 12:16",
-    "image": "https://www.infobae.com/resizer/v2/UQM3LJCFW5GDBB2TB55K55TVY4.jpg?auth=7a37c119fabd1bf828f025f9e8eb7a2a9982a964f8fb8e92c039b5f25b573792&smart=true&width=1920&height=1080",
-    "title_en": "K-pop in Mexico: the 10 songs that dominate iTunes ranking",
-    "summary_en": "The K-Pop industry generates billions of dollars for South Korea and has catapulted television and music exports"
-  },
-  {
-    "title": "Manuel Acuña: así fue la trágica despedida del poeta mexicano que falleció a los 24 años un 6 de diciembre",
-    "summary": "Nacido en Saltillo en 1849, Acuña llegó a la Ciudad de México a estudiar medicina y terminó siendo uno de los poetas más representativos del romanticismo mexicano",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/manuel-acuna-asi-fue-la-tragica-despedida-del-poeta-mexicano-que-fallecio-a-los-24-anos-un-6-de-diciembre/",
-    "category": "Estados",
-    "date": "2026-12-06 12:16",
-    "image": "https://www.infobae.com/resizer/v2/UH2EB5QGFFEU5HKD3XRIIDVPNE.png?auth=a72f3d69f130378526b1858270c7300e1e63282003fe161dc3303c5ae443c6ff&smart=true&width=2752&height=1536",
-    "title_en": "Manuel Acuña: Thus was the tragic farewell of the Mexican poet who passed away at his age 24 on 6 December",
-    "summary_en": "Born in Saltillo in 1849, Acuña came to Mexico City to study medicine and became one of the most representative poets of Mexican romanticism"
-  },
-  {
-    "title": "Beca Benito Juárez 2026: ¿Debo activar la tarjeta del Bienestar para recibir el pago doble de diciembre?",
-    "summary": "Es necesario contar con la tarjeta del Banco del Bienestar para recibir el depósito",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/beca-benito-juarez-2026-debo-activar-la-tarjeta-del-bienestar-para-recibir-el-pago-doble-de-diciembre/",
-    "category": "Economía",
-    "date": "2026-12-06 12:10",
-    "image": "https://www.infobae.com/resizer/v2/GTENUHLJSZHSTCBREBMIFCRUUQ.jpg?auth=03b9b0f83af029d63db954b1545d43388e0a78399859395b1adea2af6457131d&smart=true&width=1920&height=1080",
-    "title_en": "Grant Benito Juárez 2026: Do I have to activate the Welfare Card to get double payment from December?",
-    "summary_en": "The Welfare Bank's card to get the deposit is necessary"
-  },
-  {
-    "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 6 de diciembre",
-    "summary": "Sigue las noticias más importantes sobre los acontecimientos violentos que ocurren en el país con Infobae México",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-6-de-diciembre/",
-    "category": "Nación",
-    "date": "2026-12-06 12:08",
-    "image": "https://www.infobae.com/resizer/v2/FGSLRRO2JP3B5HKG4JZYNZHR64.jpg?auth=3495323da735c58348251818b406f114f375efa2b6d2cb1c3cbbb9d1470c2336&smart=true&width=800&height=533",
-    "title_en": "_",
-    "summary_en": "Following the most important news about violent events occurring with Infantae Mexico"
-  },
-  {
-    "title": "Frente frío 11 y evento de Norte marcarán el clima de este domingo 6 de diciembre en México",
-    "summary": "El Servicio Meteorológico Nacional prevé temperaturas de hasta -10 grados en zonas serranas de Chihuahua y Durango, lluvias fuertes en tres estados y un evento de Norte en las costas de Tamaulipas y Veracruz.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/videos/frente-frio-11-evento-norte-marcaran-clima-domingo-6-diciembre-mexico-20261206-847537.html",
-    "category": "Medio Ambiente",
-    "date": "2026-12-06 12:03",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/06/6b15a30b2d40e.webp",
-    "title_en": "Cold Front 11 and North event will mark the climate this Sunday 6 December in Mexico",
-    "summary_en": "The National Meteorological Service expects temperatures up to -10 degrees in Serbian areas of Chihuahua and Durango, heavy rains in three states and an event from North on the coasts of Tamaulipas and Veracruz."
-  },
-  {
-    "title": "Protestan en la FIL Guadalajara 2026 por agua limpia y justicia: colectivos denuncian 39 detenidos",
-    "summary": "Colectivos protestaron en la FIL Guadalajara por agua limpia y justicia. Reclaman por 39 detenidos y alertan de metales en el agua; el gobierno ve mejoras",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/protestan-en-la-fil-guadalajara-2026-por-agua-limpia-y-justicia-colectivos-denuncian-39-detenidos/",
-    "category": "Política",
-    "date": "2026-12-06 12:02",
-    "image": "https://www.infobae.com/resizer/v2/7VLQFLVSKFD2NPABLC5IVGCVYQ.jpeg?auth=5e7e918f645c63a4aafb519e166fcfd058c79da0048cd67f6bb27407376557f1&smart=true&width=960&height=640",
-    "title_en": "Protest at FIL Guadalajara 2026 for clear water and justice: collective denouncing 39 detainees",
-    "summary_en": "Collectivos protested at FIL Guadalajara for clean water and justice. They demand 39 detainees and alert of metals in water and the government sees improvements"
-  },
-  {
-    "title": "México tiene 24 multimillonarios y sus fortunas crecieron mucho más rápido que las del resto del mundo",
-    "summary": "La fortuna de los mexicanos más ricos creció mucho más rápido que el promedio mundial durante el último año. Aunque el número de multimillonarios en el país apenas pasó de 22 a 24 personas , el patrimonio conjunto de este grupo aumentó de 167,100 millones a 267,300 millones de dólares y esto representa un crecimiento del 60% en apenas un año. La diferencia…",
-    "source": "Xataka México",
-    "url": "https://www.xataka.com.mx/empresas-y-economia/mexico-tiene-24-multimillonarios-sus-fortunas-crecieron-mucho-rapido-que-resto-mundo",
-    "category": "Deportes",
-    "date": "2026-12-06 12:02",
-    "image": "",
-    "title_en": "Mexico has 24 billionaires and its fortunes have grown far faster than those of the rest of the world",
-    "summary_en": "The fortune of the richest Mexicans grew far faster than the global average over the last year. Although the number of billionaires in the country barely increased from 22 to 24 people, this group's share increased from 167.1 billion to 267.3 billion dollars and this represents 60% growth in just a year. The difference..."
-  },
-  {
-    "title": "EN VIVO | Clima CDMX y resto de México hoy domingo 6 de diciembre: frente frío 11 provocará heladas y evento de Norte",
-    "summary": "Consulta en tiempo real actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en el país",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/en-vivo-clima-cdmx-y-resto-de-mexico-hoy-domingo-6-de-diciembre-frente-frio-11-provocara-heladas-y-evento-de-norte/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-06 12:00",
-    "image": "https://www.infobae.com/resizer/v2/J3IMN6267RAG5G25LYLP4ZG6MU.jpg?auth=623ca954d93f81c4ddb438c84f0bc7d0e55bec7aeb6c7bf7f15fa5344aee4d18&smart=true&width=1920&height=1080",
-    "title_en": "EN VIVO) 124; Climate CDMX and the rest of Mexico today Sunday 6 December: cold front 11 will provoke frost and event from North",
-    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country"
-  },
-  {
-    "title": "Megafauna marina en Quintana Roo: aguas menos cálidas favorecen el avistamiento de tiburones, mantarrayas y tortugas",
-    "summary": "QUINTANA ROO.- Los avistamientos de megafauna marina han aumentado en distintas zonas de Quintana Roo durante la temporada de aguas menos cálidas en el Caribe mexicano. Este comportamiento térmico puede favorecer el acercamiento y la permanencia de especies de gran tamaño en determinados puntos del litoral y, además, representa una oportunidad para…",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/mexico/2026/12/06/megafauna-marina-en-quintana-roo-aguas-menos-calidas-favorecen-el-avistamiento-de-tiburones-mantarrayas-y-tortugas.html",
-    "category": "Medio Ambiente",
-    "date": "2026-12-06 11:59",
-    "image": "",
-    "title_en": "Megauna marina in Quintana Roo: less hot waters favor the sightting of sharks, mandarraayas and turtles",
-    "summary_en": "_ Sea megaphauna sightings have increased in different areas of Quintana Roo during the less hot water season in the Mexican Caribbean. That thermal performance can be an opportunity to bring about and maintain large species at some points of the coast and an opportunity to..."
-  },
-  {
-    "title": "Abaten a 8 presuntos miembros de Los Chapitos tras enfrentamiento en Concordia, Sinaloa: dos agresores fueron detenidos",
-    "summary": "Elementos de la Marina y de la SSPC aseguraron armas largas, un lanzagranadas, más de 2 mil cartuchos, cargadores y equipo táctico",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/abaten-a-8-presuntos-miembros-de-los-chapitos-tras-enfrentamiento-en-concordia-sinaloa-dos-agresores-fueron-detenidos/",
-    "category": "Estados",
-    "date": "2026-12-06 11:50",
-    "image": "https://www.infobae.com/resizer/v2/JZIESRFOUVDPHP7NANN55MEVWM.jpg?auth=f6c6c25c8b9d86aff695d527f9dd0dcd447d0b640618bf41d1e30cd862cd990d&smart=true&width=1920&height=1080",
-    "title_en": "They abducted 8 suspected members of Los Chapitos after a confrontation at Concordia, Sinaloa: two assailants were arrested",
-    "summary_en": "Marine and SSPC elements secure long arms, an enlarged launch, more than 2,000 cartridges, chargers and tactical equipment"
-  },
-  {
-    "title": "Quién podría ser eliminado de La Mansión VIP 2: pronósticos y sondeos finales de acuerdo a la tabla de posiciones",
-    "summary": "La votación define quién avanza a la última semana del reality, que extiende su transmisión hasta el 13 de diciembre y entrega un premio de 2 millones de pesos",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/quien-podria-ser-eliminado-de-la-mansion-vip-2-pronosticos-y-sondeos-finales-de-acuerdo-a-la-tabla-de-posiciones/",
-    "category": "Política",
-    "date": "2026-12-06 11:50",
-    "image": "https://www.infobae.com/resizer/v2/6BLG73HVJNGQ7IPNZD4OUKGHSE.jpg?auth=5cf34458eef3bf91752985e9ea02afc9ca1c5c644e811be4d44b08c52075174f&smart=true&width=1920&height=1080",
-    "title_en": "Who could be removed from VIP mansion 2: forecasts and final polls according to the position table",
-    "summary_en": "The vote defines who advances to the last week of reality, that extends its transmission to December 13th and gives a prize of 2 million pesos"
-  },
-  {
-    "title": "Chivas vs Monterrey: qué necesita cada equipo para llegar a la final",
-    "summary": "Guadalajara y Rayados disputarán este domingo el segundo boleto a la final, donde ya los espera Cruz Azul",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/chivas-vs-monterrey-que-necesita-cada-equipo-para-llegar-a-la-final/",
-    "category": "Deportes",
-    "date": "2026-12-06 11:45",
-    "image": "https://www.infobae.com/resizer/v2/A2A6HPRKTZDOTI2KPZ5PXXV4GU.jpg?auth=efb6c4f97e206430877ebd79b9c3eb9a019e11237c549b229878481193dc9b04&smart=true&width=2048&height=1365",
-    "title_en": "Chivas vs. Monterrey: What every team needs to get to the final",
-    "summary_en": "Guadalajara and Rayados will fight this Sunday the second ticket to the final, where they are currently awaited by Cruz Azul"
-  },
-  {
-    "title": "Marchan en defensa del INE en varios estados del país; ciudadanos exigen autonomía rumbo a las elecciones de 2027",
-    "summary": "Integrantes de colectivos civiles se movilizan para exigir un organismo electoral independiente, imparcial y ciudadano",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/estados/marchan-en-defensa-del-ine-en-varios-estados-del-pais-ciudadanos-exigen-autonomia-rumbo-a-las-elecciones-de-2027/",
-    "category": "Política",
-    "date": "2026-12-06 11:44",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/2MMBSWXQQ5GQFISYCJ3XVLUB7A.jpeg?auth=5d1277637bc4827bf32fe767ae372731c7868ebe3b6f04eb09f63fdf1f9eeef7&smart=true&width=500",
-    "title_en": "They march to defend the INE in several states of the country and demand autonomy to conduct the 2027 elections",
-    "summary_en": "Civil collective members mobilize to demand an independent, impartial and citizen electoral body"
-  },
-  {
-    "title": "Operativo en Concordia, Sinaloa: Abaten a 8 agresores y detienen a 2 personas ligadas a Los Chapitos",
-    "summary": "Semar y SSPC repelieron una agresión armada en Concordia, Sinaloa; hay dos detenidos, ocho agresores abatidos y armas aseguradas en el operativo.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/estados/2026/12/06/operativo-en-concordia-sinaloa-abaten-a-8-agresores-y-detienen-a-2-personas-ligadas-a-los-chapitos/",
-    "category": "Estados",
-    "date": "2026-12-06 11:43",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/OCShTgWxQH3tYfWvNZgwCS4aQg0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/73FLLE6VZJCGZLWVASWRG6SVSY.jpeg",
-    "title_en": "Operating at Concordia, Sinaloa: Abat 8 assailants and detain 2 people linked to Los Chapitos",
-    "summary_en": "Semar and SSPC retold an armed assault at Concordia, Sinaloa, with two detainees, eight assailants killed and arms secure at the operation."
-  },
-  {
-    "title": "Un grupo reducido de mexicanos protesta frente a la Embajada de México en Madrid por la autonomía del INE",
-    "summary": "Alrededor de 18 personas se concentraron en Madrid para exigir un INE autónomo, en la jornada de Marea Mexicana que incluyó sedes en México y el extranjero",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/un-grupo-reducido-de-mexicanos-protesta-frente-a-la-embajada-de-mexico-en-madrid-por-la-autonomia-del-ine/",
-    "category": "Deportes",
-    "date": "2026-12-06 11:43",
-    "image": "https://www.infobae.com/resizer/v2/H33IY3IIEVDVXNU2XFHC4UBYH4.jpeg?auth=28edf05e6e035087b09706b98dfb50a83722f7c0b61d977d37fc11c28d7f1250&smart=true&width=2752&height=1536",
-    "title_en": "A small group of Mexicans protest at the Mexican Embassy in Madrid about the autonomy of the INE",
-    "summary_en": "About 18 people focused in Madrid to demand an independent INE, at Mas Mexicana's day that included headquarters in Mexico and abroad"
-  },
-  {
-    "title": "Muere Rubén Sánchez Manzo, esposo de Xóchitl Gálvez",
-    "summary": "CIUDAD DE MÉXICO.- Este domingo se dio a conocer el fallecimiento del ingeniero químico Rubén Sánchez Manzo, esposo de la excandidata presidencial Xóchitl Gálvez. A través de sus cuentas institucionales, el Partido Acción Nacional (PAN) lamentó la pérdida y expresó sus condolencias y solidaridad con la exsenadora, así como a sus hijos, familiares y seres […]",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/mexico/2026/12/06/muere-ruben-sanchez-manzo-esposo-de-xochitl-galvez.html",
-    "category": "Estados",
-    "date": "2026-12-06 11:36",
-    "image": "",
-    "title_en": "Reuben Sánchez Manzo, husband of Xóchitl Gálvez dies",
-    "summary_en": "MÉXICO.- The death of the chemical engineer Rubén Sánchez Manzo, husband of former President Xóchitl Gálvez, became known this Sunday. Through its institutional accounts, the National Action Party (PAN) regretted the loss and expressed its condolences and solidarity with the exsenador as well as his children, families and [...]"
-  },
-  {
-    "title": "Dua Lipa y su fin de semana mexicano; paseó por El Chopo y la Biblioteca Vasconcelos",
-    "summary": "La cantante británica no pasó desapercibida, pero sus fans respetaron su espacio",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/espectaculos/dua-lipa-y-su-fin-de-semana-mexicano-paseo-por-el-chopo-y-la-biblioteca-vasconselos/",
-    "category": "Cultura",
-    "date": "2026-12-06 11:35",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/5ROJAIPAXZBW7ENP4FKBUHDJBQ.png?auth=d40699824abc9821d613b7f9b6006bef1805890fb3b37330ea7487b1175320e0&smart=true&width=500",
-    "title_en": "Dua Lipa and his Mexican weekend and she walked through El Chopo and the Vasconcelos Library",
-    "summary_en": "The British singer did not miss but his fans respected his space"
-  },
-  {
-    "title": "Joel Huiqui sueña con el bicampeonato de Cruz Azul al estilo Nacho Trelles; el Turco Mohamed se despide agradecido de Toluca",
-    "summary": "En conferencia de prensa, Huiqui reveló que un libro sobre Nacho Trelles fue una de sus inspiraciones para afrontar la semifinal de vuelta",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/joel-huiqui-suena-con-el-bicampeonato-de-cruz-azul-al-estilo-nacho-trelles-el-turco-mohamed-se-despide-agradecido-de-toluca/",
-    "category": "Cultura",
-    "date": "2026-12-06 11:34",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/QOLCTRK4UZDNBK2F3JAMMBCSHI.jpg?auth=40922c0e2d8bd12ecb8c85826b8e88ecc303c71a606d0cfaa869a527476bfe3a&smart=true&width=500",
-    "title_en": "Joel Huiqui dreams about his Nacho Trelle-style blue cross biampeonate and his best wishes are his thank-you from Toluca",
-    "summary_en": "At a press conference, Huiqui revealed that a book about Nacho Trelles was one of his inspiration to face the semifinal back"
-  },
-  {
-    "title": "Flautas de pavo con mole: cómo preparar esta receta mexicana crujiente y llena de sabor",
-    "summary": "Aprovecha el pavo cocido que tengas en casa y conviértelo en un antojito tradicional acompañado de una salsa espesa, crema, queso y vegetales frescos",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/flautas-de-pavo-con-mole-como-preparar-esta-receta-mexicana-crujiente-y-llena-de-sabor/",
-    "category": "Nación",
-    "date": "2026-12-06 11:32",
-    "image": "https://www.infobae.com/resizer/v2/V2LWEEDO2BCTVLKM6DGLSRYWEA.png?auth=4e717fd9973660fbf8354001a707c74d68630f0e94c461a2bdd010e884b2c22f&smart=true&width=1536&height=1024",
-    "title_en": "Turkey with mole: how to prepare this crispy and flavour-filled Mexican recipe",
-    "summary_en": "Take care of your baked turkey at home and become a traditional crag with a thick sauce, cream, cheese and fresh vegetables"
-  },
-  {
-    "title": "Familias mexicanas recibirán más remesas en Navidad: 54% de los migrantes en EEUU planea aumentar sus envíos",
-    "summary": "La encuesta reveló que las madres son las principales receptoras de las remesas enviadas desde Estados Unidos a México",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/remesas-en-navidad-54-de-hispanos-en-eeuu-planea-enviar-mas-dinero-que-en-2025-pero-a-44-le-cuesta-mas-reunirlo/",
-    "category": "Nación",
-    "date": "2026-12-06 11:31",
-    "image": "https://www.infobae.com/resizer/v2/227N4U4JUNE6XFISBFZBEWUDDY.png?auth=9891ce90ecdd205dcbe354d1c17ebc61078c45268fcde395919b808cd32f3ee1&smart=true&width=2752&height=1536",
-    "title_en": "Mexican families will get more remittances at Christmas: 54% of migrants in the U.S. are planning to increase their shipments",
-    "summary_en": "The survey found that mothers are the main recipients of remittances sent from the U.S. to Mexico"
-  },
-  {
-    "title": "Los Murciélagos: así opera la “Delta Force mexicana” que persigue a los principales capos del narcotráfico",
-    "summary": "La unidad de élite militar utiliza incursiones sigilosas, drones e inteligencia y coordina acciones con agencias estadounidenses, de acuerdo con la publicación, que la ubica en la estrategia federal contra cárteles",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/los-murcielagos-asi-opera-la-delta-force-mexicana-que-persigue-a-los-principales-capos-del-narcotrafico/",
-    "category": "Nación",
-    "date": "2026-12-06 11:17",
-    "image": "https://www.infobae.com/resizer/v2/2ELAYODOU5HWLMLSXJ3FQD5BYQ.png?auth=ad68c3712a68604f54e8e0b98cabbf6b4fffe2ab39e431f926dc6b2ae2c09b8d&smart=true&width=2752&height=1536",
-    "title_en": "The Murcielagos: Thus operates the \"Mexican Delta Force\" that pursues the main capes of drug trafficking",
-    "summary_en": "The military elite unit uses stealth raids, drones and intelligence and coordinates actions with U.S. agencies, as published, that puts them in the federal anti-cartel strategy"
-  },
-  {
-    "title": "Edomex ha logrado operativos de seguridad exitosos en coordinación con la Presidenta Sheinbaum: Secretario Horacio Duarte",
-    "summary": "El Secretario General de Gobierno agradeció la coordinación con la Fuerzas Armadas y autoridades federales en el combate a la delincuencia.Duarte Olivares resaltó la inversión de más de 100 mil millones de pesos en obras públicas en el Plan Integral Oriente",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/politica/edomex-logrado-operativos-seguridad-exitosos-coordinacion-presidenta-sheinbaum-secretario-horacio-duarte-20261206-847533.html",
-    "category": "Economía",
-    "date": "2026-12-06 11:16",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/06/6b159853c1ffb.jpeg",
-    "title_en": "Edomex has achieved successful security operations in co-ordination with President Sheinbaum: Secretary Horacio Duarte",
-    "summary_en": "The Secretary-General of Government expressed his appreciation for his co-ordination with the Armed Forces and federal authorities in fighting crime. Duarte Olivares highlighted the investment of more than 100 billion pesos in public works in the Comprehensive Eastern Plan"
-  },
-  {
-    "title": "En México llevamos nueve años disfrutando a una de las mejores protagonistas de videojuegos de la historia. Arabia Saudita empezó hace solo uno",
-    "summary": "Existen países donde los videojuegos no debutan a tiempo y forma como lo hacen en el resto del mundo. Tal es el caso de territorios como Arabia Saudita , donde, por razones culturales, religiosas y morales, algunos lanzamientos no llegan, lo hacen con cambios o simplemente terminan aterrizando años más tarde. Esto es justo lo que le sucedió a NieR: Automata…",
-    "source": "Xataka México",
-    "url": "https://www.xataka.com.mx/videojuegos/mexico-llevamos-nueve-anos-disfrutando-a-mejores-protagonistas-videojuegos-historia-arabia-saudita-empezo-hace-solo-uno",
-    "category": "Tecnología",
-    "date": "2026-12-06 11:02",
-    "image": "",
-    "title_en": "We have been enjoying one of the best video game actors in Mexico for nine years. Saudi Arabia Started Just One",
-    "summary_en": "There are countries where video games do not depress in time and form as they do in the rest of the world. That's the case with territories such as Saudi Arabia, where, for cultural, religious and moral reasons, some pitchings do not come and do so with changes or simply end up landing years later. That's just what happened to Nier: Auto..."
-  },
-  {
-    "title": "Un millón de mexicanos canceló su seguro de gastos médicos en seis meses: estas son las razones",
-    "summary": "El encarecimiento de la atención médica privada, una inflación médica de hasta 14.5% y los cambios fiscales presionaron el costo de las pólizas",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/un-millon-de-mexicanos-cancelo-su-seguro-de-gastos-medicos-en-seis-meses-estas-son-las-razones/",
-    "category": "Salud",
-    "date": "2026-12-06 10:59",
-    "image": "https://www.infobae.com/resizer/v2/JXT234SZFNE2FDFMXOPICMBRLA.jpg?auth=b813fff27310f0864a631d33923fe4f5c7b8ba65683f44333136757ed6a5cc56&smart=true&width=1920&height=1080",
-    "title_en": "A million Mexicans cancelled their health care insurance in 6 months: these are the reasons",
-    "summary_en": "The increased private care, up to 14.5% and fiscal changes put pressure on the costs of policies"
-  },
-  {
-    "title": "Basura aumenta un 25% durante las fiestas decembrinas en Edomex: legisladores proponen una Navidad verde",
-    "summary": "Una iniciativa en el Congreso del Estado de México propone coordinar a 125 municipios, tres secretarías y el DIF estatal para frenar el aumento de residuos que cada diciembre sube más en la entidad",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/basura-aumenta-un-25-durante-las-fiestas-decembrinas-en-edomex-legisladores-proponen-una-navidad-verde/",
-    "category": "Estados",
-    "date": "2026-12-06 10:50",
-    "image": "https://www.infobae.com/resizer/v2/J4TJH26T5RDXRJ6UZYNG7YDT3U.jpg?auth=056e22443437a92c1952a0448453b18961a320a39b36e91727b4bbf47e67b1c6&smart=true&width=2528&height=1696",
-    "title_en": "Trash increases 25% at Decompines parties at Edomex: Legislators propose a Green Christmas",
-    "summary_en": "An initiative at the Congress of the State of Mexico propose to coordinate 125 municipalities, three secretariats and the state DIF to stop the increase of waste that increases more and more every December in the entity"
-  },
-  {
-    "title": "‘Tell me why’... tan caro: Lista de precios oficiales para concierto de Backstreet Boys en México",
-    "summary": "La lista de los precios de los boletos fue compartida por Ocesa, donde también se publicó el mapa de las zonas.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/06/precios-oficiales-de-los-boletos-para-conciertos-de-backstreet-boys-en-mexico/",
-    "category": "Cultura",
-    "date": "2026-12-06 10:46",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Aw-qJVBrrMIn-gqwH_pjB266lXc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/QZHV3FS6RNA6XPECM2TO647WBU.jpg",
-    "title_en": "'Tell me why '... so expensive: Official prices list for Backstreet Boys concert in Mexico",
-    "summary_en": "The list of ticket prices was shared by ocesa, where the map of the areas was also published."
-  },
-  {
-    "title": "“¡Fuera Morena!”: increpan a Ariadna Montiel en el aeropuerto de Aguascalientes",
-    "summary": "Usuarios gritaron “¡Fuera Morena!” a Ariadna Montiel en el aeropuerto de Aguascalientes antes de su conferencia con Nora Ruvalcaba. Esto se sabe",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/fuera-morena-increpan-a-ariadna-montiel-en-el-aeropuerto-de-aguascalientes/",
-    "category": "Estados",
-    "date": "2026-12-06 10:42",
-    "image": "https://www.infobae.com/resizer/v2/JGJLO5XYO5CT5KLRDZQOW545HA.jpeg?auth=6714f3e67d7e41ffacb42d2cf34b7d766d510d1b8d4035f515ed4a9af759643b&smart=true&width=2730&height=1536",
-    "title_en": "\"Out Brunette!\": increase Ariadna Montiel at Aguascalientes airport",
-    "summary_en": "Users shamed \"Out Morena!\" at Ariadna Montiel at Aguascalientes airport before his conference with Nora Ruvalcaba. That's known"
-  },
-  {
     "title": "Casa Santo Origen, el hotel boutique de Oaxaca con Llave Michelin",
     "summary": "",
     "source": "El Universal",
@@ -512,7 +7,20 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-06 10:34",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ATCKKEOBGNCMVHE3O54CIT37MQ.jpg?auth=31b00fb44036b1e3418ec5d7e000bd11b248f9ead670a0bf409a4afdce288e69&smart=true&width=500",
-    "title_en": "Casa Santo Origen, Oaxaca's boutique hotel with a Michelin key"
+    "title_en": "Casa Santo Origen, Oaxaca's boutique hotel with a Michelin key",
+    "resumen": "Hay lugares que no se visitan, se habitan. En las faldas del cerro de San Felipe del Agua, un barrio arbolado y residencial de Oaxaca que todavía guarda sus edificios y sus tradiciones, se esconde Casa Santo Origen, un hotel boutique de apenas ocho suites que ha logrado algo poco común: ser distinguido durante dos años consecutivos con una Llave Michelin, el reconocimiento que la guía otorga a los hoteles por su servicio, su carácter, su decoración y su cocina, así como las estrellas premian a los restaurantes. Está a unos 15 minutos en auto del centro de la ciudad, lo suficientemente cerca para salir a explorarla y lo suficientemente apartado para que el ruido se quede fuera. Es, además, un refugio solo para adultos, pensado como un microuniverso de calma donde no se aceptan mascotas y cada detalle parece puesto para bajar el ritmo.\n\nLa casa es de cantera amarilla y arquitectura serena, escalonada en tonos terrosos y líneas puras, integrada al paisaje como si siempre hubiera estado ahí. Cada suite lleva el nombre de una región del estado y está decorada con detalles artesanales y piezas de arte únicas, entre luz natural o de acento, texturas, vigas de madera, textiles y bordados oaxaqueños y obras de artistas locales. Hay hamaca en la terraza propia, biblioteca y una alberca de agua salina para pasar la tarde sin prisa. Y en el baño, probablemente, espera una de las sorpresas más bonitas del lugar: una tina de cobre martillado elaborada artesanalmente por maestros de Santa Clara del Cobre, en Michoacán, un objeto que por sí solo cuenta una historia de oficio y de manos expertas.\n\nLa cocina es otro de los motivos para quedarse. El restaurante se llama Entre Sombras y propone una fusión de la gastronomía mediterránea y la oaxaqueña, con cocina abierta y productos que llegan de los Valles Centrales, de la costa y de las huertas cercanas: vegetales, pescados, hoja santa y chiles, además de aceite de oliva, especias, pasta preparada en casa y quesos artesanales. Entre los platos insignia está el fagottini, acompañado de una pasta de ajo con salmón que ya se volvió referencia de la casa, y para compartir al centro de la mesa, las patatas bravas y las croquetas de jamón serrano. El desayuno no se queda atrás: café de altura de Pluma Hidalgo, de la sierra sur, un producto gourmet con denominación de origen reconocido dentro y fuera del país, servido con una pieza de pan recién horneada y miel proveniente de las colmenas del propio hotel. Las opciones van de los chilaquiles con mole negro y pork belly a los huevos con ricotta y espinacas.\n\nCasa Santo Origen nació, de hecho, a partir de una marca de mezcal, y eso se nota en el bar, enfocado principalmente en ese destilado. En una cata guiada pueden probarse sus cinco variedades, espadín, tepeztate, tobalá, mexicano y un ensamble, y también hay cocteles de autor y la posibilidad de pedir una cata de cerveza artesanal. El equipo, además, arma experiencias a la medida: recorridos guiados a zonas arqueológicas, museos y galerías de arte, mezcalerías y pueblos artesanos, servicios de masaje, ceremonias y rituales de purificación, sesiones de sonido con cuencos y tambores y una limpia tradicional zapoteca, una práctica heredada de generaciones, con plantas, agua y el infaltable huevo. Es el tipo de lugar al que se va a descansar y del que se sale con la sensación de haber entendido Oaxaca un poco mejor."
+  },
+  {
+    "title": "‘Tell me why’... tan caro: Lista de precios oficiales para el concierto de Backstreet Boys en México",
+    "summary": "La lista de los precios de los boletos fue compartida por Ocesa, donde también se publicó el mapa de las zonas.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/06/precios-oficiales-de-los-boletos-para-conciertos-de-backstreet-boys-en-mexico/",
+    "category": "Cultura",
+    "date": "2026-12-06 10:34",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Aw-qJVBrrMIn-gqwH_pjB266lXc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/QZHV3FS6RNA6XPECM2TO647WBU.jpg",
+    "title_en": "'Tell me why '... so expensive: Official prices list for Backstreet Boys concert in Mexico",
+    "summary_en": "The list of ticket prices was shared by ocesa, where the map of the areas was also published.",
+    "resumen": "Los Backstreet Boys vuelven a la Ciudad de México y lo hacen con un espectáculo pensado para los que crecieron con ellos: Into The Millennium – Homecoming: Live in Mexico City, una puesta en escena que celebra el legado de una de las bandas pop más grandes de todos los tiempos. Serán dos noches en el Estadio GNP Seguros, el sábado 17 y el domingo 18 de abril de 2027, y hay un dato que vuelve la cita todavía más especial: serán sus únicas presentaciones programadas en Latinoamérica durante 2027. Para miles de fans mexicanos, que llevan años esperando verlos de nuevo en vivo, la cuenta regresiva ya empezó y la primera batalla será conseguir boleto.\n\nLa lista oficial de precios, compartida por Ocesa junto con el mapa de las zonas, deja claro que hay opciones para casi todos los bolsillos, aunque también hay que decirlo: los precios de arriba no son para cualquiera. Las entradas van desde los 1,339 pesos hasta los 14,500 pesos, según la sección. Las zonas más cercanas al escenario, BSB Air Millennium Lounge, cuestan 14,500 pesos, seguidas por Terminal 1999, en 11,160. Las secciones Platino se mueven entre 6,175 y 9,387 pesos, Gold entre 5,307 y 6,369, y GNP entre 4,563 y 6,388. Más atrás, Verde B va de 3,323 a 4,320 pesos, Coca-Cola de 2,703 a 3,324, Verde C de 2,083 a 2,666 y Naranja C de 1,339 a 1,714. Las zonas de Runway, a los lados, cuestan 3,943 pesos, y la admisión general queda en 1,711 pesos, el mismo precio para las personas con discapacidad.\n\nPara quienes buscan una experiencia distinta, también habrá paquetes VIP, y ahí los precios suben bastante más. El paquete BSB Air Millennium Lounge llega a 24,117 pesos, el de Terminal 1999 a 19,073, el de Runway a 11,396 y el de Platino a 11,839. Los precios publicados ya incluyen los cargos por servicio, aunque se suma un cargo único de 50 pesos por el procesamiento de la orden, sin importar cuántos boletos se compren. Es un detalle a tomar en cuenta al hacer cuentas, sobre todo si se compran varias entradas, porque el total final siempre termina siendo un poco más alto que el precio anunciado por zona.\n\nLa venta se hará a través de Ticketmaster y habrá varias oportunidades para conseguir entradas antes de la venta general. La primera será exclusiva para integrantes del club oficial de fans, el Backstreet Army Fan Club, el lunes 7 de diciembre de 2026 a las 9:00 horas. Después llegará la preventa Banamex, el miércoles 9 de diciembre a las 14:00 horas, y la venta general abrirá el jueves 10 de diciembre a las 14:00 horas. Los paquetes VIP también estarán disponibles desde el lunes 7 de diciembre a las 9:00 horas. Con solo dos fechas y una demanda que promete ser enorme, la recomendación es clara: tener la cuenta lista, revisar el mapa de zonas con calma y entrar puntual a la venta que corresponda, porque los mejores lugares suelen volar en minutos."
   },
   {
     "title": "Por qué el penacho de Moctezuma no está en México: los intentos de regresarlo y lo que podría ocurrir en el 2028",
@@ -523,7 +31,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 10:34",
     "image": "https://www.infobae.com/resizer/v2/L23BPDQGJBDDZIRCHW5Z2IHB4Y.jpg?auth=6b53186d30b2577f376c82e29f7eb8f98a306daaa77af8aaa4da0cb643c0763a&smart=true&width=4337&height=2891",
     "title_en": "Why Moctezuma's penacho isn't in Mexico: his attempts to get back and what could have happened in 2028",
-    "summary_en": "The debate resurges after the Austrian presidential candidate Günther Fehlinger-Jahn promised to advance his restitution if his election wins"
+    "summary_en": "The debate resurges after the Austrian presidential candidate Günther Fehlinger-Jahn promised to advance his restitution if his election wins",
+    "resumen": "Es una de las piezas más famosas de la historia de México y, al mismo tiempo, una de las más lejanas: el penacho atribuido a Moctezuma II lleva más de 500 años fuera del país y hoy se exhibe en el Weltmuseum Wien, en Viena, Austria. La razón por la que no está en México no es un capricho, sino un dictamen técnico: los estudios concluyen que moverlo en camión o en avión podría causarle daños irreversibles, y el museo que lo resguarda no tiene un acuerdo para devolverlo ni para prestarlo. El debate volvió a encenderse este diciembre de 2026, cuando el aspirante presidencial austriaco Günther Fehlinger-Jahn prometió impulsar su restitución si gana los comicios de 2028, y la presidenta Claudia Sheinbaum respondió el 4 de diciembre que sería maravilloso que volviera al país, siempre que el traslado no pusiera en riesgo su conservación.\n\nLa historia del objeto es, en buena parte, un misterio. Aparece por primera vez en un inventario de 1596 de las colecciones del archiduque Fernando II del Tirol, en el castillo de Ambras, descrito como un sombrero morisco, un nombre que no revela ni su procedencia ni su función original. Tampoco existen registros concluyentes sobre cómo salió de México: se sabe que tras la conquista de Tenochtitlan, entre 1519 y 1521, numerosos objetos fueron enviados a Europa, pero el tocado no puede identificarse con certeza en las listas conservadas de aquellos envíos. La versión más difundida sostiene que pudo haber llegado entre los obsequios enviados a Carlos V o a través de Hernán Cortés, pero esas hipótesis no han sido comprobadas, por lo que el museo evita afirmar que haya sido propiedad personal de Moctezuma II. A inicios del siglo XIX la pieza fue llevada a Viena; alrededor de 1880 ingresó a las colecciones del entonces Museo de Historia Natural y después pasó al museo etnológico de la Neue Burg, antecedente del actual Weltmuseum Wien. Los especialistas prefieren el término quetzalapanecáyotl, porque la palabra penacho simplifica una manufactura de compleja composición y significado ritual, y en México existe una reproducción elaborada en 1940 que hoy se exhibe en el Museo Nacional de Antropología.\n\nLa razón principal por la que el penacho no puede viajar es material. Está compuesto por plumas de quetzal y de otras aves, fibras, madera, algodón, cuero y elementos metálicos, todos con más de cinco siglos de antigüedad y con reacciones distintas ante los cambios de temperatura, humedad, movimiento y presión. Se sostiene mediante tres redes delicadas reforzadas con varillas de madera, y las plumas verdes de quetzal están cosidas en varios puntos y conectadas entre sí, de modo que cuando una se mueve, arrastra la tensión de las cercanas. Entre 2010 y 2012, México y Austria realizaron un proyecto conjunto para estudiar su historia y su conservación, ante la posibilidad de exhibirlo temporalmente en México. El resultado no abrió la puerta al préstamo: se detectaron al menos 170 rupturas en las 374 plumas largas de quetzal y cerca de 2,000 fragmentos desprendidos, además de roturas en las redes de soporte. El proyecto concluyó que el objeto es extremadamente frágil, y un estudio adicional de la Universidad Tecnológica de Viena determinó que resulta prácticamente imposible trasladarlo por carretera o avión sin exponerlo a vibraciones y golpes que podrían dañarlo.\n\nEl interés del Estado mexicano por recuperar el penacho no es reciente: las gestiones se remontan al menos a la década de 1990, con solicitudes formales de devolución en 1991 y 1998, y en 2011 ambos gobiernos discutieron un posible préstamo temporal, entre ellos un eventual intercambio con la carroza de Maximiliano de Habsburgo, resguardada en México. La evaluación técnica frenó esa posibilidad. Durante el gobierno de Andrés Manuel López Obrador, México reactivó las gestiones para recuperar bienes culturales en el extranjero, y la pieza formó parte de esas conversaciones durante las conmemoraciones de 2021, sin acuerdo. Sheinbaum recordó el 4 de diciembre que México ha realizado gestiones en varias ocasiones y descartó presentar el desacuerdo como un conflicto diplomático. Del otro lado, Fehlinger-Jahn afirmó en octubre que devolvería el penacho si llega a la Presidencia en 2028 y planteó desarrollar una solución científica para transportarlo. Su propuesta, por ahora, carece de ruta jurídica, acuerdo parlamentario, compromiso del museo o posición oficial del Gobierno de Austria, y tampoco ha presentado un estudio técnico que contradiga el dictamen binacional de 2010 a 2012. Su posibilidad depende primero de la elección de 2028, y aun con una victoria, el regreso requeriría una negociación bilateral y un nuevo consenso científico. La discusión enfrenta así dos objetivos que México ha planteado durante décadas: recuperar un bien de su patrimonio cultural y evitar que el proceso destruya las plumas, fibras y redes que han sobrevivido más de 500 años."
   },
   {
     "title": "En 12 días se estrena el nuevo \"Guitar Hero\": Stage Tour Game para PS5 todavía se puede apartar en Amazon",
@@ -534,7 +43,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 10:32",
     "image": "",
     "title_en": "The new \"Guitar Hero\": Stage Tour Game for PS5 can still be moved to Amazon",
-    "summary_en": "One of the most remembered times of the gaming was that of mid2010 that made us feel as if we were rock stars. If you remember Guitar Hero or Rockband with care, then you should have an eye at Stage Tour Game for PS5, the new musical game that's already a few days from launch. You can still put him back at Amazon Mexico for..."
+    "summary_en": "One of the most remembered times of the gaming was that of mid2010 that made us feel as if we were rock stars. If you remember Guitar Hero or Rockband with care, then you should have an eye at Stage Tour Game for PS5, the new musical game that's already a few days from launch. You can still put him back at Amazon Mexico for...",
+    "resumen": "Si creciste en los 2000, probablemente recuerdes la escena: la sala llena de amigos, una guitarra de plástico en las manos y todos coreando frente a la televisión mientras intentaban no fallar ni una nota. Guitar Hero y Rock Band convirtieron los videojuegos musicales en un fenómeno generacional, y aunque esa fiebre se apagó con los años, nunca se olvidó del todo. Ahora, esa era de los instrumentos de plástico está a punto de revivir: Stage Tour Game, el nuevo juego musical para PlayStation 5, se estrena el 18 de diciembre de 2026, es decir, en 12 días, y todavía se puede apartar en Amazon México por 2,999 pesos en su versión con guitarra incluida.\n\nEl paquete que se vende es el Stage Tour Game + Kramer Wireless Guitar Controller Bundle para PlayStation 5, que incluye el juego base con más de 90 canciones licenciadas y la guitarra de plástico para empezar a jugar desde el primer día, con la diferencia de que ahora la guitarra es inalámbrica, sin cables que estorben en plena presentación. El catálogo promete algo para todos los gustos, con bandas como Metallica, The Rolling Stones, Red Hot Chili Peppers, Olivia Rodrigo, blink-182, Paramore, Slipknot y Muse, entre muchas otras, y se podrá jugar tanto en forma cooperativa como en individual y en línea, para armar la banda con amigos aunque cada quien esté en su casa.\n\nApartar el juego tiene una ventaja práctica: si se utiliza una suscripción de Amazon Prime, no se tendrá que pagar hasta que el pedido sea enviado, así que quienes lo reserven ahora aseguran su copia sin desembolsar los 2,999 pesos de inmediato. Es el tipo de compra que se hace con el corazón antes que con la cabeza, porque no se trata solo de un videojuego nuevo, sino de recuperar una sensación: la de sentirse una estrella de rock por una noche, con la guitarra colgando y la sala convertida en escenario.\n\nClaro que conviene tener los pies en la tierra: se trata de una oferta publicada en una sección de descuentos, donde los precios y la disponibilidad están sujetos a cambios sin previo aviso, y los enlaces pueden pertenecer a un programa de afiliado. Si la nostalgia te ganó y quieres revivir las noches de Guitar Hero, este es el momento de apartarlo; en 12 días, la gira arranca y la guitarra inalámbrica estará esperando en la sala."
   },
   {
     "title": "Kenti Robles lanza contundente mensaje; “Todas quieren jugar contra nosotras”",
@@ -545,7 +55,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 10:28",
     "image": "https://www.eluniversal.com.mx/resizer/v2/YPTQ2YXVYZHYZHULD5XA6MY7SI.jpg?auth=b842a4345940d7aacb7be7e3493de65297784fb10ee7e5eb678b0d44c55d749a&smart=true&width=500",
     "title_en": "Keni Robles pounding message, \"They all want to play with us.\"",
-    "summary_en": "The experienced football player values the work of the Mexican Women's Team during the tournament"
+    "summary_en": "The experienced football player values the work of the Mexican Women's Team during the tournament",
+    "resumen": "La Selección Mexicana Femenil se fue del Campeonato de CONCACAF W con un cuarto lugar que sabe a poco, pero también con una certeza que no se tenía hace una década: hoy México compite de tú a tú contra cualquiera. Con dos derrotas seguidas, la última por 3-1 frente a Estados Unidos, el Tricolor cerró su participación en el torneo, y aunque el resultado no era el soñado, el balance tiene una cara luminosa: el único triunfo del certamen, ante Haití, fue crucial para sellar los pases a la Copa del Mundo y a los Juegos Olímpicos de 2028, los dos grandes objetivos que tenía el equipo antes de arrancar el torneo.\n\nLa voz que mejor resume ese sentimiento encontrado es la de Kenti Robles, una de las capitanas del equipo y ex jugadora del Real Madrid, una de las futbolistas más experimentadas del plantel. Al terminar el torneo, Robles habló de un sabor agridulce: por momentos el equipo tuvo el dominio y generó ocasiones, y aunque la derrota dolió, dejó claro que el nivel al que ha llegado México era impensable hace diez años o un poco más. Hoy, dijo en esencia, el Tricolor les compite en todos los aspectos a las potencias, y el camino es seguir creciendo y seguir mejorando. Es una frase que dice mucho del cambio de mentalidad de esta selección: ya no se conforma con participar, ya no se achica ante nadie, y mide su progreso contra las mejores del mundo.\n\nEl mensaje más contundente de Robles, el que dio la vuelta y resume el nuevo carácter del equipo, fue su afirmación de que a nivel global todas las selecciones quieren jugar contra México porque saben que es un hueso duro de roer, un rival incómodo que no regala nada. Y no es una frase al aire: en el mismo torneo, la capitana sostuvo que se ha visto un México que compite, un México con carácter, un México valiente, sin importar quién esté en la cancha, y que se va con muchísima ilusión. Esas palabras, dichas por una jugadora que ha vivido la transformación del futbol femenil mexicano desde dentro, suenan a declaración de principios: este equipo ya no pide permiso para estar en la mesa de las grandes.\n\nEl contexto no es menor. El cuadro, dirigido por Pedro López, tiene por delante un calendario que exige estar en su mejor nivel: el aprendizaje y el crecimiento de este torneo serán vitales para el Mundial de Brasil 2027, cuyo sorteo está muy cerca, y después de 12 años el Tricolor está de regreso en una Copa del Mundo, un logro que por sí solo marca una época. El siguiente año, advierte el propio análisis del torneo, la selección debe estar plena, porque las oportunidades que vienen, el Mundial y luego los Juegos Olímpicos de 2028, son las que definen generaciones. Por ahora, el cuarto lugar en CONCACAF W duele, pero la ilusión que deja Kenti Robles es más grande que la derrota: México ya no es un rival cómodo para nadie, y todas lo saben."
   },
   {
     "title": "En 60 años, México perdió hasta el 90% de sus glaciares sin una ley que los proteja: asi de derritió el hielo del Pico, el Popo y el Izta",
@@ -578,6 +89,17 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 10:22",
     "image": "https://www.infobae.com/resizer/v2/VL67FCKTERFCHHLVQFY2A6JDDA.jpg?auth=66083d85b803d58278e26ae8c2ff9ceffb38ef26029d2124eb70e679a5675f53&smart=true&width=1920&height=1080",
     "title_en": "Tremor today 6 December 2026 in Mexico: Reported earthquake of magnitude 4.0 in Oaxaca"
+  },
+  {
+    "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy domingo 6 de diciembre: cerrado Paseo de la Reforma en ambos sentidos",
+    "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-domingo-6-de-diciembre/",
+    "category": "Nación",
+    "date": "2026-12-06 10:21",
+    "image": "https://www.infobae.com/resizer/v2/5W5BTENXJZFKVPR7BAARLQAWSY.jpg?auth=6b54f2dc21b221a8907d312c5ad5b66f7cc70060a47847c25619930f06753187&smart=true&width=1920&height=1080",
+    "title_en": "EN VIVO) 124; Blocks, accidents and demonstrations today Sunday 6 December: Closed Reformation Paseo in both senses",
+    "summary_en": "Keep up with real-time information about occurring in the Valle de México"
   },
   {
     "title": "Qué hacer gratis hoy domingo 6 de diciembre en CDMX: mercado navideño, feria del calientito y El Cascanueces",
@@ -657,6 +179,17 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "Civil organisations, entrepreneurs and opposition figures are mobilized on 6 December in 45 cities and five abroad"
   },
   {
+    "title": "Marchas y concentraciones en CDMX este 6 de diciembre; diferentes colectivos se movilizarán en distintos puntos de la capital",
+    "summary": "También habrá movilizaciones de familias buscadoras, trabajadores, jubilados y colectivos LGBT+ y cannábicos, así como actividades culturales",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/marchas-y-concentraciones-en-cdmx-este-6-de-diciembre-diferentes-colectivos-se-movilizaran-en-distintos-puntos-de-la-capital/",
+    "category": "Estados",
+    "date": "2026-12-06 09:17",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/6DMENXR6BNAQVOCAHAJXOCZR5Y.jpg?auth=b73046048a2c05cc7a9f08095a40cecb78eb1b8cd9919e14b6e84d3a2b6f809d&smart=true&width=500",
+    "title_en": "March and concentrations at CDMX on 6 December and will be mobilized at different points in the capital",
+    "summary_en": "There will also be mobilization of LGBT + and Cannabics families and cultural activities"
+  },
+  {
     "title": "Gobierno de San Luis Potosí proyecta presupuesto de casi 74,000 millones de pesos para 2027",
     "summary": "La propuesta contempla un incremento del 4.95 por ciento, con recursos destinados a programas sociales, infraestructura, seguridad, salud y educación.",
     "source": "El Economista",
@@ -681,6 +214,28 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "Chivas and Rayados play the pass to the end of the 2026 Opening: here's the schedule and where to see the semifinal back."
   },
   {
+    "title": "Turco Mohamed reconoce dolor por no llevar a Toluca a la final y descarta arrepentimiento por priorizar la Copa Intercontinental",
+    "summary": "Mohamed atribuyó la eliminación de Toluca en las semifinales del Apertura 2026 a la falta de contundencia",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/turco-mohamed-reconoce-dolor-por-no-llevar-a-toluca-a-la-final-y-descarta-arrepentimiento-por-priorizar-la-copa-intercontinental/",
+    "category": "Nación",
+    "date": "2026-12-06 09:09",
+    "image": "https://www.infobae.com/resizer/v2/7CRFKFND7NBQBOLL3BJGB2BNZY.jpg?auth=4fdebf91a768caa18f1aa340c8915e84ceefe1451d76208306c69b0f4ddd8299&smart=true&width=1920&height=1080",
+    "title_en": "Turkey Mohamed Realizes Pain To Don't Take Toluca To Final and Repents Retirement To Prioritize The Intercontinental Cup",
+    "summary_en": "Mohamed attributed the elimination of Toluca at the semifinals of the 2026 Opening to a lack of forceness"
+  },
+  {
+    "title": "EN VIVO | Clima CDMX y resto de México hoy domingo 6 de diciembre: frente frío 11 provocará heladas y evento de Norte",
+    "summary": "Consulta en tiempo real actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en el país",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/en-vivo-clima-cdmx-y-resto-de-mexico-hoy-domingo-6-de-diciembre-frente-frio-11-provocara-heladas-y-evento-de-norte/",
+    "category": "Medio Ambiente",
+    "date": "2026-12-06 09:06",
+    "image": "https://www.infobae.com/resizer/v2/J3IMN6267RAG5G25LYLP4ZG6MU.jpg?auth=623ca954d93f81c4ddb438c84f0bc7d0e55bec7aeb6c7bf7f15fa5344aee4d18&smart=true&width=1920&height=1080",
+    "title_en": "EN VIVO) 124; Climate CDMX and the rest of Mexico today Sunday 6 December: cold front 11 will provoke frost and event from North",
+    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country"
+  },
+  {
     "title": "Los supermercados se preparan para una nueva era: los códigos QR quieren tomar el lugar de los de barras",
     "summary": "Los códigos de barras que durante décadas han servido para cobrar en supermercados podrían dejar de ser la única opción en los empaques. GS1 México impulsa códigos bidimensionales, como los QR, capaces de almacenar datos sobre lote y caducidad, además de identificar cada artículo. La meta internacional es que, p ara finales de 2027, los puntos de venta lean…",
     "source": "Xataka México",
@@ -690,6 +245,17 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "title_en": "The supermarkets are preparing for a new age: QR code wants to place them with bars",
     "summary_en": "The bar code that have been used to collect at supermarkets for decades may have been no longer the only choice for packaging. GS1 Mexico drives two-dimensional codes, such as QR, capable of storing data on batch and expiry as well as identifying each article. The international goal is that, at the end of 2027, points of sale read..."
+  },
+  {
+    "title": "Licencia permanente de CDMX; ¿cómo saber si necesitas presentar el examen?",
+    "summary": "¿Vas a tramitar la licencia permanente de la CDMX? Estas son las personas que deben presentar el examen de manera obligatoria",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/autopistas/como-saber-si-debes-hacer-examen-para-sacar-tu-licencia-permanente/",
+    "category": "Estados",
+    "date": "2026-12-06 09:00",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/XZUXKUJSXFC4XFRMTZI655VDFY.jpeg?auth=65ef9dadb88ed40125c245c54d718dface35ff3e7ec46ecc6338b062e9b4f882&smart=true&width=500",
+    "title_en": "Permanent CDMX leave, how do you know if you need to have an exam?",
+    "summary_en": "Are you going to process the CDMX's permanent license? These are the people who have to submit the examination on an obligatory basis."
   },
   {
     "title": "Las viviendas de entre 56 y 100 metros cuadrados predominan en México",
@@ -714,6 +280,61 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "The discussion will cover businesses, schools and public services, in a context of increased adoption of this technology in the country."
   },
   {
+    "title": "México pide ante la ONU proteger a la marina mercante y garantizar el libre tránsito en el estrecho de Ormuz",
+    "summary": "Héctor Vasconcelos pidió en el Consejo de Seguridad de la ONU proteger a la gente de mar civil y la libre navegación, en un debate presidido por Liberia",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/mexico-pide-ante-la-onu-proteger-a-la-marina-mercante-y-garantizar-el-libre-transito-en-el-estrecho-de-ormuz/",
+    "category": "Nación",
+    "date": "2026-12-06 08:58",
+    "image": "https://www.infobae.com/resizer/v2/6YQ36UR7DBG6RHWKC4ZVDZJA44.jpg?auth=7f10f08cf10277312e3d9634163df2c222419c1c9a637cb868601a756e70f84b&smart=true&width=6000&height=4000",
+    "title_en": "Mexico challenges to the UN to protect the merchant navy and to guarantee free traffic at the Strait of Ormuz",
+    "summary_en": "Héctor Vasconcelos called at the UN Security Council to protect civil seawater and free navigation, at a debate chaired by Liberia"
+  },
+  {
+    "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 6 de diciembre",
+    "summary": "Sigue las noticias más importantes sobre los acontecimientos violentos que ocurren en el país con Infobae México",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-6-de-diciembre/",
+    "category": "Nación",
+    "date": "2026-12-06 08:58",
+    "image": "https://www.infobae.com/resizer/v2/FGSLRRO2JP3B5HKG4JZYNZHR64.jpg?auth=3495323da735c58348251818b406f114f375efa2b6d2cb1c3cbbb9d1470c2336&smart=true&width=800&height=533",
+    "title_en": "_",
+    "summary_en": "Following the most important news about violent events occurring with Infantae Mexico"
+  },
+  {
+    "title": "Operación Enjambre: los municipios del Edomex bajo investigación por presuntos vínculos criminales",
+    "summary": "Las indagatorias han llevado a las autoridades estatales y federales a la captura de más de 28 funcionarios y exservidores públicos de la entidad",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/operacion-enjambre-los-municipios-del-edomex-bajo-investigacion-por-presuntos-vinculos-criminales/",
+    "category": "Ciencia",
+    "date": "2026-12-06 08:58",
+    "image": "https://www.infobae.com/resizer/v2/2UDQDJXLWRBMLJJQTHVOPIZPXA.jpg?auth=0659229fcfd9fe96e51e68c5e8982bee91cb6809b2b1e117ada77e767daac5b6&smart=true&width=1920&height=1280",
+    "title_en": "Operation Injambre: Edomex municipalities under investigation for alleged criminal links",
+    "summary_en": "Inquiries have led state and federal authorities to capture more than 28 public officials and former officials of the entity"
+  },
+  {
+    "title": "Chivas vs Monterrey: Horario y canales para ver EN VIVO la semifinal de vuelta; HOY, domingo 6 de diciembre",
+    "summary": "El Rebaño de Gabriel Milito se enfrenta a los Rayados de Matías Almeyda en el estadio Akron con la obligación de clasificar a la final del Apertura 2026",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/chivas-vs-monterrey-horarios-y-canales-para-ver-en-vivo-la-semifinal-de-vuelta-hoy-domingo-6-de-diciembre/",
+    "category": "Deportes",
+    "date": "2026-12-06 08:42",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/CIBWXUY2QVFPNASFGB2LVUGPQA.jpg?auth=8420867581bd7e4fbfdd06be3c65c4d3ebf7497821b8aa5622c3340a07a42d06&smart=true&width=500",
+    "title_en": "Chivas vs. Monterrey: Calendar and channels to see the semifinal back IN VIVO",
+    "summary_en": "Gabriel Milito's Reband faces the Reds of Matías Almeyda at Akron stage with an obligation to classify at the end of the 2026 Opening"
+  },
+  {
+    "title": "Bruno Mars aparece en la Arena Coliseo de CDMX: así disfrutó de la lucha libre mexicana y las micheladas",
+    "summary": "El cantante estadounidense acude como espectador, acompañado por integrantes de su equipo y seguridad local, para seguir la cartelera sabatina",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/bruno-mars-aparece-en-la-arena-coliseo-de-cdmx-asi-disfruto-de-la-lucha-libre-mexicana-y-las-micheladas/",
+    "category": "Estados",
+    "date": "2026-12-06 08:36",
+    "image": "https://www.infobae.com/resizer/v2/6XZ75VE7CFD7XK556TXYK3XC4Q.jpg?auth=c8f2ea82b5b6ae5661888767025364ed9ffc832b971906ddbdb3b5fc46f89f3a&smart=true&width=1920&height=1080",
+    "title_en": "Bruno Mars appears in CDMX's Coliseum Arena: thus she enjoyed Mexican free fight and michelades",
+    "summary_en": "The American singer goes as a spectator, accompanied by his team and local security, to follow the sabatine billboard"
+  },
+  {
     "title": "Más prácticos: Así era el folleto del Banxico sobre los nuevos pesos, que le quitaron 3 ceros a la moneda",
     "summary": "Como parte de su estrategia para informar sobre los 'nuevos pesos', Banxico puso en circulación un folleto que explicaba la nueva dinámica de la moneda nacional.",
     "source": "El Financiero",
@@ -723,6 +344,17 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/v3a3Q7iFDk6HmwkSFmhXIcqavdU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ECV6DHUJ6BGDVLE76JYLAUW2LM.jpeg",
     "title_en": "More Practical: Thus was the Banxic's brochure about the new pesos, that 3 zeros were taken from the coin",
     "summary_en": "As part of his strategy to report on 'new pesos', Banxico put into circulation a brochure explaining the new dynamics of national currency."
+  },
+  {
+    "title": "Rezago educativo en México: la nueva meta del INEA tras bajar del umbral de la Unesco",
+    "summary": "El INEA informó que el analfabetismo en México es de 3.7%, por debajo del umbral de la Unesco. Ahora busca reducir el rezago en primaria y secundaria",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/rezago-educativo-en-mexico-la-nueva-meta-del-inea-tras-bajar-del-umbral-de-la-unesco/",
+    "category": "Nación",
+    "date": "2026-12-06 08:26",
+    "image": "https://www.infobae.com/resizer/v2/UERD3GPUNVBF3M3X236BAILZSU.png?auth=be4bfec807f1809951e032ebf78d7a9922c8ca649406c4518ae6123bbc276502&smart=true&width=1408&height=768",
+    "title_en": "Educational Rezago in Mexico: INEA's new goal after falling from Unesco's threshold",
+    "summary_en": "INEA reported that illiteracy in Mexico was 3.7%, lower than the Unesco threshold. Now seek to reduce backwardness in primary and secondary"
   },
   {
     "title": "Cárteles ya prestan dinero: Así se apoderan de los microcréditos en Guerrero, Michoacán y Edomex",
@@ -736,6 +368,39 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "In Guerrero, Michoacan and Edomex, criminal groups threaten and abducted financial employees to control the microcredit business."
   },
   {
+    "title": "Navidad gratis en CDMX: dónde están las 27 UTOPÍAS con paseos nevados, villas navideñas y pastorelas",
+    "summary": "La celebración llegará a distintas alcaldías con espectáculos, escenarios temáticos y actividades familiares durante diciembre",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/navidad-gratis-en-cdmx-donde-estan-las-27-utopias-con-paseos-nevados-villas-navidenas-y-pastorelas/",
+    "category": "Estados",
+    "date": "2026-12-06 08:22",
+    "image": "https://www.infobae.com/resizer/v2/W67M72LW45FUTDSJHQ54ZEK3H4.png?auth=af1c9aa58c8dcaa1ac83efc072842ef2a5d42807434f57365f78a1539ea84f15&smart=true&width=2752&height=1536",
+    "title_en": "Free Christmas at CDMX: where are the 27 UTOPIES with snowy walks, Christmas villas and pastors",
+    "summary_en": "The celebration will reach different mayors with shows, thematic scenarios and family activities during December"
+  },
+  {
+    "title": "Agenda Deportiva 6 de diciembre en México: Liga MX, NFL, Premier League, LaLiga y más",
+    "summary": "La Semifinal de vuelta entre Chivas y Rayados se presenta como el partido estelar de la cartelera deportiva",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/agenda-deportiva-6-de-diciembre-en-mexico-liga-mx-nfl-premier-league-laliga-y-mas/",
+    "category": "Deportes",
+    "date": "2026-12-06 08:20",
+    "image": "https://www.infobae.com/resizer/v2/UV46V5CFYJEPZFBXP3XEZGRJNY.jpg?auth=6bd94bf601a8631b43201a81735e3c231675a3ef15cb0ddc1b871e3369ea16e8&smart=true&width=1920&height=1080",
+    "title_en": "Deportivo 6 de diciembre en México: Liga MX, NFL, Premier League, Liga and more",
+    "summary_en": "The Semifinal back between Chivas and Rayados appears as the star party of sports billboard"
+  },
+  {
+    "title": "Clima en Yucatán hoy: calor de hasta 37 grados y lluvias aisladas; se aproxima frente frío",
+    "summary": "El clima en Yucatán para este domingo 6 de diciembre estará marcado por temperaturas muy calurosas, con máximas de hasta 37 grados, cielo de despejado a medio nublado y posibilidad de lluvias ligeras y chubascos aislados durante la tarde, principalmente en el suroeste del estado. Las condiciones estarán asociadas con el ingreso de humedad del […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/merida/2026/12/06/clima-yucatan-hoy-6-diciembre-calor-lluvias-frente-frio-11.html",
+    "category": "Medio Ambiente",
+    "date": "2026-12-06 08:13",
+    "image": "",
+    "title_en": "Climate at Yucatan today: heat up to 37 degrees and clear rain.",
+    "summary_en": "The climate at Yucatan for this Sunday 6 December will be marked by very hot temperatures with up to 37 degrees high, half-clouded clear sky and possibility of light rain and insulates during the afternoon, mainly in the south-west of the state. The conditions will be associated with the moisture intake of [...]"
+  },
+  {
     "title": "Israel Reyes y el historial de dopaje en México: de una suspensión de por vida a un fichaje millonario frustrado",
     "summary": "El caso del defensa del América revive episodios que derivaron en la eliminación de equipos, la cancelación de transferencias millonarias y la suspensión de futbolistas.",
     "source": "El Economista",
@@ -747,6 +412,72 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "The American defense case revives episodes that resulted in equipment disposal, cancellation of million dollars and suspension of football players."
   },
   {
+    "title": "CFE desmiente apagón masivo de 10 horas en 20 municipios de Chiapas: estos serán los cortes de luz por mantenimiento",
+    "summary": "La Comisión Federal de Electricidad precisó que los trabajos en Chiapas serán este domingo, de 01:00 a 11:00 horas, y que las interrupciones en 20 municipios serán escalonadas, no simultáneas ni de diez horas por localidad",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/cfe-desmiente-apagon-masivo-de-10-horas-en-20-municipios-de-chiapas-estos-seran-los-cortes-de-luz-por-mantenimiento/",
+    "category": "Estados",
+    "date": "2026-12-06 07:56",
+    "image": "https://www.infobae.com/resizer/v2/BENRO7NPUFGPTDD2A5PODOYW5I.jpg?auth=63ff363457fd3493b0a569bc01910fdbd3246e6072c618ba0a31dd1d66701b04&smart=true&width=3000&height=2000",
+    "title_en": "CFE denies massive 10 hour blackout in 20 municipalities of Chiapas: these will be the cuts of light for maintenance",
+    "summary_en": "The Federal Electricity Commission stated that jobs in Chiapas will be held this Sunday from 01: 00 to 11: 00 hours and that interruptions in 20 municipalities will be staggered, not simultaneous or ten hours per town"
+  },
+  {
+    "title": "Vacaciones de invierno 2026: SEP confirma cuántos días descansarán los estudiantes y cuándo regresan a clases",
+    "summary": "La SEP fijó el 18 de diciembre como último día de clases antes del receso navideño",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/vacaciones-de-invierno-2026-sep-confirma-cuantos-dias-descansaran-los-estudiantes-y-cuando-regresan-a-clases/",
+    "category": "Nación",
+    "date": "2026-12-06 07:54",
+    "image": "https://www.infobae.com/resizer/v2/DNO5QZQETRE2HJK2FM7M75Q2LY.jpg?auth=7d18cae2bc6a0261687df50f2d21127ac24efb9b3f7104ad00ae62251a5b3608&smart=true&width=1366&height=768",
+    "title_en": "Winter Holidays 2026: SEP confirms how many days the students will rest and when they come back to class",
+    "summary_en": "The SEP set 18 December as the last day of class before Christmas recess"
+  },
+  {
+    "title": "Activan Alerta Amarilla por frío en CDMX: estas siete alcaldías tendrán bajas temperaturas hoy domingo 6 de diciembre",
+    "summary": "El pronóstico meteorológico anticipa una tarde soleada, sin precipitaciones, mientras que para la madrugada del lunes se esperan heladas en las zonas serranas de la capital",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/activan-alerta-amarilla-por-frio-en-cdmx-estas-siete-alcaldias-tendran-bajas-temperaturas-hoy/",
+    "category": "Estados",
+    "date": "2026-12-06 07:42",
+    "image": "https://www.infobae.com/resizer/v2/DRM6GPJECNCEHECIL3AW5KH4BE.png?auth=ec74f979bbd995b3560cd227188878fb990c7504e191405fd903d64bfe9d279d&smart=true&width=1536&height=1024",
+    "title_en": "Yellow alert activated for cold at CDMX: these seven mayors will have low temperatures today Sunday 6 December",
+    "summary_en": "The weather forecast anticipates a sunny afternoon with no precipitations while by the morning of Monday frosts are expected in the Serbian areas of the capital"
+  },
+  {
+    "title": "Superluna Fría de diciembre 2026: cuándo y a qué hora ver la última luna llena del año en México",
+    "summary": "El fenómeno ocurre porque la fase llena coincide con una cercanía de la Luna a la Tierra, conocida como perigeo, lo que hará que luzca más grande y brillante",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/superluna-fria-de-diciembre-2026-cuando-y-a-que-hora-ver-la-ultima-luna-llena-del-ano-en-mexico/",
+    "category": "Nación",
+    "date": "2026-12-06 07:36",
+    "image": "https://www.infobae.com/resizer/v2/Q6UGWJROVBGK3BVLD3QVYYUCIA.png?auth=5e7475f295886a5e1c5ba90c6e50b2cfb316dcba1b4583720d240e8a657eead5&smart=true&width=960&height=540",
+    "title_en": "Fairy Supermoon of December 2026: When and at what time to see the last full moon of the year in Mexico",
+    "summary_en": "The phenomenon occurs because the full phase coincides with a close from the Moon to the Earth, known as perigee, which will make it look bigger and more bright"
+  },
+  {
+    "title": "Agenda cultural HOY domingo 6 de diciembre en CDMX: de Jesse & Joy a Caifanes, conciertos, festivales y exposiciones gratuitas",
+    "summary": "La capital ofrecerá opciones para todos los gustos, desde presentaciones musicales que inauguran nuevas etapas hasta exhibiciones de arte popular y experiencias culinarias",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/agenda-cultural-hoy-domingo-6-de-diciembre-en-cdmx-de-jesse-joy-a-caifanes-conciertos-festivales-y-exposiciones-gratuitas/",
+    "category": "Estados",
+    "date": "2026-12-06 07:33",
+    "image": "https://www.infobae.com/resizer/v2/GD2LXO6TRRD5TB3LECEXDO5PEY.png?auth=027f1835186b4d7e64a08a6775d1764c0e8586cbabc27f74007233abf814ac20&smart=true&width=2752&height=1536",
+    "title_en": "HOY Cultural Agenda Sunday 6 December at CDMX: from Jesse & Joy to Caiapanes, concerts, festivals and free exhibitions",
+    "summary_en": "The capital will offer options for all tastes, from musical presentations that open new phases to popular art exhibitions and culinary experiences"
+  },
+  {
+    "title": "Marcha en defensa del INE hoy 6 de diciembre: ruta, horario y calles afectadas en CDMX",
+    "summary": "La convocatoria pide a la ciudadanía usar prendas de color verde y llevar banderas de México",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/marcha-en-defensa-del-ine-hoy-6-de-diciembre-ruta-horario-y-calles-afectadas-en-cdmx/",
+    "category": "Estados",
+    "date": "2026-12-06 07:29",
+    "image": "https://www.infobae.com/resizer/v2/ZJR56RA5A5CMDH3VOXNS4IYKPQ.jpg?auth=6845ec5c69098e30c7fde5b20ae09b96824e729bad525933dea05bac070426fe&smart=true&width=1920&height=1279",
+    "title_en": "March in defense of the INE today 6 December: route, schedule and affected streets at CDMX",
+    "summary_en": "The call calls for citizens to wear green clothing and wear flags from Mexico"
+  },
+  {
     "title": "Eliminado 15 de ‘Exatlón México’ HOY: ¿Dónde y a qué hora ver el Duelo por la supervivencia EN VIVO?",
     "summary": "El Duelo de eliminación de la semana 15 de 'Exatlón México' tiene a las mujeres del reality show en riesgo de expulsión.",
     "source": "El Financiero",
@@ -756,6 +487,39 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/_ybsAdfOqOPcvqT2lPPBjgYGQ8c=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OAVCK5KMCNFVFECJENGBNLTRGM.jpg",
     "title_en": "Eliminated 15 from 'Exatlón México' HOY: Where and at what time to see the Duel for survival IN VIVO?",
     "summary_en": "The Decompment Duel at week 15 of 'Exatlón México' has reality show women at risk of deportation."
+  },
+  {
+    "title": "El puerto de Veracruz: la probabilidad de lluvia de este 6 de diciembre",
+    "summary": "La ciudad costera se caracteriza por su humedad superior al 70% dependiendo de la época del año y los fenómenos meteorológicos del golfo de México",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/el-puerto-de-veracruz-la-probabilidad-de-lluvia-de-este-6-de-diciembre/",
+    "category": "Estados",
+    "date": "2026-12-06 06:16",
+    "image": "https://www.infobae.com/resizer/v2/3XMEOJE67RCBNFMBZQXQEUOZOU.png?auth=dc9ac459b76944c3a1d9e6182e2c46d3adb30e161938b86baf85989b031e3cf8&smart=true&width=1920&height=1080",
+    "title_en": "The port of Veracruz: The rain probability of this 6 December",
+    "summary_en": "The coastal town is characterized by its moisture above 70% depending on the time of year and the weather events of the Gulf of Mexico"
+  },
+  {
+    "title": "Esta es la última actualización del avance del Metrobús este 6 de diciembre",
+    "summary": "Este medio de transporte cuenta con más de 22 millones de usuarios al año, a los que mueve a través de sus siete líneas",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/esta-es-la-ultima-actualizacion-del-avance-del-metrobus-este-6-de-diciembre/",
+    "category": "Nación",
+    "date": "2026-12-06 06:15",
+    "image": "https://www.infobae.com/resizer/v2/SXB73EBBV5HAPLVOTFND4XVXZA.jpg?auth=670aa0562c35049840f895e7d52702193469805445be194aadddf544e4c7f6e8&smart=true&width=1920&height=1080",
+    "title_en": "That's the last update of Metrobus's advance this 6 December.",
+    "summary_en": "That means of transport includes more than 22 million users a year and moves them through its seven lines"
+  },
+  {
+    "title": "Frente frío 11 y evento de Norte marcarán el clima de este domingo 6 de diciembre en México",
+    "summary": "El Servicio Meteorológico Nacional prevé temperaturas de hasta -10 grados en zonas serranas de Chihuahua y Durango, lluvias fuertes en tres estados y un evento de Norte en las costas de Tamaulipas y Veracruz.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/estados/frente-frio-11-evento-norte-marcaran-clima-domingo-6-diciembre-mexico-20261206-847526.html",
+    "category": "Medio Ambiente",
+    "date": "2026-12-06 06:11",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/01/21/6971868810b6f.png",
+    "title_en": "Cold Front 11 and North event will mark the climate this Sunday 6 December in Mexico",
+    "summary_en": "The National Meteorological Service expects temperatures up to -10 degrees in Serbian areas of Chihuahua and Durango, heavy rains in three states and an event from North on the coasts of Tamaulipas and Veracruz."
   },
   {
     "title": "Chivas vs. Monterrey: horario y dónde ver EN VIVO la semifinal de vuelta del Apertura 2026",
@@ -778,6 +542,105 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/06/6b154b13edb6b.png",
     "title_en": "Blue Cross back to final followed by MX League after 18 years",
     "summary_en": "The Machine killed Toluca 3-2 global and will contest the title of the 2026 Opening against Chivas or Monterrey. It was Antonio Mohamed's last match with the devils at his domestic championship."
+  },
+  {
+    "title": "Cuál es la calidad del aire en CDMX este 6 de diciembre",
+    "summary": "Una pésima calidad de aire y alta presencia de rayos Ultra Violeta puede causar daños en la salud para las personas que realizan actividades al aire libre",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/cual-es-la-calidad-del-aire-en-cdmx-este-6-de-diciembre/",
+    "category": "Salud",
+    "date": "2026-12-06 05:30",
+    "image": "https://www.infobae.com/resizer/v2/7YP5552IMVHBBIX4AAQ7PX4CSA.jpg?auth=8b02676dc49dd203ee0e73cccda22533aaf7d811ea438efffbe724365eca8892&smart=true&width=1456&height=816",
+    "title_en": "What's air quality at CDMX this December 6",
+    "summary_en": "A bad air quality and high presence of Ultra Violet rays can cause health damage to people performing outdoor activities"
+  },
+  {
+    "title": "Precio de la gasolina en Puebla este domingo 6 de diciembre",
+    "summary": "El precio de las gasolinas en México puede cambiar debido a múltiples factores como el tipo de cambio frente al dólar, impuestos e incluso la logística para el traslado",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/precio-de-la-gasolina-en-puebla-este-domingo-6-de-diciembre/",
+    "category": "Estados",
+    "date": "2026-12-06 05:16",
+    "image": "https://www.infobae.com/resizer/v2/NGOMXOHEH5HFPLLVMJCWBF63QM.jpg?auth=3d9dd252e303d70a3c49fa8ad0ad8103dc5fae4895167e03b01a722ced2290f1&smart=true&width=1920&height=1080",
+    "title_en": "Prices of petrol in Puebla this Sunday 6 December",
+    "summary_en": "The price of gasoline in Mexico can change as a result of multiple factors such as the exchange rate versus the dollar, taxes and even logistics for the move"
+  },
+  {
+    "title": "Reciclados en Morena: mayoría expriista en la lista de los elegidos de la 4T",
+    "summary": "Mayoría expriista en la lista de los elegidos de la 4T",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/merida/2026/12/06/reciclados-en-morena-mayoria-expriista-en-la-lista-de-los-elegidos-de-la-4t.html",
+    "category": "Estados",
+    "date": "2026-12-06 05:00",
+    "image": "",
+    "title_en": "Recharged at Brunette: Expriist majority on list of 4T's elected",
+    "summary_en": "Expriist majority on the list of 4T's elected"
+  },
+  {
+    "title": "Migrantes en Yucatán también están expuestos a la trata de personas",
+    "summary": "Migrantes están expuestos a la trata de personas",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/merida/2026/12/06/migrantes-en-yucatan-tambien-estan-expuestos-a-la-trata-de-personas.html",
+    "category": "Estados",
+    "date": "2026-12-06 04:45",
+    "image": "",
+    "title_en": "Migrants in Yucatan are also exposed to human trafficking",
+    "summary_en": "Migrants are exposed to human trafficking"
+  },
+  {
+    "title": "Inseguridad eleva gastos en Yucatán",
+    "summary": "Iniciativa privada demanda certeza para inversiones",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/merida/2026/12/06/inseguridad-eleva-gastos-en-yucatan.html",
+    "category": "Estados",
+    "date": "2026-12-06 04:45",
+    "image": "",
+    "title_en": "Insecurity increases expenses in Yucatan",
+    "summary_en": "Private initiative demand certainty for investments"
+  },
+  {
+    "title": "Precios de la gasolina hoy en Jalisco: Litro de Magna, Premium y Diésel este sábado 5 de diciembre",
+    "summary": "El precio de los carburantes en el país puede cambiar debido a diversos factores como el valor del dólar en el tipo de cambio, impuestos y la logística para el traslado",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/precios-de-la-gasolina-hoy-en-jalisco-litro-de-magna-premium-y-diesel-este-sabado-5-de-diciembre/",
+    "category": "Estados",
+    "date": "2026-12-06 04:17",
+    "image": "https://www.infobae.com/resizer/v2/6NUTLUQRYVHCBJQ7HUJKEHJVOA.jpg?auth=663a3822d70c158a01430fb0aa7acc996edbf6d7a8bd451eaf579c1a42ae4da2&smart=true&width=1920&height=1080",
+    "title_en": "Prices of gasoline today in Jalisco: Litre of Magnma, Premium and Diesel this Saturday, December 5",
+    "summary_en": "The price of fuel in the country can change as a result of a number of factors, such as the value of the dollar in the exchange rate, taxes and logistics for transport"
+  },
+  {
+    "title": "Gasolina en Nuevo León: precio de la magna, premium y diésel este sábado 5 de diciembre",
+    "summary": "El valor de los carburantes en el país puede cambiar debido a múltiples factores como el tipo de cambio frente al dólar, impuestos y la logística para el traslado",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/gasolina-en-nuevo-leon-precio-de-la-magna-premium-y-diesel-este-sabado-5-de-diciembre/",
+    "category": "Estados",
+    "date": "2026-12-06 04:16",
+    "image": "https://www.infobae.com/resizer/v2/HAGRJXU5YJFRHJTUKOO3SXEUAU.jpg?auth=611deb3d672514101c91b67ee35d380161841759da01a480cf7cbcee3431172d&smart=true&width=1920&height=1080",
+    "title_en": "Gasoline in Nuevo León: Magnma price, premium and diesel this Saturday, December 5",
+    "summary_en": "The value of fuel in the country can change as a result of many factors, such as the exchange rate relative to the dollar, taxes and logistics for transport"
+  },
+  {
+    "title": "¿Cuál es el precio de la gasolina hoy sábado 5 de diciembre en Ciudad de México?",
+    "summary": "El costo de los carburantes en el país depende de varios factores, entre ellos los costos de referencia, la carga impositiva y los gastos asociados a la logística de traslado",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/06/cual-es-el-precio-de-la-gasolina-hoy-sabado-5-de-diciembre-en-ciudad-de-mexico/",
+    "category": "Estados",
+    "date": "2026-12-06 04:16",
+    "image": "https://www.infobae.com/resizer/v2/7FSD6LWXONAJFKYGTVPFDIFWFU.jpg?auth=7399177e06f91d15746f9ca9f6e669980d9041f1bc1e432f7817962df3a28e10&smart=true&width=1920&height=1080",
+    "title_en": "What's the price of gasoline today Saturday, December 5th in Mexico City?",
+    "summary_en": "The cost of fuel in the country depends on a number of factors, including reference costs, tax burden and costs associated with transport logistics"
+  },
+  {
+    "title": "Chivas tiene todo a favor para avanzar a la final; recibe hoy a Monterrey en el estadio Akron",
+    "summary": "El Rebaño Sagrado enfrenta al Monterrey con el apoyo de su público en el Akron, con el beneficio de que un empate global lo pone en el duelo por el título",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/chivas-tiene-todo-a-favor-para-avanzar-a-la-final-recibe-hoy-a-monterrey-en-el-estadio-akron/",
+    "category": "Deportes",
+    "date": "2026-12-06 04:14",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/2FD3VN7WDBHUVH3GXMX6AHKUYA.jpg?auth=5a799eaf61926570361d915f6fd2fcb935664c281ebf9a4ba8ec817ab142ed52&smart=true&width=500",
+    "title_en": "Chivas has everything in favor to advance to the final. He welcomes Monterrey today at Akron stage.",
+    "summary_en": "The Holy Reband challenges Monterrey with his public's support at the Akron, with the benefit that a global tie puts him in duel for his title"
   },
   {
     "title": "Develan escultura de Hugo Sánchez en la alcaldía Venustiano Carranza",
@@ -810,7 +673,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "For mallees at Segalmex, Audit filed with FGR two new complaints",
-    "summary_en": "Two years after his last complaint about the Segalmex case, the Federation's Supreme Audit (ASF) submitted two new criminal charges to the Public Prosecutor's Office of the Republic for the misdemeanors found in 2019. With them, the monitoring body accumulates 18 denunciations about the plot of corruption found last year's sexenium: 13 versus Segalmex and..."
+    "summary_en": "Two years after his last complaint about the Segalmex case, the Federation's Supreme Audit (ASF) submitted two new criminal charges to the Public Prosecutor's Office of the Republic for the misdemeanors found in 2019. With them, the monitoring body accumulates 18 denunciations about the plot of corruption found last year's sexenium: 13 versus Segalmex and...",
+    "resumen": "Dos años después de su última denuncia, la Auditoría Superior de la Federación volvió a la carga contra el caso Segalmex: presentó dos nuevas denuncias penales ante la Fiscalía General por los desfalcos detectados en 2019 y ya suma 18 acusaciones en esta trama."
   },
   {
     "title": "Prestan 10 mdp al sistema de aguas de Cuernavaca para aguinaldos",
@@ -821,7 +685,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "They give 10 mdp to the Cuernavaca water system for water",
-    "summary_en": "Cuernavaca, Mor., Cuernavaca's cabildo approved a 10 million pesos loan to the Cuernavaca Potable Water and Seawater System (Sapac) to cover the payment of water and recreational premiums from its workers, despite the regador's criticism about the financial management of the body and the lack of clarity about how soon they will pay back their..."
+    "summary_en": "Cuernavaca, Mor., Cuernavaca's cabildo approved a 10 million pesos loan to the Cuernavaca Potable Water and Seawater System (Sapac) to cover the payment of water and recreational premiums from its workers, despite the regador's criticism about the financial management of the body and the lack of clarity about how soon they will pay back their...",
+    "resumen": "El cabildo de Cuernavaca aprobó prestarle 10 millones de pesos al organismo de agua potable para que pueda pagar aguinaldos y primas vacacionales, una decisión que llegó entre críticas de regidores por el manejo financiero del sistema."
   },
   {
     "title": "Reditan Inés, de Elena Garro",
@@ -832,7 +697,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "Retitan Ines, by Elena Garro",
-    "summary_en": "December 11 commemorates the 104th anniversary of the natal of the storyteller, playwright and poet Elena Garro (1916-1998). In addition to the publication of an illustrated version of The Retirements of the Future (Alfaguara) and the arrival to Mexico from Spain of an annotated and commented edition of the Chair seal. That year, a new..."
+    "summary_en": "December 11 commemorates the 104th anniversary of the natal of the storyteller, playwright and poet Elena Garro (1916-1998). In addition to the publication of an illustrated version of The Retirements of the Future (Alfaguara) and the arrival to Mexico from Spain of an annotated and commented edition of the Chair seal. That year, a new...",
+    "resumen": "A días de conmemorarse 110 años del nacimiento de Elena Garro, su obra vuelve a las librerías: se reedita Inés y llegan a México nuevas ediciones de Los recuerdos del porvenir para celebrar a una de las voces más grandes de las letras mexicanas."
   },
   {
     "title": "Abaten Marina y SSPC a 8 presuntos miembros de facción de Los Chapitos",
@@ -843,7 +709,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "Abatan Marina and SSPC to 8 suspected members of Los Chapitos faction",
-    "summary_en": "Following an armed assault in the municipality of Concordia, Sinaloa, elements of the secretariats of Marina-Marina of Mexico (Semar) and Security and Civil Protection (SSPC), killed eight subjects, allegedly related to the faction of Los Chapitos, from the Sinaloa cartel and two more were arrested in flagranta, the incumbent of the..."
+    "summary_en": "Following an armed assault in the municipality of Concordia, Sinaloa, elements of the secretariats of Marina-Marina of Mexico (Semar) and Security and Civil Protection (SSPC), killed eight subjects, allegedly related to the faction of Los Chapitos, from the Sinaloa cartel and two more were arrested in flagranta, the incumbent of the...",
+    "resumen": "En un enfrentamiento en Concordia, Sinaloa, fuerzas federales abatieron a ocho presuntos integrantes de una facción de Los Chapitos y detuvieron a dos más, luego de repeler una agresión armada."
   },
   {
     "title": "Grupos políticos y ONG de México repudian el vuelo de provocación sobre Cuba",
@@ -854,7 +721,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "Mexico's Political Groups and NGOs Reaping Promising Flight To Cuba",
-    "summary_en": "Political and solidarity organizations in Mexico condemned the incursion of a plane that flew over Havana on Friday and threw leaflets with political content. The Cuban embassy in Cuba spread its pronouncements yesterday on its social networks."
+    "summary_en": "Political and solidarity organizations in Mexico condemned the incursion of a plane that flew over Havana on Friday and threw leaflets with political content. The Cuban embassy in Cuba spread its pronouncements yesterday on its social networks.",
+    "resumen": "Organizaciones políticas y de solidaridad en México condenaron el vuelo de una avioneta que sobrevoló La Habana y arrojó panfletos con contenido político, un acto que la embajada cubana difundió en sus redes sociales como una provocación."
   },
   {
     "title": "Bosques de las Lomas, entre el lujo, un pantalón y el anonimato",
@@ -865,7 +733,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "The forests of Lomas, between luxury, a pant and anonymity",
-    "summary_en": "To walk through the Colony Fromas de las Lomas, located between the mayors Cuajimalpa and Miguel Hidalgo, is as to walk through suburbs with well-drawn streets and curves embraced by nature, with houses that combine the modern architecture of the mid-twentieth century - from floor to ceiling windows, gardens as patio and integrated garages - and the great challenges..."
+    "summary_en": "To walk through the Colony Fromas de las Lomas, located between the mayors Cuajimalpa and Miguel Hidalgo, is as to walk through suburbs with well-drawn streets and curves embraced by nature, with houses that combine the modern architecture of the mid-twentieth century - from floor to ceiling windows, gardens as patio and integrated garages - and the great challenges...",
+    "resumen": "Entre casonas modernas, calles curvas y mucha naturaleza, Bosques de las Lomas esconde una historia de lujo y anonimato en el límite de Cuajimalpa y Miguel Hidalgo: un paseo por una de las colonias más discretas de la capital."
   },
   {
     "title": "México, alfabetizado; INEA va ahora por quienes no han concluido educación básica",
@@ -876,7 +745,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "Mexico, literate and INEA now goes by those who have been without basic education",
-    "summary_en": "Mexico is a literate country, says Armando Contreras Castillo, general director of the National Institute for Adult Education (INEA), as from last September, \"officially, less than 4 percent of the population aged 15 and more in the country cannot read and write.\""
+    "summary_en": "Mexico is a literate country, says Armando Contreras Castillo, general director of the National Institute for Adult Education (INEA), as from last September, \"officially, less than 4 percent of the population aged 15 and more in the country cannot read and write.\"",
+    "resumen": "México ya es oficialmente un país alfabetizado, con menos de 4 por ciento de la población mayor de 15 años sin saber leer ni escribir, y ahora el INEA apunta a quienes aún no concluyen su educación básica."
   },
   {
     "title": "La Máquina despierta ilusión por el bicampeonato; supera 2-0 a Toluca",
@@ -887,7 +757,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "The Machine awakes illusion for the bicampeonate and surpasses 2-0 to Toluca",
-    "summary_en": "The Machine suffered more than two decades without league titles and now it's closer to getting the bicampeate. The Mexican Joel Huiqui Andrade ranked Cruz Azul for his second consecutive campaign as a revelation at the Mx League's bench and as a final after his 3-2 (global) defeat with Toluca at the semifinals of his 2015 Opening tournament."
+    "summary_en": "The Machine suffered more than two decades without league titles and now it's closer to getting the bicampeate. The Mexican Joel Huiqui Andrade ranked Cruz Azul for his second consecutive campaign as a revelation at the Mx League's bench and as a final after his 3-2 (global) defeat with Toluca at the semifinals of his 2015 Opening tournament.",
+    "resumen": "Cruz Azul está a un paso de hacer historia: venció 2-0 a Toluca y, de la mano del técnico mexicano Joel Huiqui, jugará su segunda final consecutiva en busca del bicampeonato, tras más de dos décadas sin títulos de liga."
   },
   {
     "title": "Matan a ex dirigente de CATEM en Coatzacoalcos y a su chofer",
@@ -898,7 +769,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "Kill former CATEM leader at Coatzacoalcos and his chauffeur",
-    "summary_en": "Carlos Soto Vázquez, former regional leader of the Autonomous Confederation of Workers and Employees of Mexico (CATEM) at Coatzacoalcos, Veracruz, and his chauffeur, Adrian Guitar, were finalized yesterday afternoon, information about security sources."
+    "summary_en": "Carlos Soto Vázquez, former regional leader of the Autonomous Confederation of Workers and Employees of Mexico (CATEM) at Coatzacoalcos, Veracruz, and his chauffeur, Adrian Guitar, were finalized yesterday afternoon, information about security sources.",
+    "resumen": "La violencia alcanzó a Coatzacoalcos: el ex dirigente regional de la CATEM, Carlos Soto Vázquez, y su chofer, Adrián Guítar, fueron asesinados la tarde de ayer, confirmaron fuentes de seguridad."
   },
   {
     "title": "Agregadores de pago, claves en la ruta hacia la economía digital",
@@ -909,7 +781,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "Payment aggregators, keys to the path to the digital economy",
-    "summary_en": "One of the great challenges of Mexico's transition to a digital economy is whether the country's ready to leave cash behind and move to virtual payments, particularly those made with debit, credit or commercial cards or those made from a smartphone."
+    "summary_en": "One of the great challenges of Mexico's transition to a digital economy is whether the country's ready to leave cash behind and move to virtual payments, particularly those made with debit, credit or commercial cards or those made from a smartphone.",
+    "resumen": "¿Está México listo para dejar atrás el efectivo? Los agregadores de pago se perfilan como pieza clave en el salto hacia una economía digital, donde las tarjetas y los pagos desde el celular ganan terreno cada día."
   },
   {
     "title": "Álvaro Arreola Ayala*: ¿Qué hacer?",
@@ -920,7 +793,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "Alvaro Arreola Ayala *: What to do?",
-    "summary_en": "The leaders of opposition opposition agencies, mainly of National Action (PAN), the Institutional Revolutionary (PRI) and Unes, who belong to internal oligarchies in their organizations, are first and foremost distinguished by their hatred and contempt for the Mexican people."
+    "summary_en": "The leaders of opposition opposition agencies, mainly of National Action (PAN), the Institutional Revolutionary (PRI) and Unes, who belong to internal oligarchies in their organizations, are first and foremost distinguished by their hatred and contempt for the Mexican people.",
+    "resumen": "En su columna, Álvaro Arreola Ayala lanza una dura crítica a las dirigencias de la oposición, del PAN, el PRI y Somos, a las que acusa de despreciar al pueblo mexicano desde sus oligarquías internas."
   },
   {
     "title": "Se logran 35 acuerdos en el diálogo de la UAM Iztapalapa",
@@ -931,7 +805,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "35 agreements reached at UAM Iztapalapa's dialogue",
-    "summary_en": "At the fifth meeting of unemployed students and authorities at the Iztapalapa Unit at the Universidad Autónoma Metropolitana (UAM), demand was addressed with respect to maintenance of sports infrastructure, equipment and accommodation."
+    "summary_en": "At the fifth meeting of unemployed students and authorities at the Iztapalapa Unit at the Universidad Autónoma Metropolitana (UAM), demand was addressed with respect to maintenance of sports infrastructure, equipment and accommodation.",
+    "resumen": "Tras cinco mesas de diálogo entre estudiantes en paro y autoridades de la UAM Iztapalapa, se alcanzaron 35 acuerdos sobre mantenimiento de la infraestructura deportiva, equipamiento y adecuación de instalaciones."
   },
   {
     "title": "Hadjar logra su primera pole position en la F1",
@@ -942,7 +817,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "Hadjar gets his first pole position at F1",
-    "summary_en": "Abu Dabi., The French Red Bull pilot IsackHadjar, yesterday achieved his first pole stage at Formula 1 after signing his best time at the Abu Dabi Grand Prix's Jumping Session at the Yas Marina circuit. The Mexican Sergio Pérez will leave from his last place with his Cadillac."
+    "summary_en": "Abu Dabi., The French Red Bull pilot IsackHadjar, yesterday achieved his first pole stage at Formula 1 after signing his best time at the Abu Dabi Grand Prix's Jumping Session at the Yas Marina circuit. The Mexican Sergio Pérez will leave from his last place with his Cadillac.",
+    "resumen": "Isack Hadjar, piloto francés de Red Bull, consiguió la primera pole position de su carrera en el Gran Premio de Abu Dabi, mientras el mexicano Sergio Pérez arrancará desde la última posición."
   },
   {
     "title": "Fabiola Mancilla Castillo*: El despertar de la consciencia",
@@ -953,7 +829,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "Fabiola Mancilla Castillo *: The awaking of consciousness",
-    "summary_en": "Matías, a member of the ñuu savi and native to Mixtecapa, in Guerrero, was the victim of excessive use of force by the U.S. border patrol. It all happened at the beginning of October, as his migration journey began after his town, located at La Montañas."
+    "summary_en": "Matías, a member of the ñuu savi and native to Mixtecapa, in Guerrero, was the victim of excessive use of force by the U.S. border patrol. It all happened at the beginning of October, as his migration journey began after his town, located at La Montañas.",
+    "resumen": "Matías, joven del pueblo ñuu savi originario de Guerrero, fue víctima de uso excesivo de la fuerza por parte de la Patrulla Fronteriza durante su travesía migratoria: su historia pone el foco en el despertar de la consciencia frente a la violencia en la frontera."
   },
   {
     "title": "Rechazo de siniestro u omisión en pago, quejas comunes ante Condusef",
@@ -964,7 +841,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "Rejection of claims or mispayments, common claims with Condusef",
-    "summary_en": "The refusal to pay compensation, the breach of contract, the lack of clear cover and excessive time for payment or compensation are the main reasons why insurers have no complete acceptance among the Mexican population."
+    "summary_en": "The refusal to pay compensation, the breach of contract, the lack of clear cover and excessive time for payment or compensation are the main reasons why insurers have no complete acceptance among the Mexican population.",
+    "resumen": "Negarse a pagar una indemnización, incumplir el contrato y tardar demasiado en resolver son las quejas más frecuentes de los mexicanos contra las aseguradoras, según los reclamos que llegan a la Condusef."
   },
   {
     "title": "Mueren aves en 3 cuerpos de agua de Querétaro",
@@ -975,7 +853,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "Fowl die in 3 bodies of water from Querétaro",
-    "summary_en": "Querétaro, Qro., El Colectivo Aves and Territory reported the recent death of at least 40 migratory birds at the border of San Ramón, La Venta and Los Cues, located in an area with the municipalities of Pedro Escobedo, Huimilpan and El Marqués. It considers as a potential cause irregular discharges of waste water from companies..."
+    "summary_en": "Querétaro, Qro., El Colectivo Aves and Territory reported the recent death of at least 40 migratory birds at the border of San Ramón, La Venta and Los Cues, located in an area with the municipalities of Pedro Escobedo, Huimilpan and El Marqués. It considers as a potential cause irregular discharges of waste water from companies...",
+    "resumen": "Al menos 40 aves migratorias murieron en tres bordos de Querétaro y un colectivo ambiental señala como posible causa las descargas en la zona donde colindan Pedro Escobedo, Huimilpan y El Marqués."
   },
   {
     "title": "Pulso de Vida, dispositivo que protege a mujeres violentadas en Jalisco",
@@ -986,7 +865,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "The lung of Life, a device that protects violent women in Jalisco",
-    "summary_en": "The car hit left Guadeloupe Suárez lying amidst the street. His former partner, Pablo César Castañeda Guzman, was trying to kill her in front of his two daughters. With his body pain, his body was dragged and put to safety. Since then, to protect her, the Jalisco authorities have assigned her protective measures and the emergency device."
+    "summary_en": "The car hit left Guadeloupe Suárez lying amidst the street. His former partner, Pablo César Castañeda Guzman, was trying to kill her in front of his two daughters. With his body pain, his body was dragged and put to safety. Since then, to protect her, the Jalisco authorities have assigned her protective measures and the emergency device.",
+    "resumen": "Tras sobrevivir a un intento de feminicidio frente a sus hijas, Guadalupe Suárez vive protegida por el dispositivo Pulso de Vida, la herramienta con la que Jalisco busca cuidar a las mujeres violentadas."
   },
   {
     "title": "Crudo explora la obsesión, el arte y las zonas más grises de la moralidad y la mente",
@@ -997,7 +877,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "Raw explores obsession, art and the most grey zones of morality and mind",
-    "summary_en": "Coatzacoalcos, Ver., The efforts of the first International Film Festival of the Sea (Ficmar) at the port of Coatzacoalcos for presenting unpublished films have resulted with the premiere of Crudo, directed by the Cuban avecindado in Mexico Edgardo González, starring by him, the dapan light Iliana Donatlan, the girl veracruzana..."
+    "summary_en": "Coatzacoalcos, Ver., The efforts of the first International Film Festival of the Sea (Ficmar) at the port of Coatzacoalcos for presenting unpublished films have resulted with the premiere of Crudo, directed by the Cuban avecindado in Mexico Edgardo González, starring by him, the dapan light Iliana Donatlan, the girl veracruzana...",
+    "resumen": "El primer Festival Internacional de Cine del Mar estrenó en Coatzacoalcos Crudo, la cinta del director cubano avecindado en México Edgardo González, que se sumerge en la obsesión, el arte y los rincones más grises de la moralidad y la mente."
   },
   {
     "title": "Así cazan los Lobos de la Guardia Nacional; Fuerza de élite participó en la captura del Chapo Isidro",
@@ -1007,7 +888,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-06 02:00",
     "image": "https://www.eluniversal.com.mx/resizer/v2/W54QGCM5SNGAVH4BMU3Y3JICFA.jpg?auth=6206ae9e32127d27c5ce957625c2f3467de30f88db270a264fb153d1f0aeb5f8&smart=true&width=500",
-    "title_en": "That's how the Lobos of the National Guard hunt. The elite force was involved with the capture of the Isidro Chapo."
+    "title_en": "That's how the Lobos of the National Guard hunt. The elite force was involved with the capture of the Isidro Chapo.",
+    "resumen": "Así operan los Lobos de la Guardia Nacional, la fuerza de élite que participó en la captura del Chapo Isidro: una mirada desde dentro de su guarida y de su forma de trabajar."
   },
   {
     "title": "¿Qué equipos están clasificados a la final del Apertura 2026? Así va la Liguilla AL MOMENTO",
@@ -1018,7 +900,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-05 23:52",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ga6499cuGJG7wPZSPwNfU9rdN8g=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/IWURKZOLRNA5PBH3P6L3P2DGMM.jpg",
     "title_en": "What equipment are classified at the end of the 2026 Opening? That's how the light goes",
-    "summary_en": "When's the final MX League 2026 Opening? There are already tentative dates for back and forth parties and we share with you the details."
+    "summary_en": "When's the final MX League 2026 Opening? There are already tentative dates for back and forth parties and we share with you the details.",
+    "resumen": "La final del Apertura 2026 ya tiene fechas tentativas de ida y vuelta: así va la Liguilla al momento y estos son los equipos que ya tienen su lugar asegurado."
   },
   {
     "title": "¡'La Máquina’ busca el bicampeonato! Cruz Azul vence 2-0 a Toluca y es el primer finalista del Apertura 2026",
@@ -1042,7 +925,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-05 22:39",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/PKtly-XwvHEyvqB_OXFBd8Dd82Q=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/33XBVMR5FJC3ZK3ASDPXWCFQZI.jpg",
     "title_en": "Fernández Norogna claims she has communication with Rubén Rocha: 'I have friendship with him'",
-    "summary_en": "It was at the end of April 2026 that the U.S. Justice Department accused Governor Rubén Rocha and other officials for allegedly being associated with the Sinaloa Cartel."
+    "summary_en": "It was at the end of April 2026 that the U.S. Justice Department accused Governor Rubén Rocha and other officials for allegedly being associated with the Sinaloa Cartel.",
+    "resumen": "Gerardo Fernández Noroña aseguró que mantiene comunicación y amistad con el gobernador Rubén Rocha, acusado por el Departamento de Justicia de Estados Unidos de presuntos vínculos con el Cártel de Sinaloa."
   },
   {
     "title": "Por qué México necesita exportar más autos",
@@ -1053,7 +937,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-05 22:36",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/93UAMDAuVBV8FA6C3gjr0gu-h9E=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/BXCG3PLLDNHLRCRWAY4M7K3SPA.jpg",
     "title_en": "Why Mexico Needs To Export More Cars",
-    "summary_en": "The INEGI figures allow us to measure the difference. The shipowners and autoparty factories bought about 507 billion pesos from providers established in Mexico last year."
+    "summary_en": "The INEGI figures allow us to measure the difference. The shipowners and autoparty factories bought about 507 billion pesos from providers established in Mexico last year.",
+    "resumen": "Exportar más autos es clave para México: las armadoras y las fábricas de autopartes compraron el año pasado 507 mil millones de pesos a proveedores instalados en el país, y ahí está la medida del reto."
   },
   {
     "title": "Este control de XBOX con diseño de DualSense para PS5 ya tiene precio de remate en Amazon México",
@@ -1064,7 +949,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-05 21:30",
     "image": "",
     "title_en": "This XBOX monitoring with DualSense design for PS5 currently has an outage price in Amazon Mexico",
-    "summary_en": "It will always be good to buy different types of accessories for your console, especially if you're just releasing one. With this in mind and thinking about those with an XBOX Series X) 124; S, the Amazon Mexico tent has a very interesting proposal, and that's that Hyperkin The competitor already has an offer price of only 760 pesos...."
+    "summary_en": "It will always be good to buy different types of accessories for your console, especially if you're just releasing one. With this in mind and thinking about those with an XBOX Series X) 124; S, the Amazon Mexico tent has a very interesting proposal, and that's that Hyperkin The competitor already has an offer price of only 760 pesos....",
+    "resumen": "Un control de Xbox con diseño inspirado en el DualSense de PS5 llegó a precio de remate en Amazon México: una opción para quienes juegan en Series X|S y buscan un accesorio distinto."
   },
   {
     "title": "Tras acalorada discusión con Sheinbaum, Maru Campos anuncia reunión con gabinete de seguridad",
@@ -1075,7 +961,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-05 20:11",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/hpJ5tmDezQsLUAyhYE9bwNvkDAE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/PNCLDK3CFBCEPMWVSWFNRD6SOY.jpg",
     "title_en": "Following heated discussion with Sheinbaum, Maru Campos announces meeting with Security Cabinet",
-    "summary_en": "At septtieembre Maru Campos and Claudia Sheinbaum met and both admitted that they raised their voices."
+    "summary_en": "At septtieembre Maru Campos and Claudia Sheinbaum met and both admitted that they raised their voices.",
+    "resumen": "Tras una acalorada discusión con la presidenta Claudia Sheinbaum, la gobernadora Maru Campos anunció una reunión con el gabinete de seguridad, meses después de que ambas admitieran haber alzado la voz en su encuentro de septiembre."
   },
   {
     "title": "CDMX fortalece sus finanzas públicas: proyecta inversión histórica para 2027, menor deuda y ningún nuevo impuesto",
@@ -1129,6 +1016,19 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "The crime does not respect state boundaries and the authorities of the West have been aware of this. That's why they met on December 5 at Nuevo Nayarit, municipality of Bahia de Banderas, to hold the 10th Regional Security Reunion of the West Zone, a meeting headed by Nayarit Governor, Miguel Ángel Navarro Quintero, and that brought together governors and representatives of Aguascalientes, Colima, Guanajuato, Jalisco, Michoacan and Zacatecas, as well as officials of the Army, the Navy and the National Guard and members of the federal security office. The clear aim was to strengthen actions to prevent and combat crime and to agree to extend the co-ordination and operational capacity of the security corporations of the seven entities. It was not a protocolary meeting: it was a work table at which what happened was evaluated and what was following was defined.\n\nDuring the day, the authorities evaluated the progress of the commitments established at previous meetings and defined new actions to address the security challenges facing the region, consistent with the national strategy advanced by President Claudia Sheinbaum. One of the main objectives of the meeting was to strengthen inter-agency collaboration to improve the response capacity of security corporations and to continue crime prevention efforts. The idea is simple to enunciate and difficult to practice: that state police, federal forces and public prosecution work as a single team, sharing information, coordinating operations and responding together as crime crosses from one state to another. The 10th edition of these meetings suggests that the formula, at least as a space for dialogue, has been put into place with time.\n\nGovernor Navarro Quintero reiterated his administration's commitment to maintaining close collaboration with the Government of Mexico and with its neighbours, particularly with a view to protecting the inhabitants of communities at state boundaries and those passing through the regional road network. That point deserves attention: boundaries between states are often the most vulnerable points on the security map. That's where one police officer's jurisdiction ends and that of another police officer begins, crime groups find spaces to move, hide and operate. The same goes for roads that connect to the states, routes through which thousands of people, goods and families move every day. Protecting these corridors and border communities is to a large extent at the heart of regional co-ordination.\n\nThe meeting allowed for continuation of cooperation mechanisms between state and federal governments to jointly address security challenges that transcend the territorial boundaries of each entity. The question that remains, as always after these meetings, is whether the agreements will translate into visible results for people: fewer robberies on the roads, more quiet communities, operations that come on time and corporations that work better together. Security is one of the most important issues of concern to Mexicans, and regional meetings are one of the tools that governments have to face them without every state acting independently. Nayarit headed this tenth issue but the challenge was that of everyone sitting at the table: to turn co-ordination into a daily reality, and not just an agreement signed into a work day.\n\nThe Tenth Meeting was held at a time when inter-state coordination has become a key part of national security strategy and its headquarters, Nuevo Nayarit, in Banderas Bay, brought together authorities from seven different realities but with shared challenges. The presence of officers of the army, the Navy and the National Guard, with members of the federal security office, underlines that the response to crime is no longer an issue of a single level of government but as a joint work. The challenge now will be to measure the progress of these new commitments at the next meetings and, above all, to have the people of the region notice the difference in their daily lives."
   },
   {
+    "title": "¿Aún no tienes tu licencia permanente? CDMX abre macromódulo sin cita; conoce los horarios",
+    "summary": "Ante la alta demanda del trámite, la Semovi habilitó un macromódulo en Ciudad Deportiva Magdalena Mixiuhca, con atención de lunes a domingo.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/videos/aun-tienes-licencia-permanente-cdmx-abre-macromodulo-cita-conoce-horarios-20261205-847505.html",
+    "category": "Estados",
+    "date": "2026-12-05 18:22",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/05/6b14aa79b3c03.webp",
+    "resumen": "Si todavía no tienes tu licencia permanente, hay una nueva opción para tramitarla sin cita. Ante la alta demanda del trámite, la Secretaría de Movilidad habilitó un macromódulo en la Ciudad Deportiva Magdalena Mixhuca, un espacio pensado para atender a más personas y agilizar un trámite que en las últimas semanas ha tenido filas largas y mucha espera. La gran novedad es que no se necesita cita previa y que el módulo atiende de lunes a domingo, lo que abre la puerta a quienes entre semana no pueden faltar al trabajo o a la escuela. Es, en pocas palabras, un intento por poner el trámite al alcance de más gente y en horarios que se ajusten a la vida real de la ciudad. El anuncio llegó en un momento de mucha presión sobre el trámite, porque cada vez que se abre la posibilidad de obtener la licencia permanente, miles de capitalinos se lanzan a buscarla y las oficinas se saturan.\n\nLa licencia permanente tiene un atractivo evidente: es un documento que, una vez obtenido, acompaña al conductor durante años sin necesidad de renovaciones periódicas. Eso explica en parte la avalancha de solicitudes cada vez que se abre la posibilidad de tramitarla, porque miles de personas prefieren resolver el trámite de una vez y olvidarse de fechas de vencimiento y renovaciones. En una ciudad donde el automóvil sigue siendo parte de la vida diaria para millones de familias, contar con la licencia en regla no es un lujo, es una necesidad para moverse, trabajar y cumplir con las obligaciones de tránsito. Para muchos, además, es una cuestión de economía: pagar una sola vez por un documento que dura años resulta más cómodo que estar pendiente de cada renovación, con sus costos y sus vueltas.\n\nUn macromódulo cambia la lógica del trámite. En lugar de oficinas pequeñas con capacidad limitada, se concentra la atención en un solo espacio amplio, con más personal y más ventanillas, lo que debería traducirse en menos tiempo de espera y en una experiencia más ordenada. La ubicación en la Ciudad Deportiva Magdalena Mixhuca, un punto conocido y con buena conectividad en la zona oriente de la capital, también ayuda: es un lugar que mucha gente ubica y al que se puede llegar en transporte público. Y el hecho de abrir también los fines de semana es clave, porque sábado y domingo son los días en los que más personas pueden acudir sin pedir permiso en el trabajo. La Ciudad Deportiva Magdalena Mixhuca es un complejo conocido por los capitalinos, sede de eventos deportivos y de actividades recreativas, y su explanada permite organizar la atención de mucha gente sin que el trámite colapse las oficinas de siempre.\n\nQuien piense ir, conviene que se prepare antes de salir de casa. Lo primero es revisar en los canales oficiales de la Secretaría de Movilidad cuáles son los requisitos y los documentos que se piden para el trámite, para no llegar al módulo y encontrarse con que falta algo. También vale la pena llegar con tiempo, porque la alta demanda no desaparece de un día para otro y las filas pueden seguir siendo largas, sobre todo en los primeros días. Y un consejo que nunca sobra: el trámite se hace directamente en el módulo oficial, sin intermediarios. Con paciencia y los papeles en orden, la licencia permanente puede quedar resuelta en una sola visita. También conviene revisar los horarios de atención del módulo antes de ir, porque pueden variar según la demanda, y considerar que las primeras horas de la mañana suelen ser las más concurridas. Si el trámite se resuelve en una sola visita, el esfuerzo vale la pena: salir del macromódulo con la licencia permanente en la mano es quitarse de encima un pendiente que, de otro modo, vuelve cada pocos años.",
+    "title_en": "Do you have your permanent license yet? CDMX opens macronodular without an appointment and knows the schedule",
+    "summary_en": "Following high demand from the procedure, the Semovi built a macronodule at Magdalena Mixiuhca Sport City with care from Monday to Sunday.",
+    "resumen_en": "If you haven't got your permanent license yet, there's a new choice to conduct without an appointment. Due to the high demand for the procedure, the Secretariat of Mobility authorized a macronodule at Magdalena Mixhura's Deportiva City, a space designed to care for more people and to expedite a procedure that has been long and much awaited in recent weeks. The great novelties are that we have no prior meeting and that the module takes care of from Monday to Sunday, opening the door to those who cannot miss jobs or schools every week. It's, in short, an attempt to put the procedure at the disposal of more people and at times that suit the real life of the city. The announcement came at a time of a great deal of pressure about the procedure, as every time the possibility of obtaining a permanent leave is opened, thousands of capitalists get ready to search and their office gets saturated.\n\nThe permanent license has an obvious attractiveness: it's a document that once obtained goes with the driver for years without regular renewal. That partially explain the avalanche of applications every time the opportunity to conduct them opens up, as thousands of people prefer to solve once and forget about date and renewal. In a town where car remains a part of daily lives for millions of families, to have a license as a rule isn't a luxury, it's a necessity to move, work and fulfill traffic obligations. For many, moreover, it's a matter of economy: to pay once for a document that lasts years is more comfortable than to be pending every renewal with its costs and its turns.\n\nA macromodulus changes the logic of the procedure. Instead of small office with limited capacity, care was focused on a single space with more staff and more windows, leading to less waiting time and more tidy experience. The location at Magdalena Mixhura's Deportiva City, a well known and well connected place in the eastern area of the capital, also helps: it's a place that many people place and can be reached by public transport. And opening up weekends as well is key, because Saturday and Sunday are the days that more people can come with without applying for permission at work. The Magdalena Mixhura sports town is a complex known to the capitalists, headquarters of sports events and recreational activities, and its esplanade allows to organize the care of many people without the procedure to collapse the usual office.\n\nWhoever thinks about going should get ready before they leave his place. First of all, we have to check through the official channels of the Mobility Secretariat what are the requirements and documents requested for processing so as to avoid reaching the module and find something missing. It's also worth arriving with time, because high demand doesn't go away from day to day and rows can still be long, especially in the first few days. And an advice that never remains: the procedure is made directly in the official module, without intermediaries. With patience and with the roles in order, the permanent leave can be decided at a single visit. The care hours of the module should also be reviewed before they go, as they may vary with demand and the first few hours of the morning are usually the most busy. If the procedure is solved with a single visit, the effort's worth: to leave the macromodulus with his permanent leave in his hand is to remove a slope that otherwise returns every few years."
+  },
+  {
     "title": "Incendio en bodega de productos chinos en la colonia Santa María Insurgentes afecta almacén de cacao",
     "summary": "La jefa de Gobierno de la CDMX, Clara Brugada, informó que personal de la Secretaría de Seguridad, la Secretaría de Gestión Integral y Protección Civil llegó al lugar para controlar el incendio.",
     "source": "El Financiero",
@@ -1166,6 +1066,19 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Air quality at CDMX and Edomex EN VIVO: Know if there will be today's Sunday No Circula",
     "summary_en": "The program will be activated today. The environmental authorities suspended phase 1 of the environmental contingency on Friday 4 December.",
     "resumen_en": "After three days breathing with caution, the Metropolitan Zone of Mexico's Valle was finally put down his guard. The Megalópoles Environmental Commission suspended phase 1 of the ozone environmental contingency that had been in place for 53 hours on Friday, 4 December, at 8 p.m. and with this end the extraordinary measures for the 16 mayors of the capital and 59 conurban municipalities of Mexico. The decision came when all monitoring stations registered concentrations under the established limit, enabling them to re-govern the usual restrictions of the Today No Circulates program on Saturday, December 5, without additional cuts that require a contingency. For millions of people who depend on the car to move, it was a respite more than one way.\n\nThe contingency had been activated on the afternoon of Wednesday, 2 December, after three stations in the capital registered high ozone concentrations. The highest, with 167 parts per billion, was measured at the station of the Atmosphere Science Center, at Coyoacan. During the following few days, air remained loaded with a combination of factors that are repeated every season: a high-pressure system that holds back the wind, clear sky and a lot of sun, that are just the ingredients that fire ozone formation. At 3 p.m. Friday, the alert remained valid, but at the end of the afternoon the wind became strong, atmospheric stability conditions that had been advanced with pollutant accumulation were weakened and concentrations began to fall progressively, according to records from Mexico City's Atmospheric Monitoring System.\n\nNevertheless, that the contingency has been lifted doesn't mean that the air's clear. The afternoon of this Saturday, monitoring reported bad air quality at the town hall Tlalpan, Mexico City, and in the Mexiqueses municipalities of Atizapan, Cuautlan Izcalli and Coacalco while in the rest of the capital quality remained acceptable. In the morning, the situation had been more extensive: bad air quality at Azcapotzalco, Benito Juárez, Gustavo A. Madero and Venustiano Carranza, as well as Coacalco, Cuautitlan Izcalli, NezahuAlcoyotl and Tultitlan. That's why the authorities have been recommending to sensitive groups to avoid moderate and vigorous physical activity outside, a warning that sounds routine but matters especially for children, older adults and people with respiratory or heart disease.\n\nThe big question that remained floating throughout Saturday was whether Sunday would have been today's No Circula. The Commission's forecasts have shown that the weakening of the high-pressure system at the centre of the country and increased South wind will help to disperse pollutants and have found low the likelihood that ozone concentrations will require another contingency with their car restrictions. Still, she cautioned that air quality could continue to be bad or bad in some areas. The lesson of these days is known but should be repeated: in the low wind and heat season, ozone easily accumulate in the Valle de México, and what today is a Saturday with an acceptable air can change within hours. That's why monitoring's worth monitoring before we get out and, when the air's heavy, leave the car at home if we can. For those planning their Sunday, the recommendation is as usual these days of unstable air: to review official monitoring before leaving, because today's program No Circula applies in its usual schedule as long as there's no contingency, and any changes are announced with hours of advance. The season at which ozone most easily accumulates usually coincides with months of heat and low rain, as strong sun and weak wind create the perfect conditions for pollutants to get caught up in the Mexico Valley. That's why contingencies, even if they last only a few days, are repeated year after year and that's why they are also worth serious about: reducing car use, preventing burns and care for vulnerable groups isn't just an official recommendation, it's a way for the next contingency to last less hours and to affect fewer people."
+  },
+  {
+    "title": "Licencia permanente en CDMX: esto debes hacer antes de que termine diciembre para obtenerla en 2027",
+    "summary": "El Gobierno capitalino propone ampliar hasta el 30 de abril de 2027 el plazo para concluir el trámite, siempre que los automovilistas cumplan una condición antes de finalizar el año",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/licencia-permanente-cdmx-esto-debes-termine-diciembre-obtenerla-20261205-847502.html",
+    "category": "Estados",
+    "date": "2026-12-05 17:13",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/09/24/6ab59dd9388e5.webp",
+    "resumen": "Si todavía no tienes tu licencia de conducir permanente y el calendario ya te está pisando los talones, hay una noticia que vale la pena leer con calma, porque trae una posible prórroga pero también una condición que no se puede dejar para después. El Gobierno de la Ciudad de México incluyó en el proyecto del Paquete Económico 2027, presentado el 30 de noviembre por la Secretaría de Administración y Finanzas, una propuesta para extender el periodo de expedición de la licencia permanente. La idea es sencilla: quienes hayan pagado los derechos durante 2026 podrían concluir el trámite hasta el 30 de abril de 2027, es decir, contarían con cuatro meses adicionales para completar el procedimiento. Para quienes no han conseguido una cita o no han tenido tiempo de acudir a un módulo en estas últimas semanas del año, esa ventana extra puede ser la diferencia entre tener la licencia o quedarse fuera.\n\nEl punto clave, y el que no admite distracciones, es el pago. De acuerdo con la propuesta, el beneficio solo aplicaría para quienes cubran los 1,500 pesos que cuesta la licencia permanente antes de que termine diciembre de 2026. Es importante entender el matiz: la ampliación no es para pagar después, sino para terminar el trámite después. Quien pague en diciembre y la propuesta se apruebe, tendría hasta finales de abril para concluir el procedimiento; quien no pague en 2026, quedaría fuera de esa posibilidad. Y hay que guardar el comprobante de pago realizado durante 2026, porque será la prueba de que se cumplió con el requisito dentro del plazo. En un trámite donde los papeles lo son todo, ese recibo puede valer tanto como la licencia misma.\n\nPero hay una advertencia que no se puede pasar por alto: hasta el momento, la ampliación es solo una propuesta. Forma parte del Paquete Económico 2027 y deberá ser aprobada por el Congreso de la Ciudad de México para entrar en vigor. Mientras eso no ocurra, la fecha límite vigente para tramitar la licencia permanente sigue siendo el 31 de diciembre de 2026, y realizar el pago en diciembre no garantiza por sí solo que se pueda concluir el procedimiento el próximo año. Es decir, pagar es necesario, pero no suficiente: la prórroga depende de una decisión legislativa que todavía está pendiente. Por eso conviene no dormirse en los laureles ni dar por hecho que el plazo ya se extendió, y al mismo tiempo no dejar pasar diciembre sin hacer el pago, porque es la única forma de quedar dentro de la posible ampliación.\n\nMientras se discute la propuesta, la Secretaría de Movilidad ha habilitado espacios para facilitar la expedición del documento. Desde el 1 de diciembre funciona un macromódulo en la Sala de Armas de Ciudad Deportiva Magdalena Mixiuhca, con acceso por la puerta 7, donde se atiende sin cita de lunes a viernes de 9:00 a 19:00 horas y sábados y domingos de 9:00 a 17:00 horas. También están habilitados los módulos de San Andrés Tetepilco, Acoxpa y Universidad, donde es posible realizar el trámite sin agendar cita previa. El trámite se puede iniciar además en el portal oficial de la licencia permanente de la Ciudad de México, donde se consultan los requisitos. La recomendación práctica es clara: si te interesa la licencia permanente, paga en diciembre, conserva tu comprobante y sigue de cerca la decisión del Congreso, porque entre el pago a tiempo y la aprobación legislativa está la diferencia entre aprovechar la prórroga o quedarse esperando otro año. La licencia permanente ha sido uno de los trámites más demandados de la capital desde su regreso, porque evita la renovación periódica y representa un ahorro a largo plazo para quienes manejan todos los días. Esa demanda es justamente la que ha saturado los módulos y generado largas filas, y la que explica que el gobierno busque una salida ordenada para quienes no alcanzaron a completar el procedimiento en 2026. Si la propuesta se aprueba, miles de automovilistas tendrán cuatro meses más para cerrar su trámite sin perder el beneficio, siempre que hayan hecho el pago en diciembre. La clave está en no confundir la propuesta con una prórroga ya vigente: mientras el Congreso no la apruebe, el plazo oficial sigue siendo el 31 de diciembre, y el pago a tiempo es la única forma de quedar cubierto ante cualquier escenario.",
+    "title_en": "Permanent leave at CDMX: this you have to do before end of December to get it by 2027",
+    "summary_en": "The capital government propose to extend to 30 April 2027 the deadline for completion of the procedure, provided that motorists have a condition before the end of the year",
+    "resumen_en": "If you haven't got your permanent driver's license yet and your schedule's already pounding your heels, there's a news that's worth reading calmly, because it brings a potential extension but also a condition that can't be put aside for later. The Government of Mexico City included a proposal for an extension of the period of issue of a permanent leave in the 2027 economic package submitted by the Secretariat of Administration and Finance on 30 November. The idea was simple: those who had paid the fees for 2026 could complete the procedure up to 30 April 2027, that is, they would have an additional four months to complete the procedure. For those who have been unable to get an appointment or have had time to come to a module these last few weeks of the year, that extra window may be the difference between have a license or stay out.\n\nThe key point and the one that doesn't admit distractions are payment. According to the proposal, the benefit would only apply to those who cover the 1,500 pesos that the permanent leave costs before the end of December 2026. It's important to understand the nuance: an extension isn't to pay later but to complete the procedure later. Those who pay in December and approve the proposal will have till the end of April to complete the procedure and those who do not pay by 2026 will be out of date. And we have to save the payment voucher made during 2026, as it will be proof that the requirement was met by the deadline. In a procedure where the papers are everything, that receipt can be as valid as the license itself.\n\nBut there's a warning that we can't miss: so far, enlargement's just a proposal. It forms part of the 2027 economic package and will have to be approved by the Congress of Mexico City to come into force. Until that happens, the current deadline for processing the permanent leave remains 31 December 2026 and payment in December does not by itself guarantee that the procedure can be completed next year. That is to say, payment is necessary but insufficient: an extension depends on an outstanding legislative decision. That's why we have to avoid falling asleep at the laurels and have to assume that the deadline has been extended and at the same time we have to avoid passing December without making the payment, because that's the only way to be put into an extension.\n\nThe MObility Secretariat has been enabling spaces to facilitate document issuance while currently under discussion. From 1 December, a macronodule operates at Magdalena Mixiuhca's Warm Room with access to door 7, with an unscheduled service from Monday to Friday from 9: 00 to 19: 00 and Saturdays and Sundays from 9: 00 to 17: 00. The modules of San Andrés Tetapilco, Acoxpa and Universidad are also available, where you can conduct the procedure without an earlier quote. The procedure can also be initiated at the official portal of Mexico City's permanent leave, where the requirements are consulted. The practical recommendation is clear: if you are interested in a permanent leave, pay in December, keep your voucher and closely follow the decision of the Congress, because between payment and legislative approval there's the difference between using an extension or waiting for another year. The permanent leave has been one of the capital's most demand-driven actions since its return, as it prevents regular renewal and represents a long-term saving for those who manage every day. That demand was precisely the one that had saturated the modules and generated long rows and that explain that the government was looking for an orderly exit for those who had been unable to complete the procedure by 2026. If the proposal is adopted, thousands of motorists will have four more months to close their proceedings without losing their profit, as long as they have made their payment in December. The key is to avoid confusing the proposal with an extension currently currently in place: as long as Congress doesn't approve it, the official deadline remains at 31 December and payment on time is the only way to get covered under any stage."
   },
   {
     "title": "Nueva variante de COVID-19, ‘hija’ de ómicron: ¿Hay casos en México y cuáles son los síntomas?",
@@ -1207,6 +1120,19 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "The case of Valeria Sánchez, a seven-year-old girl who had been a victim of femicide in Puebla, had been a devastating turn with his mother and his mother's grandfather's detention and had been noted for his alleged responsibility for the crime of human trafficking in forced labour. It's about Nadia Cosme Mancilla and Enrique Cosme Hernández, who were insured this Friday night by agents of the Public Prosecutor's Office, while they were at a funeral agency located at 3 South Avenue and Azucena Street, at South Balcones colony, during the funeral services of the little girl. The detention was conducted as a result of the judicial kit 3801 / 2026 / Puebla, established by the Special Prosecutor's Office to Investigate Offences of Gender Violence against Women. That the capture should occur at an early stage, with families and acquaintances firing the girl, indicates the magnitude of a case in which the people closest to the victim are currently referred to as part of the network that exploited her.\n\nAccording to inquiries, for at least two years Valeria and his 10-year-old half-sister América have been forced by his mother and his mother's grandparents to market sweets in streets and bars in the area of Los Heroes, where they reside. Moreover, both girls were allegedly punished if they did not collect their money, including being locked up without food or light or being put out of their homes. The information from the prosecution draws a picture of sustained exploitation in time, and not an isolated fact: two years of forced labour on the street, with punishments as a method of ensuring that girls met their daily quota. Isabel Mancilla Martínez, a mother's grandmother and a minor's mother, would also be involved with these events, but his detention has been confirmed so far. The investigation, therefore, does not close with these two catches, as the level of participation of each family member remains to be determined.\n\nThese catches have been added to the previous detention of Miguel Ángel N., 38, a watchman noted for the crimes of femicide and disappearance of person, who had allegedly revealed to the authorities the site at San Francisco Ocotlán, municipality of Coronango, where she had left Valeria's remains inside a well. The minor had been reported missing since 1 December, and it was the confession of the alleged femicide that allowed his remains to be found. The case thus includes two lines of research that intersect: on the one hand, the employment of girls by their families and, on the other, the femicide allegedly committed by a man who worked as a watchman. The Office of the Prosecutor-General keeps the investigations open to explain the circumstances under which his death occurred and to determine the potential liability of all persons involved, a process that can still lead to more arrests.\n\nWhat Valeria's case reveals goes beyond a single family and points to a reality that the authorities are well aware of: human trafficking as a form of forced labour often affects girls and boys who are forced to sell at streets and bars, far from school and exposed to all sorts of risks. That girls were punished with imprisonment without food or light when they did not put together the required money talks about a system of monitoring within their own families, where violence did not come from a stranger but from those who had to protect them. While the judicial kit advances and defines the status of the arrested mother and grandfather, the 10-year-old half-sister of Valeria, America, remains a witness and victim of the same exploitation and his protection becomes an immediate priority of the case. Valeria's story, reported as missing on 1 December and found without a living day later, leaves a question that research will have to answer: how many girls today live in similar conditions, selling sweets in the streets of Puebla and throughout the country, without anyone noticing that after that sale there's a crime."
   },
   {
+    "title": "¿Vas al Cruz Azul vs Toluca? Esto debes saber sobre el operativo de seguridad en el Estadio Banorte",
+    "summary": "La SSC desplegará más de 2,000 policías, drones y un helicóptero para garantizar la seguridad de los aficionados; también implementará un dispositivo vial en las inmediaciones del inmueble",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/deportes/vas-cruz-azul-vs-toluca-esto-debes-sobre-operativo-seguridad-estadio-banorte-20261205-847497.html",
+    "category": "Deportes",
+    "date": "2026-12-05 16:24",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/17/6ad430371c3dd.webp",
+    "resumen": "Si vas al partido entre Cruz Azul y Toluca este sábado 5 de diciembre de 2026 en el Estadio Banorte, ubicado en la colonia Santa Úrsula Coapa, alcaldía Coyoacán, más vale que llegues con tiempo y con lo indispensable, porque la Ciudad de México desplegará uno de los operativos de seguridad más grandes que se han visto en un partido de futbol en la capital. La Secretaría de Seguridad Ciudadana pondrá en marcha el operativo «Estadio Seguro» con 2,026 policías, una cifra que por sí sola da una idea de la magnitud del dispositivo: 926 efectivos de la dependencia y 1,100 policías auxiliares, todos movilizados para prevenir delitos, evitar incidentes y proteger la integridad de los aficionados, los trabajadores y el personal del evento. El despliegue comenzará a partir de las 21:00 horas y no se limitará al interior del inmueble, porque también habrá presencia policial en las inmediaciones, en los accesos y en las rutas de llegada y salida del estadio.\n\nEl equipo con el que contará la policía es, por sí mismo, una muestra de cómo se preparan hoy los grandes eventos deportivos en la capital. Para las labores de seguridad y vigilancia, las autoridades dispondrán de 74 vehículos oficiales, 19 motopatrullas, dos grúas, dos drones, una ambulancia del Escuadrón de Rescate y Urgencias Médicas y un helicóptero de la Dirección General de Servicios Aéreos Cóndores, que sobrevolará la zona durante el encuentro. Los policías auxiliares estarán distribuidos en los accesos, las salidas, los pasillos y las zonas de gradas del Estadio Banorte, donde realizarán filtros de seguridad y revisiones preventivas a quienes ingresen. Además, personal de la Subsecretaría de Inteligencia e Investigación Policial realizará recorridos en las inmediaciones del inmueble para prevenir la reventa de boletos, con apoyo de drones de la Unidad Águila, un recurso que se ha vuelto habitual en los partidos de alto riesgo y que permite vigilar desde el aire lo que ocurre en las calles cercanas al estadio.\n\nPero el operativo no solo depende de la policía: los aficionados también tienen su parte. La Secretaría de Seguridad Ciudadana recomienda evitar llevar cinturones, mochilas, objetos de vidrio y punzocortantes, artículos que suelen ser retenidos en los filtros de acceso y que pueden retrasar la entrada al estadio. Además, las autoridades emitieron una serie de recomendaciones que vale la pena tomar en serio: utilizar ropa y calzado cómodos, identificar las salidas y rutas de emergencia, respetar las señalizaciones y las indicaciones del personal de seguridad, acordar un punto de reunión con familiares o amigos, evitar subir a bardas, marquesinas, barandales o templetes, retirarse del lugar ante cualquier situación de riesgo, acudir con el policía más cercano en caso de presenciar o ser víctima de un delito, evitar aglomeraciones, desalojar el inmueble de manera ordenada y verificar que se cuenta con todas las pertenencias antes de retirarse. Son consejos sencillos, pero en un estadio lleno pueden marcar la diferencia entre una noche de fiesta y un problema.\n\nEn materia de movilidad, la Subsecretaría de Control de Tránsito implementará un dispositivo vial en las inmediaciones del Estadio Banorte para agilizar el tránsito de automovilistas y peatones, aunque la dependencia no detalló cierres de calles ni rutas alternativas en su comunicado. Los asistentes podrán consultar información sobre el evento, alternativas viales y solicitudes de auxilio a través de las cuentas oficiales de redes sociales de la Secretaría de Seguridad Ciudadana, y la dependencia invitó a la ciudadanía a utilizar la aplicación «Mi Policía», mediante la cual es posible solicitar apoyo al oficial del cuadrante correspondiente y recibir atención ante una emergencia. Con más de dos mil policías, drones, un helicóptero y un dispositivo vial en marcha, el mensaje de las autoridades es claro: el partido se vivirá con todo el ambiente de una final, pero con un operativo diseñado para que la única preocupación de los aficionados sea lo que pase dentro de la cancha.",
+    "title_en": "Do you go to the Blue Cross vs. Toluca? That's what you have to know about the security operation at Banorte Stadium.",
+    "summary_en": "The SSC will deploy more than 2,000 police, drones and a helicopter to secure amateurs and will also implement a road device in the vicinity of the building",
+    "resumen_en": "If you go to the match between Cruz Azul and Toluca on Saturday, December 5, 2026 at Banorte Stadium, situated at Santa Ursula Coapa colony, Mayor Coyoacan, you better get there with time and with what's necessary, because Mexico City will deploy one of the largest security operations that have been seen at a football match in the capital. The Civil Security Secretariat will launch an operation \"Safe Stadium\" with 2,026 police officers, a figure that itself gives an idea of the magnitude of the device: 926 personnel and 1,100 police assistants, all mobilized to prevent crime, avoid incidents and protect the integrity of amateurs, workers and event personnel. Deployment will start at 9: 00 a.m. and will not be confined to the inside of the building, as police presence will also be available in the vicinity, and at the entrance and exit routes.\n\nThe team with which the police will have to report itself is a sign of how great sports events are currently being prepared in the capital. The authorities will have 74 official vehicles, 19 motor patrols, two cranes, two drones, an ambulance from the Medical Recovery and Emergency Squadron and a helicopter from the General Condors Air Services Section that will be flying over the area during the meeting. The auxiliary police will be distributed at the entrance, exit, corridor and ground areas at Banorte Stadium, where they will conduct safety filters and preventive checks to those entering. Also, police intelligence and research personnel will conduct tours in the vicinity of the property to prevent the resale of tickets with drones from the Eagle Unit, a resource that has become common at high-risk parties and that allows monitoring from the air what happens in the streets near the stadium.\n\nBut the operation isn't just up to police: amateurs have their share as well. The Civil Security Secretariat recommends that we avoid wearing seatbelts, backpacks, glass objects and tipples, items that are often held up in access filters and can delay entry to the stadium. The authorities have also put forward a number of recommendations that are worth serious: to wear comfortable clothing and shoes, to identify emergency departures and routes, to respect the signage and indications of security personnel, to agree to a meeting point with families or friends, to avoid going up to paddes, marquesines, rails or jobs, to withdraw from place at any risk, to come with the nearest police if they witness or are a victim of an crime, to avoid agglomerations, to leave the property in an orderly manner and to verify that all belongings are available before they leave. They are simple advice but at a full stadium they can make a difference between a party night and a problem.\n\nIn terms of mobility, the Sub-Secretariat for Transit Control will implement a road device in the vicinity of the Banorte Stadium to expedite the traffic of motorists and pedestrians, although the Unit did not specify street closures or alternative routes in its communiqué. The attendees will be able to consult information about the event, road alternatives and assistance requests through the official Social Network accounts of the Civil Security Secretariat and the Unit invited the public to use the \"My Police\" application, through which they can request support from the officer of the appropriate Quadrant and get care of an emergency. With more than 2,000 police, drones, a helicopter and a rolling road device, the message from the authorities is clear: the party will live with the whole atmosphere of an end but with an operation designed so that the only care of amateurs will be what happens inside the court."
+  },
+  {
     "title": "México Femenil se queda sin el tercer lugar: Estados Unidos se impone 3-1 en la Concacaf W 2026",
     "summary": "México Femenil perdió 3-1 ante Estados Unidos y terminó en el cuarto lugar del Campeonato Concacaf W 2026.",
     "source": "El Financiero",
@@ -1220,6 +1146,32 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "The Mexican Women's Team aims to close the Concacaf W Championship with a victory with the U.S. at the third place match. Check the time and transmission channels here."
   },
   {
+    "title": "¿Subirá la gasolina en 2027? Sheinbaum anticipa negociaciones con gasolineros en enero",
+    "summary": "Sheinbaum anticipó que en enero se revisarán los acuerdos voluntarios con el sector gasolinero para estabilizar el precio de los combustibles.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/videos/subira-gasolina-2027-sheinbaum-anticipa-negociaciones-gasolineros-enero-20261205-847496.html",
+    "category": "Economía",
+    "date": "2026-12-05 15:59",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/05/6b1488f29f8a9.webp",
+    "resumen": "La pregunta que millones de automovilistas se hacen cada vez que llegan a la gasolinera —¿subirá la gasolina en 2027?— ya tiene una primera respuesta del gobierno, aunque todavía no es definitiva. La presidenta Claudia Sheinbaum adelantó que en enero se revisarán los acuerdos voluntarios con el sector gasolinero para estabilizar el precio de los combustibles, una negociación que será clave para saber cuánto costará llenar el tanque el próximo año. El anuncio lo hizo durante su conferencia matutina del jueves 3 de diciembre, tras informar sobre la renovación del Paquete Contra la Inflación y la Carestía, conocido como PACIC, por seis meses más, y en ese mismo mensaje dejó claro que el tema de los combustibles quedará para el arranque de 2027. «Ya nos tocará en enero. Ojalá podamos seguir manteniendo los precios de la misma manera con acuerdos voluntarios», expresó la mandataria, una frase que resume la estrategia de su gobierno: no imponer un control de precios por decreto, sino sentarse con los empresarios gasolineros y buscar que acepten mantener los precios de referencia de forma voluntaria.\n\nPara entender lo que está en juego hay que mirar el acuerdo que hoy está vigente. El pasado 31 de agosto de 2026, el Gobierno federal y representantes del sector gasolinero renovaron por seis meses la Estrategia Nacional para Estabilizar el Precio de la Gasolina Regular y el Diésel, por lo que el acuerdo se extendería hasta febrero de 2027. De acuerdo con la Secretaría de Hacienda y Crédito Público y la Procuraduría Federal del Consumidor, los precios de referencia establecidos son la gasolina regular, conocida como Magna, por debajo de 24 pesos por litro; el diésel por debajo de 27 pesos por litro; y el diésel en zonas fronterizas por debajo de 25.39 pesos por litro. La estrategia no contempla un precio de referencia para la gasolina Premium y, debido a su carácter voluntario, no representa un control obligatorio de precios para todas las estaciones de servicio, que pueden presentar diferencias dependiendo de sus condiciones operativas, su ubicación y sus costos logísticos. En otras palabras, el acuerdo funciona como un pacto de buena voluntad entre el gobierno y los gasolineros, no como un tope legal que se pueda sancionar.\n\nLa renovación del PACIC anunciada por Sheinbaum forma parte del mismo esfuerzo por contener la inflación y proteger la economía de las familias mexicanas. La presidenta celebró que el pacto permitirá mantener en 910 pesos el costo de 24 productos de la canasta básica sin necesidad de un control de precios, sino por una disposición voluntaria de productores y comercializadores, y destacó que todas las tiendas de autoservicio participan en este acuerdo. Además, la mandataria consideró que, al mantenerse en 910 pesos el precio acumulado de los 24 productos desde 2024, en realidad han bajado, toda vez que no son los mismos 910 pesos de 2024 que en 2026, porque ha habido inflación en este periodo. Es la misma lógica que se aplica a los combustibles: acuerdos voluntarios con los empresarios para que los precios no se disparen, sin que el gobierno tenga que imponer topes por ley. Para facilitar el cumplimiento de estos acuerdos, el Gobierno federal ha implementado varias medidas, como estímulos fiscales al Impuesto Especial sobre Producción y Servicios, la reducción de comisiones por pagos electrónicos, la simplificación de trámites para obtener permisos, el combate al mercado ilícito de hidrocarburos y medidas para mejorar las cadenas de suministro.\n\nLo que todavía no se sabe es lo más importante para el bolsillo: cuáles serán los precios de referencia para los combustibles durante 2027. Aunque la presidenta manifestó su intención de dar continuidad a la estrategia, todavía no confirmó cuáles serán los precios de referencia, y hasta el momento el Gobierno federal no ha anunciado un incremento en los precios de referencia de la gasolina regular y el diésel para 2027. Como antecedente, en diciembre de 2025, las secretarías de Hacienda y Energía informaron que la actualización de este impuesto por inflación para 2026 no afectaría el acuerdo para mantener el precio de la gasolina regular por debajo de los 24 pesos por litro. Sin embargo, las condiciones que prevalecerán durante 2027 dependerán de los acuerdos que alcance el Gobierno federal con los empresarios gasolineros en enero, así como de las medidas fiscales que se implementen para contener los precios. La cita de enero, por tanto, no es un trámite menor: de esa mesa de negociación saldrá la respuesta a la pregunta que hoy se hacen millones de conductores, y de ella dependerá si el precio de la gasolina se mantiene estable o si el 2027 arranca con un nuevo ajuste que se sentirá en cada litro que se cargue en el tanque.",
+    "title_en": "That's how they get their gasoline up by 2027? Sheinbaum anticipates negotiations with petrol stations in January",
+    "summary_en": "Sheinbaum anticipates that voluntary agreements with the gas industry will be revised in January to stabilise fuel prices.",
+    "resumen_en": "The question that million motorists have been asked every time they get to the petrol station - will gasoline get up by 2027? - already has an initial response from the government, but it's still not final. President Claudia Sheinbaum advanced that voluntary agreements with the fuel sector will be reviewed in January to stabilise fuel prices, a negotiation that will be key to knowing how much it will cost to fill the tank next year. The announcement did so at his morning conference on Thursday 3 December after information about the renewal of the Inflation and Loan Package, known as PACIC, for an additional 6 months and at that same message made clear that the issue of fuels will be put to start 2027. \"He'll be with us in January. I wish we can continue to maintain prices with voluntary agreements,\" said the Mandataria, a words that sum up his government's strategy: not to impose a price check by decree but to sit with the airport and seek their acceptance to maintain the reference prices voluntarily.\n\nTo understand what's at stake we have to look at the agreement that's currently in place. On 31 August 2026, the federal Government and representatives of the petrol industry renewed for 6 months the National Strategy to Stablish Regular Gas and Diesel Prices and thus the agreement would extend until February 2027. According to the Ministry of Finance and Public Credit and the Federal Consumer Prosecutor's Office, the established reference prices are regular petrol, known as Magna, at less than 24 pesos per litre, diesel at less than 27 pesos per litre and diesel at border areas at less than 25 39 pesos per litre. The strategy does not cover a reference price for Premium petrol and, as a result of its voluntary nature, does not represent an obligatory price monitoring for all service stations, which may differ depending on their operational conditions, location and logistics costs. In other words, the agreement operates as a pact of good will between the government and the gas stations, not as a legal ceiling that can be punished.\n\nThe renewal of the PACIC announced by Sheinbaum forms part of the same effort to contain inflation and protect the economy of Mexican families. The president welcomed that the pact will allow keeping at 910 pesos the cost of 24 products from the basic basket without a need for price monitoring but with a voluntary disposal of producers and commercialists and emphasized that all self-service stores participate in this agreement. Moreover, the mandataria felt that, with the cumulative price of 24 products since 2024 remaining at 910 pesos, they have actually been reduced as they are not the same 910 pesos from 2024 as in 2026, as there have been inflation in this period. It's the same logic as that applied to fuels: voluntary agreements with entrepreneurs so prices don't get fired, without the government's been forced to enforce bills. To facilitate compliance with these agreements, the federal Government has put in place a number of measures, including fiscal incentives to the Special Tax on Production and Services, the reduction of electronic payment fees, the simplification of clearance procedures, the fight against the illicit market for hydrocarbons and measures to improve supply chains.\n\nWhat remains to be known is most important for the pocket: what will be the reference prices for fuels during 2027. Although the president expressed her intention to continue with the strategy, she did not yet confirm what reference prices will be and so far the federal Government has not announced an increase in reference prices for regular petrol and diesel by 2027. A previous report from the Finance and Energy secretariats in December 2025 stated that an update of this inflation tax by 2026 would have an impact on the agreement to keep the price of regular petrol at less than 24 pesos per litre. The terms and conditions that will prevail during 2027 will depend, however, on the agreements reached by the federal Government with the production companies in January and on the fiscal measures that are put in place to contain prices. The January quote, therefore, isn't a minor procedure: from that negotiating table will come the answer to today's question that millions of drivers have been asked and will depend on them if the price of gasoline remains stable or if 2027 starts with a new setting that will be felt at every liter that's loaded into the tank."
+  },
+  {
+    "title": "Frente frío 11 llega a México: ¿Dónde lloverá y qué estados tendrán temperaturas de -10°C?",
+    "summary": "Frente frío 11 en México: Conoce dónde lloverá, qué estados tendrán temperaturas de -5 grados y dónde podría caer nieve este sábado.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/estados/2026/12/05/frente-frio-11-llega-a-mexico-donde-llovera-y-que-estados-tendran-temperaturas-de-10c/",
+    "category": "Economía",
+    "date": "2026-12-05 15:51",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/4GK0TSr5gF8G4b8TEDEI8USLqWM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/7GHQCKZMCFFNZBWUBZ7OT26LEU.jpg",
+    "resumen": "El invierno se deja sentir con fuerza en el norte del país. El frente frío 11 avanza sobre el noroeste y norte de México este sábado 5 de diciembre y provocará lluvias, chubascos, fuertes rachas de viento y un descenso de las temperaturas que se sentirá sobre todo en las mañanas y las noches. Además, existe la posibilidad de que se registre caída de nieve o aguanieve en zonas serranas de Sonora y Chihuahua, un fenómeno que siempre llama la atención cuando llega diciembre y que obliga a tomar precauciones en las carreteras de montaña. De acuerdo con el pronóstico de la Comisión Nacional del Agua, las condiciones invernales también dejarán temperaturas mínimas de hasta 10 grados bajo cero en regiones montañosas de tres entidades, mientras que otras zonas serranas podrían registrar valores de entre 5 y 0 grados. El ambiente frío a muy frío persistirá durante las mañanas y noches, con posibles heladas al amanecer en entidades de la Mesa del Norte y la Mesa Central, incluido el Valle de México, por lo que el abrigo, las cobijas y el cuidado con los calentadores se vuelven indispensables en estos días.\n\nEl mapa del frío que dibuja el pronóstico es amplio y variado. Las temperaturas más bajas se presentarán en zonas serranas de Baja California, Chihuahua y Durango, donde los termómetros podrían marcar entre 10 y 5 grados bajo cero, con heladas, mientras que también se esperan temperaturas mínimas de 5 a 0 grados en regiones montañosas de Sonora, Estado de México, Puebla y Veracruz. En tanto, las zonas serranas de Zacatecas, Aguascalientes, Michoacán, Ciudad de México, Morelos, Hidalgo, Tlaxcala y Oaxaca podrían registrar temperaturas de entre 0 y 5 grados, también con posibles heladas. Es decir, el frío no se limita al norte: el descenso de temperatura alcanza el centro del país y llega hasta el Valle de México, donde las mañanas amanecerán con ambiente frío y con riesgo de heladas en las zonas altas. El organismo explicó que, además del sistema frontal, una vaguada en altura sobre el occidente del mar Caribe, un canal de baja presión en el noreste y oriente del país, así como el ingreso de humedad del océano Pacífico y el golfo de México, favorecerán las precipitaciones en distintas regiones, un cóctel de sistemas meteorológicos que explica por qué el frente frío 11 trae consigo lluvia, viento y frío al mismo tiempo.\n\nEn cuanto a las lluvias, el frente frío 11 y los otros sistemas ocasionarán intervalos de chubascos, con acumulaciones de 5 a 25 milímetros, en Sonora, Chihuahua, Chiapas, Campeche y Quintana Roo, mientras que se prevén lluvias aisladas, de 0.1 a 5 milímetros, en Baja California Sur, Sinaloa, Durango, Coahuila, Tamaulipas, Veracruz, Oaxaca, Tabasco y Yucatán. En las zonas serranas del norte y noreste de Sonora, así como en el noroeste de Chihuahua, podría presentarse caída de nieve o aguanieve, un aviso que las autoridades suelen acompañar con recomendaciones para quienes transitan por esas carreteras. El viento también será protagonista: se pronostican vientos de 30 a 40 kilómetros por hora, con rachas de 50 a 70 kilómetros por hora, en Sonora, Chihuahua y Durango, y rachas de 40 a 60 kilómetros por hora en Coahuila, Nuevo León y Tamaulipas, debido a vientos de componente sur. El organismo advirtió que las rachas podrían derribar árboles y anuncios publicitarios, y también alertó que los bancos de niebla podrían reducir la visibilidad en carreteras y zonas urbanas, un riesgo adicional para quienes manejan en la madrugada y en las primeras horas de la mañana.\n\nMientras el norte se congela, el sur del país vivirá el contraste opuesto, porque el pronóstico también contempla máximas de 35 a 40 grados en Michoacán, Guerrero, Oaxaca, Chiapas, Campeche y Yucatán, y temperaturas de 30 a 35 grados en Sinaloa, Nayarit, Jalisco, Colima, Nuevo León, Tamaulipas, Veracruz, Tabasco y Quintana Roo. Es el México de los dos climas en un mismo día: nieve en las sierras de Sonora y Chihuahua y calor de playa en las costas del Pacífico y del sureste. En cuanto al oleaje, se esperan alturas de 2.5 a 3.5 metros en la costa occidental de la península de Baja California, y de 1 a 2 metros en las costas de Jalisco y Colima, por lo que las embarcaciones menores deberán tomar precauciones. La Comisión Nacional del Agua señaló que el frente frío 10 dejará de afectar al país y que en el resto del territorio nacional predominará el cielo despejado a parcialmente nublado, sin probabilidad de lluvia. Con el frente frío 11 ya sobre el norte, las recomendaciones son las de siempre en esta temporada: abrigarse bien, proteger a niños y adultos mayores, revisar los calentadores, manejar con precaución por la niebla y estar atentos a los avisos de las autoridades, porque el frío llegó para quedarse unos días.",
+    "title_en": "cold front 11 arrives to Mexico: where will rain and what states will have temperatures of -10 ° C?",
+    "summary_en": "Mexico's cold front 11: Know where it will rain, what states will have temperatures of -5 degrees and where snow could fall this Saturday.",
+    "resumen_en": "Winter can be felt with force in the north. The cold front 11 moves about north and north of Mexico this Saturday, December 5 and will provoke rain, hot spots, high wind and a fall in temperatures that will feel especially in the mornings and nights. Moreover, there is an opportunity for snow and water fall to be recorded in Serbian areas of Sonora and Chihuahua, a phenomenon that always draws attention as soon as December arrives and that requires care on mountain roads. According to the National Water Commission's prognosis, winter conditions will also leave minimum temperatures up to 10 degrees under zero in mountainous regions of 3 entities while other Serbian zones could have values of between 5 and 0 degrees. The cold and cold atmosphere will persist throughout the mornings and nights with potential frying at dawn at the North and Central Tables, including the Valle de México, so that the cover, blankets and care with warmer become necessary these days.\n\nThe cold map that draws the prognosis is broad and varied. The lowest temperatures will be found in Serbian areas of Baja California, Chihuahua and Durango, where thermometers could mark from 10 to 5 degrees low with frosts, while minimum temperatures of 5 to 0 degrees are also expected in mountainous regions of Sonora, Mexico, Puebla and Veracruz. Meanwhile, the Serbian zones of Zacatecas, Aguascalientes, Michoacan, Mexico City, Morelos, Hidalgo, Tlaxcala and Oaxaca could have temperatures of between 0 and 5 degrees and with potential frost. That is, the cold isn't confined to the north: the temperature decline reaches the centre of the country and goes up to the Valle de México, where the mornings will light with cold atmosphere and at risk of frost in high areas. The body explained that, in addition to the frontal system, a pounding high onto the west of the Caribbean Sea, a low-pressure channel in the north-east and north-east of the country, as well as the entrance of moisture from the Pacific and Gulf of Mexico, will favor rainfall in different regions, a cocktail of meteorological systems that explain why cold front 11 brings with them rain, wind and cold at the same time.\n\nIn terms of rain, cold front 11 and other systems will result in hot spots with accumulations of 5 to 25 millimeters, in Sonora, Chihuahua, Chiapas, Campeche and Quintana Roo, while secluded rain from 0.1 to 5 millimeters are expected, in Baja California Sur, Sinaloa, Durango, Coahuila, Tamaulipas, Veracruz, Oaxaca, Tabasco and Yucatan. In the northern and north-eastern Serbian areas of Sonora as well as in the north-west of Chihuahua, snow and water fall could occur, an announcement that authorities often have with recommendations for those passing through these roads. The wind will also be leading: challenges of 30 to 40 km an hour with 50 to 70 km an hour at Sonora, Chihuahua and Durango and 40 to 60 km an hour at Coahuila, Nuevo León and Tamaulipas, due to South component winds. The body cautioned that pits could demolish trees and advertising and also alerted that fog banks could reduce visibility in roads and urban areas, an additional risk to those who run at dawn and early morning.\n\nWhile the north freezes, the south of the country will have the opposite contrast, as the prognosis also includes tipples from 35 to 40 degrees in Michoacan, Guerrero, Oaxaca, Chiapas, Campeche and Yucatan, and temperatures from 30 to 35 degrees in Sinaloa, Nayarit, Jalisco, Colima, Nuevo León, Tamaulipas, Veracruz, Tabasco and Quintana Roo. It's Mexico with both climate at once: snow at the Soras of Sonora and Chihuahua and beach heat at the Pacific and South-Eastern coasts. With regard to waves, heights of 2.5 to 3.5 metres are expected on the western coast of the Baja California peninsula and 1 to 2 metres on the coasts of Jalisco and Colima and minor ships will have to take precautions. The National Commission for Water noted that cold front 10 will cease to have an impact on the country and that in the rest of the national territory clear sky will prevail to partially clouded, with no chance of rain. With the cold front 11 and above the north, the recommendations are as usual this season: get good care, protect children and older adults, review the heaters, run with care by fog and be attentive to authorities' warnings, because the cold came to stay a few days."
+  },
+  {
     "title": "Uber quiere que más conductores usen motos en México y tiene un plan: dar créditos para adquirirlas y cobrar según las horas que manejen",
     "summary": "Uber quiere que más conductores y repartidores utilicen una moto para generar ganancias en México , pero su nueva estrategia tiene una condición particular: mientras más horas trabajen en la plataforma, menos tendrán que pagar por el vehículo. La empresa se alió con Galgo , plataforma de compra y financiamiento de motocicletas en Latinoamérica, para lanzar…",
     "source": "Xataka México",
@@ -1231,6 +1183,19 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Uber wants more drivers to wear motorcycles in Mexico and has a plan: to give credit to buy them and get charged according to their hours",
     "summary_en": "Uber wants more drivers and repairers to use a bike to generate profits in Mexico but his new strategy has a particular condition: the more hours they work on the platform, the less they have to pay for the car. The company allied with Galgo, a platform for buying and financing motorcycles in Latin America, to launch...",
     "resumen_en": "Uber wants more drivers and repairers to wear bikes in Mexico and offers them credit to buy them: the more hours they work on the platform, the less they will pay for the car."
+  },
+  {
+    "title": "Contingencia ambiental: Sancionan a 386 vehículos en CDMX; estas fueron las faltas",
+    "summary": "La contingencia ambiental por ozono dejó 386 vehículos sancionados en la Zona Metropolitana del Valle de México.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/cdmx/2026/12/05/contingencia-ambiental-sancionan-a-386-vehiculos-en-cdmx-estas-fueron-las-faltas/",
+    "category": "Estados",
+    "date": "2026-12-05 13:23",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/pUqpHMmWyMSIXtL3w6DjShoIYeg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/CBYQ2BL5FBHINDGOFMVL6JC6SQ.jpg",
+    "resumen": "La contingencia ambiental por ozono dejó 386 vehículos sancionados en la Zona Metropolitana del Valle de México: estas fueron las faltas.",
+    "title_en": "Environmental Contingency: Sortionan to 386 vehicles at CDMX and these were the faults",
+    "summary_en": "The environmental ozone contingency left 386 vehicles sanctioned in the Metropolitan Zone of Mexico's Valle.",
+    "resumen_en": "The environmental ozone contingency left 386 vehicles punished in the Metropolitan Zone of Mexico's Valle: these were the faults."
   },
   {
     "title": "Amazon está rematando el regalo ideal de Navidad para la cocina: Freidora de aire digital de 6.5L con recetario",
@@ -1309,6 +1274,19 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Prime Offers: Amazon is currently cutting out several LEGO packages for 2026 Christmas gifts in Mexico",
     "summary_en": "The surprises of Amazon Mexico continue as part of the Decembrine Festivals that you can use for Christmas 2026, as its Advent Calendar continues to give about what to talk about, as well as earlier shown from nothing Harry Potter's new Echo Pop, today you can buy several LEGO packages with promotions up to 30% of...",
     "resumen_en": "Amazon's remodeling several LEGO packets with up to 30% promotions for Christmas 2026 gifts: get better before they're done."
+  },
+  {
+    "title": "Mercado Libre está rematando uno de los audífonos más vendidos de Soundcore: más del 50% de descuento y con envío gratis",
+    "summary": "Soundcore no solamente destaca por tener una calidad de audio como pocos, sino que además está abarcando cada vez más el mercado de bocinas y audífonos . De hecho, si están planteando estrenar algo de la marca, te tenemos grandes noticias, ya que Mercado Libre ahora tiene estos sensacionales Soundcore Space One con un precio de remate de solo 969 pesos .…",
+    "source": "Xataka México",
+    "url": "https://www.xataka.com.mx/seleccion/mercado-libre-esta-rematando-uno-audifonos-vendidos-soundcore-50-descuento-envio-gratis",
+    "category": "Economía",
+    "date": "2026-12-04 17:30",
+    "image": "",
+    "resumen": "Mercado Libre tiene en remate los audífonos Soundcore Space One, uno de los más vendidos de la marca, con más de 50% de descuento y envío gratis: solo 969 pesos.",
+    "title_en": "Free Market is cutting out one of Soundcore's best selling hearing aids: more than 50% discount and with free shipping",
+    "summary_en": "Not only does Soundcore have an audio quality as few, but it's also increasingly covering the horn and hearing aids market. In fact, if they're considering some brand starring, we have great news as Free Market now has these sensational Soundcore Space One with an outage price of only 969 pesos....",
+    "resumen_en": "Free market has at its disposal Soundcore Space One hearing aids, one of the best selling of the brand, with more than 50% discount and free shipping: only 969 pesos."
   },
   {
     "title": "Reporte sobre OpenAI arrastra al Nasdaq; el peso cierra en 19.80 por dólar",
@@ -1532,416 +1510,6 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "Before the end of 2026, your bills should be revised: while there are provisions that allow for changes at the time of filing, they should be adjusted in the same fiscal year as the operations."
   },
   {
-    "title": "‘Tell me why’... tan caro: Lista de precios oficiales para el concierto de Backstreet Boys en México",
-    "summary": "La lista de los precios de los boletos fue compartida por Ocesa, donde también se publicó el mapa de las zonas.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/06/precios-oficiales-de-los-boletos-para-conciertos-de-backstreet-boys-en-mexico/",
-    "category": "Cultura",
-    "date": "2026-12-06 10:34",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Aw-qJVBrrMIn-gqwH_pjB266lXc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/QZHV3FS6RNA6XPECM2TO647WBU.jpg",
-    "title_en": "'Tell me why '... so expensive: Official prices list for Backstreet Boys concert in Mexico",
-    "summary_en": "The list of ticket prices was shared by ocesa, where the map of the areas was also published."
-  },
-  {
-    "title": "Marchas y concentraciones en CDMX este 6 de diciembre; diferentes colectivos se movilizarán en distintos puntos de la capital",
-    "summary": "También habrá movilizaciones de familias buscadoras, trabajadores, jubilados y colectivos LGBT+ y cannábicos, así como actividades culturales",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/metropoli/marchas-y-concentraciones-en-cdmx-este-6-de-diciembre-diferentes-colectivos-se-movilizaran-en-distintos-puntos-de-la-capital/",
-    "category": "Estados",
-    "date": "2026-12-06 09:17",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/6DMENXR6BNAQVOCAHAJXOCZR5Y.jpg?auth=b73046048a2c05cc7a9f08095a40cecb78eb1b8cd9919e14b6e84d3a2b6f809d&smart=true&width=500",
-    "title_en": "March and concentrations at CDMX on 6 December and will be mobilized at different points in the capital",
-    "summary_en": "There will also be mobilization of LGBT + and Cannabics families and cultural activities"
-  },
-  {
-    "title": "Turco Mohamed reconoce dolor por no llevar a Toluca a la final y descarta arrepentimiento por priorizar la Copa Intercontinental",
-    "summary": "Mohamed atribuyó la eliminación de Toluca en las semifinales del Apertura 2026 a la falta de contundencia",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/turco-mohamed-reconoce-dolor-por-no-llevar-a-toluca-a-la-final-y-descarta-arrepentimiento-por-priorizar-la-copa-intercontinental/",
-    "category": "Nación",
-    "date": "2026-12-06 09:09",
-    "image": "https://www.infobae.com/resizer/v2/7CRFKFND7NBQBOLL3BJGB2BNZY.jpg?auth=4fdebf91a768caa18f1aa340c8915e84ceefe1451d76208306c69b0f4ddd8299&smart=true&width=1920&height=1080",
-    "title_en": "Turkey Mohamed Realizes Pain To Don't Take Toluca To Final and Repents Retirement To Prioritize The Intercontinental Cup",
-    "summary_en": "Mohamed attributed the elimination of Toluca at the semifinals of the 2026 Opening to a lack of forceness"
-  },
-  {
-    "title": "Licencia permanente de CDMX; ¿cómo saber si necesitas presentar el examen?",
-    "summary": "¿Vas a tramitar la licencia permanente de la CDMX? Estas son las personas que deben presentar el examen de manera obligatoria",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/autopistas/como-saber-si-debes-hacer-examen-para-sacar-tu-licencia-permanente/",
-    "category": "Estados",
-    "date": "2026-12-06 09:00",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/XZUXKUJSXFC4XFRMTZI655VDFY.jpeg?auth=65ef9dadb88ed40125c245c54d718dface35ff3e7ec46ecc6338b062e9b4f882&smart=true&width=500",
-    "title_en": "Permanent CDMX leave, how do you know if you need to have an exam?",
-    "summary_en": "Are you going to process the CDMX's permanent license? These are the people who have to submit the examination on an obligatory basis."
-  },
-  {
-    "title": "México pide ante la ONU proteger a la marina mercante y garantizar el libre tránsito en el estrecho de Ormuz",
-    "summary": "Héctor Vasconcelos pidió en el Consejo de Seguridad de la ONU proteger a la gente de mar civil y la libre navegación, en un debate presidido por Liberia",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/mexico-pide-ante-la-onu-proteger-a-la-marina-mercante-y-garantizar-el-libre-transito-en-el-estrecho-de-ormuz/",
-    "category": "Nación",
-    "date": "2026-12-06 08:58",
-    "image": "https://www.infobae.com/resizer/v2/6YQ36UR7DBG6RHWKC4ZVDZJA44.jpg?auth=7f10f08cf10277312e3d9634163df2c222419c1c9a637cb868601a756e70f84b&smart=true&width=6000&height=4000",
-    "title_en": "Mexico challenges to the UN to protect the merchant navy and to guarantee free traffic at the Strait of Ormuz",
-    "summary_en": "Héctor Vasconcelos called at the UN Security Council to protect civil seawater and free navigation, at a debate chaired by Liberia"
-  },
-  {
-    "title": "Operación Enjambre: los municipios del Edomex bajo investigación por presuntos vínculos criminales",
-    "summary": "Las indagatorias han llevado a las autoridades estatales y federales a la captura de más de 28 funcionarios y exservidores públicos de la entidad",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/operacion-enjambre-los-municipios-del-edomex-bajo-investigacion-por-presuntos-vinculos-criminales/",
-    "category": "Ciencia",
-    "date": "2026-12-06 08:58",
-    "image": "https://www.infobae.com/resizer/v2/2UDQDJXLWRBMLJJQTHVOPIZPXA.jpg?auth=0659229fcfd9fe96e51e68c5e8982bee91cb6809b2b1e117ada77e767daac5b6&smart=true&width=1920&height=1280",
-    "title_en": "Operation Injambre: Edomex municipalities under investigation for alleged criminal links",
-    "summary_en": "Inquiries have led state and federal authorities to capture more than 28 public officials and former officials of the entity"
-  },
-  {
-    "title": "Chivas vs Monterrey: Horario y canales para ver EN VIVO la semifinal de vuelta; HOY, domingo 6 de diciembre",
-    "summary": "El Rebaño de Gabriel Milito se enfrenta a los Rayados de Matías Almeyda en el estadio Akron con la obligación de clasificar a la final del Apertura 2026",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/chivas-vs-monterrey-horarios-y-canales-para-ver-en-vivo-la-semifinal-de-vuelta-hoy-domingo-6-de-diciembre/",
-    "category": "Deportes",
-    "date": "2026-12-06 08:42",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/CIBWXUY2QVFPNASFGB2LVUGPQA.jpg?auth=8420867581bd7e4fbfdd06be3c65c4d3ebf7497821b8aa5622c3340a07a42d06&smart=true&width=500",
-    "title_en": "Chivas vs. Monterrey: Calendar and channels to see the semifinal back IN VIVO",
-    "summary_en": "Gabriel Milito's Reband faces the Reds of Matías Almeyda at Akron stage with an obligation to classify at the end of the 2026 Opening"
-  },
-  {
-    "title": "Bruno Mars aparece en la Arena Coliseo de CDMX: así disfrutó de la lucha libre mexicana y las micheladas",
-    "summary": "El cantante estadounidense acude como espectador, acompañado por integrantes de su equipo y seguridad local, para seguir la cartelera sabatina",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/bruno-mars-aparece-en-la-arena-coliseo-de-cdmx-asi-disfruto-de-la-lucha-libre-mexicana-y-las-micheladas/",
-    "category": "Estados",
-    "date": "2026-12-06 08:36",
-    "image": "https://www.infobae.com/resizer/v2/6XZ75VE7CFD7XK556TXYK3XC4Q.jpg?auth=c8f2ea82b5b6ae5661888767025364ed9ffc832b971906ddbdb3b5fc46f89f3a&smart=true&width=1920&height=1080",
-    "title_en": "Bruno Mars appears in CDMX's Coliseum Arena: thus she enjoyed Mexican free fight and michelades",
-    "summary_en": "The American singer goes as a spectator, accompanied by his team and local security, to follow the sabatine billboard"
-  },
-  {
-    "title": "Rezago educativo en México: la nueva meta del INEA tras bajar del umbral de la Unesco",
-    "summary": "El INEA informó que el analfabetismo en México es de 3.7%, por debajo del umbral de la Unesco. Ahora busca reducir el rezago en primaria y secundaria",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/rezago-educativo-en-mexico-la-nueva-meta-del-inea-tras-bajar-del-umbral-de-la-unesco/",
-    "category": "Nación",
-    "date": "2026-12-06 08:26",
-    "image": "https://www.infobae.com/resizer/v2/UERD3GPUNVBF3M3X236BAILZSU.png?auth=be4bfec807f1809951e032ebf78d7a9922c8ca649406c4518ae6123bbc276502&smart=true&width=1408&height=768",
-    "title_en": "Educational Rezago in Mexico: INEA's new goal after falling from Unesco's threshold",
-    "summary_en": "INEA reported that illiteracy in Mexico was 3.7%, lower than the Unesco threshold. Now seek to reduce backwardness in primary and secondary"
-  },
-  {
-    "title": "Navidad gratis en CDMX: dónde están las 27 UTOPÍAS con paseos nevados, villas navideñas y pastorelas",
-    "summary": "La celebración llegará a distintas alcaldías con espectáculos, escenarios temáticos y actividades familiares durante diciembre",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/navidad-gratis-en-cdmx-donde-estan-las-27-utopias-con-paseos-nevados-villas-navidenas-y-pastorelas/",
-    "category": "Estados",
-    "date": "2026-12-06 08:22",
-    "image": "https://www.infobae.com/resizer/v2/W67M72LW45FUTDSJHQ54ZEK3H4.png?auth=af1c9aa58c8dcaa1ac83efc072842ef2a5d42807434f57365f78a1539ea84f15&smart=true&width=2752&height=1536",
-    "title_en": "Free Christmas at CDMX: where are the 27 UTOPIES with snowy walks, Christmas villas and pastors",
-    "summary_en": "The celebration will reach different mayors with shows, thematic scenarios and family activities during December"
-  },
-  {
-    "title": "Agenda Deportiva 6 de diciembre en México: Liga MX, NFL, Premier League, LaLiga y más",
-    "summary": "La Semifinal de vuelta entre Chivas y Rayados se presenta como el partido estelar de la cartelera deportiva",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/agenda-deportiva-6-de-diciembre-en-mexico-liga-mx-nfl-premier-league-laliga-y-mas/",
-    "category": "Deportes",
-    "date": "2026-12-06 08:20",
-    "image": "https://www.infobae.com/resizer/v2/UV46V5CFYJEPZFBXP3XEZGRJNY.jpg?auth=6bd94bf601a8631b43201a81735e3c231675a3ef15cb0ddc1b871e3369ea16e8&smart=true&width=1920&height=1080",
-    "title_en": "Deportivo 6 de diciembre en México: Liga MX, NFL, Premier League, Liga and more",
-    "summary_en": "The Semifinal back between Chivas and Rayados appears as the star party of sports billboard"
-  },
-  {
-    "title": "Clima en Yucatán hoy: calor de hasta 37 grados y lluvias aisladas; se aproxima frente frío",
-    "summary": "El clima en Yucatán para este domingo 6 de diciembre estará marcado por temperaturas muy calurosas, con máximas de hasta 37 grados, cielo de despejado a medio nublado y posibilidad de lluvias ligeras y chubascos aislados durante la tarde, principalmente en el suroeste del estado. Las condiciones estarán asociadas con el ingreso de humedad del […]",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/merida/2026/12/06/clima-yucatan-hoy-6-diciembre-calor-lluvias-frente-frio-11.html",
-    "category": "Medio Ambiente",
-    "date": "2026-12-06 08:13",
-    "image": "",
-    "title_en": "Climate at Yucatan today: heat up to 37 degrees and clear rain.",
-    "summary_en": "The climate at Yucatan for this Sunday 6 December will be marked by very hot temperatures with up to 37 degrees high, half-clouded clear sky and possibility of light rain and insulates during the afternoon, mainly in the south-west of the state. The conditions will be associated with the moisture intake of [...]"
-  },
-  {
-    "title": "CFE desmiente apagón masivo de 10 horas en 20 municipios de Chiapas: estos serán los cortes de luz por mantenimiento",
-    "summary": "La Comisión Federal de Electricidad precisó que los trabajos en Chiapas serán este domingo, de 01:00 a 11:00 horas, y que las interrupciones en 20 municipios serán escalonadas, no simultáneas ni de diez horas por localidad",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/cfe-desmiente-apagon-masivo-de-10-horas-en-20-municipios-de-chiapas-estos-seran-los-cortes-de-luz-por-mantenimiento/",
-    "category": "Estados",
-    "date": "2026-12-06 07:56",
-    "image": "https://www.infobae.com/resizer/v2/BENRO7NPUFGPTDD2A5PODOYW5I.jpg?auth=63ff363457fd3493b0a569bc01910fdbd3246e6072c618ba0a31dd1d66701b04&smart=true&width=3000&height=2000",
-    "title_en": "CFE denies massive 10 hour blackout in 20 municipalities of Chiapas: these will be the cuts of light for maintenance",
-    "summary_en": "The Federal Electricity Commission stated that jobs in Chiapas will be held this Sunday from 01: 00 to 11: 00 hours and that interruptions in 20 municipalities will be staggered, not simultaneous or ten hours per town"
-  },
-  {
-    "title": "Vacaciones de invierno 2026: SEP confirma cuántos días descansarán los estudiantes y cuándo regresan a clases",
-    "summary": "La SEP fijó el 18 de diciembre como último día de clases antes del receso navideño",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/vacaciones-de-invierno-2026-sep-confirma-cuantos-dias-descansaran-los-estudiantes-y-cuando-regresan-a-clases/",
-    "category": "Nación",
-    "date": "2026-12-06 07:54",
-    "image": "https://www.infobae.com/resizer/v2/DNO5QZQETRE2HJK2FM7M75Q2LY.jpg?auth=7d18cae2bc6a0261687df50f2d21127ac24efb9b3f7104ad00ae62251a5b3608&smart=true&width=1366&height=768",
-    "title_en": "Winter Holidays 2026: SEP confirms how many days the students will rest and when they come back to class",
-    "summary_en": "The SEP set 18 December as the last day of class before Christmas recess"
-  },
-  {
-    "title": "Activan Alerta Amarilla por frío en CDMX: estas siete alcaldías tendrán bajas temperaturas hoy domingo 6 de diciembre",
-    "summary": "El pronóstico meteorológico anticipa una tarde soleada, sin precipitaciones, mientras que para la madrugada del lunes se esperan heladas en las zonas serranas de la capital",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/activan-alerta-amarilla-por-frio-en-cdmx-estas-siete-alcaldias-tendran-bajas-temperaturas-hoy/",
-    "category": "Estados",
-    "date": "2026-12-06 07:42",
-    "image": "https://www.infobae.com/resizer/v2/DRM6GPJECNCEHECIL3AW5KH4BE.png?auth=ec74f979bbd995b3560cd227188878fb990c7504e191405fd903d64bfe9d279d&smart=true&width=1536&height=1024",
-    "title_en": "Yellow alert activated for cold at CDMX: these seven mayors will have low temperatures today Sunday 6 December",
-    "summary_en": "The weather forecast anticipates a sunny afternoon with no precipitations while by the morning of Monday frosts are expected in the Serbian areas of the capital"
-  },
-  {
-    "title": "Superluna Fría de diciembre 2026: cuándo y a qué hora ver la última luna llena del año en México",
-    "summary": "El fenómeno ocurre porque la fase llena coincide con una cercanía de la Luna a la Tierra, conocida como perigeo, lo que hará que luzca más grande y brillante",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/superluna-fria-de-diciembre-2026-cuando-y-a-que-hora-ver-la-ultima-luna-llena-del-ano-en-mexico/",
-    "category": "Nación",
-    "date": "2026-12-06 07:36",
-    "image": "https://www.infobae.com/resizer/v2/Q6UGWJROVBGK3BVLD3QVYYUCIA.png?auth=5e7475f295886a5e1c5ba90c6e50b2cfb316dcba1b4583720d240e8a657eead5&smart=true&width=960&height=540",
-    "title_en": "Fairy Supermoon of December 2026: When and at what time to see the last full moon of the year in Mexico",
-    "summary_en": "The phenomenon occurs because the full phase coincides with a close from the Moon to the Earth, known as perigee, which will make it look bigger and more bright"
-  },
-  {
-    "title": "Agenda cultural HOY domingo 6 de diciembre en CDMX: de Jesse & Joy a Caifanes, conciertos, festivales y exposiciones gratuitas",
-    "summary": "La capital ofrecerá opciones para todos los gustos, desde presentaciones musicales que inauguran nuevas etapas hasta exhibiciones de arte popular y experiencias culinarias",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/agenda-cultural-hoy-domingo-6-de-diciembre-en-cdmx-de-jesse-joy-a-caifanes-conciertos-festivales-y-exposiciones-gratuitas/",
-    "category": "Estados",
-    "date": "2026-12-06 07:33",
-    "image": "https://www.infobae.com/resizer/v2/GD2LXO6TRRD5TB3LECEXDO5PEY.png?auth=027f1835186b4d7e64a08a6775d1764c0e8586cbabc27f74007233abf814ac20&smart=true&width=2752&height=1536",
-    "title_en": "HOY Cultural Agenda Sunday 6 December at CDMX: from Jesse & Joy to Caiapanes, concerts, festivals and free exhibitions",
-    "summary_en": "The capital will offer options for all tastes, from musical presentations that open new phases to popular art exhibitions and culinary experiences"
-  },
-  {
-    "title": "Marcha en defensa del INE hoy 6 de diciembre: ruta, horario y calles afectadas en CDMX",
-    "summary": "La convocatoria pide a la ciudadanía usar prendas de color verde y llevar banderas de México",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/marcha-en-defensa-del-ine-hoy-6-de-diciembre-ruta-horario-y-calles-afectadas-en-cdmx/",
-    "category": "Estados",
-    "date": "2026-12-06 07:29",
-    "image": "https://www.infobae.com/resizer/v2/ZJR56RA5A5CMDH3VOXNS4IYKPQ.jpg?auth=6845ec5c69098e30c7fde5b20ae09b96824e729bad525933dea05bac070426fe&smart=true&width=1920&height=1279",
-    "title_en": "March in defense of the INE today 6 December: route, schedule and affected streets at CDMX",
-    "summary_en": "The call calls for citizens to wear green clothing and wear flags from Mexico"
-  },
-  {
-    "title": "El puerto de Veracruz: la probabilidad de lluvia de este 6 de diciembre",
-    "summary": "La ciudad costera se caracteriza por su humedad superior al 70% dependiendo de la época del año y los fenómenos meteorológicos del golfo de México",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/el-puerto-de-veracruz-la-probabilidad-de-lluvia-de-este-6-de-diciembre/",
-    "category": "Estados",
-    "date": "2026-12-06 06:16",
-    "image": "https://www.infobae.com/resizer/v2/3XMEOJE67RCBNFMBZQXQEUOZOU.png?auth=dc9ac459b76944c3a1d9e6182e2c46d3adb30e161938b86baf85989b031e3cf8&smart=true&width=1920&height=1080",
-    "title_en": "The port of Veracruz: The rain probability of this 6 December",
-    "summary_en": "The coastal town is characterized by its moisture above 70% depending on the time of year and the weather events of the Gulf of Mexico"
-  },
-  {
-    "title": "Esta es la última actualización del avance del Metrobús este 6 de diciembre",
-    "summary": "Este medio de transporte cuenta con más de 22 millones de usuarios al año, a los que mueve a través de sus siete líneas",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/esta-es-la-ultima-actualizacion-del-avance-del-metrobus-este-6-de-diciembre/",
-    "category": "Nación",
-    "date": "2026-12-06 06:15",
-    "image": "https://www.infobae.com/resizer/v2/SXB73EBBV5HAPLVOTFND4XVXZA.jpg?auth=670aa0562c35049840f895e7d52702193469805445be194aadddf544e4c7f6e8&smart=true&width=1920&height=1080",
-    "title_en": "That's the last update of Metrobus's advance this 6 December.",
-    "summary_en": "That means of transport includes more than 22 million users a year and moves them through its seven lines"
-  },
-  {
-    "title": "Cuál es la calidad del aire en CDMX este 6 de diciembre",
-    "summary": "Una pésima calidad de aire y alta presencia de rayos Ultra Violeta puede causar daños en la salud para las personas que realizan actividades al aire libre",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/cual-es-la-calidad-del-aire-en-cdmx-este-6-de-diciembre/",
-    "category": "Salud",
-    "date": "2026-12-06 05:30",
-    "image": "https://www.infobae.com/resizer/v2/7YP5552IMVHBBIX4AAQ7PX4CSA.jpg?auth=8b02676dc49dd203ee0e73cccda22533aaf7d811ea438efffbe724365eca8892&smart=true&width=1456&height=816",
-    "title_en": "What's air quality at CDMX this December 6",
-    "summary_en": "A bad air quality and high presence of Ultra Violet rays can cause health damage to people performing outdoor activities"
-  },
-  {
-    "title": "Precio de la gasolina en Puebla este domingo 6 de diciembre",
-    "summary": "El precio de las gasolinas en México puede cambiar debido a múltiples factores como el tipo de cambio frente al dólar, impuestos e incluso la logística para el traslado",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/precio-de-la-gasolina-en-puebla-este-domingo-6-de-diciembre/",
-    "category": "Estados",
-    "date": "2026-12-06 05:16",
-    "image": "https://www.infobae.com/resizer/v2/NGOMXOHEH5HFPLLVMJCWBF63QM.jpg?auth=3d9dd252e303d70a3c49fa8ad0ad8103dc5fae4895167e03b01a722ced2290f1&smart=true&width=1920&height=1080",
-    "title_en": "Prices of petrol in Puebla this Sunday 6 December",
-    "summary_en": "The price of gasoline in Mexico can change as a result of multiple factors such as the exchange rate versus the dollar, taxes and even logistics for the move"
-  },
-  {
-    "title": "Reciclados en Morena: mayoría expriista en la lista de los elegidos de la 4T",
-    "summary": "Mayoría expriista en la lista de los elegidos de la 4T",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/merida/2026/12/06/reciclados-en-morena-mayoria-expriista-en-la-lista-de-los-elegidos-de-la-4t.html",
-    "category": "Estados",
-    "date": "2026-12-06 05:00",
-    "image": "",
-    "title_en": "Recharged at Brunette: Expriist majority on list of 4T's elected",
-    "summary_en": "Expriist majority on the list of 4T's elected"
-  },
-  {
-    "title": "Migrantes en Yucatán también están expuestos a la trata de personas",
-    "summary": "Migrantes están expuestos a la trata de personas",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/merida/2026/12/06/migrantes-en-yucatan-tambien-estan-expuestos-a-la-trata-de-personas.html",
-    "category": "Estados",
-    "date": "2026-12-06 04:45",
-    "image": "",
-    "title_en": "Migrants in Yucatan are also exposed to human trafficking",
-    "summary_en": "Migrants are exposed to human trafficking"
-  },
-  {
-    "title": "Inseguridad eleva gastos en Yucatán",
-    "summary": "Iniciativa privada demanda certeza para inversiones",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/merida/2026/12/06/inseguridad-eleva-gastos-en-yucatan.html",
-    "category": "Estados",
-    "date": "2026-12-06 04:45",
-    "image": "",
-    "title_en": "Insecurity increases expenses in Yucatan",
-    "summary_en": "Private initiative demand certainty for investments"
-  },
-  {
-    "title": "Precios de la gasolina hoy en Jalisco: Litro de Magna, Premium y Diésel este sábado 5 de diciembre",
-    "summary": "El precio de los carburantes en el país puede cambiar debido a diversos factores como el valor del dólar en el tipo de cambio, impuestos y la logística para el traslado",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/precios-de-la-gasolina-hoy-en-jalisco-litro-de-magna-premium-y-diesel-este-sabado-5-de-diciembre/",
-    "category": "Estados",
-    "date": "2026-12-06 04:17",
-    "image": "https://www.infobae.com/resizer/v2/6NUTLUQRYVHCBJQ7HUJKEHJVOA.jpg?auth=663a3822d70c158a01430fb0aa7acc996edbf6d7a8bd451eaf579c1a42ae4da2&smart=true&width=1920&height=1080",
-    "title_en": "Prices of gasoline today in Jalisco: Litre of Magnma, Premium and Diesel this Saturday, December 5",
-    "summary_en": "The price of fuel in the country can change as a result of a number of factors, such as the value of the dollar in the exchange rate, taxes and logistics for transport"
-  },
-  {
-    "title": "Gasolina en Nuevo León: precio de la magna, premium y diésel este sábado 5 de diciembre",
-    "summary": "El valor de los carburantes en el país puede cambiar debido a múltiples factores como el tipo de cambio frente al dólar, impuestos y la logística para el traslado",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/gasolina-en-nuevo-leon-precio-de-la-magna-premium-y-diesel-este-sabado-5-de-diciembre/",
-    "category": "Estados",
-    "date": "2026-12-06 04:16",
-    "image": "https://www.infobae.com/resizer/v2/HAGRJXU5YJFRHJTUKOO3SXEUAU.jpg?auth=611deb3d672514101c91b67ee35d380161841759da01a480cf7cbcee3431172d&smart=true&width=1920&height=1080",
-    "title_en": "Gasoline in Nuevo León: Magnma price, premium and diesel this Saturday, December 5",
-    "summary_en": "The value of fuel in the country can change as a result of many factors, such as the exchange rate relative to the dollar, taxes and logistics for transport"
-  },
-  {
-    "title": "¿Cuál es el precio de la gasolina hoy sábado 5 de diciembre en Ciudad de México?",
-    "summary": "El costo de los carburantes en el país depende de varios factores, entre ellos los costos de referencia, la carga impositiva y los gastos asociados a la logística de traslado",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/06/cual-es-el-precio-de-la-gasolina-hoy-sabado-5-de-diciembre-en-ciudad-de-mexico/",
-    "category": "Estados",
-    "date": "2026-12-06 04:16",
-    "image": "https://www.infobae.com/resizer/v2/7FSD6LWXONAJFKYGTVPFDIFWFU.jpg?auth=7399177e06f91d15746f9ca9f6e669980d9041f1bc1e432f7817962df3a28e10&smart=true&width=1920&height=1080",
-    "title_en": "What's the price of gasoline today Saturday, December 5th in Mexico City?",
-    "summary_en": "The cost of fuel in the country depends on a number of factors, including reference costs, tax burden and costs associated with transport logistics"
-  },
-  {
-    "title": "Chivas tiene todo a favor para avanzar a la final; recibe hoy a Monterrey en el estadio Akron",
-    "summary": "El Rebaño Sagrado enfrenta al Monterrey con el apoyo de su público en el Akron, con el beneficio de que un empate global lo pone en el duelo por el título",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/chivas-tiene-todo-a-favor-para-avanzar-a-la-final-recibe-hoy-a-monterrey-en-el-estadio-akron/",
-    "category": "Deportes",
-    "date": "2026-12-06 04:14",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/2FD3VN7WDBHUVH3GXMX6AHKUYA.jpg?auth=5a799eaf61926570361d915f6fd2fcb935664c281ebf9a4ba8ec817ab142ed52&smart=true&width=500",
-    "title_en": "Chivas has everything in favor to advance to the final. He welcomes Monterrey today at Akron stage.",
-    "summary_en": "The Holy Reband challenges Monterrey with his public's support at the Akron, with the benefit that a global tie puts him in duel for his title"
-  },
-  {
-    "title": "¿Aún no tienes tu licencia permanente? CDMX abre macromódulo sin cita; conoce los horarios",
-    "summary": "Ante la alta demanda del trámite, la Semovi habilitó un macromódulo en Ciudad Deportiva Magdalena Mixiuhca, con atención de lunes a domingo.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/videos/aun-tienes-licencia-permanente-cdmx-abre-macromodulo-cita-conoce-horarios-20261205-847505.html",
-    "category": "Estados",
-    "date": "2026-12-05 18:22",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/05/6b14aa79b3c03.webp",
-    "resumen": "Si todavía no tienes tu licencia permanente, hay una nueva opción para tramitarla sin cita. Ante la alta demanda del trámite, la Secretaría de Movilidad habilitó un macromódulo en la Ciudad Deportiva Magdalena Mixhuca, un espacio pensado para atender a más personas y agilizar un trámite que en las últimas semanas ha tenido filas largas y mucha espera. La gran novedad es que no se necesita cita previa y que el módulo atiende de lunes a domingo, lo que abre la puerta a quienes entre semana no pueden faltar al trabajo o a la escuela. Es, en pocas palabras, un intento por poner el trámite al alcance de más gente y en horarios que se ajusten a la vida real de la ciudad. El anuncio llegó en un momento de mucha presión sobre el trámite, porque cada vez que se abre la posibilidad de obtener la licencia permanente, miles de capitalinos se lanzan a buscarla y las oficinas se saturan.\n\nLa licencia permanente tiene un atractivo evidente: es un documento que, una vez obtenido, acompaña al conductor durante años sin necesidad de renovaciones periódicas. Eso explica en parte la avalancha de solicitudes cada vez que se abre la posibilidad de tramitarla, porque miles de personas prefieren resolver el trámite de una vez y olvidarse de fechas de vencimiento y renovaciones. En una ciudad donde el automóvil sigue siendo parte de la vida diaria para millones de familias, contar con la licencia en regla no es un lujo, es una necesidad para moverse, trabajar y cumplir con las obligaciones de tránsito. Para muchos, además, es una cuestión de economía: pagar una sola vez por un documento que dura años resulta más cómodo que estar pendiente de cada renovación, con sus costos y sus vueltas.\n\nUn macromódulo cambia la lógica del trámite. En lugar de oficinas pequeñas con capacidad limitada, se concentra la atención en un solo espacio amplio, con más personal y más ventanillas, lo que debería traducirse en menos tiempo de espera y en una experiencia más ordenada. La ubicación en la Ciudad Deportiva Magdalena Mixhuca, un punto conocido y con buena conectividad en la zona oriente de la capital, también ayuda: es un lugar que mucha gente ubica y al que se puede llegar en transporte público. Y el hecho de abrir también los fines de semana es clave, porque sábado y domingo son los días en los que más personas pueden acudir sin pedir permiso en el trabajo. La Ciudad Deportiva Magdalena Mixhuca es un complejo conocido por los capitalinos, sede de eventos deportivos y de actividades recreativas, y su explanada permite organizar la atención de mucha gente sin que el trámite colapse las oficinas de siempre.\n\nQuien piense ir, conviene que se prepare antes de salir de casa. Lo primero es revisar en los canales oficiales de la Secretaría de Movilidad cuáles son los requisitos y los documentos que se piden para el trámite, para no llegar al módulo y encontrarse con que falta algo. También vale la pena llegar con tiempo, porque la alta demanda no desaparece de un día para otro y las filas pueden seguir siendo largas, sobre todo en los primeros días. Y un consejo que nunca sobra: el trámite se hace directamente en el módulo oficial, sin intermediarios. Con paciencia y los papeles en orden, la licencia permanente puede quedar resuelta en una sola visita. También conviene revisar los horarios de atención del módulo antes de ir, porque pueden variar según la demanda, y considerar que las primeras horas de la mañana suelen ser las más concurridas. Si el trámite se resuelve en una sola visita, el esfuerzo vale la pena: salir del macromódulo con la licencia permanente en la mano es quitarse de encima un pendiente que, de otro modo, vuelve cada pocos años.",
-    "title_en": "Do you have your permanent license yet? CDMX opens macronodular without an appointment and knows the schedule",
-    "summary_en": "Following high demand from the procedure, the Semovi built a macronodule at Magdalena Mixiuhca Sport City with care from Monday to Sunday.",
-    "resumen_en": "If you haven't got your permanent license yet, there's a new choice to conduct without an appointment. Due to the high demand for the procedure, the Secretariat of Mobility authorized a macronodule at Magdalena Mixhura's Deportiva City, a space designed to care for more people and to expedite a procedure that has been long and much awaited in recent weeks. The great novelties are that we have no prior meeting and that the module takes care of from Monday to Sunday, opening the door to those who cannot miss jobs or schools every week. It's, in short, an attempt to put the procedure at the disposal of more people and at times that suit the real life of the city. The announcement came at a time of a great deal of pressure about the procedure, as every time the possibility of obtaining a permanent leave is opened, thousands of capitalists get ready to search and their office gets saturated.\n\nThe permanent license has an obvious attractiveness: it's a document that once obtained goes with the driver for years without regular renewal. That partially explain the avalanche of applications every time the opportunity to conduct them opens up, as thousands of people prefer to solve once and forget about date and renewal. In a town where car remains a part of daily lives for millions of families, to have a license as a rule isn't a luxury, it's a necessity to move, work and fulfill traffic obligations. For many, moreover, it's a matter of economy: to pay once for a document that lasts years is more comfortable than to be pending every renewal with its costs and its turns.\n\nA macromodulus changes the logic of the procedure. Instead of small office with limited capacity, care was focused on a single space with more staff and more windows, leading to less waiting time and more tidy experience. The location at Magdalena Mixhura's Deportiva City, a well known and well connected place in the eastern area of the capital, also helps: it's a place that many people place and can be reached by public transport. And opening up weekends as well is key, because Saturday and Sunday are the days that more people can come with without applying for permission at work. The Magdalena Mixhura sports town is a complex known to the capitalists, headquarters of sports events and recreational activities, and its esplanade allows to organize the care of many people without the procedure to collapse the usual office.\n\nWhoever thinks about going should get ready before they leave his place. First of all, we have to check through the official channels of the Mobility Secretariat what are the requirements and documents requested for processing so as to avoid reaching the module and find something missing. It's also worth arriving with time, because high demand doesn't go away from day to day and rows can still be long, especially in the first few days. And an advice that never remains: the procedure is made directly in the official module, without intermediaries. With patience and with the roles in order, the permanent leave can be decided at a single visit. The care hours of the module should also be reviewed before they go, as they may vary with demand and the first few hours of the morning are usually the most busy. If the procedure is solved with a single visit, the effort's worth: to leave the macromodulus with his permanent leave in his hand is to remove a slope that otherwise returns every few years."
-  },
-  {
-    "title": "Licencia permanente en CDMX: esto debes hacer antes de que termine diciembre para obtenerla en 2027",
-    "summary": "El Gobierno capitalino propone ampliar hasta el 30 de abril de 2027 el plazo para concluir el trámite, siempre que los automovilistas cumplan una condición antes de finalizar el año",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/politica/licencia-permanente-cdmx-esto-debes-termine-diciembre-obtenerla-20261205-847502.html",
-    "category": "Estados",
-    "date": "2026-12-05 17:13",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/09/24/6ab59dd9388e5.webp",
-    "resumen": "Si todavía no tienes tu licencia de conducir permanente y el calendario ya te está pisando los talones, hay una noticia que vale la pena leer con calma, porque trae una posible prórroga pero también una condición que no se puede dejar para después. El Gobierno de la Ciudad de México incluyó en el proyecto del Paquete Económico 2027, presentado el 30 de noviembre por la Secretaría de Administración y Finanzas, una propuesta para extender el periodo de expedición de la licencia permanente. La idea es sencilla: quienes hayan pagado los derechos durante 2026 podrían concluir el trámite hasta el 30 de abril de 2027, es decir, contarían con cuatro meses adicionales para completar el procedimiento. Para quienes no han conseguido una cita o no han tenido tiempo de acudir a un módulo en estas últimas semanas del año, esa ventana extra puede ser la diferencia entre tener la licencia o quedarse fuera.\n\nEl punto clave, y el que no admite distracciones, es el pago. De acuerdo con la propuesta, el beneficio solo aplicaría para quienes cubran los 1,500 pesos que cuesta la licencia permanente antes de que termine diciembre de 2026. Es importante entender el matiz: la ampliación no es para pagar después, sino para terminar el trámite después. Quien pague en diciembre y la propuesta se apruebe, tendría hasta finales de abril para concluir el procedimiento; quien no pague en 2026, quedaría fuera de esa posibilidad. Y hay que guardar el comprobante de pago realizado durante 2026, porque será la prueba de que se cumplió con el requisito dentro del plazo. En un trámite donde los papeles lo son todo, ese recibo puede valer tanto como la licencia misma.\n\nPero hay una advertencia que no se puede pasar por alto: hasta el momento, la ampliación es solo una propuesta. Forma parte del Paquete Económico 2027 y deberá ser aprobada por el Congreso de la Ciudad de México para entrar en vigor. Mientras eso no ocurra, la fecha límite vigente para tramitar la licencia permanente sigue siendo el 31 de diciembre de 2026, y realizar el pago en diciembre no garantiza por sí solo que se pueda concluir el procedimiento el próximo año. Es decir, pagar es necesario, pero no suficiente: la prórroga depende de una decisión legislativa que todavía está pendiente. Por eso conviene no dormirse en los laureles ni dar por hecho que el plazo ya se extendió, y al mismo tiempo no dejar pasar diciembre sin hacer el pago, porque es la única forma de quedar dentro de la posible ampliación.\n\nMientras se discute la propuesta, la Secretaría de Movilidad ha habilitado espacios para facilitar la expedición del documento. Desde el 1 de diciembre funciona un macromódulo en la Sala de Armas de Ciudad Deportiva Magdalena Mixiuhca, con acceso por la puerta 7, donde se atiende sin cita de lunes a viernes de 9:00 a 19:00 horas y sábados y domingos de 9:00 a 17:00 horas. También están habilitados los módulos de San Andrés Tetepilco, Acoxpa y Universidad, donde es posible realizar el trámite sin agendar cita previa. El trámite se puede iniciar además en el portal oficial de la licencia permanente de la Ciudad de México, donde se consultan los requisitos. La recomendación práctica es clara: si te interesa la licencia permanente, paga en diciembre, conserva tu comprobante y sigue de cerca la decisión del Congreso, porque entre el pago a tiempo y la aprobación legislativa está la diferencia entre aprovechar la prórroga o quedarse esperando otro año. La licencia permanente ha sido uno de los trámites más demandados de la capital desde su regreso, porque evita la renovación periódica y representa un ahorro a largo plazo para quienes manejan todos los días. Esa demanda es justamente la que ha saturado los módulos y generado largas filas, y la que explica que el gobierno busque una salida ordenada para quienes no alcanzaron a completar el procedimiento en 2026. Si la propuesta se aprueba, miles de automovilistas tendrán cuatro meses más para cerrar su trámite sin perder el beneficio, siempre que hayan hecho el pago en diciembre. La clave está en no confundir la propuesta con una prórroga ya vigente: mientras el Congreso no la apruebe, el plazo oficial sigue siendo el 31 de diciembre, y el pago a tiempo es la única forma de quedar cubierto ante cualquier escenario.",
-    "title_en": "Permanent leave at CDMX: this you have to do before end of December to get it by 2027",
-    "summary_en": "The capital government propose to extend to 30 April 2027 the deadline for completion of the procedure, provided that motorists have a condition before the end of the year",
-    "resumen_en": "If you haven't got your permanent driver's license yet and your schedule's already pounding your heels, there's a news that's worth reading calmly, because it brings a potential extension but also a condition that can't be put aside for later. The Government of Mexico City included a proposal for an extension of the period of issue of a permanent leave in the 2027 economic package submitted by the Secretariat of Administration and Finance on 30 November. The idea was simple: those who had paid the fees for 2026 could complete the procedure up to 30 April 2027, that is, they would have an additional four months to complete the procedure. For those who have been unable to get an appointment or have had time to come to a module these last few weeks of the year, that extra window may be the difference between have a license or stay out.\n\nThe key point and the one that doesn't admit distractions are payment. According to the proposal, the benefit would only apply to those who cover the 1,500 pesos that the permanent leave costs before the end of December 2026. It's important to understand the nuance: an extension isn't to pay later but to complete the procedure later. Those who pay in December and approve the proposal will have till the end of April to complete the procedure and those who do not pay by 2026 will be out of date. And we have to save the payment voucher made during 2026, as it will be proof that the requirement was met by the deadline. In a procedure where the papers are everything, that receipt can be as valid as the license itself.\n\nBut there's a warning that we can't miss: so far, enlargement's just a proposal. It forms part of the 2027 economic package and will have to be approved by the Congress of Mexico City to come into force. Until that happens, the current deadline for processing the permanent leave remains 31 December 2026 and payment in December does not by itself guarantee that the procedure can be completed next year. That is to say, payment is necessary but insufficient: an extension depends on an outstanding legislative decision. That's why we have to avoid falling asleep at the laurels and have to assume that the deadline has been extended and at the same time we have to avoid passing December without making the payment, because that's the only way to be put into an extension.\n\nThe MObility Secretariat has been enabling spaces to facilitate document issuance while currently under discussion. From 1 December, a macronodule operates at Magdalena Mixiuhca's Warm Room with access to door 7, with an unscheduled service from Monday to Friday from 9: 00 to 19: 00 and Saturdays and Sundays from 9: 00 to 17: 00. The modules of San Andrés Tetapilco, Acoxpa and Universidad are also available, where you can conduct the procedure without an earlier quote. The procedure can also be initiated at the official portal of Mexico City's permanent leave, where the requirements are consulted. The practical recommendation is clear: if you are interested in a permanent leave, pay in December, keep your voucher and closely follow the decision of the Congress, because between payment and legislative approval there's the difference between using an extension or waiting for another year. The permanent leave has been one of the capital's most demand-driven actions since its return, as it prevents regular renewal and represents a long-term saving for those who manage every day. That demand was precisely the one that had saturated the modules and generated long rows and that explain that the government was looking for an orderly exit for those who had been unable to complete the procedure by 2026. If the proposal is adopted, thousands of motorists will have four more months to close their proceedings without losing their profit, as long as they have made their payment in December. The key is to avoid confusing the proposal with an extension currently currently in place: as long as Congress doesn't approve it, the official deadline remains at 31 December and payment on time is the only way to get covered under any stage."
-  },
-  {
-    "title": "¿Vas al Cruz Azul vs Toluca? Esto debes saber sobre el operativo de seguridad en el Estadio Banorte",
-    "summary": "La SSC desplegará más de 2,000 policías, drones y un helicóptero para garantizar la seguridad de los aficionados; también implementará un dispositivo vial en las inmediaciones del inmueble",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/deportes/vas-cruz-azul-vs-toluca-esto-debes-sobre-operativo-seguridad-estadio-banorte-20261205-847497.html",
-    "category": "Deportes",
-    "date": "2026-12-05 16:24",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/17/6ad430371c3dd.webp",
-    "resumen": "Si vas al partido entre Cruz Azul y Toluca este sábado 5 de diciembre de 2026 en el Estadio Banorte, ubicado en la colonia Santa Úrsula Coapa, alcaldía Coyoacán, más vale que llegues con tiempo y con lo indispensable, porque la Ciudad de México desplegará uno de los operativos de seguridad más grandes que se han visto en un partido de futbol en la capital. La Secretaría de Seguridad Ciudadana pondrá en marcha el operativo «Estadio Seguro» con 2,026 policías, una cifra que por sí sola da una idea de la magnitud del dispositivo: 926 efectivos de la dependencia y 1,100 policías auxiliares, todos movilizados para prevenir delitos, evitar incidentes y proteger la integridad de los aficionados, los trabajadores y el personal del evento. El despliegue comenzará a partir de las 21:00 horas y no se limitará al interior del inmueble, porque también habrá presencia policial en las inmediaciones, en los accesos y en las rutas de llegada y salida del estadio.\n\nEl equipo con el que contará la policía es, por sí mismo, una muestra de cómo se preparan hoy los grandes eventos deportivos en la capital. Para las labores de seguridad y vigilancia, las autoridades dispondrán de 74 vehículos oficiales, 19 motopatrullas, dos grúas, dos drones, una ambulancia del Escuadrón de Rescate y Urgencias Médicas y un helicóptero de la Dirección General de Servicios Aéreos Cóndores, que sobrevolará la zona durante el encuentro. Los policías auxiliares estarán distribuidos en los accesos, las salidas, los pasillos y las zonas de gradas del Estadio Banorte, donde realizarán filtros de seguridad y revisiones preventivas a quienes ingresen. Además, personal de la Subsecretaría de Inteligencia e Investigación Policial realizará recorridos en las inmediaciones del inmueble para prevenir la reventa de boletos, con apoyo de drones de la Unidad Águila, un recurso que se ha vuelto habitual en los partidos de alto riesgo y que permite vigilar desde el aire lo que ocurre en las calles cercanas al estadio.\n\nPero el operativo no solo depende de la policía: los aficionados también tienen su parte. La Secretaría de Seguridad Ciudadana recomienda evitar llevar cinturones, mochilas, objetos de vidrio y punzocortantes, artículos que suelen ser retenidos en los filtros de acceso y que pueden retrasar la entrada al estadio. Además, las autoridades emitieron una serie de recomendaciones que vale la pena tomar en serio: utilizar ropa y calzado cómodos, identificar las salidas y rutas de emergencia, respetar las señalizaciones y las indicaciones del personal de seguridad, acordar un punto de reunión con familiares o amigos, evitar subir a bardas, marquesinas, barandales o templetes, retirarse del lugar ante cualquier situación de riesgo, acudir con el policía más cercano en caso de presenciar o ser víctima de un delito, evitar aglomeraciones, desalojar el inmueble de manera ordenada y verificar que se cuenta con todas las pertenencias antes de retirarse. Son consejos sencillos, pero en un estadio lleno pueden marcar la diferencia entre una noche de fiesta y un problema.\n\nEn materia de movilidad, la Subsecretaría de Control de Tránsito implementará un dispositivo vial en las inmediaciones del Estadio Banorte para agilizar el tránsito de automovilistas y peatones, aunque la dependencia no detalló cierres de calles ni rutas alternativas en su comunicado. Los asistentes podrán consultar información sobre el evento, alternativas viales y solicitudes de auxilio a través de las cuentas oficiales de redes sociales de la Secretaría de Seguridad Ciudadana, y la dependencia invitó a la ciudadanía a utilizar la aplicación «Mi Policía», mediante la cual es posible solicitar apoyo al oficial del cuadrante correspondiente y recibir atención ante una emergencia. Con más de dos mil policías, drones, un helicóptero y un dispositivo vial en marcha, el mensaje de las autoridades es claro: el partido se vivirá con todo el ambiente de una final, pero con un operativo diseñado para que la única preocupación de los aficionados sea lo que pase dentro de la cancha.",
-    "title_en": "Do you go to the Blue Cross vs. Toluca? That's what you have to know about the security operation at Banorte Stadium.",
-    "summary_en": "The SSC will deploy more than 2,000 police, drones and a helicopter to secure amateurs and will also implement a road device in the vicinity of the building",
-    "resumen_en": "If you go to the match between Cruz Azul and Toluca on Saturday, December 5, 2026 at Banorte Stadium, situated at Santa Ursula Coapa colony, Mayor Coyoacan, you better get there with time and with what's necessary, because Mexico City will deploy one of the largest security operations that have been seen at a football match in the capital. The Civil Security Secretariat will launch an operation \"Safe Stadium\" with 2,026 police officers, a figure that itself gives an idea of the magnitude of the device: 926 personnel and 1,100 police assistants, all mobilized to prevent crime, avoid incidents and protect the integrity of amateurs, workers and event personnel. Deployment will start at 9: 00 a.m. and will not be confined to the inside of the building, as police presence will also be available in the vicinity, and at the entrance and exit routes.\n\nThe team with which the police will have to report itself is a sign of how great sports events are currently being prepared in the capital. The authorities will have 74 official vehicles, 19 motor patrols, two cranes, two drones, an ambulance from the Medical Recovery and Emergency Squadron and a helicopter from the General Condors Air Services Section that will be flying over the area during the meeting. The auxiliary police will be distributed at the entrance, exit, corridor and ground areas at Banorte Stadium, where they will conduct safety filters and preventive checks to those entering. Also, police intelligence and research personnel will conduct tours in the vicinity of the property to prevent the resale of tickets with drones from the Eagle Unit, a resource that has become common at high-risk parties and that allows monitoring from the air what happens in the streets near the stadium.\n\nBut the operation isn't just up to police: amateurs have their share as well. The Civil Security Secretariat recommends that we avoid wearing seatbelts, backpacks, glass objects and tipples, items that are often held up in access filters and can delay entry to the stadium. The authorities have also put forward a number of recommendations that are worth serious: to wear comfortable clothing and shoes, to identify emergency departures and routes, to respect the signage and indications of security personnel, to agree to a meeting point with families or friends, to avoid going up to paddes, marquesines, rails or jobs, to withdraw from place at any risk, to come with the nearest police if they witness or are a victim of an crime, to avoid agglomerations, to leave the property in an orderly manner and to verify that all belongings are available before they leave. They are simple advice but at a full stadium they can make a difference between a party night and a problem.\n\nIn terms of mobility, the Sub-Secretariat for Transit Control will implement a road device in the vicinity of the Banorte Stadium to expedite the traffic of motorists and pedestrians, although the Unit did not specify street closures or alternative routes in its communiqué. The attendees will be able to consult information about the event, road alternatives and assistance requests through the official Social Network accounts of the Civil Security Secretariat and the Unit invited the public to use the \"My Police\" application, through which they can request support from the officer of the appropriate Quadrant and get care of an emergency. With more than 2,000 police, drones, a helicopter and a rolling road device, the message from the authorities is clear: the party will live with the whole atmosphere of an end but with an operation designed so that the only care of amateurs will be what happens inside the court."
-  },
-  {
-    "title": "¿Subirá la gasolina en 2027? Sheinbaum anticipa negociaciones con gasolineros en enero",
-    "summary": "Sheinbaum anticipó que en enero se revisarán los acuerdos voluntarios con el sector gasolinero para estabilizar el precio de los combustibles.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/videos/subira-gasolina-2027-sheinbaum-anticipa-negociaciones-gasolineros-enero-20261205-847496.html",
-    "category": "Economía",
-    "date": "2026-12-05 15:59",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/05/6b1488f29f8a9.webp",
-    "resumen": "La pregunta que millones de automovilistas se hacen cada vez que llegan a la gasolinera —¿subirá la gasolina en 2027?— ya tiene una primera respuesta del gobierno, aunque todavía no es definitiva. La presidenta Claudia Sheinbaum adelantó que en enero se revisarán los acuerdos voluntarios con el sector gasolinero para estabilizar el precio de los combustibles, una negociación que será clave para saber cuánto costará llenar el tanque el próximo año. El anuncio lo hizo durante su conferencia matutina del jueves 3 de diciembre, tras informar sobre la renovación del Paquete Contra la Inflación y la Carestía, conocido como PACIC, por seis meses más, y en ese mismo mensaje dejó claro que el tema de los combustibles quedará para el arranque de 2027. «Ya nos tocará en enero. Ojalá podamos seguir manteniendo los precios de la misma manera con acuerdos voluntarios», expresó la mandataria, una frase que resume la estrategia de su gobierno: no imponer un control de precios por decreto, sino sentarse con los empresarios gasolineros y buscar que acepten mantener los precios de referencia de forma voluntaria.\n\nPara entender lo que está en juego hay que mirar el acuerdo que hoy está vigente. El pasado 31 de agosto de 2026, el Gobierno federal y representantes del sector gasolinero renovaron por seis meses la Estrategia Nacional para Estabilizar el Precio de la Gasolina Regular y el Diésel, por lo que el acuerdo se extendería hasta febrero de 2027. De acuerdo con la Secretaría de Hacienda y Crédito Público y la Procuraduría Federal del Consumidor, los precios de referencia establecidos son la gasolina regular, conocida como Magna, por debajo de 24 pesos por litro; el diésel por debajo de 27 pesos por litro; y el diésel en zonas fronterizas por debajo de 25.39 pesos por litro. La estrategia no contempla un precio de referencia para la gasolina Premium y, debido a su carácter voluntario, no representa un control obligatorio de precios para todas las estaciones de servicio, que pueden presentar diferencias dependiendo de sus condiciones operativas, su ubicación y sus costos logísticos. En otras palabras, el acuerdo funciona como un pacto de buena voluntad entre el gobierno y los gasolineros, no como un tope legal que se pueda sancionar.\n\nLa renovación del PACIC anunciada por Sheinbaum forma parte del mismo esfuerzo por contener la inflación y proteger la economía de las familias mexicanas. La presidenta celebró que el pacto permitirá mantener en 910 pesos el costo de 24 productos de la canasta básica sin necesidad de un control de precios, sino por una disposición voluntaria de productores y comercializadores, y destacó que todas las tiendas de autoservicio participan en este acuerdo. Además, la mandataria consideró que, al mantenerse en 910 pesos el precio acumulado de los 24 productos desde 2024, en realidad han bajado, toda vez que no son los mismos 910 pesos de 2024 que en 2026, porque ha habido inflación en este periodo. Es la misma lógica que se aplica a los combustibles: acuerdos voluntarios con los empresarios para que los precios no se disparen, sin que el gobierno tenga que imponer topes por ley. Para facilitar el cumplimiento de estos acuerdos, el Gobierno federal ha implementado varias medidas, como estímulos fiscales al Impuesto Especial sobre Producción y Servicios, la reducción de comisiones por pagos electrónicos, la simplificación de trámites para obtener permisos, el combate al mercado ilícito de hidrocarburos y medidas para mejorar las cadenas de suministro.\n\nLo que todavía no se sabe es lo más importante para el bolsillo: cuáles serán los precios de referencia para los combustibles durante 2027. Aunque la presidenta manifestó su intención de dar continuidad a la estrategia, todavía no confirmó cuáles serán los precios de referencia, y hasta el momento el Gobierno federal no ha anunciado un incremento en los precios de referencia de la gasolina regular y el diésel para 2027. Como antecedente, en diciembre de 2025, las secretarías de Hacienda y Energía informaron que la actualización de este impuesto por inflación para 2026 no afectaría el acuerdo para mantener el precio de la gasolina regular por debajo de los 24 pesos por litro. Sin embargo, las condiciones que prevalecerán durante 2027 dependerán de los acuerdos que alcance el Gobierno federal con los empresarios gasolineros en enero, así como de las medidas fiscales que se implementen para contener los precios. La cita de enero, por tanto, no es un trámite menor: de esa mesa de negociación saldrá la respuesta a la pregunta que hoy se hacen millones de conductores, y de ella dependerá si el precio de la gasolina se mantiene estable o si el 2027 arranca con un nuevo ajuste que se sentirá en cada litro que se cargue en el tanque.",
-    "title_en": "That's how they get their gasoline up by 2027? Sheinbaum anticipates negotiations with petrol stations in January",
-    "summary_en": "Sheinbaum anticipates that voluntary agreements with the gas industry will be revised in January to stabilise fuel prices.",
-    "resumen_en": "The question that million motorists have been asked every time they get to the petrol station - will gasoline get up by 2027? - already has an initial response from the government, but it's still not final. President Claudia Sheinbaum advanced that voluntary agreements with the fuel sector will be reviewed in January to stabilise fuel prices, a negotiation that will be key to knowing how much it will cost to fill the tank next year. The announcement did so at his morning conference on Thursday 3 December after information about the renewal of the Inflation and Loan Package, known as PACIC, for an additional 6 months and at that same message made clear that the issue of fuels will be put to start 2027. \"He'll be with us in January. I wish we can continue to maintain prices with voluntary agreements,\" said the Mandataria, a words that sum up his government's strategy: not to impose a price check by decree but to sit with the airport and seek their acceptance to maintain the reference prices voluntarily.\n\nTo understand what's at stake we have to look at the agreement that's currently in place. On 31 August 2026, the federal Government and representatives of the petrol industry renewed for 6 months the National Strategy to Stablish Regular Gas and Diesel Prices and thus the agreement would extend until February 2027. According to the Ministry of Finance and Public Credit and the Federal Consumer Prosecutor's Office, the established reference prices are regular petrol, known as Magna, at less than 24 pesos per litre, diesel at less than 27 pesos per litre and diesel at border areas at less than 25 39 pesos per litre. The strategy does not cover a reference price for Premium petrol and, as a result of its voluntary nature, does not represent an obligatory price monitoring for all service stations, which may differ depending on their operational conditions, location and logistics costs. In other words, the agreement operates as a pact of good will between the government and the gas stations, not as a legal ceiling that can be punished.\n\nThe renewal of the PACIC announced by Sheinbaum forms part of the same effort to contain inflation and protect the economy of Mexican families. The president welcomed that the pact will allow keeping at 910 pesos the cost of 24 products from the basic basket without a need for price monitoring but with a voluntary disposal of producers and commercialists and emphasized that all self-service stores participate in this agreement. Moreover, the mandataria felt that, with the cumulative price of 24 products since 2024 remaining at 910 pesos, they have actually been reduced as they are not the same 910 pesos from 2024 as in 2026, as there have been inflation in this period. It's the same logic as that applied to fuels: voluntary agreements with entrepreneurs so prices don't get fired, without the government's been forced to enforce bills. To facilitate compliance with these agreements, the federal Government has put in place a number of measures, including fiscal incentives to the Special Tax on Production and Services, the reduction of electronic payment fees, the simplification of clearance procedures, the fight against the illicit market for hydrocarbons and measures to improve supply chains.\n\nWhat remains to be known is most important for the pocket: what will be the reference prices for fuels during 2027. Although the president expressed her intention to continue with the strategy, she did not yet confirm what reference prices will be and so far the federal Government has not announced an increase in reference prices for regular petrol and diesel by 2027. A previous report from the Finance and Energy secretariats in December 2025 stated that an update of this inflation tax by 2026 would have an impact on the agreement to keep the price of regular petrol at less than 24 pesos per litre. The terms and conditions that will prevail during 2027 will depend, however, on the agreements reached by the federal Government with the production companies in January and on the fiscal measures that are put in place to contain prices. The January quote, therefore, isn't a minor procedure: from that negotiating table will come the answer to today's question that millions of drivers have been asked and will depend on them if the price of gasoline remains stable or if 2027 starts with a new setting that will be felt at every liter that's loaded into the tank."
-  },
-  {
-    "title": "Frente frío 11 llega a México: ¿Dónde lloverá y qué estados tendrán temperaturas de -10°C?",
-    "summary": "Frente frío 11 en México: Conoce dónde lloverá, qué estados tendrán temperaturas de -5 grados y dónde podría caer nieve este sábado.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/estados/2026/12/05/frente-frio-11-llega-a-mexico-donde-llovera-y-que-estados-tendran-temperaturas-de-10c/",
-    "category": "Economía",
-    "date": "2026-12-05 15:51",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/4GK0TSr5gF8G4b8TEDEI8USLqWM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/7GHQCKZMCFFNZBWUBZ7OT26LEU.jpg",
-    "resumen": "El invierno se deja sentir con fuerza en el norte del país. El frente frío 11 avanza sobre el noroeste y norte de México este sábado 5 de diciembre y provocará lluvias, chubascos, fuertes rachas de viento y un descenso de las temperaturas que se sentirá sobre todo en las mañanas y las noches. Además, existe la posibilidad de que se registre caída de nieve o aguanieve en zonas serranas de Sonora y Chihuahua, un fenómeno que siempre llama la atención cuando llega diciembre y que obliga a tomar precauciones en las carreteras de montaña. De acuerdo con el pronóstico de la Comisión Nacional del Agua, las condiciones invernales también dejarán temperaturas mínimas de hasta 10 grados bajo cero en regiones montañosas de tres entidades, mientras que otras zonas serranas podrían registrar valores de entre 5 y 0 grados. El ambiente frío a muy frío persistirá durante las mañanas y noches, con posibles heladas al amanecer en entidades de la Mesa del Norte y la Mesa Central, incluido el Valle de México, por lo que el abrigo, las cobijas y el cuidado con los calentadores se vuelven indispensables en estos días.\n\nEl mapa del frío que dibuja el pronóstico es amplio y variado. Las temperaturas más bajas se presentarán en zonas serranas de Baja California, Chihuahua y Durango, donde los termómetros podrían marcar entre 10 y 5 grados bajo cero, con heladas, mientras que también se esperan temperaturas mínimas de 5 a 0 grados en regiones montañosas de Sonora, Estado de México, Puebla y Veracruz. En tanto, las zonas serranas de Zacatecas, Aguascalientes, Michoacán, Ciudad de México, Morelos, Hidalgo, Tlaxcala y Oaxaca podrían registrar temperaturas de entre 0 y 5 grados, también con posibles heladas. Es decir, el frío no se limita al norte: el descenso de temperatura alcanza el centro del país y llega hasta el Valle de México, donde las mañanas amanecerán con ambiente frío y con riesgo de heladas en las zonas altas. El organismo explicó que, además del sistema frontal, una vaguada en altura sobre el occidente del mar Caribe, un canal de baja presión en el noreste y oriente del país, así como el ingreso de humedad del océano Pacífico y el golfo de México, favorecerán las precipitaciones en distintas regiones, un cóctel de sistemas meteorológicos que explica por qué el frente frío 11 trae consigo lluvia, viento y frío al mismo tiempo.\n\nEn cuanto a las lluvias, el frente frío 11 y los otros sistemas ocasionarán intervalos de chubascos, con acumulaciones de 5 a 25 milímetros, en Sonora, Chihuahua, Chiapas, Campeche y Quintana Roo, mientras que se prevén lluvias aisladas, de 0.1 a 5 milímetros, en Baja California Sur, Sinaloa, Durango, Coahuila, Tamaulipas, Veracruz, Oaxaca, Tabasco y Yucatán. En las zonas serranas del norte y noreste de Sonora, así como en el noroeste de Chihuahua, podría presentarse caída de nieve o aguanieve, un aviso que las autoridades suelen acompañar con recomendaciones para quienes transitan por esas carreteras. El viento también será protagonista: se pronostican vientos de 30 a 40 kilómetros por hora, con rachas de 50 a 70 kilómetros por hora, en Sonora, Chihuahua y Durango, y rachas de 40 a 60 kilómetros por hora en Coahuila, Nuevo León y Tamaulipas, debido a vientos de componente sur. El organismo advirtió que las rachas podrían derribar árboles y anuncios publicitarios, y también alertó que los bancos de niebla podrían reducir la visibilidad en carreteras y zonas urbanas, un riesgo adicional para quienes manejan en la madrugada y en las primeras horas de la mañana.\n\nMientras el norte se congela, el sur del país vivirá el contraste opuesto, porque el pronóstico también contempla máximas de 35 a 40 grados en Michoacán, Guerrero, Oaxaca, Chiapas, Campeche y Yucatán, y temperaturas de 30 a 35 grados en Sinaloa, Nayarit, Jalisco, Colima, Nuevo León, Tamaulipas, Veracruz, Tabasco y Quintana Roo. Es el México de los dos climas en un mismo día: nieve en las sierras de Sonora y Chihuahua y calor de playa en las costas del Pacífico y del sureste. En cuanto al oleaje, se esperan alturas de 2.5 a 3.5 metros en la costa occidental de la península de Baja California, y de 1 a 2 metros en las costas de Jalisco y Colima, por lo que las embarcaciones menores deberán tomar precauciones. La Comisión Nacional del Agua señaló que el frente frío 10 dejará de afectar al país y que en el resto del territorio nacional predominará el cielo despejado a parcialmente nublado, sin probabilidad de lluvia. Con el frente frío 11 ya sobre el norte, las recomendaciones son las de siempre en esta temporada: abrigarse bien, proteger a niños y adultos mayores, revisar los calentadores, manejar con precaución por la niebla y estar atentos a los avisos de las autoridades, porque el frío llegó para quedarse unos días.",
-    "title_en": "cold front 11 arrives to Mexico: where will rain and what states will have temperatures of -10 ° C?",
-    "summary_en": "Mexico's cold front 11: Know where it will rain, what states will have temperatures of -5 degrees and where snow could fall this Saturday.",
-    "resumen_en": "Winter can be felt with force in the north. The cold front 11 moves about north and north of Mexico this Saturday, December 5 and will provoke rain, hot spots, high wind and a fall in temperatures that will feel especially in the mornings and nights. Moreover, there is an opportunity for snow and water fall to be recorded in Serbian areas of Sonora and Chihuahua, a phenomenon that always draws attention as soon as December arrives and that requires care on mountain roads. According to the National Water Commission's prognosis, winter conditions will also leave minimum temperatures up to 10 degrees under zero in mountainous regions of 3 entities while other Serbian zones could have values of between 5 and 0 degrees. The cold and cold atmosphere will persist throughout the mornings and nights with potential frying at dawn at the North and Central Tables, including the Valle de México, so that the cover, blankets and care with warmer become necessary these days.\n\nThe cold map that draws the prognosis is broad and varied. The lowest temperatures will be found in Serbian areas of Baja California, Chihuahua and Durango, where thermometers could mark from 10 to 5 degrees low with frosts, while minimum temperatures of 5 to 0 degrees are also expected in mountainous regions of Sonora, Mexico, Puebla and Veracruz. Meanwhile, the Serbian zones of Zacatecas, Aguascalientes, Michoacan, Mexico City, Morelos, Hidalgo, Tlaxcala and Oaxaca could have temperatures of between 0 and 5 degrees and with potential frost. That is, the cold isn't confined to the north: the temperature decline reaches the centre of the country and goes up to the Valle de México, where the mornings will light with cold atmosphere and at risk of frost in high areas. The body explained that, in addition to the frontal system, a pounding high onto the west of the Caribbean Sea, a low-pressure channel in the north-east and north-east of the country, as well as the entrance of moisture from the Pacific and Gulf of Mexico, will favor rainfall in different regions, a cocktail of meteorological systems that explain why cold front 11 brings with them rain, wind and cold at the same time.\n\nIn terms of rain, cold front 11 and other systems will result in hot spots with accumulations of 5 to 25 millimeters, in Sonora, Chihuahua, Chiapas, Campeche and Quintana Roo, while secluded rain from 0.1 to 5 millimeters are expected, in Baja California Sur, Sinaloa, Durango, Coahuila, Tamaulipas, Veracruz, Oaxaca, Tabasco and Yucatan. In the northern and north-eastern Serbian areas of Sonora as well as in the north-west of Chihuahua, snow and water fall could occur, an announcement that authorities often have with recommendations for those passing through these roads. The wind will also be leading: challenges of 30 to 40 km an hour with 50 to 70 km an hour at Sonora, Chihuahua and Durango and 40 to 60 km an hour at Coahuila, Nuevo León and Tamaulipas, due to South component winds. The body cautioned that pits could demolish trees and advertising and also alerted that fog banks could reduce visibility in roads and urban areas, an additional risk to those who run at dawn and early morning.\n\nWhile the north freezes, the south of the country will have the opposite contrast, as the prognosis also includes tipples from 35 to 40 degrees in Michoacan, Guerrero, Oaxaca, Chiapas, Campeche and Yucatan, and temperatures from 30 to 35 degrees in Sinaloa, Nayarit, Jalisco, Colima, Nuevo León, Tamaulipas, Veracruz, Tabasco and Quintana Roo. It's Mexico with both climate at once: snow at the Soras of Sonora and Chihuahua and beach heat at the Pacific and South-Eastern coasts. With regard to waves, heights of 2.5 to 3.5 metres are expected on the western coast of the Baja California peninsula and 1 to 2 metres on the coasts of Jalisco and Colima and minor ships will have to take precautions. The National Commission for Water noted that cold front 10 will cease to have an impact on the country and that in the rest of the national territory clear sky will prevail to partially clouded, with no chance of rain. With the cold front 11 and above the north, the recommendations are as usual this season: get good care, protect children and older adults, review the heaters, run with care by fog and be attentive to authorities' warnings, because the cold came to stay a few days."
-  },
-  {
-    "title": "Contingencia ambiental: Sancionan a 386 vehículos en CDMX; estas fueron las faltas",
-    "summary": "La contingencia ambiental por ozono dejó 386 vehículos sancionados en la Zona Metropolitana del Valle de México.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/cdmx/2026/12/05/contingencia-ambiental-sancionan-a-386-vehiculos-en-cdmx-estas-fueron-las-faltas/",
-    "category": "Estados",
-    "date": "2026-12-05 13:23",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/pUqpHMmWyMSIXtL3w6DjShoIYeg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/CBYQ2BL5FBHINDGOFMVL6JC6SQ.jpg",
-    "resumen": "La contingencia ambiental por ozono dejó 386 vehículos sancionados en la Zona Metropolitana del Valle de México: estas fueron las faltas.",
-    "title_en": "Environmental Contingency: Sortionan to 386 vehicles at CDMX and these were the faults",
-    "summary_en": "The environmental ozone contingency left 386 vehicles sanctioned in the Metropolitan Zone of Mexico's Valle.",
-    "resumen_en": "The environmental ozone contingency left 386 vehicles punished in the Metropolitan Zone of Mexico's Valle: these were the faults."
-  },
-  {
-    "title": "Mercado Libre está rematando uno de los audífonos más vendidos de Soundcore: más del 50% de descuento y con envío gratis",
-    "summary": "Soundcore no solamente destaca por tener una calidad de audio como pocos, sino que además está abarcando cada vez más el mercado de bocinas y audífonos . De hecho, si están planteando estrenar algo de la marca, te tenemos grandes noticias, ya que Mercado Libre ahora tiene estos sensacionales Soundcore Space One con un precio de remate de solo 969 pesos .…",
-    "source": "Xataka México",
-    "url": "https://www.xataka.com.mx/seleccion/mercado-libre-esta-rematando-uno-audifonos-vendidos-soundcore-50-descuento-envio-gratis",
-    "category": "Economía",
-    "date": "2026-12-04 17:30",
-    "image": "",
-    "resumen": "Mercado Libre tiene en remate los audífonos Soundcore Space One, uno de los más vendidos de la marca, con más de 50% de descuento y envío gratis: solo 969 pesos.",
-    "title_en": "Free Market is cutting out one of Soundcore's best selling hearing aids: more than 50% discount and with free shipping",
-    "summary_en": "Not only does Soundcore have an audio quality as few, but it's also increasingly covering the horn and hearing aids market. In fact, if they're considering some brand starring, we have great news as Free Market now has these sensational Soundcore Space One with an outage price of only 969 pesos....",
-    "resumen_en": "Free market has at its disposal Soundcore Space One hearing aids, one of the best selling of the brand, with more than 50% discount and free shipping: only 969 pesos."
-  },
-  {
     "title": "¿Cuál sería el aumento a la pensión IMSS con la ley 73 en 2027? Así cambió la mínima",
     "summary": "La fecha de retiro puede influir en el monto inicial de la pensión del IMSS que recibas este 2027; un especialista explica qué revisar antes de solicitarla.",
     "source": "Expansión",
@@ -1950,7 +1518,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-03 11:55",
     "image": "https://cdn-3.expansion.mx/dims4/default/72d7290/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F22%2F53%2F31f5c8214ba4b5e3fd09f89e8204%2Faumento-pension-imss-2027.jpg",
     "title_en": "What would be the IMSS pension increase with Act 73 in 2027? That's how his minimum",
-    "summary_en": "The retirement date may have an impact on the initial amount of the IMSS pension that you get this 2027 and an expert explain what to review before applying."
+    "summary_en": "The retirement date may have an impact on the initial amount of the IMSS pension that you get this 2027 and an expert explain what to review before applying.",
+    "resumen": "La fecha en que te retires puede cambiar el monto inicial de tu pensión del IMSS en 2027: un especialista explica qué revisar antes de solicitarla y cómo quedaría el aumento con la ley 73."
   },
   {
     "title": "Hoy No Circula: qué autos descansan este domingo 6 de diciembre",
@@ -2336,5 +1905,548 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "The Head of Government of CDMX advanced his administration's work in the coming months",
     "resumen": "Hay anuncios que se quedan en el papel y otros que se notan al caminar por la calle, y el que hizo este viernes 5 de diciembre la jefa de Gobierno de la Ciudad de México, Clara Brugada Molina, pertenece a los segundos. Durante el Segundo Informe de Gobierno de la alcaldesa Gabriela Osorio Hernández, la mandataria capitalina confirmó que Tlalpan tendrá cuatro nuevas Utopías y un programa especial de bacheo y repavimentación para sus colonias y pueblos originarios. No es un detalle menor: Tlalpan es la alcaldía más extensa de la capital, un territorio enorme donde conviven zonas urbanas densas, pueblos con siglos de historia y comunidades rurales a las que muchas veces los servicios llegan tarde o no llegan. Por eso cada obra que se anuncia ahí se mide en kilómetros recorridos, en tiempos de traslado y en la vida cotidiana de miles de familias que durante años han pedido mejores calles y más espacios para convivir.\n\nLas cuatro nuevas Utopías estarán en la colonia Toriello Guerra, en la tercera sección de la colonia Miguel Hidalgo, en el Deportivo Independencia y en el pueblo originario de San Pedro Mártir. La idea es que estos espacios lleguen a distintos puntos de la demarcación y no se concentren en un solo rincón, porque el proyecto nació justamente para llevar bienestar, cultura, deporte y cuidado a donde antes no había nada parecido. El antecedente más cercano es la Utopía del Maíz, inaugurada en julio en San Miguel Topilejo, con una superficie de 44 mil metros cuadrados que ya se convirtió en un punto de encuentro para esa comunidad. Con las cuatro construcciones nuevas, la apuesta es multiplicar esa experiencia: que haya lugares dignos para hacer ejercicio, aprender algo nuevo, pasar la tarde en familia o simplemente estar, sin tener que cruzar media ciudad para encontrarlos.\n\nEl otro gran anuncio fue el programa de apoyo para bachear y reencarpetar las calles de las colonias de Tlalpan, una demanda vieja que cualquiera que maneje, camine o tome el transporte público en la zona conoce de memoria. A ese esfuerzo se suman trabajos que ya están en marcha: 160 millones de pesos destinados a repavimentación, 22 kilómetros rehabilitados en avenidas principales como Periférico, Acoxpa y Tlalpan, y 27 kilómetros de carreteras que serán pavimentados para conectar a los pueblos originarios. También se contemplan 330 mil metros cuadrados de repavimentación en caminos de comunidades rurales, con localidades beneficiadas como San Pedro Mártir, San Miguel Topilejo, Xicalco y Totoltepec. En otras palabras, no se trata solo de tapar baches, sino de tejer una red de caminos transitables que una a las comunidades entre sí y con el resto de la ciudad.\n\nEl balance que presentó Brugada incluyó además una inversión de 151 millones de pesos en alumbrado público, con 10 mil luminarias nuevas y la intervención de 28 kilómetros de caminos dentro del programa de senderos para mujeres libres y seguras, porque una calle iluminada también es una calle más segura para volver a casa de noche. En movilidad, destacó la Línea 4 del Cablebús, que conectará la parte alta de Tlalpan, desde Pedregal de San Nicolás, hasta el Metro Universidad, un trayecto que hoy puede tomar horas y que promete acortar distancias para quienes viven en las zonas más altas. También mencionó que la Ruta del Maíz pasó de cuatro a 20 autobuses para conectar con el RTP a la comunidad de Topilejo, y que se han destinado 585 millones de pesos a 29 obras de agua y drenaje. Si todo esto se concreta como se anunció, Tlalpan podría vivir en los próximos meses una transformación que se sienta en lo cotidiano: en el camino a la escuela, en el regreso del trabajo y en el parque de la esquina.",
     "resumen_en": "There are commercials that stay on paper and others that are noticed as they walk down the street, and the one that was made Friday, December 5, by Mexico City's head of government, Clara Brugada Molina, belongs to the second. During the second Government Report of Mayor Gabriela OSorio Hernández, the capital's mandataria confirmed that Tlalpan will have four new Utopies and a special program of baccaleo and repaving for its original colonies and peoples. It's not a minor detail: Tlalpan is the largest mayor's office in the capital, an enormous area with dense urban areas, centuries of history and rural communities with often late or missing services. That's why every work that's been advertised there is measured by miles, by times of transport and by the daily lives of thousands of families that have been calling for better streets and more spaces to live with.\n\nThe four new Utopies will be at the colony Toriello Guerra, at the third section of the colony Miguel Hidalgo, at the Deportivo Independencia and at the town of San Pedro Mártir. The idea is that these spaces come to different points of demarcation and they are not focused in a single corner, because the project was born just to bring well-being, culture, sports and care to where there was nothing similar earlier. The nearest antecedent was the Utopia del Maíz, opened in July at San Miguel Topilejo with an area of 44,000 square metres that became a meeting point for that community. With the four new constructions, the bet is to multiply that experience: that there are worthy places to exercise, learn something new, spend the afternoon with family or simply be, without having to cross half a town to find them.\n\nThe other great announcement was the program of support to baccawl and reincarpate the streets of the colonies of Tlalpan, an old demand that anyone who drives, walks or takes public transport in the area knows with memory. The work currently under way includes 160 million pesos for re-paving, 22 km have been rehabilitated in main avenues such as Periférico, Acoxpa and Tlalpan and 27 km of roads that will be paved to connect the native peoples. A total of 330 thousand square metres of repaving are also contemplated on roads of rural communities with beneficial locations such as San Pedro Mártir, San Miguel Topilejo, Xicalco and Totoltepec. In other words, this isn't just about covering up potholes but about knitting a network of passing roads that links communities with each other and with the rest of the town.\n\nThe balance put forward by Brugada also included an investment of 151 million pesos in public light, with 10,000 new lights and the intervention of 28 km of roads within the free and secure women's path program, because an enlightened street is also a safer street to get back home at night. In his mobility, he emphasized the Cablebus Line 4, that will connect the upper part of Tlalpan, from Pedregal of San Nicolás, to Metro University, a journey that today can take hours and promise to shorten distances for those living in the highest areas. He also mentioned that the Maize Rod moved from four to 20 buses to connect with RTP to the community of Topilejo and that 585 million pesos have been dedicated to 29 water and drainage works. If all this became concrete as announced, Tlalpan could have been undergoing a transformation in the next few months that sits at an everyday level: on his way to school, back at work and at the corner park."
+  },
+  {
+    "title": "Fuga de gas provoca explosión e incendio en Miguel Hidalgo; reportan un hombre lesionado y rescatan a dos mascotas",
+    "summary": "Protección Civil capitalina informó que la fuga de gas se debió presuntamente a la mala instalación de un cilindro",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/fuga-de-gas-provoca-explosion-e-incendio-en-miguel-hidalgo-reportan-un-hombre-lesionado-y-rescatan-a-dos-mascotas/",
+    "category": "Estados",
+    "date": "2026-12-05 17:13",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/2NBONZNXUVAZTOO26P7Z34WDWA.jpg?auth=7e22781ab895327682c0c66a31a271d4df4773c6746014f971c6360c5cf0c84c&smart=true&width=500",
+    "title_en": "Gas leak triggers explosion and fire at Miguel Hidalgo, report an injured man and rescue two pets",
+    "summary_en": "Civil protection reported that the gas leak was allegedly caused by bad installation of a cylinder",
+    "resumen": "Un sábado que empezó como cualquier otro en la alcaldía Miguel Hidalgo terminó en sirenas, humo y una casa dañada por el fuego. Una fuga de gas provocó una explosión y un incendio en un inmueble de la demarcación, dejando un hombre lesionado y dos mascotas que tuvieron que ser rescatadas por los equipos de emergencia. De acuerdo con Protección Civil capitalina, la fuga se debió presuntamente a la mala instalación de un cilindro de gas, un detalle que convierte este accidente en algo más que una mala noticia del día: es un recordatorio de que en miles de hogares de la ciudad el gas se usa todos los días y cualquier descuido en su instalación o manejo puede terminar en tragedia.\n\nCuando ocurre una explosión por gas, todo pasa en segundos. El gas acumulado en un espacio cerrado solo necesita una chispa, una flama o un interruptor eléctrico para encenderse, y la onda expansiva puede dañar paredes, ventanas y techos, además de provocar quemaduras graves a quien esté cerca. En este caso, el saldo fue de una persona herida y dos animales rescatados con vida, lo que habla de una respuesta rápida de los cuerpos de emergencia, pero también de la suerte que a veces decide entre un susto y una desgracia mayor. Las mascotas, que muchas veces quedan atrapadas dentro de las viviendas cuando ocurre un siniestro, fueron sacadas por los rescatistas, un gesto que para sus dueños vale tanto como cualquier otra ayuda. En emergencias como esta, cada minuto cuenta, y la coordinación entre bomberos, paramédicos y Protección Civil es lo que permite que las personas y los animales salgan con vida.\n\nLa causa señalada, la presunta mala instalación de un cilindro, pone el foco en un problema cotidiano y silencioso. Los cilindros de gas son parte del paisaje de millones de cocinas mexicanas, y su instalación parece un trámite simple, pero exige que las conexiones estén bien hechas, que las mangueras no estén agrietadas ni resecas y que no haya fugas en las uniones. Con el paso del tiempo, el calor de la cocina, el movimiento del tanque y el desgaste natural van deteriorando esos componentes, y una fuga pequeña puede pasar desapercibida durante días, acumulando gas en un espacio cerrado sin que nadie lo note. Por eso los especialistas insisten en revisar las instalaciones de forma periódica y en no improvisar con reparaciones caseras cuando se trata de gas.\n\nHay señales que nunca deben ignorarse: el olor característico a gas, un silbido cerca de las conexiones, la llama de la estufa que cambia de color o se apaga con facilidad, o las burbujas que aparecen al aplicar agua con jabón sobre una unión sospechosa. Si se detecta una fuga, lo correcto es no encender ni apagar luces ni aparatos eléctricos, no usar el teléfono dentro de la vivienda, ventilar abriendo puertas y ventanas, cerrar la válvula del tanque si se puede hacer con seguridad y salir del lugar para pedir ayuda. El accidente de Miguel Hidalgo dejó un lesionado y un hogar afectado, pero también deja una lección que vale para cualquier casa: el gas es un aliado en la cocina y un riesgo cuando se descuida, y la mejor emergencia es la que nunca ocurre porque alguien revisó a tiempo sus instalaciones. En casos como este, la labor de Protección Civil no termina cuando se apaga el fuego. Los equipos revisan el inmueble para evaluar los daños estructurales, verificar que no queden fugas activas y determinar si la vivienda es segura para volver a habitarla, un proceso que puede tomar horas y que es clave para evitar un segundo accidente. También es común que los vecinos sean los primeros en alertar a las autoridades, ya sea por el estruendo de la explosión, por el olor a gas o por el humo, y esa llamada oportuna al 911 puede marcar la diferencia entre un incendio contenido y una tragedia mayor. Por eso las autoridades insisten en que ante cualquier olor a gas o sospecha de fuga no hay que esperar a ver si se pasa solo: hay que salir, llamar y dejar que los especialistas revisen. En la ciudad, la prevención empieza en casa, pero la respuesta es de todos.",
+    "resumen_en": "A Saturday that began as anything else at mayor's office Miguel Hidalgo ended up with sirens, smoke and a house damaged by fire. A gas leak caused an explosion and a fire at a demarcation building, leaving an injured man and two pets to be rescued by emergency teams. According to Civil Protection, the leak was allegedly caused by bad installation of a gas cylinder, a detail that turns this incident into more than bad news about the day: it's a reminder that in thousands of households in the city gas is used every day and any negligence in its installation or management can end up in tragedy.\n\nWhen a gas explosion happens, everything happens in seconds. The gas accumulated in a closed space only needs a spark, a flame or an electrical switch to light up, and the expansive wave can damage walls, windows and ceilings as well as provoke serious burns to those close by. In this case, the balance was from an injured person and two animals rescued alive, talking about a quick response from emergency bodies but also about how lucky they sometimes decide between a scare and a bigger misfortune. The pets, often trapped inside the homes after a sinister, were taken out by the rescue workers, a gesture that their owners have as much as any other help. In emergencies like this, every minute counts, and the co-ordination between fire fighters, paramedics and Civil Protection is what allows people and animals to come out alive.\n\nThe stated cause, the alleged bad installation of a cylinder, puts the focus on an everyday and silent problem. Gas cylinders are part of the landscape of millions of Mexican kitchens, and their installation looks a simple procedure but requires that connections are well made, that hoses are neither cracked nor resecas and that there be no leaking in the joints. With time passing, the heat of the kitchen, the movement of the tank and the natural wear are deteriorating these components, and a small leak can pass unnoticed for days, accumulating gas in a closed space without anyone noticing. That's why specialists are insisting on regular monitoring and non-improvising with home repairs when it comes to gas.\n\nThere are signs that should never be ignored: the characteristic smell of gas, a whistle close to the connections, the flame of the stove that changes color or goes out with ease, or the bubbles that appear by applying soap water onto a suspected union. If a leak is detected, the right thing to do is to avoid turning on or turning off lights or electrical equipment, to avoid using the phone inside the house, to ventilate by opening doors and windows, to close the tank valve if you can safely and to leave the place for help. Miguel Hidalgo's accident left an injured and an affected home but also leave a lesson that's valid for any house: Gas's an ally in the kitchen and a risk when it's neglected, and the best emergency's the one that's never happened because someone's been through his place. In cases such as this, Civil Protection work does not end with fire extinguishment. The equipment checks the property to evaluate structural damage, to check that there are no active leaks and to determine whether the housing is secure for re-living, a process that can take hours and that's key to preventing a second accident. It's also common for neighbours to be the first to alert authorities, whether by the noise of the explosion, by the smell of gas or by smoke, and that timely call to 911 can make a difference between a contained fire and a bigger tragedy. That's why the authorities are insisting that with any smell of gas or suspicion of leaking, we have to stop by and see if we have to get out and call and let specialists check. In town, prevention starts at home, but the answer's from everyone."
+  },
+  {
+    "title": "Exjefe de la DEA pide a México la detención de Rocha Moya; “demuestren al mundo su nivel de compromiso\", dice",
+    "summary": "Derek Maltz dijo que el exgobernador de Sinaloa \"tendrá un juicio muy justo\"",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/mundo/exjefe-de-la-dea-pide-a-mexico-la-detencion-de-rocha-moya-demuestren-al-mundo-su-nivel-de-compromiso-dice/",
+    "category": "Estados",
+    "date": "2026-12-05 17:08",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/WB5BTUEY2FCTTFP6OII7ZKMFAQ.jpg?auth=e66c87ea179a2f406b6f9eb479c10d0451f2b5b395383a67b371ac27628c384e&smart=true&width=500",
+    "title_en": "The former head of the DEA wants Mexico to stop Rocha Moya, \"show the world his level of commitment,\" she says.",
+    "summary_en": "Derek Maltz said that the former Governor of Sinaloa \"will have a fair trial\"",
+    "resumen": "Hay declaraciones que llegan como un misil diplomático y la del exjefe de la agencia antidrogas de Estados Unidos, Derek Maltz, es una de ellas. El exdirector de la DEA pidió a México la detención de Rubén Rocha Moya, exgobernador de Sinaloa, y lo hizo con palabras que no dejan lugar a interpretaciones suaves: pidió que las autoridades mexicanas demuestren al mundo su nivel de compromiso en la lucha contra el narcotráfico. Maltz añadió que Rocha Moya tendrá un juicio muy justo, una frase que busca anticipar cualquier cuestionamiento sobre las garantías del proceso y que al mismo tiempo subraya la confianza del exfuncionario estadounidense en que la detención es el paso que debe darse. No es una petición cualquiera cuando viene de alguien que dirigió la principal agencia antidrogas de Estados Unidos.\n\nEl contexto de esta exigencia es Sinaloa, un estado que lleva años en el centro de la violencia y de la atención internacional por ser territorio clave de las organizaciones criminales dedicadas al tráfico de drogas, en particular de fentanilo. En los últimos años, la presión de Washington sobre México para que actúe con más fuerza contra los cárteles ha sido constante, con reclamos públicos, amenazas arancelarias y operaciones de alto perfil, y la figura de Rocha Moya ha aparecido una y otra vez en ese debate público. Para Estados Unidos, la cooperación mexicana en materia de seguridad se mide en resultados concretos, y las detenciones de figuras de alto perfil son vistas como la prueba más visible de ese compromiso. Por eso el mensaje de Maltz no se lee solo como una opinión personal, sino como parte de una presión más amplia sobre el gobierno mexicano.\n\nLa petición también toca una fibra sensible de la política mexicana: la relación entre el poder político y el crimen organizado, un tema que ha marcado sexenios y campañas electorales. Cuando un exjefe de la DEA señala públicamente a un exgobernador, lo que está en juego no es solo una persona, sino la credibilidad de las instituciones encargadas de perseguir el delito. En México, la detención de un exmandatario estatal es un proceso que corresponde a las autoridades competentes y que debe sustentarse en investigaciones y órdenes judiciales, no en presiones externas, y por eso las palabras de Maltz abren un debate delicado sobre soberanía, cooperación y justicia. La frase sobre un juicio muy justo parece pensada justamente para ese debate: para decir que la detención no sería una cacería, sino el inicio de un proceso legal con garantías.\n\nPor ahora, lo que hay sobre la mesa es la declaración y el eco que está generando en ambos lados de la frontera. No se ha informado de una detención ni de una orden judicial en este momento, y el gobierno mexicano no ha respondido de manera oficial a la exigencia en los términos planteados por Maltz. Lo que sí está claro es que el tema no se va a apagar pronto: la seguridad y la cooperación antidrogas siguen siendo uno de los ejes más tensos de la relación bilateral, y cada declaración de este calibre vuelve a poner a Sinaloa y a sus exgobernantes bajo los reflectores. Habrá que estar atentos a la respuesta de las autoridades mexicanas y a si esta presión pública se traduce en acciones concretas o se queda en el terreno de las palabras, que en diplomacia también pesan y mucho. La relación entre México y Estados Unidos en materia de seguridad ha vivido momentos de colaboración cercana y momentos de fricción abierta, y las declaraciones públicas de exfuncionarios suelen ser un termómetro de esa tensión. Para Washington, el combate al fentanilo y a las organizaciones criminales es una prioridad de seguridad nacional, y cada detención de alto perfil se interpreta como una señal de voluntad política. Para México, en cambio, la cooperación debe darse en el marco de la soberanía y del debido proceso, sin que las presiones externas determinen las decisiones de sus instituciones. Ese equilibrio delicado es el que se pone a prueba cada vez que una figura como Maltz alza la voz, y por eso sus palabras resuenan más allá de una entrevista: se leen como un mensaje dirigido tanto al gobierno mexicano como a la opinión pública de ambos países.",
+    "resumen_en": "There are statements that come as a diplomatic missile and that of the former head of the U.S. anti-drug agency, Derek Maltz, is one of them. The former DEA director asked Mexico to stop Rubén Rocha Moya, former Governor of Sinaloa, and did so with words that leave no room for soft interpretations: he asked that the Mexican authorities show the world his level of commitment to fight drug trafficking. Maltz added that Rocha Moya will have a fair trial, a sentence that wants to anticipate any questioning about the guarantees of the proceedings and at the same time underlines the confidence of former U.S. officials that detention is the step that should be taken. That's not an individual request from someone who run the leading anti-drug agency in the U.S..\n\nThe context of this demand is Sinaloa, a state that has been at the centre of violence and international care for years as a key territory of criminal organizations dedicated to drug trafficking, particularly Fentanyl. In recent years, Washington's pressure on Mexico to act more strongly against cartels has been constant with public claims, tariff threats and high profile operations and Rocha Moya's figure has been shown up again and again in that public debate. For the U.S., Mexican security cooperation is measured with concrete results and high-profile figure arrests are seen as the most visible proof of that commitment. That's why Maltz's message isn't just as a personal opinion but as part of a bigger pressure on the Mexican government.\n\nThe demand also touches a sensitive fiber of Mexican politics: the relationship between political power and organized crime, an issue that has marked sexenas and electoral campaigns. When a former head of the DEA publicly points to an ex-Governor, what's at stake isn't just a person but the credibility of the crime prosecution institutions. In Mexico, the detention of a former state agent was a process that was incumbent upon the competent authorities and had to be supported by investigations and court orders, and not by outside pressures, and that was why Maltz's words opened a sensitive debate about sovereignty, cooperation and justice. The words about a fair trial appear to have been thought about precisely for that debate: to say that detention would be a hunt but rather an initiation of a legal procedure with guarantees.\n\nFor now, what's on the table is the statement and echo that's generating on both sides of the border. No information has been received about an arrest or a warrant at this time and the Mexican government has been without an official response to the demand as referred to by Maltz. What's clear is that the issue isn't about to be put out soon: anti-drug security and cooperation remains one of the most tense axes of the bilateral relationship and every statement of this calibre puts Sinaloa and his former rulers back under the reflectors. The response of the Mexican authorities and whether this public pressure translates into concrete actions or remains at the level of words, and they also weigh and much. The relationship between Mexico and the United States with respect to security has been undergoing moments of close collaboration and moments of open friction and public statements by former officials are often a thermometer of that tension. For Washington, fighting fentanyl and crime organisations is a national security priority and every high-profile detention is interpreted as a sign of political will. For Mexico, however, cooperation should take place within the framework of sovereignty and due process, without external pressures determining the decisions of its institutions. That delicate balance was put to the test every time a figure as Maltz put his voice up and his words resound beyond an interview: they were read as a message to both the Mexican government and public opinion of both countries."
+  },
+  {
+    "title": "Mariana Rodríguez anuncia que buscará la candidatura del gobierno de Nuevo León; participará en proceso interno de Movimiento Ciudadano",
+    "summary": "Rodríguez anunció, durante su asistencia al Mercado Hecho en Nuevo León, que se registrará este lunes en la CDMX",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/mariana-rodriguez-anuncia-que-buscara-la-candidatura-del-gobierno-de-nuevo-leon-participara-en-proceso-interno-de-movimiento-ciudadano/",
+    "category": "Estados",
+    "date": "2026-12-05 16:51",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/HLYRVLVYQVG7ZBEJHQMWC3T76E.jpg?auth=efc6c6c810121eee66089a6d30ee841bff95febc21c5bb6822e79519529d0ad6&smart=true&width=500",
+    "title_en": "Mariana Rodriguez announces that she will seek the candidacy of Nuevo León's government and will participate in internal Civil Movement process",
+    "summary_en": "Rodriguez announced, during his attendance at the Market Made in Nuevo León, that he will register with the CDMX this Monday",
+    "resumen": "Nuevo León ya huele a elección, y el anuncio de este sábado sacudió el tablero político del estado antes de lo previsto. Mariana Rodríguez anunció que buscará la candidatura al gobierno de Nuevo León y que participará en el proceso interno de Movimiento Ciudadano, el partido que actualmente gobierna la entidad. El anuncio lo hizo durante su asistencia al Mercado Hecho en Nuevo León, un escenario con mucho simbolismo: un espacio dedicado a los productores y emprendedores locales, donde Rodríguez quiso vincular su aspiración con la identidad y el trabajo de la gente del estado. Además, adelantó que se registrará este lunes en la Ciudad de México, lo que marca el inicio formal de su ruta dentro del partido naranja.\n\nMariana Rodríguez no es una figura nueva en la política de Nuevo León. Es esposa del gobernador Samuel García, con quien ha compartido el foco público durante toda la actual administración estatal, y en 2024 ya buscó la alcaldía de Monterrey como candidata de Movimiento Ciudadano, en una contienda que perdió frente a Adrián de la Garza. Esa experiencia le dejó visibilidad, estructura y una base de simpatizantes, pero también le dejó críticas y una lección: competir por un cargo ejecutivo en Nuevo León es una batalla dura, donde el electorado es exigente y la competencia entre partidos es feroz. Ahora, con la gubernatura en la mira, la apuesta es mucho más grande, porque se trata de suceder a su propio esposo en el cargo más importante del estado.\n\nEl proceso interno de Movimiento Ciudadano será la primera prueba real de su aspiración. En ese partido, las candidaturas se definen entre sus cuadros y figuras, y Rodríguez tendrá que convencer no solo a la dirigencia, sino a una militancia que ya la conoce y que tiene expectativas claras sobre quién debe encabezar la defensa de la gubernatura. Su registro del lunes en la Ciudad de México será el primer paso formal de ese camino, y a partir de ahí comenzará una etapa de recorridos, reuniones y definiciones que irá marcando el tono de la contienda interna. No es un trámite menor: en Nuevo León, Movimiento Ciudadano gobierna y tiene mucho que perder, por lo que la elección de su candidata o candidato será una de las decisiones más importantes del partido en los próximos meses.\n\nMás allá del proceso interno, el anuncio abre una contienda que promete ser una de las más seguidas del país. Nuevo León es uno de los estados con mayor peso económico de México, con una metrópoli industrial, una clase media exigente y una tradición de alternancia que ha llevado al poder a partidos de todos los colores. La posible candidatura de Mariana Rodríguez pone sobre la mesa preguntas que van a dominar el debate: la continuidad del proyecto actual, el papel de su familia en la política estatal y su propia capacidad para gobernar. Los próximos meses traerán encuestas, precampañas, alianzas y ataques, pero lo que ya quedó claro este sábado es que la carrera por la gubernatura de Nuevo León empezó, y que Mariana Rodríguez quiere estar al frente de ella. La elección de 2027 será clave para Nuevo León, porque en ella se definirá quién gobernará el estado durante los próximos seis años, en un momento en el que la entidad vive transformaciones importantes en industria, movilidad y crecimiento urbano. Movimiento Ciudadano llegó al gobierno estatal en 2021 con Samuel García y desde entonces ha buscado consolidarse como una fuerza propia, distinta de los partidos tradicionales que gobernaron el estado durante décadas. Defender la gubernatura no será sencillo: los partidos de oposición, que ya gobernaron Nuevo León antes, buscarán recuperar el poder, y el electorado neoleonés es conocido por votar con exigencia y por castigar a quien no cumple. En ese escenario, la candidatura de Mariana Rodríguez se jugará en dos frentes: primero dentro de su partido, donde deberá ganar el proceso interno, y después frente a todo el electorado, donde tendrá que demostrar que su proyecto va más allá de la continuidad familiar.",
+    "resumen_en": "New Lion already smells about choice, and this Saturday's announcement shook the state's political board earlier than scheduled. Mariana Rodriguez announced that she will seek his candidacy for the Nuevo León government and that she will participate in the internal process of Civil Movement, the party currently governing the entity. The announcement did so during his attendance at the market made in Nuevo León, a stage with a great deal of symbolism: a space dedicated to local producers and entrepreneurs, where Rodriguez wished to link his aspiration with the identity and work of the people of the state. He also advanced that it will be registered this Monday in Mexico City, marking the formal start of his route within the Orange Party.\n\nMariana Rodriguez isn't a new figure in Nuevo León politics. He's a wife of Governor Samuel García, with whom she's shared his public focus throughout his current state administration and by 2024 she's been looking for Monterrey mayor's office as a citizen's movement candidate, in a contest she lost to Adrian de la Garza. That experience gave him visibility, architecture and a base of sympathizers but also gave him his criticism and a lesson: competing for an executive office in Nuevo León is a tough battle, where the electorate is picky and competition between parties is fierce. Now with the government's face, the bet's much bigger, because it's about passing his own husband into the state's most important office.\n\nThe internal process of Citizens Movement will be the first real proof of their aspiration. In that party, the candidates are defined among his cadres and figures, and Rodriguez will have to convince his leadership and his opposition and his clear expectations as to who should lead his defense. His registration of Monday at Mexico City will be the first formal step from that path and from there will start a stage of tours, meetings and definitions that will mark the tone of the internal contest. It's not a minor procedure: in Nuevo León, Civil Movement governs and has a lot to lose, so his or her candidate's choice will be one of the party's most important decisions in the months to come.\n\nBeyond the internal process, the announcement opens up a contest that promise to be one of the most followed by the country. Nuevo León is one of Mexico's most economically powerful states with an industrial metropolis, a demanding middle class and a tradition of alternation that has brought power to parties of all colors. The potential candidacy of Mariana Rodriguez puts at the table questions that will master the debate: the continuity of the current project, his family's role in state politics and his own capacity to govern. The next few months will bring polls, precampaigns, alliances and attacks, but what became clear earlier this Saturday is that the race for Nuevo León's governorate began and that Mariana Rodriguez wants to be leading her. The 2027 election will be key to Nuevo León as it will define who will govern the state for the next six years at a time when the entity lives with important transformations in industry, mobility and urban growth. Civil Movement reached the state government in 2021 with Samuel García and has since sought to consolidate itself as a force of its own, different from the traditional parties that ruled the state for decades. To uphold the governorate will not be simple: opposition parties, who have ruled Nuevo León before, will seek to regain power and the New Lankan electorate will be known to vote with demand and to punish those who do not fulfill. On that stage, the candidacy of Mariana Rodriguez will be played on two fronts: first within his party, where he will have to gain the internal process, and then with respect to the whole electorate, where his project will have to prove that his project goes beyond family continuity."
+  },
+  {
+    "title": "Regidores de Morena y oposición batean entrega del segundo informe de actividades del alcalde de Teoloyucan",
+    "summary": "El edil, emanado del partido guinda, Luis Domingo Zenteno, no pudo presentar su informe porque se lo prohibió el Cabildo",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/05/regidores-de-morena-y-oposicion-batean-entrega-del-segundo-informe-de-actividades-del-alcalde-de-teoloyucan/",
+    "category": "Estados",
+    "date": "2026-12-05 16:48",
+    "image": "https://www.infobae.com/resizer/v2/Y2O6HWIWKBAT5FBGWYW5ORNSAY.jpg?auth=19b956da65145e420d15b7cb81e513b19473bfd3de7a1835338247eabdf6008b&smart=true&width=1920&height=1080",
+    "title_en": "Brunette and opposition Rivers Bat second report of Teoloyucan Mayor Activities",
+    "summary_en": "The edil, from the Guinda party, Luis Domingo Zenteno, was unable to submit his report because his report was prohibited by the Cabildo",
+    "resumen": "Hay días en los que la política local se convierte en un espectáculo incómodo, y este sábado 5 de diciembre Teoloyucan vivió uno de ellos. El alcalde Luis Domingo Zenteno, emanado de Morena, no pudo entregar su segundo informe de actividades porque el Cabildo se lo impidió: regidores de su propio partido y de la oposición votaron en contra de aprobar la sesión solemne en la que debía presentarse el informe. El resultado fue de cuatro votos a favor y cinco en contra, y tras la votación los regidores abandonaron la sala de cabildo y se retiraron del lugar, dejando solo al alcalde, quien se mostró visiblemente nervioso. Para un presidente municipal, que su propio Cabildo le niegue la entrega del informe es una derrota pública difícil de disimular, y más cuando la votación viene también de su partido.\n\nLa escena quedó registrada en la voz del secretario del Ayuntamiento, Armando Contreras Venegas, quien informó el resultado de la votación y declaró clausurada la quinta sesión solemne de cabildo del municipio para el periodo 2025-2027, siendo las 11 horas con 17 minutos del 5 de diciembre de 2026. La formalidad del acta contrasta con lo bochornoso del momento: una sesión que debía ser un acto solemne de rendición de cuentas terminó en una clausura anticipada, sin informe y sin la presencia de los regidores que se habían retirado. En la política municipal, el informe de actividades es mucho más que un trámite, porque es el momento en que el alcalde rinde cuentas ante su Cabildo y ante la ciudadanía, y que no se haya podido realizar habla de una fractura profunda entre el presidente municipal y quienes deberían acompañarlo en el gobierno.\n\nAnte los reporteros que lo cuestionaron, Zenteno ofreció su propia lectura de lo ocurrido: para él, la decisión del Cabildo fue un intento de golpeteo político para hacerlo ver mal con la población. Aseguró que quienes votaron en contra se evidenciaron, que no tienen nada político, y sostuvo que la sesión se tiene que dar, aunque sea mañana o pasado, porque el Cabildo tiene que aprobar el orden del día y recibir el segundo informe. Al ser cuestionado sobre los regidores de Morena que rechazaron el informe, que serían dos, consideró que deben aprender a hacer política para buscar la simpatía del ciudadano y no hacer cosas que dañen la imagen institucional. También citó al expresidente Andrés Manuel López Obrador para acusar a los regidores de perder la humildad y el poder de escuchar, con una frase que resume su enojo: a veces, dijo, quienes suben al cabildo se marean, pierden la humildad y el oído, y se ponen cera para el canto de la sirena y no para lo que diga la gente.\n\nPese al revés, el alcalde adelantó que el informe sí se va a dar y que lo presentará a los ciudadanos el próximo 9 de diciembre, a las 10 o 10 y media de la mañana, según sus propias palabras. Sin embargo, no está claro si el Cabildo avalará en los próximos días la entrega del informe, y esa incertidumbre es la que deja el episodio en el aire. Más allá del pleito inmediato, lo ocurrido en Teoloyucan exhibe una división que va más allá de un partido: ni entre los propios morenistas hay acuerdo, y cuando la oposición se suma al rechazo, el alcalde queda sin respaldo en su propio ayuntamiento. Habrá que ver si el 9 de diciembre el informe se presenta como prometió Zenteno, si el Cabildo termina por aprobarlo o si este episodio es apenas el primer capítulo de un conflicto más largo en el municipio mexiquense.",
+    "resumen_en": "There are days when local politics became an uncomfortable spectacle, and this Saturday, December 5, Teoloyucan lived one of them. Mayor Luis Domingo Zenteno, born from Bruna, was unable to give his second activity report because the Cabildo prevented him from his own party and opposition officials voted against approving the solemn sitting at which his report was to be submitted. The result was four votes for and five against, and after the vote the regators left the lobby and withdrew from the place, leaving only the mayor, who was visibly nervous. To a local president, his own Cabildo's refusal to give his report was a public defeat that was difficult to cover up and more so as his party's vote came from his party as well.\n\nThe scene was recorded in the voice of the town's secretary, Armando Contreras Venegas, who reported the result of the vote and declared closed the fifth solemn session of the town's lobby for the period 2025-2027, with 11 hours with 17 minutes on 5 December 2026. The formality of the Act contrasts with the embarrassment of the moment: a session that had to be a solemn act of accountability ended with an early closure, with no report and without the presence of the regators that had been withdrawn. In municipal politics, the report of activities was far more than a procedure, as that was the time for the mayor to be held accountable to his Fairy and to his citizenship and that it had been impossible to conduct a profound divide between the local president and those who should be with him in the government.\n\nTo the journalists who questioned him, Zenteno offered his own reading of what happened: for him, the decision of the Cabildo was an attempt at political beating to make him feel bad about his population. He stated that those who voted against have been shown to have nothing political and held that the sitting has to be held, whether tomorrow or after, because the Cabildo has to approve the agenda and get the second report. To be questioned about the Brunette regtors who rejected the report, that would be two, they felt that they should learn how to do politics to seek citizen's sympathy and not do things that damage institutional image. He also referred to former President Andrés Manuel López Obrador to accuse the regators of losing their humility and listening power with a words that sum up their anger: sometimes, he said, those who get up to the lobby get dizzy, lose their humility and ears, and put wax for the mermaid's singing and not for what people say.\n\nThe mayor argued, however, that his report will be submitted and that his report will be submitted to the public on 9 December at 10 or 10 and a half a.m. as his own words say. It's unclear, however, whether the Fairy will be valid for the report's delivery in the next few days and that uncertainty puts the episode in the air. Beyond the immediate suit, what happened at Teoloyucan exhibits a division that goes beyond a party: there's no agreement among the Morenists themselves, and as opposition adds to opposition, the mayor remains unsupported at his own town hall. It will have to be seen if the report will be as promised by Zenteno on 9 December, if the Cabildo will end up approving it or if this episode is just the first chapter of a longer conflict in the Mexiquense municipality."
+  },
+  {
+    "title": "AMLO podría volver a la vida pública después de 2030, considera su biógrafo Andrew Paxman",
+    "summary": "",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/cultura/amlo-podria-volver-a-la-vida-publica-despues-de-2030-considera-su-biografo-andrew-paxman/",
+    "category": "Nación",
+    "date": "2026-12-05 16:47",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/Z42VNMMC7FHATASJLGVRZL37VY.jpg?auth=cdbda2d0793a6d87603542e2052bedd904e7da30ed46b84d5da7e6a5aa2b4f0a&smart=true&width=500",
+    "title_en": "AMLO could come back to public life after 2030, consider his biographer Andrew Paxman",
+    "resumen": "Desde que dejó la Presidencia, Andrés Manuel López Obrador ha mantenido un perfil bajo, lejos de los reflectores y de la vida pública que dominó durante décadas, y justamente por eso cualquier comentario sobre su futuro genera tanto interés. Ahora es su biógrafo, el historiador Andrew Paxman, quien pone el tema sobre la mesa: considera que López Obrador podría volver a la vida pública después de 2030. La idea no es menor, porque habla de un regreso que ocurriría seis años después de haber entregado el poder, en un país que para entonces habrá vivido un sexenio completo bajo otra presidencia y que estará en plena definición de su siguiente etapa política.\n\nPara entender lo que significa esa posibilidad hay que recordar el camino que llevó a López Obrador a retirarse. Tras concluir su mandato el 30 de septiembre de 2024, el expresidente se retiró a su finca en Palenque, Chiapas, y desde entonces ha aparecido en contadas ocasiones, fiel a la promesa que hizo durante años de retirarse de la política activa al terminar su gobierno. Fue una despedida poco común en la historia mexicana, donde los expresidentes suelen mantenerse como figuras de influencia, opinando, operando y apareciendo en público. López Obrador, en cambio, eligió el silencio, y ese silencio ha alimentado toda clase de especulaciones sobre si realmente se mantendrá alejado para siempre o si en algún momento volverá a levantar la voz.\n\nAndrew Paxman no es un comentarista cualquiera en este tema: como biógrafo, ha estudiado a fondo la trayectoria, las ideas y la personalidad de López Obrador, y su valoración tiene el peso de quien conoce al personaje más allá de los titulares. Cuando un biógrafo sugiere que un regreso es posible después de 2030, lo que está haciendo es leer la historia personal y política de su biografiado y proyectarla hacia adelante. El año 2030 no es casual: es cuando concluirá el sexenio de la presidenta Claudia Sheinbaum, quien llegó al poder como su sucesora y continuadora del proyecto que él encabezó. Un regreso después de esa fecha colocaría a López Obrador en un escenario político completamente nuevo, con un partido y un movimiento que habrán tenido que gobernar sin él durante seis años.\n\nPor ahora, todo esto pertenece al terreno de la especulación informada, no a los hechos: no hay un anuncio, no hay una fecha y no hay una declaración del propio López Obrador en ese sentido. Lo que hay es la consideración de su biógrafo, y eso basta para abrir un debate que va a acompañar a la política mexicana durante años. ¿Volvería como líder moral, como autor, como opinador o como actor político activo? ¿Su regreso fortalecería a su movimiento o lo dividiría? ¿Y qué tanto cambiaría el país en seis años como para que un regreso tenga sentido? Son preguntas sin respuesta por ahora, pero el solo hecho de que se planteen dice mucho de la huella que dejó López Obrador en México: la de un político que, incluso retirado y en silencio, sigue siendo una de las figuras más relevantes del país. La figura de López Obrador sigue pesando en la política mexicana incluso desde su retiro, y eso se nota en el debate público: su nombre aparece en discusiones sobre el rumbo del país, en las decisiones de su partido y en la memoria de millones de personas que lo apoyaron durante su gobierno. Su sexenio dejó una huella profunda en las instituciones, en los programas sociales y en la forma de hacer política, y su sucesora, Claudia Sheinbaum, gobierna con ese legado como referencia constante, aunque con su propio estilo. Por eso la pregunta sobre su regreso no es solo curiosidad: es una pregunta sobre el futuro del movimiento que fundó y sobre quién liderará la izquierda mexicana en la próxima década. Si López Obrador volviera después de 2030, lo haría en un país distinto al que dejó, y su regreso, sea como sea, sería uno de los acontecimientos políticos más comentados de la década.",
+    "resumen_en": "Since his retirement from his office, Andrés Manuel López Obrador has been keeping his profile low, far from the reflectors and public life that he dominated for decades, and that's why any comments about his future have generated so much interest. Now it's his biographer, historian Andrew Paxman, who puts the issue on the table: believes that López Obrador could come back to public life after 2030. The idea was no minor, because it referred to a return that would have happened six years after his power had been handed over, in a country that by that time had been undergoing a complete sexenium under another presidency and that will be fully defining its next political stage.\n\nTo understand what that possibility means, we have to remember the path that led López Obrador to withdraw. After his term of office was concluded on September 30, 2024, his former retirement to his estate at Palenque, Chiapas, and since that time has been shown on few occasions, faithful to his promise for years to withdraw from active politics at the end of his government. It was an unusual farewell in Mexican history, where expressives are often held as influence figures and have an opinion, operation and public appearance. Instead, López Obrador chose his silence and that silence has fuelled all sorts of speculation about whether it will really stay away forever or if at some point his voice will rise again.\n\nAndrew Paxman isn't an individual commentator about this issue: as a biographer, he has studied deeply the trajectory, ideas and personality of López Obrador, and his appraisal has the weight of whoever knows his character beyond his headlines. When a biographer suggests that a return is possible after 2030, what she's doing is reading the personal and political history of her biograph and projecting her forward. The year 2030 isn't casual: that's when the sexenium of President Claudia Sheinbaum will end, who came to power as his successor and continuation of his leading project. A return after that date would put López Obrador in a completely new political stage with a party and movement that they have had to govern without him for six years.\n\nFor now, all this belongs to the ground of informed speculation and not to the facts: there's no announcement, there's no date and there's no statement by López Obrador himself in that direction. What's there is his biographer's consideration and that's enough to open up a debate that will be accompanying Mexican politics for years. Do I come back as a moral leader, as an author, as an opiner or as an active political actor? Would his return strengthen his movement or divide it? And how much would the country change in six years to make a return meaningful? They are questions without an answer at this stage, but the fact that they have been put forward says a great deal about the print that López Obrador left in Mexico: that of a politician who, even retreated and silent, remains one of the most important figures in the country. The figure of López Obrador continues to weigh on Mexican politics even after his retirement and that's been noted in public debate: his name appears in discussions about his country's course, his party's decisions and the memory of millions of people who supported him during his government. His sexenium put a profound mark on the institutions, social programs and how to do politics and his successor, Claudia Sheinbaum, rules with that legacy as a constant reference but with his own style. That's why the question about his return isn't just curious: it's a question about the future of his movement and about who will lead his Mexican Left in the next decade. If López Obrador came back after 2030, I would do so in a different country from his leave and his return, however, would be one of the most commented political events of the decade."
+  },
+  {
+    "title": "Golpe al huachicol: Pemex y fuerzas de seguridad clausuran tres tomas clandestinas en Teotihuacán",
+    "summary": "Autoridades desmantelaron tres puntos de extracción ilegal de combustible en el Estado de México y aseguraron un tractocamión con mil 900 litros de hidrocarburo",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/05/golpe-al-huachicol-pemex-y-fuerzas-de-seguridad-clausuran-tres-tomas-clandestinas-en-teotihuacan/",
+    "category": "Estados",
+    "date": "2026-12-05 16:41",
+    "image": "https://www.infobae.com/resizer/v2/7WT52USIXRGL7GENAVFGI6JNSI.jpg?auth=cf21b21a48cc80c0e1e3534ed3ae1733e15f4975992295f6a6e796133345fe5e&smart=true&width=1920&height=1080",
+    "title_en": "Huachicole hit: pemex and security forces close three clandestine shots at Teotihuacan",
+    "summary_en": "Authorities dismantled three points of illegal fuel extraction in the state of Mexico and secure a tracketer with a thousand 900 litres of hydrocarbon",
+    "resumen": "El robo de combustible, conocido como huachicol, sigue siendo una de las heridas abiertas de México, y este sábado 5 de diciembre las autoridades dieron un golpe importante en el Estado de México. La Secretaría de Seguridad estatal informó que, en coordinación con la Guardia Nacional, la Secretaría de Marina, la policía municipal de Teotihuacán y elementos de Seguridad Física de Petróleos Mexicanos, localizó y clausuró tres tomas clandestinas de hidrocarburo en el municipio de Teotihuacán. El operativo derivó además en el aseguramiento de un tractocamión cargado con combustible robado, en una de las acciones conjuntas más amplias registradas en la región durante la semana, y deja ver que la vigilancia sobre la red de ductos no se ha relajado.\n\nTodo empezó con un reporte recibido en el Centro de Mando de la Secretaría de Seguridad del Estado de México, que llevó a las corporaciones hasta la carretera Ecatepec de Morelos-Tulancingo, en la zona de la colonia San Bartolo. Ahí confirmaron la primera toma, conectada mediante una manguera a un terreno baldío, y acordonaron de inmediato la zona para iniciar las labores de revisión. En ese mismo punto detectaron un tractocamión blanco acoplado a una caja seca, que transportaba 12 contenedores con capacidad de mil litros cada uno: dos estaban al 90 por ciento de su capacidad, uno al 10 por ciento y nueve permanecían vacíos. En total, el tractocamión llevaba mil 900 litros de hidrocarburo. Las consultas en plataformas institucionales descartaron que la unidad contara con reporte de robo, un detalle que también forma parte de la investigación. Personal de Pemex efectuó las maniobras para cerrar la toma mientras las autoridades mantenían el perímetro de seguridad.\n\nEl operativo no terminó ahí. Una hora después del primer hallazgo se presentó una alerta que coincidió con el punto de localización original, con una diferencia de apenas 191 metros, y ese dato llevó a las fuerzas de seguridad a realizar un segundo recorrido por la zona para descartar o confirmar la existencia de más puntos de extracción ilegal. En ese nuevo patrullaje, los elementos ubicaron dos tomas clandestinas más, instaladas en uno de los poliductos de Pemex. Personal de seguridad física de la paraestatal verificó el sitio, confirmó la existencia de los sitios de extracción y procedió a su clausura, con lo que el saldo final del operativo quedó en tres tomas desmanteladas y un vehículo asegurado en una sola jornada. La operación se extendió por varias horas sobre la carretera y se realizó sin que se reportaran incidentes adicionales durante las maniobras.\n\nEl operativo de Teotihuacán se suma a los reportes recientes de robo de combustible en el centro del país, una práctica que mantiene activa la vigilancia conjunta entre corporaciones de seguridad en distintos tramos de la red de poliductos del Estado de México. La Secretaría de Seguridad estatal invitó a la ciudadanía a denunciar hechos similares a través de la línea 089 de Denuncia Anónima y del número de emergencias 911, porque muchas de estas tomas se descubren gracias a los reportes de vecinos que notan movimientos extraños. Y el contexto de estos días lo hace aún más urgente: un día antes, el 4 de diciembre, un ducto de Pemex explotó en la colonia Cuarta Brigada Segunda Sección, en Irapuato, Guanajuato, en el poliducto Salamanca-León, cerca de la comunidad de Santa Elena. A las 20:39 horas de ese viernes, Pemex informó que las labores para sofocar el fuego registraban un avance del 90 por ciento y señaló de manera preliminar que un tractor pudo haber golpeado el ducto. Este 5 de diciembre, a las 11:24 horas, la paraestatal confirmó que el fuego quedó sofocado en su totalidad y que, con un equipo de carga pesada, se retiró el tractor del sitio para extinguir el fuego por completo y enfriar la zona, mientras se evaluaba y reparaba el tramo dañado. Dos historias distintas, en dos estados, que recuerdan lo mismo: los ductos son infraestructura crítica y cualquier intervención ilegal o accidente en ellos puede terminar en tragedia.",
+    "resumen_en": "The fuel heist, known as Huachicol, remains one of Mexico's open injuries, and on Saturday, December 5, the authorities have been a major blow to Mexico's state. The State Security Secretariat reported that, in co-ordination with the National Guard, the Marina Secretariat, Teotihuacan Municipal police and Mexican Petróleos Physical Security elements, found and closed three clandestine hydrocarbon pits in the municipality of Teotihuacan. The operation also resulted in the maintenance of a tracktruck loaded with stolen fuel, one of the most extensive joint actions registered in the region during the week and indicates that monitoring of the pipeline network has been unrelaxed.\n\nIt all started with a report received at the Command Center of the State Security Secretariat of Mexico, leading corporations to the Ecatepec de Morelos- Tulancingo road, in the area of the San Bartolo colony. That's where they confirmed their first take, connected with a hose to a rough ground, and they immediately cordoned the area to start monitoring work. At that same point they found a white truck attached to a dry box, with 12 containers with a capacity of a thousand litres each: two were 90 percent of their capacity, one to 10 percent and nine remained empty. A total of about a thousand million litres of hydrocarbon had been attached to the truck. The consultations at institutional platforms ruled out that the Unit had a report of theft, a detail that also forms part of the investigation. The personnel of pemex have been performing his operations to close his seaport while the authorities have been maintaining his security perimeter.\n\nThe operative didn't end up there. One hour after the first finding an alert was submitted that coincided with the original location point with a difference of just 191 metres and that fact led the security forces to conduct a second tour of the area to rule out or confirm more illegal extraction points. On that new patrol, the elements placed two more clandestine shots, put into one of the pemex's dusts. The parastatal physical security personnel verified the site, confirmed the existence of the extraction sites and closed them, leading to the final balance of the operation with three dismantled shots and an insured vehicle with a single day. The operation was extended for several hours onto the road and was performed without additional incidents being reported during the conduct.\n\nTeotihuacan's operation adds to recent reports of fuel heist in the centre of the country, a practice that keeps up with joint monitoring by security corporations at different sections of Mexico's police network. The State Security Secretariat invited citizens to report similar events through line 089 of Denunciation Anonymous and 911 emergency number, because many of these shots are found with reports from neighbours who notice strange movements. And the context of these days makes it even more urgent: a day earlier, on 4 December, a pemex pipeline exploded at the 4th Section Brigade colony at Irapuato, Guanajuato, at the Polyduchto Salamanca-León, near the St. Helena community. At about 20: 39 p.m. that Friday, pemex reported that his work to quench his fire had been 90 per cent advanced and that a tractor could have hit his pipeline. On 5 December at 11: 24 p.m., the parastatal confirmed that the fire was completely stifled and that with a heavy load equipment, the tractor was removed from the site to completely extinguish the fire and cool the area while evaluating and repairing the damaged portion. Two different stories, in two states, that remember the same thing: ducts are critical infrastructure and any illegal intervention or incident in them can end up in tragedy."
+  },
+  {
+    "title": "Bruno Mars pasa el tiempo con perrito mexicano antes de sus conciertos en el Estadio GNP Seguros",
+    "summary": "El cantante dará varios shows en Ciudad de México de su Romantic Tour",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/05/bruno-mars-pasa-el-tiempo-con-perrito-mexicano-antes-de-sus-conciertos-en-el-estadio-gnp-seguros/",
+    "category": "Deportes",
+    "date": "2026-12-05 16:34",
+    "image": "https://www.infobae.com/resizer/v2/ZZND7QWBRNBKLOIBPL3ZEN2AUE.jpg?auth=a5928c3107bea1bfd97d895bba7ceb07c08c06308e202039ef800213fda4344b&smart=true&width=1920&height=1080",
+    "title_en": "Bruno Mars spends his time with Mexican Dog before his concerts at the Secure GNU Stadium",
+    "summary_en": "The singer will give several shows in Mexico City from his Romantic Tour",
+    "resumen": "Hay artistas que llegan a México, dan su concierto y se van, y hay otros que se quedan en el corazón de la gente, y Bruno Mars pertenece sin duda a los segundos. Este viernes, el cantante publicó en su cuenta de Instagram un video grabado en el Estadio GNP Seguros en el que aparece junto a un perrito llamado El Don Chicharrón, horas antes de su segunda presentación en la Ciudad de México como parte de su gira mundial The Romantic Tour. En el video, Bruno acaricia al perrito con total naturalidad, como si fuera un viejo amigo, y en el texto que acompañó la publicación escribió que El Don Chicharrón y él estaban planeando cómo destrozar a Anderson .Paak en el yearn-off de esa noche, cerrando con un entusiasta saludo a la Ciudad de México. Es un gesto pequeño, pero dice mucho de la relación que el artista ha construido con el público mexicano.\n\nLa serie de cinco conciertos en el recinto de la alcaldía Iztacalco arrancó el jueves 3 de diciembre y se extiende hasta el 11 del mismo mes, con fechas los días 3, 4, 7, 8 y 11. Cada función tiene capacidad para alrededor de 65 mil personas y está presentada por OCESA, lo que convierte esta visita en una de las más grandes de la gira. El vínculo de Bruno Mars con el Estadio GNP Seguros no es nuevo: fue el primer artista en presentarse en el recinto, que inauguró con tres fechas el 8, 10 y 11 de agosto de 2024, ante más de 195 mil personas en total. Al concluir esa serie, publicó un video en el que aparecía con un traje blanco con bordados mexicanos, una máscara de luchador dorada y el personaje El Capitán Fuego, una muestra más de que México ocupa un lugar especial en su carrera.\n\nEl espectáculo de The Romantic Tour tiene varios momentos que el público ya espera con ansias, y uno de ellos es el yearn-off, la secuencia que Bruno Mars mencionó en su publicación junto a El Don Chicharrón. Se trata de un duelo vocal con Anderson .Paak que ocurre durante la interpretación de Leave the Door Open, el sencillo del dúo Silk Sonic lanzado en 2021, en el que ambos se turnan para ejecutar melismas y notas agudas con el objetivo de superar al otro frente al público. La dinámica ya fue documentada en las primeras paradas de la gira en Estados Unidos, y en la fecha del 16 de mayo de 2026 en el Soldier Field de Chicago, una reseña la describió como una batalla vocal que el dúo llama yearn-off. Anderson .Paak, además, abre cada fecha bajo su alter ego DJ Pee .Wee, con un set organizado por décadas musicales, antes de regresar al escenario junto a Bruno Mars para la sección de Silk Sonic. En Berlín, el 28 de junio, el yearn-off incluyó incluso una secuencia en la que Anderson .Paak bebió un litro de cerveza en un tarro bávaro y lanzó un pretzel al público antes de retomar el duelo vocal.\n\nLa puesta en escena de esta gira es distinta a la de visitas anteriores. Bruno Mars abrió la primera noche del 3 de diciembre vestido de rojo, con un paliacate en la cabeza, desde lo alto de una plataforma con escenografía de capilla, acompañado por músicos con trajes de mariachi, y la canción de apertura fue Risk It All, interpretada parcialmente en español. El repertorio completo consta de 25 canciones distribuidas en dos bloques: el primero cubre su catálogo solista, con temas como 24K Magic, Treasure, That's What I Like, Marry You y Just the Way You Are, y el segundo está dedicado a Silk Sonic e incluye 777, Smokin Out the Window, Fly As Me y Leave the Door Open, canción que cierra con el yearn-off. La gira ya se ha presentado en 9 países y acumula 81 conciertos programados para 2026, y las fechas de Ciudad de México representan la mayor concentración de funciones seguidas en un mismo recinto durante toda la gira. La demanda ha sido enorme: Ticketmaster México reportó más de 1.1 millones de personas buscando entradas desde distintos países, y Bruno Mars reunió a fans de 92 naciones durante las primeras noches. Los boletos para las fechas restantes, 7, 8 y 11 de diciembre, siguen a la venta, con funciones programadas para iniciar a las 21:00 horas y apertura de puertas alrededor de las 17:00 horas, con acceso por la estación Ciudad Deportiva de la Línea 9 del Metro. Y mientras tanto, El Don Chicharrón ya es el perrito más famoso de la gira.",
+    "resumen_en": "There are artists who come to Mexico, give their concert and leave, and there are others that stay at the heart of people, and Bruno Mars certainly belongs to the second. On Friday, the singer posted an enlisted video at the Secure GNU Stadium at his Instagram account with a dog called El Don Chiccharra, hours before his second performance at Mexico City as part of his world tour The Romantic Tour. In his video, Bruno caresses his dog with complete nature, as if he were an old friend, and in his accompanying text his paper wrote that He and Don Chicharra were planning how to destroy Anderson. Paak at that night's yearn--off, closing with an enthusiastic greeting to Mexico City. It's a small gesture, but it says a lot about the relationship that the artist has built with the Mexican public.\n\nThe series of five concerts at the town hall of Iztacalco began on Thursday 3 December and extends up to 11 December with dates 3, 4, 7, 8 and 11. Each feature has capacity for about 65 thousand people and is presented by OCESA, making this visit one of the largest of the tour. Bruno Mars's link with the Secure GNU Stadium isn't new: He was the first artist to appear at the enclosure, and his opening with three dates on 8, 10 and 11 August 2024, with more than 195 thousand people in total. At the end of that series, she published a video showing up with a white suit with Mexican embroidery, a golden fighter's mask and the character Captain Fire, an additional sign that Mexico holds a special place in his career.\n\nThe Romantic Tour's performance has several moments that the public already looks forward to, and one of them is the yearn-off, the sequence that Bruno Mars mentioned in his publication with El Don Chiccharra. That's a vocal duel with Anderson. Paak that occurs while performing leave the door open, the Silk Sonic duo single released in 2021, with both turned to run melisms and sharp notes with the aim of overcoming the other with the public. The dynamic was already documented at the first stops of the tour in the United States and at the date of May 16, 2026 at the Chicago Soldier Field, a review described it as a vocal battle that duo calls yearn-off. Anderson. Paak also opens every date under his DJ Pee .Wee alter ego, with a set organized by musical decades, before returning to stage with Bruno Mars for Silk Sonic's Section. In Berlin, June 28, the yearn-off included even a sequence in which Anderson. Paak drank a liter of beer in a Bavarian jar and hurled a pretzel to the public before his vocal duel came back.\n\nThe staging of this tour is different from previous visits. Bruno Mars opened his first night of 3 December with a paliac at his head from the top of a chapel stage with musicians with mariachi suits and his opening song was Risk It All, partially performed in Spanish. The complete repertoire includes 25 songs distributed in two blocks: the first includes its solo catalogue, with themes such as 24K Magic, Treasure, That's What I Like, Marry You and Just the Way You Are, and the second dedicated to Silk Sonic and includes 777, Smokin Out the Window, Fly as Me and Leave the Door Open, a song that close with the yearn-off. The tour has been shown in 9 countries and accumulates 81 concerts scheduled for 2026, and Mexico City's dates represent the highest concentration of roles followed at the same place throughout the tour. The demand was huge: Ticketmaster Mexico reported more than 1.1 million people searching for tickets from different countries, and Bruno Mars brought together fans from 92 nations during the first nights. The tickets for the remaining dates, 7, 8 and 11 December, are still for sale, with functions scheduled to start at 9: 00 and opening of doors at about 17: 00, with access to the Retiro Deportiva station of Metro's Line 9. And meanwhile, Don Chiccharra's already the most famous dog on the tour."
+  },
+  {
+    "title": "Luis Miguel prepara un anuncio para el lunes: ¿revelará los detalles de su gira 2027?",
+    "summary": "El Sol de México y su promotora tienen pendiente revelar fechas, ciudades y precios de una gira que en su edición anterior recaudó 318.2 millones de dólares.",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/05/luis-miguel-prepara-mega-anuncio-para-el-proximo-lunes-podria-ser-la-venta-de-boletos-para-su-gira-2027/",
+    "category": "Nación",
+    "date": "2026-12-05 16:32",
+    "image": "https://www.infobae.com/resizer/v2/LJZKJPDNPNEVZH337AMJL3UOUQ.jpg?auth=90cb2f3b9d5a5e6a3bf6b7948441448ad92aa4261123fc1bddb9ffe667f283fd&smart=true&width=1268&height=951",
+    "title_en": "Luis Miguel prepares an announcement for Monday: will she reveal the details of his 2027 tour?",
+    "summary_en": "The Sun of Mexico and its promoter have to reveal dates, cities and prices of a tour that in its previous edition earned 318.2 million dollars.",
+    "resumen": "El lunes 7 de diciembre podría ser el día en que millones de seguidores por fin dejen de adivinar. Fénix Entertainment, la promotora argentina que produce la gira mundial de Luis Miguel, adelantó este viernes que tiene preparado un anuncio para ese día y lo hizo con un mensaje breve en su cuenta oficial de X que encendió las redes: «Tenemos algo más que contarles… LUNES 7». La publicación no dice de qué se trata, pero llega en el momento exacto en que la expectativa está en su punto más alto, porque la gira 2027 ya está confirmada desde el pasado 30 de noviembre y, sin embargo, todavía no se conoce ni una sola fecha, ni una ciudad, ni el precio de los boletos. Todo lo que se sabe hasta ahora es que el recorrido abarcará presentaciones en América Latina, Estados Unidos, Europa y otros territorios internacionales, con compromisos distribuidos entre 2027 y 2028, según informó la propia productora cuando oficializó la renovación de su alianza estratégica con el cantante.\n\nLa duda que flota en el aire es si el anuncio del lunes será por fin la lista de conciertos o la apertura de la venta de boletos, y hay razones de sobra para creer que será una de las dos. El primer aviso de la gira apareció el 21 de septiembre, cuando Luis Miguel publicó en Instagram, Facebook y X una imagen con la frase «Luis Miguel Tour 2027», sin comunicado ni conferencia de prensa, y una semana después, el 28 de septiembre, Fénix Entertainment precisó que el proyecto tendría dimensión internacional, aunque sin especificar países ni ciudades. Desde entonces, el silencio ha sido total en cuanto a recintos: ningún estadio ni arena ha sido confirmado en México ni en ningún otro país, y la oficina del cantante mantiene bajo reserva el calendario exacto de las presentaciones y la fecha en que se podrán comprar las entradas. La propia productora advirtió que toda la información oficial se comunicará exclusivamente a través de las redes sociales de Luis Miguel y de Fénix Entertainment, un mensaje que busca frenar la especulación y las ventas falsas que suelen aparecer en estos casos.\n\nEl anuncio llega además respaldado por cifras que explican por qué cada movimiento del cantante se convierte en noticia. En septiembre de 2024, con la gira 2023-2024 todavía en curso, Billboard Boxscore reportó 318.2 millones de dólares recaudados y 2.2 millones de boletos vendidos en los primeros 146 conciertos, lo que convirtió ese recorrido en la gira más taquillera de un artista latino desde que existe ese registro. Aquel tour arrancó el 3 de agosto de 2023 en Buenos Aires, pasó en julio de 2024 por el estadio Santiago Bernabéu de Madrid y cerró el 17 y 18 de diciembre de 2024 en el Campo Argentino de Polo, donde vendió más de 100 mil entradas en menos de 24 horas solo para sus conciertos en esa ciudad. En México, los boletos de esa gira registraron precios desde 600 pesos para gradas generales hasta 12,330 pesos para localidades VIP en arena cerrada, y 10,733 pesos en estadios al aire libre, un rango que da una idea de lo que podría esperarse esta vez, aunque nada está confirmado.\n\nEl momento elegido para el anuncio tampoco es casual, porque Luis Miguel acaba de regresar a las grabaciones de estudio con «Mi gran amor», su primera canción inédita en nueve años, estrenada el pasado 3 de diciembre a través de Warner Music México. La estrategia promocional del sencillo incluyó espectaculares en ocho ciudades —Ciudad de México, Madrid, Las Vegas, Los Ángeles, Nueva York, Bogotá, Santiago y Buenos Aires— y antes, el 23 de noviembre, Spotify reforzó la expectativa al compartir una fotografía del cantante junto a la fecha del 3 de diciembre. El intérprete, de 56 años, nacido en San Juan, Puerto Rico, y criado en México, vive además un nuevo hito en plataformas: en julio de 2026, «Ahora te puedes marchar», grabada en 1987, se convirtió en su primera canción en superar los mil millones de reproducciones en Spotify. Si el patrón de la gira anterior se repite, cuando el primer aviso llegó el 14 de febrero de 2023 con solo un póster y las primeras fechas se publicaron el 19 de abril, día del cumpleaños del cantante, el lunes 7 podría ser apenas el inicio de una cuenta regresiva. Por ahora, lo único seguro es que los seguidores deberán estar atentos a las cuentas oficiales, porque ahí se sabrá si el lunes por fin se revelan las fechas, las ciudades o la venta de boletos de la gira 2027.",
+    "resumen_en": "Monday, December 7, could be the day that millions of followers finally stop guessing. Fénix Entertainment, Argentina's promoter that produces Luis Miguel's world tour, advanced this Friday that has an announcement prepared for that day and did so with a brief message on his official X account that ignited networks: \"We have something more to tell them... LUNES 7.\" The publication doesn't say what this is about but it comes at the exact moment that expectations are at its highest point, because the 2027 tour has been confirmed since 30 November and however, we haven't been known a single date, a town, and the price of tickets. All we have known so far is that the tour will cover presentations in Latin America, the United States, Europe and other international territories with commitments distributed between 2027 and 2028, as reported by the production company itself while officializing the renewal of its strategic partnership with the singer.\n\nThe doubt that floats in the air is whether Monday's announcement will at last be the list of concerts or the opening of the sale of tickets, and there are quite a few reasons to believe that it will be one of them. The first notice of the tour appeared on September 21, when Luis Miguel published an image with the words \"Luis Miguel Tour 2027,\" with no press release or conference, and a week later, on September 28, Phoenix Entertainment stated that the project would have an international dimension but without specifying countries and cities. Since that time, silence has been complete with respect to enclosures: no stadium or sand have been confirmed in Mexico or anywhere else, and the singer's office keeps under reserve the exact schedule and date of purchase of tickets. The producer itself warned that all official information will be communicated exclusively through the social networks of Luis Miguel and Fénix Entertainment, a message that aims to stop speculation and false sales that usually appear in these cases.\n\nThe announcement also goes with figures that explain why every singer's movement becomes news. In September 2024, with his 2023-2024 tour still under way, Billboard Boxscore reported 318.2 million dollars raised and 2.2 million tickets sold at the first 146 concerts, making that tour a Latino artist's most tipsy tour since his registration. That tour started on 3 August 2023 in Buenos Aires, passed in July 2024 at Santiago Bernabéu stadium in Madrid and closed on 17 and 18 December 2024 at Campo Argentina de Polo, where it sold more than 100,000 tickets in less than 24 hours only for its concerts in that town. In Mexico, the tickets to this tour have been charged from 600 pesos for general grades to 12.330 pesos for VIP locations in closed sand and 10,733 pesos in open-air stadiums, a range that gives an idea of what could be expected this time, although nothing's confirmed.\n\nThe moment chosen for the announcement isn't casual either, because Luis Miguel just returned to studio recordings with \"My great love,\" his first unpublished song in nine years, released last December 3 through Warner Music Mexico. The single's promotional strategy included spectacular events in eight cities - Mexico City, Madrid, Las Vegas, Los Angeles, New York, Bogotá, Santiago and Buenos Aires - and earlier, November 23, Spotify increased his expectations by sharing a photo of his singer with the date of December 3. The 56-year-old interpreter, born in San Juan, Puerto Rico and raised in Mexico, also lives a new milestone on platforms: in July 2026, \"Now you can leave,\" recorded in 1987, became his first song to exceed the billion reproductions at Spotify. If the pattern of the previous tour is repeated, as the first notice came with only a poster and the first dates were published on April 19, the date of the singer's birthday, Monday 7 could be just the beginning of a regressive account. For now, the only thing that's sure is that followers will have to be attentive to official accounts, because they'll know if Monday at last will reveal the dates, the cities or the sale of tickets from the 2027 tour."
+  },
+  {
+    "title": "Tristán, hijo de Yahir, afirma haber recibido “malos tratos” de Cristina Lliteras, novia de su padre",
+    "summary": "SONORA.— Luego del polémico vídeo en el que Tristán Othón, el hijo mayor de Yahir, emitió reclamos y fuertes señalamientos contra su padre, el joven de 28 años ofreció una entrevista a un conocido periodista de espectáculos. En dicha plática, además de revelar por qué publicó tan escandaloso vídeo contra el intérprete de “Alucinado”, exhibió […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/espectaculos/farandula/2026/12/05/tristan-hijo-de-yahir-afirma-haber-recibido-malos-tratos-de-cristina-lliteras-novia-de-su-padre.html",
+    "category": "Estados",
+    "date": "2026-12-05 16:32",
+    "image": "",
+    "title_en": "Tristan, son of Yahyr, claims to have been \"ill-treated\" by his father's girlfriend Cristina Llegas",
+    "summary_en": "- Following his controversial video with his father's eldest son, Tristan Othón, and his father's claims and strong statements, his 28-year-old man offered an interview with a well-known performance journalist. In that talk, as well as revealing why she published so scandalous video against the performer of \"Alucinado,\" she exhibited [...]",
+    "resumen": "El conflicto entre Tristán Othón, el hijo mayor de Yahir, y su padre sumó un nuevo y doloroso capítulo. Luego del polémico video en el que el joven de 28 años lanzó reclamos y fuertes señalamientos contra el intérprete de «Alucinado», Tristán ofreció una entrevista al periodista de espectáculos Javier Ceriani en la que explicó por qué publicó ese video y, de paso, exhibió los presuntos malos tratos que asegura haber recibido por parte de Cristina Lliteras, la pareja sentimental de su papá. En esa plática, el joven, que hoy vende aguacates en las calles, señaló directamente a la novia del cantante como uno de los motivos por los que la relación entre él y Yahir no ha podido mejorar desde hace años, pues según su versión su padre «siempre prefirió a esa señorita» por encima de él. No es la primera vez que la familia queda expuesta en público, pero esta entrevista es la más frontal que ha dado Tristán contra la mujer que, en sus palabras, se ha convertido en un obstáculo entre él y su padre.\n\nEntre los señalamientos más duros, Tristán afirmó que Cristina Lliteras no le permite entrar a la casa en la que vive Yahir y que tampoco puede estar cerca de su hermano menor, Ian, hijo del cantante con ella. «No sé qué le pasó… Tiene nombre y apellido: Cristina Lliteras. No me deja entrar a su casa; si estoy ahí, me da la vuelta; no puedo estar cerca de mi hermano…», externó el joven durante la conversación con el comunicador argentino. Además, reconoció que tiene un rencor y un resentimiento profundos hacia ella, porque asegura que su papá siempre la ha preferido por encima de él y porque, según dice, ella ha hablado mal de su persona a sus espaldas. «Fue por rencor, resentimiento, un grito de enojo porque nunca me prefirió a mí… Siempre prefirió a esa señorita, y la señorita hablando a mis espaldas mal. Más de 20 personas me han dicho que habla pestes de mí…», explicó Tristán al ser cuestionado por una imagen que publicó y en la que señaló que su padre no le da «nada». Para él, ese video no fue un arranque, sino la acumulación de años de sentirse relegado.\n\nLa versión de Tristán contrasta con la que Cristina Lliteras ha dado en redes sociales, donde salió en defensa de Yahir afirmando que el cantante es un padre muy entregado a sus dos hijos. Aunque la joven manifestó que el conflicto entre el también papá de su hijo y Tristán no es un tema que le corresponde abordar, explicó que tuvo que pronunciarse porque en su perfil de Instagram le han hecho comentarios al respecto, y dejó entrever que no iba a permitir que se hable mal de Yahir cuando a ella le consta que él es un buen padre y ha hecho mucho por su hijo mayor. Sin embargo, ese pronunciamiento solo causó que el primogénito de Yahir le contestara y hasta la «exhibiera», pues según la versión del joven «ella habla pestes de él». Así, lo que empezó como una defensa del cantante se convirtió en un intercambio público de acusaciones entre la pareja del artista y su hijo mayor, con cada uno sosteniendo una versión opuesta de la misma historia familiar.\n\nLo que queda claro es que la distancia entre padre e hijo no es nueva y que el video de Tristán fue apenas la punta de un conflicto que lleva años gestándose. El joven, que en su momento fue parte de la vida pública del cantante, hoy se gana la vida vendiendo aguacates en las calles, un contraste que él mismo ha puesto sobre la mesa al reclamar que su padre no le da «nada», mientras Cristina Lliteras, mamá de su medio hermano Ian, asegura que Yahir ha hecho mucho por él. Yahir, exconcursante de La Academia y una de las voces más conocidas del pop mexicano, no ha logrado hasta ahora recomponer el vínculo con su primogénito, y las declaraciones de Tristán en la entrevista con Ceriani muestran a un joven que ya no busca callarse: habla de rencor, de resentimiento y de un grito de enojo acumulado. Queda por ver si el cantante responde a estos nuevos señalamientos o si el silencio vuelve a instalarse entre padre e hijo, mientras el público sigue cada declaración de una historia familiar que, por ahora, parece lejos de resolverse.",
+    "resumen_en": "The conflict between Tristan Othon, Yahyr's eldest son and his father added a new and painful chapter. Following the controversial video in which the 28-year-old put out his claims and strong points against his \"Alucinado\" interpreter, Tristan offered an interview with his father's sentimental partner, his performance journalist Javier Ceriani, explaining why he published his video and, as a matter of fact, exhibited his alleged ill-treatment. At that talk, the young man, currently selling avocados in the streets, directly pointed to his girlfriend as one of the reasons why his relationship with Yahyr had been unable to improve for years, as his father's version \"always preferred that lady\" above him. That's not the first time that the family's been exposed in public, but this interview is the most frontal that Tristan has given to the woman who, in his words, has become an obstacle between him and his father.\n\nAmong the toughest points, Tristan stated that Cristina Lletias does not allow him to come into the house where Yahir lives and that he cannot be close to his younger brother, Ian, his son with her. \"I don't know what happened to her... she's got a name and a name: Cristina Lletias. He doesn't let me get into his house. If I'm there, I turn around. I can't be close to his brother.\" The young man outsourced during his conversation with his Argentinian communicator. Also, she recognized that she has a profound grudge and resentment to her, because she claims that her father has always preferred her above him and because she says she has been bad about her person behind her back. \"It was for bad feelings, bad feelings, an outrage cry because she never preferred me... He always preferred that lady and the lady talking behind my back bad. More than 20 people have told me that she speaks about me...\" Tristan explained as she was questioned about an image she published and noted that his father gave her nothing. To him, that video was not a start but an accumulation of years of feeling relegated.\n\nThe Tristan's version contrasts with that that Cristina Lletias has been giving on social networks, where she came out in defense of Yahir claiming that the singer's a very dedicated father to his two children. Although she stated that the conflict between her son's father and Tristan's father and his son's father was not an issue she had to discuss, she explained that she had to say that she had been told about his Instagram profile, and she had been told that she was not going to let him speak bad about Yahir while she knew that he was a good father and had been a great man for his eldest son. That pronunciation, however, only caused the firstborn of Yahyr to answer and even his \"display,\" as according to the youth's version \"she speaks of him.\" Thus, what began as a singer's defense became a public exchange of accusations between the artist's couple and his eldest son with each holding an opposite version of the same family history.\n\nWhat's clear is that the distance between father and son isn't new and that Tristan's video was barely at the end of a conflict that's been growing for years. The young man, who was at his time part of the singer's public life, today earned his living selling avocados on the streets, a contrast his own put on his table by claiming his father gave him \"nothing,\" while Cristina Lleves, his half-brother Ian's mother, claims that Yahir did a lot for him. Yahyr, an ex-contestant of La Academia and one of the best known voices of Mexican pop, has so far been unable to reclaim his link with his firstborn, and Tristan's statements in his interview with Ceriani show a young man who no longer wants to be silent: he speaks of his bad feelings, his resentment and his accumulated outrage. It remains to be seen whether the singer responded to these new points or whether his silence once again settled between his father and his son while the public followed every statement from a family story that at this time seems far from solved."
+  },
+  {
+    "title": "Previo al periodo de precampañas el PAN da revés en su discurso y podría ir en alianza con el PRI en 2027: van por 150 distritos",
+    "summary": "Jorge Romero advirtió que habrá “pragmatismo puro” para conformar el bloque opositor contra Morena",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/05/previo-al-periodo-de-precampanas-el-pan-da-reves-en-su-discurso-y-podria-ir-en-alianza-con-el-pri-en-2027-van-por-150-distritos/",
+    "category": "Nación",
+    "date": "2026-12-05 16:25",
+    "image": "https://www.infobae.com/resizer/v2/4LV7WOYJ6JAEJKPFIGXLXF6FTY.jpg?auth=d9a3177b0ce42a064bf430a290cc1f3b6a9a6aa049255e5dd9bfe9a0f1821242&smart=true&width=818&height=506",
+    "title_en": "Prior to the precampaign period, the pan turns its discourse upside down and could go in partnership with the PRI in 2027: they go through 150 districts",
+    "summary_en": "Jorge Romero warned that there will be \"pure pragmatism\" to form the opposition bloc against Brunette",
+    "resumen": "El lema de «la nueva era del PAN» le duró poco a su líder nacional, Jorge Romero Herrera, quien a casi un mes de que inicie el periodo de precampañas rumbo a los comicios de junio de 2027 anunció que la alianza opositora podría ser un hecho, de la mano de su «incondicional» Alejandro «Alito» Moreno Cárdenas, dirigente del Partido Revolucionario Institucional. En un breve encuentro con medios de comunicación, previo al Consejo Nacional del PAN, Romero Herrera advirtió que «en todo lugar» donde los partidos de oposición puedan «arrebatarle» el triunfo a Morena, «habrá alianza... ¡Pragmatismo puro! así es la lógica». El dirigente del blanquiazul adelantó que habrá negociaciones con el tricolor, ya que reconoció que «hay lugares donde la gente simpatiza más con el PAN y hay otros donde el PRI tiene más simpatía, la cosa es ayudarnos», y precisó que el objetivo principal se centra en evitar que la «toxicidad llamada Morena» gane los comicios donde se disputarán más de 19 mil cargos. El giro es notable porque durante meses el PAN había insistido en caminar solo, y ahora su propio dirigente lo plantea como una cuestión de supervivencia electoral.\n\nLos números que puso sobre la mesa Romero Herrera muestran la ambición del plan. En «cálculos fríos», dijo, la alianza va por 150 distritos federales de mayoría, además de que podrían ganar 19 capitales, y el PAN proyecta conservar Querétaro, Aguascalientes y Chihuahua en los próximos comicios. El tema fue abordado y autorizado en el Consejo Nacional, donde se acordó «explorar alianzas» con otros partidos para conformar el bloque rumbo a la elección de 2027, la cual será clave debido a que en ella la alianza oficialista se juega la mayoría calificada en la Cámara de Diputados. «En todo lugar, en donde una alianza, no solamente con un partido, también hay partidos locales, suponga mantener lo que tiene la oposición o arrebatarle a Morena, va a haber alianza por parte del PAN», reiteró Romero Herrera, acompañado de la gobernadora de Chihuahua, María Eugenia «Maru» Campos, y otros políticos del partido. El dirigente del blanquiazul puso sobre el discurso que la única finalidad para llevar a cabo la alianza con los partidos de oposición es evitar que «la mancha guinda» avance.\n\nAmbos dirigentes reforzaron los lazos partidistas tras la toma del salón de sesiones del Consejo General en el Instituto Nacional Electoral, donde pese al protagonismo de los priistas, Moreno Cárdenas reconoció el respaldo de los liderazgos del blanquiazul y del nuevo partido rosa, Somos. Ese episodio, que ocurrió a unos días de que la oposición levantara el plantón en el INE, marcó el acercamiento público entre el PAN y el PRI después de años de desencuentros, y dejó claro que la coordinación opositora ya no es solo una posibilidad teórica, sino una estrategia que se está construyendo en los hechos. La imagen de Romero Herrera junto a Moreno Cárdenas y a la gobernadora Campos resume el nuevo escenario: un bloque que busca presentarse unido frente a Morena, aunque sus integrantes hayan pasado años marcando distancia entre ellos y aunque el propio PAN haya prometido una renovación que ahora parece quedar en segundo plano frente a la lógica electoral.\n\nEl anuncio de la posible alianza vino acompañado de una andanada contra el órgano electoral. Luego de que Jorge Romero se levantara de la sesión del INE por estar en contra de la discusión sobre la repartición de plurinominales por partido y no por coalición, el dirigente del PAN acusó que el organismo electoral vive «el peor desprestigio». Recordó que llevarán ante el Tribunal Electoral del Poder Judicial de la Federación el criterio avalado el pasado lunes por el Consejo General, haciendo un llamado a la militancia a «poner el cuerpo» para defender la democracia e impedir la llamada sobrerrepresentación. «Si nosotros no podemos cuidar nuestros votos a lo largo y ancho del país, nos van a robar los votos», reiteró, al mismo tiempo que acusó a Morena, encabezado por Ariadna Montiel, de estar «armando» todo para arrebatar el triunfo a toda costa. Con el periodo de precampañas a la vuelta de la esquina, el PAN llega a la contienda con un discurso distinto al que prometió al inicio de la gestión de Romero Herrera: menos renovación y más alianza, menos identidad propia y más pragmatismo, con la mira puesta en 150 distritos y en frenar a Morena cueste lo que cueste.",
+    "resumen_en": "The motto of \"The New Age of the PAN\" did little to his national leader, Jorge Romero Herrera, who, about a month after his start of his pre-campaign period leading up to the June 2027 elections, announced that the opposition alliance could be a fact, with his \"unconditional\" Alexander \"Alito\" Moreno Cárdenas, head of the Institutional Revolutionary Party. At a brief meeting with the media, prior to the National Council of the PAN, Romero Herrera warned that \"every place\" where opposition parties can \"snatch\" the triumph of Brunette, \"there will be an alliance... purified purma! That's logic.\" The leader of the blue whiteness advanced that there will be negotiations with the tricolor, as he recognized that \"there are places where people more sympathize with the PAN and there are others where the PRI has more sympathy, the thing is to help us,\" and stated that the main goal is to avoid that \"toxicity called Brunette\" will gain elections where more than 19 thousand jobs will be held. The turn is remarkable because for months the NAP had insisted on walking alone and now its own leader puts it as an issue of electoral survival.\n\nThe numbers she put at the Romero Herrera table show the ambition of the plan. In \"cold calculations,\" she said, the partnership goes through 150 majority federal districts, as well as they could gain 19 capitals, and the NAP plans to preserve Querétaro, Aguascalientes and Chihuahua in the next elections. The issue was addressed and authorized at the National Council, where it was agreed to \"explore alliances\" with other parties to form the block leading up to the 2027 election, which will be key as an official partnership plays an important role in the House of Deputies. \"Everywhere, where an alliance with a party, and with a party, there are also local parties, and if we have to maintain what the opposition has or remove from Morena, there will be an alliance from the PAN,\" added Romero Herrera, accompanied by the Governor of Chihuahua, María Eugenia \"Maru\" Campos and other party politicians. The leader of the blue whitesman put about the discourse that the only aim to conduct an alliance with opposition parties is to avoid that \"the stain\" goes forward.\n\nBoth leaders have been strengthening party ties after the adoption of the General Council's sitting room at the National Electoral Institute, where, despite the leading role of the priists, Moreno Cárdenas recognised the support of the leadership of the blue and new pink party, We. That episode, which happened a few days after the opposition had put up its ground at the INE, marked the public approach between the NAP and the PRI after years of mismeeting and made clear that opposition co-ordination was no longer just a theoretical possibility but a strategy that was currently being built up. The image of Romero Herrera with Moreno Cárdenas and Governor Campos sums up the new stage: a block that seeks to appear united with Morena, although its members have spent years marking a distance between them and even though the PAN itself has promised a renewal that currently appears to be at the back of the electoral logic.\n\nThe announcement of a potential partnership was accompanied by a walk against the electoral body. Following Jorge Romero's retirement from the INE's session as his opposition to the discussion about the division of plurinomines by party and not by coalition, the PAN leader accused that the electoral body lives \"the worst disprestige.\" He recalled that they will bring to the Electoral Tribunal of the Federation's Judiciary the criterion supported last Monday by the General Council, calling for militancy to \"put the body\" to uphold democracy and prevent so-called overrepresentation. \"If we cannot care about our votes throughout the country, they will steal our votes,\" she reiterated at the same time that she accused Morena, headed by Ariadna Montiel, of being \"arming\" everything to snatch his triumph at all costs. With the period of precampaigns at the turn of the corner, the PAN arrives at the contest with a different discourse to that that that it promised at the start of his management of Romero Herrera: less renewal and more alliance, less his own identity and more pragmatism, with a look put into 150 districts and to stop Morena at best."
+  },
+  {
+    "title": "El Colegio Notarial de Yucatán tiene presidenta electa",
+    "summary": "Con 61 votos, María Baltazar Arceo es la nueva presidenta electa del Colegio Notarial de Yucatán. Es la secretaria de la actual directiva.",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/merida/2026/12/05/el-colegio-notarial-de-yucatan-tiene-presidenta-electa.html",
+    "category": "Estados",
+    "date": "2026-12-05 16:02",
+    "image": "",
+    "title_en": "The Yucatan Notary College has elected president",
+    "summary_en": "With 61 votes, María Baltazar Arceo is the new elected president of Yucatan Notary College. He's the secretary of the current directive.",
+    "resumen": "El Colegio Notarial de Yucatán ya tiene presidenta electa, y la votación dejó un resultado claro: María del Carmen Baltazar Arceo resultó electa ayer nueva presidenta de la mesa directiva con 61 votos a favor y 41 en contra, de su oponente Luis López Martín. Los notarios con derecho a voto son 130, por lo que la presidenta electa obtuvo el apoyo del 47 por ciento de los notarios con derecho a voto, mientras que López Martín recibió el respaldo del 31.5 por ciento. No fue una elección más dentro del gremio, porque esta es la primera en 14 años en la que compitieron dos planillas por la presidencia, cuando antes lo usual eran comicios con planilla única. El hecho de que hubiera contienda, con dos proyectos enfrentados y una votación reñida, marca un cambio en la vida interna de una institución que durante más de una década resolvía su renovación sin competencia.\n\nMaría Baltazar Arceo no llega a la presidencia desde fuera: actualmente funge como secretaria de la mesa directiva de ese colegio, que preside Raúl Pino Navarrete, y es titular de la Notaría 33 en Mérida, por lo que conoce de primera mano el funcionamiento de la institución que ahora le tocará dirigir. La nueva directiva quedó integrada por los siguientes notarios: María del Carmen Baltazar Arceo como presidenta, Graciella Beatriz López Palma como secretaria, Hugo Wilbert Evia Bolio como tesorero, y como vocales propietarios Luis Alfredo Pérez Orozco, Bernardo Rivadeneyra Pérez, Fernando Vales Tenreiro y José Eduardo Navarrete Herrera, mientras que los vocales suplentes serán Enna Baqueiro Rodríguez, Georgina Díaz Yza, Abril del Piedad Aké Chan y Ricardo Gutiérrez Cervera. Es un equipo que combina experiencia dentro del colegio con caras que llegan a reforzar la mesa directiva, y que deberá tomar posesión en las primeras semanas de 2027, cuando inicie formalmente el nuevo periodo al frente del gremio notarial yucateco.\n\nLa jornada electoral tuvo, además, un detalle que llamó la atención de todos los presentes y que se convirtió en uno de los temas más comentados del día: la presencia del subsecretario de Gobierno de Yucatán, Pablo José Castro Alcocer, quien es titular de la Notaría 104 en Mérida con licencia y abandonó el local antes del conteo de votos. La asistencia de un funcionario gubernamental en las elecciones de los notarios nunca se había visto, ni cuando dos fedatarios, Cleominio Zoreda Novelo y Orlando Paredes Lara, fueron secretarios de Gobierno estatal, por lo que su presencia en el lugar donde se votaba no pasó desapercibida. El hecho de que Castro Alcocer se retirara antes de que comenzara el conteo no disipó las preguntas sobre qué hacía ahí un alto funcionario del gobierno estatal en una elección gremial, y el episodio quedó registrado como una de las notas al margen más llamativas de una jornada que, por lo demás, transcurrió con normalidad.\n\nMás allá del resultado, la elección deja varias lecturas para el notariado yucateco. La primera es que la competencia entre dos planillas, después de 14 años de planillas únicas, muestra un gremio que empieza a discutir su rumbo en público y con votos, y no solo en acuerdos previos entre cúpulas. La segunda es que Baltazar Arceo, con el 47 por ciento de los votos de los notarios con derecho a voto, llega con un respaldo sólido pero no unánime, y deberá gobernar un colegio en el que casi un tercio de los votantes apoyó a su oponente, Luis López Martín, con 41 votos. La tercera lectura es la presencia del gobierno estatal en la jornada, un hecho sin precedente que, aunque no se tradujo en ninguna irregularidad señalada, quedará como un antecedente que los notarios recordarán. Con la toma de posesión prevista para las primeras semanas de 2027, la nueva presidenta tendrá por delante la tarea de unir a un gremio que votó dividido, de mantener la autonomía de una institución que acaba de vivir su elección más competida en más de una década y de demostrar que la renovación de la mesa directiva es también una renovación de las formas de hacer las cosas en el Colegio Notarial de Yucatán.",
+    "resumen_en": "The Notary College of Yucatan already has elected president and the vote became clear: María del Carmen Baltazar Arceo was elected yesterday as new president of the board with 61 votes for and 41 against by his opponent Luis López Martín. The notaries with the right to vote are 130, so the elected president got the support of 47 percent of the notaries with the right to vote while López Martín received the support of 31.5 percent. It was no longer an election within the guild, because this was the first in 14 years that they competed for two plates by the president, while earlier they were elections with a unique plate. The fact that there were challenges, with two challenges and a bad vote, signifies a change in an institution's internal life that for more than a decade resolved its renewal without competition.\n\nMaría Baltanar Arceo does not come to his office from outside: she currently serves as secretary at the board of directors of that school, that Raúl Pino Navarrete presides and holds the Notaria 33 at Mérida, so she knows firsthand how his institution will work. The new directive was made up of the following notaries: María del Carmen Baltazar Arceo as president, Graciella Beatriz López Palma as secretary, Hugo Wilbert Evia Bolio as treasurer, and as vowels Luis Alfredo Pérez Orozco, Bernardo Rivadeneyra Pérez, Fernando Vales Tenreiro and José Eduardo Navarrete Herrera, while the alternates will be Enna Babeiro Rodriguez, Georgina Díaz Yza, April of Piedad Aké Chan and Ricardo Gutiérrez Cervera. It's a team that combines experience inside the school with faces that come to strengthen the board and that will have to be held in the first few weeks of 2027, as the new period formally starts at the head of the Yucateco notary guild.\n\nThe election day also had a detail that brought to the attention of all those present and that became one of the most commented issues of the day: the presence of Yucatan's Under Secretary of Government Pablo José Castro Alcocer, who holds the 104th Notaria at Mérida with his license and left his place before his vote count. The attendance of a government official at the notary's elections had never been seen, nor did his presence at his place of vote, Cleominio Zoreda Novelo and Orlando Paredes Lara, have been unnoticed. The fact that Castro Alcocer retreated before the count began did not clear up questions about what a high government official was up to at a trade union election, and the episode was registered as one of the most striking notes of a day that otherwise happened normally.\n\nBeyond the result, the choice leaves several readings for the notorious Yucateco. The first is that competition between two plates after 14 years of unique plates shows a guild that begins to discuss its course in public and with votes, and not only in previous agreements between cupolas. The second is that Baltazar Arceo, with 47 percent of the votes of notaries with a right to vote, arrives with a solid but non-unanimous back and will have to run a college where nearly a third of the voters supported his opponent, Luis López Martin, with 41 votes. The third reading is the presence of the state government at the day, an unprecedented fact that, while it did not translate into any noted irregularity, will be an antecedent that the notaries will remember. The new president will have before her an opportunity to join a divided union and to maintain the autonomy of an institution that has just been living its most competitive choice in more than a decade and to show that the renewal of the board of directors is also a renewal of how to do things at Yucatan Notary College."
+  },
+  {
+    "title": "Estados Unidos arrebata el tercer lugar a México; la Selección Mexicana Femenil cierra el año con derrota",
+    "summary": "México, una vez más, cayó frente a Estados Unidos en un Premundial",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/mexico-no-pudo-contra-estados-unidos-deja-escapar-el-tercer-lugar-del-campeonato-w-de-la-concacaf/",
+    "category": "Deportes",
+    "date": "2026-12-05 15:59",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/FA2JEG4E3FDCDDNXUG2CV7R6MQ.jpg?auth=1be1151e4c9500de65d1e99c7c1e731a0380d7780e72f6afbf15407ffad4f5db&smart=true&width=500",
+    "title_en": "The U.S. challenges Mexico's third place and the Mexican Women's Team closes with defeat",
+    "summary_en": "Mexico once again fell in front of the U.S. in a preschooler",
+    "resumen": "México dejó escapar el tercer lugar del Campeonato W de la Concacaf y cerró el año con una derrota que duele, porque durante más de una hora el partido estuvo al alcance. La Selección Mexicana Femenil cayó 3-1 ante Estados Unidos en el duelo por el bronce, y aunque el marcador final parece amplio, la historia del encuentro fue otra: el Tricolor llegó a empatar el juego y se mantuvo con vida hasta después del minuto 70, cuando dos goles en cinco minutos sepultaron sus aspiraciones. Fue, una vez más, una derrota frente a Estados Unidos en un torneo regional, un resultado que confirma lo difícil que sigue siendo para México superar a su rival histórico, pero también un partido que dejó claro que la distancia se acorta y que el equipo de Pedro López puede competir de tú a tú durante largos tramos contra una de las potencias del futbol femenil mundial.\n\nEl inicio fue el peor escenario posible para México. Estados Unidos salió a imponer condiciones desde el primer minuto, obligó a la portera Itzel Velasco a intervenir en varias ocasiones y encontró el primer gol antes de los 10 minutos, cuando Rose Lavelle aprovechó un descuido de la defensa mexicana para rematar en el área chica tras un centro por banda derecha. Las estadounidenses pudieron ampliar la ventaja con un disparo de Mallory Swanson que se estrelló en el poste, pero el Tricolor no se vino abajo: adelantó sus líneas, empezó a presionar la salida rival y encontró el empate al minuto 27, cuando Jacqueline Ovalle, la «Maga», aprovechó un error en la salida de Estados Unidos para mandar el balón al fondo de las redes. Ese gol cambió el ánimo del equipo y del partido, porque México se fue al descanso con el marcador igualado y con la sensación de que el bronce era posible. En el segundo tiempo, el Tricolor siguió compitiendo: Diana Ordóñez puso a prueba a la portera Claudia Dickey, Itzel Velasco respondió ante un disparo de Sophia Wilson y la defensa mexicana cerró los espacios durante varios minutos, complicando el funcionamiento ofensivo de las dirigidas por Emma Hayes.\n\nTodo se derrumbó en cuestión de minutos. Después del minuto 70, Michelle Cooper sacó un disparo que se estrelló en el travesaño y Evelyn Shores aprovechó el rebote para marcar el segundo gol de Estados Unidos, y apenas cinco minutos después, Cooper habilitó a Ashley Sánchez, quien quedó mano a mano ante Itzel Velasco y definió con un tiro bombeado para poner el 3-1 definitivo. México intentó reaccionar en los últimos minutos y Aaliyah Farmer estuvo cerca de marcar el segundo gol del conjunto nacional, pero Claudia Dickey se quedó con el balón y el marcador ya no se movió. Así, el equipo mexicano cerró su participación en el torneo con dos derrotas consecutivas, ante Canadá en semifinales y ante Estados Unidos en el partido por el tercer lugar, un final amargo para un grupo que había llegado a la fase final con la ilusión de pelear por el título regional. Las estadounidenses, por su parte, encontraron una recompensa tras perder la oportunidad de defender el título de Concacaf ante Jamaica, y se quedaron con el tercer lugar del torneo.\n\nEl balance del torneo, sin embargo, no se puede medir solo por este partido. México inició su participación con una victoria de 4-2 ante Haití en los cuartos de final, con Jacqueline Ovalle como gran figura gracias a un doblete y una asistencia, y ese triunfo aseguró el boleto al Mundial Femenil de Brasil 2027, uno de los dos grandes objetivos del equipo. El otro también se cumplió: la clasificación a los Juegos Olímpicos de Los Ángeles 2028. La derrota en semifinales ante Canadá por 1-0, con gol de Olivia Smith al minuto 71, dejó al Tricolor fuera de la lucha por el título, pero el proyecto de Pedro López sumó un logro histórico, porque México no participa en una Copa del Mundo Femenil desde Canadá 2015 y en 2024 ya había alcanzado las semifinales de la Copa Oro W. El historial frente a Estados Unidos sigue favoreciendo ampliamente a las estadounidenses, aunque México tiene dos victorias en competencias oficiales para presumir: el 2-1 del premundial de 2010 en Cancún y el 2-0 de la Copa Oro W de 2024, con goles de Ovalle y Mayra Pelayo. El año termina con una derrota, sí, pero también con los dos boletos que importaban ya en la bolsa y con un equipo que, si mantiene este nivel, llegará al Mundial de Brasil 2027 con argumentos para competir.",
+    "resumen_en": "Mexico let the third place of the W Championship of the Concacaf escape and closed the year with a bad defeat, because for more than an hour the party was within reach. The Mexican Women's Team fell 3-1 to the U.S. at the bronze duel, and while the final score looks broad, the story of the meeting was another: The Tricolor came to tie up and remained alive after the 70's, while two goals in five minutes buried their aspirations. It was once again a defeat to the United States at a regional tournament, an outcome that confirms how difficult it remains for Mexico to overcome its historic rival, but also a party that made clear that the distance cuts and that Pedro López's team can compete from you to you for long stretches against one of the powers of global female football.\n\nThe start was the best stage for Mexico. The U.S. came out to impose conditions from the first minute, forced the carrier Itzel Velasco to intervene several times and found the first goal before 10 minutes, as Rose Lavelle seduced a carelessness from the Mexican defense to kill the girl area after a centre by right band. The Americans were able to gain an advantage with a Mallory Swanson shot that crashed at the pole but the Tricolor did not come down: it advanced its lines, began to press its rival exit and found the draw at the 27th minute, when Jacqueline Ovalle, the \"Maga,\" seamed an error at the U.S. exit to send the ball to the bottom of the networks. That goal changed the mood of the team and party, because Mexico went to rest with an equal score and with the feeling that bronze was possible. At the second time, the Tricolor continued to compete: Diana Ordóñez tested carrier Claudia Dickey, Itzel Velasco responded to a shooting by Sophia Wilson and the Mexican defense closed spaces for several minutes, complicating the offensive functioning of those directed by Emma Hayes.\n\nIt's all broken down in a matter of minutes. After the 70 minute, Michelle Cooper fired a hit that crashed onto the cross and Evelyn Shores used his bounce to mark the second goal of the U.S. and just five minutes later, Cooper activated Ashley Sanchez, who was put up with his hand at Itzel Velasco and defined with a pumped shot to put the final 3-1. Mexico had been trying to react in the last few minutes and Aaliyah Farmer had been close to marking the second goal of the national set, but Claudia Dickey had been with his ball and his score had been moved. Thus, the Mexican team closed their participation in the tournament with two consecutive defeats, with Canada in semifinals and with the U.S. in the party for third place, a bitter end for a group that had reached the final phase with the illusion of fighting for regional title. The Americans, for their part, found a reward after they lost their opportunity to uphold Concacaf's title to Jamaica and stayed with third place of the tournament.\n\nThe balance of the tournament, however, cannot be measured only by this party. Mexico began its participation with a 4-2 victory with Haiti at the final quarter with Jacqueline Ovalle as a great figure with a double and an assistance, and that triumph guaranteed the ticket to Brazil's Women's World 2027, one of the team's two great goals. The other was also met: the classification to the 2028 LA Olympic Games. The 1-0 semifinal defeat to Canada with Olivia Smith's goal at the 71 minute left the Tricolor out of the title fight, but the Pedro López project added up a historic accomplishment, because Mexico did not participate in a Women's World Cup from Canada 2015 and by 2024 had already reached the semifinals of the W. Gold Cup The U.S. record continues to greatly favor American jobs, although Mexico has two wins in official skills to boast about: the 2nd of the 2010 preschooler at Cancún and the 2nd of the 2024 Gold W Cup with goals of Ovalle and Mayra Pelayo. The year ends with a defeat, yes, but also with the two tickets that have been imported and with a team that, if it keeps this level, will come to Brazil's 2027 World Cup with arguments to compete."
+  },
+  {
+    "title": "EU advierte a caravanas migrantes y a quienes los apoyen",
+    "summary": "El vicesecretario de Estado Christopher Landau felicitó a los gobiernos de México, Guatemala y Honduras, por aplicar medidas decisivas y eficaces contra la migración.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/videos/eu-advierte-caravanas-migrantes-quienes-apoyen-20261205-847495.html",
+    "category": "Economía",
+    "date": "2026-12-05 15:50",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/05/6b148702261a5.webp",
+    "title_en": "The EU warns migrant caravans and their supporters",
+    "summary_en": "Deputy Secretary of State Christopher Landau congratulated the governments of Mexico, Guatemala and Honduras for applying decisive and effective measures against migration.",
+    "resumen": "El gobierno de Estados Unidos lanzó una advertencia directa y sin matices a las caravanas de migrantes que intentan llegar a su territorio y a quienes las apoyen en su travesía: no lo intenten, porque no lo lograrán y habrá consecuencias. El mensaje fue difundido por la Embajada de Estados Unidos en México a través de sus redes sociales, con declaraciones del vicesecretario de Estado Christopher Landau, quien dejó en claro que quienes intenten ingresar ilegalmente a Estados Unidos no lograrán su objetivo y que el gobierno estadounidense tomará medidas contra quienes las apoyen. La publicación, acompañada de la etiqueta «Ni lo intentes», resume la postura de la administración del presidente Donald Trump frente a los desplazamientos masivos de migrantes: una política de tolerancia cero en la frontera y de presión sobre los países de tránsito para que detengan a los grupos antes de que se acerquen a territorio estadounidense. No es un mensaje nuevo en su contenido, pero sí en su tono, porque esta vez la advertencia va dirigida también contra quienes faciliten el avance de las caravanas, no solo contra los migrantes que las integran.\n\nLandau explicó que una parte importante de la estrategia de seguridad fronteriza de Estados Unidos consiste en colaborar estrechamente con las autoridades de otros países para detener las caravanas antes incluso de que se acerquen a la frontera, y en ese sentido felicitó a los gobiernos de México, Guatemala y Honduras por aplicar medidas decisivas y eficaces contra la migración irregular. «Mediante el establecimiento de puestos de control y la estrecha colaboración con el Departamento de Seguridad Nacional de Estados Unidos, estas autoridades han frenado en seco los desplazamientos ilegales masivos», destacó el funcionario, en un reconocimiento que pone a México en el centro de la estrategia estadounidense para contener la migración desde su origen. La idea que subyace en el mensaje es que la seguridad fronteriza ya no se juega solo en la línea que divide a México de Estados Unidos, sino mucho antes, en los puestos de control del sur de México y de Centroamérica, donde los gobiernos de la región han instalado retenes y operativos para disolver los grupos antes de que avancen.\n\nLa advertencia llega en un momento en que las caravanas siguen siendo una realidad en el sur de México. Al menos dos grupos provenientes de Centroamérica se encuentran en tránsito por el país: la primera, conocida como «Dios con nosotros», quedó varada en Arriaga, Chiapas, donde a sus integrantes se les otorgaron permisos temporales, después de lo cual el grupo se dispersó, y la segunda, constituida principalmente por migrantes hondureños, avanza este fin de semana por Tonalá, también en Chiapas, según reportes locales. Las declaraciones de Landau se dan semanas después de que se registrara la entrada y el avance de algunas caravanas a territorio mexicano, y además de la amenaza de Donald Trump de duplicar los aranceles a México si no hacía nada para frenar a los migrantes, una presión que explica por qué el gobierno mexicano ha reforzado sus operativos en la frontera sur. El mensaje de la Embajada, por tanto, no es solo una advertencia a los migrantes, sino también una señal de que Washington está vigilando de cerca lo que hacen México, Guatemala y Honduras, y de que espera que sigan conteniendo los flujos.\n\nMientras tanto, en México se ensayan respuestas distintas al simple control. En Tapachula, Chiapas, las autoridades han puesto en marcha alternativas laborales para las personas migrantes, con el propósito de evitar que continúen su recorrido hacia el norte y se expongan a los riesgos del camino. El programa contempla actividades comunitarias de cinco horas, de lunes a viernes, a cambio de un apoyo económico semanal y una condición de estancia temporal, mediante el Instituto Nacional de Migración, para quienes permanezcan en él. Además, el Gobierno mexicano ha informado en distintas ocasiones a los integrantes de estos grupos sobre las dificultades para ingresar a Estados Unidos y les ha ofrecido alternativas para permanecer en México o regresar a sus países de origen, y de acuerdo con lo señalado previamente por la presidenta Claudia Sheinbaum, la mayoría opta por regresar a sus lugares de origen tras conocer las dificultades para cruzar a territorio estadounidense. El contraste entre la advertencia de Washington y las alternativas que se ofrecen en Tapachula muestra las dos caras de la política migratoria actual: por un lado, el mensaje de «ni lo intentes» y la promesa de medidas contra quienes apoyen las caravanas, y por el otro, la búsqueda de opciones para que las personas migrantes no tengan que arriesgar su vida en un camino que, según el propio gobierno estadounidense, no tiene destino.",
+    "resumen_en": "The U.S. government has put a clear and direct warning to the caravans of migrants trying to get to their territories and to those who support them on their journey: do not try them, because they will not achieve them and there will be consequences. The message was spread by the U.S. Embassy in Mexico through its social networks, with statements by Deputy Secretary of State Christopher Landau, who made clear that those trying to get into the U.S. illegally will not achieve their goal and that the U.S. government will take action against those who support them. The publication, accompanied by the label \"No matter what,\" sums up the position of President Donald Trump's administration with regard to massive movements of migrants: a policy of zero tolerance at the border and of pressure on transit countries to stop groups before they get to U.S. territory. It's not a new message in its contents, but it's a message in its tone, because this time the warning's also directed at those who facilitate the advancement of caravans, and not just at the migrants that integrate them.\n\nLandau explained that an important part of the U.S. border security strategy was to work closely with other countries's authorities to stop caravans before they even approached the border and in that regard congratulated the governments of Mexico, Guatemala and Honduras for applying decisive and effective measures to combat irregular migration. \"Through the establishment of checkpoints and close collaboration with the U.S. Department of National Security, these authorities have put an end to massive illegal displacement,\" his official emphasized, at a recognition that puts Mexico at the centre of the US strategy to contain migration from its source. The idea behind that message was that border security was no longer at play only in the line that divided Mexico from the United States but far earlier at checkpoints in South and Central America, where regional governments had put in place retreats and operations to dissolve the groups before they advanced.\n\nThe warning comes at a time when caravan remains a reality in South Mexico. At least two groups from Central America are in transit through the country: the first, known as \"God with us,\" was stranded at Arriaga, Chiapas, where its members were granted temporary permits, after which the group dispersed, and the second, mainly made up of Honduran migrants, advanced this weekend by Tonala, also in Chiapas, according to local reports. Landau's statements are given weeks after some caravans entered and advanced to Mexican territory and as well as Donald Trump's threat to double tariffs to Mexico if she did nothing to stop migrants, a pressure that explains why the Mexican government has been strengthening its operations at the southern border. The message from the Embassy, therefore, isn't just a warning to migrants but also a sign that Washington is monitoring closely what Mexico, Guatemala and Honduras are doing and that it expects them to continue to contain the flows.\n\nMeanwhile, in Mexico different responses to simple monitoring are taught. In Tapachula, Chiapas, authorities have put jobs alternatives into place for migrants with a view to preventing them from continuing their journey to the north and exposing them to the risks of their path. The programme includes five-hour community activities from Monday to Friday for weekly financial support and a temporary stay status through the National Institute for Migration for those who stay with them. Furthermore, the Mexican Government has been informing members of these groups on several occasions about the difficulties of entering the United States and has offered them alternatives to stay in Mexico or return to their countries of origin and as stated earlier by President Claudia Sheinbaum, most of them choose to return to their place of origin after they have been aware of the difficulties with crossing into American territory. The contrast between the Washington warning and the alternatives offered at Tapachula shows the two sides of today's migration policy: on the one hand, the message of \"nor trying\" and the promise of measures against those who support caravans, and on the other, the search for options so that migrants do not have to risk their lives on a path that, according to the U.S. government itself, has no destination."
+  },
+  {
+    "title": "Marina y SSPC abaten a 8 presuntos narcos al repeler ataque durante operativo de búsqueda en Sinaloa",
+    "summary": "En la sierra de Sinaloa y Durango, elementos del Gabinete de Seguridad localizaron e inhabilitaron dos laboratorios clandestinos.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/marina-sspc-abaten-8-presuntos-narcos-repeler-ataque-operativo-busqueda-sinaloa-20261205-847494.html",
+    "category": "Estados",
+    "date": "2026-12-05 15:48",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2013/01/16/66e5142588435.jpeg",
+    "title_en": "Marina and SSPC Abat 8 Alleged Noses at Repeling Attack During Search Operation at Sinaloa",
+    "summary_en": "In the Sinaloa and Durango saw, elements of the Security Cabinet found and disabled two clandestine laboratories.",
+    "resumen": "Elementos de la Secretaría de Marina y la Secretaría de Seguridad y Protección Ciudadana abatieron a ocho presuntos integrantes de la delincuencia organizada y detuvieron a dos más, al repeler un ataque en el estado de Sinaloa, en un operativo que tenía como objetivo la búsqueda de personas desaparecidas y que terminó en un enfrentamiento. Omar García Harfuch, titular de la Secretaría de Seguridad y Protección Ciudadana, detalló que los agentes realizaban labores de búsqueda en el poblado de La Escondida, municipio de Concordia, cuando se vieron sorprendidos por un comando. No obstante, los elementos reaccionaron e hicieron frente a los delincuentes, asegurando en el lugar armas de fuego, cargadores, cartuchos de uso exclusivo de las Fuerzas Armadas y equipo táctico. El hecho de que el operativo fuera de búsqueda de desaparecidos y terminara en un combate con un grupo armado muestra el nivel de riesgo que enfrentan las fuerzas federales en esa zona de Sinaloa, donde los grupos criminales mantienen presencia y capacidad de fuego.\n\nLos agentes se encontraban en La Escondida en seguimiento a la acción operativa realizada el 28 de noviembre pasado en Mazatlán, cuando se logró desarticular a una célula criminal encabezada por Flavio Yunniel N, alias «El Doctor», vinculado al grupo delictivo «Los Chapitos». Derivado de trabajos de inteligencia tanto de la Marina como de la Secretaría de Seguridad y Protección Ciudadana, se obtuvo información que permitió identificar la existencia de campamentos improvisados en el poblado de La Escondida, donde acontecieron los hechos. Es decir, el operativo no fue casual: las fuerzas federales llegaron a ese poblado porque la inteligencia había detectado la presencia de la célula y sus campamentos, y el enfrentamiento se produjo cuando los agentes ya estaban sobre el terreno, buscando a personas desaparecidas y siguiendo la pista de la organización desarticulada días antes en Mazatlán. La detención de «El Doctor» y la desarticulación de su célula no habían terminado con la presencia del grupo en la zona, y el ataque contra los agentes lo confirma.\n\nPreviamente, personal de la Marina informó que ubicó y desmanteló dos narcolaboratorios escondidos en la sierra entre Sinaloa y Durango, en una operación distinta pero relacionada con el mismo esfuerzo del Gabinete de Seguridad por golpear la producción de drogas sintéticas en la región. En la zona, los agentes hallaron materiales que se utilizan para la elaboración de metanfetamina, y durante las acciones se aseguraron aproximadamente 1,800 litros de metanfetamina, más de 5 mil litros de precursores químicos, más de 23 mil litros de químicos esenciales, sustancias de uso dual y equipos utilizados para la producción de drogas sintéticas. Son cifras que hablan del tamaño industrial de la producción de drogas en la sierra: miles de litros de químicos y de droga terminada, escondidos en laboratorios clandestinos en zonas de difícil acceso, donde los grupos criminales aprovechan la orografía para instalar sus centros de producción lejos de las carreteras y de las miradas.\n\nEl operativo de La Escondida y el desmantelamiento de los laboratorios en la sierra forman parte de una misma estrategia del Gabinete de Seguridad, que combina la búsqueda de personas desaparecidas, la inteligencia para localizar células criminales y el golpe a la infraestructura de producción de drogas. La búsqueda de desaparecidos en Sinaloa es una de las tareas más sensibles y peligrosas para las fuerzas federales, porque implica entrar a territorios controlados por grupos armados, y el enfrentamiento en Concordia es una muestra de ese riesgo. Con ocho presuntos delincuentes abatidos, dos detenidos, armas y equipo táctico asegurado, y dos laboratorios desmantelados con miles de litros de metanfetamina y precursores incautados, el saldo operativo es significativo, pero también deja preguntas abiertas: quiénes eran los abatidos, qué célula operaba en La Escondida, cuántos campamentos más quedan en la sierra y, sobre todo, si las personas desaparecidas que los agentes buscaban en ese poblado podrán ser localizadas. Las investigaciones continúan, y las autoridades no han dado a conocer más detalles sobre la identidad de los abatidos ni sobre los resultados de la búsqueda que originó el operativo.",
+    "resumen_en": "The elements of the Maritime and Civil Security and Protection Section have killed eight suspected members of organized crime and have arrested two more while retaking an attack in Sinaloa state, an operation with the aim of searching for missing persons and ending up in a confrontation. Omar García Harfuch, incumbent of the Civil Security and Protection Secretariat, detailed that the agents did search in the town of La Escondda, municipality of Concordia, while they were surprised by a command. The elements, however, responded and confronted the offenders by securing at the place firearms, loaders, ammunition exclusively used by the Armed Forces and tactical equipment. The fact that an operative was out of search for missing persons and ended up in a fight with an armed group indicates the level of risk faced by federal forces in that area of Sinaloa, where criminal groups have a presence and capacity to fire.\n\nThe agents were in La Escondda following up with the operational action undertaken last November 28 at Mazatlan, when a crime cell headed by Flavio Yunniel N, alias \"El Doctor,\" linked to the crime group \"Los Chapitos.\" Due to intelligence from both the Navy and the Civil Security and Protection Secretariat, information was obtained to identify the existence of makeshift camps in the town of La Escondida, where the events happened. That's to say, the operation was noncasual: federal forces reached that town because intelligence had detected the presence of the cell and its camps, and the confrontation occurred as the agents were already on the ground, searching for missing persons and following the lead of the organization broken up earlier in Mazatlan. The detention of \"The Doctor\" and the dismantling of his cell had not been completed with his group's presence in the area and his attack on his agents confirms that.\n\nPreviously, Navy personnel reported that they put and dismantled two narco-operatives hidden in the saw between Sinaloa and Durango, in a different operation but related to the same Security Cabinet's efforts to hit production of synthetic drugs in the region. In the area, agents found materials that are used for methamphetamine production and during actions approximately 1.800 litres of methamphetamine, more than 5,000 litres of precursor chemicals, more than 23,000 litres of essential chemicals, dual-use substances and equipment used for production of synthetic drugs were secure. They are figures that talk about the industrial size of drug production in the saw: thousands of litres of chemicals and finished drugs, hidden at clandestine laboratories in areas with difficulties of access, where crime groups have been using an orography to put their production centers away from roads and looks.\n\nThe operation of La Escondda and the dismantling of the laboratories in the saw are part of the same strategy of the Security Cabinet, which combines the search for missing persons, intelligence to locate crime cells and the blow to drug production infrastructure. The search for missing persons in Sinaloa is one of the most sensitive and dangerous tasks for the federal forces, because it involves entering territories controlled by armed groups, and the confrontation at Concordia is a sign of that risk. With eight alleged killed criminals, two detainees, arms and secure tactical equipment and two laboratories dismantled with thousands of litres of methamphetamine and confiscated precursors, the operational balance remains significant but also leaves open questions: who were killed, what cell was operating at La Escondda, how many more camps are left in the saw and especially if the missing persons they were looking for in that village can be found. Research continues and the authorities have been unaware of more details about the identities of those killed and about the results of the search that resulted from the operation."
+  },
+  {
+    "title": "Detienen a cuatro hombres tras presunta participación en ataque armado en Iztacalco; aseguran armas y aparente droga",
+    "summary": "Seguridad ciudadana informó que las detenciones se llevaron a cabo en dos acciones distintas",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/detienen-a-cuatro-hombres-tras-presunta-participacion-en-ataque-armado-en-iztacalco-aseguran-armas-y-aparente-droga/",
+    "category": "Nación",
+    "date": "2026-12-05 15:45",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/T43X4X5MD5DQ7EIQVMMCHDQ3DI.jpg?auth=997fe99b492bf6bed6805fc5e14e983d87015df6c58772968bc32f04225c17b4&smart=true&width=500",
+    "title_en": "They detain four men after alleged participation in an armed attack at Iztacalco and secure arms and apparent drugs",
+    "summary_en": "Civil Security reported that the arrests were conducted in two different actions",
+    "resumen": "Cuatro hombres fueron detenidos en Iztacalco por su presunta participación en un ataque armado, en dos operativos distintos en los que también se aseguraron armas y aparente droga.",
+    "resumen_en": "Four men were arrested at Iztacalco for their alleged participation in an armed attack, in two different operations that also secure arms and apparent drugs."
+  },
+  {
+    "title": "Exjefe de la DEA pide a México la detención de Rocha Moya: “Demuestren al mundo su compromiso como socios de EEUU”",
+    "summary": "Mediante una publicación en la red social X, el exfuncionario señaló que Rocha tendría un juicio justo y etiquetó tanto a la presidenta Sheinbaum como al secretario Harfuch",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/05/exjefe-de-la-dea-pide-a-mexico-la-detencion-de-rocha-moya-demuestren-al-mundo-su-compromiso-como-socios-de-eeuu/",
+    "category": "Nación",
+    "date": "2026-12-05 15:32",
+    "image": "https://www.infobae.com/resizer/v2/XDRT6TMZ3VHUVOPC3JFFGKY3G4.jpg?auth=196ed86b18581f880f806fb469c229c15fcc901e4827c65650f9c3d741fb794f&smart=true&width=1920&height=1080",
+    "title_en": "Former DEA's Chief Asks Mexico to Arrest Rocha Moya: \"Prove The World's Commitment as US Partners\"",
+    "summary_en": "Through a Social Network X publication, former civil servants stated that Rocha would have a fair trial and tagged both President Sheinbaum and Secretary Harface",
+    "resumen": "Un exjefe de la DEA pidió a México detener a Rocha Moya y lo hizo público en X, donde también mencionó a la presidenta Sheinbaum y al secretario Harfuch.",
+    "resumen_en": "A former head of the DEA requested Mexico to stop Rocha Moya and put him public at X, where she also mentioned President Sheinbaum and Secretary Harbad."
+  },
+  {
+    "title": "Esta es la calidad del aire en CDMX y Edomex este sábado 5 de diciembre: reporte completo por alcaldías y municipios",
+    "summary": "Un pésimo estado del aire y alta presencia de rayos Ultra Violeta puede provocar daños en la salud para las personas que realizan actividades al aire libre",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/05/esta-es-la-calidad-del-aire-en-cdmx-y-edomex-este-sabado-5-de-diciembre-reporte-completo-por-alcaldias-y-municipios/",
+    "category": "Salud",
+    "date": "2026-12-05 15:30",
+    "image": "https://www.infobae.com/resizer/v2/DRCAEPQXBJGTLKKEP4WOI5BAAA.jpg?auth=6baedbad1c7e5ffb23996cdeebdfbd590eceecde01c3d9a31ae696a494f3c37f&smart=true&width=1456&height=816",
+    "title_en": "That's the air quality at CDMX and Edomex this Saturday, December 5: complete report by mayors and municipalities",
+    "summary_en": "A bad air and high presence of Ultra Violet rays can cause health damage for people performing outdoor activities",
+    "resumen": "Revisa cómo está el aire este sábado en la CDMX y el Edomex: la mala calidad y los rayos ultravioleta pueden afectar a quienes hacen actividades al aire libre.",
+    "resumen_en": "Check how air's at CDMX and Edomex this Saturday: bad quality and ultraviolet rays can affect those who conduct outdoor activities."
+  },
+  {
+    "title": "Ximena Santaolalla lleva su historia a la FIL Guadalajara; pide políticas públicas para prevenir el abuso sexual infantil",
+    "summary": "",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/cultura/ximena-santaolalla-lleva-su-historia-a-la-fil-guadalajara-pide-politicas-publicas-para-prevenir-el-abuso-sexual-infantil/",
+    "category": "Nación",
+    "date": "2026-12-05 15:27",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/OXWFTA74JZGVPLMO2VUPZ454ZE.jpg?auth=243e029d384025d1204990ed8b3d2b76905df0d4682ee62d73c31ca8f7170b78&smart=true&width=500",
+    "title_en": "Ximena Santaolalla takes his story to FIL Guadalajara and calls for public policies to prevent child sexual abuse",
+    "resumen": "Ximena Santaolalla llevó su historia a la FIL Guadalajara y pidió políticas públicas para prevenir el abuso sexual infantil.",
+    "resumen_en": "Ximena Santaolalla brought his story to FIL Guadalajara and called for public policies to prevent child sexual abuse."
+  },
+  {
+    "title": "Atlético de Madrid vs Betis: horario y dónde ver en México el duelo entre Obed Vargas y Álvaro Fidalgo",
+    "summary": "Aunque se espera que comiencen en el banquillo, los mexicanos podrían tener participación en uno de los partidos más atractivos del fin de semana",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/deportes/2026/12/05/atletico-de-madrid-vs-betis-horario-y-donde-ver-en-mexico-el-duelo-entre-obed-vargas-y-alvaro-fidalgo/",
+    "category": "Deportes",
+    "date": "2026-12-05 15:16",
+    "image": "https://www.infobae.com/resizer/v2/RD25PD6PHBD7RNUPMZ6OWFYTCE.png?auth=b9fa3e971e98c26909e085ba1f4e29055e987b7df2a026de6931d2b826bc42e1&smart=true&width=2752&height=1536",
+    "title_en": "Atletico de Madrid vs Betis: schedule and where to see in Mexico the duel between Obed Varga and Alvaro Fidalgo",
+    "summary_en": "Although they are expected to start at the bench, Mexicans could have been involved in one of the most attractive parties of the weekend",
+    "resumen": "Atlético de Madrid y Betis se enfrentan en uno de los duelos más atractivos del fin de semana, y los mexicanos Obed Vargas y Álvaro Fidalgo podrían tener minutos aunque arranquen en el banquillo.",
+    "resumen_en": "Atlético de Madrid and Betis face one of the most attractive duels of the weekend and Mexicans Obed Varga and Alvaro Fidalgo may have minutes if they start at the bench."
+  },
+  {
+    "title": "Somos impugna acuerdo del INE acerca de sobrerrepresentación; \"el voto ciudadano debe tener el mismo valor\", dice",
+    "summary": "A través de un comunicado, pidió al Tribunal Electoral del Poder Judicial de la Federación una nueva interpretación acerca del artículo 54 constitucional",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/somos-impugna-acuerdo-del-ine-acerca-de-sobrerrepresentacion-el-voto-ciudadano-debe-tener-el-mismo-valor-dice/",
+    "category": "Política",
+    "date": "2026-12-05 15:15",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/JZA2LS4ZLVBJ5P7U42YJHKAUIU.jpg?auth=9e3976bbf35358471cbfb80f97177586448804ea466d7794db16dd50fd4cb7f2&smart=true&width=500",
+    "title_en": "We are challenges with the INE's agreement about overrepresentation. \"The citizen's vote should have the same value,\" she says.",
+    "summary_en": "A communiqué requested the Electoral Court of the Federation's Judiciary to re-interpret article 54 of the Constitution.",
+    "resumen": "Somos impugnó ante el Tribunal Electoral el acuerdo del INE sobre sobrerrepresentación y pidió una nueva interpretación del artículo 54 para que el voto ciudadano valga lo mismo.",
+    "resumen_en": "We have challenged to the Electoral Court the agreement of the INE about overrepresentation and have requested a new interpretation of article 54 so that the citizen vote will be valid as well."
+  },
+  {
+    "title": "Operativo de fuerzas federales en Sinaloa deja 8 agresores abatidos, informa Harfuch; realizaban búsqueda de personas desaparecidas",
+    "summary": "En el operativo se aseguraron armas de fuego, cargadores, cartuchos de uso exclusivo de las Fuerzas Armadas y equipo táctico",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/operativo-de-fuerzas-federales-en-sinaloa-deja-8-agresores-abatidos-informa-harfuch-realizaban-busqueda-de-personas-desaparecidas/",
+    "category": "Estados",
+    "date": "2026-12-05 15:11",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/WCUNBENS2JCFZGTJBCNDSRT4OQ.jpeg?auth=c225ca2d5060f98e0469585667e67ccc1a933a0bc03563672219bd41cf8e389d&smart=true&width=500",
+    "title_en": "Operation of federal forces at Sinaloa leaves 8 assailants killed, Harface reports, searching for missing persons",
+    "summary_en": "The operation secure firearms, chargers, ammunition with an exclusive use of the Armed Forces and tactical equipment",
+    "resumen": "Un operativo de fuerzas federales en Sinaloa dejó 8 agresores abatidos durante una búsqueda de personas desaparecidas; también se aseguraron armas, cartuchos y equipo táctico.",
+    "resumen_en": "A federal force operative at Sinaloa left 8 assailants killed during a search for missing persons and arms, ammunition and tactical equipment were also secure."
+  },
+  {
+    "title": "Dólar más caro ayuda a que las aduanas recuperen recaudación de impuestos",
+    "summary": "La recaudación aduanera en México creció 12% mensual en octubre impulsada por el alza del dólar y el aumento de operaciones.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/sectorfinanciero/dolar-caro-ayuda-aduanas-recuperen-recaudacion-impuestos-20261205-847491.html",
+    "category": "Economía",
+    "date": "2026-12-05 15:08",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/26/6b08958e95caa.png",
+    "title_en": "More expensive money helps customs recover tax collection",
+    "summary_en": "Customs collection in Mexico grew 12% monthly in October with an increased dollar and increased operations.",
+    "resumen": "La recaudación aduanera creció 12% mensual en octubre, impulsada por el dólar más caro y el aumento de operaciones.",
+    "resumen_en": "Customs collection grew 12% monthly in October, driven by the most expensive dollar and increased operations."
+  },
+  {
+    "title": "Operación Enjambre: ¿quiénes son los 28 servidores y exservidores públicos detenidos en el Edomex?",
+    "summary": "Entre los detenidos se encuentran cuatro alcaldes, un expresidente municipal, policías y agentes del Ministerio Público",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/operacion-enjambre-quienes-son-28-servidores-exservidores-publicos-detenidos-edomex-20261205-847490.html",
+    "category": "Economía",
+    "date": "2026-12-05 15:07",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/05/6b147c4fc69f9.jpeg",
+    "title_en": "Operation Swarm: who are the 28 public servants and former public servants held at the Edomex?",
+    "summary_en": "The detainees include four mayors, a local president, police and police officers at the Public Prosecutor's Office",
+    "resumen": "Entre los 28 servidores y exservidores públicos detenidos en el Edomex hay cuatro alcaldes, un expresidente municipal, policías y agentes del Ministerio Público: conoce quiénes son.",
+    "resumen_en": "The 28 public servants and former public servants held at the Edomex have four mayors, an old town president, police and officials of the Public Prosecutor's Office."
+  },
+  {
+    "title": "¿Qué fue del subcomandante Marcos y cuál es su papel actual en el EZLN?",
+    "summary": "A más de tres décadas del levantamiento zapatista de 1994, Marcos permanece en el EZLN, aunque con un papel distinto al que desempeñó como su principal portavoz. Su ausencia en la caravana que llegó a la Ciudad de México vuelve a poner el foco a su trayectoria.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/subcomandante-marcos-papel-actual-ezln-20261205-847484.html",
+    "category": "Estados",
+    "date": "2026-12-05 14:59",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/05/6b146a68d93b2.jpeg",
+    "title_en": "What about Subcomandante Marcos and his current role at the EZLN?",
+    "summary_en": "At more than three decades after the Zapatista uprising of 1994, Marcos remains at the EZLN but with a different role as his leading spokesperson. His absence at his caravan that reached Mexico City once again puts his focus on his path.",
+    "resumen": "A más de tres décadas del levantamiento zapatista, el subcomandante Marcos sigue en el EZLN con un papel distinto al de su época como portavoz; su ausencia en la caravana a la CDMX reaviva las preguntas sobre su trayectoria.",
+    "resumen_en": "More than three decades after the Zapatista uprising, Subcomandante Marcos remains at the EZLN with a different role as his spokesperson and his absence at the caravan to the CDMX reawns his questions about his path."
+  },
+  {
+    "title": "Quinceañera de Tamaulipas sorprende al posar junto al camión de basura de su papá: su historia conmueve en redes",
+    "summary": "Jacqueline Guadalupe decidió que su sesión de XV años tuviera como escenario el vehículo en el que trabaja su padre y recibió cientos de muestras de cariño",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/05/quinceanera-de-tamaulipas-sorprende-al-posar-junto-al-camion-de-basura-de-su-papa-su-historia-conmueve-en-redes/",
+    "category": "Estados",
+    "date": "2026-12-05 14:42",
+    "image": "https://www.infobae.com/resizer/v2/W273A273EVGWXDAEHDDG47D7L4.png?auth=d8735d747f95aa184284df22ebb517c49856a7f22ed82e0b9bc358f313c50244&smart=true&width=1110&height=621",
+    "title_en": "A quinceañera from Tamaulipas surprising to put up with his father's garbage truck: his story moves into networks",
+    "summary_en": "Jacqueline Guadalupe decided that his XV-year-old session had as its stage his father's car and received hundreds of love samples.",
+    "resumen": "Jacqueline Guadalupe eligió el camión de basura en el que trabaja su papá como escenario de su sesión de XV años, y su historia conmovió a cientos de personas en redes.",
+    "resumen_en": "Jacqueline Guadalupe chose the garbage truck his father works with as his XV year session stage and his story moved hundreds of people into networks."
+  },
+  {
+    "title": "Liga MX: quiénes son los árbitros designados para las semifinales de vuelta del Apertura 2026",
+    "summary": "",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/deportes/2026/12/05/liga-mx-quienes-son-los-arbitros-designados-para-las-semifinales-de-vuelta-del-apertura-2026/",
+    "category": "Deportes",
+    "date": "2026-12-05 14:35",
+    "image": "https://www.infobae.com/resizer/v2/6WHBMBQFBJB7FCMIQSONL7XUXM.JPG?auth=2ae5320447b2f9278ae25f83a024572dcb5ca70942d8f8d4999ee4c6560428c7&smart=true&width=2497&height=1787",
+    "title_en": "MX League: who are the arbitrators appointed for the semifinals back to the 2026 Opening",
+    "resumen": "Ya están designados los árbitros para las semifinales de vuelta del Apertura 2026: conoce quiénes pitarán los partidos decisivos.",
+    "resumen_en": "The arbitrators have been appointed for the semifinals back of the 2026 Opening: they know who will be pounding the decisive parties."
+  },
+  {
+    "title": "Insultos, misoginia y amenazas: el mapa de la violencia digital contra mujeres en México",
+    "summary": "Un análisis de 504 publicaciones con comunicación tóxica y violencia de género revela insultos generales junto con expresiones sexistas y sexualizadas recurrentes",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/05/insultos-misoginia-y-amenazas-el-mapa-de-la-violencia-digital-contra-mujeres-en-mexico/",
+    "category": "Seguridad",
+    "date": "2026-12-05 14:35",
+    "image": "https://www.infobae.com/resizer/v2/TPM7Z2MYEBAF3I6ER4T3SA72JY.png?auth=346c8f82ea82b6aa12363b88f9ebafa5db7a88c763c51103f3b8a982b213a13d&smart=true&width=1408&height=768",
+    "title_en": "Insults, Misoginia and Threats: The Map of Digital Violence against Women in Mexico",
+    "summary_en": "A review of 504 publications with toxic communication and gender violence reveal general insults with recurrent sexist and sexualised expressions",
+    "resumen": "Un análisis de 504 publicaciones revela cómo se expresa la violencia digital contra las mujeres en México: insultos, expresiones sexistas y sexualizadas, y amenazas recurrentes.",
+    "resumen_en": "An analysis of 504 publications reveals how digital violence against women in Mexico is expressed: insults, sexist and sexualized expressions and recurring threats."
+  },
+  {
+    "title": "Marina desmantela dos narcolaboratorios escondidos en la sierra entre durango y Sinaloa",
+    "summary": "Los elementos de la Marina aseguraron aproximadamente 1,800 litros de metanfetamina.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/marina-desmantela-dos-narcolaboratorios-escondidos-sierra-durango-sinaloa-20261205-847486.html",
+    "category": "Estados",
+    "date": "2026-12-05 14:20",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/05/6b147147e2248.jpeg",
+    "title_en": "Marina scattering two narco-operative hidden in the saw between durango and Sinaloa",
+    "summary_en": "The Navy elements secure about 1.800 litres of methamphetamine.",
+    "resumen": "La Marina desmanteló dos narcolaboratorios ocultos en la sierra entre Durango y Sinaloa, donde aseguró alrededor de 1,800 litros de metanfetamina.",
+    "resumen_en": "The Navy dismantled two hidden narco-operatives at the Sierra between Durango and Sinaloa, where it guaranteed about 1.800 litres of methamphetamine."
+  },
+  {
+    "title": "EU advierte a caravanas migrantes y a quienes los apoyen: “Ni lo intenten” o se tomarán medidas",
+    "summary": "El vicesecretario de Estado Christopher Landau felicitó a los gobiernos de México, Guatemala y Honduras, por aplicar medidas decisivas y eficaces contra la migración.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/internacionales/eu-advierte-caravanas-migrantes-quienes-apoyen-intenten-tomaran-medidas-20261205-847478.html",
+    "category": "Economía",
+    "date": "2026-12-05 12:37",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/13/6af6b58a3f456.jpeg",
+    "title_en": "EU warns migrant caravans and those who support them: \"Don't try\" or measures will be taken",
+    "summary_en": "Deputy Secretary of State Christopher Landau congratulated the governments of Mexico, Guatemala and Honduras for applying decisive and effective measures against migration.",
+    "resumen": "Estados Unidos advirtió a las caravanas migrantes y a quienes las apoyen que ni lo intenten, y reconoció a México, Guatemala y Honduras por sus medidas contra la migración.",
+    "resumen_en": "The U.S. cautioned migrant caravans and those who supported them and refused to do so and recognized Mexico, Guatemala and Honduras for their anti-migration measures."
+  },
+  {
+    "title": "México vs. Guatemala: ¿cuándo será el primer partido del Tricolor en 2027 y cuándo salen a la venta los boletos?",
+    "summary": "La Selección Mexicana iniciará su actividad de 2027 con un encuentro amistoso en Austin, Texas, que marcará su reencuentro con Luis Fernando Tena, entrenador que llevó a México a conquistar el oro olímpico en Londres 2012.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/deportes/mexico-vs-guatemala-sera-primer-partido-tricolor-2027-salen-venta-boletos-20261205-847477.html",
+    "category": "Deportes",
+    "date": "2026-12-05 12:34",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2026/10/01/6abf1eef9541e.r_d.2311-249-0.jpeg",
+    "title_en": "Mexico vs. Guatemala: When will be the first Tricolor match in 2027 and when will tickets come for sale?",
+    "summary_en": "The Mexican Team will start its 2027 activity with a friendly meeting in Austin, Texas, that will mark its meeting with Luis Fernando Tena, a coach that led Mexico to conquer the Olympic gold in 2012.",
+    "resumen": "La Selección Mexicana arrancará 2027 con un amistoso en Austin, Texas, ante Guatemala, en un reencuentro con Luis Fernando Tena, el técnico del oro olímpico de Londres 2012.",
+    "resumen_en": "The Mexican selection will start 2027 with a friendly man in Austin, Texas, with Guatemala at a meeting with Luis Fernando Tena, the 2012 Olympic gold technician."
+  },
+  {
+    "title": "Clima hoy 5 de diciembre: Frente frío 11 provocará lluvias, heladas y heladas en 15 estados",
+    "summary": "El Servicio Meteorológico Nacional prevé temperaturas de hasta -10 grados, rachas de viento de 70 kilómetros por hora y posible caída de nieve o aguanieve en zonas serranas de Sonora y Chihuahua.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/videos/clima-hoy-5-diciembre-frente-frio-11-provocara-lluvias-heladas-heladas-15-estados-20261205-847476.html",
+    "category": "Medio Ambiente",
+    "date": "2026-12-05 12:30",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/05/6b14580860c43.webp",
+    "title_en": "Climate today December 5: cold front 11 will cause rain, frost and frost in 15 states",
+    "summary_en": "The National Weather Service expects temperatures up to -10 degrees, wind pits of 70 km an hour and potential snow or seawater fall in Serbian areas of Sonora and Chihuahua.",
+    "resumen": "El frente frío 11 traerá lluvias, heladas y hasta -10 grados a 15 estados, con rachas de viento de 70 km/h y posible nieve o aguanieve en zonas serranas de Sonora y Chihuahua.",
+    "resumen_en": "The cold front 11 will bring rain, frost and up to -10 degrees to 15 states with wind pits of 70 km / h and potential snow or seawater in Serbian areas of Sonora and Chihuahua."
+  },
+  {
+    "title": "Padre del ‘Pitbull’ Cruz anuncia que tomará acciones legales contra su hijo: ‘No busco perjudicar su carrera’",
+    "summary": "Isaac Cruz García busca una compensación económica tras su salida del equipo de ‘Pitbull’ Cruz y la incorporación de su hijo al ‘Canelo Team’.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/deportes/2026/12/05/padre-del-pitbull-cruz-anuncia-que-tomara-acciones-legales-contra-el-boxeador/",
+    "category": "Deportes",
+    "date": "2026-12-05 12:19",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/5Iend08Qd1JIKSguPOTPuP3_yb8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/6J3HNS5NNJBTNKW4UWHT5B7H4M.jpg",
+    "title_en": "Father of the 'Pitbull' Cruz announces that he will take legal actions against his son: 'I do not seek to damage his career'",
+    "summary_en": "Isaac Cruz García seeks financial compensation after his departure from his team from Pitbull's Cruz and his son's incorporation into his \"Canelo Team.\"",
+    "resumen": "El padre del Pitbull Cruz anunció acciones legales contra su hijo para buscar una compensación económica tras su salida del equipo y su llegada al Canelo Team, aunque asegura que no busca perjudicar su carrera.",
+    "resumen_en": "The father of the Pitbull Cruz announced his son's actions to seek financial compensation after his leave and his arrival at the Canelo Team, but claims that his career will not be damaged."
+  },
+  {
+    "title": "Navidad 2026 en CDMX: conciertos gratis, piñatas monumentales y pastorelas en el Zócalo y las alcaldías",
+    "summary": "El festival Luces de Invierno 2026 se realizará del 13 de diciembre al 6 de enero en el Zócalo capitalino, con conciertos de Majo Aguilar, Ely Guerra y Raymix, además de espectáculos de danza, ferias artesanales y actividades gratuitas para toda la familia.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/estados/navidad-2026-cdmx-conciertos-gratis-pinatas-monumentales-pastorelas-zocalo-alcaldias-20261205-847464.html",
+    "category": "Estados",
+    "date": "2026-12-05 11:32",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/16/69423080e1808.png",
+    "title_en": "Christmas 2026 at CDMX: free concerts, monumental pineatas and pastors at the Zocalo and mayors",
+    "summary_en": "The 2026 Winter lights festival will be held from December 13th to January 6th at the capital Zócalo with concerts by Makho Aguilar, Ely Guerra and Raymix as well as dance shows, crafts fairs and free activities for the whole family.",
+    "resumen": "El festival Luces de Invierno 2026 llegará al Zócalo del 13 de diciembre al 6 de enero con conciertos gratis de Majo Aguilar, Ely Guerra y Raymix, piñatas monumentales, pastorelas y actividades para toda la familia.",
+    "resumen_en": "The 2026 Winter lights festival will reach the Zócalo from December 13th to January 6th with free concerts by Makho Aguilar, Ely Guerra and Raymix, monumental pineatas, pastors and family-wide activities."
+  },
+  {
+    "title": "Centrales camioneras en México: Grupo Senda alerta por concentración y prácticas monopólicas",
+    "summary": "Grupo Senda denunció presuntas prácticas monopólicas y restricciones de acceso en centrales camioneras del país.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/estados/2026/12/05/centrales-camioneras-en-mexico-grupo-senda-alerta-por-concentracion-y-practicas-monopolicas/",
+    "category": "Economía",
+    "date": "2026-12-05 10:40",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/2d_UC0raUcKKvgWkuFn-QNAoGm4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/EW75TTVDLNHQDMZD73PEZJFH74.jpeg",
+    "title_en": "Central truckers in Mexico: Senda Group alert by concentration and monopolic practices",
+    "summary_en": "Grupo Senda reported alleged monopolic practices and restrictions of access at truck stations throughout the country.",
+    "resumen": "Grupo Senda denunció presuntas prácticas monopólicas y restricciones de acceso en las centrales camioneras del país.",
+    "resumen_en": "Grupo Senda reported alleged monopolic practices and restrictions of access at his country's truck stations."
+  },
+  {
+    "title": "Chivas vs. Monterrey EN VIVO: ¿A qué hora y dónde ver la semifinal de vuelta de la Liga MX?",
+    "summary": "Chivas de Guadalajara vs. Rayados de Monterrey: Horario y transmisión para el partido de semifinales del Apertura 2026 en la Liga MX.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/deportes/2026/12/05/chivas-vs-monterrey-en-vivo-quien-va-a-la-final-del-apertura-2026-en-la-liga-mx/",
+    "category": "Deportes",
+    "date": "2026-12-05 10:31",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/wlmxINPS5QxMpmbUkv_i9_bF4r4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/WZ4ZB2JIIZARDLIX3E7ENT3R7E.jpeg",
+    "title_en": "Chivas vs. Monterrey EN VIVO: What time and where to see the semifinal back of the MX League?",
+    "summary_en": "Chivas de Guadalajara vs. Rayados de Monterrey: Calendar and transmission for the 2026 Opening semifinal party at MX League.",
+    "resumen": "Chivas y Rayados se juegan el pase a la final del Apertura 2026: aquí el horario y dónde ver la semifinal de vuelta.",
+    "resumen_en": "Chivas and Rayados play the pass to the end of the 2026 Opening: here's the schedule and where to see the semifinal back."
+  },
+  {
+    "title": "Operativo Enjambre suma 28 detenidos; Ecatepec, Valle de Bravo y Jilotzingo bajo la lupa",
+    "summary": "El operativo Enjambre dejó 28 servidores y exservidores públicos detenidos en el Estado de México por su probable participación en delitos como extorsión, secuestro y abuso de autoridad.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/estados/2026/12/05/operativo-enjambre-suma-28-detenidos-ecatepec-valle-de-bravo-y-jilotzingo-bajo-la-lupa/",
+    "category": "Seguridad",
+    "date": "2026-12-05 10:13",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/7A39lkALz_nse2po7QEHJuFCytY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/LOP3ELKH7BC7VFDFS7EOK24BTE.jpg",
+    "title_en": "Operation Jams up 28 detainees, Ecatepec, Valle de Bravo and Jilotzingo under the magnifying glass",
+    "summary_en": "Operation Injambre left 28 public servants and former public servants arrested in the State of Mexico for their probable participation in crimes such as extortion, kidnapping and abuse of authority.",
+    "resumen": "El Operativo Enjambre suma 28 servidores y exservidores públicos detenidos en el Estado de México por presuntos delitos como extorsión, secuestro y abuso de autoridad, con Ecatepec, Valle de Bravo y Jilotzingo bajo la lupa.",
+    "resumen_en": "The Janitor's Operation adds 28 public servants and former public servants arrested in Mexico for alleged crimes such as extortion, kidnapping and abuse of authority with Ecatepec, Valle de Bravo and Jilotzingo under the magnifying glass."
+  },
+  {
+    "title": "Un pedazo de la Guerra Fría en CDMX: ¿Dónde está y cómo visitar gratis una parte del Muro de Berlín?",
+    "summary": "Aunque cayó en 1989, el Muro de Berlín sigue contando su historia a través de fragmentos que viajaron por el mundo; uno de ellos está en un museo de CDMX.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/cdmx/2026/12/05/un-pedazo-de-la-guerra-fria-en-cdmx-donde-esta-y-como-visitar-gratis-una-parte-del-muro-de-berlin/",
+    "category": "Estados",
+    "date": "2026-12-05 08:30",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/GTb4EE5URtdQXayr109EGyguC_k=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/S4HPORAVB5F7XC42YJRZW5EHXM.png",
+    "title_en": "A piece of the Cold War at CDMX: Where's and how to visit a free part of the Berlin Wall?",
+    "summary_en": "Although it fell in 1989, the Berlin Wall continues to tell its story through fragments that travelled throughout the world and one of them is at a CDMX museum.",
+    "resumen": "Un fragmento del Muro de Berlín, que cayó en 1989, se puede visitar gratis en un museo de la CDMX: aquí te decimos dónde está y cómo verlo.",
+    "resumen_en": "A fragment of the Berlin Wall, that fell in 1989, can be visited free of charge at a CDMX museum: here we tell you where and how to see it."
+  },
+  {
+    "title": "¿Qué regalar en el intercambio de 500 pesos en la oficina? Aquí tienes 10 opciones buenas y bonitas",
+    "summary": "¿Te metieron al intercambio en la oficina? Descubre 10 regalos originales por menos de 500 pesos.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/estilo/2026/12/05/que-regalar-en-el-intercambio-de-500-pesos-en-la-oficina-aqui-tienes-10-opciones-buenas-y-bonitas/",
+    "category": "Economía",
+    "date": "2026-12-05 07:00",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/oRrwUZnH2UlwSpRvcF7_Ehmmy6o=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/MFRAROCBIVEZRHXGACVXWT6BOI.jpeg",
+    "title_en": "What to give at the 500 pesos exchange at the office? Here are 10 good and beautiful options",
+    "summary_en": "They put you in an exchange at the office? Discover 10 original gifts for less than 500 pesos.",
+    "resumen": "¿Te tocó el intercambio de la oficina? Aquí van 10 ideas de regalos buenos y bonitos por menos de 500 pesos.",
+    "resumen_en": "Did you get an office exchange? Here are ten good and good gift ideas for less than 500 pesos."
+  },
+  {
+    "title": "Cruz Azul vs. Toluca EN VIVO HOY: ¿Dónde y a qué hora ver la semifinal de vuelta del Apertura 2026?",
+    "summary": "¿Qué pasó en Toluca vs. Cruz Azul? Los Diablos ganaron 2-1 la ida y ahora visitan a La Máquina en una semifinal que se transmite por televisión abierta.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/deportes/2026/12/05/cruz-azul-vs-toluca-en-vivo-resultados-de-la-semifinal-de-vuelta-apertura-2026/",
+    "category": "Deportes",
+    "date": "2026-12-05 07:00",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Ld2taWSedgGS9LrJoGdqnLp_ejo=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JSKXI4A2W5DFBEVXQHCVQ4SZIY.jpg",
+    "title_en": "Blue Cross vs. Hole EN VIVO HOY: Where and at what time to see the semifinal back from the 2026 Opening?",
+    "summary_en": "What happened at Toluca vs. Blue Cross? The devils earned 2-1 a once and now they visit The Machine at a semifinal that's broadcast on open television.",
+    "resumen": "Toluca ganó 2-1 la ida y ahora visita a Cruz Azul en una semifinal de vuelta que se transmite por televisión abierta: aquí el horario y dónde verla.",
+    "resumen_en": "Toluca earned 2-1 a year and now visits Cruz Azul in a semifinal back that's broadcast by open television: here's the schedule and where to watch it."
+  },
+  {
+    "title": "La afición muestra su apoyo a Cruz Azul",
+    "summary": "La afición celeste clama por otro título. Con un “banderazo” en las instalaciones de La Noria, más de 200 seguidores del campeón Cruz Azul mostraron su apoyo al plantel de Joel Huiqui rumbo al duelo de vuelta de las semifinales del torneo Apertura 2026, donde La Máquina buscará remontar la desventaja de 2-1 ante Toluca.",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/05/deportes/a09n2dep?partner=rss",
+    "category": "Nación",
+    "date": "2026-12-05 02:34",
+    "image": "",
+    "title_en": "The hobby shows his support for the Blue Cross",
+    "summary_en": "The Celestial hobby clamors for another title. With a \"banderzo\" at La Noria's headquarters, more than 200 followers of the champion Cruz Azul expressed their support for Joel Huiqui's Plantation to duel back from the semifinals of the 2026 Opening tournament, where The Machine will seek to remove the disadvantage of 2-1 to Toluca.",
+    "resumen": "Más de 200 aficionados celestes se reunieron en La Noria para apoyar a Cruz Azul rumbo a la vuelta de semifinales, donde buscará remontar el 2-1 ante Toluca.",
+    "resumen_en": "More than 200 Celestial amateurs met at La Noria to support Cruz Azul with his semifinals, where he will seek to remount the second to Toluca."
+  },
+  {
+    "title": "Carlos Fernández-Vega: México SA",
+    "summary": "El banco suizo UBS celebra como un “éxito” del modelo económico imperante en México y hace un recuento feliz de la hiperconcentración del ingreso y la riqueza en nuestro país. El hecho es que su más reciente informe detalla que las fortunas conjuntas de los megarricos autóctonos se incrementó 60 por ciento en apenas un año (cierre de 2025 y el ya cercano de…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/05/opinion/016o1eco?partner=rss",
+    "category": "Economía",
+    "date": "2026-12-05 02:34",
+    "image": "",
+    "title_en": "Carlos Fernánezo-Vega: Mexico SA",
+    "summary_en": "The Swiss Bank UBS celebrates as a \"success\" of Mexico's prevailing economic model and makes a happy account of the hyperconcentration of income and wealth in our country. The fact that his most recent report details that the joint fortunes of autochthonous megarrics increased 60% by just a year (close 2025 and close to...",
+    "resumen": "Un banco suizo celebró como un éxito el modelo económico mexicano, mientras su informe detalla que las fortunas de los megarricos del país crecieron 60% en apenas un año.",
+    "resumen_en": "A Swiss bank welcomed as a success the Mexican economic model, while his report details that the fortunes of the country's mega have grown 60% in just a year."
+  },
+  {
+    "title": "Chalecos del INE costarán casi seis veces más que los del Inegi",
+    "summary": "El Instituto Nacional Electoral (INE) pagará 48.2 millones de pesos por 56 mil 991 chalecos para el personal de campo, con costo unitario de 729.31 pesos más IVA, esto es, 845 pesos por cada uno, mientras el Inegi, por citar un ejemplo del sector público, compró en 2024 prendas similares, incluso con tela más costosa (gabardina contra poliéster) en 142…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/05/politica/008n1pol?partner=rss",
+    "category": "Política",
+    "date": "2026-12-05 02:34",
+    "image": "",
+    "title_en": "INN's vests will cost about six times more than Inegi's.",
+    "summary_en": "The National Electoral Institute (INE) will pay 48.2 million pesos for 56 billion 991 vests for field personnel with a unit cost of 729.31 pesos more VAT, that's 845 pesos for each, while Inegi, to quote an example from the public sector, bought in 2024 similar clothing, even with more expensive fabric (Gabardine versus polyester) in 142...",
+    "resumen": "El INE pagará 48.2 millones de pesos por casi 57 mil chalecos para su personal de campo, a 845 pesos cada uno, casi seis veces más que los que compró el Inegi en 2024.",
+    "resumen_en": "The INE will pay 48.2 million pesos for nearly 57 thousand vests for its field personnel at 845 pesos each, about 6 times more than Inegi bought in 2024."
   }
 ];
