@@ -8,7 +8,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:34",
     "image": "https://www.eluniversal.com.mx/resizer/v2/TUBMJKOUNRCIBBP3BKUCKEICNQ.jpeg?auth=59823343cb69222178057563a4e867dab0c18c6bb0574a43dc15eaee889ea556&smart=true&width=500",
     "title_en": "Quintana Roo advances 24 locations to modernise public property registration and holds the sixth national site",
-    "summary_en": "The state has been digitalizing and strengthening mechanisms for monitoring and attesting to the legality of the lands for the last three years with the aim of combating irregularities and protecting families' property."
+    "summary_en": "The state has been digitalizing and strengthening mechanisms for monitoring and attesting to the legality of the lands for the last three years with the aim of combating irregularities and protecting families' property.",
+    "resumen": "Quintana Roo avanzó 24 lugares en la modernización de su Registro Público de la Propiedad y ya ocupa el sexto sitio nacional: en tres años digitalizó trámites y reforzó la verificación de documentos para combatir irregularidades y proteger el patrimonio de las familias."
   },
   {
     "title": "Multa por cargar gasolina con el motor encendido: conductores podrían pagar hasta mil 525 pesos en carreteras federales",
@@ -19,7 +20,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:30",
     "image": "https://www.infobae.com/resizer/v2/URHYO5HEBVELNIAKQFIOZPY46M.png?auth=623e89beb62c24b065545d6701351f547e9ed37579ec336c9d95ae873d02bee1&smart=true&width=2752&height=1536",
     "title_en": "Filling to load gasoline with the motor on: drivers could pay up to a thousand 525 pesos on federal roads",
-    "summary_en": "The Regulation distinguishes two conduct during reposting and lays down additional obligations for those transferring users on buses and other passenger service units"
+    "summary_en": "The Regulation distinguishes two conduct during reposting and lays down additional obligations for those transferring users on buses and other passenger service units",
+    "resumen": "Cargar gasolina con el motor encendido puede costar una multa de hasta 1,525 pesos en carreteras federales. El reglamento distingue dos conductas durante el repostaje y fija obligaciones adicionales para quienes trasladan pasajeros en autobuses."
   },
   {
     "title": "Padre de estudiante asesinado en Tabasco denuncia amenazas",
@@ -30,7 +32,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:28",
     "image": "",
     "title_en": "Student's father killed in Tabasco denounces threats",
-    "summary_en": "TABASCO.- More than a year after the murder of Rodrigo Isidro Ricárdez, his father, Lucio Isidro, continues to demand justice and claims that more than 20 police officers are still allegedly involved with the crime and have been misjudged. \"I'm already dead, but what they have to do is send one of those [...]"
+    "summary_en": "TABASCO.- More than a year after the murder of Rodrigo Isidro Ricárdez, his father, Lucio Isidro, continues to demand justice and claims that more than 20 police officers are still allegedly involved with the crime and have been misjudged. \"I'm already dead, but what they have to do is send one of those [...]",
+    "resumen": "A más de un año del asesinato de su hijo Rodrigo Isidro Ricárdez, Lucio Isidro sigue exigiendo justicia y denuncia amenazas: sostiene que más de 20 policías presuntamente involucrados en el crimen no han sido juzgados."
   },
   {
     "title": "Detienen en Mazatlán a ‘El General’, presunto operador logístico de Los Chapitos",
@@ -41,7 +44,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:27",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Qqw6g3uRiSsv1QtHy0tjsKvtTpY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/LVNOE3YBEBEQ7HHRRXWQNQ22JY.jpg",
     "title_en": "They stop 'El General' at Mazatlan, an alleged logistics operator at Los Chapitos",
-    "summary_en": "José Alberto 'N', 'El General', was arrested at the colony Francisco I. Madero, in Mazatlan. The authorities have linked him with the structure of Los ChEstados."
+    "summary_en": "José Alberto 'N', 'El General', was arrested at the colony Francisco I. Madero, in Mazatlan. The authorities have linked him with the structure of Los ChEstados.",
+    "resumen": "José Alberto 'N', 'El General', fue detenido en la colonia Francisco I. Madero de Mazatlán, señalado como presunto operador logístico de Los Chapitos."
   },
   {
     "title": "Bruno Mars sorprende a los fanáticos y acude a una función del CMLL; aprovecha su tiempo en México",
@@ -52,7 +56,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:25",
     "image": "https://www.eluniversal.com.mx/resizer/v2/43GX42CIB5BUZGFX3XBPTAE4UU.jpg?auth=b62db0a2c9911b3594403b3af461353084d6e84990f21f174092f35c66002750&smart=true&width=500",
     "title_en": "Bruno Mars surprises fans and goes to a CMLL feature and seizes his time in Mexico",
-    "summary_en": "The singer used his time in Mexico to enjoy a free fight feature"
+    "summary_en": "The singer used his time in Mexico to enjoy a free fight feature",
+    "resumen": "Bruno Mars sorprendió a los fanáticos al acudir a una función del CMLL y aprovechar su tiempo en México para disfrutar de la lucha libre."
   },
   {
     "title": "José Woldenberg exige a autoridades frenar campañas de desprestigio contra voces críticas",
@@ -63,7 +68,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:25",
     "image": "https://www.infobae.com/resizer/v2/DQTXEFNL4JC3DHVHS73PPOW6C4.jpg?auth=1019f7c5972efad9d75f17e78c991962cd7ca6ffa18bc5d65ab9ae6e0f56af11&smart=true&width=1920&height=1080",
     "title_en": "José Woldenberg challenges authorities to stop bad news campaigns against critical voices",
-    "summary_en": "The former president of the FIE held that these actions have an impact on people exercising constitutional rights and freedom of expression."
+    "summary_en": "The former president of the FIE held that these actions have an impact on people exercising constitutional rights and freedom of expression.",
+    "resumen": "José Woldenberg exigió a las autoridades frenar las campañas de desprestigio contra voces críticas: durante la movilización INE Ciudadano Ya en el Ángel de la Independencia, el expresidente del IFE sostuvo que esas acciones afectan a quienes ejercen derechos constitucionales y libertad de expresión."
   },
   {
     "title": "Comercio en vía pública y desarrollo de las periferias centran debate del PGD; piden regulación laboral",
@@ -74,7 +80,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:24",
     "image": "https://www.eluniversal.com.mx/resizer/v2/4CJDB5I6KJBIXB4IC765FGSM7Q.jpeg?auth=858d227bc4e44d89e6663b1b3234cbbb5e04da4e2ebc712d468c4bcfb222dc26&smart=true&width=500",
     "title_en": "Public trade and development of peripheries focus GFP debate and demand labour regulations",
-    "summary_en": "Beatriz Corina Mingüer, Executive Director of Social and Social Research and Prospectiva, detailed that a transformation of the production model of Mexico City"
+    "summary_en": "Beatriz Corina Mingüer, Executive Director of Social and Social Research and Prospectiva, detailed that a transformation of the production model of Mexico City",
+    "resumen": "El comercio en vía pública y el desarrollo de las periferias centraron el debate del PGD, donde se pidió regulación laboral y se planteó una transformación del modelo productivo de la Ciudad de México."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy domingo 6 de diciembre: frente frío 11 provocará heladas y evento de Norte",
@@ -85,7 +92,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:23",
     "image": "https://www.infobae.com/resizer/v2/J3IMN6267RAG5G25LYLP4ZG6MU.jpg?auth=623ca954d93f81c4ddb438c84f0bc7d0e55bec7aeb6c7bf7f15fa5344aee4d18&smart=true&width=1920&height=1080",
     "title_en": "EN VIVO) 124; Climate CDMX and the rest of Mexico today Sunday 6 December: cold front 11 will provoke frost and event from North",
-    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country"
+    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country",
+    "resumen": "Sigue en vivo el clima de este domingo en la CDMX y el resto del país: el frente frío 11 provocará heladas y un evento de Norte."
   },
   {
     "title": "Clima en México mañana lunes 7 de diciembre: frente frío número 11 dejará lluvias intensas y fuertes rachas de viento",
@@ -96,7 +104,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:23",
     "image": "https://www.infobae.com/resizer/v2/HFTAGLDSHFEOVKRSXVKXLMRSOY.jpg?auth=e5504c3e2f9cfb43ce0089cda887f108e474695d7ca8e002b8524575b58fc9a0&smart=true&width=1920&height=1249",
     "title_en": "Climate in Mexico tomorrow Monday, December 7: cold front number 11 will leave intense rain and strong wind pits",
-    "summary_en": "The Siawas of Chihuahua and Durango could dawn at ten degrees under zero, with waves up to 3.5 metres at the veracruz coast."
+    "summary_en": "The Siawas of Chihuahua and Durango could dawn at ten degrees under zero, with waves up to 3.5 metres at the veracruz coast.",
+    "resumen": "El frente frío número 11 dejará mañana lluvias intensas y fuertes rachas de viento: las sierras de Chihuahua y Durango podrían amanecer a diez grados bajo cero y en el litoral de Veracruz se prevén olas de hasta 3.5 metros."
   },
   {
     "title": "Detienen en Mazatlán a “El General”, señalado como operador logístico de Los Chapitos",
@@ -107,7 +116,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:21",
     "image": "https://www.infobae.com/resizer/v2/GUQVSC44NBESLPHQB3I3EBEFII.jpg?auth=38f6acbcb5ec2d4b6a091a271138e8919c4ed36c75c1ad46f851b163342b7b51&smart=true&width=1600&height=1020",
     "title_en": "They stop \"The General\" at Mazatlan as a logistics operator at Los Chapitos",
-    "summary_en": "The Navy and SSPC have been performing an operation after intelligence work and have been involved with a firearm, a dose of cocaine and methamphetamine and a motorcycle."
+    "summary_en": "The Navy and SSPC have been performing an operation after intelligence work and have been involved with a firearm, a dose of cocaine and methamphetamine and a motorcycle.",
+    "resumen": "La Marina y la SSPC detuvieron en Mazatlán a 'El General', señalado como operador logístico de Los Chapitos, tras trabajos de inteligencia. En la intervención aseguraron un arma de fuego, dosis de cocaína y metanfetamina, así como una motocicleta."
   },
   {
     "title": "Aseguran camioneta blindada con armas y droga en Angostura, Sinaloa; sujetos armados escaparon entre parcelas",
@@ -118,7 +128,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:18",
     "image": "https://www.eluniversal.com.mx/resizer/v2/6NZFD53KWBFSPHK677VZ6CLN44.jpg?auth=db9b1b2d2b060b3fc878a81cfef5f0887a0628a6f3ec1633bcb35ea504cff2ec&smart=true&width=500",
     "title_en": "They secure armoured police with arms and drugs at Angoshura, Sinaloa. Armed subjects escaped between plots.",
-    "summary_en": "They found three AK-47 rifles, 18 loaders, 540 cartridges, five kilos of alleged drug and tactical equipment."
+    "summary_en": "They found three AK-47 rifles, 18 loaders, 540 cartridges, five kilos of alleged drug and tactical equipment.",
+    "resumen": "En Angostura, Sinaloa, aseguraron una camioneta blindada con tres fusiles AK-47, 18 cargadores, 540 cartuchos, cinco kilos de presunta droga y equipo táctico. Los sujetos armados escaparon entre las parcelas."
   },
   {
     "title": "CDMX va contra venta ilegal y mal desechos de medicamentos caducos: Congreso aprueba propuesta para facilitar centros de acopio",
@@ -129,7 +140,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:16",
     "image": "https://www.infobae.com/resizer/v2/XBUWLEX7YBFG7OXCG6SPLCU4OI.png?auth=84299810c7db84514441871013da90e3ac65cb3dbfacda16405eff460a413432&smart=true&width=1536&height=1024",
     "title_en": "CDMX goes against illegal sale and bad waste of expired medicines: Congress approves proposal to facilitate collection centers",
-    "summary_en": "The agreement calls on Public Health, SEDEMA and the 16 mayors to coordinate campaigns and modules that prevent illicit commercialisation and disposal of drugs that have been killed by garbage or drains"
+    "summary_en": "The agreement calls on Public Health, SEDEMA and the 16 mayors to coordinate campaigns and modules that prevent illicit commercialisation and disposal of drugs that have been killed by garbage or drains",
+    "resumen": "El Congreso de la CDMX aprobó una propuesta contra la venta ilegal y el mal desecho de medicamentos caducos: exhorta a Salud Pública, SEDEMA y las 16 alcaldías a coordinar campañas y módulos que impidan la comercialización ilícita y el desecho de fármacos vencidos en la basura o el drenaje."
   },
   {
     "title": "Claudia Sheinbaum anuncia que duplicará Jóvenes Construyendo el Futuro y dará pase automático a egresados",
@@ -140,7 +152,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:08",
     "image": "https://www.infobae.com/resizer/v2/TMO5DOM3SRFCRHKXC2TB6SLBD4.jpg?auth=4aeece865900675816af206d9b7ab0cc20d52cadbf1edd7ac133e77a39b11c8c&smart=true&width=1920&height=1080",
     "title_en": "Claudia Sheinbaum announces that she will double Young people Building the Future and give automatic pass to graduates",
-    "summary_en": "The president stated at Cuautla, Morelos, that next year there will be \"twice as many youth\" in both programs. Those who graduate from UNEN Youth to the Barrio will have an automatic pass to Young People Building the Future"
+    "summary_en": "The president stated at Cuautla, Morelos, that next year there will be \"twice as many youth\" in both programs. Those who graduate from UNEN Youth to the Barrio will have an automatic pass to Young People Building the Future",
+    "resumen": "Claudia Sheinbaum anunció en Cuautla, Morelos, que el próximo año se duplicará Jóvenes Construyendo el Futuro y que quienes se gradúen de Jóvenes UNEN al Barrio tendrán pase automático a ese programa."
   },
   {
     "title": "Sheinbaum anuncia aumento al salario mínimo: cuándo revelará el nuevo monto para 2027",
@@ -151,7 +164,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:08",
     "image": "https://www.infobae.com/resizer/v2/6D6IHKHXZJESZHJNDVH3NLTYHE.jpg?auth=c63f8f8cb64493dade2de64719bd6f12a9fef6168c712f909e26fc9338f337f3&smart=true&width=1280&height=799",
     "title_en": "Sheinbaum Announces Minimum Wage Retirement: When will you reveal new 2027",
-    "summary_en": "The incumbent of the Labour Secretariat, Marath Bolaños, leads wage negotiations between entrepreneurs and trade unions"
+    "summary_en": "The incumbent of the Labour Secretariat, Marath Bolaños, leads wage negotiations between entrepreneurs and trade unions",
+    "resumen": "Sheinbaum anunció un aumento al salario mínimo y se explica cuándo revelará el nuevo monto para 2027. El titular de la Secretaría del Trabajo, Marath Bolaños, encabeza las negociaciones entre empresarios y sindicatos."
   },
   {
     "title": "Gobierno subastará ​autos desde 10 mil pesos y departamentos listos para escriturar: INDEP abre registro para participar en CDMX",
@@ -162,7 +176,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:02",
     "image": "https://www.infobae.com/resizer/v2/PGIBLX346BCP7P7KUSQBSINWZQ.png?auth=fdbae05b618311ce65549b40544d76b5d0fec4c24932ef41eba5988c94d71fcc&smart=true&width=1920&height=1080",
     "title_en": "Government will auctivate cars from 10,000 pesos and departments ready to write: INDEP opens registration to participate in CDMX",
-    "summary_en": "The interested persons have to complete the digital procedure and cover the warranty by Tuesday, December 15, 2026, to participate in the sessions of Expo Santa Fe"
+    "summary_en": "The interested persons have to complete the digital procedure and cover the warranty by Tuesday, December 15, 2026, to participate in the sessions of Expo Santa Fe",
+    "resumen": "El gobierno subastará autos desde 10 mil pesos y departamentos listos para escriturar: el INDEP abrió el registro para participar en las jornadas de Expo Santa Fe, con trámite digital y garantía antes del martes 15 de diciembre de 2026."
   },
   {
     "title": "Honda Civic 2027 precios oficiales en México: heredada función del Prelude que combina ahorro de combustible y sensación de manejo deportiva",
@@ -173,7 +188,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:02",
     "image": "",
     "title_en": "Honda Civil 2027 official prices in Mexico: inherited feature of the Prelude that combines fuel saving and a sense of sports management",
-    "summary_en": "The Honda Civil 2027 already has official prices in Mexico and brings a novelity that until recently was reserved for a much more focused model about the pleasure of driving. The most equipped version, the Turing HEV, incorporates Honda S + Shift, a technology that debuted at the Honda Farande 2026 and that aims to solve one of the peculiarities of the cars..."
+    "summary_en": "The Honda Civil 2027 already has official prices in Mexico and brings a novelity that until recently was reserved for a much more focused model about the pleasure of driving. The most equipped version, the Turing HEV, incorporates Honda S + Shift, a technology that debuted at the Honda Farande 2026 and that aims to solve one of the peculiarities of the cars...",
+    "resumen": "El Honda Civic 2027 ya tiene precios oficiales en México y trae una novedad heredada del Prelude: su versión más equipada, el Touring HEV, incorpora Honda S+ Shift, una tecnología que combina ahorro de combustible con sensación de manejo deportiva."
   },
   {
     "title": "Vecinos califican de “burla” parlamento abierto sobre el PGD; acusan exclusión ciudadana",
@@ -184,7 +200,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:00",
     "image": "https://www.eluniversal.com.mx/resizer/v2/AXH7RXBSAZHM5AFETEGPTONBYE.jpeg?auth=44df7585d45bb734b29e68def15c7235aa88396ec048eb40aebef543fcbb73cb&smart=true&width=500",
     "title_en": "Neighbors call them an \"mockery\" open parliament about the GDP and they accuse citizen exclusion",
-    "summary_en": "A neighbor accused that the work tables organized by the CDMX and Congress have advanced the participation of corporate actors and organisations related to the 4T"
+    "summary_en": "A neighbor accused that the work tables organized by the CDMX and Congress have advanced the participation of corporate actors and organisations related to the 4T",
+    "resumen": "Vecinos calificaron de 'burla' el parlamento abierto sobre el PGD y acusaron exclusión ciudadana: una vecina señaló que las mesas de trabajo del Gobierno de la CDMX y el Congreso han privilegiado a actores empresariales y organizaciones afines a la 4T."
   },
   {
     "title": "Vita Gabriela Galindo, la ingeniera mexicana que creó una máquina capaz de extraer agua del aire",
@@ -195,7 +212,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:00",
     "image": "https://www.infobae.com/resizer/v2/MCHWQGJO35AEHHJ2ZU352TNGEU.jpg?auth=193e61824890e06f6eed033b3968d9e88b320ff5db86688a1c341289c7df2c26&smart=true&width=2752&height=1536",
     "title_en": "Vita Gabriela Galindo, the Mexican engineer who created a machine capable of withdrawing water from the air",
-    "summary_en": "The prototype was designed to assist his family while getting tipples became difficult during 2022's detour"
+    "summary_en": "The prototype was designed to assist his family while getting tipples became difficult during 2022's detour",
+    "resumen": "Vita Gabriela Galindo, ingeniera mexicana, creó una máquina capaz de extraer agua del aire: el prototipo lo diseñó para auxiliar a su familia cuando conseguir garrafones se volvió difícil durante el desabasto de 2022."
   },
   {
     "title": "Detienen en Mazatlán a “El General”, operador logístico de grupo criminal en Sinaloa",
@@ -206,7 +224,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:00",
     "image": "",
     "title_en": "They stop \"El General\" at Mazatlan, a logistics operator with a crime group at Sinaloa",
-    "summary_en": "- The Security Cabinet reported the detention of José Alberto \"N,\" alias \"El General,\" identified as a logistics operator of a crime architecture at Sinaloa and suspected violence at the port of Mazatlan. At the operation, as a result of intelligence and research work, the authorities secure a weapon of..."
+    "summary_en": "- The Security Cabinet reported the detention of José Alberto \"N,\" alias \"El General,\" identified as a logistics operator of a crime architecture at Sinaloa and suspected violence at the port of Mazatlan. At the operation, as a result of intelligence and research work, the authorities secure a weapon of...",
+    "resumen": "El Gabinete de Seguridad informó la detención en Mazatlán de José Alberto 'N', alias 'El General', identificado como operador logístico de una estructura criminal en Sinaloa y presunto generador de violencia en el puerto."
   },
   {
     "title": "Agua por red llega a ocho de cada 10 colonias de Ecatepec; Azucena Cisneros reporta 232 mil familias beneficiadas",
@@ -217,7 +236,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:58",
     "image": "https://www.eluniversal.com.mx/resizer/v2/IG3XJTVKYJDYBI6ODMBKMRNBCA.jpeg?auth=c2464f3a786c03762756e1147ec3bea3d09806f92a0b60ff86f3f69f51f7ab06&smart=true&width=500",
     "title_en": "Water by network reached eight out of ten colonies of Ecatepec and Azucena Cisneros reported 232 thousand families benefitted",
-    "summary_en": "During her second government report, the mayor emphasized the closure of 281 clandestine shots, more than 3 thousand 491 works and a 38% reduction in public transport theft"
+    "summary_en": "During her second government report, the mayor emphasized the closure of 281 clandestine shots, more than 3 thousand 491 works and a 38% reduction in public transport theft",
+    "resumen": "El agua por red ya llega a ocho de cada 10 colonias de Ecatepec, con 232 mil familias beneficiadas, según el segundo informe de la alcaldesa Azucena Cisneros, que destacó el cierre de 281 tomas clandestinas, más de 3,491 obras y una reducción del 38% en el robo al transporte público."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy domingo 6 de diciembre: cerrado Paseo de la Reforma en ambos sentidos",
@@ -228,7 +248,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:57",
     "image": "https://www.infobae.com/resizer/v2/5W5BTENXJZFKVPR7BAARLQAWSY.jpg?auth=6b54f2dc21b221a8907d312c5ad5b66f7cc70060a47847c25619930f06753187&smart=true&width=1920&height=1080",
     "title_en": "EN VIVO) 124; Blocks, accidents and demonstrations today Sunday 6 December: Closed Reformation Paseo in both senses",
-    "summary_en": "Keep up with real-time information about occurring in the Valle de México"
+    "summary_en": "Keep up with real-time information about occurring in the Valle de México",
+    "resumen": "Sigue en vivo los bloqueos, accidentes y manifestaciones de este domingo en el Valle de México, con Paseo de la Reforma cerrado por la mañana."
   },
   {
     "title": "Cruz Azul por la revancha: las dos finales que perdió La Máquina contra Monterrey y Chivas",
@@ -239,7 +260,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:56",
     "image": "https://www.infobae.com/resizer/v2/QNFZN564ZNDU3N2EPPVXYIWOAY.jpg?auth=7e1da52ac8931db25a0f76a0ecb24f00127121abc456c0a430d2fa5efbff41f8&smart=true&width=1920&height=1080",
     "title_en": "Blue Cross with Rematch: The Two Finals That Lost The Machine Against Monterrey and Chivas",
-    "summary_en": "The Celestial set defeated Toluca yesterday at Banorte Stadium"
+    "summary_en": "The Celestial set defeated Toluca yesterday at Banorte Stadium",
+    "resumen": "Cruz Azul va por la revancha: tras derrotar 2-0 a Toluca en el Estadio Banorte, La Máquina recuerda las dos finales que perdió contra Monterrey y Chivas."
   },
   {
     "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 6 de diciembre: dan prisión preventiva al alcalde de Jilotzingo por secuestro exprés",
@@ -250,7 +272,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:56",
     "image": "https://www.infobae.com/resizer/v2/FGSLRRO2JP3B5HKG4JZYNZHR64.jpg?auth=3495323da735c58348251818b406f114f375efa2b6d2cb1c3cbbb9d1470c2336&smart=true&width=800&height=533",
     "title_en": "_",
-    "summary_en": "Following the most important news about violent events occurring with Infantae Mexico"
+    "summary_en": "Following the most important news about violent events occurring with Infantae Mexico",
+    "resumen": "Sigue las noticias más importantes sobre los acontecimientos violentos que ocurren hoy en el país."
   },
   {
     "title": "A un año del ataque con un coche bomba por el CJNG en Coahuayana, Michoacán: preparan marcha para recordar a las víctimas",
@@ -261,7 +284,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:48",
     "image": "https://www.infobae.com/resizer/v2/QY6JI4MLTNGZTLNKHBC2AHJF3I.jpg?auth=c174c9523a3ccc17d0fbb952257032b52196489dbe4d03a5ab7a91c3f8f67cad&smart=true&width=1920&height=1080",
     "title_en": "A year after an attack with a car bomb by the CJNG in Coahuayana, Michoacan: they prepare a march to remember the victims",
-    "summary_en": "For this fact David \"N,\" alias \"Command 20 ″, leader of a cartel-related cell and two more people was arrested. The explosion killed 6 and wounded 11"
+    "summary_en": "For this fact David \"N,\" alias \"Command 20 ″, leader of a cartel-related cell and two more people was arrested. The explosion killed 6 and wounded 11",
+    "resumen": "A un año del ataque con un coche bomba del CJNG en Coahuayana, Michoacán, preparan una marcha para recordar a las víctimas. La explosión dejó 6 muertos y 11 heridos, y por el hecho fue detenido David 'N', alias 'Mando 20', líder de una célula vinculada con el cártel, y dos personas más."
   },
   {
     "title": "Ataques a bares y centros nocturnos del Valle de México dejan al menos 17 muertos en 2025 y 2026",
@@ -272,7 +296,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:48",
     "image": "https://www.infobae.com/resizer/v2/IFIZEVPV5RAKBC5S5XFB4IYYYQ.png?auth=f64be44e3344c3e3a12f1c2691bb0bd8c2065a94277592f75bb378a805246403&smart=true&width=2752&height=1536",
     "title_en": "Attacks to bars and nightclubs of the Valle de México leave at least 17 dead in 2025 and 2026",
-    "summary_en": "A shooting at La Vieja Habana, an Ecatepec branch, left a person dead this Sunday and the count of attacks at nightcare establishments includes cases at CDMX and the State of Mexico, such as an attack at Cultural Roots that also had a deadly precedent in 2023"
+    "summary_en": "A shooting at La Vieja Habana, an Ecatepec branch, left a person dead this Sunday and the count of attacks at nightcare establishments includes cases at CDMX and the State of Mexico, such as an attack at Cultural Roots that also had a deadly precedent in 2023",
+    "resumen": "Los ataques a bares y centros nocturnos del Valle de México dejan al menos 17 muertos en 2025 y 2026, entre ellos una persona muerta este domingo en una balacera en La Vieja Habana, en Ecatepec. El recuento incluye casos en la CDMX y el Estado de México."
   },
   {
     "title": "Qué hacer gratis hoy domingo 6 de diciembre en CDMX: mercado navideño, feria del calientito y El Cascanueces",
@@ -283,7 +308,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:47",
     "image": "https://www.infobae.com/resizer/v2/6B6TGBBXMZH5PJFJQZRUXWFTG4.png?auth=3250c169559379e96491542be63eb4a9d73e854a292e9f511b3e5e25e2c9d691&smart=true&width=2752&height=1536",
     "title_en": "What to do free today Sunday 6 December at CDMX: Christmas market, fair of the hot and El Cascueces",
-    "summary_en": "Ballet, handmade pineatas, a fair and a Fairy festival are some of the free plans available today at different points in the capital"
+    "summary_en": "Ballet, handmade pineatas, a fair and a Fairy festival are some of the free plans available today at different points in the capital",
+    "resumen": "Este domingo hay planes gratis en la capital: un mercado navideño, la feria del calientito y El Cascanueces, además de ballet, piñatas artesanales y un festival felino."
   },
   {
     "title": "Hacienda colocó deuda por 35,000 millones de pesos de Bondes G y Bono S",
@@ -294,7 +320,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:44",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/03/24/69c36e364d6a5.jpeg",
     "title_en": "Finance put debt for 35.000 million pesos of Bondes G and Bono S",
-    "summary_en": "The G Bonds are floating-rate instruments referred to at the Balance Interbank Interest Rate, while the S Bonus is a fixed-rate instrument with an 8% coupon."
+    "summary_en": "The G Bonds are floating-rate instruments referred to at the Balance Interbank Interest Rate, while the S Bonus is a fixed-rate instrument with an 8% coupon.",
+    "resumen": "Hacienda colocó deuda por 35,000 millones de pesos en Bondes G y Bono S: los Bondes G son instrumentos de tasa flotante referenciados a la Tasa de Interés Interbancaria de Equilibrio, mientras el Bono S es de tasa fija con cupón de 8%."
   },
   {
     "title": "Clara Brugada destaca a Iztapalapa como motor de la transformación; reporta inversión de 3 mil millones de pesos en obras",
@@ -305,7 +332,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:42",
     "image": "https://www.eluniversal.com.mx/resizer/v2/T7I5VJRRWVF4BE23JUR3XEXZMA.jpeg?auth=48b66df89721b9b78feefaaacffcd814782ebdb3d2aa3f49a89ebdec0a31f865&smart=true&width=500",
     "title_en": "Clare Brugada stands out Iztapalapa as an engine of transformation and reports 3 billion pesos investment in works",
-    "summary_en": "During Mayor Aleida Alalez's second activity report, the head of Government highlighted investments in water, drainage, mobility, light and safety"
+    "summary_en": "During Mayor Aleida Alalez's second activity report, the head of Government highlighted investments in water, drainage, mobility, light and safety",
+    "resumen": "Clara Brugada destacó a Iztapalapa como motor de la transformación y reportó una inversión de 3 mil millones de pesos en obras, durante el segundo informe de la alcaldesa Aleida Alavez, con inversiones en agua, drenaje, movilidad, iluminación y seguridad."
   },
   {
     "title": "“No será obra de despojo”: gobernador de Chiapas defiende carretera San Cristóbal-Palenque frente al rechazo del EZLN",
@@ -316,7 +344,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:39",
     "image": "https://www.infobae.com/resizer/v2/VEBWI4ZRTBDYHB67HUO3OQWEMU.jpg?auth=5bda1dae9148f256a4247e21ba805fb966339ea18d82f838584ae73cad6c4bc4&smart=true&width=1920&height=1080",
     "title_en": "\"No work of pounding\": Governor of Chiapas defends San Cristóbala Road.Palenque versus the rejection of the EZLN",
-    "summary_en": "President Claudia Sheinbaum supports the work as a project that will benefit communities while indigenous organizations report desolation, harassment and lack of consent"
+    "summary_en": "President Claudia Sheinbaum supports the work as a project that will benefit communities while indigenous organizations report desolation, harassment and lack of consent",
+    "resumen": "El gobernador de Chiapas defendió la carretera San Cristóbal-Palenque frente al rechazo del EZLN y aseguró que 'no será obra de despojo', mientras organizaciones indígenas denuncian despojo, hostigamiento y falta de consentimiento. La presidenta Sheinbaum respalda la obra."
   },
   {
     "title": "Chivas busca la final del Apertura 2026 y revive su cábala: la canción que ilusiona a la afición con el título",
@@ -327,7 +356,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:37",
     "image": "https://www.infobae.com/resizer/v2/KQYMP6JAXBANDGUUUEDC642KB4.jpg?auth=e938c86be562aaba9d3e72fbd44b2d9fa6aaa62744cfc80f4b04235519cc0126&smart=true&width=1920&height=1080",
     "title_en": "Chivas looks for the end of the 2026 Opening and revives his cabal: the song that illuminates his hobby with his title",
-    "summary_en": "Red-white followers again remember a musical tradition linked to the 2017 championship, just before they face Monterrey"
+    "summary_en": "Red-white followers again remember a musical tradition linked to the 2017 championship, just before they face Monterrey",
+    "resumen": "Chivas busca la final del Apertura 2026 y revive su cábala: los seguidores rojiblancos vuelven a recordar la canción ligada al campeonato de 2017, justo antes de enfrentar a Monterrey."
   },
   {
     "title": "Marcha por la autonomía del INE reúne a miles de ciudadanos en CDMX y otros estados del país",
@@ -338,7 +368,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:34",
     "image": "",
     "title_en": "March for INE autonomy brings thousands of citizens together at CDMX and other states of the country",
-    "summary_en": "MÉXICO.- The defence of the autonomy of the National Electoral Institute (INE) brought together citizens and civil organisations in different cities of Mexico and abroad. Under the call of Marea Mexicana and the slogan \"INE ciudadano Ya,\" participants demanded that the body retain its independence with a view to electoral processes..."
+    "summary_en": "MÉXICO.- The defence of the autonomy of the National Electoral Institute (INE) brought together citizens and civil organisations in different cities of Mexico and abroad. Under the call of Marea Mexicana and the slogan \"INE ciudadano Ya,\" participants demanded that the body retain its independence with a view to electoral processes...",
+    "resumen": "La defensa de la autonomía del INE reunió a miles de ciudadanos en la CDMX y otros estados del país, bajo la convocatoria de Marea Mexicana y la consigna 'INE Ciudadano Ya', con concentraciones también en el extranjero."
   },
   {
     "title": "Morena defiende Parlamento Abierto de PGD; quien pagará peso político es la oposición por no aprobarlo, indica vocero",
@@ -349,7 +380,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:32",
     "image": "https://www.eluniversal.com.mx/resizer/v2/7NJTMIQSEVGJVOYQHDGIIBCEHE.jpeg?auth=039dd8d0da9943611ddbe962efddf922c456f1d0c6e658f1900d5325cb3523df&smart=true&width=500",
     "title_en": "Brunette challenges pgd's Open Parliament, and who will pay political weight is opposition for its failure to approve, says spokesperson",
-    "summary_en": "Ángel Tamarizo, spokesperson for the guinda bench at the CDMX Congress, rejected an accelerated process to approve the document and stated that consultations and work tables were held"
+    "summary_en": "Ángel Tamarizo, spokesperson for the guinda bench at the CDMX Congress, rejected an accelerated process to approve the document and stated that consultations and work tables were held",
+    "resumen": "Morena defendió el Parlamento Abierto del PGD y su vocero en el Congreso de la CDMX, Ángel Tamariz, rechazó que exista un proceso acelerado y aseguró que se realizaron consultas y mesas de trabajo. Según él, quien pagará el peso político es la oposición por no aprobarlo."
   },
   {
     "title": "Conoce la más reciente actualización sobre retrasos y cierres en el Metrobús este 6 de diciembre",
@@ -360,7 +392,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:31",
     "image": "https://www.infobae.com/resizer/v2/JPATSNL7JNFK3BWIRTQNLY773M.jpg?auth=91f8e4f473c7324c21186ffd313746fda80bf493549a2440cb44e504d303abac&smart=true&width=1920&height=1080",
     "title_en": "Learn about the latest update about delays and closures at Metrobus this 6 December",
-    "summary_en": "That means of transport includes more than 22 million users a year and moves them through its seven lines"
+    "summary_en": "That means of transport includes more than 22 million users a year and moves them through its seven lines",
+    "resumen": "La más reciente actualización sobre retrasos y cierres en el Metrobús para este 6 de diciembre, el transporte que mueve a más de 22 millones de usuarios al año a través de sus siete líneas."
   },
   {
     "title": "Israel Reyes y el historial de dopaje en México",
@@ -371,7 +404,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:27",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/06/6b15b6eaaba02.webp",
     "title_en": "Israel Kings and Doping History in Mexico",
-    "summary_en": "The American defense case revives episodes that resulted in equipment disposal, cancellation of million dollars and suspension of football players."
+    "summary_en": "The American defense case revives episodes that resulted in equipment disposal, cancellation of million dollars and suspension of football players.",
+    "resumen": "El caso del defensa del América, Israel Reyes, revive episodios de dopaje en el futbol mexicano que derivaron en equipos eliminados, transferencias millonarias canceladas y futbolistas suspendidos."
   },
   {
     "title": "Choque en el Circuito Exterior Mexiquense cobra la vida de dos personas: mueren calcinadas tras incendio",
@@ -382,7 +416,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:27",
     "image": "https://www.infobae.com/resizer/v2/T75KWCB3KRAV7MSCXAFINKNF4E.jpg?auth=f2b10da72c02c8a36298223b330568b8094a0f343b871540faea220ea5510979&smart=true&width=1920&height=1080",
     "title_en": "A clash at the Mexiquense Exterior Circuit takes the lives of two people: they die calcined after fire",
-    "summary_en": "The emergency work and the survey stopped traffic to the Médico-Querétaro highway, close to the Americas, during the first few hours of Sunday"
+    "summary_en": "The emergency work and the survey stopped traffic to the Médico-Querétaro highway, close to the Americas, during the first few hours of Sunday",
+    "resumen": "Un choque en el Circuito Exterior Mexiquense cobró la vida de dos personas, que murieron calcinadas tras el incendio. Las labores de emergencia y el peritaje interrumpieron el tránsito rumbo a la autopista México-Querétaro, cerca de Las Américas, durante las primeras horas del domingo."
   },
   {
     "title": "Participa Felifer Macías en el Queretagaming 2026, que reunió a más de 2,000 personas",
@@ -393,7 +428,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:26",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/06/6b15b697d57e6.jpeg",
     "title_en": "FFelifer Máías participates in the Quretagaming 2026, bringing together more than 2,000 people",
-    "summary_en": "The town president of Queretaro, Fifer Macías, participated in the third edition of the Quretagaming 2026, a meeting that brought together more than 2,000 people at the Center for Innovation and Creative Technology BLOQUE, about video games, technologies and co-existence of the Gamer community."
+    "summary_en": "The town president of Queretaro, Fifer Macías, participated in the third edition of the Quretagaming 2026, a meeting that brought together more than 2,000 people at the Center for Innovation and Creative Technology BLOQUE, about video games, technologies and co-existence of the Gamer community.",
+    "resumen": "El presidente municipal de Querétaro, Felifer Macías, participó en la tercera edición del Queretagaming 2026, un encuentro que reunió a más de 2,000 personas en el Centro de Innovación y Tecnología Creativa BLOQUE, en torno a los videojuegos y la tecnología."
   },
   {
     "title": "Captan a Vicente Fox con andadera y gorra “Make Mexico Safe Again” en la marcha por el INE",
@@ -404,7 +440,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:22",
     "image": "https://www.infobae.com/resizer/v2/7HYCRH6E3RBMLAD6QYT4UMHWZE.jpeg?auth=9e7c39483b83f59d6e41a3fbf7c1a60499268f3e6301467f717245232a0baa4c&smart=true&width=2688&height=1600",
     "title_en": "Vicente Fox gets caught with a walk and a \"Make Mexico Safe Again\" hat at the INE march",
-    "summary_en": "The former president published a call on social networks for citizens and activists from different parties, without distinction of political preferences, to join the event organized by Matea Mexicana at 10 a.m."
+    "summary_en": "The former president published a call on social networks for citizens and activists from different parties, without distinction of political preferences, to join the event organized by Matea Mexicana at 10 a.m.",
+    "resumen": "Captaron a Vicente Fox con andadera y gorra 'Make Mexico Safe Again' en la marcha por el INE: el exmandatario había difundido en redes un llamado a ciudadanos y militantes de diversos partidos para sumarse al acto de Marea Mexicana."
   },
   {
     "title": "Chuck Schumer, anuncia retiro en 2028; \"es hora de pasar el testigo\", dice",
@@ -415,7 +452,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:19",
     "image": "https://www.eluniversal.com.mx/resizer/v2/2KPPTN4J25AIBE5EI6GZZK26YM.jpg?auth=44adcf9f1eb867cde8f431091dca37ee88a367847933fdebfa5a023f155e8187&smart=true&width=500",
     "title_en": "Chuck Schumer, announces retirement in 2028. \"It's time to pass the witness,\" she says.",
-    "summary_en": "His supporters assign his credit for helping the Democrats gain nine Senate seats in November"
+    "summary_en": "His supporters assign his credit for helping the Democrats gain nine Senate seats in November",
+    "resumen": "Chuck Schumer anunció su retiro en 2028: 'es hora de pasar el testigo', dijo. Sus partidarios le atribuyen haber ayudado a los demócratas a ganar nueve escaños en el Senado en noviembre."
   },
   {
     "title": "Cierra Mara Lezama la puerta a la corrupción y a prácticas irregulares en la propiedad de la tierra con la modernización del Registro Público de la Propiedad en Q.Roo",
@@ -426,7 +464,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:19",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/06/6b15b525eba4c.jpeg",
     "title_en": "Close Mara Lezama's door to corruption and irregular practices on land ownership with the modernization of the Public Property Registry at Q.Roo",
-    "summary_en": "With the use of technologies, the Public Property Registry was strengthened in three years, the proceedings were digitalized and new controls were established to verify the authenticity of the documents and to atprove the legal origin of the lands. Quintana Roo advanced 24 positions to place herself at the sixth national place in registration, with a high..."
+    "summary_en": "With the use of technologies, the Public Property Registry was strengthened in three years, the proceedings were digitalized and new controls were established to verify the authenticity of the documents and to atprove the legal origin of the lands. Quintana Roo advanced 24 positions to place herself at the sixth national place in registration, with a high...",
+    "resumen": "Mara Lezama cerró la puerta a la corrupción y a las prácticas irregulares en la propiedad de la tierra con la modernización del Registro Público de la Propiedad: en tres años se fortaleció el registro, se digitalizaron los trámites y se establecieron controles para verificar la autenticidad de los documentos y el origen legal de los terrenos."
   },
   {
     "title": "Llama Woldenberg a \"remodelar\" Consejo General del INE; exige al Tribunal Electoral corregir sobrerrepresentación",
@@ -437,7 +476,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:18",
     "image": "https://www.eluniversal.com.mx/resizer/v2/5QNFMCPJBFA67GSI7YKMFCQ76Y.jpg?auth=4197395294a3b42c19c966e44c93ef20b86fd213d99659b95e76e9f30d603d2b&smart=true&width=500",
     "title_en": "Woldenberg calls for \"remodeling\" INN's General Council and requires the Electoral Tribunal to correct overrepresentation",
-    "summary_en": "The former president's advisor at the IFE warned that there's a political persecution against those who think different"
+    "summary_en": "The former president's advisor at the IFE warned that there's a political persecution against those who think different",
+    "resumen": "José Woldenberg llamó a 'remodelar' el Consejo General del INE y exigió al Tribunal Electoral corregir la sobrerrepresentación. El exconsejero presidente del IFE advirtió que hay una persecución política contra quienes piensan distinto."
   },
   {
     "title": "Camila Cabello disfutó de las luchas en la Arena México y, emocionada, afirma: \"me siento bien pinch* mexicana\"",
@@ -448,7 +488,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:16",
     "image": "https://www.eluniversal.com.mx/resizer/v2/LT6J6TSBVZCZNIMXFC2YC4OY7I.png?auth=d340c473df3f90e877c441aea23ba14ec2ecc738dd15339f1e457f6f74f1bc96&smart=true&width=500",
     "title_en": "Camila Cabello distracted from the struggles at Arena Mexico and, excited, says: \"I feel good pint * Mexican\"",
-    "summary_en": "The young lady has shown most of the days she's been spending in our country"
+    "summary_en": "The young lady has shown most of the days she's been spending in our country",
+    "resumen": "Camila Cabello disfrutó de las luchas en la Arena México y, emocionada, afirmó sentirse muy mexicana. La cantante ha mostrado en redes gran parte de los días que está pasando en nuestro país."
   },
   {
     "title": "Max Verstappen conquista el Gran Premio de Abu Dabi; Checo Pérez termina sin puntos",
@@ -459,7 +500,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:12",
     "image": "https://www.eluniversal.com.mx/resizer/v2/23EF5FKIARFOBAKFGF6KAHGENY.jpg?auth=c44c9d84b57161428bf9d002b560c8cab3bb02d0246150b732466e4be6a92a23&smart=true&width=500",
     "title_en": "Max Verstappen wins Abu Dabi's Grand Prix and Czech Pérez ends without points",
-    "summary_en": "But if Kimi wanted his golden clasp, Mad Max wanted to put an end, big time, to one of F1's most successful sports marriages"
+    "summary_en": "But if Kimi wanted his golden clasp, Mad Max wanted to put an end, big time, to one of F1's most successful sports marriages",
+    "resumen": "Max Verstappen conquistó el Gran Premio de Abu Dabi, mientras Checo Pérez terminó sin puntos."
   },
   {
     "title": "Hallan muerto a Nicolás Bautista tras bloqueo en la autopista Puebla-Orizaba para exigir su localización",
@@ -470,7 +512,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:12",
     "image": "https://www.infobae.com/resizer/v2/4KQKYLB6NFE2DBLNNECEKNVHGE.jpg?auth=e800232f6f95a264a14ae056828e902dc8b497ee1182d6248a034edf1a6e348a&smart=true&width=1920&height=1080",
     "title_en": "Nicolás Bautista was killed after blockade at the Puebla--Orizo to demand his location",
-    "summary_en": "The young carrier was reported missing from Thursday 3 December at La Concordia"
+    "summary_en": "The young carrier was reported missing from Thursday 3 December at La Concordia",
+    "resumen": "Hallaron muerto a Nicolás Bautista, el joven transportista reportado como desaparecido desde el jueves 3 de diciembre en La Concordia, tras un bloqueo en la autopista Puebla-Orizaba para exigir su localización."
   },
   {
     "title": "Incendio forestal en Huatulco consume 15 hectáreas: Marina y bomberos logran sofocar las llamas",
@@ -481,7 +524,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:11",
     "image": "https://www.infobae.com/resizer/v2/Q6MNAJPAVNGAZCA6KYOVBJL2GQ.jpg?auth=35b60bbe8f2bd945cab98b536970b003c0cec02293c3716c7986e7d5150b540f&smart=true&width=1600&height=900",
     "title_en": "Forest fire at Huatulco consumes 15 hectares: Navy and fire can put an end to flames",
-    "summary_en": "The authorities reported a white balance after the sinister at Oaxaca's coast"
+    "summary_en": "The authorities reported a white balance after the sinister at Oaxaca's coast",
+    "resumen": "Un incendio forestal en Huatulco consumió 15 hectáreas y fue sofocado por la Marina y los bomberos, con saldo blanco en la costa de Oaxaca."
   },
   {
     "title": "La dulcería mexicana con raíces italianas que lleva desde los 50 apostando por fabricar sus chocolates en CDMX",
@@ -491,7 +535,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-06 13:06",
     "image": "https://cdn-3.expansion.mx/dims4/default/12e91ce/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F2e%2F4a%2Fdb19bfd34e61b28a58d0d56ac3c5%2Fla-historia-de-la-marca-mexicana-de-chocolates-que-sigue-fabricando-en-cdmx.jpg",
-    "summary_en": "The Mexican company was born in the 1950s with chocolates inspired by the European confessional tradition and expanded its catalogue to include mazapan, candy and pastry products."
+    "summary_en": "The Mexican company was born in the 1950s with chocolates inspired by the European confessional tradition and expanded its catalogue to include mazapan, candy and pastry products.",
+    "resumen": "Una dulcería mexicana con raíces italianas lleva desde los años 50 apostando por fabricar sus chocolates en la CDMX: nació con chocolates inspirados en la tradición confitera europea y amplió su catálogo a mazapanes, caramelos y productos para repostería."
   },
   {
     "title": "Descarta alcaldía Álvaro Obregón riesgos por llamas en coladera; se originó por escurrimiento de combustible",
@@ -502,7 +547,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:02",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ORH3JFHNCVFJRCG3BMWAAOIEDM.jpeg?auth=0800b10722a00dec7da1ed3b95ee96a9b39847dc59789eccf45b0e177fc8c166&smart=true&width=500",
     "title_en": "Alvaro Obregón's letter of office and his name and his name and his name and his name and his name and his name and his name and his name and his name and his name and his name and his name and his name and his name and his name and his name and his name and his name.",
-    "summary_en": "The mayor recognized that this situation generated anxiety and concern among neighbours"
+    "summary_en": "The mayor recognized that this situation generated anxiety and concern among neighbours",
+    "resumen": "La alcaldía Álvaro Obregón descartó riesgos por las llamas en una coladera, que se originaron por un escurrimiento de combustible. El alcalde reconoció la angustia y preocupación que esto generó entre los vecinos."
   },
   {
     "title": "Pagar con tu celular haría que gastes de más: Profeco exhibe riesgos y lanza advertencia",
@@ -513,7 +559,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 13:00",
     "image": "",
     "title_en": "To pay with your phone would make you spend more: Profect puts risks and throws warning",
-    "summary_en": "Non-contact payments are already an option that facilitates transactions through digital devices such as phones and smart watches but at the same time represent a risk about the perception of expenses as some small purchases may pass unnoticed. That's why the Federal Consumer Prosecutor's Office (Profeso) listed a..."
+    "summary_en": "Non-contact payments are already an option that facilitates transactions through digital devices such as phones and smart watches but at the same time represent a risk about the perception of expenses as some small purchases may pass unnoticed. That's why the Federal Consumer Prosecutor's Office (Profeso) listed a...",
+    "resumen": "Pagar con el celular haría que gastes de más, advierte Profeco: los pagos sin contacto facilitan las transacciones con teléfonos y relojes inteligentes, pero también representan un riesgo sobre la percepción de los gastos."
   },
   {
     "title": "Maratón Guadalupe-Reyes 2026: cuándo empieza, qué día termina; el origen de esta popular tradición mexicana",
@@ -524,7 +571,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 12:59",
     "image": "https://www.eluniversal.com.mx/resizer/v2/BCRTMCJQCBCVDMBY55GCLNQYZM.png?auth=2953dd5e9c072807021c3e84c60a0271f2569d731ac00dcf3364dfa8f465fa9b&smart=true&width=500",
     "title_en": "Guadeloupeo Marathon - Kings 2026: When it begins, what day ends, the origin of this popular Mexican tradition",
-    "summary_en": "Over time, the operative's name began to be used to identify Decembrine parties"
+    "summary_en": "Over time, the operative's name began to be used to identify Decembrine parties",
+    "resumen": "El Maratón Guadalupe-Reyes 2026: cuándo empieza, qué día termina y el origen de esta popular tradición mexicana, cuyo nombre comenzó como un operativo y terminó identificando las fiestas decembrinas."
   },
   {
     "title": "Detienen a dos adolescentes y un joven por presunta extorsión a comerciante en la colonia Morelos; exigían dinero para dejarla trabajar",
@@ -535,7 +583,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 12:56",
     "image": "https://www.eluniversal.com.mx/resizer/v2/WF5OD4724JFV5CS2SDYVX4XRT4.jpg?auth=ef3206af83fa374a55ba24a7f54262ad1eca98091a1e9fecc9f2ee23546affa9&smart=true&width=500",
     "title_en": "Two teens and a youth have been arrested for alleged extortion of merchants at the Morelos colony and demand money to let them work",
-    "summary_en": "elements of the CDMX SSC arrested the three suspects at Cuauhtémoc mayor's office and guaranteed them two copies of guns and money that the victim recognized as his"
+    "summary_en": "elements of the CDMX SSC arrested the three suspects at Cuauhtémoc mayor's office and guaranteed them two copies of guns and money that the victim recognized as his",
+    "resumen": "Elementos de la SSC CDMX detuvieron en la alcaldía Cuauhtémoc a dos adolescentes y un joven por presunta extorsión a una comerciante de la colonia Morelos, a la que exigían dinero para dejarla trabajar. Les aseguraron dos réplicas de armas de fuego y dinero que la víctima reconoció como suyo."
   },
   {
     "title": "Ximena Santaolalla pide no revictimizar a sobrevivientes de abuso sexual: “Hablar libera”",
@@ -546,7 +595,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 12:45",
     "image": "https://www.infobae.com/resizer/v2/46PM5RJ4LFH77FAVVG3BEJOU44.png?auth=b727ef01980069f556eb20d68192b2cde2d61d407f3615f527c192a039819b1d&smart=true&width=2752&height=1536",
     "title_en": "Ximena Santaolalla's demand to avoid revictializing survivors of sexual abuse: \"To speak free\"",
-    "summary_en": "The images spread on social networks have been independently verified and the former president did not explain the use of support and legend \"Make Mexico Safe Again\""
+    "summary_en": "The images spread on social networks have been independently verified and the former president did not explain the use of support and legend \"Make Mexico Safe Again\"",
+    "resumen": "Ximena Santaolalla pidió no revictimizar a las sobrevivientes de abuso sexual: 'Hablar libera'."
   },
   {
     "title": "Sinaloa registra cinco homicidios en un fin de semana violento en Mazatlán y Culiacán",
@@ -557,7 +607,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 12:43",
     "image": "",
     "title_en": "Sinaloa records five murders at a violent weekend at Mazatlan and Culiacan",
-    "summary_en": "_ A number of registered armed attacks at Mazatlan and Culiacan have killed five people throughout the weekend, including a woman and an adolescent. The events occurred at different points in both municipalities of Sinaloa and mobilized the security authorities and relief agencies. The [...]"
+    "summary_en": "_ A number of registered armed attacks at Mazatlan and Culiacan have killed five people throughout the weekend, including a woman and an adolescent. The events occurred at different points in both municipalities of Sinaloa and mobilized the security authorities and relief agencies. The [...]",
+    "resumen": "Sinaloa registró cinco homicidios en un fin de semana violento en Mazatlán y Culiacán: una serie de ataques armados dejó cinco personas sin vida, entre ellas una mujer y un adolescente, en distintos puntos de ambos municipios."
   },
   {
     "title": "Protesta por autonomía del INE llega a España; \"Sin INE autónomo no hay democracia\"",
@@ -568,7 +619,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 12:34",
     "image": "https://www.eluniversal.com.mx/resizer/v2/DUGK2KFRMFDE5NBYZG7JNDKSJ4.jpg?auth=121b0d1af8acd57fd8d82d35998b3d251c18eb4eba602142c6d518be07df22e1&smart=true&width=500",
     "title_en": "Protest for INE autonomy arrives in Spain. \"Without an independent INE there's no democracy\"",
-    "summary_en": "It had been planning concentrations in at least five cities around the world"
+    "summary_en": "It had been planning concentrations in at least five cities around the world",
+    "resumen": "La protesta por la autonomía del INE llegó a España, con concentraciones previstas en al menos cinco ciudades del mundo, bajo la consigna 'Sin INE autónomo no hay democracia'."
   },
   {
     "title": "Detienen en Mazatlán a “El General”, jefe regional de “Los Chapos” en Sinaloa; se le atribuye el mando de sicarios",
@@ -579,7 +631,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 12:32",
     "image": "https://www.eluniversal.com.mx/resizer/v2/JBZ4RTMOEVBYROXRZJEUSCVP4Y.jpg?auth=480682b700a3425123517aaaa25e03f3eeceddd8f6ebd98ef8477f8a0547c44b&smart=true&width=500",
     "title_en": "They stop \"The General\" at Mazatlan, regional head of \"The Chhis\" at Sinaloa. He's been charged with police officers.",
-    "summary_en": "The Security Cabinet reported that this operation had elements from Semar and SSPC"
+    "summary_en": "The Security Cabinet reported that this operation had elements from Semar and SSPC",
+    "resumen": "El Gabinete de Seguridad informó la detención en Mazatlán de 'El General', jefe regional de 'Los Chapos' en Sinaloa, en un operativo con elementos de la Semar y la SSPC."
   },
   {
     "title": "Yuridia sorprende con Alejandro Fernández y conmueve al recordar a su hermano: “Todo mi esfuerzo por ser feliz, es todo para él”",
@@ -590,7 +643,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 12:32",
     "image": "https://www.infobae.com/resizer/v2/5OHBGRO6HFD7RABQ6XGIXO2CKY.jpg?auth=97dcb831502f0cf7ce4952827c16690c85b43c17280ec391654f56458e51ecf2&smart=true&width=1920&height=1080",
     "title_en": "Yuridia surprising with Alejandro Fernández and moved as she reminded his brother: \"All my efforts to be happy are all for him.\"",
-    "summary_en": "The interpreter lived a night of duets, jokes and personal memories while performing at Guadalajara"
+    "summary_en": "The interpreter lived a night of duets, jokes and personal memories while performing at Guadalajara",
+    "resumen": "Yuridia sorprendió con Alejandro Fernández y conmovió al recordar a su hermano durante su presentación en Guadalajara, en una noche de duetos, bromas y recuerdos personales."
   },
   {
     "title": "Bruno Mars en la Arena Coliseo; testigo de la victoria de Blue Panther en contra de Averno",
@@ -601,7 +655,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 12:30",
     "image": "https://www.eluniversal.com.mx/resizer/v2/MU5LVEHWGFG7TMCXZMVRXM4SC4.png?auth=27c14b39b6397167f6ab4fd35d81f6b982378ed4ea5ecbb2b06763abb0f029f3&smart=true&width=500",
     "title_en": "Bruno Mars at the Coliseum Sand, witness to Blue Panther's victory against Averno",
-    "summary_en": "And at night, the singer seduced to have a walk through the streets of CDMX"
+    "summary_en": "And at night, the singer seduced to have a walk through the streets of CDMX",
+    "resumen": "Bruno Mars estuvo en la Arena Coliseo como testigo de la victoria de Blue Panther contra Averno y, por la noche, aprovechó para dar un paseo por las calles de la CDMX."
   },
   {
     "title": "Crece en 2025 el trabajo no renumerado; representa 24.3% del PIB de México",
@@ -612,7 +667,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 12:30",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/27/6b09e91d53a89.png",
     "title_en": "Unrenewed jobs grew in 2025 and represented 243% of Mexico's GDP",
-    "summary_en": "Women generated an economic value 2.6 times as high as men in domestic and care work."
+    "summary_en": "Women generated an economic value 2.6 times as high as men in domestic and care work.",
+    "resumen": "El trabajo no remunerado creció en 2025 y representa el 24.3% del PIB de México: las mujeres generaron un valor económico 2.6 veces mayor que los hombres en las labores domésticas y de cuidados."
   },
   {
     "title": "Córdova marcha por el INE; \"Fuerza de votos y movilizaciones ciudadanas tumban regímenes autoritarios\", dice",
@@ -623,7 +679,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 12:22",
     "image": "https://www.eluniversal.com.mx/resizer/v2/3I2O2XP7RFC5FL7AEGYREHMCZ4.jpg?auth=ebf74c0d2f0371784dfa12187a8a546313ae72c4b616a812d3472813fba638c1&smart=true&width=500",
     "title_en": "Cordova marches through the INE, \"Forces of votes and citizen mobilizations overthrow authoritarian regimes,\" says",
-    "summary_en": "The former president of the INE called for a massive vote in 2027"
+    "summary_en": "The former president of the INE called for a massive vote in 2027",
+    "resumen": "Lorenzo Córdova marchó por el INE y llamó a votar masivamente en 2027: 'Fuerza de votos y movilizaciones ciudadanas tumban regímenes autoritarios', dijo el exconsejero presidente del instituto."
   },
   {
     "title": "MILPA’MÍ: jóvenes chiapanecos del IPN crean una sopa instantánea con ingredientes ancestrales de México",
@@ -634,7 +691,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 12:21",
     "image": "https://www.infobae.com/resizer/v2/SQ4E3BJ5F5B77DKVDGVMNNQD5A.png?auth=53644fdc95883cf46622fe4adcb93ee24a472b2128d2c253ba97b8d8286e1a9e&smart=true&width=2752&height=1536",
     "title_en": "MILPA'MI: Young Chiapanecas from the IPN create an instant soup with ancient ingredients from Mexico",
-    "summary_en": "The prototype MILPA 'MSI is prepared with hot water in five minutes, weighs 17 grams and contains no artificial additives after three months of testing at the Chiapaneco campus"
+    "summary_en": "The prototype MILPA 'MSI is prepared with hot water in five minutes, weighs 17 grams and contains no artificial additives after three months of testing at the Chiapaneco campus",
+    "resumen": "Jóvenes chiapanecos del IPN crearon MILPA'MÍ, una sopa instantánea con ingredientes ancestrales de México: el prototipo se prepara con agua caliente en cinco minutos, pesa 17 gramos y no contiene aditivos artificiales, tras tres meses de pruebas en laboratorios del campus chiapaneco."
   },
   {
     "title": "Sectores de la producción y gobierno perfilan anuncio del salario mínimo 2027 para este lunes",
@@ -645,7 +703,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 12:17",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/25/6b0782ad85fc6.png",
     "title_en": "Production and government sectors feature 2027 minimum wage announcement for this Monday",
-    "summary_en": "The wage increase could be 9 to 12% after seven days of negotiations between corporate and trade union and federal government representatives"
+    "summary_en": "The wage increase could be 9 to 12% after seven days of negotiations between corporate and trade union and federal government representatives",
+    "resumen": "Los sectores de la producción y el gobierno perfilan para este lunes el anuncio del salario mínimo 2027, cuyo incremento podría ubicarse entre 9 y 12%, tras siete días de negociaciones entre empresarios, sindicatos y el gobierno federal."
   },
   {
     "title": "K-pop en México: las 10 canciones que dominan el ranking en iTunes",
@@ -656,7 +715,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 12:16",
     "image": "https://www.infobae.com/resizer/v2/UQM3LJCFW5GDBB2TB55K55TVY4.jpg?auth=7a37c119fabd1bf828f025f9e8eb7a2a9982a964f8fb8e92c039b5f25b573792&smart=true&width=1920&height=1080",
     "title_en": "K-pop in Mexico: the 10 songs that dominate iTunes ranking",
-    "summary_en": "The K-Pop industry generates billions of dollars for South Korea and has catapulted television and music exports"
+    "summary_en": "The K-Pop industry generates billions of dollars for South Korea and has catapulted television and music exports",
+    "resumen": "El K-pop en México: las 10 canciones que dominan el ranking en iTunes, de una industria que genera ganancias de miles de millones de dólares para Corea del Sur y ha catapultado sus exportaciones televisivas y musicales."
   },
   {
     "title": "Manuel Acuña: así fue la trágica despedida del poeta mexicano que falleció a los 24 años un 6 de diciembre",
@@ -902,7 +962,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 10:02",
     "image": "",
     "title_en": "How to conduct biometric CURP using INAPAM as an official identification: guide for older adults",
-    "summary_en": "For Mexicans over 60, INAPAM's credential works as an official photo ID. That means that those with this document can use them to conduct the biometric cuRP with the National Population Registry. Nevertheless, possession of this credential does not guarantee prompt access to the procedure or..."
+    "summary_en": "For Mexicans over 60, INAPAM's credential works as an official photo ID. That means that those with this document can use them to conduct the biometric cuRP with the National Population Registry. Nevertheless, possession of this credential does not guarantee prompt access to the procedure or...",
+    "resumen": "Los adultos mayores de 60 años pueden usar su credencial del INAPAM como identificación oficial con fotografía para tramitar la CURP Biométrica ante el Registro Nacional."
   },
   {
     "title": "¿Qué fue del Sanborns de San Ángel, el restaurante donde AMLO y Sheinbaum tomaron café?",
@@ -913,7 +974,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 09:30",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/3jjUw7wZBh_ZXZjg_EKqwDoLtMo=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JSLXSXK2TZFXFDDGZGAESJ23LM.jpg",
     "title_en": "What about the Sanborn of St. Angel, the restaurant where AMLO and Sheinbaum had coffee?",
-    "summary_en": "That's how the old Sanborn of San Ángel, the restaurant that currently operates as Cha Cha Cha in front of the Bomb Park, changed."
+    "summary_en": "That's how the old Sanborn of San Ángel, the restaurant that currently operates as Cha Cha Cha in front of the Bomb Park, changed.",
+    "resumen": "El antiguo Sanborns de San Ángel, donde Andrés Manuel López Obrador y Claudia Sheinbaum tomaron café, hoy funciona como el restaurante Cha Cha Chá, frente al Parque de la Bombilla."
   },
   {
     "title": "Gobierno de San Luis Potosí proyecta presupuesto de casi 74,000 millones de pesos para 2027",
@@ -924,7 +986,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 09:16",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/06/6b157c2e71b5d.jpeg",
     "title_en": "Government of San Luis Potosí projects budget of nearly 74 billion pesos for 2027",
-    "summary_en": "The proposal includes an increase of 4.95% with resources for social programs, infrastructure, security, health and education."
+    "summary_en": "The proposal includes an increase of 4.95% with resources for social programs, infrastructure, security, health and education.",
+    "resumen": "El gobierno de San Luis Potosí proyecta un presupuesto de casi 74,000 millones de pesos para 2027, un 4.95% más, con recursos para programas sociales, infraestructura, seguridad, salud y educación."
   },
   {
     "title": "Chivas vs. Monterrey EN VIVO HOY: Horario y dónde ver quién es el rival de Cruz Azul en la final del Apertura",
@@ -948,7 +1011,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 09:02",
     "image": "",
     "title_en": "The supermarkets are preparing for a new age: QR code wants to place them with bars",
-    "summary_en": "The bar code that have been used to collect at supermarkets for decades may have been no longer the only choice for packaging. GS1 Mexico drives two-dimensional codes, such as QR, capable of storing data on batch and expiry as well as identifying each article. The international goal is that, at the end of 2027, points of sale read..."
+    "summary_en": "The bar code that have been used to collect at supermarkets for decades may have been no longer the only choice for packaging. GS1 Mexico drives two-dimensional codes, such as QR, capable of storing data on batch and expiry as well as identifying each article. The international goal is that, at the end of 2027, points of sale read...",
+    "resumen": "Los códigos de barras podrían dejar de ser la única opción en los supermercados: GS1 México impulsa los códigos QR, capaces de guardar datos del lote y la caducidad de cada producto."
   },
   {
     "title": "Las viviendas de entre 56 y 100 metros cuadrados predominan en México",
@@ -959,7 +1023,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 09:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/05/6b147fdae6d5d.png",
     "title_en": "Housing with 56 to 100 square metres predominates in Mexico",
-    "summary_en": "Overall, these properties have a share of 40.5% of housing distribution while areas up to 30 square metres have reduced their share between 2020 and 2026"
+    "summary_en": "Overall, these properties have a share of 40.5% of housing distribution while areas up to 30 square metres have reduced their share between 2020 and 2026",
+    "resumen": "Las viviendas de entre 56 y 100 metros cuadrados predominan en México y concentran el 40.5% de la distribución habitacional, mientras las de hasta 30 metros cuadrados perdieron participación entre 2020 y 2026."
   },
   {
     "title": "México buscará regular la inteligencia artificial en 2027: ¿qué implicaciones tendría para empresas y escuelas?",
@@ -970,7 +1035,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 09:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/31/6ae5d58e6c8af.jpeg",
     "title_en": "Mexico will seek to regulate artificial intelligence in 2027: what implications would have for businesses and schools?",
-    "summary_en": "The discussion will cover businesses, schools and public services, in a context of increased adoption of this technology in the country."
+    "summary_en": "The discussion will cover businesses, schools and public services, in a context of increased adoption of this technology in the country.",
+    "resumen": "México discutirá en 2027 una regulación de la inteligencia artificial que alcanzaría a empresas, escuelas y servicios públicos, en un contexto de creciente adopción de esta tecnología en el país."
   },
   {
     "title": "Más prácticos: Así era el folleto del Banxico sobre los nuevos pesos, que le quitaron 3 ceros a la moneda",
@@ -981,7 +1047,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 08:30",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/v3a3Q7iFDk6HmwkSFmhXIcqavdU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ECV6DHUJ6BGDVLE76JYLAUW2LM.jpeg",
     "title_en": "More Practical: Thus was the Banxic's brochure about the new pesos, that 3 zeros were taken from the coin",
-    "summary_en": "As part of his strategy to report on 'new pesos', Banxico put into circulation a brochure explaining the new dynamics of national currency."
+    "summary_en": "As part of his strategy to report on 'new pesos', Banxico put into circulation a brochure explaining the new dynamics of national currency.",
+    "resumen": "Cuando llegaron los 'nuevos pesos', Banxico puso en circulación un folleto para explicar la nueva dinámica de la moneda a la que se le quitaron tres ceros."
   },
   {
     "title": "Cárteles ya prestan dinero: Así se apoderan de los microcréditos en Guerrero, Michoacán y Edomex",
@@ -992,7 +1059,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 08:22",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/8kNyH9YU89ZmPHWZjqgADaChbB0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/BG2FM3EHK5EHFC3MNEIQRFIYVQ.jpeg",
     "title_en": "Loan Loan Money: That's how they get credit from Guerrero, Michoacan and Edomex",
-    "summary_en": "In Guerrero, Michoacan and Edomex, criminal groups threaten and abducted financial employees to control the microcredit business."
+    "summary_en": "In Guerrero, Michoacan and Edomex, criminal groups threaten and abducted financial employees to control the microcredit business.",
+    "resumen": "En Guerrero, Michoacán y el Estado de México, grupos criminales amenazan y secuestran a empleados de financieras para apoderarse del negocio de los microcréditos."
   },
   {
     "title": "Israel Reyes y el historial de dopaje en México: de una suspensión de por vida a un fichaje millonario frustrado",
@@ -1003,7 +1071,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 08:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/03/31/67eb5bc6741ca.png",
     "title_en": "Israel Kings and the Doping History in Mexico: From A Lifetime Withdrawal To A Failed Billionaire Record",
-    "summary_en": "The American defense case revives episodes that resulted in equipment disposal, cancellation of million dollars and suspension of football players."
+    "summary_en": "The American defense case revives episodes that resulted in equipment disposal, cancellation of million dollars and suspension of football players.",
+    "resumen": "El caso del defensa del América, Israel Reyes, revive episodios de dopaje en el futbol mexicano que derivaron en equipos eliminados, transferencias millonarias canceladas y futbolistas suspendidos."
   },
   {
     "title": "Eliminado 15 de ‘Exatlón México’ HOY: ¿Dónde y a qué hora ver el Duelo por la supervivencia EN VIVO?",
@@ -1014,7 +1083,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 07:00",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/_ybsAdfOqOPcvqT2lPPBjgYGQ8c=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OAVCK5KMCNFVFECJENGBNLTRGM.jpg",
     "title_en": "Eliminated 15 from 'Exatlón México' HOY: Where and at what time to see the Duel for survival IN VIVO?",
-    "summary_en": "The Decompment Duel at week 15 of 'Exatlón México' has reality show women at risk of deportation."
+    "summary_en": "The Decompment Duel at week 15 of 'Exatlón México' has reality show women at risk of deportation.",
+    "resumen": "Hoy se define al eliminado número 15 de 'Exatlón México' en el Duelo por la supervivencia, con las mujeres del reality en riesgo de expulsión."
   },
   {
     "title": "Chivas vs. Monterrey: horario y dónde ver EN VIVO la semifinal de vuelta del Apertura 2026",
@@ -1025,7 +1095,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 06:01",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/04/6b13135751a19.jpeg",
     "title_en": "Chivas vs. Monterrey: schedule and where to see IN VIVO the semifinal back of the 2026 Opening",
-    "summary_en": "Chivas and Rayados will be defining the second final of the MX League's 2026 Opening on Sunday 6 December and will face Cruz Azul in his fight for the title of Mexican football."
+    "summary_en": "Chivas and Rayados will be defining the second final of the MX League's 2026 Opening on Sunday 6 December and will face Cruz Azul in his fight for the title of Mexican football.",
+    "resumen": "Chivas y Rayados definen este domingo al segundo finalista del Apertura 2026, que enfrentará a Cruz Azul por el título. Aquí el horario y dónde ver el partido en vivo."
   },
   {
     "title": "Cruz Azul vuelve a finales seguidas de Liga MX después de 18 años",
@@ -1036,7 +1107,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 05:49",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/06/6b154b13edb6b.png",
     "title_en": "Blue Cross back to final followed by MX League after 18 years",
-    "summary_en": "The Machine killed Toluca 3-2 global and will contest the title of the 2026 Opening against Chivas or Monterrey. It was Antonio Mohamed's last match with the devils at his domestic championship."
+    "summary_en": "The Machine killed Toluca 3-2 global and will contest the title of the 2026 Opening against Chivas or Monterrey. It was Antonio Mohamed's last match with the devils at his domestic championship.",
+    "resumen": "Cruz Azul eliminó al Toluca 3-2 en el global y vuelve a finales seguidas de Liga MX después de 18 años: disputará el título contra Chivas o Monterrey."
   },
   {
     "title": "Develan escultura de Hugo Sánchez en la alcaldía Venustiano Carranza",
@@ -1047,7 +1119,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "Hugo Sanchez's sculpture at the Venustiano Carranza mayor's office",
-    "summary_en": "With the ruining of about 5,000 throats that turned the event into an true party, the best reference of the national pat returned to the neighborhood where she first kicked his ball. Mayor Evelyn Parra Alvarez headed the tribute to Hugo Sánchez Márquez and developed a sculpture in his honor, immortalizing in the heart of Venustiano Carranza..."
+    "summary_en": "With the ruining of about 5,000 throats that turned the event into an true party, the best reference of the national pat returned to the neighborhood where she first kicked his ball. Mayor Evelyn Parra Alvarez headed the tribute to Hugo Sánchez Márquez and developed a sculpture in his honor, immortalizing in the heart of Venustiano Carranza...",
+    "resumen": "Develaron una escultura de Hugo Sánchez en la alcaldía Venustiano Carranza, en el barrio donde el máximo referente del balompié nacional dio sus primeras patadas al balón, en un homenaje encabezado por la alcaldesa Evelyn Parra."
   },
   {
     "title": "Palestino en Chihuahua denuncia lentitud del INM para otorgar visas a su familia en Gaza",
@@ -1058,7 +1131,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 02:24",
     "image": "",
     "title_en": "Palestine at Chihuahua slow denunciation of INM to issue visas to his family in Gaza",
-    "summary_en": "While his family remains at a camp in Gaza to protect themselves from Israeli attacks, Wesam Bader, a Palestinian resident of Nuevo Casas Mayor, Chihuahua, reported that the National Institute for Migration (INM) remains unresponded to his sister, sister-in-law and three children's request for a humanitarian visa. He assured his loved ones to continue..."
+    "summary_en": "While his family remains at a camp in Gaza to protect themselves from Israeli attacks, Wesam Bader, a Palestinian resident of Nuevo Casas Mayor, Chihuahua, reported that the National Institute for Migration (INM) remains unresponded to his sister, sister-in-law and three children's request for a humanitarian visa. He assured his loved ones to continue...",
+    "resumen": "Wesam Bader, palestino residente en Nuevo Casas Grandes, Chihuahua, denuncia la lentitud del INM para otorgar visas a su familia en Gaza, que permanece en un campamento para protegerse de los ataques israelíes."
   },
   {
     "title": "Por desfalcos en Segalmex, Auditoría presenta ante la FGR dos nuevas denuncias",
@@ -1833,7 +1907,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 10:25",
     "image": "https://www.infobae.com/resizer/v2/P6IEHPY7YJBP5IO45AS2O44LOE.jpg?auth=cb5d809e5c1ea94912af00bc4fefa4d814f2c8f9ca679cfa9c892d68505da7ec&smart=true&width=1920&height=1080",
     "title_en": "In 60 years, Mexico lost up to 90% of its glacier without a law to protect them: so it knocked down the ice of pico, Popo and Izta",
-    "summary_en": "UNAM estimates that Izta's ice fragments will be extinct in about five years while 37 hectares of the Citlaltépetl will last between 10 and 15 years, according to recent research"
+    "summary_en": "UNAM estimates that Izta's ice fragments will be extinct in about five years while 37 hectares of the Citlaltépetl will last between 10 and 15 years, according to recent research",
+    "resumen": "En sesenta años México ha perdido hasta el 90% de sus glaciares y no existe una ley que los proteja. Según la UNAM, lo que queda del hielo del Iztaccíhuatl se extinguiría en unos cinco años y las 37 hectáreas del Citlaltépetl aguantarían entre 10 y 15 años."
   },
   {
     "title": "CDMX tendrá tarde cálida y cielo despejado; prevén frío y heladas en zonas altas",
@@ -1844,7 +1919,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 10:24",
     "image": "https://www.eluniversal.com.mx/resizer/v2/NW3MACYJGJGDPPHKBS4YHFHU2Q.jpg?auth=0e14bfa7f6620a3dd6ca51bec488166ec8c29b4a5b600a334d9cc6d29ed744df&smart=true&width=500",
     "title_en": "CDMX will have a hot and clear sky late and cold and frosted in high areas",
-    "summary_en": "A maximum temperature of 23 degrees Celsius is expected in the next 24 hours"
+    "summary_en": "A maximum temperature of 23 degrees Celsius is expected in the next 24 hours",
+    "resumen": "La capital tendrá una tarde cálida y con cielo despejado, con una máxima de 23 grados. En las zonas altas, en cambio, se prevén frío y heladas."
   },
   {
     "title": "Temblor hoy 6 de diciembre de 2026 en México: se reporta sismo de magnitud 4.0 en Oaxaca",
@@ -1854,7 +1930,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-06 10:22",
     "image": "https://www.infobae.com/resizer/v2/VL67FCKTERFCHHLVQFY2A6JDDA.jpg?auth=66083d85b803d58278e26ae8c2ff9ceffb38ef26029d2124eb70e679a5675f53&smart=true&width=1920&height=1080",
-    "title_en": "Tremor today 6 December 2026 in Mexico: Reported earthquake of magnitude 4.0 in Oaxaca"
+    "title_en": "Tremor today 6 December 2026 in Mexico: Reported earthquake of magnitude 4.0 in Oaxaca",
+    "resumen": "Este 6 de diciembre se reportó un sismo de magnitud 4.0 en Oaxaca. La nota reúne los datos del temblor y su ubicación."
   },
   {
     "title": "Abaten en Sinaloa a ocho presuntos delincuentes tras captura de \"El Doctor\"; hay dos miembros de \"Los Chapitos\" detenidos",
@@ -1865,7 +1942,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 10:05",
     "image": "https://www.eluniversal.com.mx/resizer/v2/VRUJ2QGHUVDWNCBADJXRFSE6KM.jpg?auth=040b6fff6f6a0f34ced7b521bba705b17c6449007f5ab50d5c8adf122e22f503&smart=true&width=500",
     "title_en": "They have abducted eight suspected criminals after his capture of \"The Doctor\" at Sinaloa. Two members of \"Los Chapitos\" have been arrested.",
-    "summary_en": "The detainees were identified as 24-year-old Jean Eduardo \"N,\" and 22-year-old Carlos Bernardo \"N\""
+    "summary_en": "The detainees were identified as 24-year-old Jean Eduardo \"N,\" and 22-year-old Carlos Bernardo \"N\"",
+    "resumen": "Tras la captura de 'El Doctor', ocho presuntos delincuentes fueron abatidos en Sinaloa y dos presuntos integrantes de 'Los Chapitos', de 24 y 22 años, quedaron detenidos."
   },
   {
     "title": "Fin de semana violento en Sinaloa deja cinco personas asesinadas; atacan a mujer en negocio de agua purificada",
@@ -1876,7 +1954,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 09:34",
     "image": "https://www.eluniversal.com.mx/resizer/v2/NNLTZUYYNBF7VEJXIUGH7MFAFU.jpg?auth=ff618a11bf4a9c2d8fbeccada01b00850733710139c6cec358bd7eeccc836d6c&smart=true&width=500",
     "title_en": "Violent weekend at Sinaloa leaves five people killed and attacks woman in purified water business",
-    "summary_en": "Four murders were registered at Mazatlan and one more at Culiacan, with a 40-year-old woman and a 16-year-old teenager among them."
+    "summary_en": "Four murders were registered at Mazatlan and one more at Culiacan, with a 40-year-old woman and a 16-year-old teenager among them.",
+    "resumen": "Un fin de semana violento en Sinaloa dejó cinco personas asesinadas, cuatro en Mazatlán y una en Culiacán, entre ellas una mujer de 40 años y un adolescente de 16. También atacaron a una mujer en un negocio de agua purificada."
   },
   {
     "title": "UAS mantiene suspendido el pago de la segunda quincena de noviembre; espera recursos por 162 millones de pesos",
@@ -1887,7 +1966,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 09:24",
     "image": "https://www.eluniversal.com.mx/resizer/v2/BLMRSXETLJHQ7NTQ5U5CNCSBCY.jpg?auth=41b1f1f9edfe877d6f768f3500637f99cae2b198de433974e1a2f9f50bad388f&smart=true&width=500",
     "title_en": "UAS keeps the payment of the second half of November suspended and expects resources for 162 million pesos",
-    "summary_en": "The Autonomous University of Sinaloa did not receive the transfers committed by Federation and state government to cover the payroll"
+    "summary_en": "The Autonomous University of Sinaloa did not receive the transfers committed by Federation and state government to cover the payroll",
+    "resumen": "La Universidad Autónoma de Sinaloa mantiene suspendido el pago de la segunda quincena de noviembre porque no recibió las transferencias de la Federación ni del gobierno estatal, y espera recursos por 162 millones de pesos para cubrir la nómina."
   },
   {
     "title": "¿Quiénes convocan a la marcha verde en defensa del INE en CDMX?",
@@ -1898,7 +1978,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 09:21",
     "image": "https://www.infobae.com/resizer/v2/H3X3DLIWGFADRDVPEKBP7Q7MXI.png?auth=aebf2fe600d409fbf7b3c7b2ce917e8e181a50b8a45154f7c284c791f3db3abb&smart=true&width=2752&height=1536",
     "title_en": "Who summons the green march to defend the INE at CDMX?",
-    "summary_en": "Civil organisations, entrepreneurs and opposition figures are mobilized on 6 December in 45 cities and five abroad"
+    "summary_en": "Civil organisations, entrepreneurs and opposition figures are mobilized on 6 December in 45 cities and five abroad",
+    "resumen": "Organizaciones civiles, empresarios y figuras de oposición convocan a la marcha verde en defensa del INE, que se movilizará este 6 de diciembre en 45 ciudades del país y cinco en el extranjero."
   },
   {
     "title": "Marchas y concentraciones en CDMX este 6 de diciembre; diferentes colectivos se movilizarán en distintos puntos de la capital",
@@ -1909,7 +1990,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 09:17",
     "image": "https://www.eluniversal.com.mx/resizer/v2/6DMENXR6BNAQVOCAHAJXOCZR5Y.jpg?auth=b73046048a2c05cc7a9f08095a40cecb78eb1b8cd9919e14b6e84d3a2b6f809d&smart=true&width=500",
     "title_en": "March and concentrations at CDMX on 6 December and will be mobilized at different points in the capital",
-    "summary_en": "There will also be mobilization of LGBT + and Cannabics families and cultural activities"
+    "summary_en": "There will also be mobilization of LGBT + and Cannabics families and cultural activities",
+    "resumen": "Este 6 de diciembre habrá marchas y concentraciones en distintos puntos de la capital, con familias buscadoras, trabajadores, jubilados y colectivos LGBT+ y cannábicos, además de actividades culturales."
   },
   {
     "title": "Turco Mohamed reconoce dolor por no llevar a Toluca a la final y descarta arrepentimiento por priorizar la Copa Intercontinental",
@@ -1920,7 +2002,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 09:09",
     "image": "https://www.infobae.com/resizer/v2/7CRFKFND7NBQBOLL3BJGB2BNZY.jpg?auth=4fdebf91a768caa18f1aa340c8915e84ceefe1451d76208306c69b0f4ddd8299&smart=true&width=1920&height=1080",
     "title_en": "Turkey Mohamed Realizes Pain To Don't Take Toluca To Final and Repents Retirement To Prioritize The Intercontinental Cup",
-    "summary_en": "Mohamed attributed the elimination of Toluca at the semifinals of the 2026 Opening to a lack of forceness"
+    "summary_en": "Mohamed attributed the elimination of Toluca at the semifinals of the 2026 Opening to a lack of forceness",
+    "resumen": "Antonio 'Turco' Mohamed reconoció el dolor de no llevar a Toluca a la final y descartó arrepentirse de haber priorizado la Copa Intercontinental: atribuyó la eliminación en las semifinales del Apertura 2026 a la falta de contundencia."
   },
   {
     "title": "Licencia permanente de CDMX; ¿cómo saber si necesitas presentar el examen?",
@@ -1931,7 +2014,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 09:00",
     "image": "https://www.eluniversal.com.mx/resizer/v2/XZUXKUJSXFC4XFRMTZI655VDFY.jpeg?auth=65ef9dadb88ed40125c245c54d718dface35ff3e7ec46ecc6338b062e9b4f882&smart=true&width=500",
     "title_en": "Permanent CDMX leave, how do you know if you need to have an exam?",
-    "summary_en": "Are you going to process the CDMX's permanent license? These are the people who have to submit the examination on an obligatory basis."
+    "summary_en": "Are you going to process the CDMX's permanent license? These are the people who have to submit the examination on an obligatory basis.",
+    "resumen": "Si vas a tramitar la licencia permanente de la CDMX, aquí se explica quiénes deben presentar el examen de manera obligatoria."
   },
   {
     "title": "México pide ante la ONU proteger a la marina mercante y garantizar el libre tránsito en el estrecho de Ormuz",
@@ -1942,7 +2026,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 08:58",
     "image": "https://www.infobae.com/resizer/v2/6YQ36UR7DBG6RHWKC4ZVDZJA44.jpg?auth=7f10f08cf10277312e3d9634163df2c222419c1c9a637cb868601a756e70f84b&smart=true&width=6000&height=4000",
     "title_en": "Mexico challenges to the UN to protect the merchant navy and to guarantee free traffic at the Strait of Ormuz",
-    "summary_en": "Héctor Vasconcelos called at the UN Security Council to protect civil seawater and free navigation, at a debate chaired by Liberia"
+    "summary_en": "Héctor Vasconcelos called at the UN Security Council to protect civil seawater and free navigation, at a debate chaired by Liberia",
+    "resumen": "México pidió ante el Consejo de Seguridad de la ONU proteger a la gente de mar civil y garantizar la libre navegación en el estrecho de Ormuz, en un debate presidido por Liberia."
   },
   {
     "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 6 de diciembre",
@@ -1953,7 +2038,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 08:58",
     "image": "https://www.infobae.com/resizer/v2/FGSLRRO2JP3B5HKG4JZYNZHR64.jpg?auth=3495323da735c58348251818b406f114f375efa2b6d2cb1c3cbbb9d1470c2336&smart=true&width=800&height=533",
     "title_en": "_",
-    "summary_en": "Following the most important news about violent events occurring with Infantae Mexico"
+    "summary_en": "Following the most important news about violent events occurring with Infantae Mexico",
+    "resumen": "Sigue las noticias más importantes sobre los acontecimientos violentos que ocurren hoy en el país."
   },
   {
     "title": "Operación Enjambre: los municipios del Edomex bajo investigación por presuntos vínculos criminales",
@@ -1964,7 +2050,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 08:58",
     "image": "https://www.infobae.com/resizer/v2/2UDQDJXLWRBMLJJQTHVOPIZPXA.jpg?auth=0659229fcfd9fe96e51e68c5e8982bee91cb6809b2b1e117ada77e767daac5b6&smart=true&width=1920&height=1280",
     "title_en": "Operation Injambre: Edomex municipalities under investigation for alleged criminal links",
-    "summary_en": "Inquiries have led state and federal authorities to capture more than 28 public officials and former officials of the entity"
+    "summary_en": "Inquiries have led state and federal authorities to capture more than 28 public officials and former officials of the entity",
+    "resumen": "La Operación Enjambre investiga a municipios del Estado de México por presuntos vínculos criminales y ya ha llevado a la captura de más de 28 funcionarios y exservidores públicos."
   },
   {
     "title": "Chivas vs Monterrey: Horario y canales para ver EN VIVO la semifinal de vuelta; HOY, domingo 6 de diciembre",
@@ -1975,7 +2062,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 08:42",
     "image": "https://www.eluniversal.com.mx/resizer/v2/CIBWXUY2QVFPNASFGB2LVUGPQA.jpg?auth=8420867581bd7e4fbfdd06be3c65c4d3ebf7497821b8aa5622c3340a07a42d06&smart=true&width=500",
     "title_en": "Chivas vs. Monterrey: Calendar and channels to see the semifinal back IN VIVO",
-    "summary_en": "Gabriel Milito's Reband faces the Reds of Matías Almeyda at Akron stage with an obligation to classify at the end of the 2026 Opening"
+    "summary_en": "Gabriel Milito's Reband faces the Reds of Matías Almeyda at Akron stage with an obligation to classify at the end of the 2026 Opening",
+    "resumen": "Chivas recibe hoy a Rayados en el Akron en la semifinal de vuelta, con la obligación de clasificar a la final del Apertura 2026. Aquí el horario y los canales para verlo en vivo."
   },
   {
     "title": "Bruno Mars aparece en la Arena Coliseo de CDMX: así disfrutó de la lucha libre mexicana y las micheladas",
@@ -1986,7 +2074,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 08:36",
     "image": "https://www.infobae.com/resizer/v2/6XZ75VE7CFD7XK556TXYK3XC4Q.jpg?auth=c8f2ea82b5b6ae5661888767025364ed9ffc832b971906ddbdb3b5fc46f89f3a&smart=true&width=1920&height=1080",
     "title_en": "Bruno Mars appears in CDMX's Coliseum Arena: thus she enjoyed Mexican free fight and michelades",
-    "summary_en": "The American singer goes as a spectator, accompanied by his team and local security, to follow the sabatine billboard"
+    "summary_en": "The American singer goes as a spectator, accompanied by his team and local security, to follow the sabatine billboard",
+    "resumen": "Bruno Mars apareció como espectador en la Arena Coliseo de la CDMX para disfrutar de la lucha libre mexicana y las micheladas, acompañado por su equipo y seguridad local."
   },
   {
     "title": "Rezago educativo en México: la nueva meta del INEA tras bajar del umbral de la Unesco",
@@ -1997,7 +2086,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 08:26",
     "image": "https://www.infobae.com/resizer/v2/UERD3GPUNVBF3M3X236BAILZSU.png?auth=be4bfec807f1809951e032ebf78d7a9922c8ca649406c4518ae6123bbc276502&smart=true&width=1408&height=768",
     "title_en": "Educational Rezago in Mexico: INEA's new goal after falling from Unesco's threshold",
-    "summary_en": "INEA reported that illiteracy in Mexico was 3.7%, lower than the Unesco threshold. Now seek to reduce backwardness in primary and secondary"
+    "summary_en": "INEA reported that illiteracy in Mexico was 3.7%, lower than the Unesco threshold. Now seek to reduce backwardness in primary and secondary",
+    "resumen": "El INEA informó que el analfabetismo en México es de 3.7%, por debajo del umbral de la Unesco, y ahora busca reducir el rezago en primaria y secundaria."
   },
   {
     "title": "Navidad gratis en CDMX: dónde están las 27 UTOPÍAS con paseos nevados, villas navideñas y pastorelas",
@@ -2008,7 +2098,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 08:22",
     "image": "https://www.infobae.com/resizer/v2/W67M72LW45FUTDSJHQ54ZEK3H4.png?auth=af1c9aa58c8dcaa1ac83efc072842ef2a5d42807434f57365f78a1539ea84f15&smart=true&width=2752&height=1536",
     "title_en": "Free Christmas at CDMX: where are the 27 UTOPIES with snowy walks, Christmas villas and pastors",
-    "summary_en": "The celebration will reach different mayors with shows, thematic scenarios and family activities during December"
+    "summary_en": "The celebration will reach different mayors with shows, thematic scenarios and family activities during December",
+    "resumen": "La Navidad llega gratis a distintas alcaldías con las 27 UTOPÍAS: paseos nevados, villas navideñas, pastorelas y espectáculos para toda la familia durante diciembre."
   },
   {
     "title": "Agenda Deportiva 6 de diciembre en México: Liga MX, NFL, Premier League, LaLiga y más",
@@ -2019,7 +2110,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 08:20",
     "image": "https://www.infobae.com/resizer/v2/UV46V5CFYJEPZFBXP3XEZGRJNY.jpg?auth=6bd94bf601a8631b43201a81735e3c231675a3ef15cb0ddc1b871e3369ea16e8&smart=true&width=1920&height=1080",
     "title_en": "Deportivo 6 de diciembre en México: Liga MX, NFL, Premier League, Liga and more",
-    "summary_en": "The Semifinal back between Chivas and Rayados appears as the star party of sports billboard"
+    "summary_en": "The Semifinal back between Chivas and Rayados appears as the star party of sports billboard",
+    "resumen": "La cartelera deportiva de este domingo trae Liga MX, NFL, Premier League y LaLiga, con la semifinal de vuelta entre Chivas y Rayados como partido estelar."
   },
   {
     "title": "Clima en Yucatán hoy: calor de hasta 37 grados y lluvias aisladas; se aproxima frente frío",
@@ -2030,7 +2122,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 08:13",
     "image": "",
     "title_en": "Climate at Yucatan today: heat up to 37 degrees and clear rain.",
-    "summary_en": "The climate at Yucatan for this Sunday 6 December will be marked by very hot temperatures with up to 37 degrees high, half-clouded clear sky and possibility of light rain and insulates during the afternoon, mainly in the south-west of the state. The conditions will be associated with the moisture intake of [...]"
+    "summary_en": "The climate at Yucatan for this Sunday 6 December will be marked by very hot temperatures with up to 37 degrees high, half-clouded clear sky and possibility of light rain and insulates during the afternoon, mainly in the south-west of the state. The conditions will be associated with the moisture intake of [...]",
+    "resumen": "Yucatán tendrá este domingo calor de hasta 37 grados, cielo de despejado a medio nublado y lluvias ligeras aisladas por la tarde, con un frente frío en camino."
   },
   {
     "title": "CFE desmiente apagón masivo de 10 horas en 20 municipios de Chiapas: estos serán los cortes de luz por mantenimiento",
@@ -2041,7 +2134,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 07:56",
     "image": "https://www.infobae.com/resizer/v2/BENRO7NPUFGPTDD2A5PODOYW5I.jpg?auth=63ff363457fd3493b0a569bc01910fdbd3246e6072c618ba0a31dd1d66701b04&smart=true&width=3000&height=2000",
     "title_en": "CFE denies massive 10 hour blackout in 20 municipalities of Chiapas: these will be the cuts of light for maintenance",
-    "summary_en": "The Federal Electricity Commission stated that jobs in Chiapas will be held this Sunday from 01: 00 to 11: 00 hours and that interruptions in 20 municipalities will be staggered, not simultaneous or ten hours per town"
+    "summary_en": "The Federal Electricity Commission stated that jobs in Chiapas will be held this Sunday from 01: 00 to 11: 00 hours and that interruptions in 20 municipalities will be staggered, not simultaneous or ten hours per town",
+    "resumen": "La CFE desmintió un apagón masivo de 10 horas en 20 municipios de Chiapas: los cortes por mantenimiento serán este domingo de 01:00 a 11:00 horas, escalonados y no simultáneos ni de diez horas por localidad."
   },
   {
     "title": "Vacaciones de invierno 2026: SEP confirma cuántos días descansarán los estudiantes y cuándo regresan a clases",
@@ -2052,7 +2146,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 07:54",
     "image": "https://www.infobae.com/resizer/v2/DNO5QZQETRE2HJK2FM7M75Q2LY.jpg?auth=7d18cae2bc6a0261687df50f2d21127ac24efb9b3f7104ad00ae62251a5b3608&smart=true&width=1366&height=768",
     "title_en": "Winter Holidays 2026: SEP confirms how many days the students will rest and when they come back to class",
-    "summary_en": "The SEP set 18 December as the last day of class before Christmas recess"
+    "summary_en": "The SEP set 18 December as the last day of class before Christmas recess",
+    "resumen": "La SEP confirmó cuántos días descansarán los estudiantes en las vacaciones de invierno de 2026, con el 18 de diciembre como último día de clases antes del receso navideño."
   },
   {
     "title": "Activan Alerta Amarilla por frío en CDMX: estas siete alcaldías tendrán bajas temperaturas hoy domingo 6 de diciembre",
@@ -2063,7 +2158,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 07:42",
     "image": "https://www.infobae.com/resizer/v2/DRM6GPJECNCEHECIL3AW5KH4BE.png?auth=ec74f979bbd995b3560cd227188878fb990c7504e191405fd903d64bfe9d279d&smart=true&width=1536&height=1024",
     "title_en": "Yellow alert activated for cold at CDMX: these seven mayors will have low temperatures today Sunday 6 December",
-    "summary_en": "The weather forecast anticipates a sunny afternoon with no precipitations while by the morning of Monday frosts are expected in the Serbian areas of the capital"
+    "summary_en": "The weather forecast anticipates a sunny afternoon with no precipitations while by the morning of Monday frosts are expected in the Serbian areas of the capital",
+    "resumen": "Se activó la Alerta Amarilla por frío en siete alcaldías de la capital para este domingo, con una tarde soleada y heladas en las zonas serranas durante la madrugada del lunes."
   },
   {
     "title": "Superluna Fría de diciembre 2026: cuándo y a qué hora ver la última luna llena del año en México",
@@ -2074,7 +2170,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 07:36",
     "image": "https://www.infobae.com/resizer/v2/Q6UGWJROVBGK3BVLD3QVYYUCIA.png?auth=5e7475f295886a5e1c5ba90c6e50b2cfb316dcba1b4583720d240e8a657eead5&smart=true&width=960&height=540",
     "title_en": "Fairy Supermoon of December 2026: When and at what time to see the last full moon of the year in Mexico",
-    "summary_en": "The phenomenon occurs because the full phase coincides with a close from the Moon to the Earth, known as perigee, which will make it look bigger and more bright"
+    "summary_en": "The phenomenon occurs because the full phase coincides with a close from the Moon to the Earth, known as perigee, which will make it look bigger and more bright",
+    "resumen": "La última luna llena del año llega en diciembre: la Superluna Fría se verá más grande y brillante porque la fase llena coincide con el perigeo, el punto más cercano de la Luna a la Tierra."
   },
   {
     "title": "Agenda cultural HOY domingo 6 de diciembre en CDMX: de Jesse & Joy a Caifanes, conciertos, festivales y exposiciones gratuitas",
@@ -2085,7 +2182,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 07:33",
     "image": "https://www.infobae.com/resizer/v2/GD2LXO6TRRD5TB3LECEXDO5PEY.png?auth=027f1835186b4d7e64a08a6775d1764c0e8586cbabc27f74007233abf814ac20&smart=true&width=2752&height=1536",
     "title_en": "HOY Cultural Agenda Sunday 6 December at CDMX: from Jesse & Joy to Caiapanes, concerts, festivals and free exhibitions",
-    "summary_en": "The capital will offer options for all tastes, from musical presentations that open new phases to popular art exhibitions and culinary experiences"
+    "summary_en": "The capital will offer options for all tastes, from musical presentations that open new phases to popular art exhibitions and culinary experiences",
+    "resumen": "La capital ofrece hoy conciertos de Jesse & Joy a Caifanes, festivales y exposiciones, con opciones para todos los gustos y varias gratuitas."
   },
   {
     "title": "Marcha en defensa del INE hoy 6 de diciembre: ruta, horario y calles afectadas en CDMX",
@@ -2096,7 +2194,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 07:29",
     "image": "https://www.infobae.com/resizer/v2/ZJR56RA5A5CMDH3VOXNS4IYKPQ.jpg?auth=6845ec5c69098e30c7fde5b20ae09b96824e729bad525933dea05bac070426fe&smart=true&width=1920&height=1279",
     "title_en": "March in defense of the INE today 6 December: route, schedule and affected streets at CDMX",
-    "summary_en": "The call calls for citizens to wear green clothing and wear flags from Mexico"
+    "summary_en": "The call calls for citizens to wear green clothing and wear flags from Mexico",
+    "resumen": "La marcha en defensa del INE se realiza hoy en la CDMX: aquí la ruta, el horario y las calles afectadas, con la convocatoria de vestir de verde y llevar banderas de México."
   },
   {
     "title": "El puerto de Veracruz: la probabilidad de lluvia de este 6 de diciembre",
@@ -2107,7 +2206,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 06:16",
     "image": "https://www.infobae.com/resizer/v2/3XMEOJE67RCBNFMBZQXQEUOZOU.png?auth=dc9ac459b76944c3a1d9e6182e2c46d3adb30e161938b86baf85989b031e3cf8&smart=true&width=1920&height=1080",
     "title_en": "The port of Veracruz: The rain probability of this 6 December",
-    "summary_en": "The coastal town is characterized by its moisture above 70% depending on the time of year and the weather events of the Gulf of Mexico"
+    "summary_en": "The coastal town is characterized by its moisture above 70% depending on the time of year and the weather events of the Gulf of Mexico",
+    "resumen": "La probabilidad de lluvia en el puerto de Veracruz para este 6 de diciembre, en una ciudad costera con humedad superior al 70%."
   },
   {
     "title": "Esta es la última actualización del avance del Metrobús este 6 de diciembre",
@@ -2118,7 +2218,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 06:15",
     "image": "https://www.infobae.com/resizer/v2/SXB73EBBV5HAPLVOTFND4XVXZA.jpg?auth=670aa0562c35049840f895e7d52702193469805445be194aadddf544e4c7f6e8&smart=true&width=1920&height=1080",
     "title_en": "That's the last update of Metrobus's advance this 6 December.",
-    "summary_en": "That means of transport includes more than 22 million users a year and moves them through its seven lines"
+    "summary_en": "That means of transport includes more than 22 million users a year and moves them through its seven lines",
+    "resumen": "La última actualización del avance del Metrobús, el transporte que mueve a más de 22 millones de usuarios al año a través de sus siete líneas."
   },
   {
     "title": "Cuál es la calidad del aire en CDMX este 6 de diciembre",
@@ -2129,7 +2230,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 05:30",
     "image": "https://www.infobae.com/resizer/v2/7YP5552IMVHBBIX4AAQ7PX4CSA.jpg?auth=8b02676dc49dd203ee0e73cccda22533aaf7d811ea438efffbe724365eca8892&smart=true&width=1456&height=816",
     "title_en": "What's air quality at CDMX this December 6",
-    "summary_en": "A bad air quality and high presence of Ultra Violet rays can cause health damage to people performing outdoor activities"
+    "summary_en": "A bad air quality and high presence of Ultra Violet rays can cause health damage to people performing outdoor activities",
+    "resumen": "La calidad del aire en la CDMX este 6 de diciembre es pésima, con alta presencia de rayos ultravioleta, un riesgo para quienes realizan actividades al aire libre."
   },
   {
     "title": "Precio de la gasolina en Puebla este domingo 6 de diciembre",
@@ -2140,7 +2242,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 05:16",
     "image": "https://www.infobae.com/resizer/v2/NGOMXOHEH5HFPLLVMJCWBF63QM.jpg?auth=3d9dd252e303d70a3c49fa8ad0ad8103dc5fae4895167e03b01a722ced2290f1&smart=true&width=1920&height=1080",
     "title_en": "Prices of petrol in Puebla this Sunday 6 December",
-    "summary_en": "The price of gasoline in Mexico can change as a result of multiple factors such as the exchange rate versus the dollar, taxes and even logistics for the move"
+    "summary_en": "The price of gasoline in Mexico can change as a result of multiple factors such as the exchange rate versus the dollar, taxes and even logistics for the move",
+    "resumen": "El precio de la gasolina en Puebla para este domingo 6 de diciembre, que puede variar por el tipo de cambio, los impuestos y la logística de traslado."
   },
   {
     "title": "Reciclados en Morena: mayoría expriista en la lista de los elegidos de la 4T",
@@ -2151,7 +2254,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 05:00",
     "image": "",
     "title_en": "Recharged at Brunette: Expriist majority on list of 4T's elected",
-    "summary_en": "Expriist majority on the list of 4T's elected"
+    "summary_en": "Expriist majority on the list of 4T's elected",
+    "resumen": "La lista de los elegidos de la 4T tiene mayoría expriista: los reciclados en Morena."
   },
   {
     "title": "Migrantes en Yucatán también están expuestos a la trata de personas",
@@ -2162,7 +2266,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 04:45",
     "image": "",
     "title_en": "Migrants in Yucatan are also exposed to human trafficking",
-    "summary_en": "Migrants are exposed to human trafficking"
+    "summary_en": "Migrants are exposed to human trafficking",
+    "resumen": "Los migrantes en Yucatán también están expuestos a la trata de personas."
   },
   {
     "title": "Inseguridad eleva gastos en Yucatán",
@@ -2173,7 +2278,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 04:45",
     "image": "",
     "title_en": "Insecurity increases expenses in Yucatan",
-    "summary_en": "Private initiative demand certainty for investments"
+    "summary_en": "Private initiative demand certainty for investments",
+    "resumen": "La inseguridad eleva los gastos en Yucatán y la iniciativa privada demanda certeza para las inversiones."
   },
   {
     "title": "Precios de la gasolina hoy en Jalisco: Litro de Magna, Premium y Diésel este sábado 5 de diciembre",
@@ -2184,7 +2290,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 04:17",
     "image": "https://www.infobae.com/resizer/v2/6NUTLUQRYVHCBJQ7HUJKEHJVOA.jpg?auth=663a3822d70c158a01430fb0aa7acc996edbf6d7a8bd451eaf579c1a42ae4da2&smart=true&width=1920&height=1080",
     "title_en": "Prices of gasoline today in Jalisco: Litre of Magnma, Premium and Diesel this Saturday, December 5",
-    "summary_en": "The price of fuel in the country can change as a result of a number of factors, such as the value of the dollar in the exchange rate, taxes and logistics for transport"
+    "summary_en": "The price of fuel in the country can change as a result of a number of factors, such as the value of the dollar in the exchange rate, taxes and logistics for transport",
+    "resumen": "El precio de la gasolina en Jalisco —Magna, Premium y Diésel— para este sábado 5 de diciembre, que puede variar por el valor del dólar, los impuestos y la logística de traslado."
   },
   {
     "title": "Gasolina en Nuevo León: precio de la magna, premium y diésel este sábado 5 de diciembre",
@@ -2195,7 +2302,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 04:16",
     "image": "https://www.infobae.com/resizer/v2/HAGRJXU5YJFRHJTUKOO3SXEUAU.jpg?auth=611deb3d672514101c91b67ee35d380161841759da01a480cf7cbcee3431172d&smart=true&width=1920&height=1080",
     "title_en": "Gasoline in Nuevo León: Magnma price, premium and diesel this Saturday, December 5",
-    "summary_en": "The value of fuel in the country can change as a result of many factors, such as the exchange rate relative to the dollar, taxes and logistics for transport"
+    "summary_en": "The value of fuel in the country can change as a result of many factors, such as the exchange rate relative to the dollar, taxes and logistics for transport",
+    "resumen": "El precio de la gasolina en Nuevo León —Magna, Premium y Diésel— para este sábado 5 de diciembre."
   },
   {
     "title": "¿Cuál es el precio de la gasolina hoy sábado 5 de diciembre en Ciudad de México?",
@@ -2206,7 +2314,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 04:16",
     "image": "https://www.infobae.com/resizer/v2/7FSD6LWXONAJFKYGTVPFDIFWFU.jpg?auth=7399177e06f91d15746f9ca9f6e669980d9041f1bc1e432f7817962df3a28e10&smart=true&width=1920&height=1080",
     "title_en": "What's the price of gasoline today Saturday, December 5th in Mexico City?",
-    "summary_en": "The cost of fuel in the country depends on a number of factors, including reference costs, tax burden and costs associated with transport logistics"
+    "summary_en": "The cost of fuel in the country depends on a number of factors, including reference costs, tax burden and costs associated with transport logistics",
+    "resumen": "El precio de la gasolina hoy sábado 5 de diciembre en la Ciudad de México."
   },
   {
     "title": "Chivas tiene todo a favor para avanzar a la final; recibe hoy a Monterrey en el estadio Akron",
@@ -2217,7 +2326,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 04:14",
     "image": "https://www.eluniversal.com.mx/resizer/v2/2FD3VN7WDBHUVH3GXMX6AHKUYA.jpg?auth=5a799eaf61926570361d915f6fd2fcb935664c281ebf9a4ba8ec817ab142ed52&smart=true&width=500",
     "title_en": "Chivas has everything in favor to advance to the final. He welcomes Monterrey today at Akron stage.",
-    "summary_en": "The Holy Reband challenges Monterrey with his public's support at the Akron, with the benefit that a global tie puts him in duel for his title"
+    "summary_en": "The Holy Reband challenges Monterrey with his public's support at the Akron, with the benefit that a global tie puts him in duel for his title",
+    "resumen": "Chivas recibe hoy a Monterrey en el Akron con todo a favor para avanzar a la final: con el apoyo de su público, un empate en el global lo pone en el duelo por el título."
   },
   {
     "title": "CDMX fortalece sus finanzas públicas: proyecta inversión histórica para 2027, menor deuda y ningún nuevo impuesto",
