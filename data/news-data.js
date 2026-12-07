@@ -8,7 +8,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:39",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b172f3deb286.jpeg",
     "title_en": "How does IPAB protect your money at Mexico's banks?",
-    "summary_en": "Deposit insurance protects bank deposits up to 400,000 UDIS per person and bank. Know how it works and what you have to check while choosing an account."
+    "summary_en": "Deposit insurance protects bank deposits up to 400,000 UDIS per person and bank. Know how it works and what you have to check while choosing an account.",
+    "resumen": "El IPAB protege tu dinero en los bancos de México: el seguro de depósitos cubre hasta 400,000 UDIS por persona y banco, y aquí te explicamos cómo funciona y qué debes revisar al elegir una cuenta."
   },
   {
     "title": "Bolsa mexicana registra tercer caída consecutiva; Orbia lideró el descenso",
@@ -19,7 +20,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:37",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/10/30/6904048e02d81.webp",
     "title_en": "Mexican stock market registers third consecutive fall; Orbia led the decline",
-    "summary_en": "The S & P / BMV IPC already accumulates a 1.36% loss as far as December goes while awaiting Fed's monetary policy announcement this Wednesday."
+    "summary_en": "The S & P / BMV IPC already accumulates a 1.36% loss as far as December goes while awaiting Fed's monetary policy announcement this Wednesday.",
+    "resumen": "La Bolsa mexicana registró su tercer caída consecutiva, con Orbia liderando el descenso: el S&P/BMV IPC ya acumula una pérdida de 1.36% en lo que va de diciembre, mientras espera el anuncio de política monetaria de la Fed de este miércoles."
   },
   {
     "title": "Operativo en Sonora: aseguran cámaras de vigilancia por posible halconeo en 17 municipios",
@@ -30,7 +32,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:35",
     "image": "",
     "title_en": "Operating at Sonora: secure surveillance cameras for potential flattering in 17 municipalities",
-    "summary_en": "HERMOSILLo.- A coordinated operation between state and federal authorities guaranteed 51 video surveillance cameras installed in 17 municipalities of Sonora. The State Prosecutor's Office reported that the devices were put under investigation as they could have been used for illicit monitoring activities known as Halconeo. The..."
+    "summary_en": "HERMOSILLo.- A coordinated operation between state and federal authorities guaranteed 51 video surveillance cameras installed in 17 municipalities of Sonora. The State Prosecutor's Office reported that the devices were put under investigation as they could have been used for illicit monitoring activities known as Halconeo. The...",
+    "resumen": "Un operativo en Sonora aseguró 51 cámaras de videovigilancia por posible halconeo en 17 municipios: la acción coordinada entre autoridades estatales y federales permitió retirar los dispositivos instalados."
   },
   {
     "title": "CAMe activa contigengia ambiental y Doble Hoy No Circula en ZMVM: ¿Qué autos no transitarán el martes?",
@@ -41,7 +44,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:33",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/03/12/69b35712c2e83.png",
     "title_en": "Caime activates environmental contigengia and Double Today doesn't Circulate at ZMVM: What cars aren't passing by Tuesday?",
-    "summary_en": "That's the second time of December that an environmental contingency was activated in the capital and state of Mexico."
+    "summary_en": "That's the second time of December that an environmental contingency was activated in the capital and state of Mexico.",
+    "resumen": "La CAMe activó la contingencia ambiental y el Doble Hoy No Circula en la Zona Metropolitana del Valle de México: es la segunda ocasión en lo que va de diciembre que se activa la contingencia en la capital y el Estado de México. Aquí, qué autos no transitarán el martes."
   },
   {
     "title": "Noroña no abandona a Rocha Moya: defiende su amistad pese a las acusaciones de EEEUU y revela dónde está el gobernador con licencia",
@@ -52,7 +56,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:30",
     "image": "https://www.infobae.com/resizer/v2/7MMADHB37VFIRNPS65VGABBDMI.png?auth=5bbee986bc1c50223b42ec089896010aa50dacc53137c6578a411a569642a88f&smart=true&width=2752&height=1536",
     "title_en": "Norogne doesn't leave Rocha Moya: He defends his friendship despite the accusations of EEUU and reveals where the Governor's licensed",
-    "summary_en": "The Senator of Brunette confirmed his exchange with his former president of Sinaloa and stated his place of residence"
+    "summary_en": "The Senator of Brunette confirmed his exchange with his former president of Sinaloa and stated his place of residence",
+    "resumen": "Noroña no abandona a Rocha Moya: el senador de Morena defiende su amistad pese a las acusaciones y revela dónde está el gobernador con licencia, con quien confirmó que intercambia mensajes y aseguró que permanece en su domicilio."
   },
   {
     "title": "Comisión de Justicia del Senado aplaza dictamen de magistrados en tres estados; PAN denuncia vínculos políticos de aspirantes",
@@ -63,7 +68,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:27",
     "image": "https://www.eluniversal.com.mx/resizer/v2/JQRYY6JMGZFARP45V3KCSJWA5Q.jpg?auth=a9ab6d123d6b2a08db4e3b15397140fd0cadabbefe94079a5fe510487f174960&smart=true&width=500",
     "title_en": "Senate Justice Commission Expand Magistrates's Opinion in 3 States",
-    "summary_en": "The panist's bench noted alleged links with Rubén Rocha Moya, Tamaulipas's president, Américo Villarreal and Senator Enrique Inzunza"
+    "summary_en": "The panist's bench noted alleged links with Rubén Rocha Moya, Tamaulipas's president, Américo Villarreal and Senator Enrique Inzunza",
+    "resumen": "La Comisión de Justicia del Senado aplazó el dictamen de magistrados en tres estados: la bancada panista señaló presuntos vínculos de aspirantes con Rubén Rocha Moya, el mandatario de Tamaulipas, Américo Villarreal, y el senador Enrique Inzunza."
   },
   {
     "title": "Sacerdote Filiberto Velázquez presenta pruebas ante la FGR por ataque con drones en Tecpan; acude con testigos",
@@ -74,7 +80,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:27",
     "image": "https://www.eluniversal.com.mx/resizer/v2/OXJJA7B2AJATJLHEFADXFGDDB4.jpg?auth=c336e6ca895d05ff1f7e6aebfc4337a2199618aef035f603546122e58f984efa&smart=true&width=500",
     "title_en": "Priest Filiberto Velázquez presents evidence to FGR for drones attack at Tecpan and with witnesses",
-    "summary_en": "Filiberto Velázquez recalled that since 2023 he has been threatened and attacked and ordered to move from Guerrero for security reasons"
+    "summary_en": "Filiberto Velázquez recalled that since 2023 he has been threatened and attacked and ordered to move from Guerrero for security reasons",
+    "resumen": "El sacerdote Filiberto Velázquez presentó pruebas ante la FGR por el ataque con drones en Tecpan y acudió con testigos: recordó que desde 2023 ha recibido amenazas y ataques que lo orillaron a desplazarse de Guerrero por motivos de seguridad."
   },
   {
     "title": "PRI y el PAN impugnan ante el TEPJF mecanismo del INE para repartir plurinominales en 2027",
@@ -85,7 +92,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:25",
     "image": "https://www.infobae.com/resizer/v2/3AAA5HK7ZZDP5OF5DKPQYI7IBM.png?auth=1dd97e56be765a5282a8f5bab59c7df33eda1d2a193d9b0242911a1bf18a0ceb&smart=true&width=910&height=413",
     "title_en": "PRI and PAN challenges to INN TEpJF mechanism to distribute plurinomines by 2027",
-    "summary_en": "Both political institutes seek to have the judicial authority change the distribution formula to prevent alliances from going beyond the boundaries of representation"
+    "summary_en": "Both political institutes seek to have the judicial authority change the distribution formula to prevent alliances from going beyond the boundaries of representation",
+    "resumen": "El PRI y el PAN impugnaron ante el TEPJF el mecanismo del INE para repartir plurinominales en 2027: ambos institutos buscan que la autoridad jurisdiccional cambie la fórmula de reparto para impedir que las alianzas rebasen los límites de representación."
   },
   {
     "title": "Los Cuentos de la Calle Broca tendrán especial navideño en CDMX: fecha, sede, precio y qué incluye el boleto",
@@ -96,7 +104,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:25",
     "image": "https://www.infobae.com/resizer/v2/GRX36VGYPRG2PL7BEQ5UT6PTCM.jpg?auth=c261114501d13747dbe8cf40fadfa4d443c1c3429bd02a75c7dd7bc5ef82f3eb&smart=true&width=1920&height=1080",
     "title_en": "The Tales of Broca Street will have special Christmas at CDMX: date, headquarters, price and what includes the ticket",
-    "summary_en": "The followers of Los Cuentos de la Calle Boca will be able to fire 2026 with a thematic meeting at the historic centre"
+    "summary_en": "The followers of Los Cuentos de la Calle Boca will be able to fire 2026 with a thematic meeting at the historic centre",
+    "resumen": "Los Cuentos de la Calle Broca tendrán un especial navideño en la CDMX: sus seguidores podrán despedir 2026 con un encuentro temático en el Centro Histórico. Aquí fecha, sede, precio y qué incluye el boleto."
   },
   {
     "title": "Aumento al salario mínimo 2027: ¿Cuánto debes pagar a las trabajadoras del hogar por día y al mes?",
@@ -107,7 +116,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:23",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/r3-6sEeLsqvgewOt1URFEqv8pNU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/H3TY6AWPOVBCLIKB4LNMRTO7YY.png",
     "title_en": "Increase to minimum wage 2027: How much do you have to pay to domestic workers every day and every month?",
-    "summary_en": "In addition to the minimum occupational wage, employers have an obligation to issue a written contract to and register with domestic workers with IMSS."
+    "summary_en": "In addition to the minimum occupational wage, employers have an obligation to issue a written contract to and register with domestic workers with IMSS.",
+    "resumen": "Aumento al salario mínimo 2027: cuánto debes pagar a las trabajadoras del hogar por día y al mes, además de otorgarles un contrato por escrito e inscribirlas en el IMSS, como obliga la ley a los empleadores."
   },
   {
     "title": "La banda de Bruno Mars acude al musical Buena Vista Social Club en el Teatro de los Insurgentes",
@@ -118,7 +128,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:22",
     "image": "https://www.infobae.com/resizer/v2/PNSEVRXSBFFODF5J7HTDGZ3RVI.jpg?auth=344df56e825355475011f8925d92a8ac4e7203d2333eb47994e6f3d6924ab212&smart=true&width=4200&height=2800",
     "title_en": "Bruno Mars's band goes to the musical Buena Vista Social Club at the Insurgent Theater",
-    "summary_en": "During a day off from The Romantic Tour, the musicians accompanying the singer on his tour of Mexico City were welcomed at the stage of the theater by the cast of the play"
+    "summary_en": "During a day off from The Romantic Tour, the musicians accompanying the singer on his tour of Mexico City were welcomed at the stage of the theater by the cast of the play",
+    "resumen": "La banda de Bruno Mars acudió al musical Buena Vista Social Club en el Teatro de los Insurgentes: durante un día libre de The Romantic Tour, los músicos que acompañan al cantante en su gira por la Ciudad de México fueron recibidos en el escenario por el elenco de la obra."
   },
   {
     "title": "Reforma a seguros de gastos médicos sigue en incertidumbre; Senado definirá futuro de la minuta",
@@ -129,7 +140,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:21",
     "image": "https://www.eluniversal.com.mx/resizer/v2/6OUG3236JFBI3NHPBVI2UIWDUM.jpg?auth=12d890b6c2ffb78f15d290f2c4d4bdd37cbb330c315ecc6cab3ccff68ebd819f&smart=true&width=500",
     "title_en": "Medical expenses insurance reform remains uncertain and Senate will define the future of the minutes",
-    "summary_en": "The Finance Commission was planning to discuss this issue this Tuesday but Legislators are still looking at the path that will be followed by the minutes"
+    "summary_en": "The Finance Commission was planning to discuss this issue this Tuesday but Legislators are still looking at the path that will be followed by the minutes",
+    "resumen": "La reforma a seguros de gastos médicos sigue en incertidumbre: la Comisión de Hacienda tenía previsto discutir el tema este martes, pero los legisladores aún analizan la ruta que seguirá la minuta y el Senado definirá su futuro."
   },
   {
     "title": "Caen seis presuntos implicados en ataque armado en Iztacalco; Secretaría de Seguridad capitalina suma 10 detenidos",
@@ -140,7 +152,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:20",
     "image": "https://www.eluniversal.com.mx/resizer/v2/KWXQYZ25ANAX3PANCKYCOULS74.jpg?auth=3bae128be24c76372a2454490a0452f7ec9029c4d92fb6eb1522b03d0f717a10&smart=true&width=500",
     "title_en": "6 accused persons are killed in an armed attack at Iztacalco and 10 detainees have been killed and killed.",
-    "summary_en": "According to investigations by the capital's office, the 10 detainees may be part of an violence-generating crime group"
+    "summary_en": "According to investigations by the capital's office, the 10 detainees may be part of an violence-generating crime group",
+    "resumen": "Cayeron seis presuntos implicados en el ataque armado en Iztacalco y la Secretaría de Seguridad capitalina suma 10 detenidos: de acuerdo con las investigaciones, los 10 posiblemente forman parte de un grupo delictivo generador de violencia."
   },
   {
     "title": "Controlan fuga de gasolina por toma clandestina en Tetepango, Hidalgo; chorro alcanzó 15 metros de altura",
@@ -151,7 +164,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:19",
     "image": "https://www.eluniversal.com.mx/resizer/v2/3BBGKGBYBFAVJMWMEHULF4Z2DQ.jpg?auth=cc6086661517ad4836c82465fec738f42b363ba4ee83edd09480f66bf2359401&smart=true&width=500",
     "title_en": "They control gasoline escape by clandestine seaport at Tetpango, Hidalgo and have reached a height of 15 metres.",
-    "summary_en": "The leak was registered at Tula-pachuca and was controlled after several hours of work"
+    "summary_en": "The leak was registered at Tula-pachuca and was controlled after several hours of work",
+    "resumen": "Controlaron una fuga de gasolina por toma clandestina en Tetepango, Hidalgo, cuyo chorro alcanzó 15 metros de altura: la fuga se registró en el ducto Tula-Pachuca y fue controlada después de varias horas de trabajo."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy lunes 7 de diciembre: se mantiene cerrada Avenida Universidad a la altura de Real Mayorazgo",
@@ -175,7 +189,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:16",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/bERUEgcQqzb8a92q7dD7SwG8jxI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XNFDUL35S5EYFE3QSNGX4SGGZU.jpg",
     "title_en": "Luis de Llano recognizes violence against Sasha Sokol: 'It was revictimized with statements'",
-    "summary_en": "Luis de Llano published a video that recognizes his civil liability for violence against Sasha Sokol and sums up the SCJN's sentence."
+    "summary_en": "Luis de Llano published a video that recognizes his civil liability for violence against Sasha Sokol and sums up the SCJN's sentence.",
+    "resumen": "Luis de Llano reconoció la violencia contra Sasha Sokol: publicó un video en el que reconoce su responsabilidad civil y resume la sentencia de la SCJN, y señaló que la cantante 'fue revictimizada con declaraciones'."
   },
   {
     "title": "Elecciones 2027: ¿En cuántos estados habría una alianza entre el PAN y el PRI?",
@@ -186,7 +201,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:14",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ILs_1-xszGDP-ftY_vVN6pSkdnU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/GPWHMWI7JNHKFFGHUQYELMEPTA.jpeg",
     "title_en": "Elections 2027: How many states will have an alliance between NAP and PRI?",
-    "summary_en": "Chihuahua would be one of the states where PAN and PRI would go in partnership with the potential candidacy of the panist, Marco Bonilla."
+    "summary_en": "Chihuahua would be one of the states where PAN and PRI would go in partnership with the potential candidacy of the panist, Marco Bonilla.",
+    "resumen": "Elecciones 2027: ¿en cuántos estados habría una alianza entre el PAN y el PRI? Chihuahua sería uno de ellos, con la posible candidatura del panista Marco Bonilla."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy lunes 7 de diciembre?: retrasos en la Línea A tras revisión de catenarias",
@@ -210,7 +226,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:10",
     "image": "https://www.eluniversal.com.mx/resizer/v2/H3JZIVOGARD4TFL5CCQRUBR7KM.png?auth=68f7a821290b77b3a8ab8d69869d4a63da308f549d78702e6bb641e9eb29fd65&smart=true&width=500",
     "title_en": "Ferrero Rocher's controversy: Retirement of an employee at Guadalajara Farmacias becomes viral and what does the Federal Labour Act say about these cases?",
-    "summary_en": "The dissemination of a video about a rejected cardboard display resulted in an alleged dismissal from employment involving criteria of the Federal Labour Act and judicial precedents about recordings and conciliation"
+    "summary_en": "The dissemination of a video about a rejected cardboard display resulted in an alleged dismissal from employment involving criteria of the Federal Labour Act and judicial precedents about recordings and conciliation",
+    "resumen": "La polémica de Ferrero Rocher: el despido de una empleada de Farmacias Guadalajara se volvió viral tras la difusión de un video sobre un exhibidor de cartón desechado, un caso que involucra criterios de la Ley Federal del Trabajo y precedentes judiciales sobre grabaciones y conciliación."
   },
   {
     "title": "Nuevamente se activa Fase 1 de Contingencia Ambiental en CDMX: martes aplica doble Hoy No Circula",
@@ -221,7 +238,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:03",
     "image": "https://www.infobae.com/resizer/v2/KFR72X2TWRFNXKOSCF7KEJDZR4.png?auth=7e4431fbac55fd4e29d671b7af6655de514713265249f1c9f8f5cde8334221d9&smart=true&width=2752&height=1536",
     "title_en": "Reactivated Environmental Contingency phase 1 at CDMX: Tuesday applying double Today No Circula",
-    "summary_en": "The Caime reported an ozone concentration of 161 ppb in Mexico City and announced measures to reduce pollution"
+    "summary_en": "The Caime reported an ozone concentration of 161 ppb in Mexico City and announced measures to reduce pollution",
+    "resumen": "Nuevamente se activó la Fase 1 de Contingencia Ambiental en la CDMX: la CAMe reportó una concentración de 161 ppb de ozono y anunció medidas para reducir la contaminación, por lo que el martes aplica el Doble Hoy No Circula."
   },
   {
     "title": "Nuevo Doble Hoy No Circula: Activan contingencia y estos autos se quedarán encerrados este martes",
@@ -232,7 +250,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:02",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/B6Ig_70uejVYA-EABanG5cRr9wA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/BIY5T4NM2NGO7O5VURRNF54EDQ.jpg",
     "title_en": "New Double Today No Circulates: Fan contingency and these cars will be locked up this Tuesday",
-    "summary_en": "See what cars do not run this Tuesday, December 8 for an environmental contingency at CDMX and Edomex. Know the plates, holograms and schedules of the Double Today No Circulates."
+    "summary_en": "See what cars do not run this Tuesday, December 8 for an environmental contingency at CDMX and Edomex. Know the plates, holograms and schedules of the Double Today No Circulates.",
+    "resumen": "Nuevo Doble Hoy No Circula: activaron la contingencia ambiental y estos autos se quedarán encerrados este martes 8 de diciembre en la CDMX y el Edomex. Consulta las placas, hologramas y horarios."
   },
   {
     "title": "Walmart quería competir con los bancos en México, pero su Cuenta Cashi tiene los días contados",
@@ -243,7 +262,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:02",
     "image": "",
     "title_en": "Walmart wanted to compete with the banks in Mexico, but his Cashi account has his few days",
-    "summary_en": "Walmart wanted to use his thousands of stores in Mexico to become an alternative to banks. The supermarket chain was not only trying to get Mexicans to do their purchases at their stores but they could also save their money, make transfers and withdraw cash without going to a banking branch. Nevertheless, a..."
+    "summary_en": "Walmart wanted to use his thousands of stores in Mexico to become an alternative to banks. The supermarket chain was not only trying to get Mexicans to do their purchases at their stores but they could also save their money, make transfers and withdraw cash without going to a banking branch. Nevertheless, a...",
+    "resumen": "Walmart quería competir con los bancos en México con su Cuenta Cashi, aprovechando sus miles de tiendas para convertirse en una alternativa bancaria, pero la cuenta tiene los días contados."
   },
   {
     "title": "Aguinaldo 2026: ahorro y deudas lideran prioridades, pero la cuesta de enero pesa en las decisiones",
@@ -254,7 +274,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b17278146e1e.jpeg",
     "title_en": "Aguinaldo 2026: saving and debt leading priorities but the January coast weighs on decisions",
-    "summary_en": "Almost half of Mexicans plan that using their 2026 aquinald will focus on saving and debt payment at the January coast."
+    "summary_en": "Almost half of Mexicans plan that using their 2026 aquinald will focus on saving and debt payment at the January coast.",
+    "resumen": "Aguinaldo 2026: el ahorro y las deudas lideran las prioridades, pero la cuesta de enero pesa en las decisiones: casi la mitad de los mexicanos planea enfocar su aguinaldo en ahorro y pago de deudas."
   },
   {
     "title": "Mueren dos personas por intoxicación en un departamento de la Ciudad de México",
@@ -265,7 +286,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:52",
     "image": "",
     "title_en": "Two people killed for poisoning at a department in Mexico City",
-    "summary_en": "MEXICO.- Two people were killed by intoxication inside a building department at Amores Street, at Del Valle Centro colony, mayor Benito Juárez, Mexico City. A 19-year-old man also received care and ended up at the hospital. The Secretariat of Comprehensive Risk Management and Protection [...]"
+    "summary_en": "MEXICO.- Two people were killed by intoxication inside a building department at Amores Street, at Del Valle Centro colony, mayor Benito Juárez, Mexico City. A 19-year-old man also received care and ended up at the hospital. The Secretariat of Comprehensive Risk Management and Protection [...]",
+    "resumen": "Mueren dos personas por intoxicación en un departamento de la Ciudad de México: las víctimas fallecieron dentro de un departamento de un edificio en la calle Amores, en la colonia Del Valle Centro, alcaldía Benito Juárez."
   },
   {
     "title": "Detienen a colaborador de Andrea Chávez por tráfico de personas y crimen organizado",
@@ -276,7 +298,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:51",
     "image": "",
     "title_en": "Andrea Chavez's collaborator arrested for human trafficking and organized crime",
-    "summary_en": "Bryan B. Y. is charged with suspected crimes of human traffic and organized crime, who was arrested at a house at the Bellawist colony of Ciudad Juárez, according to a source from FGR's state delegation in Chihuahua. According to Reforma and journalist Luis Chaparro, the probable drug dealer [...]"
+    "summary_en": "Bryan B. Y. is charged with suspected crimes of human traffic and organized crime, who was arrested at a house at the Bellawist colony of Ciudad Juárez, according to a source from FGR's state delegation in Chihuahua. According to Reforma and journalist Luis Chaparro, the probable drug dealer [...]",
+    "resumen": "Detienen a un colaborador de Andrea Chávez por tráfico de personas y crimen organizado: Bryan B. Y., acusado de los presuntos delitos de tráfico de personas y delincuencia organizada, fue detenido en una casa en la colonia Bellavista de Ciudad Juárez."
   },
   {
     "title": "Cuánto sube tu quincena en 2027 con el nuevo salario mínimo: la calculadora completa",
@@ -287,7 +310,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:48",
     "image": "https://www.infobae.com/resizer/v2/7GEGCHUKYBB6ZKKUIXJKHM2L5Q.png?auth=2ae9ff811c3156d32f5fc1c778dd4bc3786c77863f482aad59f708c623150367&smart=true&width=2752&height=1536",
     "title_en": "How much your fortnight goes up in 2027 with the new minimum wage: the complete calculator",
-    "summary_en": "The president argued that the new income level will allow a working person to cover more than two basic baskets"
+    "summary_en": "The president argued that the new income level will allow a working person to cover more than two basic baskets",
+    "resumen": "Cuánto sube tu quincena en 2027 con el nuevo salario mínimo: la calculadora completa, con el nuevo nivel de ingreso que, según la presidenta, permitirá que una persona trabajadora cubra más de dos canastas básicas."
   },
   {
     "title": "La SCJN determina que las empresas maquiladoras deben pagar doble IVA",
@@ -298,7 +322,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:47",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/06/13/66e9521eb3d7d.jpeg",
     "title_en": "The SCJN lays down that maquiladora companies have to pay double VAT",
-    "summary_en": "The Supreme Court of Justice unanimously rejected a proposal to facilitate monthly payment of debts already earned by the Tax Administration Service (SAT)."
+    "summary_en": "The Supreme Court of Justice unanimously rejected a proposal to facilitate monthly payment of debts already earned by the Tax Administration Service (SAT).",
+    "resumen": "La SCJN determinó que las empresas maquiladoras deben pagar doble IVA: por unanimidad, la Suprema Corte desechó una propuesta para facilitar el pago en mensualidades de las deudas ya fincadas por el SAT."
   },
   {
     "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy lunes 7 de diciembre: suspenden audiencia de Michelle Núñez, alcaldesa de Valle de Bravo acusada de extorsión",
@@ -322,7 +347,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:45",
     "image": "https://www.infobae.com/resizer/v2/5LSAN6ISFRE2BI7SMALEZWBONY.jpg?auth=39b78afd4bddd33abce5dcc34d60291f4acf999d343db429ebe75afccb757f3b&smart=true&width=1456&height=816",
     "title_en": "Where do you breathe the worse oxygen at CDMX and conurban area? Here's the report.",
-    "summary_en": "A bad air quality and high presence of Ultra Violet rays can cause health damage for those performing outdoor activities"
+    "summary_en": "A bad air quality and high presence of Ultra Violet rays can cause health damage for those performing outdoor activities",
+    "resumen": "¿En dónde se respira el peor oxígeno en la CDMX y la zona conurbada? Aquí el reporte, con una pésima calidad de aire y alta presencia de rayos ultravioleta que puede causar daños en la salud de quienes realicen actividades al aire libre."
   },
   {
     "title": "Fuerzas federales aseguran siete avionetas y cargadores en el sur de Culiacán",
@@ -333,7 +359,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:44",
     "image": "",
     "title_en": "Feds secure seven aircraft and chargers in South Culiacan",
-    "summary_en": "_ A federal force operation in South Culiacan, Sinaloa, allowed to locate and secure seven Cessna aircraft at an airfield close to the community of Arroyo Hondo, at the union of Quilá. The site also found loaders supplied for automatic weapons. According to information that has transcended, it's that at [...]"
+    "summary_en": "_ A federal force operation in South Culiacan, Sinaloa, allowed to locate and secure seven Cessna aircraft at an airfield close to the community of Arroyo Hondo, at the union of Quilá. The site also found loaders supplied for automatic weapons. According to information that has transcended, it's that at [...]",
+    "resumen": "Fuerzas federales aseguraron siete avionetas y cargadores en el sur de Culiacán: el operativo permitió localizar y asegurar siete avionetas Cessna en una pista aérea cercana a la comunidad de Arroyo Hondo, en la sindicatura de Quilá."
   },
   {
     "title": "Activan contingencia ambiental Fase 1 por ozono en Valle de México; aplican restricciones al Hoy No Circula este martes",
@@ -344,7 +371,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:41",
     "image": "https://www.eluniversal.com.mx/resizer/v2/MUO3TK2TDVBULI4OXB7DZNL7KY.jpg?auth=cada69cf94c91b9b2daa9af7347931ca7b86522c5f680ad38b70d9d38049e048&smart=true&width=500",
     "title_en": "Environmental contingency phase 1 activated by ozone in Valle de México and restrictions applied to Today No Circula this Tuesday",
-    "summary_en": "By means of a statement, the Caime announced that phase 1 had been activated at 3 p.m. after atmospheric conditions were conducive to pollutant accumulation"
+    "summary_en": "By means of a statement, the Caime announced that phase 1 had been activated at 3 p.m. after atmospheric conditions were conducive to pollutant accumulation",
+    "resumen": "Activaron la contingencia ambiental Fase 1 por ozono en el Valle de México: la CAMe anunció la activación a las 15:00 horas, luego de que las condiciones atmosféricas favorecieran la acumulación de contaminantes, y aplican restricciones al Hoy No Circula."
   },
   {
     "title": "Kate del Castillo será reconocida como víctima tras reunirse con \"El Chapo\" Guzmán: Corte ratifica su amparo",
@@ -355,7 +383,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:40",
     "image": "https://www.infobae.com/resizer/v2/W66NFQR4LNBFHBSSFHX5QKWYTA.png?auth=79c70e8ba4ddf03b9d93a0fe395a0d266fbbf3dfcd3def481ec891c42a995aae&smart=true&width=1920&height=1080",
     "title_en": "Kate del Castillo will be recognized as a victim after meeting with \"El Chapo\" Guzman: Court confirms his amparo",
-    "summary_en": "The magistrates confirmed constitutional protection for the leading and production of soap opera and his production, and found that the ministerial authorities violated his fundamental guarantees after his meeting with Joaquín Guzmán Loera in Sinaloa"
+    "summary_en": "The magistrates confirmed constitutional protection for the leading and production of soap opera and his production, and found that the ministerial authorities violated his fundamental guarantees after his meeting with Joaquín Guzmán Loera in Sinaloa",
+    "resumen": "Kate del Castillo será reconocida como víctima tras reunirse con 'El Chapo' Guzmán: la Corte ratificó su amparo y los magistrados confirmaron la protección constitucional para la actriz y su productora, al determinar que las autoridades ministeriales vulneraron sus garantías fundamentales tras la cita con Joaquín Guzmán."
   },
   {
     "title": "Sheinbaum es la cuarta mujer más poderosa del mundo, según ranking",
@@ -366,7 +395,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:38",
     "image": "https://www.infobae.com/resizer/v2/IUYLGNDWXVGTRAEODFAD7WD5ZI.jpg?auth=717d2e82ad38223c7ee8fec6ac7e4b972d3e16826864c5faa503464c31aef0b4&smart=true&width=1920&height=1280",
     "title_en": "Sheinbaum's the fourth most powerful woman in the world, according to ranking",
-    "summary_en": "The annual classification puts the Mexican mandataria behind the heads of government of Japan and Italy and the head of the European Commission"
+    "summary_en": "The annual classification puts the Mexican mandataria behind the heads of government of Japan and Italy and the head of the European Commission",
+    "resumen": "Sheinbaum es la cuarta mujer más poderosa del mundo, según ranking: la clasificación anual sitúa a la mandataria mexicana detrás de las jefas de gobierno de Japón e Italia y de la titular de la Comisión Europea."
   },
   {
     "title": "Nueva ley del IMSS-Bienestar avanza en el Senado tras votación de 26 a favor y seis en contra",
@@ -377,7 +407,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:32",
     "image": "https://www.infobae.com/resizer/v2/EI777FSOJVBXFIE5VOA4YRAZIU.jpg?auth=c1ab1e945ee5e647d3cd1cc42bbcee9740891fbe46ebc62d953da6f653f9d830&smart=true&width=1920&height=1080",
     "title_en": "New law of the IMSS- Welfare advances in the Senate after a vote of 26 for and 6 against",
-    "summary_en": "The proposal lays down the responsibilities of the body, free care for persons without social security and the contributions to be made by states"
+    "summary_en": "The proposal lays down the responsibilities of the body, free care for persons without social security and the contributions to be made by states",
+    "resumen": "La nueva ley del IMSS-Bienestar avanzó en el Senado tras una votación de 26 a favor y seis en contra: la propuesta establece las responsabilidades del organismo, los servicios gratuitos para personas sin seguridad social y las aportaciones que deberán realizar los estados."
   },
   {
     "title": "Amazon tiene prácticamente en remate sus focos LED inteligentes; cuestan menos de 200 pesos y funcionan con Alexa",
@@ -388,7 +419,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:30",
     "image": "",
     "title_en": "Amazon has practically its Smart LED Flow outlays with less than 200 pesos and they work with Alexa",
-    "summary_en": "If you want to give your room a different touch, you should start by changing light with an intelligent focus. That's better than with the Smart LED lights certified by Amazon Basics, that's to say, Amazon Mexico's own brand that promises quality at low prices. For example, this focus is compatible with Alexa and costs only 194 pesos..."
+    "summary_en": "If you want to give your room a different touch, you should start by changing light with an intelligent focus. That's better than with the Smart LED lights certified by Amazon Basics, that's to say, Amazon Mexico's own brand that promises quality at low prices. For example, this focus is compatible with Alexa and costs only 194 pesos...",
+    "resumen": "Amazon tiene prácticamente en remate sus focos LED inteligentes: cuestan menos de 200 pesos y funcionan con Alexa, una opción para darle un toque diferente a tu habitación empezando por la iluminación."
   },
   {
     "title": "Toluca; Esta es la cantidad de dinero que podrían ganar en premios en la Copa Intercontinental",
@@ -399,7 +431,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:28",
     "image": "https://www.eluniversal.com.mx/resizer/v2/WS2TC6BCJVBC3KVL7LDNWUAADI.jpg?auth=fde9557016dee6592155c78c4a6ed10b5ba82ab6d33c3997bcb0cf3bdcacf7fd&smart=true&width=500",
     "title_en": "Toluca; That's how much money they could gain at prizes at the Intercontinental Cup",
-    "summary_en": "The devils will seek to make history at the international tournament at Qatar"
+    "summary_en": "The devils will seek to make history at the international tournament at Qatar",
+    "resumen": "Toluca: esta es la cantidad de dinero que podrían ganar en premios en la Copa Intercontinental, donde los Diablos buscarán hacer historia en el torneo internacional en Catar."
   },
   {
     "title": "¿Cómo armar un itinerario en Los Cabos? La IA facilita las decisiones durante el viaje",
@@ -409,7 +442,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 15:22",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ntJWJBdKQQ27wgxFVnZyOhuYOE4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/NAMU2SFF55BDDAIYM5HY56BD2E.jpg",
-    "title_en": "How to set up an itinerary at Los Cabos? The IA facilitates decisions while travelling"
+    "title_en": "How to set up an itinerary at Los Cabos? The IA facilitates decisions while travelling",
+    "resumen": "¿Cómo armar un itinerario en Los Cabos? La inteligencia artificial facilita las decisiones durante el viaje."
   },
   {
     "title": "Salario mínimo de 10 mil 588 pesos en 2027; ¿cuánto recibirás realmente al mes tras impuestos y deducciones?",
@@ -420,7 +454,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:20",
     "image": "https://www.eluniversal.com.mx/resizer/v2/QG3FDTB34BGLDOR3UITRAE35XI.png?auth=588cdfd3329f3074e0f3906d162e7caa5126b43a53934286cab84ba970d35e8a&smart=true&width=500",
     "title_en": "A minimum wage of 10,000 588 pesos in 2027, how much will you actually get a month after taxes and deductions?",
-    "summary_en": "The wage increase of 10.5% for the general area and 5% for the north border exceeds the barrier of 10,000 pesos per month"
+    "summary_en": "The wage increase of 10.5% for the general area and 5% for the north border exceeds the barrier of 10,000 pesos per month",
+    "resumen": "El salario mínimo será de 10 mil 588 pesos en 2027: ¿cuánto recibirás realmente al mes tras impuestos y deducciones? El incremento del 10.5% para la zona general y del 5% para la frontera norte supera la barrera de los 10 mil pesos mensuales."
   },
   {
     "title": "Los Cabos incorpora un concierge digital a su oferta de servicios turísticos",
@@ -430,7 +465,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Tecnología",
     "date": "2026-12-07 15:18",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/AqL0WDcTLUU7zZOBbQa4ohpIudQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/6MNTZB2I2NF2DIVOOJHIMU5FXM.jpg",
-    "title_en": "The Cabos incorporates a digital concierge to your offer of tourist services"
+    "title_en": "The Cabos incorporates a digital concierge to your offer of tourist services",
+    "resumen": "Los Cabos incorpora un concierge digital a su oferta de servicios turísticos."
   },
   {
     "title": "Gira de Luis Miguel 2027: fechas oficiales en Monterrey, Guadalajara, Puebla y tres estados más",
@@ -441,7 +477,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:18",
     "image": "https://www.infobae.com/resizer/v2/4TK3CSGYF5AAXK4MR7WS32T2CE.png?auth=31fc13885f4d35b44cea49a188ed1fb41fd6d5bb98112fdc8cad4a09e0e039b7&smart=true&width=1600&height=900",
     "title_en": "Tour of Luis Miguel 2027: official dates at Monterrey, Guadalajara, Puebla and three more states",
-    "summary_en": "The interpreter confirmed eight concerts in Mexico between June and July 2027 before continuing to the U.S. and South America"
+    "summary_en": "The interpreter confirmed eight concerts in Mexico between June and July 2027 before continuing to the U.S. and South America",
+    "resumen": "Gira de Luis Miguel 2027: fechas oficiales en Monterrey, Guadalajara, Puebla y tres estados más, con ocho conciertos confirmados en México entre junio y julio de 2027 antes de continuar hacia Estados Unidos y Sudamérica."
   },
   {
     "title": "Qué autos descansan por el Hoy No Circula de este 8 de diciembre en CDMX y Edomex",
@@ -452,7 +489,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:18",
     "image": "https://www.infobae.com/resizer/v2/6OET5AKST5COPAXHDQVTH7K3C4.jpg?auth=10e1519d97fe6fe36c9e5ff49567f2ea1ddda3b77b1df51eeb709298cf36870d&smart=true&width=1920&height=1080",
     "title_en": "What cars have been resting for today's No Circulates of this December 8 at CDMX and Edomex",
-    "summary_en": "Whether or not a car moves this Tuesday in Mexico City and its conurban area as well as in the valleys of Toluca and Santiago Tianguistenco depends on his hologram and his plate's completion"
+    "summary_en": "Whether or not a car moves this Tuesday in Mexico City and its conurban area as well as in the valleys of Toluca and Santiago Tianguistenco depends on his hologram and his plate's completion",
+    "resumen": "Qué autos descansan por el Hoy No Circula de este 8 de diciembre en la CDMX y el Edomex: que un automóvil circule o no este martes depende de su holograma y de la terminación de su placa."
   },
   {
     "title": "Peso mexicano se deprecia frente al dólar; registra nuevo mínimo anual",
@@ -463,7 +501,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:17",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/12/6af60cb46f9a8.webp",
     "title_en": "Mexican Peso Depreciates versus The Dollar and Reforms New Annual Minimum",
-    "summary_en": "The weight lost ground with performance contrary to their peers from the region while operators were preparing for Wednesday's Fed decision."
+    "summary_en": "The weight lost ground with performance contrary to their peers from the region while operators were preparing for Wednesday's Fed decision.",
+    "resumen": "El peso mexicano se depreció frente al dólar y registró un nuevo mínimo anual, con un desempeño contrario al de sus pares de la región, mientras los operadores se preparaban para la decisión de la Fed del miércoles."
   },
   {
     "title": "Salinas Pliego propone subir más de 60% el salario mínimo; señala que el gobierno \"les regatea un 10%\"",
@@ -474,7 +513,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:16",
     "image": "https://www.eluniversal.com.mx/resizer/v2/MAKYISHD2VHMNC72O2QEDPPHHY.jpg?auth=ba87e0faf6dc382d0e1593fbec5995b0be3385800dec95dfdd3439b808d6c01e&smart=true&width=500",
     "title_en": "Salinas Pliego propose to raise more than 60% of the minimum wage and indicates that the government \"regates them by 10%\"",
-    "summary_en": "Through platform X, the founder of Grupo Salinas stated that \"anything's possible if the tax burden goes down to employment\""
+    "summary_en": "Through platform X, the founder of Grupo Salinas stated that \"anything's possible if the tax burden goes down to employment\"",
+    "resumen": "Salinas Pliego propone subir más de 60% el salario mínimo: por medio de X, el fundador de Grupo Salinas aseguró que 'todo es posible si se baja la carga fiscal al empleo'."
   },
   {
     "title": "Precio del euro hoy en México: cotización de cierre del 7 de diciembre",
@@ -485,7 +525,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:16",
     "image": "https://www.infobae.com/resizer/v2/SECPEQ3UEBEPTO5YTGXHZONXVI.jpg?auth=a60350129f91e378d96790852b7884fc2c37d962671cef376b5cbfad9b031a16&smart=true&width=1920&height=1080",
     "title_en": "Euro prices today in Mexico: closing quote of December 7",
-    "summary_en": "That was the conduct of the main European currency during the final minutes of the sitting"
+    "summary_en": "That was the conduct of the main European currency during the final minutes of the sitting",
+    "resumen": "Precio del euro hoy en México: la cotización de cierre del 7 de diciembre y el comportamiento de la principal moneda europea durante los últimos minutos de la sesión."
   },
   {
     "title": "Activan doble alerta por frío en CDMX; siete alcaldías esperan heladas para la mañana del martes",
@@ -496,7 +537,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:03",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ZOFBZRDO65CBHGFOAFZEWENKA4.jpeg?auth=ec95fbf2ddf8f5e1baed8cd6b557ef34f4cffbf52c538efdb9a88971210b2d1d&smart=true&width=500",
     "title_en": "Double cold alert activated at CDMX and seven mayors are expecting frost by Tuesday morning",
-    "summary_en": "A minimum temperature of between 1 and 3 ° Celsius is foreseen for demarcations with an orange alert"
+    "summary_en": "A minimum temperature of between 1 and 3 ° Celsius is foreseen for demarcations with an orange alert",
+    "resumen": "Activaron la doble alerta por frío en la CDMX: siete alcaldías esperan heladas para la mañana del martes, con temperaturas mínimas de entre 1 y 3 grados Celsius en las demarcaciones con alerta naranja."
   },
   {
     "title": "Admiten a trámite amparo de Inés Gómez Mont contra su extradición de España a México",
@@ -520,7 +562,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 15:02",
     "image": "",
     "title_en": "Mexico will have a $990 million solar mega-project: will be in Campeche and will have giant batteries",
-    "summary_en": "Mexico wants better use of the energy of the sun to produce electricity. Nevertheless, solar panels have a limitation: at night they stop generating energy and, during cloudy days, their production decreases. One alternative to solving this problem is to use batteries to save electricity for as long as..."
+    "summary_en": "Mexico wants better use of the energy of the sun to produce electricity. Nevertheless, solar panels have a limitation: at night they stop generating energy and, during cloudy days, their production decreases. One alternative to solving this problem is to use batteries to save electricity for as long as...",
+    "resumen": "México tendrá un megaproyecto solar de 990 millones de dólares en Campeche, con baterías gigantes: el país quiere aprovechar mejor la energía del sol para producir electricidad, aunque los paneles tienen una limitación cuando llega la noche o en días nublados."
   },
   {
     "title": "Sedema clausura inmueble en Benito Juárez por derribo ilegal de árbol hule; investigan tala sin autorización",
@@ -531,7 +574,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 14:59",
     "image": "https://www.eluniversal.com.mx/resizer/v2/FSYY3IPARRBQLBAKDLZ2N5H4CY.jpeg?auth=31d25dd569dcc02eadaf6171ddca36f844205631faf865b22ab9ccb1e5b2e224&smart=true&width=500",
     "title_en": "Sedema housing closure at Benito Juárez for illegal dueling of the Hule tree and investigate logging without permission",
-    "summary_en": "The Unit placed complete temporary closure seals at a place at Sánchez Azcona 1510, after confirming that it had no permits to have an impact on forests and to conduct works."
+    "summary_en": "The Unit placed complete temporary closure seals at a place at Sánchez Azcona 1510, after confirming that it had no permits to have an impact on forests and to conduct works.",
+    "resumen": "La Sedema clausuró un inmueble en Benito Juárez por el derribo ilegal de un árbol hule: la dependencia colocó sellos de clausura temporal total en un predio de la calle Sánchez Azcona 1510, luego de confirmar que no contaba con permisos para afectar el arbolado ni realizar obras."
   },
   {
     "title": "Peso ‘se resbala’ en semana de la Fed: Así cierra ante el dólar",
@@ -555,7 +599,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 14:55",
     "image": "https://www.eluniversal.com.mx/resizer/v2/BDBYLIA5HBDXRCBOUTDLFRBEEY.jpg?auth=153eb370025d583bda37e2032f29a0e1fa29833df1a4a1597904130820d14709&smart=true&width=500",
     "title_en": "CDMX Citizens's Board issues recommendations to avoid holiday robberies and receives 543 reports",
-    "summary_en": "In a statement, the Citizens's Council recommends that people get out of their holidays during this season and have their travel plans closed."
+    "summary_en": "In a statement, the Citizens's Council recommends that people get out of their holidays during this season and have their travel plans closed.",
+    "resumen": "El Consejo Ciudadano de la CDMX emitió recomendaciones para evitar robos en vacaciones, tras recibir 543 reportes: recomendó a quienes saldrán de vacaciones en esta temporada decembrina mantener en privado sus planes de viaje."
   },
   {
     "title": "Monreal lanza mensaje a la oposición por la sobrerrepresentación y descarta que sus protestas tengan efecto",
@@ -566,7 +611,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 14:55",
     "image": "https://www.infobae.com/resizer/v2/A4RGG7QCGREKHLMGMYGBP43GZI.png?auth=6019fbcb393b6373e98f2c9d8ddf11965e7a9bfc2595299f8b5f7d34deb36aa7&smart=true&width=2752&height=1536",
     "title_en": "Monreal's message to opposition for overrepresentation and challenges his protests to have an effect",
-    "summary_en": "Morena's coordinator in San Lazaro stated that opposition mobilizations will not change the Constitution through political pressures"
+    "summary_en": "Morena's coordinator in San Lazaro stated that opposition mobilizations will not change the Constitution through political pressures",
+    "resumen": "Monreal lanzó un mensaje a la oposición por la sobrerrepresentación y descartó que sus protestas tengan efecto: el coordinador de Morena en San Lázaro aseguró que las movilizaciones opositoras no cambiarán la Constitución mediante presiones políticas."
   },
   {
     "title": "Matan a trabajador de la Secretaría de Salud cerca de una primaria en Escuinapa, Sinaloa",
@@ -577,7 +623,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 14:55",
     "image": "",
     "title_en": "Health Secretary's Workers Kill close to Primary at Escuinapa, Sinaloa",
-    "summary_en": "_ A worker from the Health Secretariat was killed inside the office of the Sixth Health Court in Escuinapa, Sinaloa. The assault occurred in the area of Vectores and generated moments of alarm at a nearby primary school, where students and teachers sought refuge at listening to the shots. According to information [...]"
+    "summary_en": "_ A worker from the Health Secretariat was killed inside the office of the Sixth Health Court in Escuinapa, Sinaloa. The assault occurred in the area of Vectores and generated moments of alarm at a nearby primary school, where students and teachers sought refuge at listening to the shots. According to information [...]",
+    "resumen": "Matan a un trabajador de la Secretaría de Salud cerca de una primaria en Escuinapa, Sinaloa: la víctima fue asesinada dentro de las oficinas de la Sexta Jurisdicción Sanitaria, y la agresión ocurrió en el área de Vectores."
   },
   {
     "title": "Los mejores memes que dejó el despido de la joven de Farmacias Guadalajara tras el video viral de la broma a Ferrero Roche",
@@ -601,7 +648,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 14:47",
     "image": "https://www.eluniversal.com.mx/resizer/v2/PLKPPUMP4BBFTOBDIVLKAT5FKM.jpg?auth=2eefebe1307b0960dca563f144fa6e774457a48f034c1872a95fc849ec24f77e&smart=true&width=500",
     "title_en": "Data Civil challenges a reduction in homicide with Sheinbaum and an actual decline by 2025 would be 14.3% and not 53%",
-    "summary_en": "Homicides account for just 20% of officially registered violence in Mexico and 80% are non-lethal attacks reported by the Health Secretariat"
+    "summary_en": "Homicides account for just 20% of officially registered violence in Mexico and 80% are non-lethal attacks reported by the Health Secretariat",
+    "resumen": "Data Cívica cuestiona la reducción de homicidios con Sheinbaum: la baja real en 2025 sería de 14.3%, según sus cálculos, y los homicidios representan apenas 20% de los actos violentos registrados oficialmente en México."
   },
   {
     "title": "Aplazan audiencia de Michelle Núñez, alcaldesa de Valle de Bravo, acusada de extorsión",
@@ -612,7 +660,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 14:43",
     "image": "",
     "title_en": "Hearing of Michelle Núñez, Mayor of Valle de Bravo, accused of extortion",
-    "summary_en": "MÉRID.- The hearing against Michelle Núñez, mayor of Valle de Bravo, Mexico, was postponed to tomorrow Tuesday. The civil servants are currently in informal pretrial detention at the Santiaguito prison while they face an indictment for the alleged crime of aggravated extortion. During the procedure, the General Prosecutor's Office of..."
+    "summary_en": "MÉRID.- The hearing against Michelle Núñez, mayor of Valle de Bravo, Mexico, was postponed to tomorrow Tuesday. The civil servants are currently in informal pretrial detention at the Santiaguito prison while they face an indictment for the alleged crime of aggravated extortion. During the procedure, the General Prosecutor's Office of...",
+    "resumen": "Aplazaron la audiencia de Michelle Núñez, alcaldesa de Valle de Bravo, acusada de extorsión: la audiencia contra la presidenta municipal se aplazó para mañana martes y la funcionaria permanece en prisión preventiva oficiosa en el penal de Santiaguito."
   },
   {
     "title": "Dos hombres son asesinados a balazos en Escuinapa, Sinaloa; ataques ocurrieron con horas de diferencia",
@@ -623,7 +672,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 14:42",
     "image": "https://www.eluniversal.com.mx/resizer/v2/65B7QRKVKJCHHG4DHJ4D2ZFPOY.jpg?auth=ad2d093a04991cb34fb55347fe262c47001f73f453d8c1093a90b5e75bdd1349&smart=true&width=500",
     "title_en": "Two men are killed with bullets at Escuinapa, Sinaloa and have been killed with hours of difference.",
-    "summary_en": "The police and the army have been at their place but have been unable to track down the alleged aggressors of the health area officer"
+    "summary_en": "The police and the army have been at their place but have been unable to track down the alleged aggressors of the health area officer",
+    "resumen": "Dos hombres fueron asesinados a balazos en Escuinapa, Sinaloa, en ataques que ocurrieron con horas de diferencia: elementos de la policía estatal y del ejército acudieron al lugar, sin lograr localizar a los presuntos agresores del funcionario del área de salud."
   },
   {
     "title": "Gilberto Mora disfruta concierto de Grupo Firme en Chiapas; se vuelve viral por tomar solo agua",
@@ -633,7 +683,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 14:42",
     "image": "https://www.eluniversal.com.mx/resizer/v2/XPXM6OZ4KZGWRHVSLU3H4DZ7L4.jpg?auth=5b8929a1826343dc6554dddd1df5c612241ec60a9ca1a6e00ab05604ea253a0e&smart=true&width=500",
-    "title_en": "Gilberto Mora enjoys Grupo Firme concert in Chiapas and becomes viral with water"
+    "title_en": "Gilberto Mora enjoys Grupo Firme concert in Chiapas and becomes viral with water",
+    "resumen": "Gilberto Mora disfruta un concierto de Grupo Firme en Chiapas y se vuelve viral por tomar solo agua."
   },
   {
     "title": "Metro CDMX normaliza servicio en Línea A tras revisión programada de catenaria; cuatro estaciones suspendieron operaciones temporalmente",
@@ -644,7 +695,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 14:39",
     "image": "https://www.eluniversal.com.mx/resizer/v2/VMVVQTSVJNE2HNMLPIXFIPQ6HY.jpeg?auth=566a177e298495dbb3b775e3f29067d72bb9cd9da178466c386894c50676d797&smart=true&width=500",
     "title_en": "CDMX Metro normalizes online service A after scheduled catenaria review and four stations temporarily suspended operations",
-    "summary_en": "The ETC reported that trains moved again from pantlan to La Paz in both ways"
+    "summary_en": "The ETC reported that trains moved again from pantlan to La Paz in both ways",
+    "resumen": "El Metro CDMX normalizó el servicio en la Línea A tras una revisión programada de catenaria: el STC informó que los trenes circulaban nuevamente de Pantitlán a La Paz en ambos sentidos, luego de que cuatro estaciones suspendieron operaciones temporalmente."
   },
   {
     "title": "¿Dónde tramitar la licencia de conducir del Edomex en diciembre 2026?; agenda de unidades móviles",
@@ -655,7 +707,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 14:39",
     "image": "https://www.eluniversal.com.mx/resizer/v2/AQ66ZQLGINAUDFZFSELJYP7KFQ.jpg?auth=6bbb7698804b5e8eb579408fab28f79b8ea8fb5ef7be063688623fea95ed8b49&smart=true&width=500",
     "title_en": "Where to process the Edomex driver's license in December 2026?",
-    "summary_en": "Know about this December's mobile program to process Edomex's first driving license or request its renewal and replacement"
+    "summary_en": "Know about this December's mobile program to process Edomex's first driving license or request its renewal and replacement",
+    "resumen": "¿Dónde tramitar la licencia de conducir del Edomex en diciembre de 2026? Conoce la agenda de unidades móviles de este mes para tramitarla por primera vez o solicitar su renovación y reposición."
   },
   {
     "title": "EEUU pide no enviar inspectores de aguacate por inseguridad en Michoacán y exportaciones podrían detenerse",
@@ -666,7 +719,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 14:38",
     "image": "https://www.infobae.com/resizer/v2/BYUYRUS7OVDXFD6KN74DZKDOIE.JPG?auth=3226a6c879ce06b7e4c78534562305462a49fb2e0b06719741462c72f23fa7ac&smart=true&width=6000&height=4000",
     "title_en": "The U.S. asks to avoid sending avocado inspectors for insecurity at Michoacan and exports could stop",
-    "summary_en": "Following mobilization in Western Michoacan, the measure requested by the US means that inspections of shipments and export and production are stopped"
+    "summary_en": "Following mobilization in Western Michoacan, the measure requested by the US means that inspections of shipments and export and production are stopped",
+    "resumen": "Estados Unidos pidió no enviar inspectores de aguacate por la inseguridad en Michoacán y las exportaciones podrían detenerse: tras las movilizaciones en el occidente del estado, la medida implica que se detienen las inspecciones de los embarques, así como la exportación y producción."
   },
   {
     "title": "CDMX coloca ‘Bono Rosa’, el primer con perspectiva de género en México; financiará líneas del Cablebús",
