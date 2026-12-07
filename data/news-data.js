@@ -6,7 +6,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.elfinanciero.com.mx/cdmx/2026/12/07/cdmx-coloca-bono-rosa-el-primer-con-perspectiva-de-genero-en-mexico-financiara-lineas-del-cablebus/",
     "category": "Estados",
     "date": "2026-12-07 14:36",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/5MuvRHHUwvJQp_8qC1bY00hd99Q=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/TSA7XB2EXRFCXAHB6N243FHEFE.jpeg"
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/5MuvRHHUwvJQp_8qC1bY00hd99Q=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/TSA7XB2EXRFCXAHB6N243FHEFE.jpeg",
+    "resumen": "La Ciudad de México hizo historia en el mercado financiero: colocó un Bono Rosa por 3 mil 400 millones de pesos, el primer papel con perspectiva de género en América Latina y el primero con etiqueta R en la historia del mercado de capitales mexicano. El dinero no se quedará en las oficinas de gobierno: financiará la construcción de las líneas 5 y 6 del Cablebús, dos obras pensadas desde su diseño para que las mujeres viajen más seguras y pierdan menos tiempo en el trayecto.\n\nEl anuncio se hizo durante la ceremonia del campanazo de la emisión en la Bolsa Mexicana de Valores, donde el secretario de Administración y Finanzas capitalino, Juan Pablo de Botton Falcón, reveló que la demanda fue mucho mayor de lo esperado: los inversionistas ofrecieron 7 mil 650 millones de pesos, es decir, 2.25 veces el monto de la emisión. El bono se colocó a un plazo de 10 años y, según el funcionario, la respuesta del mercado muestra el interés que existe por instrumentos sostenibles con perspectiva de género, además de permitirle a la ciudad obtener mejores condiciones financieras. La operación forma parte de una estrategia que busca invertir más mientras la deuda pública se reduce en términos reales: para 2027 se prevé una baja de 9.3 por ciento, y el paquete fiscal de ese año contempla un incremento de 58 por ciento en la inversión respecto a 2024, el monto más alto entre todos los estados del país.\n\nLa jefa de Gobierno, Clara Brugada, explicó que las dos nuevas líneas del Cablebús incorporarán la perspectiva de género en cada detalle. La línea 5, que será el teleférico más largo del mundo, conectará las zonas altas de La Magdalena Contreras con el Metro Mixcoac, mientras que la línea 6 acercará Milpa Alta a Tláhuac y reducirá más de 50 por ciento los tiempos de traslado. Ambas tendrán senderos iluminados hacia las estaciones, botones de auxilio, salas de lactancia y otros servicios vinculados con el sistema público de cuidados. La mandataria puso el acento en un problema poco visible: casi 3 millones de mujeres, más de la mitad de las mujeres de la ciudad, sufren pobreza de tiempo, y quienes viven en las periferias o en las zonas más alejadas la padecen doblemente.\n\nEl presidente del Grupo Bolsa Mexicana de Valores, Marco Martínez Gavica, recordó que desde su primera incursión en 2003 el Gobierno capitalino ha colocado más de 39 mil millones de pesos a través de 22 emisiones, recursos que han respaldado obras de la vida cotidiana como el Metrobús, la infraestructura de agua potable, el tratamiento de aguas residuales y el alumbrado público. Por su parte, la subsecretaria de Hacienda, María del Carmen Bonilla, destacó que el bono muestra cómo el mercado de valores puede financiar proyectos públicos que incorporan la perspectiva de género desde su diseño, y recordó que en el presupuesto de 2027 el Anexo Transversal de Género incluye 636 mil 100 millones de pesos de gasto en beneficio de las mujeres."
   },
   {
     "title": "PAN CDMX anuncia 18 propuestas para modificar la Ley de Rentas Justas; advierte riesgos para propietarios e inquilinos",
@@ -15,7 +16,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/metropoli/pan-cdmx-anuncia-18-propuestas-para-modificar-la-ley-de-rentas-justas-advierte-riesgos-para-propietarios-e-inquilinos/",
     "category": "Estados",
     "date": "2026-12-07 14:33",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/TS4MVLOS3FEMLMTX4NJ3BCJTRA.jpeg?auth=6969f8bae19bfb2baddba413c95751a8de0618c6fbd5dcf89c1669787d857ef3&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/TS4MVLOS3FEMLMTX4NJ3BCJTRA.jpeg?auth=6969f8bae19bfb2baddba413c95751a8de0618c6fbd5dcf89c1669787d857ef3&smart=true&width=500",
+    "resumen": "El PAN en la Ciudad de México puso sobre la mesa 18 propuestas para modificar la Ley de Rentas Justas, la norma que regula los alquileres de vivienda en la capital, y advirtió que, tal como está planteada, la ley puede traer riesgos tanto para los propietarios como para los inquilinos. La bancada panista no se limita a criticar: presenta un paquete de cambios con el que busca corregir lo que considera los puntos débiles de la regulación y abrir una discusión que, hasta ahora, se ha movido más en el terreno de las posturas que en el de las soluciones concretas.\n\nEntre los planteamientos que destacan están los incentivos fiscales para los arrendadores, los apoyos dirigidos a las personas jóvenes y los programas de vivienda temporal. La lógica detrás de estas ideas es clara: si rentar una vivienda se vuelve un negocio riesgoso o poco atractivo para quien tiene un inmueble, muchos propietarios pueden optar por no rentarlo, y eso termina reduciendo la oferta y encareciendo lo que queda disponible. Al mismo tiempo, los jóvenes son uno de los grupos que más batallan para rentar en la capital, porque los requisitos —aval, depósitos, comprobantes de ingresos— suelen estar fuera de su alcance, y la vivienda temporal puede ser una salida para quienes llegan a la ciudad por trabajo o estudio y necesitan una opción intermedia.\n\nEl debate de fondo es uno de los más sensibles de la capital. Vivir de renta en la Ciudad de México se ha vuelto cada vez más caro, y cualquier intento de ponerle límites a los alquileres toca intereses encontrados: por un lado, los inquilinos que necesitan protección frente a aumentos abruptos y desalojos; por el otro, los propietarios que temen que la regulación les quite margen y prefieren dejar sus inmuebles vacíos o sacarlos del mercado formal. La ley nació con la intención de equilibrar esa balanza, pero su aplicación ha generado dudas y resistencias, y cada partido la mira con lentes distintos.\n\nCon estas 18 propuestas, el PAN busca incidir en una norma que afecta a millones de personas que viven de renta en la capital y a miles de propietarios que dependen de ese ingreso. La discusión apenas empieza: las propuestas tendrán que pasar por el análisis legislativo, donde chocarán con las visiones de otras fuerzas políticas y con la postura del gobierno capitalino. Lo que está en juego no es menor: definir si la regulación de las rentas protege de verdad a quien renta sin espantar a quien pone su vivienda en alquiler, y si la ciudad es capaz de ofrecer opciones reales para quienes hoy no encuentran dónde vivir a un precio que puedan pagar."
   },
   {
     "title": "Admiten a trámite amparo de Inés Gómez Mont contra su extradición de España a México",
@@ -24,7 +26,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.elfinanciero.com.mx/espectaculos/2026/12/07/admiten-a-tramite-amparo-de-ines-gomez-mont-contra-la-extradicion-de-espana-a-mexico/",
     "category": "Estados",
     "date": "2026-12-07 14:28",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ufjUT01iTNR5N06Eo8cPRL5QRmo=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/AHFBVGM22RFXLM2OSG7PZANVOE.jpg"
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ufjUT01iTNR5N06Eo8cPRL5QRmo=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/AHFBVGM22RFXLM2OSG7PZANVOE.jpg",
+    "resumen": "La batalla legal de Inés Gómez Mont dio un giro este lunes 7 de diciembre: un juez federal admitió a trámite el amparo que la exconductora promovió contra su extradición a México desde España, y además le concedió una suspensión provisional que, sin embargo, no la libra de una posible detención. La decisión marca un nuevo capítulo en uno de los casos más seguidos de los últimos años, en el que la presentadora enfrenta acusaciones por delincuencia organizada, operaciones con recursos de procedencia ilícita y defraudación fiscal.\n\nEl juez Carlos Alberto Rico Mondragón, titular del Juzgado Primero de Distrito en Materia Penal en la Ciudad de México, notificó que admitió el juicio de amparo 1382/2026, promovido contra todas las etapas del procedimiento de extradición, incluida la solicitud de detención provisional con fines de extradición y las medidas precautorias. La exconductora de Ventaneando había presentado la demanda desde el pasado 27 de noviembre, pero fue hasta este lunes cuando se notificó oficialmente su admisión, porque el juzgador previamente pidió a su defensa aclarar algunos puntos de la demanda. La suspensión provisional tiene un alcance limitado: si el delito por el que se emitió la orden amerita prisión preventiva oficiosa, la suspensión solo producirá que, una vez detenida, quede a disposición del juzgado en lo referente a su libertad; si el delito no amerita esa medida, la libraría de la detención, pero para ello debe pagar una garantía de 8 mil 500 pesos y presentarse personalmente ante el juez que autorizó su detención.\n\nEl caso no se agota en este amparo. De acuerdo con La Jornada, Gómez Mont presentó un segundo amparo ante una posible orden de un juez para que uno de sus inmuebles en la Ciudad de México sea cateado y asegurado. Esa demanda también fue promovida el 27 de noviembre, fue admitida por el juez Julio César Molina García y ya tiene fecha de audiencia constitucional: el 21 de enero a las 10:00 de la mañana, cuando se determinará si se concede o no la medida. La Fiscalía General de la República sostiene que la exconductora participó en una red que habría desviado más de 3 mil millones de pesos del erario federal mediante contratos vinculados con la Secretaría de Gobernación y empresas fachada, y afirma que sus cuentas personales recibieron 178 millones 723 mil 428.06 pesos provenientes de empresas presuntamente utilizadas para ocultar el origen ilícito del dinero.\n\nGómez Mont, quien tras su deportación a España reapareció en redes sociales, defendió su inocencia y aseguró que el caso fue fabricado y que la utilizaron como trofeo fiscal por su exposición pública y por los estereotipos asociados con su imagen. A través de su cuenta de X compartió un análisis elaborado con inteligencia artificial que, según ella, señala inconsistencias en los cálculos de los recursos que habría recibido. Su mensaje fue directo: lo que se exhibe es la fragilidad y la manipulación con que se fabricó el caso en su contra, y aun corregida la cifra, rechaza la acusación. Ahora será el Poder Judicial el que determine, paso a paso, si la extradición avanza o si los amparos le dan un respiro en un proceso que todavía tiene mucho camino por delante."
   },
   {
     "title": "Detienen a colaborador de Andrea Chávez en Chihuahua por presuntos vínculos con delincuencia organizada",
@@ -33,7 +36,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/07/detienen-a-colaborador-de-andrea-chavez-en-chihuahua-por-presuntos-vinculos-con-delincuencia-organizada/",
     "category": "Estados",
     "date": "2026-12-07 14:28",
-    "image": "https://www.infobae.com/resizer/v2/IZA4D3MFSRERNDBLFMS256FZFE.jpg?auth=1b36b46fb09dc4c83a814bcfbb2c94ef7743f8a9ae75de91d4197b421ca02ec5&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/IZA4D3MFSRERNDBLFMS256FZFE.jpg?auth=1b36b46fb09dc4c83a814bcfbb2c94ef7743f8a9ae75de91d4197b421ca02ec5&smart=true&width=1920&height=1080",
+    "resumen": "La mañana de este lunes 7 de diciembre, un operativo federal sacudió a Ciudad Juárez, Chihuahua: fue detenido un presunto colaborador de la senadora con licencia de Morena, Andrea Chávez Treviño, durante una intervención relacionada con una investigación por delincuencia organizada y tráfico de personas. El arresto ocurrió en un domicilio de la colonia Bellavista, al sur de la ciudad fronteriza, y habría sido realizado por elementos de la Fiscalía General de la República en coordinación con personal de la Secretaría de Seguridad y Protección Ciudadana, según los primeros reportes difundidos por medios locales y el periodista Luis Chaparro.\n\nEl detenido fue identificado de manera preliminar como Bryan B. Y., quien anteriormente se habría desempeñado como bombero y después como asistente de la legisladora chihuahuense. Las versiones periodísticas también señalan que sería hijo de un exfuncionario del gobierno municipal de Ciudad Juárez. De acuerdo con la información disponible, las acciones federales estarían relacionadas con una presunta red de tráfico de personas y delincuencia organizada, aunque los reportes iniciales no permiten establecer con precisión cuántas personas fueron detenidas ni cuáles fueron las circunstancias específicas de la intervención. También se ha señalado que el operativo habría incluido la detención de otras personas, sin que se haya precisado el número de involucrados ni sus identidades.\n\nHasta el momento, las autoridades no han emitido información oficial que confirme los detalles del arresto, los delitos que se le imputan al detenido o su situación jurídica. Tampoco se ha precisado si Bryan B. Y. fue presentado ante alguna autoridad judicial ni cuáles son las imputaciones formales en su contra. La Fiscalía General de la República y la Secretaría de Seguridad y Protección Ciudadana no han dado a conocer un comunicado que confirme los detalles, por lo que la información disponible se limita a las versiones periodísticas y a los reportes que circularon en redes sociales durante la mañana.\n\nLa legisladora, quien cuenta con licencia como senadora y se desempeña como coordinadora municipal de Morena en Ciudad Juárez, no ha sido señalada oficialmente como participante en los hechos investigados, y los reportes tampoco establecen que exista una investigación en su contra relacionada con la detención de su presunto colaborador. Tampoco se ha difundido una postura pública de Andrea Chávez respecto al caso. Las acusaciones contra el presunto detenido no constituyen una determinación de culpabilidad: su situación deberá ser definida por las autoridades competentes conforme avance el procedimiento. Por ahora, el caso permanece a la espera de una confirmación oficial que permita conocer los detalles de la detención y el alcance real de las investigaciones en Ciudad Juárez."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy lunes 7 de diciembre?: retrasos en la Línea A tras revisión de catenarias",
@@ -55,7 +59,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/capital-humano/salario-minimo-2027-rebasara-primera-vez-10-000-pesos-mensuales-20261207-847704.html",
     "category": "Economía",
     "date": "2026-12-07 14:26",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b170c201765b.png"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b170c201765b.png",
+    "resumen": "Por primera vez en la historia, el salario mínimo en México superará los 10 mil pesos mensuales: a partir del 1 de enero de 2027 aumentará 10.5 por ciento y se ubicará en 348.12 pesos diarios, equivalentes a 10,588.65 pesos mensuales. El incremento fue aprobado por unanimidad por el Consejo de Representantes de la Comisión Nacional de los Salarios Mínimos, la Conasami, tras 10 días de sesión permanente, un acuerdo que llegó por consenso entre el gobierno, los empresarios y los representantes sindicales. En la Zona Libre de la Frontera Norte el aumento será de 5 por ciento, con lo que el salario llegará a 462.91 pesos diarios, equivalentes a 14,080.18 pesos mensuales.\n\nCon este ajuste, el salario mínimo acumulará nueve años consecutivos de incrementos de dos dígitos y un crecimiento real superior a 170 por ciento respecto a los 88.36 pesos diarios que se pagaban en 2018. La cifra que más dice sobre el cambio es esa: en menos de una década, el piso salarial del país se multiplicó casi por cuatro en términos reales, una recuperación que ningún otro periodo reciente había logrado. Durante la administración de Claudia Sheinbaum los aumentos han sido más moderados que en años anteriores, con la meta de alcanzar 2.5 canastas básicas para 2030. En la frontera norte esa meta ya se superó: la remuneración de la zona ya rebasa las 2.5 canastas básicas, por lo que la política salarial busca ahora conservar su poder adquisitivo y evitar efectos negativos en la generación de empleo.\n\nLa organización Acción Ciudadana Frente a la Pobreza considera viable continuar recuperando el poder adquisitivo del salario mínimo mediante incrementos graduales, cuidadosos y diferenciados, y señala que los aumentos contribuyeron a reducir la pobreza laboral y elevar los ingresos de los trabajadores formales, sin evidencias de efectos en la inflación o de un incremento en la informalidad. Es un punto clave del debate, porque durante años se advirtió que subir el salario mínimo dispararía los precios y el trabajo informal, algo que, según esta organización, no se ha materializado.\n\nEl anuncio también abre preguntas prácticas para millones de trabajadores: cuánto verán reflejado en su primer pago de 2027, qué pasa con quienes ganan un poco más que el mínimo y cómo se ajustarán los impuestos sobre ese nuevo ingreso. El sector empresarial, por su parte, ya puso sobre la mesa su propio pero: la Coparmex pidió revisar el impacto del ISR en los ingresos de los trabajadores y los costos para las empresas. El aumento entra en vigor el primer día del año, una vez publicado en el Diario Oficial de la Federación, y con él se cierra un ciclo de nueve años en los que el salario mínimo dejó de ser un monto simbólico para convertirse en una herramienta real de recuperación del poder de compra de quienes menos ganan."
   },
   {
     "title": "Deshabilitan inmueble destinado a un laboratorio de drogas sintéticas en Cuautepec, Hidalgo; aseguran 15 tanques de gas LP y maquinaria industrial",
@@ -599,7 +604,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 12:17",
     "image": "https://www.eluniversal.com.mx/resizer/v2/UKOUYKEZKNHKBHJE42WT4OQQJA.jpg?auth=1c00f07e118a6cd06c36daf281f8abaf56463bb24a5972c1c750dfcc98a5d0db&smart=true&width=500",
     "title_en": "Unleaking catches and lesks Segiagua's worker and repairing water leak at mayor's office Benito Juárez",
-    "summary_en": "Derived from repairing work, the Secretariat reduced supply pressure"
+    "summary_en": "Derived from repairing work, the Secretariat reduced supply pressure",
+    "resumen": "Un trabajador que reparaba una fuga de agua quedó atrapado y lesionado por un deslave en la alcaldía Benito Juárez; la Secretaría redujo la presión del suministro mientras se atendía la emergencia."
   },
   {
     "title": "Desaparece la hermana Catalina Baltazar en Jalisco: Iglesia de México pide agilizar su búsqueda",
@@ -610,7 +616,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 12:15",
     "image": "https://www.infobae.com/resizer/v2/2QEAYVDWYZGPLAMOJ4F4OR5FZU.jpg?auth=6643660a3810faca7dc3210b8272c08b32b68871c41e55a20cc10e199cd6d23e&smart=true&width=1920&height=1080",
     "title_en": "Sister Catherine Baltazar's disappearance from Jalisco: Church of Mexico asks to expedite his search",
-    "summary_en": "The religious Catherine Baltazar Lucas goes missing at the New Camionera Central of San Pedro Tlaquebaque"
+    "summary_en": "The religious Catherine Baltazar Lucas goes missing at the New Camionera Central of San Pedro Tlaquebaque",
+    "resumen": "La hermana Catalina Baltazar Lucas desapareció en la Nueva Central Camionera de San Pedro Tlaquepaque, Jalisco, y la Iglesia de México pidió a las autoridades agilizar su búsqueda."
   },
   {
     "title": "Chivas vs Cruz Azul: horario confirmado para la Gran Final del Apertura 2026",
@@ -621,7 +628,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 12:10",
     "image": "https://www.infobae.com/resizer/v2/KCMZ7XEQWFD4BGM3OTDIW33GJM.png?auth=da95bdef913e4af8f90973550f0d8580056f0ebfc4b1610877748b2cc16dc6d7&smart=true&width=1672&height=941",
     "title_en": "Chivas vs. Blue Cross: confirmed schedule for the Grand End of Opening 2026",
-    "summary_en": "The once will be played at Banorte Stadium while the turn will be held at the Azteca"
+    "summary_en": "The once will be played at Banorte Stadium while the turn will be held at the Azteca",
+    "resumen": "Chivas y Cruz Azul ya tienen fecha y hora para la Gran Final del Apertura 2026: la ida se jugará en el Estadio Banorte y la vuelta en el Azteca, en una final que no se veía desde 1987."
   },
   {
     "title": "Salario mínimo 2027: ¿En cuánto queda con el aumento de 10.5% anunciado por Sheinbaum?",
@@ -632,7 +640,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 12:09",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/brN1xZGnXmhHKyertmFXSzP2ZhY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/TZH6WVROPFAM7EJXP6MOBGLJNQ.png",
     "title_en": "Minimum wage 2027: How much remains with the 10.5% increase announced by Sheinbaum?",
-    "summary_en": "Claudia Sheinbaum announced an increase of 10.5 percent to the general minimum wage by 2027, with its purchasing power growing 173 percent since 2018."
+    "summary_en": "Claudia Sheinbaum announced an increase of 10.5 percent to the general minimum wage by 2027, with its purchasing power growing 173 percent since 2018.",
+    "resumen": "El salario mínimo general subirá 10.5 por ciento en 2027 y su poder adquisitivo habrá crecido 173 por ciento desde 2018, anunció la presidenta Sheinbaum."
   },
   {
     "title": "Diputada propone hasta 5 años de cárcel para robo de medicamentos propiedad de una institución pública en México",
@@ -643,7 +652,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 12:00",
     "image": "",
     "title_en": "Reg propose up to 5 years imprisonment for drug theft owned by a public institution in Mexico",
-    "summary_en": "An initiative in the Chamber of Deputies aims at imposing up to five years of imprisonment and 500 days of fine on those who steal, divert and market medicines and inputs owned by public health institutions. If those responsible are public servants, the proposal includes their dismissal and disqualification. The..."
+    "summary_en": "An initiative in the Chamber of Deputies aims at imposing up to five years of imprisonment and 500 days of fine on those who steal, divert and market medicines and inputs owned by public health institutions. If those responsible are public servants, the proposal includes their dismissal and disqualification. The...",
+    "resumen": "Robar medicamentos de instituciones públicas de salud podría castigarse con hasta cinco años de cárcel y 500 días de multa, propone una iniciativa en la Cámara de Diputados que también endurece la sanción si quien lo hace es servidor público."
   },
   {
     "title": "Remmy Valenzuela conquista Guadalajara y anuncia conciertos en Europa, Centroamérica y Sudamérica en 2027",
@@ -654,7 +664,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:50",
     "image": "https://www.infobae.com/resizer/v2/RQNEHXZVSFC67IDANSG7DOJQQI.jpg?auth=ec7c06bcbbc59014559445f90a54ec6a69d0bc1dac5c63e8ccff00c5b764270a&smart=true&width=1920&height=1060",
     "title_en": "Remmy Valenzuela conquers Guadalajara and announces concerts in Europe, Central and South America in 2027",
-    "summary_en": "The Sinalean singer prepares an international exit after his production of two dates at the TelMex Auditorium and his production of four performances at the Palenque de las Festiestas de October"
+    "summary_en": "The Sinalean singer prepares an international exit after his production of two dates at the TelMex Auditorium and his production of four performances at the Palenque de las Festiestas de October",
+    "resumen": "Tras agotar dos fechas en el Auditorio Telmex y sumar cuatro noches en el Palenque de las Fiestas de Octubre, Remmy Valenzuela llevará su música a Europa, Centroamérica y Sudamérica en 2027."
   },
   {
     "title": "Salario mínimo 2027 superará los 10 mil y 14 mil pesos al mes: en qué estados aplica cada uno y para quiénes",
@@ -665,7 +676,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:43",
     "image": "https://www.infobae.com/resizer/v2/3PSC4CUHXBCFXIEU4PIGHBAI54.jpg?auth=4e02c7a80bc2b5705850ffef50eb1259d049190a8702c32da8225630d00761a5&smart=true&width=1920&height=1080",
     "title_en": "Minimum wage 2027 will exceed 10,000 and 14,000 pesos a month: in what states each and for whom",
-    "summary_en": "Conasami unanimously approved an annual increase to the minimum wage and entered into force on 1 January 2027 with different amounts depending on the area of the country"
+    "summary_en": "Conasami unanimously approved an annual increase to the minimum wage and entered into force on 1 January 2027 with different amounts depending on the area of the country",
+    "resumen": "El salario mínimo superará los 10 mil pesos al mes en la mayor parte del país y los 14 mil en la frontera norte: la Conasami aprobó el aumento por unanimidad y entra en vigor el 1 de enero de 2027, con montos distintos según la zona."
   },
   {
     "title": "¿En qué películas y telenovelas participó Delia Casanova? Estos son los proyectos que marcaron su trayectoria",
@@ -676,7 +688,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:42",
     "image": "https://www.infobae.com/resizer/v2/FR26KPXEOBHS7DLXFQZLSKHPHI.jpg?auth=a930726202d5302ee68325af2b3e035d8167f48132e0adcf99cd40d922dc51a7&smart=true&width=1920&height=1080",
     "title_en": "What films and soap opera did Delia Casanova play with? These are the projects that set his path",
-    "summary_en": "From the most remembered melodramas of Mexican television to films that made history at national cinema, the actress built a legacy of more than five decades"
+    "summary_en": "From the most remembered melodramas of Mexican television to films that made history at national cinema, the actress built a legacy of more than five decades",
+    "resumen": "De los melodramas más recordados de la televisión a películas que hicieron historia en el cine nacional, Delia Casanova construyó un legado de más de cinco décadas que hoy se recuerda tras su muerte."
   },
   {
     "title": "Horarios de la final: ¿Cuándo y a qué hora se juega Chivas vs. Cruz Azul en el Apertura 2026 de Liga MX?",
@@ -687,7 +700,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:34",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/dWQvLUDjG9dw50g6H9xrbuP9VwY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ATXFCA3RS5A6FENZMGDDBQIPDQ.png",
     "title_en": "Final Hours: When and at what time are you playing Chivas vs. Blue Cross at the 2026 MX League Opening?",
-    "summary_en": "Chivas and Cruz Azul face at the end of the 2026 Opening, a final that did not occur since the 1987-1987 season."
+    "summary_en": "Chivas and Cruz Azul face at the end of the 2026 Opening, a final that did not occur since the 1987-1987 season.",
+    "resumen": "Chivas y Cruz Azul se enfrentan en la final del Apertura 2026, una serie que no ocurría desde la temporada 1987: aquí están los días y horarios de los dos partidos."
   },
   {
     "title": "Legisladores estadounidenses alcanzan acuerdo sobre ley histórica en materia de seguridad aérea",
@@ -698,7 +712,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:34",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/11/17/691ba53a8fef3.jpeg",
     "title_en": "U.S. Legislators Reach Agreement on Historic Law on Air Security",
-    "summary_en": "A bipartisan group of key House and Senate legislators announced that they reached an agreement about an important air safety law that will require the use and installation of a key aircraft monitoring system."
+    "summary_en": "A bipartisan group of key House and Senate legislators announced that they reached an agreement about an important air safety law that will require the use and installation of a key aircraft monitoring system.",
+    "resumen": "Legisladores de ambos partidos en Estados Unidos alcanzaron un acuerdo sobre una ley histórica de seguridad aérea que exigirá instalar y usar un sistema clave de seguimiento de aviones."
   },
   {
     "title": "Movimiento Ciudadano abre registro de aspirantes a la gubernatura de Nuevo León; Mariana Rodríguez entre los candidatos",
@@ -709,7 +724,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:28",
     "image": "https://www.eluniversal.com.mx/resizer/v2/NFP736VDORDJLAMWANP5CJCTLE.png?auth=9b4eeeef67903529cac48278b7b0769632bcc37a6daefe0be6049f8503a8a23d&smart=true&width=500",
     "title_en": "Civil Movement Opens Retirement of Proponents to the Government of Nuevo León and will be established on February 12",
-    "summary_en": "The party will be requested to participate in the internal process, including Mariana Rodriguez, Héctor García, Félix Arratia and Raúl Lozano"
+    "summary_en": "The party will be requested to participate in the internal process, including Mariana Rodriguez, Héctor García, Félix Arratia and Raúl Lozano",
+    "resumen": "Movimiento Ciudadano abrió el registro para elegir a su aspirante a la gubernatura de Nuevo León: Mariana Rodríguez, Héctor García, Félix Arratia y Raúl Lozano figuran en el proceso interno, que se definirá el 12 de febrero."
   },
   {
     "title": "El ‘pero’ de la IP al aumento de 10.5% al salario mínimo 2027: ¿Qué ajuste fiscal piden a Sheinbaum?",
@@ -720,7 +736,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:28",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/9btJtcE43fHsAsTid_4OkZQ1tDI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/GNP24QT5GRG23H2CQBGZIQNTDA.jpg",
     "title_en": "The IP's' but 'to an increase of 10.5% to the 2027 minimum wage: What fiscal adjustment do they demand from Sheinbaum?",
-    "summary_en": "Following an increase of 10.5% to the general minimum wage for 2027, Coparmex requested to review the impact of RSI on workers' income and costs for businesses."
+    "summary_en": "Following an increase of 10.5% to the general minimum wage for 2027, Coparmex requested to review the impact of RSI on workers' income and costs for businesses.",
+    "resumen": "La Coparmex celebró el aumento de 10.5 por ciento al salario mínimo, pero pidió revisar el impacto del ISR en los ingresos de los trabajadores y los costos para las empresas."
   },
   {
     "title": "EU pide suspender envío de inspectores a empacadoras de aguacate en Michoacán por seguridad",
@@ -731,7 +748,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:22",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/05/09/681d9a4da1902.jpeg",
     "title_en": "EU asks to suspend dispatch of inspectors to avocado pits at Michoacan for safety",
-    "summary_en": "The absence of ABHIS officers, an agency of the U.S. Department of Agriculture, means that inspections of shipments to the US stop and thus export."
+    "summary_en": "The absence of ABHIS officers, an agency of the U.S. Department of Agriculture, means that inspections of shipments to the US stop and thus export.",
+    "resumen": "Estados Unidos pidió suspender el envío de inspectores a las empacadoras de aguacate en Michoacán por seguridad, lo que detiene las inspecciones de los embarques y, con ello, las exportaciones."
   },
   {
     "title": "Acción por tu Ciudad ya está en marcha: Felifer Macías",
@@ -742,7 +760,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:18",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b16ea64c3f8d.jpeg",
     "title_en": "Action by your City's already under way: Ftifer Macias",
-    "summary_en": "The works of Action for your City are currently under way in the Municipality of Querétaro, headed by the municipal president, Felipe Fernando Macías, who monitored the work of the program in Agraria Reforma Segundo Section, where public service and public works workers conduct an integral intervention to..."
+    "summary_en": "The works of Action for your City are currently under way in the Municipality of Querétaro, headed by the municipal president, Felipe Fernando Macías, who monitored the work of the program in Agraria Reforma Segundo Section, where public service and public works workers conduct an integral intervention to...",
+    "resumen": "El programa Acción por tu Ciudad ya está en marcha en Querétaro: el presidente municipal Felipe Fernando Macías supervisó los trabajos en Reforma Agraria Segunda Sección, con cuadrillas de Servicios Públicos Municipales."
   },
   {
     "title": "Clara Brugada da campanazo a Bono Rosa: CDMX, primer gobierno subnacional en emitir bono con perspectiva de género",
@@ -753,7 +772,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:01",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b16e3f429fd9.jpeg",
     "title_en": "Clara Brugada challenges Bono Rosa: CDMX, first subnational government to issue gender bonus",
-    "summary_en": "The head of the capital government went to BMV's facilities for the issue of the Rosa Bonus with which they will fund two lines of cablebus with a gender perspective."
+    "summary_en": "The head of the capital government went to BMV's facilities for the issue of the Rosa Bonus with which they will fund two lines of cablebus with a gender perspective.",
+    "resumen": "Clara Brugada dio el campanazo en la Bolsa Mexicana de Valores para el Bono Rosa, con el que la Ciudad de México se convierte en el primer gobierno subnacional en emitir un bono con perspectiva de género para financiar dos líneas de Cablebús."
   },
   {
     "title": "Producción y exportación de autos en México frenan más de 7% en noviembre",
@@ -764,7 +784,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 10:59",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/11/6af5102eab4eb.png",
     "title_en": "Car production and export in Mexico hold back more than 7% in November",
-    "summary_en": "The production and export of light vehicles in Mexico fell by 7.7% and 7.5% respectively in November - for the third consecutive month - by adding 297,621 built and 277,124 cars sent, INEGI reported."
+    "summary_en": "The production and export of light vehicles in Mexico fell by 7.7% and 7.5% respectively in November - for the third consecutive month - by adding 297,621 built and 277,124 cars sent, INEGI reported.",
+    "resumen": "La producción y exportación de autos en México cayeron más de 7 por ciento en noviembre, por tercer mes consecutivo: se fabricaron 297,621 vehículos y se enviaron 277,124, reportó el Inegi."
   },
   {
     "title": "México ante un multilateralismo en crisis, ¿qué nos espera para el 2027?",
@@ -775,7 +796,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 10:41",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/06/03/683f1fdbba0b2.r_d.1000-562-0.png",
     "title_en": "What's ahead of us by 2027?",
-    "summary_en": "We are about to conclude a complex year for the world in which peace, development and human rights, the three pillars of the UN, were completely absent in a geopolitical environment of struggle for hegemony power through the confrontation of great powers."
+    "summary_en": "We are about to conclude a complex year for the world in which peace, development and human rights, the three pillars of the UN, were completely absent in a geopolitical environment of struggle for hegemony power through the confrontation of great powers.",
+    "resumen": "En un año en el que la paz, el desarrollo y los derechos humanos estuvieron ausentes del escenario mundial, este análisis se pregunta qué le espera a México en 2027 frente a un multilateralismo en crisis y la lucha por el poder entre las grandes potencias."
   },
   {
     "title": "¿Cuánto gana el peso al dólar HOY 7 de diciembre? Tipo de cambio arranca con avances",
@@ -896,7 +918,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 09:27",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/E-l6AWJaQScgQI3mfAAQh4WA59Y=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/FOBJDPPY4VCXDNB2PLWJ5B5BVE.jpg",
     "title_en": "Marlen Nieto, mayor of Malinalco, claims his leave and goes missing after his edils have been arrested at Edomex.",
-    "summary_en": "El nombre de Marlen Nieto habría apareciado en una primera verido de la lista de detenidos de la Operation Enjambre, pero fue retado del comunicado."
+    "summary_en": "El nombre de Marlen Nieto habría apareciado en una primera verido de la lista de detenidos de la Operation Enjambre, pero fue retado del comunicado.",
+    "resumen": "La alcaldesa de Malinalco, Marlen Nieto, pidió licencia y desapareció tras el arresto de ediles en el Estado de México: su nombre habría aparecido en una primera versión de la lista de detenidos de la Operación Enjambre, pero fue retirado del comunicado."
   },
   {
     "title": "El Niño reforzará condiciones invernales en México del 7 al 10 de diciembre: masas polares árticas traerán intenso frío, heladas y nieblas",
@@ -907,7 +930,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 09:09",
     "image": "",
     "title_en": "New mass of polar air will strengthen the cold front 11 this week: 20 states will have earlier freezes up to -10 ° C",
-    "summary_en": "The cold front 11 doesn't give truce in Mexico and this week will provoke winter conditions intensification by the effects of El Niño in more than 20 states. The cold air masses associated with the system will leave temperatures of -10 ° C in Serbian areas of the north of the country at an early stage. At the centre, including CDMX, cold will reach 0 ° C. Besides, I..."
+    "summary_en": "The cold front 11 doesn't give truce in Mexico and this week will provoke winter conditions intensification by the effects of El Niño in more than 20 states. The cold air masses associated with the system will leave temperatures of -10 ° C in Serbian areas of the north of the country at an early stage. At the centre, including CDMX, cold will reach 0 ° C. Besides, I...",
+    "resumen": "El Niño reforzará el frente frío 11 entre el 7 y el 10 de diciembre: masas de aire polar traerán intenso frío, heladas y nieblas a más de 20 estados, con temperaturas de hasta -10 grados en las zonas serranas del norte."
   },
   {
     "title": "Salario mínimo 2027: Sheinbaum anuncia aumento de 10.5%",
@@ -918,7 +942,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 09:07",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/XeU0MgA2SkyRh6PXKUtSSUDVC6E=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/4JE3ALHD4FD5LDCPWNMFTCU4CU.png",
     "title_en": "Minimum wage 2027: Sheinbaum announces an increase of 10.5%",
-    "summary_en": "At President Sheinbaum's morning conference, the minimum wage increase figures were presented in 2027."
+    "summary_en": "At President Sheinbaum's morning conference, the minimum wage increase figures were presented in 2027.",
+    "resumen": "En su conferencia matutina, la presidenta Sheinbaum anunció el aumento de 10.5 por ciento al salario mínimo para 2027, entre otros temas de la agenda del día."
   },
   {
     "title": "Woldenberg exige al Tribunal Electoral revertir criterio que daría a Morena sobrerrepresentación",
@@ -1499,7 +1524,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 12:13",
     "image": "https://www.eluniversal.com.mx/resizer/v2/5I22E5H42VDRXEVO4ZXREHF2QA.jpeg?auth=a1e195496986e725fc33effe9544419c992b43d02e0a73936e59ca8a300248cd&smart=true&width=500",
     "title_en": "Mature to be first to conduct his permanent license and hundreds of them line up with a macronodule at Iztacalco",
-    "summary_en": "On Monday the line spread from the station City Deportiva to Gate 8 of the same enclosure"
+    "summary_en": "On Monday the line spread from the station City Deportiva to Gate 8 of the same enclosure",
+    "resumen": "Cientos de personas hicieron fila desde la madrugada en el macromódulo de Iztacalco para tramitar su licencia permanente, con la fila extendiéndose desde la estación Ciudad Deportiva hasta la Puerta 8."
   },
   {
     "title": "Raúl Bolaños reconoce laguna legal en sobrerrepresentación; le corresponde al Legislativo solucionarlo, dice",
@@ -1510,7 +1536,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 12:13",
     "image": "https://www.eluniversal.com.mx/resizer/v2/3ZGO64AE2RAYRPQP46TKI4T2BY.jpg?auth=0d80c336a33abd5a7aee160011b37c1313683dd0a249b3e4b1f6c18faf9f31ad&smart=true&width=500",
     "title_en": "Raúl Bolaños recognizes a legal shortcoming and an overrepresentation and it's up to the Legislature to figure that out, says",
-    "summary_en": "The president of San Lazaro refused José Woldenberg's call to \"remodeling\" the General Council of the INE"
+    "summary_en": "The president of San Lazaro refused José Woldenberg's call to \"remodeling\" the General Council of the INE",
+    "resumen": "El presidente de San Lázaro, Raúl Bolaños, reconoció que hay una laguna legal en el tema de la sobrerrepresentación y dijo que le corresponde al Legislativo solucionarlo, al tiempo que rechazó el llamado de José Woldenberg a remodelar el Consejo General del INE."
   },
   {
     "title": "Detienen a tres presuntos asaltantes en el Centro de la CDMX; encuentran 18 carteras e identificaciones",
@@ -1521,7 +1548,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 12:07",
     "image": "https://www.eluniversal.com.mx/resizer/v2/MKSXJXOPRFBBLJ7R2UCACKZXKA.jpg?auth=8ecf210aede23af55ad897b9b5050bf32d07bfc0a6e915e51c04958e251b07f4&smart=true&width=500",
     "title_en": "3 suspected assailants arrested at the CDMX Center and found 18 portfolios and identities",
-    "summary_en": "At the review they found 18 purportedly stolen portfolios"
+    "summary_en": "At the review they found 18 purportedly stolen portfolios",
+    "resumen": "Tres presuntos asaltantes fueron detenidos en el Centro de la Ciudad de México: en la revisión les hallaron 18 carteras presuntamente robadas."
   },
   {
     "title": "Leches en polvo; estas son las mejores, según estudio de Profeco",
@@ -1532,7 +1560,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 12:05",
     "image": "https://www.eluniversal.com.mx/resizer/v2/CJR5UWETRBB7VLVJSBK3GMAZNY.png?auth=6b87c79dbe6a8f81b52883ee5e3445bccf9d290a2301da0310621ddff4a288ef&smart=true&width=500",
     "title_en": "Dust milk and these are best, as studied by Profesus",
-    "summary_en": "Not every presentation contains the same thing! Before you put some milk powder into your cart, check these findings of the Profele"
+    "summary_en": "Not every presentation contains the same thing! Before you put some milk powder into your cart, check these findings of the Profele",
+    "resumen": "No todas las leches en polvo contienen lo mismo: un estudio de la Profeco revela cuáles son las mejores presentaciones antes de que las pongas en tu carrito."
   },
   {
     "title": "Aseguran 51 cámaras de videovigilancia en 17 municipios de Sonora; investigan posible uso para actividades de halconeo",
@@ -1543,7 +1572,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 12:04",
     "image": "https://www.eluniversal.com.mx/resizer/v2/QR3OFUI4UJG6FKQJIW6I7XZETY.jpeg?auth=9d0174a0a31872fcc80003a4efa904de364a3341eaafa787bf150bac727515e4&smart=true&width=500",
     "title_en": "They secure 51 video surveillance cameras in 17 municipalities of Sonora and investigate how to use them for flattering activities",
-    "summary_en": "Cajeme focused the highest number of devices with 14, followed by Hermosillo with 10"
+    "summary_en": "Cajeme focused the highest number of devices with 14, followed by Hermosillo with 10",
+    "resumen": "Autoridades aseguraron 51 cámaras de videovigilancia en 17 municipios de Sonora, la mayoría en Cajeme y Hermosillo, e investigan si se usaban para actividades de halconeo."
   },
   {
     "title": "Calendario de Becas Bienestar Diciembre 2026: Fechas de pago Benito Juárez, Jóvenes y Gertrudis",
@@ -1554,7 +1584,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:57",
     "image": "",
     "title_en": "Wellbeing Fellowship Calendar December 2026: Dates of payment Benito Juárez, Young and Gertrudis",
-    "summary_en": "MÉXICO.- Julio León Trujillo, National Coordinator of Scholarships for Benito Juárez Welfare (CNBBBJ), published the payment schedule for Benito Juárez, Young people Writing the Future and the Bocanegra Gertrudis of December 2026. Like each period of deposits, resources are distributed in an organized manner according to the first letter of [...]"
+    "summary_en": "MÉXICO.- Julio León Trujillo, National Coordinator of Scholarships for Benito Juárez Welfare (CNBBBJ), published the payment schedule for Benito Juárez, Young people Writing the Future and the Bocanegra Gertrudis of December 2026. Like each period of deposits, resources are distributed in an organized manner according to the first letter of [...]",
+    "resumen": "Ya está el calendario de pagos de diciembre de 2026 para las becas Benito Juárez, Jóvenes Escribiendo el Futuro y Gertrudis Bocanegra, anunció el coordinador nacional de Becas para el Bienestar, Julio León Trujillo."
   },
   {
     "title": "Diputados del PAN exigen informes sobre producción de vacuna patria; “el gobierno no surte y esconde los datos”, acusan",
@@ -1565,7 +1596,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:51",
     "image": "https://www.eluniversal.com.mx/resizer/v2/CO4NOJG57BDM3N7YXCVJR5CRGI.jpg?auth=a11fb6cac773ff81d512b665c784316dc3f647b43e9c236aac6044953eca2b38&smart=true&width=500",
     "title_en": "PAN deputies demand reports about production of homeland vaccine. \"The government doesn't have and keeps data,\" they accuse",
-    "summary_en": "Legislators noted that this could be an \"additional potential case of corruption in public health\""
+    "summary_en": "Legislators noted that this could be an \"additional potential case of corruption in public health\"",
+    "resumen": "Diputados del PAN exigieron informes sobre la producción de la vacuna Patria y acusaron que el gobierno no surte y esconde los datos, en lo que calificaron como un posible caso de corrupción en la salud pública."
   },
   {
     "title": "Aumento del salario mínimo debe acompañarse de baja de impuestos, dice CCE; pide aumento en la productividad",
@@ -1576,7 +1608,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:49",
     "image": "https://www.eluniversal.com.mx/resizer/v2/SR3W6EHTFFCDZFMHV52EBLXGTE.jpg?auth=8fe0c07b5b15fb7dcabd2578d2fca2cb81d09dbf77c9458415dca2006758a45b&smart=true&width=500",
     "title_en": "The minimum wage should be increased with tax cuts, CDC says, and demand productivity increases",
-    "summary_en": "From 1 January 2027, the general minimum wage will rise to 348.12 pesos a day while in the Free Zone of the North border it will rise to 462.91 pesos a day"
+    "summary_en": "From 1 January 2027, the general minimum wage will rise to 348.12 pesos a day while in the Free Zone of the North border it will rise to 462.91 pesos a day",
+    "resumen": "El Consejo Coordinador Empresarial pidió que el aumento del salario mínimo, que en 2027 llegará a 348.12 pesos diarios y a 462.91 en la frontera norte, se acompañe de una baja de impuestos y de un aumento en la productividad."
   },
   {
     "title": "Dos personas mueren por intoxicación en departamento de la alcaldía Benito Juárez; bomberos realizan revisión en el inmueble",
@@ -1587,7 +1620,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:47",
     "image": "https://www.eluniversal.com.mx/resizer/v2/MAP5WTALYFA5VHGOQGG747P4KE.jpeg?auth=4098c6ddb565171dc7e294a090a89bd440c9a3d23d4f9c22a5ff9fb1e1170891&smart=true&width=500",
     "title_en": "Two people die from intoxication in the department of mayor's office Benito Juárez and fire department conduct an examination at the building",
-    "summary_en": "A third person was intoxicated and taken to hospital"
+    "summary_en": "A third person was intoxicated and taken to hospital",
+    "resumen": "Dos personas murieron por intoxicación en un departamento de la alcaldía Benito Juárez y una tercera fue llevada al hospital; bomberos revisan el inmueble para determinar qué ocurrió."
   },
   {
     "title": "¿Cuánto ganarás con el nuevo salario mínimo en 2027?; el aumento será del 10.5% y 5%",
@@ -1598,7 +1632,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:45",
     "image": "https://www.eluniversal.com.mx/resizer/v2/OCEEZNUAXJDDRPEFKBCHX5Q24Y.jpg?auth=16373238e2e6c08d167e2e699c58584cfd638764488acda0053fbc57360559d0&smart=true&width=500",
     "title_en": "How much will you gain with the new minimum wage by 2027? The increase will be 10.5 and 5%",
-    "summary_en": "The minimum wage will be increased from 1 January 2027"
+    "summary_en": "The minimum wage will be increased from 1 January 2027",
+    "resumen": "Con el nuevo salario mínimo de 2027, que sube 10.5 por ciento en el resto del país y 5 por ciento en la frontera norte, esto es lo que ganarás a partir del 1 de enero."
   },
   {
     "title": "México acumula 80,000 millones de pesos en subsidios y rebajas fiscales a combustibles",
@@ -1609,7 +1644,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:38",
     "image": "",
     "title_en": "Mexico accumulates 80 billion pesos in subsidies and fuel tax cuts",
-    "summary_en": "- During his high-lying \"People's Conference,\" Mexico's president, Claudia Sheinbaum Pardo, put about 80,000 million pesos of his Government's support for 2026 to contain the prices of petrol and diesel at an increase in fuel prices that [...]"
+    "summary_en": "- During his high-lying \"People's Conference,\" Mexico's president, Claudia Sheinbaum Pardo, put about 80,000 million pesos of his Government's support for 2026 to contain the prices of petrol and diesel at an increase in fuel prices that [...]",
+    "resumen": "El gobierno ha destinado cerca de 80,000 millones de pesos en 2026 en apoyos para contener los precios de la gasolina y el diésel, cifró la presidenta Sheinbaum en su conferencia matutina."
   },
   {
     "title": "Salario mínimo en México: de 88 a 348 pesos diarios; así cambió el sueldo desde la llegada de Morena",
@@ -1620,7 +1656,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:30",
     "image": "https://www.eluniversal.com.mx/resizer/v2/4O6JT4IDTBDGDM5P4ZECYHYFNU.png?auth=c0d3389f07a5dc9d5ea88e1494bd37a4611e488e1508f4d616142ffed45953af&smart=true&width=500",
     "title_en": "Minimum wage in Mexico: from 88 to 348 pesos a day, so his salary has been changing since Brunette's arrival",
-    "summary_en": "The salary will have an increase of 10.5% next year while at the north border the adjustment will be about 5%"
+    "summary_en": "The salary will have an increase of 10.5% next year while at the north border the adjustment will be about 5%",
+    "resumen": "El salario mínimo pasó de 88 a 348 pesos diarios desde la llegada de Morena: con el aumento de 10.5 por ciento en 2027, así ha cambiado el sueldo de quienes menos ganan."
   },
   {
     "title": "Movimiento Ciudadano abre registro de aspirantes a la gubernatura de Nuevo León; candidatura se definirá el 12 de febrero",
@@ -1631,7 +1668,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:28",
     "image": "https://www.eluniversal.com.mx/resizer/v2/NFP736VDORDJLAMWANP5CJCTLE.png?auth=9b4eeeef67903529cac48278b7b0769632bcc37a6daefe0be6049f8503a8a23d&smart=true&width=500",
     "title_en": "Civil Movement Opens Retirement of Proponents to the Government of Nuevo León and will be established on February 12",
-    "summary_en": "The party will be requested to participate in the internal process, including Mariana Rodriguez, Héctor García, Félix Arratia and Raúl Lozano"
+    "summary_en": "The party will be requested to participate in the internal process, including Mariana Rodriguez, Héctor García, Félix Arratia and Raúl Lozano",
+    "resumen": "Movimiento Ciudadano abrió el registro para elegir a su aspirante a la gubernatura de Nuevo León: Mariana Rodríguez, Héctor García, Félix Arratia y Raúl Lozano figuran en el proceso interno, que se definirá el 12 de febrero."
   },
   {
     "title": "Días y horarios confirmados para la Final de la Liga MX; así jugarán Chivas y Cruz Azul",
@@ -1642,7 +1680,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:25",
     "image": "https://www.eluniversal.com.mx/resizer/v2/UHAYDL2GJ5DUTK2R546W4ZITK4.jpg?auth=b2528366fc01feaf3efb5595cbec7b78b417b8114e753b4c4e7b7707c7f5a861&smart=true&width=500",
     "title_en": "Reconfirmed Days and Schedules for MX League Final That's how Chivas and Blue Cross will play",
-    "summary_en": "The champion of the 2026 Opening will be defined between first and second place of the general table"
+    "summary_en": "The champion of the 2026 Opening will be defined between first and second place of the general table",
+    "resumen": "La final de la Liga MX ya tiene días y horarios confirmados: Chivas y Cruz Azul, primero y segundo de la tabla general, definirán al campeón del Apertura 2026."
   },
   {
     "title": "Hoy No Circula en CDMX y Edomex: ¿Qué autos pueden salir hoy lunes 7 de diciembre?",
@@ -1653,7 +1692,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:23",
     "image": "https://www.infobae.com/resizer/v2/WMOMMARCT5DXFPGWU3HLOLGCYU.png?auth=40b744fb3f0faa2e7a48d078d5bc9095c9efb146986f2f438819178aa0266644&smart=true&width=2752&height=1536",
     "title_en": "Today No Circulates at CDMX and Edomex: What cars can come out today Monday, December 7?",
-    "summary_en": "The MSC's morning notice keeps its usual schedule after the ozone contingency has been lifted and indicates which vehicles are exempt from the measure."
+    "summary_en": "The MSC's morning notice keeps its usual schedule after the ozone contingency has been lifted and indicates which vehicles are exempt from the measure.",
+    "resumen": "Hoy No Circula mantiene su calendario habitual en la CDMX y el Estado de México tras levantarse la contingencia por ozono: esto es lo que debes saber sobre qué autos pueden circular este lunes 7 de diciembre."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy lunes 7 de diciembre: Frente frío 11 provocará lluvias intensas en zonas de Veracruz, Chiapas y Tabasco",
@@ -1703,7 +1743,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:04",
     "image": "https://www.infobae.com/resizer/v2/MIILOJ5AFNCSXPI4QVJ5L3FMOA.JPG?auth=9f8467ee9ea47af682145590c91da597cf5afa835588fb1990c20d614192f419&smart=true&width=4000&height=2668",
     "title_en": "Dollar price today Monday 7 December in Mexico: Mexican peso approaches barrier of the 20 units",
-    "summary_en": "During the first few hours of the day, the national currency increased its losses and reached its weakest level since April 2025."
+    "summary_en": "During the first few hours of the day, the national currency increased its losses and reached its weakest level since April 2025.",
+    "resumen": "El peso mexicano se acerca a la barrera de las 20 unidades por dólar: durante las primeras horas de la jornada profundizó sus pérdidas y alcanzó su nivel más débil desde abril de 2025."
   },
   {
     "title": "Habitantes de El Charco denuncian tres agresiones armadas y reclaman seguridad en Guerrero",
@@ -1714,7 +1755,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 11:03",
     "image": "https://www.infobae.com/resizer/v2/L5TLQVCKAFAGPCHMJCDC4ZVTHM.jpg?auth=bd1bdaba809035a3152c78b1439a1412db1dda7709432f048e3aa2c0d8c99b4e&smart=true&width=1062&height=653",
     "title_en": "El Charco residents report three armed attacks and demand security in Guerrero",
-    "summary_en": "The people of Tecoanapa attributed their attacks to Los Ardillos and noted that the Army and the National Guard remained about half an hour in the community and the state SSP announced patrols"
+    "summary_en": "The people of Tecoanapa attributed their attacks to Los Ardillos and noted that the Army and the National Guard remained about half an hour in the community and the state SSP announced patrols",
+    "resumen": "Habitantes de El Charco, en Tecoanapa, denunciaron tres agresiones armadas y reclamaron seguridad en Guerrero: atribuyeron los ataques a Los Ardillos y señalaron que el Ejército y la Guardia Nacional permanecieron solo media hora en la comunidad, mientras la SSP estatal anunció patrullajes."
   },
   {
     "title": "¡Ho, ho, ho! Santa Claus llegó al Metro de la CDMX; aquí te decimos cuándo y a qué hora estará",
@@ -1725,7 +1767,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 10:54",
     "image": "https://www.eluniversal.com.mx/resizer/v2/XTNGMWFRFJGY5AOPCSO34WNPQU.jpeg?auth=cea2dcd3495705db62c2e14b44c00d6633caea0fd87d742e03fb0a9101645e00&smart=true&width=500",
     "title_en": "Ho, ho, ho! Santa Claus arrived at the CDMX Metro and we tell you how and at what time she will be",
-    "summary_en": "Surprisingly, Santa Claus made his first appearance in this space on Friday night, 4 December"
+    "summary_en": "Surprisingly, Santa Claus made his first appearance in this space on Friday night, 4 December",
+    "resumen": "Santa Claus llegó al Metro de la Ciudad de México y ya hizo su primera aparición la noche del viernes 4 de diciembre: aquí te decimos cuándo y a qué hora podrás encontrarlo."
   },
   {
     "title": "Choque por la marcha del INE: Montiel dice que “no llegó ni a charco” y Marea Mexicana la acusa de difundir una foto falsa",
@@ -1736,7 +1779,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 10:54",
     "image": "https://www.infobae.com/resizer/v2/3NZCRXEA7NC5LJ3LQVP27NJVEU.jpeg?auth=aa6c50fb82ad84ac479fca96284de8a3d391c89cc3aff09e2387aa319c966b02&smart=true&width=2752&height=1536",
     "title_en": "Clash by the march of the INE: Montiel says that \"she did not get to talk\" and Matea Mexicana accused her of spreading a false photo",
-    "summary_en": "Ariadna Montiel Reyes argued that the call of Sunday 6 December did not bring together an influx and quoted images spread after the concentration opposite the Angel of Independence"
+    "summary_en": "Ariadna Montiel Reyes argued that the call of Sunday 6 December did not bring together an influx and quoted images spread after the concentration opposite the Angel of Independence",
+    "resumen": "La marcha en defensa del INE desató un choque de versiones: Ariadna Montiel dijo que la convocatoria del domingo 6 de diciembre no llegó ni a charco, mientras Marea Mexicana la acusa de difundir una foto falsa de la concentración frente al Ángel de la Independencia."
   },
   {
     "title": "El Ayuntamiento de Mérida recupera espacios públicos con intervenciones en el Centro Histórico",
@@ -1747,7 +1791,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 10:54",
     "image": "",
     "title_en": "The town hall of Mérida regains public spaces with interventions at the historic centre",
-    "summary_en": "MÉRIDA, Yucatan. On Monday, Mayor of Mérida, Cecilia Patron Laviada, at his weekly press conference, reported that as part of his actions for the recovery of public spaces, the intervention was presented at the passage Emilio Seijo, where a roof decorated with elements of the Yucateca lottery, that forms part [...]"
+    "summary_en": "MÉRIDA, Yucatan. On Monday, Mayor of Mérida, Cecilia Patron Laviada, at his weekly press conference, reported that as part of his actions for the recovery of public spaces, the intervention was presented at the passage Emilio Seijo, where a roof decorated with elements of the Yucateca lottery, that forms part [...]",
+    "resumen": "El Ayuntamiento de Mérida recupera espacios públicos con intervenciones en el Centro Histórico: la alcaldesa Cecilia Patrón Laviada presentó la intervención del pasaje Emilio Seijo, donde se instaló un techo decorativo."
   },
   {
     "title": "Aeroméxico reanudará vuelos a Venezuela tras casi 11 años de ausencia",
@@ -1758,7 +1803,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 10:51",
     "image": "",
     "title_en": "Aeromexic will resume flights to Venezuela after nearly 11 years of absence",
-    "summary_en": "MEXICO.- On Monday, Aeromexic Airlines announced that they will resume their flights to Venezuela on April 2, 2027 with four direct frequencies a week between Mexico City and Caracas after nearly 11 years without operations in South American countries. The company reported in a statement that it will use Boeing 737 MAX [...]"
+    "summary_en": "MEXICO.- On Monday, Aeromexic Airlines announced that they will resume their flights to Venezuela on April 2, 2027 with four direct frequencies a week between Mexico City and Caracas after nearly 11 years without operations in South American countries. The company reported in a statement that it will use Boeing 737 MAX [...]",
+    "resumen": "Aeroméxico reanudará sus vuelos a Venezuela tras casi 11 años de ausencia: a partir del 2 de abril de 2027 habrá cuatro frecuencias directas por semana entre Ciudad de México y Caracas."
   },
   {
     "title": "Muere actriz de Televisa recordada por “Cadenas de amargura”, a los 78 años",
@@ -1769,7 +1815,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 10:51",
     "image": "",
     "title_en": "Televisa's Retiring Actress by \"Chain of Bitter,\" at 78",
-    "summary_en": "- The Mexican cinema, theater and television are grieving after the death of Delia Casanova, an actress who is remembered for his participation in the film \"The Alley of Miracles,\" but especially as the beastly \"Aunt Natalia\" of the soap opera \"Cadenas de Adelura.\" Also after information about his [...]"
+    "summary_en": "- The Mexican cinema, theater and television are grieving after the death of Delia Casanova, an actress who is remembered for his participation in the film \"The Alley of Miracles,\" but especially as the beastly \"Aunt Natalia\" of the soap opera \"Cadenas de Adelura.\" Also after information about his [...]",
+    "resumen": "El cine, el teatro y la televisión mexicana están de luto por la muerte de Delia Casanova a los 78 años, actriz recordada como la entrañable tía Natalia de Cadenas de amargura y por su papel en El callejón de los milagros."
   },
   {
     "title": "Reportan desaparición de hermana vicentina en Jalisco: iglesia de México pide su regreso con vida",
@@ -1780,7 +1827,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 10:47",
     "image": "",
     "title_en": "Vincentian sister reported missing at Jalisco: Church of Mexico claims his return alive",
-    "summary_en": "SAN PEDRO TLABEPAQUE.- The Catholic Church in Mexico requested the authorities to seek an immediate search for his sister Catherine Baltazar Luke, a 53-year-old Vincentian religious missing on Saturday, December 5, at Jalisco. He also called the faithful to pray for his appearance with his life. In a statement published by the Conference of the Episcopate [...]"
+    "summary_en": "SAN PEDRO TLABEPAQUE.- The Catholic Church in Mexico requested the authorities to seek an immediate search for his sister Catherine Baltazar Luke, a 53-year-old Vincentian religious missing on Saturday, December 5, at Jalisco. He also called the faithful to pray for his appearance with his life. In a statement published by the Conference of the Episcopate [...]",
+    "resumen": "La Iglesia Católica pidió la búsqueda inmediata de la hermana Catalina Baltazar Lucas, religiosa vicentina de 53 años desaparecida el sábado 5 de diciembre en San Pedro Tlaquepaque, Jalisco, y llamó a los fieles a orar por su aparición con vida."
   },
   {
     "title": "Aumentos futuros de doble dígito al salario mínimo serán insostenibles, advierte BBVA; jornada de 40 horas podría afectar productividad",
@@ -1791,7 +1839,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 10:46",
     "image": "https://www.eluniversal.com.mx/resizer/v2/DVVFJL4UURBSPH3CP32FNAZI24.jpg?auth=1c1adf48471536105ce529e624115f73471650efca0b646b55f3f451020c9a66&smart=true&width=500",
     "title_en": "Future double-digit increases to the minimum wage will be unsustainable, warns BBVA and could have an impact on productivity",
-    "summary_en": "The 10.5% that the president announced, Claudia Sheinbaum Pardo was already considered, she commented at the outlays floor at the stock market centre"
+    "summary_en": "The 10.5% that the president announced, Claudia Sheinbaum Pardo was already considered, she commented at the outlays floor at the stock market centre",
+    "resumen": "BBVA advirtió que los futuros aumentos de doble dígito al salario mínimo serán insostenibles, y señaló que la jornada de 40 horas podría afectar la productividad."
   },
   {
     "title": "Aranceles de EEUU han impactado a la economía de México y de otros países, afirma Sheinbaum",
@@ -1802,7 +1851,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 10:44",
     "image": "https://www.infobae.com/resizer/v2/OJDWTJRVTVFM3H3OCSLDF6MKKU.png?auth=489fb63d0bbaaf0c75b2afe3a52e1c8c5914792a254b202677228a0c02691b6a&smart=true&width=3360&height=1890",
     "title_en": "U.S. Tariffs have hit Mexico's and other countries's economy, says Sheinbaum",
-    "summary_en": "Reresponding about the minimum wage agreement at Conasami, the mandataria addressed fuel subsidy, inflation, Banxic and exchange rate"
+    "summary_en": "Reresponding about the minimum wage agreement at Conasami, the mandataria addressed fuel subsidy, inflation, Banxic and exchange rate",
+    "resumen": "La presidenta Sheinbaum afirmó que los aranceles de Estados Unidos han impactado a la economía de México y de otros países, al responder sobre el acuerdo del salario mínimo en la Conasami, el subsidio a combustibles, la inflación, la tasa de Banxico y el tipo de cambio."
   },
   {
     "title": "Ariadna Montiel minimiza marcha de defensa del INE; “esa marea no llegó ni a charco”, ironiza",
@@ -1813,7 +1863,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 10:42",
     "image": "https://www.eluniversal.com.mx/resizer/v2/FX4HRLYQUZAWNOW63LGNA6T4YE.jpg?auth=b6e69fbd11b09b56a75c81cfa704e32f4ea0c447ce0a9abd6222ee204af9c76f&smart=true&width=500",
     "title_en": "Ariadma Montiel minimizes INE's defence march. \"That tide did not get to a pat,\" ironizes",
-    "summary_en": "The Morenist called into question the participation of opposition leaders in an alleged citizen mobilization"
+    "summary_en": "The Morenist called into question the participation of opposition leaders in an alleged citizen mobilization",
+    "resumen": "Ariadna Montiel minimizó la marcha en defensa del INE y bromeó con que esa marea no llegó ni a charco, al cuestionar la participación de dirigentes de la oposición en una movilización presuntamente ciudadana."
   },
   {
     "title": "Honda City 2027; todo sobre el facelift de su quinta generación",
@@ -1837,7 +1888,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 10:30",
     "image": "https://cdn-3.expansion.mx/dims4/default/e81b009/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F39%2F8d%2Fbece7dd5436aa4a026663e7cdc4d%2Festo-es-lo-que-puedes-exigir-si-te-pagan-menos-del-salario-minimo-en-2027.jpg",
     "title_en": "Your master cannot ignore the 2027 minimum wage increase and this you can do if you pay less",
-    "summary_en": "The 2027 minimum wage increase also lays down obligations for employers. If you get less than you have to get, you can come to the authorities for guidance."
+    "summary_en": "The 2027 minimum wage increase also lays down obligations for employers. If you get less than you have to get, you can come to the authorities for guidance.",
+    "resumen": "Tu patrón no puede ignorar el aumento al salario mínimo de 2027: si te paga menos de lo que te corresponde, puedes acudir a las autoridades para recibir orientación."
   },
   {
     "title": "Nuevo salario mínimo 2027: Sheinbaum anuncia aumento del 10.5% general y 5% en frontera",
@@ -1983,7 +2035,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 09:42",
     "image": "https://www.eluniversal.com.mx/resizer/v2/WBL2ZBC4NVDYBKBUZ5TDRQ4CRA.jpg?auth=a15c09b804fd7660c4f8d97f2324978bd7f900abebea627b6ea52260eccf42f2&smart=true&width=500",
     "title_en": "Information concerns the business sector and call for strengthening labour productivity",
-    "summary_en": "José Medina, president of the Business Coordination Board, warned that information is where low wages are paid"
+    "summary_en": "José Medina, president of the Business Coordination Board, warned that information is where low wages are paid",
+    "resumen": "La informalidad preocupa al sector empresarial: el presidente del Consejo Coordinador Empresarial, José Medina, advirtió que ahí es donde se pagan los salarios más bajos y llamó a fortalecer la productividad laboral."
   },
   {
     "title": "Gobierno impulsa Acuerdo Nacional por la Productividad con Bienestar; CTM celebra vinculación con salarios",
@@ -1994,7 +2047,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 09:41",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b16d361e4f4b.png",
     "title_en": "Government Promotes National Agreement for Productivity with Welfare and CTM Celebrates Linkage with Wages",
-    "summary_en": "The initiative aims to have economic growth directly translate into better wages, decent working conditions and a fairer distribution of wealth."
+    "summary_en": "The initiative aims to have economic growth directly translate into better wages, decent working conditions and a fairer distribution of wealth.",
+    "resumen": "El gobierno impulsa el Acuerdo Nacional por la Productividad con Bienestar, una iniciativa para que el crecimiento económico se traduzca en mejores salarios y condiciones laborales dignas, que la CTM celebró por vincular productividad y salarios."
   },
   {
     "title": "El salario mínimo sube en 2027, pero ¿Hacienda te quitará una parte del aumento por el pago de impuestos?",
@@ -2005,7 +2059,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 09:40",
     "image": "https://cdn-3.expansion.mx/dims4/default/381c71b/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F91%2F8f%2Fe1bd57c349cfa3d32ed474408ec3%2Fbilletes-pesos-mexicanos.jpg",
     "title_en": "The minimum wage goes up by 2027, but will the Treasury remove a share of the tax gain?",
-    "summary_en": "The amount of your salary and the additional income you get during the month have an impact on your employer's retention of the RSI."
+    "summary_en": "The amount of your salary and the additional income you get during the month have an impact on your employer's retention of the RSI.",
+    "resumen": "El salario mínimo sube en 2027, pero ¿Hacienda te quitará una parte del aumento con impuestos? El monto de tu sueldo y tus ingresos adicionales influyen en la retención del ISR que hace tu empleador."
   },
   {
     "title": "Alejandro González Iñárritu fue nominado al Globo de Oro 2027 como Mejor Director por ‘Digger’ pese a fracaso en taquilla",
@@ -2016,7 +2071,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 09:40",
     "image": "https://www.infobae.com/resizer/v2/6HL6BR2BVVCGTJP2O5ONRC5PTU.jpg?auth=5145ebab41df8052dddf735030ab8443be904d4cf18be7bfc32502a443967b01&smart=true&width=1920&height=1080",
     "title_en": "Alejandro González Iñágrizo was nominated to the 2027 Golden Globe as Best Director by 'Digger' despite box office failure",
-    "summary_en": "The Mexican filmmaker competes for the fourth time in his career, while actress Inde Navarrette, a Mexican father, also enters the contest for \"Obsession\""
+    "summary_en": "The Mexican filmmaker competes for the fourth time in his career, while actress Inde Navarrette, a Mexican father, also enters the contest for \"Obsession\"",
+    "resumen": "Alejandro González Iñárritu fue nominado al Globo de Oro 2027 como Mejor Director por Digger, su cuarta nominación en su carrera, pese al fracaso de la cinta en taquilla; la actriz Inde Navarrette, de padre mexicano, también compite por Obsession."
   },
   {
     "title": "Salario mínimo subirá 10.5% en 2027",
@@ -2027,7 +2083,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 09:36",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b16d22bac0d4.webp",
     "title_en": "Minimum wage will rise 10.5% by 2027",
-    "summary_en": "The general minimum wage will be increased by 10.5% by 2027 and will reach 10.588 pesos a month while at the north border will rise by 5%. Both adjustments will come into force on 1 January."
+    "summary_en": "The general minimum wage will be increased by 10.5% by 2027 and will reach 10.588 pesos a month while at the north border will rise by 5%. Both adjustments will come into force on 1 January.",
+    "resumen": "El salario mínimo general aumentará 10.5 por ciento en 2027 y llegará a 10,588 pesos mensuales, mientras que en la frontera norte subirá 5 por ciento: ambos ajustes entrarán en vigor el 1 de enero."
   },
   {
     "title": "Capturan en Durango a “El Lagarto”, líder de Los Zetas en Oaxaca buscado por secuestro y desaparición",
@@ -2038,7 +2095,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 09:35",
     "image": "https://www.infobae.com/resizer/v2/DUI3ZM2AWZH4TM7NWTUN7QIKCQ.jpg?auth=ccd7ac98f8b05621c45daa9dda46230426293d3e95753b5a12e844100630ff44&smart=true&width=1920&height=1080",
     "title_en": "They capture in Durango \"El Lagarto,\" leader of Los Zetas in Oaxaca sought for kidnapping and disappearance",
-    "summary_en": "The man had been sentenced to 20 years imprisonment for organized crime. He also has high impact crime points"
+    "summary_en": "The man had been sentenced to 20 years imprisonment for organized crime. He also has high impact crime points",
+    "resumen": "En Durango capturaron a El Lagarto, líder de Los Zetas en Oaxaca buscado por secuestro y desaparición, quien ya contaba con una condena de 20 años de prisión por delincuencia organizada y señalamientos por delitos de alto impacto."
   },
   {
     "title": "Masaryk escala posiciones entre las calles comerciales más caras del mundo",
@@ -2049,7 +2107,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 09:31",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2023/07/14/66e86630c18ea.jpeg",
     "title_en": "Masaryk scale positions among the most expensive commercial streets in the world",
-    "summary_en": "The Mexico City Corridor registered an Annual Retirement of 17% and was at place 35 of Cushman & Wakefield's global ranking"
+    "summary_en": "The Mexico City Corridor registered an Annual Retirement of 17% and was at place 35 of Cushman & Wakefield's global ranking",
+    "resumen": "Masaryk escala posiciones entre las calles comerciales más caras del mundo: el corredor capitalino registró un incremento anual de 17 por ciento en sus rentas y se ubicó en el lugar 35 del ranking global de Cushman & Wakefield."
   },
   {
     "title": "En 60 años, México perdió hasta el 90% de sus glaciares sin una ley que los proteja: así se derritió el hielo del Pico, el Popo y el Izta",
@@ -2073,7 +2132,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 09:11",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/20/6b00831f3aacc.webp",
     "title_en": "Mexican peso plays worse versus the dollar in 19 months pending Fed's announcement",
-    "summary_en": "The Mexican peso operates stable after its initial fall at Fed's high tax bets, despite a fall of the dollar at market level."
+    "summary_en": "The Mexican peso operates stable after its initial fall at Fed's high tax bets, despite a fall of the dollar at market level.",
+    "resumen": "El peso mexicano tocó su peor nivel frente al dólar en 19 meses a la espera del anuncio de la Fed, y opera estable tras su caída inicial pese al descenso del dólar en los mercados."
   },
   {
     "title": "Aumento al salario mínimo para 2027: Reducen el MIR rumbo a su desaparición",
@@ -2084,7 +2144,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 09:11",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b16cc5a2d3db.png",
     "title_en": "Increase to minimum wage by 2027: reduce MIR to his disappearance",
-    "summary_en": "The new minimum wage shall come into force on 1 January 2027 after its publication in the Official Journal of the Federation."
+    "summary_en": "The new minimum wage shall come into force on 1 January 2027 after its publication in the Official Journal of the Federation.",
+    "resumen": "El aumento al salario mínimo para 2027 viene con un cambio de fondo: se reduce el MIR rumbo a su desaparición, y el nuevo monto entrará en vigor el 1 de enero una vez publicado en el Diario Oficial."
   },
   {
     "title": "Las 7 tendencias que marcarán a los restaurantes en México en 2027, según la Canirac y Euromonitor",
@@ -2095,7 +2156,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 09:10",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/14/6acfd07757227.jpeg",
     "title_en": "The 7 challenges that will mark restaurants in Mexico in 2027, according to the Canirac and Euromonitor",
-    "summary_en": "Fast food, specialty coffee, nonalcoholic beverages and ingredients of Mexican origin offer opportunities for growth for an industry that will have to conquer a more selective consumer with its spending."
+    "summary_en": "Fast food, specialty coffee, nonalcoholic beverages and ingredients of Mexican origin offer opportunities for growth for an industry that will have to conquer a more selective consumer with its spending.",
+    "resumen": "Comida rápida, café de especialidad, bebidas sin alcohol e ingredientes de origen mexicano: estas son las 7 tendencias que marcarán a los restaurantes en México en 2027, según la Canirac y Euromonitor, para conquistar a un consumidor más selectivo con su gasto."
   },
   {
     "title": "Saúl Hernández, vocalista de Caifanes, se reúne con niñas y niños del Comando Palomitas del EZLN",
@@ -2106,7 +2168,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 09:10",
     "image": "https://www.infobae.com/resizer/v2/TMVTQ7I5LRBDDDUCILORTMQRSA.jpeg?auth=6052724349ea694ecbfbe0e726dd561f4985583545e4170a68456de2c6efe998&smart=true&width=2752&height=1536",
     "title_en": "Saúl Hernandez, vocalist at Caifanes, meets with girls and boys at the EZLN's Palomite Command",
-    "summary_en": "The musician came on Sunday, 6 December as a sign of solidarity with the Zapatista movement that came to the CDMX to meet with families seeking missing persons in the capital"
+    "summary_en": "The musician came on Sunday, 6 December as a sign of solidarity with the Zapatista movement that came to the CDMX to meet with families seeking missing persons in the capital",
+    "resumen": "Saúl Hernández, vocalista de Caifanes, se reunió el domingo 6 de diciembre con niñas y niños del Comando Palomitas del EZLN, en una muestra de solidaridad con el movimiento zapatista que llegó a la CDMX para encontrarse con familias buscadoras de personas desaparecidas."
   },
   {
     "title": "Hospitalidad de lujo abre nuevas oportunidades al desarrollo inmobiliario",
@@ -2117,7 +2180,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 09:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b16c8b7c621f.webp",
     "title_en": "Luxury hospitality opens up new opportunities for real estate development",
-    "summary_en": "New projects integrate hotels, residences and recreational services at tourist and business destinations while developers and international chains expand their bets in Mexico"
+    "summary_en": "New projects integrate hotels, residences and recreational services at tourist and business destinations while developers and international chains expand their bets in Mexico",
+    "resumen": "La hospitalidad de lujo abre nuevas oportunidades al desarrollo inmobiliario: nuevos proyectos integran hoteles, residencias y servicios recreativos en destinos turísticos y de negocios, mientras desarrolladores y cadenas internacionales amplían sus apuestas en México."
   },
   {
     "title": "Bacalao a la vizcaína, una receta navideña directo del País Vasco",
@@ -2128,7 +2192,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 09:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/03/6b11ce346a8ae.png",
     "title_en": "Cod to the vineyard, a Christmas recipe directly from the Basque Country",
-    "summary_en": "The Bizkaia version includes cod in loins and an onion sauce and choricero pepper. It has no tomato, olives and güero chiles, ingredients associated with Mexican adaptation."
+    "summary_en": "The Bizkaia version includes cod in loins and an onion sauce and choricero pepper. It has no tomato, olives and güero chiles, ingredients associated with Mexican adaptation.",
+    "resumen": "El bacalao a la vizcaína, directo del País Vasco y sin jitomate, aceitunas ni chiles güeros: una receta navideña en lomos con salsa de cebolla y pimiento choricero para poner en la mesa de diciembre."
   },
   {
     "title": "Licencia de conducir Edomex 2026: unidades móviles del 7 al 12 de diciembre para tramitar el permiso de forma rápida",
@@ -2139,7 +2204,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 09:03",
     "image": "https://www.infobae.com/resizer/v2/AML7Q6Z3TFCNLOLSL6OGW6AJ4I.jpg?auth=4bd45985ac622c1b2c6b43a2a2b30fbcc5cd88faa5fdde5c183bae60ef01c132&smart=true&width=1920&height=1080",
     "title_en": "Driver's license Edomex 2026: mobile units from 7 to 12 December to process permission quickly",
-    "summary_en": "This week, car leave will reach 9 different municipalities"
+    "summary_en": "This week, car leave will reach 9 different municipalities",
+    "resumen": "Del 7 al 12 de diciembre, las unidades móviles para tramitar la licencia de conducir llegarán a nueve municipios del Estado de México para hacer el trámite de forma rápida."
   },
   {
     "title": "Consumidores mexicanos continuaron con pesimismo; confianza cayó por tercer mes en noviembre",
@@ -2150,7 +2216,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 09:01",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/10/06/68e3e67650269.jpeg",
     "title_en": "Mexican consumers continued with pessimism and confidence fell for the third month in November",
-    "summary_en": "Consumers in Mexico continued with pessimism last November as consumer confidence retreated for the third consecutive month, according to information from Inegi."
+    "summary_en": "Consumers in Mexico continued with pessimism last November as consumer confidence retreated for the third consecutive month, according to information from Inegi.",
+    "resumen": "La confianza del consumidor en México cayó por tercer mes consecutivo en noviembre, de acuerdo con el Inegi: el pesimismo de las familias sigue sin dar tregua."
   },
   {
     "title": "Grecia Quiroz respalda la marcha de 'Marea Mexicana': \"La democracia debe estar por encima de cualquier interés político\"",
@@ -2161,7 +2228,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 08:50",
     "image": "https://www.infobae.com/resizer/v2/Z3D3DOQ5IBDYRL3RJIX4E5NHUU.jpg?auth=bc7eb2d280cc60847cd80efd800cd6a56bb1e3ea60c940b7dcc200346e6f2feb&smart=true&width=1920&height=1080",
     "title_en": "Greece Quiroz supports the march of 'Mexican Dairy': \"Democracy should be above any political interest\"",
-    "summary_en": "The mobilization brought together former INE counselors, NAP and PRI leaders, lawmakers and civil organisations to uphold electoral autonomy"
+    "summary_en": "The mobilization brought together former INE counselors, NAP and PRI leaders, lawmakers and civil organisations to uphold electoral autonomy",
+    "resumen": "Grecia Quiroz respaldó la marcha de Marea Mexicana en defensa de la autonomía electoral, una movilización que reunió a exconsejeros del INE, dirigentes del PAN y PRI, legisladores y organizaciones civiles."
   },
   {
     "title": "Sheinbaum anuncia aumento de 10.5% al salario mínimo en 2027; CCE celebra que se alcanzó por consenso",
@@ -2172,7 +2240,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 08:41",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b16c4e6cd541.png",
     "title_en": "Sheinbaum announces an increase of 10.5% to the minimum wage in 2027 and welcomes that this was achieved by consensus",
-    "summary_en": "The general minimum wage will be increased from 315.04 to 348.12 pesos a day, while in the Free Zone of the North border it will be increased by 5% to 462.91 pesos. The agreement was unanimously adopted by government, entrepreneurs and trade union representatives."
+    "summary_en": "The general minimum wage will be increased from 315.04 to 348.12 pesos a day, while in the Free Zone of the North border it will be increased by 5% to 462.91 pesos. The agreement was unanimously adopted by government, entrepreneurs and trade union representatives.",
+    "resumen": "Sheinbaum anunció el aumento de 10.5 por ciento al salario mínimo en 2027: pasará de 315.04 a 348.12 pesos diarios y a 462.91 en la frontera norte, en un acuerdo aprobado por unanimidad que el CCE celebró por haberse alcanzado por consenso."
   },
   {
     "title": "El salario mínimo sube en enero, pero ¿cuándo verás realmente el aumento reflejado en tu primer pago de 2027?",
@@ -2183,7 +2252,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 08:40",
     "image": "https://cdn-3.expansion.mx/dims4/default/3c51b4c/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F76%2Ff8%2F35f2152e49e29df090cd1ab7812b%2Fel-dia-exacto-en-que-deberan-darte-un-aumento-en-el-salario-minimo-en-2027.jpg",
     "title_en": "The minimum wage goes up in January, but when will you really see the increase reflected in your first 2027 payment?",
-    "summary_en": "The arrival of 2027 will also change the income of those with the minimum wage. That's what you have to take into account about the first payment of the year."
+    "summary_en": "The arrival of 2027 will also change the income of those with the minimum wage. That's what you have to take into account about the first payment of the year.",
+    "resumen": "El salario mínimo sube en enero de 2027, pero ¿cuándo verás el aumento reflejado en tu primer pago del año? Esto es lo que debes tomar en cuenta."
   },
   {
     "title": "Los 10 principales pronósticos de la economía mexicana para 2027",
@@ -2246,7 +2316,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 05:55",
     "image": "https://cdn-3.expansion.mx/dims4/default/9e3dbd6/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F8a%2F39%2Fee50863140c2b098c0a914ac7659%2Fspace-x-basura-espacial-playa-bagdad-costo-ambiental-mexico.jpeg",
     "title_en": "SpaceX accelerates his race to Mars but his rockets leave an environmental footprint on the coasts of Mexico",
-    "summary_en": "The company of Elon Musk looks to move from five to 25 pgs a year from Starship Super Heavy while Mexico still evaluating the environmental damage that its explosions have been put out in the Gulf of Mexico."
+    "summary_en": "The company of Elon Musk looks to move from five to 25 pgs a year from Starship Super Heavy while Mexico still evaluating the environmental damage that its explosions have been put out in the Gulf of Mexico.",
+    "resumen": "SpaceX busca pasar de cinco a 25 lanzamientos anuales del Starship Super Heavy mientras México todavía evalúa los daños ambientales que dejaron sus explosiones en las costas del Golfo de México."
   },
   {
     "title": "Jonathan Heath deja Banxico con una cuenta pendiente: la inflación en 3% nunca llegó",
@@ -2257,6 +2328,7 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 05:55",
     "image": "https://cdn-3.expansion.mx/dims4/default/74c1464/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F08%2Fb2%2F8431aa8d4cd8abcd207bf968a101%2Fla-entrevista-jonathan-heath.jpg",
     "title_en": "Jonathan Heath leaves Banxico with an outstanding account: 3% inflation never came",
-    "summary_en": "After eight years as deputy Governor of the Board of Government, the economist goes with the same doubt with which he entered: Why did inflation in Mexico miss his goal?"
+    "summary_en": "After eight years as deputy Governor of the Board of Government, the economist goes with the same doubt with which he entered: Why did inflation in Mexico miss his goal?",
+    "resumen": "Después de ocho años como subgobernador de Banxico, Jonathan Heath se va con una cuenta pendiente: la inflación en 3 por ciento nunca llegó, la misma duda con la que entró a la Junta de Gobierno."
   }
 ];
