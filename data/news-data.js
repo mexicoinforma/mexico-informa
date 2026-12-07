@@ -7,6 +7,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 05:23",
     "image": "https://www.infobae.com/resizer/v2/HDMOYILQ3JBA5HERJL55LBVOWY.jpg?auth=34cea349940326c43264bbace8688473fe606f542d2ba4a87d2cbe7ac98fe535&smart=true&width=1920&height=1080",
+    "resumen": "La Ciudad de México amaneció este lunes 7 de diciembre con una agenda de movilizaciones que se deja sentir en varias alcaldías desde primera hora. Marchas, caravanas y concentraciones programadas a lo largo del día obligan a planear los traslados con tiempo, porque varias de las rutas habituales del centro y del sur de la capital se ven afectadas por los contingentes. La jornada arranca temprano: a las 07:00 horas parte una caravana de la Unión Nacional de Mujeres Emprendedoras del Transporte desde la estación Indios Verdes de la Línea 3 del Metro, en Gustavo A. Madero, con destino a la Secretaría de Comunicaciones y Transportes, en Calzada de las Bombas, Coyoacán. Los organizadores calculan unas 500 personas, la movilización con mayor aforo estimado del día, para protestar contra presuntos abusos de autoridad, tráfico de influencias y corrupción.\n\nA la misma hora, en Cuauhtémoc, personas afectadas por el presunto despojo de los predios Hueyatlilhuenteco y Tlaquechpa se reúnen en el cruce de Doctor José María Vértiz y Doctor Río de la Loza, en la colonia Doctores, un punto que amaneció cerrado al tránsito. También a las 08:00 horas, integrantes de la Sección 9 Democrática del SNTE se concentran frente al Auditorio Nacional para avanzar en caravana motorizada hacia la Unidad Habitacional Militar Lomas de Sotelo, en Miguel Hidalgo, con unas 120 personas que respaldan a sus delegados democráticos y exigen, entre otros puntos, la abrogación de la Ley del ISSSTE de 2007 y mejoras laborales. A las 09:00 horas, la Alianza Nacional de Jubilados se concentra en la Puerta 1 de la Cámara de Diputados, en Venustiano Carranza, para exigir respeto a sus derechos adquiridos, la no aplicación retroactiva de la reforma al artículo 127 y la devolución de recursos descontados.\n\nAl mediodía la agenda sigue: a las 11:00 horas, Sumando Voces CDMX realiza una conferencia de prensa y parlamento abierto ciudadano frente al Congreso capitalino, en Donceles y Allende, para presentar observaciones sobre el Plan General de Desarrollo de la Ciudad de México; a las 12:00 horas, familiares y amigos del padre José Filiberto Velázquez Florencio, conocido como Padre Fili, se manifiestan frente a la Fiscalía General de la República, en Río Pánuco 10, para exigir justicia y el esclarecimiento de su caso, mientras Plataforma 4:20 lleva a cabo actividades de difusión sobre derechos cannábicos en el Monumento a la Madre y en el cruce de División del Norte y avenida Cuauhtémoc, en la Narvarte Poniente. Por la tarde, a las 15:00 horas, estudiantes de la Normal Rural de Ayotzinapa se concentran frente a la Secretaría de Gobernación, en Abraham González 48, colonia Juárez, para solicitar plazas automáticas para egresados, y a las 18:00 horas comuneras y comuneros de Eloxochitlán de Flores Magón, Oaxaca, acuden a la Unidad para la Atención de las Organizaciones Sociales de Gobernación, en General Prim 21, para demandar la cancelación de órdenes de aprehensión contra indígenas mazatecos exiliados.\n\nAdemás de las movilizaciones, la ciudad vive una jornada de alta afluencia por el concierto de Bruno Mars, The Romantic Tour, programado a las 21:00 horas en el Estadio GNP Seguros, en Iztacalco, con un aforo estimado de 70 mil asistentes, mientras continúa el Operativo Basílica 2026 en Gustavo A. Madero y se desarrollan actividades navideñas en distintos puntos de la capital. La recomendación para quienes tienen que cruzar la ciudad es revisar las rutas antes de salir, anticipar los traslados y considerar el transporte público, que también puede resentir retrasos por los cierres y las concentraciones, porque este lunes la agenda social y los eventos masivos se combinan en un mismo día.",
     "title_en": "IN VIVO) 124; Blocks, accidents and events today Monday, 7 December",
     "summary_en": "Keep up with real-time information about occurring in the Valle de México"
   },
@@ -18,6 +19,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 05:17",
     "image": "https://www.infobae.com/resizer/v2/VX5JKAU7EZD6JJMPC5XYN2OCGU.jpg?auth=739b0f8a470ca061792b04861ddebdd6a126070bcacec65f1c90b609ff4b98a6&smart=true&width=1920&height=1080",
+    "resumen": "Si sube la gasolina, sube todo. La frase, repetida en mercados, cocinas y talleres de todo el país, resume por qué el precio de los combustibles importa aunque no se tenga automóvil: lo que cuesta mover mercancías termina reflejándose en lo que cuesta comer, vestirse y vivir. Por eso, para quienes manejan todos los días en Puebla, revisar la tarifa vigente antes de salir se ha vuelto parte de la rutina, y este lunes 7 de diciembre los promedios en el estado se mantienen en línea con el resto del país: la Magna ronda los 23.73 pesos por litro, la premium los 28.05 y el diésel los 26.95. Son promedios estatales, así que en cada gasolinera el precio exacto puede variar unos centavos, pero sirven como referencia para saber si lo que marca la bomba está dentro de lo esperado o conviene buscar otra estación.\n\nLos automovilistas, quienes diariamente atraviesan el tráfico para llegar a sus trabajos o cumplen su jornada al volante, son quienes más atención prestan al valor de los combustibles, y por eso resulta esencial consultar las tarifas vigentes para anticipar cualquier ajuste. La Comisión Nacional de Energía y la Procuraduría Federal del Consumidor publican de forma regular los precios actualizados de la gasolina y el diésel en distintas entidades y municipios de México, de modo que la información para comparar está disponible todos los días y no hay que adivinar cuánto costará llenar el tanque.\n\nLa Comisión Nacional de Energía entró en funciones en marzo de 2025 como único organismo regulador del sector energético, tras la eliminación de la Comisión Reguladora de Energía. Su misión es garantizar la soberanía, la seguridad y la autosuficiencia del sector, de acuerdo con la política que establezca la Secretaría de Energía, y entre sus actividades principales en materia de hidrocarburos están regular precios y tarifas, otorgar los permisos para almacenar, transportar y vender gasolina y llevar un control público y actualizado de todas estas actividades. La organización no trabaja de forma aislada: está coordinada con la Secretaría de Energía para mantener su autonomía técnica y operativa y garantizar que todas las decisiones partan de criterios profesionales.\n\nEl precio final que se paga en la bomba no depende de un solo factor: lo determinan los costos de producción, la distribución, la logística, los impuestos y el precio de los hidrocarburos en los mercados internacionales. Por eso el costo puede cambiar por el tipo de cambio frente al dólar, los impuestos o la logística del traslado, y por eso los combustibles pesan tanto en la economía y en la determinación de la inflación de cada país. A principios de 2025, la presidenta Claudia Sheinbaum y el sector empresarial firmaron un acuerdo en el cual se busca que la gasolina tipo Magna cueste como máximo 24 pesos el litro, un tope que sirve como referencia para saber si lo que se paga en la gasolinera está dentro de lo esperado. Con la Magna poblana en 23.73 pesos en promedio, el estado se mantiene por debajo de ese techo, y la recomendación sigue siendo la misma de todos los días: consultar el precio vigente antes de cargar y no dejar que el tanque se vacíe por sorpresa.",
     "title_en": "Gas prices in Puebla this Monday, 7 December",
     "summary_en": "The cost of gas stations in Mexico can change as a result of multiple factors such as the exchange rate versus the dollar, taxes and even logistics for the move"
   },
@@ -29,6 +31,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 05:14",
     "image": "https://www.infobae.com/resizer/v2/STQDGTFSXNETTP7W7OC5CLVX7M.png?auth=b6b9a3cb36fae2363555e5cfd82e9a79ee976627aa2a90b8ec97320dcf8394ab&smart=true&width=1408&height=768",
+    "resumen": "El Servicio Sismológico Nacional reportó un sismo de magnitud 4.3 este lunes 7 de diciembre a las 4:13:55 horas, tiempo del centro de México. El epicentro se localizó a 69 kilómetros al noreste de San Felipe, Baja California, en las coordenadas 31.396 grados de latitud y -114.257 de longitud, con una profundidad de 13.5 kilómetros. Fue el movimiento más destacado de la madrugada en la cobertura en vivo que sigue, minuto a minuto, la actividad sísmica en todo el país, y llegó como la actualización de las 11:13 horas en una página que se alimenta durante todo el día con cada registro nuevo.\n\nLa cobertura funciona como un parte en tiempo real: cada vez que el Servicio Sismológico Nacional registra un movimiento, la página suma la información más actualizada sobre magnitud, profundidad y zona del epicentro, para que quien vive en una zona sísmica pueda saber qué tembló, dónde y con qué fuerza sin esperar a los reportes de la mañana. En la actualización de las 06:03 horas, la propia cobertura recordaba por qué México tiembla tanto, y el seguimiento no se detiene con el primer sismo del día, porque la actividad telúrica no tiene horario fijo y un nuevo registro puede aparecer en cualquier estado y a cualquier hora.\n\nMéxico está ubicado en una zona sísmica porque debajo del territorio nacional se encuentran cinco placas tectónicas: la del Caribe, la de Norteamérica, la del Pacífico, la de Rivera y la de Cocos. La interacción constante entre estas cinco placas ubica al país en una zona de alta sismicidad, lo que explica por qué los temblores forman parte de la vida cotidiana en varias regiones y por qué existe una red de monitoreo permanente. La magnitud dice cuánta energía liberó el sismo, la profundidad a qué distancia bajo la superficie ocurrió y el epicentro el punto en el mapa donde se originó: tres datos que, juntos, permiten dimensionar el evento sin alarmas innecesarias, y que son los que el Servicio Sismológico Nacional publica en cada reporte.\n\nEl sismo de esta madrugada, con epicentro frente a la costa de Baja California y una magnitud moderada, quedó registrado como parte de esa vigilancia continua, y la página seguirá sumando actualizaciones conforme avance el lunes. Para la población, la lección práctica es la de siempre: mantenerse informada por los canales oficiales, conocer las rutas de evacuación y tener a la mano un plan familiar, porque en un país que se mueve sobre cinco placas, el siguiente temblor puede registrarse en cualquier momento y en cualquier estado. La cobertura en vivo es la herramienta para seguirlo: mientras el Servicio Sismológico Nacional mantenga el monitoreo en tiempo real, cada movimiento quedará registrado con sus datos, y la información llegará primero por ahí que por cualquier otro canal.",
     "title_en": "Tremor today December 7 in Mexico: A magnitude 4.3 earthquake was registered in Baja California",
     "summary_en": "Keep up with all updates about telepast movements throughout the country"
   },
@@ -40,6 +43,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 05:11",
     "image": "https://www.infobae.com/resizer/v2/I4O43GPVTJCENJ6CYIA2VPDVZI.jpg?auth=3f17d4e7c374552ff6f7c772fa824ba22a2d45f18a253e91daab8cc58ee39952&smart=true&width=1920&height=1080",
+    "resumen": "El Sistema de Transporte Colectivo Metro inició operaciones este lunes 7 de diciembre a las 05:00 horas y el Metrobús a las 04:30, como cada día, y desde el primer reporte de la mañana el panorama fue de contrastes: mientras algunas líneas arrancaron con paso constante, otras amanecieron saturadas. Las Líneas 3 y 7 del Metro registran alta afluencia, con posibles mayores tiempos de espera en los andenes, mientras en las líneas 1, 2, 4, 5, 6, 8, 12, A y B la afluencia es moderada y los trenes circulan de forma constante desde las terminales.\n\nPara atender la demanda en los puntos más saturados, el organismo envió trenes vacíos a las estaciones con más pasajeros, una medida que se repitió durante la mañana, cuando las líneas 3 y B empezaron a concentrar más usuarios y a registrar posibles demoras en los andenes y durante el abordaje. Hacia las 13:04 horas el reporte era de afluencia baja a moderada y paso constante de trenes desde las terminales en las líneas 1, 2, 4, 5, 6, 7, 8, 9, 12 y A, una fotografía que puede cambiar en cuestión de minutos en hora pico. Ya por la tarde, a las 15:28 horas, las Líneas 3 y 7 volvían a registrar alta afluencia, el recordatorio de que en el Metro la demanda sube y baja varias veces en un mismo día.\n\nLa Línea 3 vivió además un incidente que obligó a maniobras: la circulación de trenes se agilizó tras un corte de energía y trabajos para retirar un bastón metálico de las vías en la estación Viveros. El Metro pidió a los usuarios resguardar sus pertenencias al ingresar al andén y respetar la línea amarilla de seguridad, porque la caída de objetos a las vías puede provocar cortocircuitos y demoras, un recordatorio que se repite cada vez que un objeto ajeno interrumpe el servicio. No es un detalle menor: un solo objeto en las vías puede detener una línea entera y propagar el retraso a las estaciones siguientes.\n\nEn el Metrobús también hubo ajustes durante el día. A las 11:10 horas el organismo informó que todas las estaciones iniciaban servicio, pero a las 12:56 horas el Metrobús suspendió el servicio en la estación Teatro del Pueblo, con dirección a Buenavista, debido a trabajos de mantenimiento en el carril confinado de la Ruta Norte, y a las 15:14 horas suspendió el servicio entre Magdalena de las Salinas y La Raza en la Línea 3 debido a movilizaciones sociales, por lo que la ruta opera de Tenayuca a Poniente 128 y de Pueblo Santa Cruz Atoyac a Circuito. La recomendación para quienes se mueven por la capital es consultar el estado del servicio antes de salir y anticipar los traslados, porque entre la afluencia, los incidentes en las vías y los cierres por manifestaciones, los tiempos de viaje de este lunes pueden alargarse sin aviso.",
     "title_en": "What's going on at Metro and Metrobus today, Monday, December 7?",
     "summary_en": "Information and update of public transport service in the capital this Friday live minute to minute"
   },
@@ -51,6 +55,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 05:05",
     "image": "",
+    "resumen": "Que un joven no estudie ni trabaje durante una etapa de su vida no siempre responde a una decisión individual ni puede explicarse por falta de interés o de esfuerzo. Detrás de quien abandona el bachillerato y pasa meses sin incorporarse al mercado laboral suelen existir pobreza, responsabilidades familiares, falta de oportunidades, empleos poco atractivos, violencia, dificultades escolares o, sencillamente, la percepción de que estudiar ya no conduce al futuro esperado. Es el punto de partida de un fenómeno que en Yucatán se mira con preocupación, porque marca trayectorias enteras.\n\nMéxico mantiene una de las mayores dificultades entre los países de la Organización para la Cooperación y el Desarrollo Económicos para lograr que sus jóvenes concluyan la educación media superior. La edición 2026 de Education at a Glance señala que 40 por ciento de las personas de 25 a 34 años en el país no había alcanzado ese nivel educativo en 2025, la proporción más alta del bloque. Aunque representa una mejoría frente al 55 por ciento registrado en 2015, la distancia respecto al promedio de la OCDE, de 12 por ciento, sigue siendo considerable. El problema no termina cuando un adolescente deja las aulas: la OCDE reporta que, en 2025, 18.6 por ciento de los jóvenes mexicanos de 15 a 29 años no estudiaba, no trabajaba ni recibía capacitación, y entre quienes tienen de 18 a 24 años la diferencia por sexo es muy marcada: 28.9 por ciento de las mujeres se encontraba en esa condición, frente a 9.6 por ciento de los hombres. La etiqueta de nini, sin embargo, oculta más de lo que explica: encontrarse fuera de la escuela y del empleo suele relacionarse con dificultades económicas, desajustes entre las habilidades juveniles y las necesidades del mercado laboral, responsabilidades familiares, factores culturales, violencia, problemas de salud y redes de apoyo débiles.\n\nEn México, la brecha entre hombres y mujeres revela uno de los componentes menos visibles del problema: el trabajo doméstico y de cuidados. Datos de la Encuesta Nacional de Ocupación y Empleo, citados por el Inegi, muestran que entre las mujeres jóvenes de 15 a 29 años que no son económicamente activas ni están disponibles para laborar, 42.7 por ciento se dedicaba a los quehaceres del hogar y otro 2 por ciento cuidaba a familiares o personas enfermas, mientras en los hombres en la misma situación 82.5 por ciento estudiaba y solo 8.2 por ciento realizaba tareas domésticas. La Encuesta Nacional sobre Uso del Tiempo 2024 confirma la carga: a escala nacional las mujeres destinan en promedio 28.2 horas semanales a las labores domésticas del propio hogar, frente a 11.5 de los hombres, y en cuidados la diferencia es de 13.6 contra 8.7 horas. Yucatán ofrece un matiz revelador: la brecha de género en el tiempo total de trabajo es prácticamente inexistente, incluso con una diferencia de -0.2 horas, pero al observar específicamente el trabajo no remunerado, la brecha en el estado alcanza las 18.4 horas semanales en perjuicio de ellas. Una joven que no aparece en las estadísticas como estudiante o trabajadora remunerada, en realidad, puede estar cocinando, limpiando o cuidando a hermanos menores, hijos, enfermos o adultos mayores: su tiempo no está vacío, se invierte en una labor indispensable que no recibe sueldo.\n\nEn Yucatán tampoco basta con preguntar cuántos jóvenes tienen ocupación. El Programa de Mediano Plazo 2025-2030 del gobierno estatal, con cifras del Inegi, indica que 66.1 por ciento de los jóvenes de 12 a 29 años carece de servicios médicos derivados de su empleo, y que en 2022 percibían ingresos 56 por ciento menores que los adultos de 30 a 59 años, una de las disparidades más amplias del país. El desempleo juvenil en la entidad fue de 3.6 por ciento en el cuarto trimestre de 2024, un dato que ayuda a comprender una cuestión central: el problema no se reduce a la falta de plazas, sino a la calidad de los puestos disponibles, su remuneración, sus prestaciones y la posibilidad de construir una trayectoria laboral sólida. Cuando la alternativa tras el bachillerato es un trabajo mal pagado, sin seguridad social ni opciones visibles de crecimiento, algunos jóvenes perciben que invertir tiempo y dinero en seguir estudiando no garantiza un porvenir atractivo. Completar la educación media superior marca además una diferencia económica sustancial: la OCDE reporta que los trabajadores de 25 a 64 años sin ese nivel educativo ganan, en promedio, 19 por ciento menos que quienes sí lo concluyeron, y la brecha crece hasta 56 por ciento entre quienes poseen estudios superiores y quienes solo cursaron el bachillerato. Por ello, el llamado no debe dirigirse únicamente a la juventud, sino también a las familias, las escuelas, las empresas y las instituciones: detectar a tiempo el rezago escolar, acompañar a quien evalúa abandonar el bachillerato, ofrecer esquemas flexibles para quienes trabajan o cuidan a familiares, facilitar el retorno a las aulas y acercar capacitación y empleos formales son medidas urgentes para evitar que una pausa derive en exclusión permanente. La pregunta que debe plantearse la sociedad no es únicamente por qué un joven dejó las aulas o carece de empleo, sino qué ocurrió antes, qué alternativas encontró al intentar continuar y qué tan viable resulta para él o ella imaginar un futuro en el que valga la pena invertir.",
     "title_en": "Young Yucatan face educational backwardness and precarious jobs",
     "summary_en": "Educational Rezago challenges the state's future"
   },
@@ -62,6 +67,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 04:55",
     "image": "",
+    "resumen": "El anuncio del salario mínimo para 2027 llega hoy lunes, tras la negociación entre empresarios, trabajadores y gobierno federal. Se perfila un aumento de entre 9 y 12 por ciento para los salarios generales y profesionales que estarán vigentes el próximo año.",
     "title_en": "Today they will announce the minimum wage for 2027, how far back would they have been?",
     "summary_en": "- The representatives of the business and labor sectors and the federal government are planning to announce today Monday the general and professional minimum wages that will be valid in Mexico during 2027, with an increase that could be between 9 and 12%, according to monitoring of the tripartite negotiations. The announcement will be made during the..."
   },
@@ -73,6 +79,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 04:48",
     "image": "https://www.eluniversal.com.mx/resizer/v2/TBHXAG7BXRB7DPKCO3AYUKDK5Y.jpg?auth=a3d86bce156aa10920b90cf22cb3be8f4a4d3ac1f2321dc4f5b541931e298b08&smart=true&width=500",
+    "resumen": "La venta de motocicletas en México cerrará el año con un crecimiento de hasta 11 por ciento, según la AMFIM. Ocho de cada diez unidades se ensamblan en el país, aunque la mayoría de sus partes llega de China, India y Japón.",
     "title_en": "Motorbike sale will grow up to 11% this year: AMFIM",
     "summary_en": "The association details that 80% are assembled in Mexico and most parts come from China, India and Japan"
   },
@@ -84,6 +91,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-07 04:45",
     "image": "",
+    "resumen": "José Woldenberg llevó a la marcha por el INE un mensaje directo: hacer política sin miedo. El expresidente del instituto acusó al gobierno de perseguir a quienes lo critican.",
     "title_en": "\"Do politics without fear\": Woldenberg puts message up and going by the INE",
     "summary_en": "Woldenberg accuses the government of persecuting critics"
   },
@@ -95,6 +103,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 04:40",
     "image": "",
+    "resumen": "En el Día del Motociclista, Mérida recordó lo básico: el casco certificado salva vidas. El exhorto fue a usarlo siempre, en cada viaje, sin importar la distancia.",
     "title_en": "Motorcyclist's Day at Mérida: call to use certified helmets",
     "summary_en": "I call for using helmets at Motorcyclist Day"
   },
@@ -106,6 +115,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 04:30",
     "image": "",
+    "resumen": "Los asuntos familiares concentraron la mayor actividad judicial en Yucatán, que cerró 21,927 casos por un monto de 948 millones. La cifra muestra dónde se juega hoy buena parte de la justicia cotidiana en el estado.",
     "title_en": "Justice in Yucatan: Family matters have focused the best judicial activity",
     "summary_en": "Yucatan concludes 21,927 cases with 948 million"
   },
@@ -117,6 +127,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 04:25",
     "image": "https://www.infobae.com/resizer/v2/SEX6LJDAK5AO3AVNIBACNCCXLQ.jpg?auth=77d4b94680dc55566fd2947ffdabe60fca53eaddfa6c360304301cde07c58fa9&smart=true&width=1920&height=1080",
+    "resumen": "Jomari Goyso se sumó a la conversación sobre el disco conjunto de Christian Nodal y Ángela Aguilar y lo llamó la revolución del regional mexicano. El conductor contó que ya conocía el tema antes de su estreno.",
     "title_en": "Jomari Goyso supports a joint album by Christian Nodal and Angela Aguilar: \"The Mexican Regional Revolution\"",
     "summary_en": "The driver detailed that he knew about the issue before its release"
   },
@@ -128,6 +139,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 04:17",
     "image": "https://www.infobae.com/resizer/v2/6NUTLUQRYVHCBJQ7HUJKEHJVOA.jpg?auth=663a3822d70c158a01430fb0aa7acc996edbf6d7a8bd451eaf579c1a42ae4da2&smart=true&width=1920&height=1080",
+    "resumen": "Si vas a cargar gasolina este domingo en Jalisco, aquí están los precios del litro de Magna y Premium para que no te tome por sorpresa el total. El costo puede moverse por el tipo de cambio, los impuestos y la logística del traslado.",
     "title_en": "Fuel prices at Jalisco today Sunday 6 December: How much does a liter of Magne and Premium cost?",
     "summary_en": "The price of fuel in the country can change as a result of a number of factors, such as the value of the dollar in the exchange rate, taxes and logistics for transport"
   },
@@ -139,6 +151,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 04:16",
     "image": "https://www.infobae.com/resizer/v2/HAGRJXU5YJFRHJTUKOO3SXEUAU.jpg?auth=611deb3d672514101c91b67ee35d380161841759da01a480cf7cbcee3431172d&smart=true&width=1920&height=1080",
+    "resumen": "La Comisión Nacional de Energía publica todos los días el costo de los combustibles, y aquí están los precios de la gasolina en Nuevo León para este domingo. Revisarlos antes de salir ayuda a planear el gasto del tanque.",
     "title_en": "Prices of gasoline in Nuevo León today Sunday 6 December: How much does a liter of Magna and Premium cost?",
     "summary_en": "The National Energy Commission (NEC) is the body charged with daily information about the cost of fuel in the country"
   },
@@ -150,6 +163,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 04:16",
     "image": "https://www.infobae.com/resizer/v2/7FSD6LWXONAJFKYGTVPFDIFWFU.jpg?auth=7399177e06f91d15746f9ca9f6e669980d9041f1bc1e432f7817962df3a28e10&smart=true&width=1920&height=1080",
+    "resumen": "Así quedó el precio de la gasolina en la Ciudad de México este domingo 6 de diciembre. El costo depende de los precios de referencia, la carga de impuestos y los gastos de logística para llevar el combustible hasta la bomba.",
     "title_en": "Mexico City: That's how the price of gasoline remained today, Sunday, 6 December",
     "summary_en": "The cost of fuel in the country depends on a number of factors, including reference costs, tax burden and costs associated with transport logistics"
   },
@@ -161,6 +175,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 04:16",
     "image": "https://www.infobae.com/resizer/v2/OETNXEIAHVDPTMJMTEPXBJKCUI.jpg?auth=42078c73e4a3f58aa8dc276983d5a2f0a96251e19c2504cb85b5b52d239cb532&smart=true&width=1920&height=1080",
+    "resumen": "Magna, premium y diésel: estos son los precios de las gasolinas en México para este domingo. La Comisión Nacional de Energía es el organismo que informa todos los días cuánto cuesta el litro en el país.",
     "title_en": "Gasoline in Mexico: price of magic, premium and diesel this Sunday 6 December",
     "summary_en": "The National Energy Commission (NEC) is the body that reports daily about the costs of gas stations in Mexico"
   },
@@ -172,6 +187,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 04:15",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/1_8AcRyix6AzuMjjL1-Kg2P_2Fw=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/L6RCCCIUPZGDDCAZS22WCHWFLY.jpg",
+    "resumen": "Con Claudia Sheinbaum hubo un giro de timón: a semanas de la toma de protesta llegó el primer Operativo Enjambre en el Estado de México, con detenidos de al menos cinco redes municipales. La pregunta que deja la columna es qué sigue después de agarrar a una alcaldesa.",
     "title_en": "They grabbed the mayor, and then what?",
     "summary_en": "With President Sheinbaum there was a rudder turn: a few weeks after the protest was taken, the first Operation Enjambre was held in the state of Mexico with at least five local networks."
   },
@@ -183,6 +199,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 04:13",
     "image": "https://www.eluniversal.com.mx/resizer/v2/5VBQLNXY3RCYJA4UBVH2V7FC6Y.jpg?auth=19675741f749de7593906e61a7e67ea6c2fd7ff31a68869259419bf0e5c561a6&smart=true&width=500",
+    "resumen": "Las terminales de la Ciudad de México, Santa Lucía y Toluca lograron este año un tráfico histórico. La actividad económica y más operaciones por hora están detrás del despegue, según analistas.",
     "title_en": "Retirement from Mexico's Valle",
     "summary_en": "The terminals of CDMX, Saint Lucia and Toluca have achieved historic traffic this year and economic activity and more operations an hour, among the causes, say analysts"
   },
@@ -194,6 +211,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Cultura",
     "date": "2026-12-07 04:07",
     "image": "https://www.infobae.com/resizer/v2/MTCZAZYYI5D2JI332FCBCA2U5Q.jpg?auth=8a1cd093a22c642c20ddbc21f3f01849d007cfc703546993831494ea007201cd&smart=true&width=1920&height=1080",
+    "resumen": "Murió a los 78 años Delia Casanova, actriz de Cadenas de amargura y ganadora de un Ariel. La Asociación de Críticos y Periodistas Teatrales confirmó el deceso de una de las figuras queridas del teatro y la televisión mexicana.",
     "title_en": "Delia Casanova was killed at 78, an actress from 'Chain of bitterness' and an Ariel winner",
     "summary_en": "The Association of Critics and Teatral Journalists confirmed the death of the Mexican actress"
   },
@@ -205,6 +223,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 03:38",
     "image": "https://www.eluniversal.com.mx/resizer/v2/BQ73EKQE4BB6POZZDDDQUHQG7Q.jpg?auth=63106bb7967994a76923891ad5542d9ae51a0a611790a3d117ed0b22204b5268&smart=true&width=500",
+    "resumen": "La democracia no se decide en los pasillos de un instituto, afirmó Claudia Sheinbaum. La presidenta sostuvo que el futuro del país le corresponde al pueblo de México.",
     "title_en": "\"Democracy isn't decided in an institute's corridors\": Sheinbaum",
     "summary_en": "The future of the country lies with the people of Mexico: Claudia Sheinbaum"
   },
@@ -216,6 +235,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 03:35",
     "image": "https://www.infobae.com/resizer/v2/LQUN4ZLDGVBFBCMXQVNFMKQLSA.png?auth=e2c92d753f3cc4a033bb08d27d1fcede103ddefce08baa1bad8747bfee9647e7&smart=true&width=2752&height=1536",
+    "resumen": "De la varilla a 24 mil pesos hasta cuotas por kilo de pollo: así impone precios La Nueva Familia Michoacana en las zonas donde opera. Comerciantes del sur del Estado de México denuncian desde hace años proveedores obligatorios y multas por transportar mercancía sin autorización criminal.",
     "title_en": "From Rod to 24,000 pesos to quotas per kilo of chicken: thus lays prices The New Michoacana Family in the areas where it operates",
     "summary_en": "South Mexican traders have been denouncing for years compulsory vendors and fines for transport without criminal authorization"
   },
@@ -227,6 +247,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 03:30",
     "image": "",
+    "resumen": "El bailarín mexicano Tonatiuh Gómez transforma El cascanueces con catrinas y alebrijes. El clásico navideño se viste de tradiciones locales en una adaptación que mezcla danza y cultura mexicana.",
     "title_en": "The Mexican dancer Tonatiuh Gomez transformed \"The Nutcracker\" with catrines and alebraids",
     "summary_en": "Tonatiuh Gómez adapts classic to local traditions"
   },
@@ -238,6 +259,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 03:21",
     "image": "https://www.eluniversal.com.mx/resizer/v2/4K53X5K4AFEVZFBJDNF5B3CGLU.jpg?auth=ed6b28185dfdbeab030e33d7ef115f66cda6b8a1eca30fe47825ca664d659b8f&smart=true&width=500",
+    "resumen": "Las protestas por la autonomía del INE llegaron a 22 estados y también se movilizó gente en el extranjero. En la jornada, Vicente Fox llamó a votar para quitarle poder a Morena.",
     "title_en": "Protest in 22 states for INE autonomy",
     "summary_en": "People move abroad as well. Fox calls to vote to get Brunette's power out."
   },
@@ -249,6 +271,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-07 02:45",
     "image": "https://www.eluniversal.com.mx/resizer/v2/EUWPJBIJGNGDZO7XL5PCNQH6SI.jpg?auth=1c7b684c6720cbed946da36749c5a1bb8a8369ae8a64f2010969f863f89252c2&smart=true&width=500",
+    "resumen": "Miles tomaron Reforma y otras 50 ciudades en defensa de la autonomía electoral. La Marea Mexicana exige que el instituto sea cien por ciento ciudadano y que el gobierno no tenga injerencia en él.",
     "title_en": "A thousand have been set up to defend the INE and demand that it be a 100% citizen institution",
     "summary_en": "Matea Mexicana takes Reforms and another 50 cities in defence of electoral autonomy; thousands demand that there be no interference from the government at the institute"
   },
@@ -260,6 +283,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Salud",
     "date": "2026-12-07 02:06",
     "image": "",
+    "resumen": "El Senado pausó la aprobación de una ley que busca moderar los abusos de las empresas de seguros de gastos médicos mayores, y la respuesta de las aseguradoras fue una serie de afirmaciones que el editorial califica de absurdas. Lejos de inclinar la discusión a su favor, dice el texto, solo muestran un afán inmoderado de lucro.",
     "title_en": "Editorial: Insurers: foot shooting",
     "summary_en": "After the Senate of the Republic paused the passing of a law that seeks to moderate the abuses of companies that market insurance of higher medical expenses, they have shed absurd statements that, far from bowing the argument in their favor, simply show an unmoderate interest of gain and the desire to continue to operate without control..."
   },
@@ -271,6 +295,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-07 02:06",
     "image": "",
+    "resumen": "Estados Unidos cerró en lo alto del medallero del Mundial de Natación en piscina corta, que terminó en Pekín con 32 récords del orbe rotos. La máxima figura de la justa fue el francés Léon Marchand, que se llevó cinco oros.",
     "title_en": "EU ends at the top of the World Swimming Medal and closes with 5 Oros",
     "summary_en": "Beijing. The U.S. finished at the top of the short-swimming world's medal that culminated yesterday in Beijing. At the fair they broke a total of 32 records of the orb, with French Léon Marchand being the best figure of the fair."
   },
@@ -282,6 +307,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Cultura",
     "date": "2026-12-07 02:06",
     "image": "",
+    "resumen": "El Domo de Cobre vibró con Caifanes en un concierto que mezcló fandango jaranero, rock y un mensaje de fraternidad, paz, justicia y verdad. Desde el sureste mexicano hasta el Palacio de los Deportes, la música encendió a Iztacalco.",
     "title_en": "Vibra el Domo de Cobre with multiple expressions at Caifanes concert",
     "summary_en": "From the mountains of South-Eastern Mexico to the Palace of Sport resound the echo of fraternity, peace, justice, truth and music. The message gained strength at the Iztacalco enclosure with a moment of fandango jaranero, followed by an honest rock by Caifanes, that unleashed a stream of energy. Each chord and every word have been deployed as directed arrows..."
   },
@@ -293,6 +319,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-07 02:06",
     "image": "",
+    "resumen": "Joel Huiqui rompió el estigma de que los técnicos mexicanos no tienen cabida en la Liga MX y tiene a Cruz Azul con la posibilidad del bicampeonato. Como recuerda Sergio Bueno, podría convertirse en el segundo estratega tricolor con dos títulos consecutivos en torneos cortos.",
     "title_en": "Huiqui shows that the national tech has relevance: Sergio Bueno",
     "summary_en": "With the possibility of Blue Cross bicampeatoning, Joel Huiqui broke with the stigma of the lack of quality of Mexican technicians and have been relegated in recent years at the Mx League. He could even become the second tricolor strategist with two consecutive cetera at short tournaments after Hugo Sánchez with Pumas did so..."
   },
@@ -304,6 +331,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Salud",
     "date": "2026-12-07 02:06",
     "image": "",
+    "resumen": "En medio de la discusión legislativa sobre los seguros, la AMIS salió a afirmar que en gastos médicos las aseguradoras no ganan dinero. La columna lo califica de inaudito y subraya la preocupación de sus representantes por el rumbo del debate.",
     "title_en": "Carlos Fernánezo-Vega: Mexico SA",
     "summary_en": "Inaudito: amidst the purported intention of the Legislature to amend some practices in the sector, the Mexican Association of Insurance Institutions (AMIS) advanced to the ground to say that \"in medical expenses, insurers do not earn money\" and emphasized that the \"concern of their represented are three regulatory and operational risks in the..."
   },
@@ -315,6 +343,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 02:06",
     "image": "",
+    "resumen": "Panteón Rococó perdió en definitiva una batalla judicial de años contra su ex baterista y miembro fundador, Hiram Paniagua Luna. El litigio, hasta ahora desconocido públicamente, cerró un capítulo largo para la banda de ska.",
     "title_en": "Pantheon Rococó loses suit",
     "summary_en": "The Mexican band of ska Panteón Rococo lost a final year's judicial battle with his former drummer and founder, Hirare Paniagua Luna, in a dispute so far publicly unknown."
   },
@@ -326,6 +355,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-07 02:06",
     "image": "",
+    "resumen": "Los procedimientos para proteger a mujeres y menores frente a la violencia vicaria y familiar deben ser instrumentos efectivos y no factores que prolonguen su vulnerabilidad. Así lo definió la Comisión de Justicia de la Cámara de Diputados en su proyecto de dictamen.",
     "title_en": "Real protection against violence, propose project in San Lazaro",
     "summary_en": "The procedures that require the protection of women and minors from situations of violence with their families and families should be effective tools to their advantage and not factors that prolong their vulnerability, the Justice Commission of the House of Deputies established in his draft opinion to the initiative put forward by President Claudia..."
   },
@@ -337,6 +367,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 02:06",
     "image": "",
+    "resumen": "La disputa electoral 2026-2027 arrancó oficialmente en Campeche, con un llamado a partidos y sociedad a hacer de la contienda un ejercicio de civilidad. La presidenta del Instituto Electoral del estado, Clara Castro Gómez, declaró el inicio formal del proceso.",
     "title_en": "At Campeche, electoral dispute 2026-2027 officially starts",
     "summary_en": "Campeche, Camp., with an appeal to political parties and to society to make the contest an exercise of civility, President of the General Council of the Electoral Institute of the State of Campeche, Clara Castro Gómez, declared the official start of the Regular State Electoral Process 2026-2027. That's right."
   },
@@ -348,6 +379,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 02:06",
     "image": "",
+    "resumen": "Claudia Sheinbaum anuncia hoy el incremento al salario mínimo del próximo año, y las fuentes de la negociación apuntan a un aumento de entre 9 y 12 por ciento. Faltan unas horas para conocer la cifra oficial.",
     "title_en": "Sheinbaum today announces an increase at minimum wage of 9 to 12%",
     "summary_en": "At a few hours after President Claudia Sheinbaum's report on an increase to the minimum wage next year, involuble sources at negotiations have stated that they are expected to be 9 to 12 percent."
   },
@@ -359,6 +391,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 02:06",
     "image": "",
+    "resumen": "La superficie para cosechar café en México se redujo alrededor de 16 por ciento en dos décadas: de 780 mil hectáreas en 2006 a una proyección de 658 mil para este año. Detrás están la rentabilidad, las plagas, la renovación de plantaciones y los cambios en el campo.",
     "title_en": "16% dropped surface to get coffee in two decades",
     "summary_en": "The area intended for coffee production in Mexico was reduced by about 16 percent in the last two decades, from 780 thousand hectares in 2006 to a projection of 658 thousand hectares for this year, while challenges of profitability, pestilence, renewal of plantations and changes in crops have changed the activity of thousands of..."
   },
@@ -370,6 +403,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 02:06",
     "image": "",
+    "resumen": "Chivas frenó la buena campaña del Monterrey de Matías Almeyda y se metió en la gran final, con un gol de Castillo y el pase por mejor posición en la tabla. La ironía no pasó desapercibida: el técnico al que la afición rojiblanca enaltece desde hace casi una década quedó en el camino ante el equipo de sus amores.",
     "title_en": "Castle puts Chivas at the great final and advances for better position",
     "summary_en": "At an irony of football tickets, Chivas put an end to the good campaign of the Monterrey de Matías Almeyda, the technician with whom the Rojiblanca hobby has been high for about a decade after giving him the most recent sceptro that has earned his place. The Guadalajara, who keeps his philosophy of playing with only Mexican talent, met as best..."
   },
@@ -381,6 +415,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 02:06",
     "image": "",
+    "resumen": "La economía de la Ciudad de México creció 2.3 por ciento real anual al segundo trimestre de 2026, por encima del promedio de uno por ciento observado entre 2019 y 2024. La capital se mantuvo como la entidad con mayor participación en el PIB nacional.",
     "title_en": "The CDMX keeps a trend of economic recovery and growth",
     "summary_en": "The economy of Mexico City had an annual real growth of 2.3 percent to the second quarter of 2026, above an average of 1 percent observed between 2019 and 2024, and remained as the entity with highest share of national gross domestic product (GDP), contributing 15 percent of the total, amounting to 5 billion..."
   },
@@ -392,6 +427,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-07 02:06",
     "image": "",
+    "resumen": "La política aeronáutica mexicana simplificará, digitalizará y reforzará la vigilancia de las competencias y certificaciones del personal técnico aeronáutico. El acuerdo lo publicó la SICT en el Diario Oficial el jueves pasado.",
     "title_en": "better certification of aeronautical personnel",
     "summary_en": "The Mexican aeronautical policy will simplify, digitalise and strengthen monitoring of the skills and attestations of aeronautical technical personnel as published by the Secretariat of Infrastructure, Communications and Transport (SICT) in the Official Journal last Thursday."
   },
@@ -403,6 +439,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-07 02:06",
     "image": "",
+    "resumen": "Localizaron muerto a Nicolás Bautista Durán, de 31 años, reportado como desaparecido el 3 de diciembre en Los Reyes de Juárez, Puebla. Sus familiares habían bloqueado durante más de 12 horas la autopista Puebla-Orizaba, a la altura de Acatzingo, para exigir acciones efectivas de búsqueda.",
     "title_en": "Nicolás Bautista, a young man reported missing in Puebla, was found dead",
     "summary_en": "Puebla, Pue., after families of Nicolás Bautista Duran, 31, reported missing on 3 December in the municipality of Los Reyes de Juárez, blocked for more than 12 hours the Puebla-Orizaba highway, at the height of Acatzingo, to demand effective actions of search, his parents reported that his son was found lifeless and his family had been..."
   },
@@ -414,6 +451,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 02:06",
     "image": "",
+    "resumen": "Debería existir un panteón de partidos políticos, ironiza la columna, porque son muchos los difuntos: para empezar, el Partido Nacional Revolucionario, fundado en 1929 por iniciativa de Plutarco Elías Calles. La lista sigue de memoria, con el PARM entre los nombres.",
     "title_en": "Enrique Galvan Ochoa: Money",
     "summary_en": "A pantheon of political parties should exist because many have been killed. To begin with, the Revolutionary National Party (PRI parent), founded in 1929 at the initiative of Plutarco Elias Calles. Without more order than memory, we should add to the Authentic of the Mexican Revolution (PARM), the Cardenist Front for National Reconstruction, the..."
   },
@@ -425,6 +463,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 02:06",
     "image": "",
+    "resumen": "El Banco de México publicó el avance de la Balanza de Pagos al tercer trimestre, con cifras preliminares para 2026: un déficit de 14,668 millones de dólares en la Cuenta Corriente y otro de 54 millones en la de Capital. La columna desmenuza lo que dicen los números.",
     "title_en": "David Márquez Ayala: Financial report",
     "summary_en": "With preliminary figures for 2026 and corrected from previous years, the Bank of Mexico published the advance of the Balance of Payments to the third quarter, which was met as follows: a deficit of -14.668 million dollars (mdd) in the Current Account plus another -54 mdd in that of capital that were financed with a net income of 8,017 m of capital..."
   },
@@ -436,6 +475,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 02:06",
     "image": "",
+    "resumen": "Profesores de la sección 22 de la CNTE se manifestaron afuera del auditorio Guelaguetza, en Oaxaca, mientras el gobernador Salomón Jara rendía su cuarto Informe de gobierno. Los docentes lo acusaron de mentir al pueblo de Oaxaca.",
     "title_en": "Teachers accuse Jara of lying in his fourth government report",
     "summary_en": "Oaxaca, Oax., Professors of Section 22 of the National Coordination of Educational Workers (CNTE) have shown up outside the Guelaguetza auditorium, in the capital of the state, where Governor Jara Cruz gave up his fourth Government Report and accused him of lying to the people of Oaxaca, of making up figures on security issues and..."
   },
@@ -447,6 +487,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-07 02:06",
     "image": "",
+    "resumen": "Derek Maltz, ex director interino de la DEA, instó a las autoridades mexicanas a detener a Rubén Rocha Moya, ex gobernador de Sinaloa, acusado en Nueva York de presuntos vínculos con el narcotráfico y de recibir sobornos. El llamado reaviva la presión sobre el caso.",
     "title_en": "Requests former DEA head to stop and extradite Rubén Rocha Moya",
     "summary_en": "Derek Maltz, former Acting Director of the U.S. Drug Control Agency (DEA), called on the Mexican authorities to stop Rubén Rocha Moya, former Governor of Sinaloa, accused in New York of alleged links with drug trafficking and of receiving bribes from members of the Sinaloa cartel."
   },
@@ -458,6 +499,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 02:00",
     "image": "https://www.eluniversal.com.mx/resizer/v2/SXQUTECK65GENGXP5WEAZNYKQU.jpg?auth=fd7d685cc2b6da1381f0795c483888a164837781123d467d114c7632b725b64a&smart=true&width=500",
+    "resumen": "Verónica Delgadillo lidera las preferencias para su reelección en Guadalajara: la alcaldesa de Movimiento Ciudadano encabeza los cuatro escenarios medidos por una encuesta reciente. La contienda por la capital jalisciense empieza a tomar forma.",
     "title_en": "Veronica Delgadillo leads preferences to his re-election at Guadalajara",
     "summary_en": "The mayor of Guadalajara of MC leads four scenarios to achieve his re-election, according to the survey by EL UNIVERSAL"
   },
@@ -469,6 +511,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 01:30",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/DtIFpLfssFESagJRM_ENk8LBVP0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/L6A724EGGZB3HBXHSYENDZ5RZE.jpeg",
+    "resumen": "Una vez más, la ciudadanía salió a tomar las calles, harta, cansada, enojada y asqueada de ver la voracidad e impunidad del régimen, dice la columna. El reclamo es uno: fuera Morena del INE.",
     "title_en": "Out Brunette of the INE",
     "summary_en": "Once again, citizens, sick and tired and angry and outraged to see the regime's voracity and impunity, went out to take up the streets."
   },
@@ -480,6 +523,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Cultura",
     "date": "2026-12-07 01:12",
     "image": "https://www.eluniversal.com.mx/resizer/v2/TJA6KOGDYVEOJHWLUAWZ7ZIMHU.jpg?auth=6d0e4218fc0b69df4736b28ced908e52a48fc2afe59d6a5b3ac82efcd2990ac8&smart=true&width=500",
+    "resumen": "Joy Huerta cumplió su sueño navideño en el Auditorio Nacional sin Jesse, y el público la respaldó al coro de ¡No estás sola! La cantante agradeció a quienes la han seguido desde que empezó a hacer música junto a su hermano.",
     "title_en": "Joy Huerta fulfill his Christmas dream without Jesse at the National Auditorium and the public back her up to the choir of \"You're not alone!\"",
     "summary_en": "The Mexican singer thanked those who have been following his career since she began to play music with his brother"
   },
@@ -491,6 +535,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 01:04",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/10/31/69050553937db.png",
+    "resumen": "Nos preocupa cuánto cuesta llenar el refrigerador, pero pocas veces hacemos cuentas de lo que termina en la basura: compramos de más, dejamos que una fruta se eche a perder o preparamos cantidades que nadie alcanza a comer. Esa comida también costó dinero, y en México urge tomar en serio el desperdicio.",
     "title_en": "The money we lose by wasting food",
     "summary_en": "We care how much it costs to fill the refrigerator, but we rarely figure out what ends up in the trash. We buy more, we let a fruit get lost or we prepare quantity that nobody gets to eat. That food also cost money. In Mexico we need to take this loss seriously and organize food rescue before we..."
   },
@@ -502,6 +547,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-07 01:00",
     "image": "https://www.eluniversal.com.mx/resizer/v2/PRJYSYJWLBHHDLLA3WSIJ4YKHQ.jpg?auth=b25fe715df7b1096c7f905d98ac600c2e76c5b1eb15edfc54da9abeec151b506&smart=true&width=500",
+    "resumen": "Philip Morris International presentó su Reporte de Valor 2025, con las acciones que impulsa en México para reducir su impacto ambiental: eficiencia energética, menos emisiones, gestión del agua e impacto social. De la energía al transporte, la compañía detalla su estrategia global aplicada en el país.",
     "title_en": "From energy to transport: actions with which Philip Morris International aims to reduce its environmental impact in Mexico",
     "summary_en": "The company submitted its Value Report 2025, which gathers results from its global strategy and actions implemented in Mexico with regard to energy efficiency, emission reduction, water management and social impact."
   },
@@ -513,6 +559,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 00:53",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b1654d957b87.jpeg",
+    "resumen": "Estados Unidos promueve en México una bolsa de 205,000 millones de dólares para financiar proyectos, gestionada por la Corporación Financiera de Desarrollo Internacional. La iniciativa busca contrarrestar la Franja y la Ruta de China y aumentar el impacto de la financiación estadounidense para el desarrollo.",
     "title_en": "US promotes US $205.000 billion to fund projects in Mexico",
     "summary_en": "The resources are run by the International Development Finance Corporation (FAD) and are part of a policy to counteract China's Gaza and Road initiative and to increase the impact of US development financing."
   },
@@ -524,6 +571,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 00:49",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/05/15/6825868672b6c.png",
+    "resumen": "La OCDE mejoró sus proyecciones de crecimiento para México. La revisión llega con recomendaciones para el país, en un panorama que la organización ve con mejores ojos que antes.",
     "title_en": "OECD, improvement and recommendation for Mexico",
     "summary_en": "The Organization for Economic Cooperation and Development (OECD) improved its growth projections for Mexico."
   },
@@ -535,6 +583,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 00:45",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/11/26/6927da12e86bd.jpeg",
+    "resumen": "El Consejo Coordinador Empresarial planteó que el alza salarial en la frontera norte sea solo por concepto de inflación, es decir, congelar el avance real en esa zona. El gremio reiteró además que el incremento al salario mínimo para el resto del país sea de un solo dígito.",
     "title_en": "EC challenges wage rise at border only as an inflation",
     "summary_en": "In addition to frozen actual progress at the North border, the corporate guild reiterated that an increase to the minimum wage for the rest of the national territory was a single digit."
   },
@@ -546,6 +595,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 00:44",
     "image": "https://www.eluniversal.com.mx/resizer/v2/C2GOO7SBT5CYZGPBJZKNFRGLCU.jpg?auth=f69199166e02b629df15ba046678e9e6b30decfbeec1bb37f123639171bdd5ea&smart=true&width=500",
+    "resumen": "Desde Canadá, Estados Unidos y Alaska, los pelícanos blancos recorren más de 4 mil kilómetros para llegar a Xochimilco. El humedal capitalino se confirma como refugio de aves migratorias.",
     "title_en": "Xochymilco, migratory bird shelter",
     "summary_en": "From Canada, US and Alaska, white pelicans have been passing more than 4 thousand km to get to this area"
   },
@@ -557,6 +607,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 00:28",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b1651f974a04.jpeg",
+    "resumen": "Una mirada a la coyuntura actual a través del lápiz de los caricaturistas: Taddei y Michelle protagonizan la viñeta de hoy. El humor gráfico resume en una imagen lo que está en juego.",
     "title_en": "Taddei and Michelle",
     "summary_en": "A look at today's juncture through our charicaturists's eyes and pencil."
   },
@@ -568,6 +619,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-07 00:25",
     "image": "https://www.infobae.com/resizer/v2/LSXYQAPDZVGI3E5SRRQUUXMYTM.jpg?auth=81a6bf991cfe9fbb1f62e95d5ea12cab61a933a6a18af99a44e20143d314ca97&smart=true&width=1920&height=1080",
+    "resumen": "Consulta en tiempo real las actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en la Ciudad de México y el resto del país. La cobertura en vivo sigue el clima de este lunes 7 de diciembre minuto a minuto.",
     "title_en": "_",
     "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country"
   },
@@ -579,6 +631,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 00:18",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b164cabd623c.jpeg",
+    "resumen": "La marcha convocada en 52 sedes del país y seis en el extranjero reunió a más de 100,000 personas, según los organizadores de Marea Mexicana. El reclamo central: acabar con la sobrerrepresentación en el Congreso.",
     "title_en": "They demand an end to overrepresentation at Congress",
     "summary_en": "The march called at 52 headquarters and 6 foreigners had a total influx of more than 100,000 people, as stated by the organizers through the account of X, Matea Mexicana. The Security Secretariat of Mexico City did not give an official calculation until this issue was closed."
   },
@@ -590,6 +643,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 00:13",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b164c7fe1ba0.jpeg",
+    "resumen": "La democracia no debe construirse a espaldas del pueblo, aseguró Claudia Sheinbaum. La presidenta defendió los programas sociales —Pensión para Adultos Mayores, Pensión Mujeres Bienestar y Jóvenes Construyendo el Futuro, entre otros— como una inversión que regresa a la población.",
     "title_en": "Democracy should not be at the back of the people: Sheinbaum",
     "summary_en": "Claudia Sheinbaum stated that social programs such as Pension for the Welfare of Older People, the Pension Women Welfare and Young Building, among others, represent an investment of 1 billion pesos that returns to the population."
   },
@@ -601,6 +655,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 00:10",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/20/6a5dc63d503fb.jpeg",
+    "resumen": "Movimiento Ciudadano y Somos presentaron por separado dos recursos de apelación ante el Tribunal Electoral contra el acuerdo del INE sobre las diputaciones plurinominales. Impugnan el criterio que determinará cómo se asignan esos escaños.",
     "title_en": "Propignan criterion about plurinomines",
     "summary_en": "The national leaders of the political parties MC and Ewe have submitted, independently, two appeals to the TEpJF against the agreement of the INE that determines that the deputies of proportional or plurinominal representation that result from the election of June 6, 2027 will be appointed by party, not by..."
   },
@@ -612,6 +667,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-07 00:08",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/02/03/6981a1a2b6d8d.jpeg",
+    "resumen": "Somos convocó a Movimiento Ciudadano a construir un frente común para defender la democracia, junto con el PRI y el PAN, ante lo que considera una intervención del gobierno federal en el proceso electoral de 2027. El partido aseguró además que colocará al frente de su lista de diputados plurinominales a personas fuera del partido.",
     "title_en": "We're picking out pluris.",
     "summary_en": "We called on Citizens' Movement (MC) to build a common front to uphold democracy, with PRI and PAN, with what it considers an intervention by the federal government in the 2027 electoral process and stated that it would place people outside the party at the forefront of the list of plurinominal deputies for the following year."
   },
@@ -623,6 +679,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 00:03",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/05/14/6825576ea5d28.r_d.267-195-0.png",
+    "resumen": "La semana pasada fueron detenidos los alcaldes de cuatro municipios mexiquenses: Michelle Núñez, de Valle de Bravo; Jesús Mercado Escobar, de Texcaltitlán; Raziel Chavarría, de Jilotzingo, y Carlos Rogel Guadarrama, de Villa Guerrero. Dos pertenecen a Morena y los otros al Partido Verde, y la pregunta que queda es qué sabían sus partidos.",
     "title_en": "Remanded mayors: What did their parties know?",
     "summary_en": "Last week the mayors of four Mexiquens municipalities were arrested: Michelle Núñez from Valle de Bravo, Jesús Mercado Escobar from Texcaltitlan, Raziel Chavarría from Jilotzingo and Carlos Rogel Guadalrama from Villa Guerrero. The first two belong to Morena and the others to the Green Ecological Party of Mexico (PVEM). Escobar Market was run..."
   },
@@ -634,6 +691,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-07 00:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/05/14/6825475c19bb3.png",
+    "resumen": "Un sector de la oposición ha definido que la batalla electoral de 2027 debe ser un referéndum sobre la estancia de Morena en el poder, más que una competencia de plataformas. La cúpula panista decidió emular lo ocurrido en otras latitudes y tratar de encabezar los trabajos de la oposición: esa es, según la columna, la salvación de Jorge Romero.",
     "title_en": "The salvation of Jorge Romero",
     "summary_en": "A sector of opposition has defined that the 2027 electoral battle should be a referendum about Brunette's stay in power rather than an electoral platform competition. The Zionist dome has decided to emulate what happened at other latitudes and to try to lead jobs to provoke leftists."
   },
@@ -645,6 +703,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-06 23:59",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/06/6b1649d889856.jpeg",
+    "resumen": "Un Súper Niño podría aumentar la evaporación en el Sistema Cutzamala: según datos de Conagua, se estima una pérdida de un metro cúbico por segundo en cada presa. Entre las tres principales serían 3,000 litros por segundo que se perderían.",
     "title_en": "They have been told that Super Boy will increase evaporation in Cutzamala System",
     "summary_en": "According to data from Conagua, an evaporation loss of 1 m ³ per second is estimated at each of the dams. Of the three main dams, 3,000 litres a second would be what would be lost."
   },
@@ -656,6 +715,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-06 23:56",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/06/6b1649c579319.jpeg",
+    "resumen": "Los operativos en Sinaloa dejaron ocho abatidos y tres detenidos, entre ellos Peraza Rodríguez, alias El General. En su captura aseguraron un arma de fuego, 18 dosis de una sustancia con características de cocaína, 11 dosis de aparente metanfetamina y una motocicleta.",
     "title_en": "Operation at Sinaloa leave eight down and three detainees",
     "summary_en": "During the capture of Peraza Rodriguez, alias El General, a firearm, 18 doses of a substance with cocaine characteristics, 11 doses of apparent methamphetamine and a motorcycle were secure."
   },
@@ -667,6 +727,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-06 23:41",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/06/6b16468d60879.jpeg",
+    "resumen": "Cox, la empresa española de agua y energía que compró Iberdrola México, dio su primer paso en el negocio de transmisión eléctrica en Perú. Es un nuevo frente para la compañía en América Latina.",
     "title_en": "Cox enters electrical transmission business",
     "summary_en": "Cox, the Spanish utilities of water and energy that Iberdrola Mexico bought, gave his first step in the electrical transmission business in Peru."
   },
@@ -678,6 +739,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-06 23:38",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/06/6b1645cb2a326.jpeg",
+    "resumen": "Chivas y Cruz Azul se reencuentran en una final de Liga MX 39 años después de la única anterior, la de 1986-87 que ganó el Rebaño. Guadalajara busca su estrella 13 y La Máquina, el bicampeonato.",
     "title_en": "Chivas vs.. Blue Cross Rivals for title four decades later",
     "summary_en": "It's a meeting at an MX League final 39 years after the only one earlier, that of 1986-87 that won the Rebel. Guadalajara looks for his star 13 and the Blue Cross the bicampeonate."
   },
@@ -689,6 +751,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-06 23:11",
     "image": "https://www.eluniversal.com.mx/resizer/v2/4GFUB6F7MJFDPKSFQSKZ3GQEZU.jpg?auth=6788f0ae952d74d7bff5bbfe6b8022666f4b41d4aacbdf6edb0a571dcaeea764&smart=true&width=500",
+    "resumen": "La final entre Chivas y Cruz Azul será la primera en la historia en definirse por streaming, y el Rebaño cerrará la eliminatoria ante su afición. Aquí te contamos cómo podrás ver al campeón del Apertura 2026.",
     "title_en": "The end between Chivas and Cruz Azul will be the first in history to be defined by streaming, so you can see the champion",
     "summary_en": "The Holy Rebregado will close its disposal with its hobby and so Rojiwhas and Mexican football fans have been wondering where they can follow the final chapter of this final"
   },
@@ -700,6 +763,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-06 22:59",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/06/6b163bff06175.jpeg",
+    "resumen": "El aeropuerto de Querétaro hilvana una racha de doble dígito en carga internacional, impulsada por las exportaciones del estado, que crecieron 13.3 por ciento anual en el primer semestre. La mayoría de las ventas fueron de la industria manufacturera.",
     "title_en": "Querétaro airport with double-digit international load",
     "summary_en": "During the first half of the year, Queretaro's exports have grown 13.3% annually and most have been driven by manufacturing sales."
   },
@@ -711,6 +775,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-06 22:56",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/07/21/687ef2d9a425b.jpeg",
+    "resumen": "Jalisco cerrará el año como segundo lugar nacional en PIB turístico, con una actividad valuada en 275,000 millones de pesos y 9.8 por ciento del total nacional. Guadalajara, sin embargo, crecerá apenas 4 por ciento, frente al 10 por ciento previsto.",
     "title_en": "Jalisco will close as second national place in tourist GDP: OFVC",
     "summary_en": "The entity will close the year with a tourist activity valued at 275.000 million pesos and will contribute 9.8% of the national total and Guadalajara will grow only 4% as compared with the 10% intended."
   },
@@ -722,6 +787,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-06 22:49",
     "image": "https://www.eluniversal.com.mx/resizer/v2/426RLTXQW5BVPML3QIX642RQ4E.jpg?auth=ab569a7676c99da80ab654d59bba4ef9fd6dcdf5db6732c5db27176818e2a4f8&smart=true&width=500",
+    "resumen": "Chivas y Cruz Azul definirán al campeón del Apertura 2026 en una final que será la segunda vez que ambos se enfrentan por el título del futbol mexicano. Aquí te contamos cómo se jugará la serie.",
     "title_en": "MX League: That's how the end of the 2026 Opening will be played. Chivas and Blue Cross will define the champion",
     "summary_en": "That will be the second time Chivas and Blue Cross have defined the Mexican football champion"
   },
@@ -733,6 +799,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-06 22:49",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/04/6932655a61e93.jpeg",
+    "resumen": "Estados Unidos perdió 6,000 empleos, pero el desempleo cayó a 4.0 por ciento. Los salarios aumentaron 3.0 por ciento anual en noviembre, por debajo de la inflación, que alcanzó 3.8 por ciento anual en octubre.",
     "title_en": "The EU lost 6,000 jobs and unemployment fell to 4.0%",
     "summary_en": "Wage increased 3.0% a year in November, lower than inflation, and reached 3.8% a year in October."
   },
@@ -757,6 +824,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-06 22:42",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/27/6ae18f0c5e940.jpeg",
+    "resumen": "El Senado alista la aprobación en comisiones de la reforma a seguros, y la discusión del dictamen se llevará a cabo en un solo acto, en lo general y en lo particular, sin separar las etapas de debate. Así lo precisa el punto sexto del acuerdo.",
     "title_en": "Senate Retirement Commission for Insurance",
     "summary_en": "The report lays down the sixth item of the agreement, \"will be held at a single event, in general and particularly without separation from the stage of discussion.\""
   },
