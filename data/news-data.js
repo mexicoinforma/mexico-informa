@@ -21,7 +21,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 18:20",
     "image": "https://www.eluniversal.com.mx/resizer/v2/R3MFOPAY4BCPHF2SJ4DN5E772I.jpg?auth=85a3a66c571aa8ba0ae6e514a45179e3371d2ae4cde862722e38886af2d5fedd&smart=true&width=500",
     "title_en": "They put \"El Linguini,\" an alleged member of \"La Glendisa\" in Iztapalapa to trial and accused him of manslaughter",
-    "summary_en": "That resolution adds to that of Daniel and Eduardo \"N,\" the latter noted as a probable leader of that crime organisation, FGJ-CDMX reported"
+    "summary_en": "That resolution adds to that of Daniel and Eduardo \"N,\" the latter noted as a probable leader of that crime organisation, FGJ-CDMX reported",
+    "resumen": "Vincularon a proceso a 'El Linguini', presunto integrante de 'La Glendisa' en Iztapalapa, acusado de homicidio calificado. La resolución se suma a la de Daniel y Eduardo 'N', este último señalado como probable líder de esa organización delictiva, informó la FGJ-CDMX."
   },
   {
     "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 6 de diciembre: dan prisión preventiva al alcalde de Jilotzingo por secuestro exprés",
@@ -45,7 +46,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 18:20",
     "image": "https://www.infobae.com/resizer/v2/VKSGNRDODFFZ5NGTM7UPXTQWAA.jpg?auth=352a6d07890e5189dd41b558c80764cef412eebdcde2c56f6445469a3ba5beab&smart=true&width=1920&height=1080",
     "title_en": "\"The Kooky Monster\" as a priority and linked to organized crime in Baja California",
-    "summary_en": "The state agents intercepted Miguel Ángel \"N\" with a gun supplied inside a particular car"
+    "summary_en": "The state agents intercepted Miguel Ángel \"N\" with a gun supplied inside a particular car",
+    "resumen": "Cayó 'El Kooky Monster', objetivo prioritario vinculado a la delincuencia organizada en Baja California: los agentes estatales interceptaron a Miguel Ángel 'N' con una pistola abastecida dentro de un automóvil particular."
   },
   {
     "title": "Receta para preparar clericot: fácil y rápido para esta temporada navideña",
@@ -56,7 +58,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 18:16",
     "image": "https://www.infobae.com/resizer/v2/Q4EKOMW2XZBNJFN4FTYLCO2HDI.png?auth=2fd7b34716cd37cb2ff3c87abc1e474088aa887145e04e383b8594a88eaf40d0&smart=true&width=2752&height=1536",
     "title_en": "A recipe to prepare clericot: easy and fast for this Christmas season",
-    "summary_en": "It's usually served cold in Mexico during the Decompines. The pomegranate, apple and grape juice give them a festive profile"
+    "summary_en": "It's usually served cold in Mexico during the Decompines. The pomegranate, apple and grape juice give them a festive profile",
+    "resumen": "Una receta fácil y rápida para preparar clericot en esta temporada navideña: en México suele servirse frío durante las reuniones decembrinas, con granada, manzana y jugo de uva que le dan un perfil festivo."
   },
   {
     "title": "Marcha por el INE reúne a cientos y toma Paseo de la Reforma; exigen autonomía y renovación del árbitro electoral",
@@ -67,7 +70,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 18:15",
     "image": "https://www.eluniversal.com.mx/resizer/v2/DO4UT2PGJVD4FH37WL3OAFOJLI.jpg?auth=75c676ba715fc7b9c917a1ccad4c9c12ba61a64a5e06748434ea45f3b70ac321&smart=true&width=500",
     "title_en": "March for the INE brings hundreds and takes Reformation Paseo. They demand autonomy and renewal of the electoral arbitrator",
-    "summary_en": "The protest brought together pan, PRI and emos leaders and civil organisations, activists and party citizens"
+    "summary_en": "The protest brought together pan, PRI and emos leaders and civil organisations, activists and party citizens",
+    "resumen": "La marcha por el INE reunió a cientos de personas y tomó Paseo de la Reforma para exigir autonomía y renovación del árbitro electoral, con dirigentes del PAN, PRI y Somos, organizaciones civiles, activistas y ciudadanos apartidistas."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy domingo 6 de diciembre: abren circulación en Reforma",
@@ -91,7 +95,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 18:14",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/06/18/685303d58f033.r_d.258-236-0.png",
     "title_en": "He's investigating the FBI.",
-    "summary_en": "Reportedly, Ernestina Godoy, Prosecutor General of the Republic, has initiated an investigation into the FBI for \"the alleged kidnapping of Ismael Mayo Zambada and will determine if she acted irregularly on Mexican territory,\" as she said that new information indicates that the FBI achieved the detention of former Sinaloa cartel leader and that Joaquín Guzmán Lopez was the..."
+    "summary_en": "Reportedly, Ernestina Godoy, Prosecutor General of the Republic, has initiated an investigation into the FBI for \"the alleged kidnapping of Ismael Mayo Zambada and will determine if she acted irregularly on Mexican territory,\" as she said that new information indicates that the FBI achieved the detention of former Sinaloa cartel leader and that Joaquín Guzmán Lopez was the...",
+    "resumen": "La PGR investiga al FBI: la fiscal general Ernestina Godoy informó que se inició una investigación por el presunto secuestro de Ismael 'Mayo' Zambada, para determinar si el FBI intervino irregularmente en territorio mexicano."
   },
   {
     "title": "Bruno Mars aparece en la Arena Ciudad de México; así lo captaron en la lucha libre",
@@ -102,7 +107,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 18:11",
     "image": "",
     "title_en": "Bruno Mars appears in the Arena Mexico City and so they got him in the fight free",
-    "summary_en": "Bruno Mars is taking advantage of his stay in Mexico, a country for which, as she has shown, she experiences some fascination and, this Saturday - June 5th - she was caught enjoying one of the sports practices of great Mexican tradition, we referred to the free fight and the singer witnessed the defeat Averno and his victory [...]"
+    "summary_en": "Bruno Mars is taking advantage of his stay in Mexico, a country for which, as she has shown, she experiences some fascination and, this Saturday - June 5th - she was caught enjoying one of the sports practices of great Mexican tradition, we referred to the free fight and the singer witnessed the defeat Averno and his victory [...]",
+    "resumen": "Bruno Mars apareció en la Arena Ciudad de México y así lo captaron en la lucha libre: el cantante aprovecha su estancia en México, país por el que ha demostrado cierta fascinación, y este sábado 5 de diciembre fue captado disfrutando de ese deporte de gran tradición mexicana."
   },
   {
     "title": "Efraín Juárez confesó su deseo de convertirse en director técnico del Real Madrid",
@@ -113,7 +119,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 18:04",
     "image": "https://www.eluniversal.com.mx/resizer/v2/7O4ZYFUSENEWHBQRRTEEXAIGO4.jpg?auth=cf2e566e15295db323a072dce5b82593022a29b0810434ff27039065222b6499&smart=true&width=500",
     "title_en": "Efraín Juárez confessed his wish to become technical director of Real Madrid",
-    "summary_en": "The Mexican strategist talked about one of his greatest dreams at the pallompé"
+    "summary_en": "The Mexican strategist talked about one of his greatest dreams at the pallompé",
+    "resumen": "Efraín Juárez confesó su deseo de convertirse en director técnico del Real Madrid: el estratega mexicano habló de uno de sus más grandes sueños en el balompié."
   },
   {
     "title": "Paquetes VIP para los conciertos de Backstreet Boys en México: ¿Qué incluyen y cuánto cuestan?",
@@ -124,7 +131,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 18:00",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Phj-YUwsc_zFPF39Xxp5P-GBSC8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/KOUYFBNWVVB3NEBOXK6FUDYNZQ.jpeg",
     "title_en": "VIP packages for Backstreet Boys concerts in Mexico: What do they include and how much do they cost?",
-    "summary_en": "The official announcement about the cost of tickets reported that VIP packages were available for the Backstreet Boys concert in Mexico."
+    "summary_en": "The official announcement about the cost of tickets reported that VIP packages were available for the Backstreet Boys concert in Mexico.",
+    "resumen": "Los paquetes VIP para los conciertos de Backstreet Boys en México: qué incluyen y cuánto cuestan, según se informó en el anuncio oficial del costo de los boletos."
   },
   {
     "title": "Polémica de Ferrero Rocher en México; estallan los mejores memes tras el descontento de los usuarios",
@@ -135,7 +143,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 17:59",
     "image": "https://www.eluniversal.com.mx/resizer/v2/7OY3YZ7WIFC75H5QZDO5RXN53E.png?auth=ebf337b2f0b8b5d86554db05aae4e887fb2ca11a972e6f30b5759a98a018db77&smart=true&width=500",
     "title_en": "Ferrero Rocher's controversy in Mexico: best memories after users' discontent",
-    "summary_en": "He knows the origin of the dispute between the brand of chocolates and Farmacias Guadalajara, the labor reaction of the former worker involved"
+    "summary_en": "He knows the origin of the dispute between the brand of chocolates and Farmacias Guadalajara, the labor reaction of the former worker involved",
+    "resumen": "La polémica de Ferrero Rocher en México: conoce el origen de la controversia entre la marca de chocolates y Farmacias Guadalajara, la reacción laboral del extrabajador involucrado y los mejores memes que estallaron tras el descontento de los usuarios."
   },
   {
     "title": "Cámara de Diputados: Ricardo Monreal plantea votar seis reformas antes de cerrar el periodo de sesiones",
@@ -146,7 +155,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 17:55",
     "image": "https://www.infobae.com/resizer/v2/45VERJ2PPFB3XD6PMRB4GEKUEY.jpg?auth=ad7e7bb7c5092bb18dc532d512f1be8750d6cb3d76662e55ee8962c963721259&smart=true&width=1347&height=899",
     "title_en": "House of Deputies: Ricardo Monreal challenges 6 reforms before closing session",
-    "summary_en": "The president of Jocopo put on his social networks the legislative priorities of Brunette"
+    "summary_en": "The president of Jocopo put on his social networks the legislative priorities of Brunette",
+    "resumen": "Ricardo Monreal plantea votar seis reformas antes de cerrar el periodo de sesiones: el presidente de la Jucopo presentó en sus redes sociales las prioridades legislativas de Morena."
   },
   {
     "title": "Backstreet Boys en México 2027: Precios de boletos, paquetes VIP y cómo comprarlos",
@@ -157,7 +167,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 17:54",
     "image": "",
     "title_en": "Backstreet Boys in Mexico 2027: Prices for tickets, VIP packages and how to buy them",
-    "summary_en": "In the 1990s, Backstreet Boys did not only conquer scenarios around the world, but also the popular lists and the heart of thousands of fans who cheered their names and their songs. Now, more than three decades later, themes such as \"I Want It That Way\" and \"The Call\" will again sound at [...]"
+    "summary_en": "In the 1990s, Backstreet Boys did not only conquer scenarios around the world, but also the popular lists and the heart of thousands of fans who cheered their names and their songs. Now, more than three decades later, themes such as \"I Want It That Way\" and \"The Call\" will again sound at [...]",
+    "resumen": "Backstreet Boys en México 2027: precios de boletos, paquetes VIP y cómo comprarlos, más de tres décadas después de que conquistaran escenarios y listas de popularidad en los años 90."
   },
   {
     "title": "Marea Mexicana reporta más de 100 mil asistentes a marcha por el INE: autoridades calculan hasta 17 mil",
@@ -168,7 +179,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 17:52",
     "image": "https://www.infobae.com/resizer/v2/C4XRDTOKVNDY5DCMPNBWM5RCNI.JPG?auth=b9996bb755028182cf90cba821a218a2315f7c1e61b112ba1679f7cbdb9696e4&smart=true&width=6500&height=4333",
     "title_en": "Marea Mexicana reports more than 100,000 assistants in march by INE: authorities estimate up to 17,000",
-    "summary_en": "The mobilization of this Sunday went through Reformation Paseo up to Angel of Independence and estimates about participation in the CDMX were different."
+    "summary_en": "The mobilization of this Sunday went through Reformation Paseo up to Angel of Independence and estimates about participation in the CDMX were different.",
+    "resumen": "Marea Mexicana reporta más de 100 mil asistentes a la marcha por el INE, mientras las autoridades calculan hasta 17 mil: la movilización de este domingo recorrió Paseo de la Reforma hasta el Ángel de la Independencia, con estimaciones distintas sobre la participación."
   },
   {
     "title": "Por qué diciembre puede convertirse en uno de los meses más caros para las familias mexicanas",
@@ -179,7 +191,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 17:52",
     "image": "https://www.infobae.com/resizer/v2/FQSK5DUZIVA2RINT6SW4TGXB7M.png?auth=5b908ef28e6c069267aa3240c9f3d12c54ca2e08ecf6f7b93421c27db8a3516f&smart=true&width=2752&height=1536",
     "title_en": "Why December Can Become One of The Most Expensive months for Mexican families",
-    "summary_en": "A practical step is to separate money from basic expenses from them since the aquinald arrives. Then you can set aside an amount for debts, saving or contingencies"
+    "summary_en": "A practical step is to separate money from basic expenses from them since the aquinald arrives. Then you can set aside an amount for debts, saving or contingencies",
+    "resumen": "Por qué diciembre puede convertirse en uno de los meses más caros para las familias mexicanas, y una medida práctica para enfrentarlo: separar el dinero de los gastos básicos desde que llega el aguinaldo y apartar una cantidad para deudas, ahorro o imprevistos."
   },
   {
     "title": "La FIL Guadalajara rompe la barrera del millón de visitantes",
@@ -190,7 +203,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 17:45",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/06/6b15f25ced1c9.jpeg",
     "title_en": "FIL Guadalajara breaks the barrier of million visitors",
-    "summary_en": "With historic assistance, the fair closes its issue number 40 and looks at the generational relief of readers and the transformation of their interests. UdeG rector announced intention to seek Intangible Cultural Heritage declaration for fair"
+    "summary_en": "With historic assistance, the fair closes its issue number 40 and looks at the generational relief of readers and the transformation of their interests. UdeG rector announced intention to seek Intangible Cultural Heritage declaration for fair",
+    "resumen": "La FIL Guadalajara rompió la barrera del millón de visitantes: con una asistencia histórica, la feria cierra su edición número 40 y pone la mirada en el relevo generacional de los lectores."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy domingo 6 de diciembre: frente frío 11 provocará heladas y evento de Norte",
@@ -214,7 +228,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 17:42",
     "image": "https://www.infobae.com/resizer/v2/4CWDJRAFHNDEFPEX7JR5JOGGNE.jpg?auth=dd793f6f482e59832cec9cf38598eb4de132955b4d2a272677529ff845749e3e&smart=true&width=1919&height=1079",
     "title_en": "\"I'm uncomfortable with the corrupt\": Alessandra Rojo de la Vega presents his book at FIL Guadalajara",
-    "summary_en": "The civil servants explain why they decided to appropriate their detractors and turn them into part of their first book's message."
+    "summary_en": "The civil servants explain why they decided to appropriate their detractors and turn them into part of their first book's message.",
+    "resumen": "'Soy incómoda para los corruptos': Alessandra Rojo de la Vega presentó su libro en la FIL Guadalajara y explicó por qué decidió apropiarse de los calificativos de sus detractores y convertirlos en parte del mensaje de su primer libro."
   },
   {
     "title": "Cristian Castro cancela conciertos de su banda de metal La Esfinge en CDMX y Guadalajara",
@@ -225,7 +240,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 17:41",
     "image": "https://www.infobae.com/resizer/v2/M475IWXCXZG2XFKX7FVQ4SYCBU.jpg?auth=ca35e00f358e31f2707474e7e07690e7fee76ec99788fcdc0bfd5e5e2bf399f8&smart=true&width=1920&height=1080",
     "title_en": "Cristian Castro cancels concerts by his metal band La Esfinger at CDMX and Guadalajara",
-    "summary_en": "The Sphinx cancelled performances at the sports palace and Diana Theater and seek to reschedule dates by March 2027"
+    "summary_en": "The Sphinx cancelled performances at the sports palace and Diana Theater and seek to reschedule dates by March 2027",
+    "resumen": "Cristian Castro canceló los conciertos de su banda de metal La Esfinge en la CDMX y Guadalajara: las presentaciones en el Palacio de los Deportes y el Teatro Diana buscan reprogramarse para marzo de 2027."
   },
   {
     "title": "Los mejores memes que dejó el despido de la joven de Farmacias Guadalajara tras el vídeo viral de la broma a Ferrero Roche",
@@ -236,7 +252,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 17:21",
     "image": "https://www.infobae.com/resizer/v2/ZKPQV3TAOVCHPKXKO7YVLMU6IQ.png?auth=1cf320a388c53a2ce7d21b91c9b5a766c6849e7d61bc33652ab9ec0875e02d55&smart=true&width=2752&height=1536",
     "title_en": "The best memes that gave up the retirement of the girl from Farmacias Guadalajara after the viral video of Ferrero Roche's joke",
-    "summary_en": "Internet users continue to express their nuisance about the situation by means of fun memes"
+    "summary_en": "Internet users continue to express their nuisance about the situation by means of fun memes",
+    "resumen": "Los mejores memes que dejó el despido de la joven de Farmacias Guadalajara tras el video viral de la broma a Ferrero Rocher, con los que los usuarios no dejaron de expresar su molestia."
   },
   {
     "title": "Toluca vs. Palmeiras: ¿cuándo, a qué hora y dónde ver el Derbi de las Américas 2026?",
@@ -247,7 +264,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 17:15",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2026/09/02/6a98f1746f6e6.r_d.1252-332-0.jpeg",
     "title_en": "Toluca vs. Palmeiras: When, at what time and where to see the Derbi of the Americas 2026?",
-    "summary_en": "The Red devils will face the champion of the Copa Libertadores in Qatar, where they will seek to take the first step to the title of the FIFA Intercontinental Cup."
+    "summary_en": "The Red devils will face the champion of the Copa Libertadores in Qatar, where they will seek to take the first step to the title of the FIFA Intercontinental Cup.",
+    "resumen": "Toluca enfrentará al Palmeiras, campeón de la Copa Libertadores, en el Derbi de las Américas 2026 en Qatar, donde los Diablos Rojos buscarán dar el primer paso hacia el título de la Copa Intercontinental de la FIFA. Aquí cuándo, a qué hora y dónde verlo."
   },
   {
     "title": "Capturan en la alcaldía Venustiano Carranza a un colombiano con más de 300 dosis de droga",
@@ -258,7 +276,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 17:14",
     "image": "https://www.infobae.com/resizer/v2/DTTNC6DVJNGSNC3REDUVOY3XYY.jpg?auth=fc7d452976898f85b904a9333abce5c19ed5c53cf7ae4401cb25e8f28fc272eb&smart=true&width=1920&height=1080",
     "title_en": "They capture a Colombian with more than 300 doses of drugs at the town hall Venustiano Carranza",
-    "summary_en": "The capital agents intercepted Jesus Javier Mato Assuaje after surprising him while manipulating drug shipments"
+    "summary_en": "The capital agents intercepted Jesus Javier Mato Assuaje after surprising him while manipulating drug shipments",
+    "resumen": "Capturaron en la alcaldía Venustiano Carranza a un colombiano con más de 300 dosis de droga: los agentes capitalinos interceptaron a Jesús Javier Mato Asuaje tras sorprenderlo mientras manipulaba empaques de estupefacientes."
   },
   {
     "title": "Tras 86 días, familias buscadoras retiran plantón de la FGR en CDMX",
@@ -269,7 +288,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 17:11",
     "image": "",
     "title_en": "After 86 days, search families withdraw from FGR at CDMX",
-    "summary_en": "MÉXICO.- After more than 86 days of protest, families of missing persons withdrew their families from their families and held them in front of an office of the Public Prosecutor's Office (FGR) at Cuauhtémoc Mayor's Office, Mexico City. It should be noted that the decision was taken after agreements have been established to conduct an investigation [...]"
+    "summary_en": "MÉXICO.- After more than 86 days of protest, families of missing persons withdrew their families from their families and held them in front of an office of the Public Prosecutor's Office (FGR) at Cuauhtémoc Mayor's Office, Mexico City. It should be noted that the decision was taken after agreements have been established to conduct an investigation [...]",
+    "resumen": "Tras 86 días de protesta, las familias buscadoras retiraron el plantón que mantenían frente a una sede de la Fiscalía General de la República en la alcaldía Cuauhtémoc, en la CDMX."
   },
   {
     "title": "\"INE Ciudadano Ya\": Marea Mexicana toma Reforma para exigir respetar autonomía del instituto",
@@ -280,7 +300,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 17:01",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/06/6b15e514623a1.jpeg",
     "title_en": "\"INE Ciudadano Ya\": Matea Mexicana takes Reforms to demand respect for Institute autonomy",
-    "summary_en": "From the National Auditorium to the Angel of Independence, participants with green dresses shouted slogans against Brunette."
+    "summary_en": "From the National Auditorium to the Angel of Independence, participants with green dresses shouted slogans against Brunette.",
+    "resumen": "'INE Ciudadano Ya': Marea Mexicana tomó Reforma para exigir que se respete la autonomía del instituto, con participantes vestidos de verde que gritaron consignas contra Morena, del Auditorio Nacional hasta el Ángel de la Independencia."
   },
   {
     "title": "Día de la Virgen de Guadalupe 2026: ¿cuándo comienzan las peregrinaciones y qué calles podrían cerrar en CDMX?",
@@ -291,7 +312,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 17:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/12/693cc71a2e035.png",
     "title_en": "Day of the Virgin of Guadalupe 2026: When did the pilgrimages start and what streets could they close at CDMX?",
-    "summary_en": "The arrival of millions of pilgrims at the Basilica of Guadalupe could result in road closures and modifications to public transport from the first few days of December."
+    "summary_en": "The arrival of millions of pilgrims at the Basilica of Guadalupe could result in road closures and modifications to public transport from the first few days of December.",
+    "resumen": "El Día de la Virgen de Guadalupe 2026: cuándo comienzan las peregrinaciones y qué calles podrían cerrar, con la llegada de millones de peregrinos a la Basílica que podría generar cierres viales y modificaciones al transporte público desde los primeros días de diciembre."
   },
   {
     "title": "Volador de pirotecnia provoca incendio en predio del centro de Mérida; bomberos evitan su propagación",
@@ -302,7 +324,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 16:57",
     "image": "https://www.eluniversal.com.mx/resizer/v2/Q23JMAMY2NCHFLS7THCI6QB5UE.jpg?auth=97f878b81f50f1fc9194b8ef83f3639638791faaa4e9849ac20fa5cca8dbc6c1&smart=true&width=500",
     "title_en": "Pirotechnic Flying Props Fire at the Center of Mérida, Fire and Fire",
-    "summary_en": "The fire began as a \"flying man,\" used during a Gadalupan pilgrimage, fell into the ground"
+    "summary_en": "The fire began as a \"flying man,\" used during a Gadalupan pilgrimage, fell into the ground",
+    "resumen": "Un volador de pirotecnia provocó un incendio en un predio del centro de Mérida: el fuego comenzó cuando el artefacto, usado durante una peregrinación guadalupana, cayó dentro del predio, y los bomberos evitaron su propagación."
   },
   {
     "title": "PT se reúne con coordinadora de Morena en Hermosillo durante la competencia por Sonora",
@@ -313,7 +336,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 16:51",
     "image": "https://www.infobae.com/resizer/v2/C5MIP7MGIRADZM7EESFNTJGBYQ.jpg?auth=1df45c0da6ee75a8cfa285693ae3ea008cb00f2ba32c9559d52cf32a69e01d5b&smart=true&width=960&height=639",
     "title_en": "PT meets with Brunette Coordinator at Hermosillo during competition by Sonora",
-    "summary_en": "The Labour Party's state co-ordinator and former mayor held a meeting to uphold their willingness to work together"
+    "summary_en": "The Labour Party's state co-ordinator and former mayor held a meeting to uphold their willingness to work together",
+    "resumen": "El PT se reunió con la coordinadora de Morena en Hermosillo durante la competencia por Sonora: el coordinador estatal de afiliación del Partido del Trabajo y la exalcaldesa sostuvieron un encuentro para refrendar la voluntad de trabajar juntos."
   },
   {
     "title": "Wendy Guevara subirá al ring: enfrentará a Coco Máxima en Ring Royale 2",
@@ -324,7 +348,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 16:49",
     "image": "https://www.infobae.com/resizer/v2/TINB5JAZE5CI7J6P5ZHM467PYY.png?auth=dac953f4bb5ac08602e1cb2495aaaf0f8ae7b79492a4c61a2386b498eb9a0052&smart=true&width=1920&height=1080",
     "title_en": "Wendy Guevara will come up to the ring: face Coco Máxima at Ring Royale 2",
-    "summary_en": "Wendy Guevara and Coco Máxima confirm their boxing fight for March 14, 2027 at Monterrey Arena as part of the poncho de Nigris event"
+    "summary_en": "Wendy Guevara and Coco Máxima confirm their boxing fight for March 14, 2027 at Monterrey Arena as part of the poncho de Nigris event",
+    "resumen": "Wendy Guevara subirá al ring para enfrentar a Coco Máxima en Ring Royale 2: confirman su pelea de boxeo para este 14 de marzo de 2027 en la Arena Monterrey, dentro del evento de Poncho de Nigris."
   },
   {
     "title": "‘¿Y si sí?’: Efraín Juárez revela que sueña con convertirse en entrenador del Real Madrid",
@@ -335,7 +360,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 16:48",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/_2eG_Xh460lEOWVw-Sn1uTLfe-g=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/H5ORZEMVXFGANJOYGHQAMYFLJQ.jpg",
     "title_en": "'What if I did? ': Efraín Juárez reveals that she dreams of becoming a real Madrid coach",
-    "summary_en": "Efraín Juárez revealed that she dreams about leading to Real Madrid. The Mexican talked about his aspirations and his work leading the Győri ETO FC."
+    "summary_en": "Efraín Juárez revealed that she dreams about leading to Real Madrid. The Mexican talked about his aspirations and his work leading the Győri ETO FC.",
+    "resumen": "Efraín Juárez reveló que sueña con convertirse en entrenador del Real Madrid: el mexicano habló de sus aspiraciones y de su trabajo al frente del Győri ETO FC."
   },
   {
     "title": "Sheinbaum anunciará aumento al salario mínimo este lunes 7 de diciembre",
@@ -346,7 +372,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 16:47",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/M2FcZNicAIE6EhxBnvYwd2ukhYk=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JGZKPO2L6ZB6FEFUVAMKAM67Y4.jpg",
     "title_en": "Sheinbaum will announce minimum wage increase this Monday, December 7",
-    "summary_en": "Claudia Sheinbaum will be announcing an increase to the minimum wage by 2027 on Monday, December 7. He also confirmed more beneficiaries in youth programs."
+    "summary_en": "Claudia Sheinbaum will be announcing an increase to the minimum wage by 2027 on Monday, December 7. He also confirmed more beneficiaries in youth programs.",
+    "resumen": "Claudia Sheinbaum anunciará este lunes 7 de diciembre el aumento al salario mínimo para 2027, y también confirmó más beneficiarios en programas juveniles."
   },
   {
     "title": "Edomex ha logrado operativos de seguridad exitosos en coordinación con la Presidenta Sheinbaum: Secretario Horacio Duarte",
@@ -370,7 +397,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 16:43",
     "image": "",
     "title_en": "Three men are married at Mérida, Yucatan: this is the viral story, is it legal? DIY",
-    "summary_en": "A wedding in Yucatan among three men caused social networking and his story became viral after Queer Weddings spread the ceremony at Instagram. Although it generated found views about different forms of living love relations, there was also a doubt about who are the protagonists of this unusual marriage and..."
+    "summary_en": "A wedding in Yucatan among three men caused social networking and his story became viral after Queer Weddings spread the ceremony at Instagram. Although it generated found views about different forms of living love relations, there was also a doubt about who are the protagonists of this unusual marriage and...",
+    "resumen": "Una boda en Yucatán entre tres hombres causó revuelo en redes sociales y se volvió viral luego de que Queer Weddings difundió la ceremonia en Instagram: esta es la historia y la pregunta de si es legal."
   },
   {
     "title": "Últimos eventos astronómicos de 2026: Gemínidas, la superluna y el solsticio invernal durante el mes de diciembre",
@@ -381,7 +409,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 16:38",
     "image": "https://www.infobae.com/resizer/v2/SFIN2POQKFAXHB3EQRERM55UT4.png?auth=aa09bc86a9e5ace17d5299a8d45cd1cec3e520d6fb976b3fc1b14600709d9854&smart=true&width=2752&height=1536",
     "title_en": "Last astronomical events of 2026: Geminids, the supermoon and the winter solstice during December",
-    "summary_en": "These astronomical events will be visible from Mexico without special instruments"
+    "summary_en": "These astronomical events will be visible from Mexico without special instruments",
+    "resumen": "Los últimos eventos astronómicos de 2026: las Gemínidas, la superluna y el solsticio invernal durante diciembre, visibles desde México sin necesidad de instrumentos especiales."
   },
   {
     "title": "Operativo en Sinaloa: Marina abate a ocho presuntos integrantes de “Los Chapitos”",
@@ -457,7 +486,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 16:19",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/06/6b15def437dcb.jpeg",
     "title_en": "Palmeiras wins the Brazil Cup and will face Toluca as a double champion at the Derbi of the Americas",
-    "summary_en": "The Brazilian ensemble won his fifth Cup title after defeating2-1 and will now be measured with the Red devils at the FIFA Intercontinental Cup"
+    "summary_en": "The Brazilian ensemble won his fifth Cup title after defeating2-1 and will now be measured with the Red devils at the FIFA Intercontinental Cup",
+    "resumen": "Palmeiras conquistó la Copa de Brasil, su quinto título, tras vencer 2-1 al Gremio, y enfrentará al Toluca como doble campeón en el Derbi de las Américas de la Copa Intercontinental de la FIFA."
   },
   {
     "title": "Gobernador de Chiapas advierte que será implacable con candidatos que pacten con el crimen organizado",
@@ -468,7 +498,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 16:18",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/0djSnGvyd3L8DkBMzfqHkgB-nGQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/NUDADNZAKJGOZPYDGWMRPGOVM4.jpg",
     "title_en": "Governor of Chiapas warns that she will be relentless with candidates who agree with organized crime",
-    "summary_en": "Chiapas is one of the most popular states with mayors held by leagues with organized crime."
+    "summary_en": "Chiapas is one of the most popular states with mayors held by leagues with organized crime.",
+    "resumen": "El gobernador de Chiapas advirtió que será implacable con los candidatos que pacten con el crimen organizado, en uno de los estados con más alcaldes en funciones detenidos por ligas con el crimen organizado."
   },
   {
     "title": "TikTok Shop en México; ¿qué tan seguro es para comprar y si aún es rentable vender como marca?",
@@ -479,7 +510,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 16:11",
     "image": "https://www.eluniversal.com.mx/resizer/v2/B3TPSEMS6BGJLDDRIOGZLQDFS4.png?auth=18e2a92a291cef37fd34e2ccb59ff643666c3a6a73c8c54a1b2dbdd201f460b4&smart=true&width=500",
     "title_en": "TikTok Shop in Mexico and how secure are you to buy and if it's still profitable to sell as a brand?",
-    "summary_en": "Know how electronic commerce operates integrated into the digital platform, the protection and logistics mechanisms for buyers and the conditions of profitability that companies face in the country"
+    "summary_en": "Know how electronic commerce operates integrated into the digital platform, the protection and logistics mechanisms for buyers and the conditions of profitability that companies face in the country",
+    "resumen": "TikTok Shop en México: qué tan seguro es para comprar y si aún es rentable vender como marca, con cómo opera el comercio electrónico integrado en la plataforma, sus mecanismos de protección y logística, y las condiciones de rentabilidad que enfrentan las empresas."
   },
   {
     "title": "Línea 6 del Cablebús CDMX: vecinos piden a las autoridades que la ruta se amplié a Xochimilco",
@@ -490,7 +522,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 16:01",
     "image": "https://www.infobae.com/resizer/v2/33N7XD7RXJGZBBPWUG6EE3KED4.jpg?auth=38a7b99348d9b19a286f2c6158f140377e5e11f0c3de1b619ad1ed6b2d642540&smart=true&width=1920&height=1080",
     "title_en": "CDMX Cylebus Line 6: Neighbors demand authorities to extend the route to Xochymilco",
-    "summary_en": "The capital's mandataria explained that they analyse the options for an extension of service to San Luis Tlaxialtemalco"
+    "summary_en": "The capital's mandataria explained that they analyse the options for an extension of service to San Luis Tlaxialtemalco",
+    "resumen": "Vecinos piden que la Línea 6 del Cablebús se amplíe a Xochimilco: la mandataria capitalina explicó que analizan las opciones para la ampliación del servicio hacia San Luis Tlaxialtemalco."
   },
   {
     "title": "¿Qué pasó entre George Russell y ‘Checo’ Pérez? Esto sabemos del encuentro de pilotos en el GP de Abu Dhabi",
@@ -501,7 +534,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 15:51",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/2DlfMSlC6nu5kfdK77uGTe0s3cg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/AECQ4JCMDNHWNNTCP6E5EQ3FWM.jpg",
     "title_en": "What happened between George Russell and 'Czech' Pérez? That's what we know about the pilot meeting at Abu Dhabi's GP.",
-    "summary_en": "Czech Pérez helped George Russell after Abu Dhabi's 2026 GP. A video onboard shown what happened between both pilots at the closed park."
+    "summary_en": "Czech Pérez helped George Russell after Abu Dhabi's 2026 GP. A video onboard shown what happened between both pilots at the closed park.",
+    "resumen": "Qué pasó entre George Russell y 'Checo' Pérez tras el GP de Abu Dhabi 2026: Checo ayudó a Russell y un video onboard mostró qué ocurrió entre ambos pilotos en el parque cerrado."
   },
   {
     "title": "Marcha Marea Mexicana: Exige Woldenberg al TEPJF revertir criterio que daría a Morena sobrerrepresentación",
@@ -512,7 +546,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 15:50",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/jJz8irqVl4V5_ab4M-NW7kHwCzg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/2VZIIZE2O5EARKWP6T3MXT6R6Y.jpg",
     "title_en": "Mexican Fairy March: Exige Woldenberg to TEpJF to reverse criterion that would give Brunette overrepresentation",
-    "summary_en": "José Woldenberg accused that the INE and TEPJF have validated Brunette's overrepresentation since 2024."
+    "summary_en": "José Woldenberg accused that the INE and TEPJF have validated Brunette's overrepresentation since 2024.",
+    "resumen": "En la marcha de Marea Mexicana, José Woldenberg exigió al TEPJF revertir el criterio que daría a Morena sobrerrepresentación, y acusó que el INE y el TEPJF validaron la sobrerrepresentación de Morena desde 2024."
   },
   {
     "title": "Woldenberg exige frenar sobrerrepresentación, en marcha por un “INE ciudadano”",
@@ -523,7 +558,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 15:47",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/06/6b15d763a6399.jpeg",
     "title_en": "Woldenberg demand to stop overrepresentation, currently under way by a \"citizen INE\"",
-    "summary_en": "The protesters, in Mexico City, departed from the National Auditorium and advanced through Reformation Paseo up to Angel of Independence, where the former president of the then Federal Electoral Institute (IFE), José Woldenberg, headed the public pronouncement."
+    "summary_en": "The protesters, in Mexico City, departed from the National Auditorium and advanced through Reformation Paseo up to Angel of Independence, where the former president of the then Federal Electoral Institute (IFE), José Woldenberg, headed the public pronouncement.",
+    "resumen": "Woldenberg exigió frenar la sobrerrepresentación en la marcha por un 'INE ciudadano': los manifestantes partieron del Auditorio Nacional y avanzaron por Paseo de la Reforma hasta el Ángel de la Independencia, donde el exconsejero presidente del IFE encabezó el acto."
   },
   {
     "title": "Roger, hijo de \"Chucho\" Benítez, se proclama campeón con el América Sub-17; las Águilas triunfan ante Toluca",
@@ -534,7 +570,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 15:39",
     "image": "https://www.eluniversal.com.mx/resizer/v2/KPJDO3NORVAQRJXRBPSEPVNJFA.jpg?auth=2957572ef9b4d188173d9324f7e67843066f603df470bb963aaf87818e8121cf&smart=true&width=500",
     "title_en": "Roger, son of \"Chucho\" Benitez, proclaims his champion with Sub-17 America and his eagles triumph with Toluca",
-    "summary_en": "The young man put up his title with his blue-cream painting in category Sub-17"
+    "summary_en": "The young man put up his title with his blue-cream painting in category Sub-17",
+    "resumen": "Roger, hijo de 'Chucho' Benítez, se proclamó campeón con el América Sub-17: el joven levantó el título con el cuadro azulcrema ante Toluca."
   },
   {
     "title": "Lorenzo Córdova en marcha del INE: “Cerré con el servicio público, pero no con la defensa de la democracia”",
@@ -545,7 +582,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 15:37",
     "image": "https://www.infobae.com/resizer/v2/UAI6RPOUMNCUVPHGWLDVUWB7JY.JPG?auth=0685d228eedc5fe77f315b06eed96e3a79436ef4d8a009170165fdfc50374e6f&smart=true&width=6500&height=4333",
     "title_en": "Lorenzo Córdova currently under way from the INE: \"I closed with public service but with the defence of democracy\"",
-    "summary_en": "The former INE leader from 2014 to 2023 called for a resolution of the electoral crisis with great political commitments and for participation in the 2027 elections"
+    "summary_en": "The former INE leader from 2014 to 2023 called for a resolution of the electoral crisis with great political commitments and for participation in the 2027 elections",
+    "resumen": "Lorenzo Córdova, exlíder del INE entre 2014 y 2023, participó en la marcha del INE y llamó a resolver la crisis electoral con grandes compromisos políticos y a participar en las elecciones rumbo a 2027: 'Cerré con el servicio público, pero no con la defensa de la democracia'."
   },
   {
     "title": "Esta es la calidad del aire en CDMX y Edomex este domingo 6 de diciembre: reporte completo por alcaldías y municipios",
@@ -556,7 +594,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 15:31",
     "image": "https://www.infobae.com/resizer/v2/DRCAEPQXBJGTLKKEP4WOI5BAAA.jpg?auth=6baedbad1c7e5ffb23996cdeebdfbd590eceecde01c3d9a31ae696a494f3c37f&smart=true&width=1456&height=816",
     "title_en": "That's the air quality at CDMX and Edomex this Sunday 6 December: complete report by mayors and municipalities",
-    "summary_en": "Each day and every hour monitoring of the state of the air in the Valle de México"
+    "summary_en": "Each day and every hour monitoring of the state of the air in the Valle de México",
+    "resumen": "La calidad del aire en la CDMX y el Estado de México para este domingo 6 de diciembre, con el reporte completo por alcaldías y municipios, monitoreado cada hora en el Valle de México."
   },
   {
     "title": "Superluna fría de diciembre 2026: Fecha y hora de la última Luna llena del año en Yucatán",
@@ -567,7 +606,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 15:26",
     "image": "",
     "title_en": "December 2026 cold moon: date and time of the last full moon of the year at Yucatan",
-    "summary_en": "The night sky of Yucatan will witness one of the most awaited astronomical phenomena of the year: the December 2026 Super Moon, also known as cold moon. That show will coincide with Christmas celebrations and will be especially striking at this time as the satellite will reach one of the closest positions to the Earth during..."
+    "summary_en": "The night sky of Yucatan will witness one of the most awaited astronomical phenomena of the year: the December 2026 Super Moon, also known as cold moon. That show will coincide with Christmas celebrations and will be especially striking at this time as the satellite will reach one of the closest positions to the Earth during...",
+    "resumen": "La Superluna fría de diciembre 2026: fecha y hora de la última Luna llena del año en Yucatán, que coincidirá con las celebraciones navideñas."
   },
   {
     "title": "Encuentran camioneta blindada abandonada con fusiles y droga en Angostura, Sinaloa: fue asegurada",
@@ -578,7 +618,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 15:21",
     "image": "https://www.infobae.com/resizer/v2/BYXJFE4PRVFPFMTVCXCIIMWMEM.jpg?auth=ed4ac8bfcbda17cb1be29d111cafb31ce73df88a8d09314827253cbc6e61af35&smart=true&width=1920&height=1080",
     "title_en": "They find an abandoned armoured truck with rifles and drugs in Angostura, Sinaloa: it was secure",
-    "summary_en": "The agents found high-power rifles, hundreds of cartridges and five kilos of narcotics in the town of October Twelve after a routine patrol"
+    "summary_en": "The agents found high-power rifles, hundreds of cartridges and five kilos of narcotics in the town of October Twelve after a routine patrol",
+    "resumen": "Encuentran una camioneta blindada abandonada con fusiles y droga en Angostura, Sinaloa: los agentes hallaron rifles de alto poder, cientos de cartuchos y cinco kilos de narcóticos en el poblado Doce de Octubre, tras un patrullaje de rutina."
   },
   {
     "title": "‘Callar es revictimizar’: Ximena Santaolalla habla de abuso sexual infantil en la FIL Guadalajara",
@@ -589,7 +630,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 15:20",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/RII8voXZugLnRNrMdEDq2FFnV1U=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/2QZLZ6TTM5G2PAE7D4PED7WHJI.jpg",
     "title_en": "'Callar es revictimiar ': Ximena Santaolalla talks about child sexual abuse at FIL Guadalajara",
-    "summary_en": "Ximena Santaolalla spoke at FIL Guadalajara about the child sexual abuse she suffered and called for prevention campaigns in Mexico."
+    "summary_en": "Ximena Santaolalla spoke at FIL Guadalajara about the child sexual abuse she suffered and called for prevention campaigns in Mexico.",
+    "resumen": "'Callar es revictimizar': Ximena Santaolalla habló en la FIL Guadalajara sobre el abuso sexual infantil que sufrió y pidió campañas de prevención en México."
   },
   {
     "title": "Se acerca la fecha límite del aguinaldo en México; verifica el depósito mínimo y qué hacer ante irregularidades",
@@ -599,7 +641,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-06 15:02",
     "image": "https://www.eluniversal.com.mx/resizer/v2/KM2QDO6KMRAPPHDWGTBSKZBHPI.png?auth=4ba9e4e9a748de905ba2863e2f3de8560bd7653debbc34b2b90697f278c9bd0d&smart=true&width=500",
-    "title_en": "The deadline of the aguinald in Mexico approaches and checks the minimum deposit and what to do with irregularities"
+    "title_en": "The deadline of the aguinald in Mexico approaches and checks the minimum deposit and what to do with irregularities",
+    "resumen": "Se acerca la fecha límite del aguinaldo en México: verifica el depósito mínimo y qué hacer ante irregularidades."
   },
   {
     "title": "Hoy No Circula: evita multas este lunes en el Valle de México y de Toluca",
@@ -610,7 +653,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 15:01",
     "image": "https://www.infobae.com/resizer/v2/6OET5AKST5COPAXHDQVTH7K3C4.jpg?auth=10e1519d97fe6fe36c9e5ff49567f2ea1ddda3b77b1df51eeb709298cf36870d&smart=true&width=1920&height=1080",
     "title_en": "Today No Circula: prevents fines this Monday at the Valle de México and Toluca",
-    "summary_en": "Whether or not a car moves this Monday in Mexico City and the State of Mexico depends on his hologram and his plate's completion"
+    "summary_en": "Whether or not a car moves this Monday in Mexico City and the State of Mexico depends on his hologram and his plate's completion",
+    "resumen": "Hoy No Circula: evita multas este lunes en el Valle de México y de Toluca, porque que un carro circule o no depende de su holograma y de la terminación de su placa."
   },
   {
     "title": "La Feria Internacional del Libro de Guadalajara cierra su edición 40 como \"la feria del millón\" de asistentes",
@@ -621,7 +665,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:59",
     "image": "https://www.eluniversal.com.mx/resizer/v2/JHYJTIL7BRFIJNQ5BTIUIRBN2M.png?auth=9c5f73d283f45d04386d5cc6a3b0de9a63cb0299a0b31d4e8d63ab874b2b0070&smart=true&width=500",
     "title_en": "The International Book Fair of Guadalajara closes its 40th edition as \"the fair of million\" attendees",
-    "summary_en": "Buenos Aires, Argentina, will be the guest of honor next year"
+    "summary_en": "Buenos Aires, Argentina, will be the guest of honor next year",
+    "resumen": "La Feria Internacional del Libro de Guadalajara cierra su edición 40 como 'la feria del millón' de asistentes, y Buenos Aires será la invitada de honor del próximo año."
   },
   {
     "title": "Brigada de Fusileros Paracaidistas celebra 80 años de creación; militares de 10 países participan en adiestramiento conjunto",
@@ -632,7 +677,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:57",
     "image": "https://www.eluniversal.com.mx/resizer/v2/3QQL2UBUTNCAXHPXXJZJHHYORU.jpg?auth=516af3b1aeee907993af5ace99af294dd2ca4647f582bd5b84a5aedb0a849f36&smart=true&width=500",
     "title_en": "Parachute Fusillers Brigade celebrates 80 years of creation and military from 10 countries participate in joint training",
-    "summary_en": "The exercise involved 83 elements of the Army, Air Force and National Guard as well as 37 military personnel from Germany, Colombia, Spain and seven other countries"
+    "summary_en": "The exercise involved 83 elements of the Army, Air Force and National Guard as well as 37 military personnel from Germany, Colombia, Spain and seven other countries",
+    "resumen": "La Brigada de Fusileros Paracaidistas celebra 80 años de creación con un adiestramiento conjunto en el que participan militares de 10 países: 83 elementos del Ejército, Fuerza Aérea y Guardia Nacional, así como 37 militares de Alemania, Colombia, España y otros siete países."
   },
   {
     "title": "Sheinbaum apuesta por atender a jóvenes para garantizar la paz en Cuautla; duplicarán beneficiarios de programas sociales",
@@ -643,7 +689,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:56",
     "image": "https://www.eluniversal.com.mx/resizer/v2/Q55JLE7MHBG5LO6FIJ7WESNJXE.jpg?auth=cf94f9ed0b65de4cc8dca00d5e015fac66a49742c7737c83b0e11ef31450b9ba&smart=true&width=500",
     "title_en": "Sheinbaum aims to care for youth to secure peace at Cuautla and will double recipients of social programs",
-    "summary_en": "The President stated that care for youth was key to preventing them from finding an alternative to living with crime"
+    "summary_en": "The President stated that care for youth was key to preventing them from finding an alternative to living with crime",
+    "resumen": "Sheinbaum apuesta por atender a los jóvenes para garantizar la paz en Cuautla y duplicar los beneficiarios de programas sociales: la Presidenta afirmó que la atención a los jóvenes es clave para evitar que encuentren en las actividades delictivas una alternativa de vida."
   },
   {
     "title": "Ellos son los binomios caninos de la Semar; Armada de México cuenta con 293 perritos en apoyo a la seguridad",
@@ -654,7 +701,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:55",
     "image": "https://www.eluniversal.com.mx/resizer/v2/TLCMCJCZDVBCXIMU3CIFMZ2S2U.jpg?auth=6104e2d752dadf32a8bb4edf5435a463cb86c345f1136482c46c2d13c7da11db&smart=true&width=500",
     "title_en": "They are the Canine binomies of the Semar. Mexico's Navy has 293 dogs in support of security",
-    "summary_en": "The Canine binomies will conduct activities showing their operational capabilities in different states of the Republic"
+    "summary_en": "The Canine binomies will conduct activities showing their operational capabilities in different states of the Republic",
+    "resumen": "Ellos son los binomios caninos de la Semar: la Armada de México cuenta con 293 perritos en apoyo a la seguridad, que realizarán demostraciones de sus capacidades operativas en diversos estados de la República."
   },
   {
     "title": "Morena prevé aprobar en pleno del Congreso la garantía de pago de 59 mil mdp para la rehabilitación integral de la L3 del Metro; descartan nueva deuda",
@@ -665,7 +713,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:51",
     "image": "https://www.eluniversal.com.mx/resizer/v2/JDAS2O7QEJDKLNZ6GHILQNL5EA.jpeg?auth=dd953f062e8546e65c5f3c9c5c96c991488518875b0dd7013102f3fd34e6b020&smart=true&width=500",
     "title_en": "Brunette plans to approve in full Congress the payment guarantee of 59 thousand mdp for the complete rehabilitation of the Metro's L3 and discard new debt",
-    "summary_en": "Valentin Batres explained that the project includes rehabilitation of roads, electrical and signalling systems"
+    "summary_en": "Valentin Batres explained that the project includes rehabilitation of roads, electrical and signalling systems",
+    "resumen": "Morena prevé aprobar en el pleno del Congreso la garantía de pago de 59 mil millones de pesos para la rehabilitación integral de la Línea 3 del Metro, con rehabilitación de vías, sistemas eléctricos y de señalización, sin nueva deuda."
   },
   {
     "title": "Alertan por arena para conciertos en Tulum que carece de permisos",
@@ -676,7 +725,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-06 14:42",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/06/21/6a388822e015d.webp",
     "title_en": "Sand alert for Tulum concerts without permits",
-    "summary_en": "Specialists and local authorities warn about the environmental and security risks of the enclosure with capacity for 40,000 viewers"
+    "summary_en": "Specialists and local authorities warn about the environmental and security risks of the enclosure with capacity for 40,000 viewers",
+    "resumen": "Alertan por una arena para conciertos en Tulum que carece de permisos: especialistas y autoridades locales advierten sobre los riesgos ambientales y de seguridad del recinto, con capacidad para 40 mil espectadores."
   },
   {
     "title": "Difunden video del dron que lanzó explosivos contra el padre Filiberto en Guerrero",
