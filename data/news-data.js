@@ -8,7 +8,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 10:35",
     "image": "https://www.infobae.com/resizer/v2/GTENUHLJSZHSTCBREBMIFCRUUQ.jpg?auth=03b9b0f83af029d63db954b1545d43388e0a78399859395b1adea2af6457131d&smart=true&width=1920&height=1080",
     "title_en": "Grant Benito Juárez 2026: Calendar of payments of bimestre novelga - December",
-    "summary_en": "as with each period of deposits, the resources are distributed in an organised manner according to the first letter of the CURP of each recipient"
+    "summary_en": "as with each period of deposits, the resources are distributed in an organised manner according to the first letter of the CURP of each recipient",
+    "resumen": "Ya hay fecha para el último pago del año de la Beca Benito Juárez. Julio León, titular de la Coordinación Nacional de Becas del Bienestar, publicó el calendario oficial de pagos correspondiente al bimestre noviembre-diciembre para alumnos de continuidad, y los depósitos se realizarán entre el lunes 7 y el lunes 14 de diciembre. Como en cada periodo, los recursos se distribuyen de forma organizada según la primera letra de la CURP de cada beneficiario, por lo que cada familia puede saber exactamente qué día le toca cobrar. El calendario es el siguiente: el lunes 7 cobran quienes tengan CURP que comience con A, B o C; el martes 8, con D, E, F o G; el miércoles 9, con H, I, J, K o L; el jueves 10, con M, N, Ñ u O; el viernes 11, con P, Q o R; y el lunes 14, con S, T, U, V, W, X, Y o Z. El mismo calendario aplica también para las becas Jóvenes Escribiendo el Futuro y Gertrudis Bocanegra.\n\nHasta el momento, la beca no registra modificaciones en sus montos, por lo que cada beneficiario recibirá 1,900 pesos como cada bimestre. El depósito puede comprobarse mediante una consulta de saldo en los cajeros del Banco del Bienestar o a través de su aplicación móvil, y el Buscador de Estatus del portal oficial también permite verificar el pago con la CURP. Además, los beneficiarios pueden llamar al 800 900 2000 e ingresar los 16 dígitos de la tarjeta, o comunicarse al 55 1162 0300, disponible de lunes a viernes de 8:00 a 22:00 y los sábados de 9:00 a 14:00 horas. Son canales pensados para que ninguna familia se quede con la duda de si su apoyo ya llegó o todavía está en camino.\n\nHay una buena noticia para quienes no recibieron el depósito del bimestre septiembre-octubre: tendrán un pago doble durante la dispersión de diciembre. El recurso cubrirá de forma acumulada los apoyos correspondientes a septiembre-octubre y noviembre-diciembre, y se depositará en su Tarjeta del Bienestar. Los estudiantes de educación media superior inscritos en la Beca Benito Juárez recibirán 3,800 pesos, resultado de dos pagos bimestrales de 1,900 pesos cada uno, mientras que en el caso de Jóvenes Escribiendo el Futuro, dirigido a alumnos de licenciatura en escuelas públicas, el depósito acumulado será de 11,600 pesos por ambos bimestres. El pago doble no aplica para todos los beneficiarios, sino solo para quienes quedaron pendientes del depósito anterior. Para miles de hogares, este cierre de año llega con un respiro: el apoyo bimestral, y para algunos el doble, justo en las semanas en que los gastos de diciembre aprietan más."
   },
   {
     "title": "Honda City 2027; todo sobre el facelift de su quinta generación",
@@ -19,7 +20,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 10:31",
     "image": "https://www.eluniversal.com.mx/resizer/v2/62Y52PZLT5HR7BTTT6ZHBAJJAQ.jpg?auth=46e167e6209b477c580360621098283a901a30a696a96c229bec87d4600b144e&smart=true&width=500",
     "title_en": "Honda City 2027, all about his fifth generation facelift",
-    "summary_en": "Honda City 2027 prepares his arrival in Mexico. Know what engine and how much it could cost"
+    "summary_en": "Honda City 2027 prepares his arrival in Mexico. Know what engine and how much it could cost",
+    "resumen": "El Honda City 2027 viene a responder a uno de los segmentos más competidos de México, el de los sedanes subcompactos de uso citadino, y lo hace con una actualización de media vida que suma tecnología y diseño para adaptarse a las necesidades actuales. Se trata de un subcompacto que atraviesa su quinta generación, presentada originalmente en 2019, y que para este nuevo año-modelo recibe un facelift, es decir, un retoque profundo sin llegar a ser un cambio generacional. Desde su llegada al mercado mexicano en 2010, el City no ha dejado de sumar adeptos gracias a que domina la fórmula básica de todo buen sedán de este segmento: dimensiones contenidas, buen espacio interior, una mecánica conocida y un consumo de combustible pensado para los recorridos cotidianos.\n\nA primera vista, el cambio más evidente del Honda City 2027 está en su parte frontal. Honda replanteó el diseño de la parrilla, ahora con una apariencia más estilizada y un patrón tipo panal, acompañada de una fascia que incorpora líneas más marcadas y entradas de aire que le dan una imagen ligeramente más deportiva. Los faros también reciben modificaciones en su diseño y firma luminosa LED, mientras que determinadas versiones incorporan una barra de iluminación que conecta visualmente ambos conjuntos ópticos. En la parte posterior hay calaveras LED y nuevos diseños de rines de aluminio. Hay que entender, eso sí, que no estamos ante un cambio generacional ni una transformación radical de su carrocería: el City conserva las proporciones y la silueta de tres volúmenes que conocemos, pero con retoques que buscan mantenerlo vigente frente a una competencia que tampoco se queda quieta.\n\nEn lo mecánico, todo apunta a que el Honda City 2027 conservará la fórmula que ya conocemos en México. Hablamos de un motor atmosférico de cuatro cilindros y 1.5 litros, con tecnología i-VTEC, capaz de desarrollar 119 caballos de fuerza y 107 libras-pie de torque, asociado a una transmisión continuamente variable CVT que envía la potencia al eje delantero. En cuanto a su configuración mecánica, la referencia del modelo mexicano contempla una suspensión delantera independiente tipo McPherson y una trasera de barra de torsión tipo H, mientras que su dirección cuenta con asistencia eléctrica. Es, en resumen, la misma receta confiable que ha hecho del City un habitual de las calles mexicanas, con un motor conocido, consumo contenido y un manejo pensado para la ciudad.\n\nQueda una incógnita por resolver: el precio. Honda aún no publica los precios oficiales del City 2027 para México, pero se pueden tomar como referencia los costos de la gama anterior para tener una idea de cuánto podría rondar. Los precios de lista del Honda City 2026 en México son: Honda City Sport CVT, 408,900 pesos; Honda City Prime CVT, 440,900 pesos; y Honda City Touring CVT, 471,900 pesos. Tampoco se ha publicado una fecha de llegada a México, aunque el modelo prepara su arribo al país. El City llega así a 2027 con la cara lavada y la mecánica de siempre, listo para seguir peleando en uno de los segmentos donde más se juega el mercado mexicano: el del sedán chico, práctico y rendidor para el día a día."
   },
   {
     "title": "¿Cuánto gana el peso al dólar HOY 7 de diciembre? Tipo de cambio arranca con avances",
@@ -30,7 +32,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 10:30",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/QLQWl1bhhDPMy_K8O6cuuqbcoc4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/LDBCLB43RFBPDBSGL5JQZLPZOY.png",
     "title_en": "How much does the weight gain to the HOY 7 of December? Exchange rate starts with advances",
-    "summary_en": "The dollars lose ground with respect to Mexican peso after the publication of weak employment data in the US and with an expectation of an increased Fed interest rate."
+    "summary_en": "The dollars lose ground with respect to Mexican peso after the publication of weak employment data in the US and with an expectation of an increased Fed interest rate.",
+    "resumen": "El peso mexicano arranca la primera semana completa de diciembre con avances frente al dólar, en una jornada marcada por la expectativa de lo que decidirá la Reserva Federal de Estados Unidos en los próximos días. De acuerdo con datos de Bloomberg, el tipo de cambio se ubica en 19.76 unidades este lunes 7 de diciembre, cuatro centavos menos con respecto al cierre oficial del Banco de México del pasado viernes. Es un inicio de semana favorable para la moneda mexicana, que se mueve en un contexto internacional dominado por los datos débiles del mercado laboral estadounidense y por la espera de la decisión de política monetaria de la Fed.\n\nEl dólar prolonga la corrección iniciada el viernes anterior, a la luz del débil informe sobre el mercado laboral estadounidense, mientras los inversionistas aguardan la decisión de política monetaria de la Reserva Federal y el informe sobre la inflación al consumo que se conocerá a mediados de semana. Así lo explicó Janneth Quiroz, directora de análisis económico y cambiario de Monex. Será el próximo miércoles 9 de diciembre cuando la Comisión Federal de Mercado Abierto anuncie su decisión, y el mercado espera que suba la tasa de interés en al menos 25 puntos base. La combinación de un mercado laboral estadounidense más flojo y la expectativa sobre la Fed es lo que está moviendo al billete verde en estos días, y por eso los ojos de los operadores están puestos en Washington.\n\nPara quienes cambian dólares en la calle, el panorama es el siguiente: en ventanillas bancarias, el dólar se vende en 20.26 pesos, mientras que el precio de compra es de 19.16 unidades por cada billete verde, según datos de Banamex. En el mercado de dinero, el rendimiento del bono a 10 años de Estados Unidos es de 5.01 por ciento, mientras que el bono a 10 años en México se mantiene en un nivel de 9.25 por ciento, una diferencia que sigue haciendo atractivos a los instrumentos mexicanos para los inversionistas. Entre las monedas más apreciadas este lunes están el zloty polaco, con 0.75 por ciento; el ringgit de Malasia, con 0.62 por ciento; la corona sueca, con 0.56 por ciento; el peso chileno, con 0.46 por ciento, y el florín húngaro, con 0.45 por ciento. El peso mexicano, por su parte, inicia diciembre con una ligera ventaja, aunque la semana promete movimientos: entre la decisión de la Fed y el dato de inflación en Estados Unidos, los próximos días dirán si el avance se sostiene o si el dólar recupera terreno."
   },
   {
     "title": "Nuevo salario mínimo 2027: Sheinbaum anuncia aumento del 10.5% general y 5% en frontera",
@@ -41,7 +44,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 10:26",
     "image": "https://www.infobae.com/resizer/v2/F7QTFSNVUZCWVJVD7NUOVPLZRQ.JPG?auth=abca0ee67b8a6188829c98746001215b276a4b4e59fe11fbd3b0f5f6820465dd&smart=true&width=5500&height=3667",
     "title_en": "New minimum wage 2027: Sheinbaum announces an increase of 10.5% and 5% at border",
-    "summary_en": "The increase takes place by an agreement between the corporate sector, the federal government and the Commission of Minor Wage"
+    "summary_en": "The increase takes place by an agreement between the corporate sector, the federal government and the Commission of Minor Wage",
+    "resumen": "El salario mínimo aumentará el 1 de enero de 2027, y con ello el ingreso mínimo mensual rebasará por primera vez los 10 mil 500 pesos en el territorio general. Así lo anunció la presidenta Claudia Sheinbaum durante su conferencia La Mañanera del Pueblo de este lunes. El acuerdo se alcanzó por unanimidad en la Comisión Nacional de los Salarios Mínimos, con la participación del gobierno federal, el sector empresarial y las organizaciones sindicales, y Sheinbaum calificó el consenso como un acuerdo de unidad. Los aumentos serán de 10.5 por ciento para el salario mínimo general y las profesiones, y de 5 por ciento en la Zona Libre de la Frontera Norte.\n\nEl secretario del Trabajo y Previsión Social, Marath Baruch Bolaños López, detalló que el salario mínimo general pasará de 315.04 pesos diarios a 348.12 pesos diarios, mientras que en la zona libre de la frontera norte el monto subirá de 440.87 a 462.91 pesos diarios. Esto equivale a un ingreso mensual de 10,588.65 pesos en la zona general y de alrededor de 14,080 pesos en la frontera norte, de acuerdo con las cifras presentadas por Bolaños. El funcionario explicó que el incremento también se refleja en los salarios mínimos profesionales, aplicables a distintas actividades y oficios regulados por la Conasami. De acuerdo con Bolaños, el ajuste de 2027 beneficiará de manera directa a 7.4 millones de personas trabajadoras, y señaló que los salarios de quienes menos ganan han aumentado 206.3 por ciento en la frontera norte y 132.3 por ciento en el resto del país desde 2018.\n\nSheinbaum informó además la creación de un Comité de Productividad con Bienestar, que operará junto a la Comisión de Productividad existente en la Secretaría de Hacienda, con el objetivo de que el aumento salarial no reduzca la productividad del país. Bolaños detalló que el comité convocará mesas de trabajo con secretarías de Estado, sindicatos, cámaras empresariales y el sector educativo, con la participación de instituciones como la Universidad Nacional Autónoma de México. El funcionario señaló que la meta de largo plazo, establecida en el Plan Nacional de Desarrollo, es alcanzar 2.5 canastas básicas al final del sexenio. El secretario del Trabajo citó además estimaciones del Banco Mundial, según las cuales 17.3 millones de personas habrían salido de la pobreza en México entre 2018 y 2026, atribuido en parte al fortalecimiento de los ingresos laborales en el país. El anuncio pone fin a semanas de negociación tripartita y deja un mensaje claro: el aumento llega por consenso, con un comité nuevo para cuidar la productividad y con la meta puesta en que el salario alcance para más."
   },
   {
     "title": "CDMX declara de utilidad pública dos predios de alto riesgo; buscan construir vivienda social en alcaldías Miguel Hidalgo y Cuauhtémoc",
@@ -52,7 +56,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 10:25",
     "image": "https://www.eluniversal.com.mx/resizer/v2/H2GAEPBOHRDEJBWD5YTU2MB3BQ.jpg?auth=9d409f3efce08a6f96b462489f35cad7d5989db90663346e918dda248ee1f7c4&smart=true&width=500",
     "title_en": "CDMX declares two high-risk lands public useful and seek to build social housing at mayors Miguel Hidalgo and Cuauhtémoc",
-    "summary_en": "Both declare that the occupants of these properties have accepted the terms and conditions of the housing replacement programme"
+    "summary_en": "Both declare that the occupants of these properties have accepted the terms and conditions of the housing replacement programme",
+    "resumen": "Dos predios de la Ciudad de México que viven bajo riesgo estructural darán paso a vivienda social. La Secretaría de Gobierno capitalina publicó dos declaratorias de utilidad pública para dos inmuebles ubicados en las alcaldías Miguel Hidalgo y Cuauhtémoc, en los que se pretende desarrollar vivienda de interés social y popular. De acuerdo con la Gaceta Oficial de la Ciudad de México, ambos inmuebles se encuentran en condiciones de alto riesgo estructural, según dictámenes emitidos por el Instituto para la Seguridad de las Construcciones. La declaratoria de utilidad pública es el paso legal que permite al gobierno expropiar un predio para destinarlo a un fin de interés colectivo, en este caso, construir vivienda segura para quienes hoy habitan inmuebles que representan un peligro.\n\nEl primero de estos predios se ubica en Lago Guanacacha número 108, en la colonia Lago Sur, alcaldía Miguel Hidalgo, cuyas condiciones de riesgo estructural fueron determinadas desde el 8 de noviembre de 2023. El pasado 20 de mayo, el Comité del Patrimonio Inmobiliario dictaminó procedente iniciar los trámites para la expropiación de este inmueble, a solicitud de la Secretaría de Vivienda, a través del Instituto de Vivienda capitalino. El segundo predio se localiza en la calle Guanajuato número 200, en la colonia Roma Norte, alcaldía Cuauhtémoc, el cual fue catalogado en condiciones de alto riesgo estructural desde el 16 de agosto de 2022, mientras que el inicio de los trámites para su expropiación fue avalado el pasado 15 de julio. Son dos inmuebles con historias distintas pero con el mismo problema de fondo: edificios que, según los dictámenes técnicos, ya no son seguros para vivir.\n\nEn ambas declaratorias se establece que los ocupantes de estos inmuebles aceptaron las condiciones del programa de sustitución de vivienda, por lo que se comprometieron a desocupar los predios y reubicarse por sus propios medios durante los trabajos y hasta la entrega de las nuevas viviendas. Es un punto clave del programa: las familias no se quedan sin techo, sino que se reubican temporalmente mientras se construyen viviendas nuevas y seguras en el mismo lugar, con la certeza jurídica que hoy no tienen. La dependencia también señaló que la administración capitalina ha recibido solicitudes de habitantes de distintos inmuebles de la Ciudad de México para que estos sean expropiados y sustituidos por viviendas seguras, además de garantizar certeza jurídica a sus ocupantes. Es decir, no son casos aislados: hay vecinos de otros edificios en riesgo que están pidiendo el mismo trato.\n\nEl artículo no indica cuántas viviendas se construirán en cada predio ni en total, y tampoco da fechas de inicio de obra ni de entrega de las nuevas viviendas. Lo que sí deja claro es el mecanismo: dictamen de riesgo, declaratoria de utilidad pública, expropiación y sustitución por vivienda social, con los ocupantes de acuerdo y con la promesa de regresar a un hogar seguro. En una ciudad donde miles de edificios arrastran daños y riesgos estructurales desde hace años, cada predio que entra a este programa es una historia de familias que dejan atrás la incertidumbre de vivir en un inmueble peligroso para esperar, en otro lugar, la entrega de una vivienda nueva."
   },
   {
     "title": "Hallan cuerpo de adulto mayor en cisterna de una vivienda en alcaldía Tlalpan, Ciudad de México",
@@ -684,7 +689,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 08:28",
     "image": "https://www.infobae.com/resizer/v2/2LWOHFUSBRFE7PHCJDGLCX24B4.jpg?auth=ceee095257a785272249ebfb188a914f79fee14f4ef510a005ecad451c8c1868&smart=true&width=1920&height=1080",
     "title_en": "EN VIVO) 124; Security, drug trafficking and crime in Mexico today Monday, December 7: they re-apture Pedro Ariel Mendívil, former director of the municipal police of Mexicali, punished by the U.S. for alleged links with the Mayos",
-    "summary_en": "Following the most important news about violent events occurring with Infantae Mexico"
+    "summary_en": "Following the most important news about violent events occurring with Infantae Mexico",
+    "resumen": "La cobertura en vivo sigue los hechos violentos del día en el país, incluida la recaptura de Pedro Ariel Mendívil, exdirector de la policía de Mexicali sancionado por Estados Unidos por presuntos nexos con Los Mayos."
   },
   {
     "title": "Lo que enseña el error de los pronósticos de 2026",
@@ -695,7 +701,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 08:25",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/0eCYBOSs6Mx8U8HI4WbIoMkLJWg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/LA4AEZZL3JG6BDQDCH25HRLJ3E.png",
     "title_en": "That's what's showing the 2026 bad forecasts.",
-    "summary_en": "The 2026 economic forecasts underestimated Mexico's growth. Four lessons to improve corporate planning to 2027."
+    "summary_en": "The 2026 economic forecasts underestimated Mexico's growth. Four lessons to improve corporate planning to 2027.",
+    "resumen": "Los pronósticos económicos de 2026 quedaron cortos frente al crecimiento real de México; la nota saca cuatro lecciones para planear mejor rumbo a 2027."
   },
   {
     "title": "Se espera lluvia ligera vespertina en la Península de Yucatán con temperaturas máximas de 37 °C",
@@ -706,7 +713,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 08:25",
     "image": "",
     "title_en": "Night light rain at Yucatan Peninsula with up to 37 ° C",
-    "summary_en": "MÉRIDA, Yucatan. - The Regional Hydrometeorological Center \"Mérida,\" of the Yucatan Peninsula Basin Agency, reported that, the potential for storms will increase significantly in the region at the beginning of the week, decreasing to the rest of the prognosis period. On Monday, December 7, due to a pounding about South Western Caribbean and..."
+    "summary_en": "MÉRIDA, Yucatan. - The Regional Hydrometeorological Center \"Mérida,\" of the Yucatan Peninsula Basin Agency, reported that, the potential for storms will increase significantly in the region at the beginning of the week, decreasing to the rest of the prognosis period. On Monday, December 7, due to a pounding about South Western Caribbean and...",
+    "resumen": "La Península de Yucatán tendrá lluvia ligera por la tarde y temperaturas máximas de hasta 37 grados, según el Centro Hidrometeorológico Regional de Mérida."
   },
   {
     "title": "Chivas vs Cruz Azul: esta fue la última final de la Liga MX que no se transmitió de forma gratuita",
@@ -717,7 +725,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 08:19",
     "image": "https://www.infobae.com/resizer/v2/RDBO5VVHMRFFHPVEYED3R5TOOM.jpg?auth=90a1857d01b66fc1ea21920a09753a59bd71008df0cd3cab4e398e0d3e4aee29&smart=true&width=1920&height=1080",
     "title_en": "Chivas vs. Blue Cross: this was the last final of the MX League that was not broadcast for free",
-    "summary_en": "The one-way party will be broadcast on open television while the rematch will be exclusively from a streaming platform"
+    "summary_en": "The one-way party will be broadcast on open television while the rematch will be exclusively from a streaming platform",
+    "resumen": "La ida de la final entre Chivas y Cruz Azul se verá por televisión abierta y la vuelta será exclusiva de streaming; la nota recuerda cuál fue la última final que no se transmitió gratis."
   },
   {
     "title": "Así estará el clima hoy en CDMX; pronostican mañana helada en el sur y poniente de la ciudad",
@@ -728,7 +737,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 08:11",
     "image": "https://www.eluniversal.com.mx/resizer/v2/DQP5EOAOAFF55NGCKE2NXE6B6A.jpg?auth=f8267105718ab73a7af41b5c7a34f8dc4e537d134e169af12d1bafdcdf82e9f2&smart=true&width=500",
     "title_en": "That's how climate will be today at CDMX, and tomorrow's frost will be shown in the south and west of town",
-    "summary_en": "In the next 24 hours, the maximum temperature will reach 23 ° Celsius in the afternoon"
+    "summary_en": "In the next 24 hours, the maximum temperature will reach 23 ° Celsius in the afternoon",
+    "resumen": "La CDMX llegará a 23 grados por la tarde y mañana se pronostica una mañana helada en el sur y el poniente de la ciudad."
   },
   {
     "title": "Salario mínimo 2027: lo que Aguascalientes me enseñó sobre el salario digno",
@@ -739,7 +749,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 08:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/26/6b0879f94ddc6.png",
     "title_en": "Minimum wage 2027: what Aguascalientes taught me about the worthy wage",
-    "summary_en": "The wage discussion in Mexico should go beyond law enforcement and the recovery of purchasing power to consider how much a person needs to gain to live with dignity."
+    "summary_en": "The wage discussion in Mexico should go beyond law enforcement and the recovery of purchasing power to consider how much a person needs to gain to live with dignity.",
+    "resumen": "La discusión del salario mínimo debe ir más allá de lo legal y del poder adquisitivo: esta columna reflexiona desde Aguascalientes sobre cuánto necesita ganar una persona para vivir con dignidad."
   },
   {
     "title": "Materias primas, nuevo salario mínimo, seguros médicos e inversión fija",
@@ -750,7 +761,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 07:54",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b16ba9f28cf0.jpeg",
     "title_en": "Raw materials, new minimum wage, health insurance and fixed investment",
-    "summary_en": "\"The First of The Economist\" concentrates the most important notes of the paper's cover with the context and analysis that mark the economic agenda of the day."
+    "summary_en": "\"The First of The Economist\" concentrates the most important notes of the paper's cover with the context and analysis that mark the economic agenda of the day.",
+    "resumen": "El resumen en video reúne lo más relevante de la portada: las materias primas, el nuevo salario mínimo, los seguros médicos y la inversión fija."
   },
   {
     "title": "Reaprehenden a Pedro Ariel Mendívil, exdirector de la Policía Municipal de Mexicali sancionado por EEUU por supuestos nexos con Los Mayos",
@@ -761,7 +773,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 07:54",
     "image": "https://www.infobae.com/resizer/v2/SMD4D2G24ZFCBLZN4KREQU4FNQ.jpg?auth=0eff9dfae95ababc09eb91a2c423cf842a9f206f2470bc355ac4abbccf0428cc&smart=true&width=1920&height=1080",
     "title_en": "Reapprehend Pedro Ariel Mendívil, former director of the Mexican Municipal Police sanctioned by the U.S. for alleged links with Los Mayos",
-    "summary_en": "The former official previously recorded a video that accused the Baja California prosecutor of manufacturing evidence against him. He was first arrested for enforced disappearance and later released from his office in July"
+    "summary_en": "The former official previously recorded a video that accused the Baja California prosecutor of manufacturing evidence against him. He was first arrested for enforced disappearance and later released from his office in July",
+    "resumen": "Pedro Ariel Mendívil, exdirector de la Policía Municipal de Mexicali sancionado por Estados Unidos por presuntos nexos con Los Mayos, fue reaprehendido tras haber grabado un video en el que acusó a la fiscal de Baja California de fabricar pruebas en su contra."
   },
   {
     "title": "Los 10 principales pronósticos de la economía mexicana para 2027",
@@ -772,7 +785,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 07:51",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/0jXb1nVQed6FPBkM_vgXEYtrdh0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3VEIZGVJRVBOVMHT5AATXVM6SA.jpg",
     "title_en": "The top 10 forecasts of the Mexican economy by 2027",
-    "summary_en": "At the internal level, the central premise is that the 2027 mid-term elections will lead the Federal Government to prioritize growth through expansive public spending."
+    "summary_en": "At the internal level, the central premise is that the 2027 mid-term elections will lead the Federal Government to prioritize growth through expansive public spending.",
+    "resumen": "Las elecciones intermedias de 2027 llevarán al Gobierno Federal a priorizar el crecimiento, según la premisa central de los diez pronósticos para la economía mexicana del próximo año."
   },
   {
     "title": "Beca Sor Juana Inés de la Cruz 2026: quién se registra hoy lunes 7 para recibir 8 mil pesos",
@@ -783,7 +797,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 07:47",
     "image": "https://www.infobae.com/resizer/v2/YA7CJQNNHJC4FCT4A56QZHZ2JE.png?auth=d718750f8f4c45cc1c8f420a90842aa5118e3e396207f84422c9da703627f69c&smart=true&width=1536&height=1024",
     "title_en": "Beast Sor Juana Ines de la Cruz 2026: who's registered today Monday 7 to get 8,000 pesos",
-    "summary_en": "The support is 8,000 pesos for primary and secondary pupils with an average of 9.0 or more"
+    "summary_en": "The support is 8,000 pesos for primary and secondary pupils with an average of 9.0 or more",
+    "resumen": "La Beca Sor Juana Inés de la Cruz da 8 mil pesos a alumnos de primaria y secundaria con promedio de 9.0 o más; la nota detalla quién se registra hoy lunes 7."
   },
   {
     "title": "Sheinbaum anuncia aumento al salario mínimo para 2027; destaca incremento general de 10.5% y de 5% en zona fronteriza",
@@ -794,7 +809,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 07:44",
     "image": "https://www.eluniversal.com.mx/resizer/v2/5MVWO65VARDUPMDBJOW7XSP4XY.jpg?auth=b029864dddfd82639fc647e6e9eeadcc03e9733e471f20117751112a53ba2f7a&smart=true&width=500",
     "title_en": "Sheinbaum announces an increase to minimum wage by 2027 and an overall increase of 10.5 and 5% in border area",
-    "summary_en": "The STPS guaranteed that the increase will benefit more than 7 million workers and that Mexicans will be able to acquire 2.1 basic baskets"
+    "summary_en": "The STPS guaranteed that the increase will benefit more than 7 million workers and that Mexicans will be able to acquire 2.1 basic baskets",
+    "resumen": "La presidenta anunció el aumento al salario mínimo para 2027, de 10.5 por ciento general y 5 por ciento en la frontera; la STPS aseguró que beneficiará a más de 7 millones de trabajadores y que permitirá adquirir 2.1 canastas básicas."
   },
   {
     "title": "Salario mínimo subirá 10.5% en 2027, será de 10,588 pesos al mes",
@@ -805,7 +821,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 07:41",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b16d22bac0d4.webp",
     "title_en": "Minimum wage will rise 10.5% by 2027, will be 10.588 pesos a month",
-    "summary_en": "The general minimum wage will be increased by 10.5% by 2027 and will reach 10.588 pesos a month while at the north border will rise by 5%. Both adjustments will come into force on 1 January."
+    "summary_en": "The general minimum wage will be increased by 10.5% by 2027 and will reach 10.588 pesos a month while at the north border will rise by 5%. Both adjustments will come into force on 1 January.",
+    "resumen": "El salario mínimo general subirá 10.5 por ciento en 2027 y llegará a 10,588 pesos al mes, mientras que en la frontera norte el aumento será de 5 por ciento."
   },
   {
     "title": "La mañanera de Sheinbaum, 07 de diciembre, transmisión en vivo",
@@ -816,7 +833,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 07:29",
     "image": "https://www.eluniversal.com.mx/resizer/v2/5MF6K75Q4ZE55CAFYVOCZO6IAI.jpg?auth=3f10326c6471e73b2b7cb0741e30dedbcfb3c369c9e9d3e364e81c6c98176420&smart=true&width=500",
     "title_en": "The morning of Sheinbaum, December 07, live broadcast",
-    "summary_en": "Following the most important of the morning conference of the President of Mexico"
+    "summary_en": "Following the most important of the morning conference of the President of Mexico",
+    "resumen": "Sigue en vivo lo más relevante de la conferencia matutina de la presidenta Claudia Sheinbaum de este lunes 7 de diciembre."
   },
   {
     "title": "No es contra Israel, es contra los judíos mexicanos",
@@ -827,7 +845,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 07:25",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/BAt5GYSY94i934TRhiB_R8YvcoY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/GYTUJBQXRFDVJG6P6GMGFEGO5Y.jpg",
     "title_en": "It's not about Israel, it's about Mexican Jews",
-    "summary_en": "The problem is that anti-Semitism doesn't always come shouting at a synagogue. It sometimes comes in silence, as a fair becomes a place to be afraid to go, as an invitation ceases to come without explanation or as we are asked to answer for decisions of a government we do not choose."
+    "summary_en": "The problem is that anti-Semitism doesn't always come shouting at a synagogue. It sometimes comes in silence, as a fair becomes a place to be afraid to go, as an invitation ceases to come without explanation or as we are asked to answer for decisions of a government we do not choose.",
+    "resumen": "El antisemitismo no siempre llega gritando frente a una sinagoga; a veces llega en silencio, cuando una feria se vuelve un lugar hostil, advierte esta columna sobre los judíos mexicanos."
   },
   {
     "title": "Gabriel Milito fija postura ante las comparaciones con Almeyda: “Estamos muy lejos del éxito”",
@@ -838,7 +857,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 07:21",
     "image": "https://www.infobae.com/resizer/v2/MPBBE7WCVFB47FJRI5UALAQ2ZQ.jpg?auth=5939ef0a475e4122b82606acaf971a10e4a8fbaa076ab738ccf43842a947d164&smart=true&width=1920&height=1080",
     "title_en": "Gabriel Milito lays his face to his comparisons with Almeyda: \"We are far from success\"",
-    "summary_en": "The Guadalajara did not have to gain the party back to advance"
+    "summary_en": "The Guadalajara did not have to gain the party back to advance",
+    "resumen": "El técnico de Chivas, Gabriel Milito, puso distancia con las comparaciones con Almeyda: su equipo avanzó a la final sin ganar el partido de vuelta, pero él asegura que están muy lejos del éxito."
   },
   {
     "title": "Temblor hoy 6 de diciembre de 2026 en México: sismo de magnitud 5.0 en Chiapas",
@@ -874,7 +894,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 07:06",
     "image": "https://www.infobae.com/resizer/v2/S6OU6ONICJA6VAM2D5R7JS5FNU.jpeg?auth=c2add1106cf3ddd42237d46dae5b403d119ff9755d2179d4abaf1e41b2de38c8&smart=true&width=2752&height=1536",
     "title_en": "March for the INE: Assistant says she would be ready to \"get up in arms\" and demand US support against Brunette",
-    "summary_en": "A lady with an INN march at CDMX, who identified herself as Veronica Van, said she would be willing to \"get up in arms.\" The video runs in networks"
+    "summary_en": "A lady with an INN march at CDMX, who identified herself as Veronica Van, said she would be willing to \"get up in arms.\" The video runs in networks",
+    "resumen": "Una asistente a la marcha por el INE en la CDMX, identificada como Verónica Van, dijo en video que estaría dispuesta a levantarse en armas y a pedir apoyo de Estados Unidos contra Morena."
   },
   {
     "title": "Texas, California y Arizona, principales entidades de Estados Unidos donde emprenden los mexicanos",
@@ -885,7 +906,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 07:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/06/26/685e30ca88608.jpeg",
     "title_en": "Texas, California and Arizona, leading U.S. entities where Mexicans undertake",
-    "summary_en": "Most of the businesses created by Mexicans are focused in Texas, California and Arizona and the main sectors are construction, gastronomy and professional services."
+    "summary_en": "Most of the businesses created by Mexicans are focused in Texas, California and Arizona and the main sectors are construction, gastronomy and professional services.",
+    "resumen": "La mayoría de los negocios creados por mexicanos en Estados Unidos se concentra en Texas, California y Arizona, sobre todo en construcción y gastronomía."
   },
   {
     "title": "Indicadores del 7 al 11 de diciembre: Inflación, actividad industrial y decisión de la Fed",
@@ -896,7 +918,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 07:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/01/15/69697fd63d925.png",
     "title_en": "Indicators from 7 to 11 December: Inflation, industrial activity and Fed decision",
-    "summary_en": "Throughout this week, information about consumer confidence, construction, automotive industry, manufacturing, inflation and industrial activity will be published in Mexico. In the US, markets will be attentive to Fed's monetary policy decision."
+    "summary_en": "Throughout this week, information about consumer confidence, construction, automotive industry, manufacturing, inflation and industrial activity will be published in Mexico. In the US, markets will be attentive to Fed's monetary policy decision.",
+    "resumen": "Esta semana se publicarán en México reportes de confianza del consumidor, construcción, industria automotriz, manufacturas e inflación, además de la decisión de la Fed."
   },
   {
     "title": "Padre de Nodal se queda con el 100% del nombre artístico de su hijo hasta 2031; posee 10 marcas en México y EU",
@@ -907,7 +930,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 06:48",
     "image": "https://www.eluniversal.com.mx/resizer/v2/RV2JFHG6QNB33CZLFU4XFCNFHE.jpg?auth=10411969d6b69b7a337d6d2f01709661ef64e33481b23bfc7a3a12452a1622b6&smart=true&width=500",
     "title_en": "Nodal's father holds 100% of his son's artistic name up to 2031 and has 10 brands in Mexico and the US",
-    "summary_en": "Unpublished documents reveal that Jesus Jaime has his son's artistic name and ten brands"
+    "summary_en": "Unpublished documents reveal that Jesus Jaime has his son's artistic name and ten brands",
+    "resumen": "Documentos inéditos revelan que Jesús Jaime, padre de Christian Nodal, posee el nombre artístico de su hijo y diez marcas en México y Estados Unidos hasta 2031."
   },
   {
     "title": "Clima del puerto de Veracruz: probabilidad de lluvia y temperaturas del 7 de diciembre",
@@ -918,7 +942,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 06:16",
     "image": "https://www.infobae.com/resizer/v2/3XMEOJE67RCBNFMBZQXQEUOZOU.png?auth=dc9ac459b76944c3a1d9e6182e2c46d3adb30e161938b86baf85989b031e3cf8&smart=true&width=1920&height=1080",
     "title_en": "The climate of the port of Veracruz: probability of rain and temperatures of December 7",
-    "summary_en": "The coastal town is characterized by its moisture above 70% depending on the time of year and the weather events of the Gulf of Mexico"
+    "summary_en": "The coastal town is characterized by its moisture above 70% depending on the time of year and the weather events of the Gulf of Mexico",
+    "resumen": "El puerto de Veracruz tendrá probabilidad de lluvia este 7 de diciembre, con temperaturas propias de una ciudad costera cuya humedad supera el 70 por ciento según la época del año."
   },
   {
     "title": "Esta es la última actualización del avance del Metrobús este 7 de diciembre",
@@ -929,7 +954,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 06:15",
     "image": "https://www.infobae.com/resizer/v2/JPATSNL7JNFK3BWIRTQNLY773M.jpg?auth=91f8e4f473c7324c21186ffd313746fda80bf493549a2440cb44e504d303abac&smart=true&width=1920&height=1080",
     "title_en": "That's the last update of the Metrobus advance this December 7.",
-    "summary_en": "That means of transport includes more than 22 million users a year and moves them through its seven lines"
+    "summary_en": "That means of transport includes more than 22 million users a year and moves them through its seven lines",
+    "resumen": "El Metrobús, que mueve a más de 22 millones de usuarios al año en sus siete líneas, tiene nueva actualización de avance este 7 de diciembre."
   },
   {
     "title": "La oposición parece resucitar",
@@ -940,7 +966,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 06:11",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/AvFXGOT_QheOGTzEEBSgNZqcYJQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/WC57S3XOINF5PO36JMWH3TER6U.jpg",
     "title_en": "The opposition appears to rise",
-    "summary_en": "To the opposition, the problem lies not only with the possibility that officialism will retain an absolute majority in the House of Deputies but with its re-possession of sufficient votes to amend the Constitution and continue with the transformation of the institutional and electoral fabric of the country at its best."
+    "summary_en": "To the opposition, the problem lies not only with the possibility that officialism will retain an absolute majority in the House of Deputies but with its re-possession of sufficient votes to amend the Constitution and continue with the transformation of the institutional and electoral fabric of the country at its best.",
+    "resumen": "La oposición enfrenta el reto de que el oficialismo conserve la mayoría absoluta en la Cámara de Diputados, pero algo parece estar cambiando en su ánimo."
   },
   {
     "title": "Final de la década oscura",
@@ -951,7 +978,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 06:05",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/IrNdvnDUCd8aHNZVahwxYeQoW4Y=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/C4RKZZCNFBCPVAMIAPQCMFRNDE.jpg",
     "title_en": "End of the dark decade",
-    "summary_en": "A demonstration was held yesterday in tens of cities throughout the country with hundreds of thousands of people attending. What I saw, in Mexico City, was a far more plural demonstration of the three that were held in 2022 and 2023. Especially more young."
+    "summary_en": "A demonstration was held yesterday in tens of cities throughout the country with hundreds of thousands of people attending. What I saw, in Mexico City, was a far more plural demonstration of the three that were held in 2022 and 2023. Especially more young.",
+    "resumen": "Cientos de miles de personas marcharon el domingo en decenas de ciudades del país; el autor reflexiona sobre lo que vio en la Ciudad de México."
   },
   {
     "title": "Voto 2027: a favor o en contra de Taddei",
@@ -962,7 +990,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 05:55",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/-G9egE691nsFmtKJ5_mIVgUjIUQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/5KM5PGDFCVEPZH2RNF6EWT672Y.jpg",
     "title_en": "Vote 2027: for or against Taddei",
-    "summary_en": "Whoever was the first president of the Federal Electoral Institute also called for rectifying the criterion recently assumed by the INE in its legislative overrepresentation, which opens the door to Brunette and Allies again receiving curules to the detriment of opposition."
+    "summary_en": "Whoever was the first president of the Federal Electoral Institute also called for rectifying the criterion recently assumed by the INE in its legislative overrepresentation, which opens the door to Brunette and Allies again receiving curules to the detriment of opposition.",
+    "resumen": "Quien fuera el primer presidente del IFE llamó a corregir el criterio del INE sobre la sobrerrepresentación; la columna analiza el voto de 2027 a favor o en contra de Taddei."
   },
   {
     "title": "Cuál es la calidad del aire en CDMX este 7 de diciembre",
@@ -973,7 +1002,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 05:45",
     "image": "https://www.infobae.com/resizer/v2/QOHZOAU2DREH3OIONJX3MYYXH4.jpg?auth=d6277f905fbf059d042d73583f38ea39cd239257f3999bfd1f61fb869fce83da&smart=true&width=1456&height=816",
     "title_en": "What's the air quality at CDMX this December 7",
-    "summary_en": "The report of air quality is published every hour and daily by the town's Atmospheric Monitoring Section"
+    "summary_en": "The report of air quality is published every hour and daily by the town's Atmospheric Monitoring Section",
+    "resumen": "La calidad del aire en la CDMX se reporta cada hora por la Dirección de Monitoreo Atmosférico; consulta aquí el reporte de este 7 de diciembre."
   },
   {
     "title": "Editorial: Aseguradoras: tiro en el pie",
@@ -1618,7 +1648,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 04:55",
     "image": "",
-    "resumen": "El anuncio del salario mínimo para 2027 llega hoy lunes, tras la negociación entre empresarios, trabajadores y gobierno federal. Se perfila un aumento de entre 9 y 12 por ciento para los salarios generales y profesionales que estarán vigentes el próximo año.",
+    "resumen": "Hoy podría definirse cuánto ganarán millones de trabajadores mexicanos a partir del próximo año. Durante la conferencia matutina de la presidenta Claudia Sheinbaum se espera el anuncio de los salarios mínimos generales y profesionales que estarán vigentes en 2027, con un incremento que podría ubicarse entre el 9 y el 12 por ciento. La decisión llega después de siete días en los que el Consejo de Representantes de la Comisión Nacional de los Salarios Mínimos, la Conasami, se mantuvo en sesión permanente para negociar el ajuste entre los sectores empresarial, obrero y el gobierno federal.\n\nLa negociación no fue sencilla porque las posturas de cada parte quedaron muy separadas. La representación obrera propuso un aumento del 15 por ciento acompañado de la eliminación del Monto Independiente de Recuperación, conocido como MIR, mientras que el Congreso del Trabajo planteó un ajuste de entre 15 y 18 por ciento. La Unión Nacional de Trabajadores solicitó 13 por ciento para el salario mínimo general y 8 por ciento para la frontera norte, sin aplicar el MIR, y la CTM y la CROC plantearon incrementos del 12 por ciento. Los sindicatos argumentaron que la permanencia del MIR ha ido cerrando la diferencia entre los salarios mínimos profesionales y el general, que pasó de 43 por ciento en 2017 a apenas 14 por ciento en 2026.\n\nDel lado patronal tampoco hubo una propuesta única, sino varios escenarios. La Coparmex propuso un incremento equivalente a la inflación más dos puntos porcentuales, alrededor de 5.8 por ciento, mientras que el Consejo Coordinador Empresarial planteó un ajuste de 3.8 por ciento, correspondiente a la inflación estimada. Otras propuestas empresariales contemplaron aumentos de 4.8, 7 y 9.9 por ciento, y el presidente de la Conasami refirió un rango de entre 10 y 12 por ciento. Los empleadores también señalaron que debe tomarse en cuenta la reducción de la jornada laboral de 48 a 46 horas semanales, prevista para 2027, como otro factor al determinar el ajuste.\n\nEl anuncio se da en el contexto del objetivo gubernamental de aplicar aumentos anuales de al menos 12 por ciento para que, en 2030, el salario mínimo permita adquirir 2.5 canastas básicas. Si se concreta un incremento de entre 9 y 12 por ciento, la administración de Sheinbaum mantendría aumentos porcentuales inferiores al promedio del sexenio anterior, cuando se aplicaron seis incrementos que elevaron el salario mínimo general de 88.36 pesos diarios en 2018 a 248.93 pesos en 2024, con un promedio anual de 18.9 por ciento. El mayor ajuste de ese periodo ocurrió en 2022, con 22 por ciento, seguido de aumentos de 20 por ciento en 2023 y 2024. En 2025, ya en la actual administración, el salario mínimo general aumentó 12 por ciento, hasta 278.80 pesos diarios, y para 2026 se autorizó un incremento de 13 por ciento, con lo que la percepción diaria se ubicó en 315.04 pesos, mientras que en la Zona Libre de la Frontera Norte aumentó 5 por ciento, hasta 440.87 pesos. Una vez que el Consejo de Representantes vote y formalice la resolución, el acuerdo se publicará en el Diario Oficial de la Federación para entrar en vigor el 1 de enero de 2027.",
     "title_en": "Today they will announce the minimum wage for 2027, how far back would they have been?",
     "summary_en": "- The representatives of the business and labor sectors and the federal government are planning to announce today Monday the general and professional minimum wages that will be valid in Mexico during 2027, with an increase that could be between 9 and 12%, according to monitoring of the tripartite negotiations. The announcement will be made during the...",
     "resumen_en": "The announcement of the minimum wage for 2027 arrives today, after negotiations between entrepreneurs, workers and federal government. A 9 to 12 per cent increase for general and professional wages will be in place next year."
@@ -1631,7 +1661,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 04:48",
     "image": "https://www.eluniversal.com.mx/resizer/v2/TBHXAG7BXRB7DPKCO3AYUKDK5Y.jpg?auth=a3d86bce156aa10920b90cf22cb3be8f4a4d3ac1f2321dc4f5b541931e298b08&smart=true&width=500",
-    "resumen": "La venta de motocicletas en México cerrará el año con un crecimiento de hasta 11 por ciento, según la AMFIM. Ocho de cada diez unidades se ensamblan en el país, aunque la mayoría de sus partes llega de China, India y Japón.",
+    "resumen": "La motocicleta sigue ganando terreno en México, pero a un ritmo más tranquilo que en años anteriores. La Asociación Mexicana de Fabricantes e Importadores de Motocicletas estima que la venta de motos crecerá entre 10 y 11 por ciento este año, un avance moderado frente al 17 por ciento que registraron las ventas en 2025. Sergio Mendoza, presidente de la asociación, lo describió en entrevista como un crecimiento conservador, aunque destacó que se trata de un crecimiento sostenido: en los últimos cinco años, a partir de 2022, se han vendido 1.5 motocicletas por cada automóvil. Según el Inegi, al finalizar el año pasado ya circulaban 10.5 millones de motocicletas en el país, una cifra que muestra hasta qué punto este vehículo dejó de ser un nicho para convertirse en parte central de la vida diaria de millones de familias.\n\nUno de los datos que más llamó la atención es que el 80 por ciento de las motocicletas que se comercializan en México son ensambladas en territorio nacional. La mayoría de las partes llega de China, India y Japón, y en menor medida de Estados Unidos y Europa, pero el porcentaje que arriba semiarmado es bajo, porque el ensamble final se lleva a cabo sobre todo en el país. Para Mendoza, detrás del auge hay una madurez del parque y del uso de la moto: cada vez hay más congestionamiento vial y poca inversión en transporte público, y en algunas zonas geográficas, ciudades y colonias es muy difícil acceder al transporte público, por lo que la única opción es la motocicleta. A eso se suman los ahorros en costo de propiedad, en servicio, en gasolina y en tiempo, lo que se traduce en más dinero para el bolsillo de las familias. La moto, en este retrato, no es solo un vehículo barato: es la respuesta práctica a una ciudad que se mueve lento y a un transporte público que no llega a todos lados.\n\nEl potencial de crecimiento todavía es grande, y las comparaciones con la región lo dejan claro. México está en el sexto lugar mundial en venta de motocicletas, pero su participación en el parque vehicular total sigue siendo baja: apenas 16 por ciento. En Colombia, las motocicletas representan el 65 por ciento del parque vehicular; en Brasil tienen entre 25 y 30 por ciento de participación, y en Argentina entre 20 y 25 por ciento. En países donde todavía no hay una penetración muy alta, como Ecuador y Perú, las ventas están creciendo a un ritmo sostenido de 25 por ciento anual. Mendoza afirmó que en los próximos cinco años México podría llegar a tener entre 20 y 25 por ciento del parque vehicular de motocicletas, aunque pidió verlo con cautela: debe verse conservador, dijo, porque aunque quisiera ser más optimista, los mercados pueden cambiar. Las marcas de mayor venta en el mercado nacional son Italika, Vento, las japonesas y Bajaj, una mezcla de fabricantes nacionales e internacionales que compiten por un mercado cada vez más amplio.\n\nEl crecimiento de las motos también llega acompañado de un debate sobre regulación que podría resolverse en los próximos días. La Cámara de Diputados podría avalar antes del 15 de diciembre una reforma a la Ley General de Movilidad y Seguridad Vial para ordenar una gradualidad en el otorgamiento de la licencia a motociclistas. El esquema propuesto es que la primera licencia permita conducir únicamente motos de pequeña cilindrada, con motor y potencia menores a 50 centímetros cúbicos, y que conforme el conductor vaya adquiriendo experiencia pueda obtener una licencia para motocicletas de mayor tamaño. La medida busca que los nuevos motociclistas empiecen con vehículos menos potentes y vayan escalando de forma gradual, en un país donde cada vez más personas dependen de dos ruedas para trabajar, moverse y llegar a donde el transporte público no llega.",
     "title_en": "Motorbike sale will grow up to 11% this year: AMFIM",
     "summary_en": "The association details that 80% are assembled in Mexico and most parts come from China, India and Japan",
     "resumen_en": "The sale of motorcycles in Mexico will close with an increase of up to 11 percent, according to AMFIM. Eight out of ten units are assembled into the country, although most of its parts come from China, India and Japan."
@@ -1644,7 +1674,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-07 04:45",
     "image": "",
-    "resumen": "José Woldenberg llevó a la marcha por el INE un mensaje directo: hacer política sin miedo. El expresidente del instituto acusó al gobierno de perseguir a quienes lo critican.",
+    "resumen": "Del Auditorio Nacional al Ángel de la Independencia, miles de personas marcharon este domingo para defender un instituto electoral ciudadano, y el mensaje central de la jornada fue tan directo como contundente: hacer política sin miedo. El orador principal del mitin, al pie de la columna del Ángel, fue José Woldenberg, expresidente del extinto Instituto Federal Electoral, quien exigió poner fin a la persecución política y a las campañas de desprestigio lanzadas desde el poder, además de corregir el criterio con el que se reparten las diputaciones plurinominales.\n\nWoldenberg acusó al gobierno de perseguir a ciudadanos que simplemente no comparten sus dichos, sus políticas ni sus acciones, y que ejercen derechos consagrados en la Constitución. Esas campañas tendenciosas y abusivas, dijo, degradan a quienes las promueven y envilecen el espacio público. También denunció que la presidenta Claudia Sheinbaum actúa de manera facciosa en favor de una fuerza política, y recordó que las autoridades, empezando por la Presidenta de la República, deben recordar que su investidura las obliga a ser representantes de todos, de esa pluralidad que palpita en el país, porque actuar de manera facciosa solo las convierte en autoridades prepotentes, persecutoras y autoritarias. La persecución política, sostuvo, no puede ser parte de la vida en México, pues también de eso se trata la democracia: de hacer política sin miedo.\n\nEl expresidente del IFE exigió al Tribunal Electoral del Poder Judicial de la Federación que rectifique el criterio establecido por el INE para la asignación de diputaciones plurinominales, porque cuando las autoridades electorales se alinean con el gobierno o con alguna fuerza política, su misión se ve deformada. Es necesario, dijo, que se comporten con apego a la ley y por encima de los intereses partidistas, y pidió que el INE y el Tribunal Electoral actúen de manera independiente y autónoma, ofreciendo garantías de imparcialidad a todas las fuerzas políticas. Para ilustrar la distorsión, puso un ejemplo concreto: cuando una coalición con el 54 por ciento de los votos termina con el 74 por ciento de los diputados, mientras las oposiciones, con el 46 por ciento de los sufragios, se quedan con el 26 por ciento de los escaños, algo muy grave ha sucedido. También lamentó que los últimos nombramientos en los órganos electorales se hayan hecho sin consenso y excluyendo a la oposición, cuando antes las cabezas del instituto y del Tribunal se nombraban con acuerdo de los partidos para generar confianza.\n\nWoldenberg propuso retomar los acuerdos y, si es necesario, remodelar el Consejo General del INE, como ocurrió tras las elecciones de 1988, tras el levantamiento del EZLN y el asesinato de Luis Donaldo Colosio, tras el conflicto de 2006 y en 2011. En el corazón de su discurso estuvo la defensa de la pluralidad como la riqueza del país: en México coexiste una diversidad de expresiones políticas, todas legítimas, y se requieren normas e instituciones que hagan posible la competencia civilizada entre ellas. La democracia, recordó, es el único régimen de gobierno que reconoce la diversidad de fuerzas políticas como un haber, mientras que todos los autoritarismos, dictaduras, totalitarismos y teocracias parten de la premisa contraria, de que una sola expresión política, un solo partido y, en ocasiones, hasta una sola voz, son la única representación auténtica del pueblo, y quienes no se alinean no son más que el antipueblo. Advirtió que insistir en que existe una sola corriente legítima, aunque sea mayoritaria por el momento, solo logrará tensar aún más las relaciones entre la diversidad, que es la sal del país. También vinculó la persecución y el desprestigio con el intento de desmovilizar a la ciudadanía, porque las tiranías tienden a esparcir desánimo, apatía y miedo, y la desafección que provocan ahoga la participación ciudadana. Pero esta marcha, afirmó, fue convocada y protagonizada por quienes no se han dado por vencidos de antemano, una demostración de que existen ciudadanos, grupos y asociaciones capaces de unirse y movilizarse por exigencias generales para todos: democracia y que se respete el voto.",
     "title_en": "\"Do politics without fear\": Woldenberg puts message up and going by the INE",
     "summary_en": "Woldenberg accuses the government of persecuting critics",
     "resumen_en": "José Woldenberg brought a direct message to the INE: to conduct politics without fear. The high school's former accused the government of persecuting his critics."
@@ -1657,7 +1687,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 04:40",
     "image": "",
-    "resumen": "En el Día del Motociclista, Mérida recordó lo básico: el casco certificado salva vidas. El exhorto fue a usarlo siempre, en cada viaje, sin importar la distancia.",
+    "resumen": "Con una asistencia de aproximadamente 350 motociclistas, Mérida conmemoró el Día del Motociclista en el monumento ubicado en la avenida República de Corea, cerca de Plaza Altabrisa, en una jornada que mezcló memoria, fiesta y un llamado urgente a la seguridad vial. El encuentro celebró el décimo aniversario del espacio dedicado a este colectivo y recordó los orígenes del motociclismo en Yucatán, pero también puso sobre la mesa cifras duras: en lo que va del año, 236 personas han muerto en siniestros de tránsito en el estado, y más de la mitad de ellas, 124, eran motociclistas.\n\nPrevio al inicio, Freddy Cetina Maya, organizador del encuentro y presidente de Tribu sin Ley, compartió su sentir sobre lo que ha significado este espacio para la comunidad. Recordó que primero llegó el monumento, en 2016, y posteriormente, en 2021, la avenida del motociclista, con tres kilómetros de extensión y una estela que habla de la historia y de los nombres que iniciaron este deporte en Yucatán en los años cincuenta. Cetina Maya también hizo hincapié en que el impacto de las motocicletas mexicanas se debe a su uso utilitario, porque plomeros, mecánicos, lecheros, carteros y panaderos se desplazan con sus herramientas de trabajo en los modelos más grandes, entre ellos la desaparecida marca Islo. Otro punto destacado de su intervención fue la concientización sobre el uso de cascos y equipamiento certificado: la comunidad promueve fuertemente que el uso del casco certificado se vuelva obligatorio en Yucatán, una iniciativa que ya se encuentra en el Congreso pero que todavía no se ha aprobado. El día que en Yucatán se logre esto, recalcó, se podría bajar el número de fallecidos en un 42 por ciento.\n\nDurante el encuentro intervino René Flores Ayora, ingeniero en tránsito y auditor en seguridad vial, quien expuso las cifras de los hechos de tránsito y dejó una frase que resume el espíritu de la jornada: visibilizar a las víctimas es la mejor estrategia para convencer a todos de que lo que sucede en muertes, lesiones graves y discapacidad de origen vial no es normal ni aceptable en Yucatán. En el balance general, de las 236 personas fallecidas en las calles, avenidas, periféricos y carreteras del estado, 124 han sido motociclistas, a los que se suman 34 conductores, 30 viajeros o acompañantes, además de ciclistas y peatones. Recordó que el periférico de Mérida cobra una cuota anual de vidas de 20 a 25 personas, y que en lo que va del año ya se llevan 31 decesos en esa vía, de los cuales 11 han sido peatones, cuatro ciclistas, cuatro viajeros o acompañantes, cinco conductores y siete motociclistas. El especialista afirmó que se necesitan políticas públicas para actualizar el reglamento de tránsito y los límites de velocidad, en línea con la ley general de movilidad y seguridad vial y con la estrategia nacional de seguridad y movilidad vial. Por ello propuso fijar los límites en 30 kilómetros por hora en escuelas y hospitales, 30 en el centro de Mérida y en las colonias, 50 en las avenidas y 80 en todos los periféricos, bajo el lema de que a menor velocidad hay mayor vida.\n\nLa ceremonia comenzó sin contratiempos con los honores a la bandera y un mensaje de agradecimiento de las autoridades hacia los motociclistas. En el acto participaron el capitán primero de la Guardia Nacional, Fernando Galindo Lupercio, en representación de la Séptima Coordinación Territorial de la Guardia Nacional; Juan Manuel Valdés Castro, representante del Instituto del Deporte del Estado de Yucatán; Freddy Cetina Maya y la alcaldesa de Mérida, Cecilia Patrón Laviada, entre otros. Asimismo, se entregaron reconocimientos a motociclistas veteranos, distinciones póstumas y un reconocimiento a Víctor Rico Cusi, viajero yucateco que contó que desde muy chico, hace 55 años, empezó a manejar moto y que ha sido su pasión toda su vida: hoy viaja por el mundo, ha recorrido Europa y África, y se describe como motoaventurero. Para él, lo más importante del motociclismo es la hermandad, porque durante el año los diferentes clubes se juntan, hay muy buena amistad y todo es familiar y agradable, sin pleitos como en otros lugares. También se develó la placa conmemorativa por los 10 años del monumento y se colocó una ofrenda floral en la que figuran los nombres de motociclistas fallecidos. Al concluir, los asistentes partieron hacia el puerto de Progreso tras el banderazo encabezado por la alcaldesa Cecilia Patrón Laviada y Cetina Maya.",
     "title_en": "Motorcyclist's Day at Mérida: call to use certified helmets",
     "summary_en": "I call for using helmets at Motorcyclist Day",
     "resumen_en": "On Motocyclist's Day, Merida remembered the basics: the certified hull saves lives. The exhort went to use it always, every journey, regardless of how far."
@@ -1670,7 +1700,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 04:30",
     "image": "",
-    "resumen": "Los asuntos familiares concentraron la mayor actividad judicial en Yucatán, que cerró 21,927 casos por un monto de 948 millones. La cifra muestra dónde se juega hoy buena parte de la justicia cotidiana en el estado.",
+    "resumen": "Cuando una familia yucateca llega a los tribunales, lo más probable es que su caso sea de materia familiar. Así lo revela el más reciente Censo Nacional de Impartición de Justicia Estatal 2026, divulgado por el Instituto Nacional de Estadística y Geografía, según el cual los asuntos familiares fueron los que acumularon más sentencias publicadas en el Poder Judicial de Yucatán durante 2025, y también los que tuvieron más expedientes iniciados en los mecanismos alternativos de solución de controversias. El retrato que deja el censo es el de una justicia estatal volcada sobre los conflictos del hogar, con un sello marcadamente femenino en quienes imparten justicia y con un presupuesto que la ubica en la posición 21 a nivel nacional.\n\nEn el caso de Yucatán, en total fueron 8,128 sentencias emitidas y publicadas en 2025, de las cuales 2,783 correspondieron a materia familiar, 1,695 a materia civil, 1,671 al ramo mercantil, 651 a materia penal, 121 de índole laboral, 30 a justicia para personas adolescentes y 1,177 a otra materia. El organismo explica que la información se refiere a las sentencias emitidas y publicadas durante el año en algún sitio web institucional de los poderes judiciales estatales, independientemente de que se hubieran emitido durante el año o en ejercicios anteriores y de que hubieran causado ejecutoria. El predominio de lo familiar se repite en los mecanismos alternativos de solución de controversias: en Yucatán, en total fueron 2,750 expedientes iniciados en 2025, de los cuales 2,078 fueron en materia familiar, 383 en materia penal, 208 en materia civil, 58 en el ramo mercantil, 14 en justicia para adolescentes y 9 en asuntos comunitarios o vecinales. Sobre los asuntos ingresados y determinados o concluidos en los órganos jurisdiccionales de primera instancia, en Yucatán ingresaron 26,801 y fueron determinados o concluidos 21,927, aunque se aclara que los asuntos concluidos pudieron haber ingresado durante el año o en ejercicios anteriores.\n\nEl censo también muestra que la impartición de justicia en la Península tiene un sello femenino, ya que la mayoría de las personas juzgadoras en Yucatán, Campeche y Quintana Roo son mujeres. En Yucatán, de las 62 personas juzgadoras que había en 2025, el 67.7 por ciento eran mujeres y el 32.3 por ciento hombres, y el predominio femenino se mantiene porque en años anteriores también fueron mayoría. Yucatán solo es superado por Campeche entre todas las entidades por el porcentaje de mujeres juzgadoras: en el estado vecino, en 2025 había 50 personas juzgadoras, de las cuales el 76 por ciento eran mujeres y el 24 por ciento hombres. En cuanto a los recursos, el presupuesto que ejerció en 2025 el Poder Judicial de Yucatán fue de 948 millones de pesos, un monto inferior al que tuvo el de Quintana Roo, con 1,223 millones de pesos, y superior al que ejerció el Poder Judicial de Campeche, con 369 millones de pesos. Por monto ejercido, el Poder Judicial de Yucatán ocupó la posición 21 a nivel nacional, mientras que el de Ciudad de México fue el que más recursos ejerció, con 8,718 millones de pesos, y el del estado de Colima el que tuvo el menor presupuesto del país, con 309 millones de pesos.\n\nEl Inegi dio a conocer los resultados del Censo Nacional de Impartición de Justicia Federal y del Censo Nacional de Impartición de Justicia Estatal 2026, que ofrecen información sobre la gestión y el desempeño del Poder Judicial de la Federación y los Tribunales Agrarios, así como del Poder Judicial de cada entidad federativa, específicamente en funciones de gobierno, impartición de justicia, justicia para personas adolescentes, justicia alternativa y mecanismos alternativos de solución de controversias, servicios periciales y servicio médico forense, y defensoría pública. Su finalidad es producir información estadística que se vincule con el diseño, la implementación, el monitoreo y la evaluación de las políticas públicas de alcance nacional en esos temas. El periodo de levantamiento del Censo Nacional de Impartición de Justicia Estatal fue del 20 de abril al 18 de septiembre de 2026 y contiene información de 2025. Detrás de las cifras hay historias concretas: cada sentencia familiar publicada y cada expediente de mediación representan conflictos reales entre personas que buscaron en los tribunales una salida, y el hecho de que la materia familiar concentre la mayor actividad judicial en Yucatán dice mucho sobre dónde se juega hoy la justicia cotidiana en el estado.",
     "title_en": "Justice in Yucatan: Family matters have focused the best judicial activity",
     "summary_en": "Yucatan concludes 21,927 cases with 948 million",
     "resumen_en": "Family matters focused the highest judicial activity in Yucatan, which closed 21,927 cases amounting to 948 million. The figure shows where today much of the daily justice in the state's play."
