@@ -1,15 +1,95 @@
 window.MEXICO_INFORMA_NEWS = [
   {
-    "title": "INE designa a Alejandro Andrade Jaimes al frente del Registro Federal de Electores",
-    "summary": "CIUDAD DE MÉXICO.- La dirección del área del Instituto Nacional Electoral (INE) encargada de administrar el Padrón Electoral y emitir la Credencial para Votar tiene un nuevo responsable. Se trata de Alejandro Andrade Jaimes, quien asumió como encargado de despacho de la Dirección Ejecutiva del Registro Federal de Electores (RFE) el pasado 4 de diciembre. […]",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/mexico/2026/12/08/ine-designa-a-alejandro-andrade-jaimes-al-frente-del-registro-federal-de-electores.html",
+    "title": "¿Qué está pasando en el Metro y Metrobús hoy martes 8 de diciembre? Líneas 3 y 8 del STC colapsadas",
+    "summary": "Información y actualización del servicio de transporte público en la capital este martes en vivo minuto a minuto",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/que-esta-pasando-en-el-metro-y-metrobus-hoy-martes-8-de-diciembre/",
+    "category": "Nación",
+    "date": "2026-12-08 16:43",
+    "image": "https://www.infobae.com/resizer/v2/PXYPMCO5EJB5LE2DQB7VCJKW5E.jpg?auth=eb40795cbf7b9d1c3b680a79d813bec3a2d5c5b7ff84eaf820441cf567688925&smart=true&width=1325&height=831",
+    "resumen": "¿Qué está pasando en el Metro y Metrobús hoy martes 8 de diciembre? Información y actualización del servicio de transporte público en la capital, en vivo minuto a minuto.",
+    "title_en": "What's going on at Metro and Metrobus today, Tuesday, December 8?",
+    "summary_en": "Information and update of public transport service in the capital this Tuesday live minute by minute",
+    "resumen_en": "What's going on at Metro and Metrobus today, Tuesday, December 8? Information and update of public transport service in the capital, live minute to minute."
+  },
+  {
+    "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy martes 8 de diciembre: Sheinbaum entrega patrullas en Mazatlán para frenar guerra de Mayos y Chapos en Sinaloa",
+    "summary": "Sigue las noticias más destacadas de narcotráfico y seguridad en tiempo real en Infobae México",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-martes-8-de-diciembre/",
     "category": "Estados",
-    "date": "2026-12-08 16:35",
+    "date": "2026-12-08 16:42",
+    "image": "https://www.infobae.com/resizer/v2/7NDQ6B6IXFCKJKEWHSO2W3VH5E.jpg?auth=5b624690bdcf9fc2f269e6098e171ba8f51c52ce56bc2ab9fdd063cea5ca3d59&smart=true&width=1920&height=1280",
+    "resumen": "La seguridad es el tema que nunca se apaga en México, y este martes 8 de diciembre la jornada vuelve a seguirse minuto a minuto. En un país donde la violencia del crimen organizado marca la agenda todos los días, la cobertura en vivo se convierte en la forma más directa de enterarse de lo que pasa en las calles, en las carreteras y en las instituciones: operativos, detenciones, decomisos, enfrentamientos y las reacciones de las autoridades, todo en tiempo real y sin esperar al noticiero de la noche.\n\nDetrás de cada actualización hay una historia más grande, la de un país que lleva años tratando de recuperar la tranquilidad. Los grupos criminales disputan territorios y rutas, el tráfico de fentanilo y de armas mantiene en tensión la relación con Estados Unidos, y las fuerzas federales despliegan miles de efectivos en las 32 entidades. Cada golpe contra una red de tráfico, cada arma decomisada y cada persona detenida forma parte de un rompecabezas que se arma poco a poco, y que los reportes en vivo permiten seguir pieza por pieza.\n\nLa cobertura de este martes también se entiende en el contexto de la cooperación bilateral en seguridad, con acuerdos recientes entre México y Estados Unidos para rastrear armas y fortalecer las investigaciones, y con resultados que las autoridades presumen en la frontera. Pero más allá de las cifras oficiales, lo que de verdad importa es lo que se vive en cada estado: los retenes, los bloqueos, la incertidumbre de las comunidades y la labor de policías, soldados y fiscales que enfrentan todos los días a organizaciones con enorme poder de fuego y de dinero.\n\nPor eso vale la pena seguir esta cobertura en vivo: porque la seguridad no es una nota de un solo día, sino una historia que se escribe a cada hora. Aquí se concentran los hechos más destacados del narcotráfico y la seguridad en México, actualizados conforme ocurren, para que quien quiera entender qué está pasando no tenga que esperar ni conformarse con rumores. La información en tiempo real es, hoy por hoy, la mejor herramienta para no perderse en un tema que nos afecta a todos.\nTambién está el lado humano de la información: detrás de cada reporte hay reporteros locales que cubren estos temas con riesgo y con compromiso, y familias que esperan noticias de sus seres queridos. En un tema tan sensible, la información verificada y en tiempo real es un antídoto contra los rumores que corren en redes sociales, donde un video viejo puede presentarse como si acabara de ocurrir. Por eso importa seguir fuentes que actualizan conforme confirman los hechos y que distinguen entre lo que se sabe y lo que todavía se investiga. La seguridad de México no se entiende con una sola nota ni con un solo día, sino con el seguimiento constante de una historia que cambia a cada hora y que, nos guste o no, define la vida de millones de personas en todo el país.",
+    "title_en": "_",
+    "summary_en": "Following the most outstanding news about drug trafficking and real-time security in Infoaceae Mexico",
+    "resumen_en": "Security is the issue that never goes out in Mexico, and this Tuesday, December 8, the day will be followed again minute by minute. In a country where violence from organized crime sets the agenda every day, live coverage becomes the most direct way to get to know what's going on in the streets, roads and institutions: operations, arrests, seizures, confrontations and reactions from authorities, all in real time and without waiting for news at night.\n\nBehind every update there's a bigger story, that of a country that's been trying to get peace back for years. The crime groups dispute territories and routes, Fentanyl and arms traffic keeps their relationship with the U.S. at a high level and the federal forces deploy thousands of troops to all 32 entities. Each blow at a traffic network, every weapon confiscated and every person arrested forms part of a puzzle that's been put up with little and little and that's been put up with live reports.\n\nThe coverage of this Tuesday is also seen as a matter of bilateral cooperation in security, with recent agreements between Mexico and the United States to track arms and strengthen investigations and with results that the authorities have assumed at the border. But beyond official figures, what really matters is what lives in every state: the retainer, the blockade, the uncertainty of communities and the work of police, soldiers and prosecutors who face organisations with huge power of fire and money every day.\n\nThat's why it's worth following this cover live: because security isn't a one-day note, but a story that's written every hour. Here we have focused the most outstanding events of drug and security in Mexico, up to date as they occur, so that whoever wants to understand what's going on doesn't have to wait and feel bad about rumors. Real-time information is currently the best tool to avoid getting lost on an issue that affects us all.\nAlso there's the human side of information: after every report there are local journalists that cover these issues with risk and with commitment and families that are expecting news from their loved ones. On such a sensitive issue, information verified and in real time is an antidote to rumors that run on social networks, where an old video can appear as if it had just happened. That's why it's important to follow sources that update as they confirm the facts and distinguish between what's known and what's still being investigated. The security of Mexico cannot be understood with a single note or with a single day, but with constant monitoring of a story that changes at every hour and that, whether we like it or not, defines the lives of millions of people throughout the country."
+  },
+  {
+    "title": "Despojo en CDMX: confiscan un inmueble que fue arrebatado a un guardia de vigilancia por un grupo de personas en la alcaldía Cuauhtémoc",
+    "summary": "Los agentes ministeriales ubicaron documentos apócrifos y perros agresivos de guardia dentro del inmueble asegurado",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/despojo-en-cdmx-confiscan-un-inmueble-que-fue-arrebatado-a-un-guardia-de-vigilancia-por-un-grupo-de-personas-en-la-alcaldia-cuauhtemoc/",
+    "category": "Estados",
+    "date": "2026-12-08 16:40",
+    "image": "https://www.infobae.com/resizer/v2/2ZIQJ7UHLNCC7CFDGDPLQLSVJE.jpg?auth=a91f375aa44acc3ecd16d80333a14ccb9d5c2d241b75dcfedb08cbe79e38d387&smart=true&width=1920&height=1080",
+    "title_en": "CDMX's despojo: they confiscated a building that was taken from a surveillance guard by a group of people at Cuauhtémoc mayor's office",
+    "summary_en": "The ministerial agents have placed apocryphos and aggressive dogs on their guard inside the secure property"
+  },
+  {
+    "title": "¿Del catálogo de Televisa? Susana Zabaleta revela los “favores a productores” por protagónicos; Lucero y Ninel Conde responden",
+    "summary": "CIUDAD DE MÉXICO.— Una vez más el “mito” de la presunta existencia de un catálogo de Televisa vuelve a causar controversia. Sin embargo, ahora no ha sido algún periodista como Anabel Hernández o Javier Ceriani, quienes han emitido polémicos comentarios. En esta ocasión fue la actriz y cantante, Susana Zabaleta, quien generó las reacciones al […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/espectaculos/farandula/2026/12/08/del-catalogo-de-televisa-susana-zabaleta-revela-los-favores-a-productores-por-protagonicos-lucero-y-ninel-conde-responden.html",
+    "category": "Estados",
+    "date": "2026-12-08 16:40",
     "image": "",
-    "title_en": "INE appoints Alejandro Andrade Jaimes at the head of the Federal Electoral Registry",
-    "summary_en": "MÉXICO.- The management of the area of the National Electoral Institute (INE) with responsibility for managing the Electoral headquarters and issuing the Voting Credit has a new responsibility. It's about Alejandro Andrade Jaimes, who assumed as his office manager of the Executive Board of the Federal Electoral Registry (RFE) last December 4. [...]",
-    "resumen": "El INE designó a Alejandro Andrade Jaimes al frente del Registro Federal de Electores: la dirección del área del Instituto encargada de administrar el Padrón Electoral y emitir la Credencial para Votar tiene un nuevo responsable."
+    "title_en": "From Televisa's catalogue? Susana Zabaleta reveals \"favours to producers\" by protagonics and Lucero and Ninel Conde responded",
+    "summary_en": "- Once again the \"myth\" of the alleged existence of a Televisa catalogue once again caused controversy. It has been no journalist as well as Anabel Hernández and Javier Ceriani, who have been passing polemical comments. On this occasion it was the actress and singer, Susana Zabaleta, who generated reactions to [...]"
+  },
+  {
+    "title": "Ferrero contesta críticas por despido en Farmacias Guadalajara: ‘No tuvimos participación’",
+    "summary": "Ferrero Rocher aseguró que no participó en el despido de la empleada de Farmacias Guadalajara involucrada en la polémica por un exhibidor de cartón.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/08/ferrero-contesta-criticas-por-despido-en-farmacias-guadalajara-no-tuvimos-participacion/",
+    "category": "Economía",
+    "date": "2026-12-08 16:38",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/GQsgsBngmKwNgygcdjRngrHtux0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XANI4YP3MBDGFDQJF7DHLAMD5Q.jpeg",
+    "title_en": "Ferrero responded to challenges about his dismissal at Guadalajara pharmacies: 'We had no participation'",
+    "summary_en": "Ferrero Rocher stated that she did not participate in the dismissal of the employee of Farmacias Guadalajara involved in the controversy by a cardboard display."
+  },
+  {
+    "title": "Semarnat convoca a consulta pública de proyecto por recuperación de 225 metros de playa en Cancún",
+    "summary": "El proyecto busca recuperar y estabilizar la costa en Punta Nizuc, donde el oleaje incide de manera directa, en especial durante las marejadas fuertes.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/estados/semarnat-convoca-consulta-publica-proyecto-recuperacion-225-metros-playa-cancun-20261208-847959.html",
+    "category": "Economía",
+    "date": "2026-12-08 16:38",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/18/6afda8072cc64.jpeg",
+    "title_en": "Semarnat convenes public project consultation for Recovery of 225 Meter Beach in Cancún",
+    "summary_en": "The project aims at recovering and stabilizing the coast at Punta Nizuc, where the waves have a direct impact, especially during strong tidal events."
+  },
+  {
+    "title": "Golpe al tráfico internacional de fentanilo: capturan en Sonora a Iván Alejandro “N”, criminal con cuentas pendientes en EEUU",
+    "summary": "El detenido será trasladado a la Ciudad de México para su internamiento en un centro federal, mientras avanza el trámite judicial que definirá su extradición",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/golpe-al-trafico-internacional-de-fentanilo-capturan-en-sonora-a-ivan-alejandro-n-criminal-con-cuentas-pendientes-en-eeuu/",
+    "category": "Estados",
+    "date": "2026-12-08 16:38",
+    "image": "https://www.infobae.com/resizer/v2/TQWKVAC32JCAXPMSTNBTX6BK5M.jpg?auth=bcf747d53e46235beb6660129f15e05bf836bf3955277d14f3d572e409a5fbda&smart=true&width=1920&height=1080",
+    "title_en": "Fentanyl's international traffic hit: Ivan Alexander \"N\" caught at Sonora, a criminal with outstanding U.S. accounts",
+    "summary_en": "The detainee will be moved to Mexico City for his or her internment at a federal centre while his or her conduct for his or her extradition will be advanced."
+  },
+  {
+    "title": "Ariadna Montiel acusa a alcaldesa de Valle de Bravo de buscar heredar cargo a su hermano; señala acercamiento a MC",
+    "summary": "Durante una conferencia de prensa, la dirigente nacional de Morena agregó que la exalcaldesa intentaba mantener el control político",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/ariadna-montiel-acusa-a-alcaldesa-de-valle-de-bravo-de-buscar-heredar-cargo-a-su-hermano-senala-acercamiento-a-mc/",
+    "category": "Estados",
+    "date": "2026-12-08 16:37",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/2Q4JVPI5GNEXVI6FB7Z3WQEPBU.jpg?auth=5c7b0f7ee3a362e8cbc7126ae2ce4b30fec1af44e4261b3fc505ad757701ca3f&smart=true&width=500",
+    "title_en": "Ariadna Montiel accuses mayor of Valle de Bravo of seeking to inherit his brother's office and points to MC's approach",
+    "summary_en": "During a press conference, Morena's national leader added that the former mayor was trying to maintain political control"
   },
   {
     "title": "Presidencia de la Corte podría no ser para Lenia Batres en 2027: Diputados van por corrección a la Reforma Judicial",
@@ -17,11 +97,25 @@ window.MEXICO_INFORMA_NEWS = [
     "source": "Infobae México",
     "url": "https://www.infobae.com/mexico/2026/12/08/presidencia-de-la-corte-podria-no-ser-para-lenia-batres-en-2027-diputados-van-por-correccion-a-la-reforma-judicial/",
     "category": "Nación",
-    "date": "2026-12-08 16:33",
+    "date": "2026-12-08 16:35",
     "image": "https://www.infobae.com/resizer/v2/3CYTYZDGMVDK7GFF3JSZ62RBIQ.jpg?auth=ae716fb8a3a69fb1618ad87a997b5ad61c969ec8127d6f71b131adc1f419fff8&smart=true&width=1920&height=1280",
+    "resumen": "La Presidencia de la Corte podría no ser para Lenia Batres en 2027: los diputados van por una corrección a la Reforma Judicial que modifica los artículos 94, 99 y 100 constitucionales para sustituir mecanismos actuales sin alterar la elección popular de juzgadores.",
     "title_en": "The President of the Court may have been otherwise for Lenia Batres in 2027: Reforms of Reforms have been rectified by deputies",
     "summary_en": "The initiative modifies Articles 94, 99 and 100 of the Constitution to replace current mechanisms without altering the popular choice of judges",
-    "resumen": "La Presidencia de la Corte podría no ser para Lenia Batres en 2027: los diputados van por una corrección a la Reforma Judicial que modifica los artículos 94, 99 y 100 constitucionales para sustituir mecanismos actuales sin alterar la elección popular de juzgadores."
+    "resumen_en": "The President of the Court may have been otherwise for Lenia Batres in 2027: deputies are undergoing a correction to the Judicial Reform that modifies Articles 94, 99 and 100 of the Constitution to replace current mechanisms without altering the popular choice of judges."
+  },
+  {
+    "title": "INE designa a Alejandro Andrade Jaimes al frente del Registro Federal de Electores",
+    "summary": "CIUDAD DE MÉXICO.- La dirección del área del Instituto Nacional Electoral (INE) encargada de administrar el Padrón Electoral y emitir la Credencial para Votar tiene un nuevo responsable. Se trata de Alejandro Andrade Jaimes, quien asumió como encargado de despacho de la Dirección Ejecutiva del Registro Federal de Electores (RFE) el pasado 4 de diciembre. […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/12/08/ine-designa-a-alejandro-andrade-jaimes-al-frente-del-registro-federal-de-electores.html",
+    "category": "Estados",
+    "date": "2026-12-08 16:35",
+    "image": "",
+    "resumen": "El INE designó a Alejandro Andrade Jaimes al frente del Registro Federal de Electores: la dirección del área del Instituto encargada de administrar el Padrón Electoral y emitir la Credencial para Votar tiene un nuevo responsable.",
+    "title_en": "INE appoints Alejandro Andrade Jaimes at the head of the Federal Electoral Registry",
+    "summary_en": "MÉXICO.- The management of the area of the National Electoral Institute (INE) with responsibility for managing the Electoral headquarters and issuing the Voting Credit has a new responsibility. It's about Alejandro Andrade Jaimes, who assumed as his office manager of the Executive Board of the Federal Electoral Registry (RFE) last December 4. [...]",
+    "resumen_en": "The INE appointed Alejandro Andrade Jaimes as head of the Federal Registry of Electors: the management of the Institute's area with responsibility for managing the Electoral Godfather and issuing the Credit to Vote has a new responsibility."
   },
   {
     "title": "Avanza remodelación de la Línea 3 del Metro CDMX: Congreso garantiza presupuesto",
@@ -29,11 +123,34 @@ window.MEXICO_INFORMA_NEWS = [
     "source": "Infobae México",
     "url": "https://www.infobae.com/mexico/2026/12/08/avanza-remodelacion-de-la-linea-3-del-metro-cdmx-congreso-garantiza-presupuesto/",
     "category": "Estados",
-    "date": "2026-12-08 16:32",
+    "date": "2026-12-08 16:34",
     "image": "https://www.infobae.com/resizer/v2/F4BLDGPKEJFPTGBUQ3SLRVQR3M.jpg?auth=00e06e329ce9e85da4c79c39165cede83bd91cc535581d60d85db45a22c2a553&smart=true&width=1920&height=1145",
+    "resumen": "Avanza la remodelación de la Línea 3 del Metro CDMX y el Congreso garantiza el presupuesto: la remodelación integral tendrá un costo estimado de casi 60 mil millones y será en coinversión con la empresa que ganó la licitación.",
     "title_en": "Remodel of line 3 of the CDMX Metro: Congress guarantees budget",
     "summary_en": "The complete remodeling will have an estimated cost of about 60 billion and will be in co-investment with the company that won the bid",
-    "resumen": "Avanza la remodelación de la Línea 3 del Metro CDMX y el Congreso garantiza el presupuesto: la remodelación integral tendrá un costo estimado de casi 60 mil millones y será en coinversión con la empresa que ganó la licitación."
+    "resumen_en": "The refurbishment of line 3 of the CDMX Metro and Congress guarantees the budget: complete refurbishment will have an estimated cost of about 60 billion and will be in co-investment with the company that won the bid."
+  },
+  {
+    "title": "Habrá cinco posadas sonideras gratuitas en Álvaro Obregón con Sonorámico y Siboney: fechas, sedes y horarios",
+    "summary": "La alcaldía Álvaro Obregón celebra la Navidad con baile, música en vivo, shows de payasos y actividades familiares en espacios al aire libre",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/habra-cinco-posadas-sonideras-gratuitas-en-alvaro-obregon-con-sonoramico-y-siboney-fechas-sedes-y-horarios/",
+    "category": "Cultura",
+    "date": "2026-12-08 16:33",
+    "image": "https://www.infobae.com/resizer/v2/PUF3DSCEFVGHTJ4PC5ZMR74QTU.png?auth=1a5785d526e193682a1f2e2252e38af1373e702a29a0827e6369c8e896ae2af1&smart=true&width=2752&height=1536",
+    "title_en": "There will be five free sound ponds at Alvaro Obregón with Soramic and Siboney: dates, headquarters and schedules",
+    "summary_en": "The mayor's office Alvaro Obregón celebrates Christmas with dance, live music, clown shows and family activities in outdoor spaces"
+  },
+  {
+    "title": "Bolsa mexicana cae por cuarta jornada consecutiva; acumula pérdida de 1.64%",
+    "summary": "Los índices cayeron por cuarta sesión consecutiva, borrando un avance de casi 1% en la apertura, en un mercado que se alistaba para el anuncio de la Fed.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/mercados/bolsa-mexicana-cae-cuarta-jornada-consecutiva-acumula-perdida-1-20261208-847958.html",
+    "category": "Deportes",
+    "date": "2026-12-08 16:32",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/07/6a4da92521729.webp",
+    "title_en": "Mexican Stock Exchange Fits for 4th consecutive day and Accumulates Loss of 1.64%",
+    "summary_en": "The indexes fell for fourth consecutive session, eliminating an advance of about 1% at the opening, at a market that was enlisted for Fed's announcement."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy martes 8 de diciembre: liberan Eje Central a la altura de Hidalgo y Tacuba",
@@ -49,6 +166,19 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "If you live in the Valle de México you know that getting out of the house is a daily bet: an embargo, an accident or an event can turn a journey of 20 minutes into a two hour odyssey. That's why the live cover of Tuesday, December 8, is about a service of first need: minute by minute, with what's going on in the streets, avenues and public transport, so you can decide where to leave before getting caught up in traffic.\n\nMexico City and its conurban area are an enormous and living organism with millions of people moving at the same time. March, seedlings, works, clashes and malfunctions at Metro or Metrobus are part of the daily landscape and each of these events have real consequences: people who are late at work, dating them up, goods that aren't coming, ambulances that seek alternative routes. Following information in real time isn't curious, it's the difference between getting and missing.\n\nThat cover brings together at one place what's occurring in and around the capital: blockages, accidents and events reported as they do, with the emerging road alternatives and public transport status. It's the kind of information that's been consulted with coffee in his hand and his cell phone in his other, before opening the door and facing the town.\n\nMobility is, at the end, one of the great outstanding issues of the metropolis: how so many people move in so little space, how they coexist their right to manifest and their right to move, and how technologies with live reports and up-to-date maps help each person get his or her way. This Tuesday, here's the town told at once, so traffic doesn't take you by surprise.\nAnd not all of them are chaos: there are also lessons about how the city adapts. The traffic applications, citizen reports on social networks and government's own alerts have become part of the capital's survival kit, which you already know you have to review before you leave and have a plan B. The capital is one of the most congested metropolis in the world, and every blockade or accident puts to the test not only the challenges but the patience and creativity of millions of people who find shortcuts, share their car or change their schedule to continue their lives. At the end, to move through the Valle de México is an art that we learn every day, and live information is the best ally to avoid losing the battle with traffic."
   },
   {
+    "title": "Sheinbaum rechaza injerencia extranjera antes de reunirse con Trump en el G20: ‘Provoca más violencia’",
+    "summary": "La presidenta Claudia Sheinbaum señaló que el consumo de drogas en Estados Unidos y el tráfico ilegal de armas alimentan la violencia del crimen organizado en México.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/08/sheinbaum-rechaza-injerencia-extranjera-antes-de-reunirse-con-trump-en-el-g20-provoca-mas-violencia/",
+    "category": "Seguridad",
+    "date": "2026-12-08 16:31",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/iq4tUDSRd9rgM3rR1cX3q2FVu0s=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/J37AVNGRKBGGHPT7U5VWVP7SEU.png",
+    "resumen": "Sheinbaum rechazó la injerencia extranjera antes de reunirse con Trump en el G20: 'Provoca más violencia'. La presidenta señaló que el consumo de drogas en Estados Unidos y el tráfico ilegal de armas alimentan la violencia del crimen organizado en México.",
+    "title_en": "Sheinbaum rejects foreign interference before meeting with Trump at G20: 'Provocates more violence'",
+    "summary_en": "President Claudia Sheinbaum noted that drug use and illicit arms traffic fuel violence from organized crime in Mexico.",
+    "resumen_en": "Sheinbaum rejected foreign interference before meeting with Trump at G20: 'Provocates more violence'. The president noted that drug use in the U.S. and illicit arms traffic fuel violence from organized crime in Mexico."
+  },
+  {
     "title": "Profepa multa con 900 mil pesos a la CFE por contaminación ambiental en la termoeléctrica de Nava",
     "summary": "Esta primera multa, cercana al millón de pesos, deriva de la omisión prolongada de la empresa paraestatal al no atender ni subsanar dos observaciones ambientales acumuladas.",
     "source": "El Financiero",
@@ -56,9 +186,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-08 16:28",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/NbWVZ4eQivoD-72lQV1j8p-cfGY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/7FBWBI3FXNFKPEHGR3UL2G5RCA.jpeg",
+    "resumen": "La Profepa multó con 900 mil pesos a la CFE por contaminación ambiental en la termoeléctrica de Nava: esta primera multa, cercana al millón de pesos, deriva de la omisión prolongada de la empresa paraestatal al no atender ni subsanar dos observaciones ambientales acumuladas.",
     "title_en": "Profepa fine with 90,000 pesos to CFE for environmental pollution at the Nava thermoelectric",
     "summary_en": "That first fine, about a million pesos, stemmed from the prolonged omission of the parastatal company by its failure to care for and remedy two accumulated environmental observations.",
-    "resumen": "La Profepa multó con 900 mil pesos a la CFE por contaminación ambiental en la termoeléctrica de Nava: esta primera multa, cercana al millón de pesos, deriva de la omisión prolongada de la empresa paraestatal al no atender ni subsanar dos observaciones ambientales acumuladas."
+    "resumen_en": "The Prophet fined with 900 thousand pesos to the CFE for environmental pollution at the Nava thermoelectric: this first fine, close to million pesos, derives from the prolonged omission of the parastatal company by not attending to or repairing two accumulated environmental observations."
   },
   {
     "title": "AMIA ya no espera que EU elimine aranceles a autos mexicanos: ‘Hay que ser realista’",
@@ -74,6 +205,17 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "The Mexican car industry stopped expecting the U.S. to remove 25 percent tariffs under Section 232 and now challenges a lower rate that will allow them to continue to compete. Rogelio Garza, president of the Mexican Association of Automobile Industry, said this without a sign: \"Now, as a matter of fact, we do not expect that 232 will be removed. Can't. We have to be realistic.\" That's an important change of tone, as for months the industry had been confident that negotiations would be able to clear that burden. The priority now is another: to get a relief mechanism that will reduce the blow of US trade measures.\n\nThe goal put forward by AMIA is clear: that Mexico achieve conditions similar to those of Japan, Korea and Europe, with a rate of 15 percent but with an additional gain, the possibility to discount the American content of exported vehicles. \"That's why I repeat, what's really important is that currently there are places that have about 15 percent. So at least at least we should have that. At least with an opportunity to discount. To give us the plus to be a part of an agreement,\" Garza explained. In other words, the industry no longer calls for his tariff to be removed but for his treatment with his competitors and his recognition for what Mexican cars have been with from components built in the U.S..\n\nThe size of the challenge explain the change of strategy. The U.S. concentrates most of Mexico's car exports: Mexico sends about 2.7 million vehicles a year to that market, out of a total of 3.4 million vehicles that it markets abroad. With this dependence, a 25% tariff isn't a minor detail, it's a direct threat to production, jobs and investment. That's why Garza insisted that it's not about getting used to tariffs but about learning how to play with the rules that we have: \"That's not how we get used to tariffs, we simply have to get used to or get attached to what's on the market. And if what's right now, or at least in the short and medium term, that's, well, we have to learn how to play with that.\"\n\nThe change of posture of AMIA also reflect how the commercial board has been moved in recent months. When Washington imposed 25 percent under Section 232, Mexican industry was confident that negotiations and integration of North American production chains would end up reverting them. But with the passing of time it became clear that that levy came to stay at least in the short and medium term and that the only realistic way out was to fight for a rate comparable to that of the competitor. In that context, the discount of American content became particularly important: many of the vehicles that Mexico exported had been built with components built in the United States and its recognition in the calculation of the tariff would be to recognize what had already happened in practice, that the economies of both countries produced together and that punishing the final product was also to punish vendors across the border.\n\nThe industry's hope is put into the negotiations currently under way. Garza was confident that a tariff discount can be obtained not only for the automotive sector but also for steel and aluminium, two key inputs for industry. If concrete, she felt that industry could stabilise its production and improve its investment prospects by 2027. The automobile industry is one of the engines of the Mexican economy, and what's decided at that table doesn't only define how much Mexican cars will pay as they cross the border, but also how many plants will continue to operate, how many jobs will be sustained and how much the country will grow next year."
   },
   {
+    "title": "Sheinbaum garantiza presencia federal en Sinaloa hasta alcanzar \"la paz y la seguridad\"",
+    "summary": "\"El gobierno de México tiene la responsabilidad de acompañar a las familias, garantizar su seguridad\", indicó Sheinbaum en su visita a la ciudad de Mazatlán.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/sheinbaum-garantiza-presencia-federal-sinaloa-alcanzar-paz-seguridad-20261208-847957.html",
+    "category": "Estados",
+    "date": "2026-12-08 16:28",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b18841161936.jpeg",
+    "title_en": "Sheinbaum guarantees federal presence at Sinaloa to achieve \"peace and security\"",
+    "summary_en": "\"The Mexican government has a responsibility to accompany families and to secure them,\" Sheinbaum stated at his visit to the town of Mazatlan."
+  },
+  {
     "title": "Beca Sor Juana Inés de la Cruz 2026: Cómo subir tus documentos para obtener el apoyo en el Edomex; sigue este paso a paso",
     "summary": "Estudiantes de escuelas públicas del Estado de México tienen hasta este 8 de diciembre para completar su registro",
     "source": "El Universal",
@@ -81,21 +223,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 16:25",
     "image": "https://www.eluniversal.com.mx/resizer/v2/FANLUTC735FHRNZKDYTHKQJKVY.png?auth=42c5ae43a212b044a2ce6c1f5cbfacabe77b6f8a2c6ffc6cc44fd4fbc588d504&smart=true&width=500",
+    "resumen": "Beca Sor Juana Inés de la Cruz 2026: cómo subir tus documentos para obtener el apoyo en el Edomex. Estudiantes de escuelas públicas del Estado de México tienen hasta este 8 de diciembre para completar su registro.",
     "title_en": "Beast Sister Juana Ines of the Cross 2026: How to upload your documents to get support at Edomex",
     "summary_en": "Students from public schools in Mexico have until December 8 to complete their registration",
-    "resumen": "Beca Sor Juana Inés de la Cruz 2026: cómo subir tus documentos para obtener el apoyo en el Edomex. Estudiantes de escuelas públicas del Estado de México tienen hasta este 8 de diciembre para completar su registro."
-  },
-  {
-    "title": "Sheinbaum rechaza injerencia extranjera antes de reunirse con Trump en el G20: ‘Provoca más violencia’",
-    "summary": "La presidenta Claudia Sheinbaum señaló que el consumo de drogas en Estados Unidos y el tráfico ilegal de armas alimentan la violencia del crimen organizado en México.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/08/sheinbaum-rechaza-injerencia-extranjera-antes-de-reunirse-con-trump-en-el-g20-provoca-mas-violencia/",
-    "category": "Seguridad",
-    "date": "2026-12-08 16:23",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/iq4tUDSRd9rgM3rR1cX3q2FVu0s=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/J37AVNGRKBGGHPT7U5VWVP7SEU.png",
-    "title_en": "Sheinbaum rejects foreign interference before meeting with Trump at G20: 'Provocates more violence'",
-    "summary_en": "President Claudia Sheinbaum noted that drug use and illicit arms traffic fuel violence from organized crime in Mexico.",
-    "resumen": "Sheinbaum rechazó la injerencia extranjera antes de reunirse con Trump en el G20: 'Provoca más violencia'. La presidenta señaló que el consumo de drogas en Estados Unidos y el tráfico ilegal de armas alimentan la violencia del crimen organizado en México."
+    "resumen_en": "Beast SorJuana Ines of the Cross 2026: how to upload your documents to get support at the Edomex. Students from public schools in Mexico have until December 8 to complete their registration."
   },
   {
     "title": "Morena acusa a la oposición de utilizar la defensa del INE para disputar espacios en 2027",
@@ -105,9 +236,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-08 16:22",
     "image": "https://www.infobae.com/resizer/v2/5G3W4AGAF5HLXPSH632R7LMLXY.jpg?auth=97f9a380f8d6513139a6a311ae052efe78c3583045a75afa96a93faed7693f5c&smart=true&width=2047&height=1175",
+    "resumen": "Morena acusó a la oposición de utilizar la defensa del INE para disputar espacios en 2027: Ariadna Montiel minimizó la movilización de Marea Mexicana y desató una respuesta de la organización, que acusó a la dirigente morenista de difundir una fotografía falsa.",
     "title_en": "Brunette accuses opposition of using INE defense to contest spaces by 2027",
     "summary_en": "Ariadna Montiel minimized Marea's mobilization and unleashed an organization's response, accused the Morenist leadership of spreading a false photo",
-    "resumen": "Morena acusó a la oposición de utilizar la defensa del INE para disputar espacios en 2027: Ariadna Montiel minimizó la movilización de Marea Mexicana y desató una respuesta de la organización, que acusó a la dirigente morenista de difundir una fotografía falsa."
+    "resumen_en": "Brunette accused the opposition of using the INE's defense to contest spaces in 2027: Ariadna Montiel minimized Marea's mobilization and unleashed an organization's response, which accused the Morenist leader of spreading a false photo."
   },
   {
     "title": "Sigue el camino de Santa Claus hacia México en Santa Trucker; sorprende a los más pequeños con esta app",
@@ -117,9 +249,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-08 16:21",
     "image": "https://www.eluniversal.com.mx/resizer/v2/SDTTSUH2JNGO5MQKLEVTSVPP5Y.png?auth=a231df096c42ecc542deb5061d50960eb2c43cf99def628b34597b1d35680611&smart=true&width=500",
+    "resumen": "Sigue el camino de Santa Claus hacia México en Santa Trucker y sorprende a los más pequeños con esta app: esta experiencia interactiva creada por Google es ideal para contagiar el espíritu navideño entre los más pequeños del hogar, con juegos y retos.",
     "title_en": "Following the path of Santa Claus to Mexico at Santa Trucker, surprising the little ones with this app",
     "summary_en": "This interactive experience created by Google is ideal to spread the Christmas spirit among the little ones at home with challenges and challenges",
-    "resumen": "Sigue el camino de Santa Claus hacia México en Santa Trucker y sorprende a los más pequeños con esta app: esta experiencia interactiva creada por Google es ideal para contagiar el espíritu navideño entre los más pequeños del hogar, con juegos y retos."
+    "resumen_en": "Following the path of Santa Claus to Mexico at Santa Trucker and surprising the little ones with this app: this interactive experience created by Google is ideal to infect the Christmas spirit among the little ones at home with challenges and challenges."
   },
   {
     "title": "Activan Alerta Amarilla por frío en CDMX; prevén temperaturas de hasta 4 grados",
@@ -129,9 +262,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 16:16",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/29/69529fff59710.jpeg",
+    "resumen": "Activaron la Alerta Amarilla por frío en la CDMX y prevén temperaturas de hasta 4 grados: la temperatura disminuirá principalmente en seis alcaldías, mientras que habrá lluvias en el resto del país.",
     "title_en": "They activate hot yellow alert at CDMX with temperatures up to 4 degrees",
     "summary_en": "The temperature is expected to fall mainly by 6 mayors of the CDMX while there will be rain throughout the country.",
-    "resumen": "Activaron la Alerta Amarilla por frío en la CDMX y prevén temperaturas de hasta 4 grados: la temperatura disminuirá principalmente en seis alcaldías, mientras que habrá lluvias en el resto del país."
+    "resumen_en": "They activated the Yellow Alert for cold at the CDMX and have temperatures up to 4 degrees: the temperature will fall mainly by 6 mayors while there will be rain throughout the country."
   },
   {
     "title": "Canciller Velasco llama a enfrentar cambio climático; \"es una oportunidad para construir economías resilientes y sostenibles\"",
@@ -141,9 +275,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-08 16:14",
     "image": "https://www.eluniversal.com.mx/resizer/v2/JS3DY2DJ5JCH7PDPOLG6NOQMRU.jpg?auth=dd9846829bf31a63069c743126eb2c30fb353b49e65ebd28e805e13f9e45f680&smart=true&width=500",
+    "resumen": "El canciller Velasco llamó a enfrentar el cambio climático: 'es una oportunidad para construir economías resilientes y sostenibles'. En la inauguración del 9° Encuentro de la Red Parlamentaria de Cambio Climático y Sostenibilidad, destacó la política climática del gobierno de México.",
     "title_en": "Chancellor Velasco calls for climate change, \"an opportunity to build resilient and sustainable economies\"",
     "summary_en": "At the opening of the 9th Meeting of the Parliamentary Network for Climate Change and Sustainability, she emphasized the climate policy of the Mexican government",
-    "resumen": "El canciller Velasco llamó a enfrentar el cambio climático: 'es una oportunidad para construir economías resilientes y sostenibles'. En la inauguración del 9° Encuentro de la Red Parlamentaria de Cambio Climático y Sostenibilidad, destacó la política climática del gobierno de México."
+    "resumen_en": "The chancellor Velasco called for climate change: 'an opportunity to build resilient and sustainable economies'. At the opening of the 9th Meeting of the Parliamentary Network of Climate Change and Sustainability, she emphasized the climate policy of the Mexican government."
   },
   {
     "title": "IMSS: cuánto cuesta una consulta en sus clínicas si no eres derechohabiente",
@@ -153,9 +288,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-08 16:13",
     "image": "https://www.infobae.com/resizer/v2/BI5XLH5QNFBGROABCFJ2HBI6RE.JPG?auth=7b53c962f384fc9c0e269d0e8ed51760931e12669ac52e420d9400ecb5a68a92&smart=true&width=3450&height=2250",
+    "resumen": "IMSS: cuánto cuesta una consulta en sus clínicas si no eres derechohabiente. No solo los trabajadores del estado pueden acceder a este servicio.",
     "title_en": "IMSS: how much an office at his clinics costs if you aren't right",
     "summary_en": "Not only state workers have access to this service",
-    "resumen": "IMSS: cuánto cuesta una consulta en sus clínicas si no eres derechohabiente. No solo los trabajadores del estado pueden acceder a este servicio."
+    "resumen_en": "IMSS: how much an office at his clinics costs if you aren't right. Not only are state workers allowed to have access to this service."
   },
   {
     "title": "Defensa ‘llama a la caballería’: Ejército recibirá asesoramiento para mejorar Tren Maya, AIFA y Mexicana",
@@ -178,9 +314,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 16:12",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2017/10/20/66e94c23de6bf.jpeg",
+    "resumen": "El Aeropuerto de Cancún cae 5.8% y pierde 1.5 millones de pasajeros a noviembre de 2026: de acuerdo con el reporte de ASUR, la terminal movilizó 25.09 millones de viajeros en los primeros once meses de 2026 frente al año previo, con el retroceso impulsado principalmente por el mercado internacional.",
     "title_en": "Cancún airport drops 5.8% and loses 1.5 million passengers as of November 2026",
     "summary_en": "According to ASUR's report, the terminal mobilized 25 million passengers in the first 11 months of 2026 versus the previous year. The decline was mainly driven by the international market, with a contraction of 6.6%.",
-    "resumen": "El Aeropuerto de Cancún cae 5.8% y pierde 1.5 millones de pasajeros a noviembre de 2026: de acuerdo con el reporte de ASUR, la terminal movilizó 25.09 millones de viajeros en los primeros once meses de 2026 frente al año previo, con el retroceso impulsado principalmente por el mercado internacional."
+    "resumen_en": "Cancún airport drops 5.8% and loses 1.5 million passengers as of November 2026: according to the ASUR report, the terminal mobilized 25 million passengers in the first 11 months of 2026 as compared with the previous year, with a decline mainly driven by the international market."
   },
   {
     "title": "Desde Sinaloa, Sheinbaum cuestiona la injerencia extranjera y defiende la soberanía nacional",
@@ -190,35 +327,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 16:10",
     "image": "https://www.infobae.com/resizer/v2/ZTAHMPTAVZHFRPTM4AVOU66FTY.jpg?auth=e684b156b416fd25b1b8c8b294f2ca89ad490197b5140c5b13a9ebd3fa1860ad&smart=true&width=1706&height=1034",
+    "resumen": "Desde Sinaloa, Sheinbaum cuestionó la injerencia extranjera y defendió la soberanía nacional, previo a la reunión del G20, donde se espera la firma de un acuerdo comercial con Donald Trump.",
     "title_en": "From Sinaloa, Sheinbaum challenges foreign interference and challenges national sovereignty",
     "summary_en": "The words of the President of Mexico are given prior to the G20 meeting, where a trade agreement with Donald Trump is to be signed",
-    "resumen": "Desde Sinaloa, Sheinbaum cuestionó la injerencia extranjera y defendió la soberanía nacional, previo a la reunión del G20, donde se espera la firma de un acuerdo comercial con Donald Trump."
-  },
-  {
-    "title": "¿Qué está pasando en el Metro y Metrobús hoy martes 8 de diciembre? Línea 8 del STC con retrasos de hasta media hora",
-    "summary": "Información y actualización del servicio de transporte público en la capital este martes en vivo minuto a minuto",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/que-esta-pasando-en-el-metro-y-metrobus-hoy-martes-8-de-diciembre/",
-    "category": "Nación",
-    "date": "2026-12-08 16:09",
-    "image": "https://www.infobae.com/resizer/v2/TGT52UAAYVH65CK325QA5V5OTY.jpeg?auth=3f1debda68a5b17a8261e48388dbc7171c1ca11c6c4916250093442abf357db6&smart=true&width=5712&height=4284",
-    "resumen": "¿Qué está pasando en el Metro y Metrobús hoy martes 8 de diciembre? Información y actualización del servicio de transporte público en la capital, en vivo minuto a minuto.",
-    "title_en": "What's going on at Metro and Metrobus today, Tuesday, December 8?",
-    "summary_en": "Information and update of public transport service in the capital this Tuesday live minute by minute",
-    "resumen_en": "What's going on at Metro and Metrobus today, Tuesday, December 8? Information and update of public transport service in the capital, live minute to minute."
-  },
-  {
-    "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy martes 8 de diciembre: Sheinbaum entrega patrullas en Mazatlán para frenar guerra de Mayos y Chapos en Sinaloa",
-    "summary": "Sigue las noticias más destacadas de narcotráfico y seguridad en tiempo real en Infobae México",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-martes-8-de-diciembre/",
-    "category": "Estados",
-    "date": "2026-12-08 16:09",
-    "image": "https://www.infobae.com/resizer/v2/7NDQ6B6IXFCKJKEWHSO2W3VH5E.jpg?auth=5b624690bdcf9fc2f269e6098e171ba8f51c52ce56bc2ab9fdd063cea5ca3d59&smart=true&width=1920&height=1280",
-    "resumen": "La seguridad es el tema que nunca se apaga en México, y este martes 8 de diciembre la jornada vuelve a seguirse minuto a minuto. En un país donde la violencia del crimen organizado marca la agenda todos los días, la cobertura en vivo se convierte en la forma más directa de enterarse de lo que pasa en las calles, en las carreteras y en las instituciones: operativos, detenciones, decomisos, enfrentamientos y las reacciones de las autoridades, todo en tiempo real y sin esperar al noticiero de la noche.\n\nDetrás de cada actualización hay una historia más grande, la de un país que lleva años tratando de recuperar la tranquilidad. Los grupos criminales disputan territorios y rutas, el tráfico de fentanilo y de armas mantiene en tensión la relación con Estados Unidos, y las fuerzas federales despliegan miles de efectivos en las 32 entidades. Cada golpe contra una red de tráfico, cada arma decomisada y cada persona detenida forma parte de un rompecabezas que se arma poco a poco, y que los reportes en vivo permiten seguir pieza por pieza.\n\nLa cobertura de este martes también se entiende en el contexto de la cooperación bilateral en seguridad, con acuerdos recientes entre México y Estados Unidos para rastrear armas y fortalecer las investigaciones, y con resultados que las autoridades presumen en la frontera. Pero más allá de las cifras oficiales, lo que de verdad importa es lo que se vive en cada estado: los retenes, los bloqueos, la incertidumbre de las comunidades y la labor de policías, soldados y fiscales que enfrentan todos los días a organizaciones con enorme poder de fuego y de dinero.\n\nPor eso vale la pena seguir esta cobertura en vivo: porque la seguridad no es una nota de un solo día, sino una historia que se escribe a cada hora. Aquí se concentran los hechos más destacados del narcotráfico y la seguridad en México, actualizados conforme ocurren, para que quien quiera entender qué está pasando no tenga que esperar ni conformarse con rumores. La información en tiempo real es, hoy por hoy, la mejor herramienta para no perderse en un tema que nos afecta a todos.\nTambién está el lado humano de la información: detrás de cada reporte hay reporteros locales que cubren estos temas con riesgo y con compromiso, y familias que esperan noticias de sus seres queridos. En un tema tan sensible, la información verificada y en tiempo real es un antídoto contra los rumores que corren en redes sociales, donde un video viejo puede presentarse como si acabara de ocurrir. Por eso importa seguir fuentes que actualizan conforme confirman los hechos y que distinguen entre lo que se sabe y lo que todavía se investiga. La seguridad de México no se entiende con una sola nota ni con un solo día, sino con el seguimiento constante de una historia que cambia a cada hora y que, nos guste o no, define la vida de millones de personas en todo el país.",
-    "title_en": "_",
-    "summary_en": "Following the most outstanding news about drug trafficking and real-time security in Infoaceae Mexico",
-    "resumen_en": "Security is the issue that never goes out in Mexico, and this Tuesday, December 8, the day will be followed again minute by minute. In a country where violence from organized crime sets the agenda every day, live coverage becomes the most direct way to get to know what's going on in the streets, roads and institutions: operations, arrests, seizures, confrontations and reactions from authorities, all in real time and without waiting for news at night.\n\nBehind every update there's a bigger story, that of a country that's been trying to get peace back for years. The crime groups dispute territories and routes, Fentanyl and arms traffic keeps their relationship with the U.S. at a high level and the federal forces deploy thousands of troops to all 32 entities. Each blow at a traffic network, every weapon confiscated and every person arrested forms part of a puzzle that's been put up with little and little and that's been put up with live reports.\n\nThe coverage of this Tuesday is also seen as a matter of bilateral cooperation in security, with recent agreements between Mexico and the United States to track arms and strengthen investigations and with results that the authorities have assumed at the border. But beyond official figures, what really matters is what lives in every state: the retainer, the blockade, the uncertainty of communities and the work of police, soldiers and prosecutors who face organisations with huge power of fire and money every day.\n\nThat's why it's worth following this cover live: because security isn't a one-day note, but a story that's written every hour. Here we have focused the most outstanding events of drug and security in Mexico, up to date as they occur, so that whoever wants to understand what's going on doesn't have to wait and feel bad about rumors. Real-time information is currently the best tool to avoid getting lost on an issue that affects us all.\nAlso there's the human side of information: after every report there are local journalists that cover these issues with risk and with commitment and families that are expecting news from their loved ones. On such a sensitive issue, information verified and in real time is an antidote to rumors that run on social networks, where an old video can appear as if it had just happened. That's why it's important to follow sources that update as they confirm the facts and distinguish between what's known and what's still being investigated. The security of Mexico cannot be understood with a single note or with a single day, but with constant monitoring of a story that changes at every hour and that, whether we like it or not, defines the lives of millions of people throughout the country."
+    "resumen_en": "From Sinaloa, Sheinbaum questioned foreign interference and defended national sovereignty, prior to the G20 meeting, where a trade agreement with Donald Trump is expected to be signed."
   },
   {
     "title": "Economía de Querétaro crece 1.3% en 2025 impulsada por los servicios y la construcción",
@@ -228,9 +340,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 16:08",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/17/6afbf69acfdb5.jpeg",
+    "resumen": "La economía de Querétaro crece 1.3% en 2025 impulsada por los servicios y la construcción: de acuerdo con el Inegi, el Producto Interno Bruto estatal alcanzó los 632 mil 899 millones de pesos en valores constantes, con el avance liderado por el dinamismo en los servicios profesionales y financieros.",
     "title_en": "Economy of Queretaro grows 1.3% in 2025 driven by services and construction",
     "summary_en": "According to Inegi, the State's Gross Internal Product reached 632 billion pesos at constant values. The advance was led by dynamic professional and financial services and primary activities, beyond the national average.",
-    "resumen": "La economía de Querétaro crece 1.3% en 2025 impulsada por los servicios y la construcción: de acuerdo con el Inegi, el Producto Interno Bruto estatal alcanzó los 632 mil 899 millones de pesos en valores constantes, con el avance liderado por el dinamismo en los servicios profesionales y financieros."
+    "resumen_en": "The economy of Querétaro grows 1.3% by 2025 driven by services and construction: according to Inegi, the State's Gross Internal Product reached 632 billion pesos at constant values, with the advanced leading by the dynamism of the professional and financial services."
   },
   {
     "title": "Continúa la mala calidad del aire en la CDMX: la CAMe mantiene la contingencia ambiental este martes",
@@ -240,9 +353,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 16:06",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/03/11/69b1ac94819fd.jpeg",
+    "resumen": "Continúa la mala calidad del aire en la CDMX: la CAMe mantiene la contingencia ambiental este martes, porque el Valle de México se ha mantenido bajo el efecto de una circulación anticiclónica estacionada.",
     "title_en": "The bad air quality at the CDMX continues: the Caime keeps up the environmental contingency this Tuesday",
     "summary_en": "The Megalópolis Environmental Commission detailed that this environmental condition is because throughout this Tuesday, the Valle de México has been held under the effect of a stationary anti-cyclonic circulation, involving low and medium troposphere levels.",
-    "resumen": "Continúa la mala calidad del aire en la CDMX: la CAMe mantiene la contingencia ambiental este martes, porque el Valle de México se ha mantenido bajo el efecto de una circulación anticiclónica estacionada."
+    "resumen_en": "The bad air quality at the CDMX continues: The Caime keeps up the environmental contingency this Tuesday, because the Valle de México has remained under the effect of a parked anti-cyclone circulation."
   },
   {
     "title": "Sonora reanudará la exportación de ganado a EEUU a partir del 10 de diciembre",
@@ -252,9 +366,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 16:04",
     "image": "https://www.infobae.com/resizer/v2/IC7VREZQU5FLTN46N3TZK6UJR4.jpg?auth=4073e0dded5bf6f3bc2eca55c173ea5dd035811188c80074958edc0c82fcb0a8&smart=true&width=1920&height=1080",
+    "resumen": "Sonora reanudará la exportación de ganado a Estados Unidos a partir del 10 de diciembre: buenas noticias para los ganaderos de la entidad, luego de que ha quedado atrás la cuarentena que frenó los envíos hacia la Unión Americana.",
     "title_en": "Sonora will resume export of cattle to the US as of December 10",
     "summary_en": "Good news for the entity's winners after the quarantine that stopped shipments to the American Union has been put back",
-    "resumen": "Sonora reanudará la exportación de ganado a Estados Unidos a partir del 10 de diciembre: buenas noticias para los ganaderos de la entidad, luego de que ha quedado atrás la cuarentena que frenó los envíos hacia la Unión Americana."
+    "resumen_en": "Sonora will resume his export of cattle to the U.S. from December 10: good news for the entity's cattle growers after the quarantine that stopped shipments to the American Union has been put back."
   },
   {
     "title": "DEA celebra ratificación de condena contra Genaro García Luna en Estados Unidos",
@@ -264,9 +379,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-08 16:04",
     "image": "",
+    "resumen": "La DEA celebró la ratificación de la condena contra Genaro García Luna en Estados Unidos: Terry Cole, jefe de la agencia antidrogas, destacó la ratificación de la sentencia contra el exsecretario de Seguridad Pública de México, por colaborar con el Cártel de Sinaloa.",
     "title_en": "DEA celebrates conviction ratification against Genaro García Luna in Estados Unidos",
     "summary_en": "MÉXICO.- Terry Cole, head of the U.S. anti-drug agency (DEA), emphasized his ratification of his sentence against Genaro García Luna, former public security secretary of Mexico, for his collaboration with the Sinaloa cartel for bribes. Cole published at X: \"HISTORIC! The EU TRIBUNAL has ratified the 38-year conviction [...]",
-    "resumen": "La DEA celebró la ratificación de la condena contra Genaro García Luna en Estados Unidos: Terry Cole, jefe de la agencia antidrogas, destacó la ratificación de la sentencia contra el exsecretario de Seguridad Pública de México, por colaborar con el Cártel de Sinaloa."
+    "resumen_en": "The DEA welcomed the ratification of the conviction against Genaro García Luna in the United States: Terry Cole, head of the anti-drug agency, emphasized the ratification of the conviction against Mexico's former public security secretary for his collaboration with the Sinaloa cartel."
   },
   {
     "title": "Alzas de hasta 86.1% en los servicios del IMSS en 2027",
@@ -276,9 +392,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 15:55",
     "image": "",
+    "resumen": "Alzas de hasta 86.1% en los servicios del IMSS en 2027: el 1 de enero entrarán los nuevos costos, que incluyen aumentos de hasta el 86.1% y reducciones de 15.7% máximo.",
     "title_en": "Highes up to 86.1% in IMSS services by 2027",
     "summary_en": "The new costs of IMSS services will come into place as at 1 January 2027, including up to 86.1% increases and 15.7% reductions.",
-    "resumen": "Alzas de hasta 86.1% en los servicios del IMSS en 2027: el 1 de enero entrarán los nuevos costos, que incluyen aumentos de hasta el 86.1% y reducciones de 15.7% máximo."
+    "resumen_en": "up to 86.1% increases in IMSS services by 2027: new costs will come as of 1 January, including up to 86.1% increases and up to 15.7% reductions."
   },
   {
     "title": "Se extiende la Contingencia Ambiental en el Valle de México: se mantiene Doble Hoy No Circula para el 9 de diciembre",
@@ -301,9 +418,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-08 15:52",
     "image": "https://www.infobae.com/resizer/v2/PF5OL7NMPNENDE7USLDXEV6SCU.png?auth=32268ac8e22e2be1d2cde5f95b847daaa63a7613cba42c184d371dadb3e7ecb9&smart=true&width=2752&height=1536",
+    "resumen": "Hugo Sánchez le dice adiós al sueño de dirigir a la Selección Mexicana: 'No confiaron en mí'. El 'Niño de Oro' considera que su oportunidad terminó y lamenta que su proyecto no recibiera continuidad entre los Mundiales de Sudáfrica 2010, Brasil 2014 y Rusia 2018.",
     "title_en": "Hugo Sánchez says good-bye to his dream of leading the Mexican Team: \"They didn't trust me.\"",
     "summary_en": "The \"Golden Boy\" believes his opportunity ended and regrets that his project did not get continuity among South Africa's 2010, Brazil 2014 and Russia 2018 worlds",
-    "resumen": "Hugo Sánchez le dice adiós al sueño de dirigir a la Selección Mexicana: 'No confiaron en mí'. El 'Niño de Oro' considera que su oportunidad terminó y lamenta que su proyecto no recibiera continuidad entre los Mundiales de Sudáfrica 2010, Brasil 2014 y Rusia 2018."
+    "resumen_en": "Hugo Sánchez says good-bye to his dream of leading the Mexican Team: \"They did not trust me.\" The 'Golden Boy' believes his opportunity ended and regrets that his project did not get continuity among South Africa's 2010, Brazil 2014 and Russia 2018."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy martes 8 de diciembre:",
@@ -326,9 +444,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-08 15:46",
     "image": "",
+    "resumen": "La CNDH advirtió sobre el impacto ambiental de la inteligencia artificial: el crecimiento de esta tecnología también plantea desafíos ambientales y de derechos humanos, y puede generar afectaciones.",
     "title_en": "CNDH warns about the environmental impact of artificial intelligence",
     "summary_en": "MÉXICO.- The growth of artificial intelligence also challenges both environmental and human rights challenges. The National Commission for Human Rights (CNDH) noted that this technology can have serious repercussions for people and communities as a result of excessive water consumption and air pollution and found it necessary to...",
-    "resumen": "La CNDH advirtió sobre el impacto ambiental de la inteligencia artificial: el crecimiento de esta tecnología también plantea desafíos ambientales y de derechos humanos, y puede generar afectaciones."
+    "resumen_en": "The CNDH cautioned about the environmental impact of artificial intelligence: the growth of this technology also challenges environmental and human rights challenges and can have an impact."
   },
   {
     "title": "Mexicanos reaccionan al primer vistazo de Voldemort en la nueva serie de Harry Potter: en qué escena aparecerá",
@@ -338,9 +457,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-08 15:39",
     "image": "https://www.infobae.com/resizer/v2/LPA7A5IQ3VH57EWQZ2KH5I4DBE.png?auth=f274fc1e285408dbd1521880548b27f2a37dfe94691d9e0fa0dc7400ffc16702&smart=true&width=1660&height=933",
+    "resumen": "Los mexicanos reaccionaron al primer vistazo de Voldemort en la nueva serie de Harry Potter: los seguidores de la obra de Rowling por fin tuvieron un adelanto del Señor Tenebroso para el show de HBO.",
     "title_en": "Mexicans React to Voldemort's First View at Harry Potter's New Series: What Scene will appear",
     "summary_en": "The followers of Rowling's work finally had an advance from the Dark Lord for the HBO show",
-    "resumen": "Los mexicanos reaccionaron al primer vistazo de Voldemort en la nueva serie de Harry Potter: los seguidores de la obra de Rowling por fin tuvieron un adelanto del Señor Tenebroso para el show de HBO."
+    "resumen_en": "The Mexicans responded to Voldemort's first glance at Harry Potter's new series: followers of Rowling's work finally had an advance from the Dark Lord for HBO's show."
   },
   {
     "title": "¿Miércoles de Doble Hoy No Circula? Calidad del aire está ‘puerca’ en Benito Juárez y Coyoacán",
@@ -363,9 +483,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-08 15:38",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/cWkjCSgGFgt79WvaXRi3ZtdsWSo=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/CQC6TR4GZJDTNFW4QDAJQIPVNM.jpg",
+    "resumen": "¿Quién es Juan Montes de Oca, exesposo de Michelle 'N', que busca candidatura en Valle de Bravo por Morena? En 2017 Montes de Oca se unió a las filas de Morena y en Valle de Bravo es conocido como un empresario; también fue presidente honorífico del DIF.",
     "title_en": "Who's Juan Montes de Oca, Michelle's ex-husband, who's looking for a contest in Valle de Bravo for Brunette?",
     "summary_en": "It was in 2017 that Montes de Oca joined the ranks of Morena and at Valle de Bravo he's known as an entrepreneur. He was also an honorary president of DIF.",
-    "resumen": "¿Quién es Juan Montes de Oca, exesposo de Michelle 'N', que busca candidatura en Valle de Bravo por Morena? En 2017 Montes de Oca se unió a las filas de Morena y en Valle de Bravo es conocido como un empresario; también fue presidente honorífico del DIF."
+    "resumen_en": "Who's Juan Montes de Oca, Michelle's ex-husband, who's looking for a contest in Valle de Bravo for Brunette? In 2017 Montes de Oca joined the rows of Morena and in Valle de Bravo is known as an entrepreneur and was also an honorary president of DIF."
   },
   {
     "title": "Ni China ni Canadá: México paga menos aranceles a EU desde los nuevos gravámenes de Trump",
@@ -375,9 +496,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 15:38",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/cmkabNxgtW6ZGpC8mP3xu7lTzXQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/TIMGD7CZ2ZGWBENIUWTR6LN434.jpg",
+    "resumen": "Ni China ni Canadá: México paga menos aranceles a Estados Unidos desde los nuevos gravámenes de Trump. México redujo a 2.7% el arancel efectivo de sus exportaciones a Estados Unidos en octubre de 2026, su nivel más bajo desde 2025.",
     "title_en": "Neither China nor Canada: Mexico pays less tariffs to US since new Trump charges",
     "summary_en": "Mexico reduced its export prices to 2.7% as of October 2026, its lowest level since 2025.",
-    "resumen": "Ni China ni Canadá: México paga menos aranceles a Estados Unidos desde los nuevos gravámenes de Trump. México redujo a 2.7% el arancel efectivo de sus exportaciones a Estados Unidos en octubre de 2026, su nivel más bajo desde 2025."
+    "resumen_en": "No China or Canada: Mexico pays less tariffs to the U.S. since Trump's new charges. Mexico reduced its export prices to 2.7% by October 2026, its lowest level since 2025."
   },
   {
     "title": "Se mantiene Fase 1 de contingencia ambiental en el Valle de México; persiste mala calidad del aire",
@@ -387,9 +509,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Cultura",
     "date": "2026-12-08 15:35",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ORUVR33INJBSZM2EM32VWFFHME.jpg?auth=a0c55fc4563ed80b111d04e0077431e997b81b2329969fb0e0e4389d32f6218b&smart=true&width=500",
+    "resumen": "Se mantiene la Fase 1 de contingencia ambiental en el Valle de México y persiste la mala calidad del aire: las autoridades ambientales mantienen las medidas para reducir la exposición a contaminantes.",
     "title_en": "Environmental contingency phase 1 remains in the Valle de México and bad air quality remains",
     "summary_en": "Environmental authorities maintain measures to reduce pollutant exposure",
-    "resumen": "Se mantiene la Fase 1 de contingencia ambiental en el Valle de México y persiste la mala calidad del aire: las autoridades ambientales mantienen las medidas para reducir la exposición a contaminantes."
+    "resumen_en": "The Environmental Contingency phase 1 remains in the Valle de México and bad air quality remains: environmental authorities maintain measures to reduce pollutant exposure."
   },
   {
     "title": "Nueva York refuerza seguridad en metro tras asesinato de cocinero chino; amplía despliegue de la Guardia Nacional",
@@ -399,9 +522,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-08 15:34",
     "image": "https://www.eluniversal.com.mx/resizer/v2/LWCZWED52RAMVKPNQC6WZVTHU4.jpeg?auth=8eace0fc37dc10394f879c4dfab1ccfbb4d50e01a346b2276f82b5b2d62a3427&smart=true&width=500",
+    "resumen": "Nueva York reforzó la seguridad en el metro tras el asesinato de un cocinero chino y amplió el despliegue de la Guardia Nacional: Kathy Hochul anunció que extenderá la presencia de efectivos a 200 estaciones y preparará a otros 300 elementos.",
     "title_en": "New York strengthens metro security after murder of Chinese cook and Expands National Guard Deployment",
     "summary_en": "Kathy Hochul announced that she will extend police presence to 200 stations and prepare 300 other elements",
-    "resumen": "Nueva York reforzó la seguridad en el metro tras el asesinato de un cocinero chino y amplió el despliegue de la Guardia Nacional: Kathy Hochul anunció que extenderá la presencia de efectivos a 200 estaciones y preparará a otros 300 elementos."
+    "resumen_en": "New York increased security at the metro following the murder of a Chinese cook and expanded the deployment of the National Guard: Kathy Hochul announced that she will extend the presence of troops to 200 stations and prepare another 300 elements."
   },
   {
     "title": "Otra explosión en la Línea 1 del Metro CDMX provoca el desalojo de usuarios en San Lázaro",
@@ -411,9 +535,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 15:34",
     "image": "https://www.infobae.com/resizer/v2/ZNQGMSOWNZFCLCY6J3BKRJQBZA.jpg?auth=35de6081e86f865616038e61ac9c823f4ab6b9b7eb4ee2dd6cbb47687c4083c3&smart=true&width=1920&height=1080",
+    "resumen": "Otra explosión en la Línea 1 del Metro CDMX provocó el desalojo de usuarios en San Lázaro: personal de la SSC desalojó a los pasajeros de la estación por la presencia de humo, y el servicio tardó unos minutos en restablecerse.",
     "title_en": "Another explosion at Line 1 of the CDMX Metro leads to the eviction of users at San Lazaro",
     "summary_en": "SSC personnel evicted passengers from the station from the presence of smoke, and the service took a few minutes to re-established",
-    "resumen": "Otra explosión en la Línea 1 del Metro CDMX provocó el desalojo de usuarios en San Lázaro: personal de la SSC desalojó a los pasajeros de la estación por la presencia de humo, y el servicio tardó unos minutos en restablecerse."
+    "resumen_en": "Another explosion at line 1 of the CDMX Metro resulted in users being evicted at San Lazaro: SSC personnel evicted passengers from the station from the presence of smoke and the service took a few minutes to re-establish themselves."
   },
   {
     "title": "Nochebuena: ¿es seguro comer esta flor?",
@@ -423,9 +548,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 15:32",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b1877680afe8.webp",
+    "resumen": "Nochebuena: ¿es seguro comer esta flor? Aunque su toxicidad es menor de lo que popularmente se cree, la flor de nochebuena no está recomendada para el consumo humano, e investigadores mexicanos han estudiado su potencial alimentario.",
     "title_en": "Christmas Eve: Is it safe to eat this flower?",
     "summary_en": "Although its toxicity is lower than widely believed, Christmas flower is not recommended for human consumption. Mexican researchers have studied their food potential.",
-    "resumen": "Nochebuena: ¿es seguro comer esta flor? Aunque su toxicidad es menor de lo que popularmente se cree, la flor de nochebuena no está recomendada para el consumo humano, e investigadores mexicanos han estudiado su potencial alimentario."
+    "resumen_en": "Christmas Eve: Is this flower safe to eat? Although its toxicity is lower than widely believed, the Christmas good flower isn't recommended for human consumption and Mexican researchers have studied its food potential."
   },
   {
     "title": "Cuál es la calidad del aire en CDMX este 8 de diciembre",
@@ -435,9 +561,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 15:31",
     "image": "https://www.infobae.com/resizer/v2/5O4OAWENAZBZFNMGZAMUR5XWAA.jpg?auth=e4de4dedfd6d92e40494d027e056706c79dd31ce1cfb41cd5b12af9f27b43e3f&smart=true&width=1456&height=816",
+    "resumen": "Cuál es la calidad del aire en la CDMX este 8 de diciembre: el reporte del estado del oxígeno es publicado cada hora y diariamente por la Dirección de Monitoreo Atmosférico de la capital del país.",
     "title_en": "What's the air quality at CDMX this December 8",
     "summary_en": "The report of the state of oxygen is published every hour and daily by the Atmospheric Monitoring Unit of the capital of the country",
-    "resumen": "Cuál es la calidad del aire en la CDMX este 8 de diciembre: el reporte del estado del oxígeno es publicado cada hora y diariamente por la Dirección de Monitoreo Atmosférico de la capital del país."
+    "resumen_en": "What's the air quality at CDMX this December 8: The report of the state of oxygen is published every hour and daily by the Atmospheric Monitoring Directorate of the capital of the country."
   },
   {
     "title": "Última oportunidad del año para comprar una Nintendo Switch 2 en menos de 7,999 pesos y con entrega antes de Navidad 2026",
@@ -447,9 +574,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Tecnología",
     "date": "2026-12-08 15:30",
     "image": "",
+    "resumen": "Última oportunidad del año para comprar una Nintendo Switch 2 en menos de 7,999 pesos y con entrega antes de Navidad 2026: el departamento de videojuegos será uno de los más vendidos y solicitados para los regalos de Navidad.",
     "title_en": "Last opportunity of the year to buy a Nintendo Switch 2 at less than 7.999 pesos and with delivery before Christmas 2026",
     "summary_en": "It's no secret to anyone that the video game department will be one of the best selling and requested for Christmas 2026 gifts. To this end, we cannot put aside what is, for many, the most currently desired console: Nintendo Switch 2. Well, today Amazon Mexico has good news for you, as it now offers a 30% coupon of...",
-    "resumen": "Última oportunidad del año para comprar una Nintendo Switch 2 en menos de 7,999 pesos y con entrega antes de Navidad 2026: el departamento de videojuegos será uno de los más vendidos y solicitados para los regalos de Navidad."
+    "resumen_en": "Last opportunity of the year to buy a Nintendo Switch 2 at less than 7.999 pesos and with delivery before Christmas 2026: the video game department will be one of the best selling and requested for Christmas gifts."
   },
   {
     "title": "México podría bajar hasta cuatro pesos el litro de gasolina con bioetanol de caña: hay azúcar de sobra, falta que Pemex dé el siguiente paso",
@@ -459,9 +587,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Tecnología",
     "date": "2026-12-08 15:30",
     "image": "",
+    "resumen": "México podría bajar hasta cuatro pesos el litro de gasolina con bioetanol de caña: hay azúcar de sobra. México importa buena parte de los componentes que necesita para producir gasolina, pero el bioetanol podría reducir hasta cuatro pesos el litro.",
     "title_en": "Mexico could lower up to four pesos a liter of petrol with cane bioethanol: there's plenty of sugar, pemex's missing from next step",
     "summary_en": "Mexico imports a good share of the components that it needs to produce gasoline, but it has a resource that could help it spend less and leave the sugarcane fields. Bioethanol could reduce the cost of every liter of fuel to up to four pesos. The problem is that turning surplus sugar into fuel requires something quite...",
-    "resumen": "México podría bajar hasta cuatro pesos el litro de gasolina con bioetanol de caña: hay azúcar de sobra. México importa buena parte de los componentes que necesita para producir gasolina, pero el bioetanol podría reducir hasta cuatro pesos el litro."
+    "resumen_en": "Mexico could lower up to four pesos a liter of gasoline with cane bioethanol: there's plenty of sugar. Mexico imports a good share of its components to production gasoline but bioethanol could reduce up to four pesos a liter."
   },
   {
     "title": "Congreso CDMX avala garantía por casi 60 mil mdp para rehabilitación de L3 del Metro; pagos se extenderán hasta 2046",
@@ -471,9 +600,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 15:29",
     "image": "https://www.eluniversal.com.mx/resizer/v2/K4XIZT5IZVDEBIEVAVZAIOUGBI.jpg?auth=1087e49a5c3c2930c40db60d9d3290fe0d252e019c1c81bab324909bbe0579ab&smart=true&width=500",
+    "resumen": "El Congreso CDMX avaló una garantía por casi 60 mil mdp para la rehabilitación de la L3 del Metro, con pagos que se extenderían hasta 2046: la diputada Valentina Batres detalló que esta autorización se limita exclusivamente a la garantía del pago de ese monto, pues la fuente ordinaria de pago serán los recursos del propio Metro.",
     "title_en": "CDMX Congress guarantees for about 60,000 mdp for Rehab of L3 from Metro and will extend up to 2046",
     "summary_en": "Ms Valentin Batres detailed that this authorisation is limited exclusively to the guarantee of payment of that amount as the regular source of payment will be the resources of Metro itself",
-    "resumen": "El Congreso CDMX avaló una garantía por casi 60 mil mdp para la rehabilitación de la L3 del Metro, con pagos que se extenderían hasta 2046: la diputada Valentina Batres detalló que esta autorización se limita exclusivamente a la garantía del pago de ese monto, pues la fuente ordinaria de pago serán los recursos del propio Metro."
+    "resumen_en": "The CDMX Congress supported a guarantee of nearly 60 million mdp for the rehabilitation of the Metro's L3 with payments that would extend up to 2046: Congressman Valentina Batres detailed that this authorization is limited exclusively to the guarantee of payment of that amount as the regular source of payment will be the resources of the Metro itself."
   },
   {
     "title": "Así operaba presunta red de despojo de viviendas en CDMX: Usaban documentos falsos y perros agresivos",
@@ -483,9 +613,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-08 15:29",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/i6smIyQuZnKQYcJPbRT4VzJ2m70=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3GOXVECV4FCIPOOEN5EJKOJVYQ.png",
+    "resumen": "Así operaba una presunta red de despojo de viviendas en la CDMX: usaban documentos falsos y perros agresivos. La fiscalía aseguró un inmueble ubicado en la colonia Roma, donde presuntamente operaba un grupo delictivo relacionado con el despojo.",
     "title_en": "That's how they operated an alleged network of housing offsetting at CDMX: they used false documents and aggressive dogs",
     "summary_en": "The CDMX public prosecutor's office secured a property located at the Rome colony, where a crime group related to offal allegedly operated.",
-    "resumen": "Así operaba una presunta red de despojo de viviendas en la CDMX: usaban documentos falsos y perros agresivos. La fiscalía aseguró un inmueble ubicado en la colonia Roma, donde presuntamente operaba un grupo delictivo relacionado con el despojo."
+    "resumen_en": "That's how an alleged housing collection network operated at the CDMX: they used false documents and aggressive dogs. The public prosecutor's office guaranteed a property located in the Rome colony, where a crime group related to offal allegedly operated."
   },
   {
     "title": "La DEA celebra condena de Genaro García Luna y promete desmantelar todas las redes criminales",
@@ -534,9 +665,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 15:20",
     "image": "",
+    "resumen": "Más de 350 mil personas usaron Va y Ven para ir a la Feria Xmatkuil 2026: el sistema de transporte público movilizó a más de 350 mil pasajeros durante los 25 días de actividades de la feria, mediante un servicio especial de transporte.",
     "title_en": "More than 350,000 people used Va and Ven to go to the Xmatkuil fair 2026",
     "summary_en": "MÉRID.- The public transport system Va and Ves mobilized more than 350,000 passengers during the 25-day Yucatan Xmatkuil Feria 2026, using the special transport service that operated from 6 to 30 November. According to information from the Yucatan Transport Agency (ATY), for [...]",
-    "resumen": "Más de 350 mil personas usaron Va y Ven para ir a la Feria Xmatkuil 2026: el sistema de transporte público movilizó a más de 350 mil pasajeros durante los 25 días de actividades de la feria, mediante un servicio especial de transporte."
+    "resumen_en": "More than 350,000 people used Va and Ves to go to the Xmatkuil Feria 2026: the public transport system mobilized more than 350,000 passengers throughout 25 days of fair activity, using a special transport service."
   },
   {
     "title": "Tulum pierde más vuelos: Mexicana se suma a las aerolíneas que reducen su oferta desde el AIFA",
@@ -546,9 +678,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 15:19",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/UebZBhXPGr86ti9cS1HjpcrlYoo=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/W6GHJUARURCT3NUD5CIHPWY7SU.jpeg",
+    "resumen": "Tulum pierde más vuelos: Mexicana se suma a las aerolíneas que reducen su oferta desde el AIFA. Mexicana reducirá 14.7 por ciento sus vuelos desde el AIFA hacia Tulum entre noviembre de 2026 y enero de 2027.",
     "title_en": "Tulum misses more flights: Mexican adds to airlines that reduce their offer from AIFA",
     "summary_en": "Mexican will reduce 14.7 percent of its flights from Aifa to Tulum between November 2026 and January 2027.",
-    "resumen": "Tulum pierde más vuelos: Mexicana se suma a las aerolíneas que reducen su oferta desde el AIFA. Mexicana reducirá 14.7 por ciento sus vuelos desde el AIFA hacia Tulum entre noviembre de 2026 y enero de 2027."
+    "resumen_en": "Tulum misses more flights: Mexican adds to airlines that reduce their offer from Aifa. Mexican will reduce 14.7 percent of its flights from Aifa to Tulum between November 2026 and January 2027."
   },
   {
     "title": "(VIDEO) El Malilla acudió a macromódulo e hizo fila para sacar su licencia para conducir permanente",
@@ -558,9 +691,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 15:18",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/m_DSKq6HfUzRRMMzZlSU8307VfE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OUTYPG76RBEV5ASJXYEVLCYRTU.jpg",
+    "resumen": "(VIDEO) El Malilla acudió a un macromódulo e hizo fila para sacar su licencia para conducir permanente: acudió al macromódulo de la Sala de Armas para tramitar su licencia permanente en CDMX. Conoce el costo, los requisitos y los horarios.",
     "title_en": "(VIDEO) The Malilla went to macronodule and tipped up to get his license to drive permanently",
     "summary_en": "The Mill went to the weapons room's macronodule to process his permanent CDMX license. He's aware of the cost, the requirements and the schedules.",
-    "resumen": "(VIDEO) El Malilla acudió a un macromódulo e hizo fila para sacar su licencia para conducir permanente: acudió al macromódulo de la Sala de Armas para tramitar su licencia permanente en CDMX. Conoce el costo, los requisitos y los horarios."
+    "resumen_en": "(VIDEO) The Malilla went to a macronodule and tipped up to get his permanent driver's license. He went to his weapons room's macronodule to conduct his permanent CDMX license. He's aware of the cost, the requirements and the schedules."
   },
   {
     "title": "Peso mexicano registra cuarta caída consecutiva frente al dólar; pierde 1.80% en su racha negativa",
@@ -570,9 +704,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-08 15:17",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/08/13/689d15073c688.jpeg",
+    "resumen": "El peso mexicano registra su cuarta caída consecutiva frente al dólar y pierde 1.80% en su racha negativa: extendió su caída por una cuarta jornada consecutiva y tocó un nuevo mínimo anual, en un mercado que se alista para el anuncio de la Fed.",
     "title_en": "Mexican peso record fourth consecutive fall against the dollar and lose 1.80% at its negative streak",
     "summary_en": "The weight spread its fall for a fourth consecutive day and hit a new minimum year, at a market that's leading for Fed's announcement.",
-    "resumen": "El peso mexicano registra su cuarta caída consecutiva frente al dólar y pierde 1.80% en su racha negativa: extendió su caída por una cuarta jornada consecutiva y tocó un nuevo mínimo anual, en un mercado que se alista para el anuncio de la Fed."
+    "resumen_en": "The Mexican peso has its fourth consecutive fall against the dollar and lose 1.80% at its negative streak: it has spread its fall for a fourth consecutive day and has been playing a new monthly minimum, at a market that will be established for the announcement of Fed."
   },
   {
     "title": "Hoy No Circula del miércoles en CDMX y Edomex",
@@ -582,9 +717,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 15:17",
     "image": "https://www.infobae.com/resizer/v2/BTJY6JAKQRDMVPHGMG7KNLGXBE.jpg?auth=8b1f90aaf1a1b406ae304098b6739aa8dc37f73b16050d1e6897996b0d049c32&smart=true&width=1920&height=1080",
+    "resumen": "Hoy No Circula del miércoles en la CDMX y el Edomex: si vas a manejar en la Ciudad de México y su zona conurbada, así como en los valles de Toluca y de Santiago Tianguistenco, checa aquí cuáles son los automóviles contemplados en el programa de restricción vehicular.",
     "title_en": "Today No Wednesday Circulates at CDMX and Edomex",
     "summary_en": "Are you going to drive in Mexico City and its conurban area as well as in the valleys of Toluca and Santiago Tianguistenco? Czech here what cars are covered by the car restriction program and prevents a fine",
-    "resumen": "Hoy No Circula del miércoles en la CDMX y el Edomex: si vas a manejar en la Ciudad de México y su zona conurbada, así como en los valles de Toluca y de Santiago Tianguistenco, checa aquí cuáles son los automóviles contemplados en el programa de restricción vehicular."
+    "resumen_en": "Today He doesn't Circulate Wednesday at the CDMX and the Edomex: if you will drive in Mexico City and its conurban area as well as in the valleys of Toluca and Santiago Tianguistenco, check here what are the cars referred to in the car restriction program."
   },
   {
     "title": "Entregan vehículos tácticos a policías de Mazatlán; \"fortalecer es indispensable para que seguridad perdure\": Harfuch",
@@ -594,9 +730,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-08 15:16",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ILQ5WLCEA5FODEQF6MITJ4JE7Q.jpg?auth=88b293343e821d7b00d83dda72755ebac97625fbd5aa82d8ed7b215c181491b2&smart=true&width=500",
+    "resumen": "Entregaron vehículos tácticos a policías de Mazatlán: 'fortalecer es indispensable para que seguridad perdure', dijo Harfuch. El secretario de Seguridad y Protección Ciudadana expresó su reconocimiento a elementos policíacos y comentó que 'cuentan con el apoyo de las fuerzas armadas'.",
     "title_en": "They give tactical vehicles to police from Mazatlan and \"strengthening is necessary for security to last\": Harface",
     "summary_en": "The Secretary of Security and Civil Protection expressed his recognition to police elements and remarked that they \"have the support of the Armed Forces.\"",
-    "resumen": "Entregaron vehículos tácticos a policías de Mazatlán: 'fortalecer es indispensable para que seguridad perdure', dijo Harfuch. El secretario de Seguridad y Protección Ciudadana expresó su reconocimiento a elementos policíacos y comentó que 'cuentan con el apoyo de las fuerzas armadas'."
+    "resumen_en": "They gave tactical vehicles to police officers at Mazatlan: 'strengthening's necessary for security to endure', Harface said. The Secretary of Security and Civil Protection expressed his recognition to police elements and commented that they have been 'supported by the Armed Forces'."
   },
   {
     "title": "Euro hoy en México: cotización de cierre del 8 de diciembre",
@@ -606,9 +743,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-08 15:16",
     "image": "https://www.infobae.com/resizer/v2/SECPEQ3UEBEPTO5YTGXHZONXVI.jpg?auth=a60350129f91e378d96790852b7884fc2c37d962671cef376b5cbfad9b031a16&smart=true&width=1920&height=1080",
+    "resumen": "Euro hoy en México: cotización de cierre del 8 de diciembre. Este fue el comportamiento de la principal moneda europea durante los últimos minutos de la sesión.",
     "title_en": "Euro today in Mexico: closing quote of December 8",
     "summary_en": "That was the conduct of the main European currency during the final minutes of the sitting",
-    "resumen": "Euro hoy en México: cotización de cierre del 8 de diciembre. Este fue el comportamiento de la principal moneda europea durante los últimos minutos de la sesión."
+    "resumen_en": "Euro today in Mexico: closing quote of 8 December. That was the conduct of the main European currency during the final minutes of the sitting."
   },
   {
     "title": "Sheinbaum reivindica autoridad del Estado en seguridad; rechaza injerencia extranjera y control criminal de gobiernos",
@@ -618,9 +756,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-08 15:15",
     "image": "https://www.eluniversal.com.mx/resizer/v2/YDLNNP2SPRGH7AFAJ3IGB4TM4I.jpg?auth=7e688eb54c7287fbbe45d42ab4fdebaf2cd50f76cd78c4b5e0d20c453c4456f3&smart=true&width=500",
+    "resumen": "Sheinbaum reivindicó la autoridad del Estado en seguridad y rechazó la injerencia extranjera y el control criminal de gobiernos: en Mazatlán, Sinaloa, la presidenta rechazó la injerencia extranjera en seguridad, debido a que, afirmó, causa más violencia.",
     "title_en": "Sheinbaum claims State authority in security and rejects foreign interference and criminal monitoring by governments",
     "summary_en": "In Mazatlan, Sinaloa, Mexico's president rejected foreign interference with security, as she stated she caused more violence",
-    "resumen": "Sheinbaum reivindicó la autoridad del Estado en seguridad y rechazó la injerencia extranjera y el control criminal de gobiernos: en Mazatlán, Sinaloa, la presidenta rechazó la injerencia extranjera en seguridad, debido a que, afirmó, causa más violencia."
+    "resumen_en": "Sheinbaum claimed the authority of the security state and rejected foreign interference and the criminal control of governments: in Mazatlan, Sinaloa, the president rejected foreign interference with security, as she stated that she caused more violence."
   },
   {
     "title": "Hyatt suma tres resorts todo incluido en México tras acuerdo con filiales de Grupo Hotelero Santa Fe",
@@ -630,9 +769,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 15:15",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b1871de54f95.jpeg",
+    "resumen": "Hyatt suma tres resorts todo incluido en México tras un acuerdo con filiales de Grupo Hotelero Santa Fe: el grupo conservará la propiedad y la responsabilidad operativa de los complejos turísticos, que mantendrán sus nombres actuales.",
     "title_en": "Hyatt adds up to 3 resorts all included in Mexico after agreement with branches of Grupo Hotelero Santa Fe",
     "summary_en": "Grupo Hotelero Santa Fe will preserve the ownership and operational responsibility of the tourist complexes, that will maintain their current names.",
-    "resumen": "Hyatt suma tres resorts todo incluido en México tras un acuerdo con filiales de Grupo Hotelero Santa Fe: el grupo conservará la propiedad y la responsabilidad operativa de los complejos turísticos, que mantendrán sus nombres actuales."
+    "resumen_en": "Hyatt adds up to three resorts all included in Mexico after an agreement with branches of Grupo Hotelero Santa Fe: the group will retain the property and operational responsibility of the resort complexes, that will maintain their current names."
   },
   {
     "title": "Amargos recuerdos rojiblancos: ¿Quiénes son los árbitros de la final Chivas vs. Cruz Azul?",
@@ -642,9 +782,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-08 15:12",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/TjKBZP138VzcK4fzTrrGmIVhASU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ZCWIR62EJVGPBCESJXMEZIC34Y.png",
+    "resumen": "Amargos recuerdos rojiblancos: ¿quiénes son los árbitros de la final Chivas vs. Cruz Azul? Conoce las polémicas de Víctor Alfonso Cáceres y César Arturo Ramos, los árbitros de la final del Apertura 2026 entre Chivas y Cruz Azul.",
     "title_en": "Boring Red-White memories: Who are the arbitrators of the Chivas vs. final. Blue Cross?",
     "summary_en": "He knows about the challenges of Victor Alfonso Cáceres and César Arturo Ramos, the arbitrators at the end of the 2026 Opening between Chivas and Cruz Azul.",
-    "resumen": "Amargos recuerdos rojiblancos: ¿quiénes son los árbitros de la final Chivas vs. Cruz Azul? Conoce las polémicas de Víctor Alfonso Cáceres y César Arturo Ramos, los árbitros de la final del Apertura 2026 entre Chivas y Cruz Azul."
+    "resumen_en": "Bitter Red memories: Who are the Referees of the Chivas vs. Final. Blue Cross? He knows about the challenges of Victor Alfonso Cáceres and César Arturo Ramos, the arbitrators at the end of the 2026 Opening between Chivas and Cruz Azul."
   },
   {
     "title": "Peso se deprecia ante el dólar previo a la decisión de la Fed: Cierra en 19.87 unidades",
@@ -667,9 +808,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 15:09",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/11/10/691280db02559.jpeg",
+    "resumen": "El aumento del salario mínimo debe ir acompañado de una revisión al sistema fiscal, señaló Oxfam México: la organización explicó que de cada 100 pesos que se recaudan en México, 65 provienen del consumo y el trabajo, mientras que los milmillonarios aportan solo 21 centavos.",
     "title_en": "A minimum wage increase should be accompanied by a review of the fiscal system: Oxfam Mexico",
     "summary_en": "Oxfam Mexico explained that out of every 100 pesos that are collected in Mexico 65 come from consumption and jobs while billions contribute only 21 cents.",
-    "resumen": "El aumento del salario mínimo debe ir acompañado de una revisión al sistema fiscal, señaló Oxfam México: la organización explicó que de cada 100 pesos que se recaudan en México, 65 provienen del consumo y el trabajo, mientras que los milmillonarios aportan solo 21 centavos."
+    "resumen_en": "The increase in the minimum wage should be accompanied by a review of the fiscal system, remarked Oxfam Mexico: the organization explained that out of every 100 pesos that are raised in Mexico 65 come from consumption and work while billion people contribute only 21 cents."
   },
   {
     "title": "Ricardo Monreal pide al Senado no congelar la reforma que busca poner orden a aseguradoras",
@@ -679,9 +821,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-08 15:03",
     "image": "https://www.infobae.com/resizer/v2/YNUAR3L2AFFUJFLZ7APIZLGJYY.jpg?auth=1c13454c1f8b5212af5fbbe1c38f47a70b6b36f67f43a2bf8e101860054c06ee&smart=true&width=1920&height=1080",
+    "resumen": "Ricardo Monreal pidió al Senado no congelar la reforma que busca poner orden a aseguradoras: el diputado impulsor de la iniciativa no quiere que la iniciativa aprobada en San Lázaro sea frenada en la Cámara Alta.",
     "title_en": "Ricardo Monreal asks the Senate to stop the reform that aims to put an order to insurers",
     "summary_en": "The initiative's promoter does not want the initiative adopted at San Lazaro to be stopped at the upper house",
-    "resumen": "Ricardo Monreal pidió al Senado no congelar la reforma que busca poner orden a aseguradoras: el diputado impulsor de la iniciativa no quiere que la iniciativa aprobada en San Lázaro sea frenada en la Cámara Alta."
+    "resumen_en": "Ricardo Monreal called on the Senate to put an end to the reform that aims to put an order to insurers: the initiative's proponent Member doesn't want the initiative adopted at San Lazaro to be stopped at the upper house."
   },
   {
     "title": "INE designa a Alejandro Andrade como encargado de despacho del Registro Federal de Electores",
@@ -704,9 +847,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-08 15:02",
     "image": "https://www.infobae.com/resizer/v2/7E7UGAQ42NFUFMOIUORWLPTKNE.jpg?auth=a6813bebe80ac2255e4c1ea876298709ce2edebba86b22a4efb81967940ebc02&smart=true&width=1920&height=1080",
+    "resumen": "Estados Unidos logró asegurar 500 millones de dólares en químicos para producir metanfetamina del CJNG y el Cártel de Sinaloa: el Departamento de Justicia interceptó contenedores comerciales en aguas internacionales que tenían como destino final laboratorios clandestinos.",
     "title_en": "U.S. managed to secure $500 million in chemicals to production JNG and Sinaloa's Met, according to New York Post",
     "summary_en": "The Department of Justice intercepted commercial containers in international waters with clandestine laboratories as their final destination",
-    "resumen": "Estados Unidos logró asegurar 500 millones de dólares en químicos para producir metanfetamina del CJNG y el Cártel de Sinaloa: el Departamento de Justicia interceptó contenedores comerciales en aguas internacionales que tenían como destino final laboratorios clandestinos."
+    "resumen_en": "The U.S. was able to secure $500 million in chemicals to produce JNG and Sinaloa Cartel methamphetamine: the Justice Department intercepted commercial containers in international waters with clandestine laboratories as their final destination."
   },
   {
     "title": "Diputados avalan nuevas reglas contra el cobro de cargos ocultos en comercio electrónico",
@@ -720,19 +864,6 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Deputies uphold new rules against charging hidden charges in electronic commerce",
     "summary_en": "The reform was unanimously supported with 444 votes in favour at San Lazaro and turned to the Senate of the Republic for the appropriate debate",
     "resumen_en": "The MPs have supported new rules against the collection of hidden charges in electronic commerce: the reform was unanimously adopted with 444 votes in favour in San Lazaro and turned to the Senate for an appropriate debate."
-  },
-  {
-    "title": "Marchan en Puebla para exigir justicia por Valeria, niña víctima de feminicidio",
-    "summary": "PUEBLA.- El feminicidio de Valeria, una niña de siete años, generó una manifestación de vecinos de la colonia Los Héroes, en Puebla, quienes salieron a las calles para exigir justicia. Con flores, veladoras, peluches y pancartas, los asistentes recordaron a la menor y pidieron que se aplique la pena máxima contra el presunto responsable. La […]",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/mexico/2026/12/08/marchan-en-puebla-para-exigir-justicia-por-valeria-nina-victima-de-feminicidio.html",
-    "category": "Seguridad",
-    "date": "2026-12-08 14:55",
-    "image": "",
-    "resumen": "La colonia Los Héroes, en Puebla, salió a la calle con flores, veladoras, peluches y pancartas para exigir justicia por Valeria Sánchez, una niña de siete años víctima de feminicidio. Vecinos y familiares caminaron juntos en una marcha que se detuvo frente a una caseta de vigilancia, el lugar donde, según las investigaciones, la pequeña habría sido asesinada. Ahí dejaron flores y muñecos de peluche en su memoria, y pidieron que se aplique la pena máxima contra el presunto responsable. No era una protesta más: era un barrio entero diciendo que una niña de siete años no puede desaparecer sin que nadie responda.\n\nValeria desapareció el 1 de diciembre en el fraccionamiento Los Héroes y su cuerpo fue localizado 24 horas después en el fondo de un pozo, en la junta auxiliar de San Francisco Ocotlán, en el municipio conurbado de Coronango. Las autoridades detuvieron a Miguel Ángel \"N\", señalado como presunto responsable del feminicidio, a quien se le atribuye haber atacado a la menor en esa caseta de vigilancia, a la que la niña había ingresado para ir al baño. La rapidez con la que apareció el cuerpo contrasta con la lentitud con la que, tantas veces, avanzan estos casos; esta vez, la indignación vecinal no dejó que la historia se quedara en un reporte más.\n\nPero la investigación reveló una segunda capa, todavía más dolorosa. La mamá de Valeria, Nadia \"N\", de 27 años, y sus abuelos maternos, Isabel \"N\", de 51, y Enrique \"N\", de 50, fueron detenidos y acusados formalmente de trata de personas en la modalidad de trabajos forzados. Según la Fiscalía General del Estado de Puebla, desde 2024 las niñas eran obligadas por su madre y sus abuelos a vender dulces en distintos recorridos de la ciudad, en la calle y en antros, por las tardes y hasta altas horas de la noche, y los adultos se quedaban con los beneficios económicos. Cuando Valeria y su hermana de 10 años no cumplían con lo exigido, presuntamente se les impedía entrar a su domicilio o se les encerraba en una habitación a oscuras. La fiscalía formuló imputación contra los tres por su probable participación en ese delito, cometido en agravio de dos niñas de 7 y 10 años, una de ellas ya fallecida.\n\nEl caso de Valeria también pone sobre la mesa una realidad que se repite en muchas colonias del país: la violencia contra las niñas no siempre llega de fuera, y a veces quienes deberían protegerlas forman parte del problema. Por eso la marcha no solo pedía castigo para el presunto feminicida, también reclamaba respuestas sobre cómo una niña de siete años pudo pasar años vendiendo dulces en la calle y en antros hasta altas horas de la noche. La exigencia de los vecinos no se limita a una sentencia: piden que el caso sirva para que ninguna otra familia tenga que salir con veladoras a la calle a pedir lo que debería estar garantizado, que sus hijas estén a salvo en su propio barrio.\n\nEn la audiencia inicial, los tres solicitaron la ampliación del plazo constitucional para resolver su situación jurídica, y la autoridad judicial les impuso prisión preventiva oficiosa. La continuación de la audiencia está programada para este miércoles 9 de diciembre, y las órdenes de aprehensión se cumplieron en la colonia Balcones del Sur, en la capital poblana. Mientras tanto, la marcha de Los Héroes deja una imagen que no se borra fácil: un barrio con veladoras en la mano, pidiendo que la muerte de una niña de siete años no quede impune y que la justicia alcance a todos los responsables, dentro y fuera de su propia casa.",
-    "title_en": "March in Puebla to demand justice for Valeria, a child victim of femicide",
-    "summary_en": "_ The feminicide of Valeria, a seven-year-old girl, generated a demonstration of neighbours of the colony Los Heroes, in Puebla, who went out to demand justice. With flowers, stewards, stuffed and banners, the attendees reminded the minor and requested that the maximum sentence be applied against the alleged person. The [...]",
-    "resumen_en": "The colony of Los Heroes, in Puebla, went out with flowers, stewards, stuffed and banners to demand justice from Valeria Sánchez, a seven-year-old girl who was a victim of femicide. Neighbors and families walked together in a march that stopped in front of a surveillance shed, the place where, according to research, the little girl had been killed. That's where they leave stuffed flowers and dolls in their memory and demand that the maximum sentence be applied against the alleged person. It was no more protest: it was an entire neighborhood saying that a seven-year-old girl cannot disappear without an answer.\n\nValeria disappeared on 1 December at the Los Heroes fractionation and his body was located 24 hours later at the bottom of a well, at the auxiliary board of San Francisco Ocotlan, in the conurban town of Coronango. The authorities arrested Miguel Ángel \"N,\" referred to as an alleged liability for the femicide, who was allegedly attacked by the minor at that monitoring shed and had been admitted to the bathroom. The rapidity with which his body appeared contrasts with how slow these cases have been so often advanced, and this time his neighbor outrage did not let his story be put into another report.\n\nBut research revealed a second and more painful cape. Valeria's mother, Nadia \"N,\" 27, and her mother's grandparents, Isabel \"N, 51 and Enrique\" N, 50, were formally arrested and charged with human trafficking as forced labour. According to the Procuraduría General de Estado de Puebla, since 2024 girls have been forced by their mother and their grandparents to sell sweets at different tours of the city, at the street and at an end of the day and at high hours at night and adults have been keeping their economic benefits. When Valeria and his 10-year-old sister did not meet their demand, they were allegedly prevented from entering his home or were put into a dark room. The prosecution charged the three of them with their probable participation in this crime, committed to an assault of two girls aged 7 and 10, one of them already killed.\n\nThe Valeria case also puts on the table a reality that is repeated in many colonies of the country: violence against girls does not always come from outside and sometimes those who should protect them are part of the problem. That's why the march did not only demand punishment for the alleged femicide, but also called for answers about how a seven-year-old girl could spend years selling candy on the street and at an hour high at night. The demand of the neighbours isn't limited to a sentence: they demand that the case be useful so that no other family will have to go out with their stewards to demand what should be guaranteed, that their daughters be safe in their own neighborhood.\n\nAt the initial hearing, all three requested an extension of the constitutional period to resolve their status and they were put under informal pretrial detention by the judicial authority. The continuation of the hearing is scheduled for Wednesday, 9 December, and apprehend orders have been met at South balconies colony, in the town capital. Meanwhile, the march of The Heroes leaves an image that isn't easy to erase: a neighborhood with stewards in its hand, asking that the death of a seven-year-old girl be free and that justice reach all those responsible, both inside and outside its own house."
   },
   {
     "title": "Explicador: ¿Qué tan cerca está el salario mínimo 2027 de la meta sexenal de Sheinbaum?",
@@ -866,6 +997,17 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "The town hall of San Luis Potosí withdrew Christmas lights at Plaza de Armas to avoid damage to the trees: it ordered the retirement of decorative lights installed in trees from the historic centre after a problem with the installations was found."
   },
   {
+    "title": "Cáncer y otros padecimientos costosos dificultarán portabilidad de seguros",
+    "summary": "La iniciativa esperará hasta febrero para posibles cambios por parte del Senado; hasta el momento, se descarta que ayude a reducir el precio de las pólizas",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/12/08/cancer-y-otros-padecimientos-costosos-dificultaran-portabilidad-de-seguros",
+    "category": "Salud",
+    "date": "2026-12-08 14:28",
+    "image": "https://cdn-3.expansion.mx/dims4/default/45be12b/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F34%2Fa5%2Fa42532de4e4a8fc82f75641de654%2Freforma-seguros-gastos-medicos.jpeg",
+    "title_en": "Cancer and other expensive conditions will make it difficult to afford insurance",
+    "summary_en": "The initiative will wait till February for potential changes by the Senate and so far, it will be ruled out to help reduce the prices of policies"
+  },
+  {
     "title": "BYD Ti 7 llega a México: un SUV híbrido con 1,015 km de autonomía y versatilidad al máximo",
     "summary": "Llega en una sola versión, con un precio de $1,180,000 y una potencia combinada de 349 hp.",
     "source": "El Economista",
@@ -941,32 +1083,6 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "Mexico had adopted a declaration to protect civilians in armed conflict: the high-level meeting had put attacks on hospitals, challenges to humanitarian aid and impunity for violations at the table."
   },
   {
-    "title": "Movimiento Ciudadano registra a dos candidatos para buscar la Alcaldía de Monterrey en las elecciones de 2027",
-    "summary": "Dante Delgado informó que ambos candidatos podrán iniciar sus precampañas el 13 de diciembre, sin hacer llamados al voto y manteniendo el respeto entre contendientes",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/movimiento-ciudadano-registra-a-dos-candidatos-para-buscar-la-alcaldia-de-monterrey-en-las-elecciones-de-2027/",
-    "category": "Política",
-    "date": "2026-12-08 14:04",
-    "image": "https://www.infobae.com/resizer/v2/6SLOWNRTTBFEXPJADPOPX224X4.jpg?auth=a0a0fdf907cd896045bacd56a45407f2f0b175e5f9db045bd9bbc4b61353c584&smart=true&width=1920&height=1080",
-    "resumen": "Movimiento Ciudadano registró a dos candidatos para buscar la Alcaldía de Monterrey en las elecciones de 2027: Dante Delgado informó que ambos podrán iniciar sus precampañas el 13 de diciembre, sin hacer llamados al voto y manteniendo el respeto entre contendientes.",
-    "title_en": "Civil Movement Registered Two Candidates To Search Monterrey Mayor's Office at 2027 Elections",
-    "summary_en": "Dante Delgado reported that both candidates will be able to start their precampaigns on December 13, without calling to vote and keeping respect among contenders",
-    "resumen_en": "Civil Movement registered two candidates to search for Monterrey's mayor's office at the 2027 elections: Dante Delgado reported that they can start their precampaigns on December 13, without calling for a vote and keeping respect among contenders."
-  },
-  {
-    "title": "Ante falta del INAI, Sheinbaum duda sobre quién resuelve consultas ciudadanas y pide que ministros transparenten gastos con dinero público",
-    "summary": "La mandataria no pudo responder cuando fue cuestionada sobre qué institución garantiza la transparencia a la ciudadanía y pidió que la secretaria de Anticorrupción y Buen Gobierno, Raquel Buenrostro, lo aclare",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/ante-falta-del-inai-sheinbaum-duda-sobre-quien-resuelve-consultas-ciudadanas-y-pide-que-ministros-transparenten-gastos-con-dinero-publico/",
-    "category": "Política",
-    "date": "2026-12-08 14:03",
-    "image": "https://www.infobae.com/resizer/v2/3WLAODWU5BCALDLANSHEEUM5BE.png?auth=3a2fd74078b4afdbd81c424941446ea130e399c4414d59a09888ccc2da010734&smart=true&width=1920&height=1080",
-    "resumen": "Ante la falta del INAI, Sheinbaum dudó sobre quién resuelve las consultas ciudadanas y pidió que los ministros transparenten sus gastos con dinero público: la mandataria no pudo responder qué institución garantiza la transparencia y pidió que la secretaria de Anticorrupción y Buen Gobierno, Raquel Buenrostro, lo aclare.",
-    "title_en": "In the absence of INAI, Sheinbaum challenges who resolves citizen consultations and calls for ministers to translate spending with public money",
-    "summary_en": "The mandataria was unable to answer when she was questioned about what institution guarantees transparency to the public and requested that the secretary of anti-corruption and good governance, Raquel Buencara, explain",
-    "resumen_en": "In the absence of INAI, Sheinbaum hesitated about who resolves citizen consultations and requested ministers to translate their expenses with public money: the mandataria was unable to answer what institution guarantees transparency and requested that the secretary of anti-corruption and good governance, Raquel Buencara, explain that."
-  },
-  {
     "title": "Consejo Mexicano de Energía pide más garantías a IP en energía para bajar precios de gasolinas y tarifas eléctricas; busca más inversión",
     "summary": "",
     "source": "El Universal",
@@ -1003,32 +1119,6 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Unmantle illegal fuel storage centre at Cuautepec, Hidalgo and secure more than 7,000 litres",
     "summary_en": "During the proceedings at the building 223 containers were found and the hydrocarbon was distributed",
     "resumen_en": "They dismantled an illegal fuel storage centre at Cuautepec, Hidalgo and secured more than 7,000 litres: 223 containers with hydrocarbon were found during the proceedings."
-  },
-  {
-    "title": "Vecinos cuestionan Plan General de Desarrollo de CDMX; piden proteger áreas verdes y espacio público",
-    "summary": "Colectivos alertaron sobre posibles afectaciones a las áreas verdes, el espacio público y la vivienda",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/metropoli/vecinos-cuestionan-plan-general-de-desarrollo-de-cdmx-piden-proteger-areas-verdes-y-espacio-publico/",
-    "category": "Estados",
-    "date": "2026-12-08 14:00",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/CVYBNBVJVZCDFDHTGSRAZGLWEU.jpg?auth=1ab6bdf6b06df638d0a92aca61108cde759290ab90ea29a085aac628e0eaf984&smart=true&width=500",
-    "resumen": "Vecinos cuestionan el Plan General de Desarrollo de la CDMX y piden proteger las áreas verdes y el espacio público: colectivos alertaron sobre posibles afectaciones a las áreas verdes, el espacio público y la vivienda.",
-    "title_en": "Neighbors challenge CDMX's General Development Plan and demand to protect green areas and public space",
-    "summary_en": "Collectivos alerted about potential affections to green areas, public space and housing",
-    "resumen_en": "Neighbors challenge the CDMX's General Development Plan and demand to protect green areas and public space: collective warns about potential affections to green areas, public space and housing."
-  },
-  {
-    "title": "Motociclista se vuelve viral por llevar un árbol de Navidad en la espalda en CDMX: esto dice el reglamento",
-    "summary": "El hombre recibió ayuda para sujetar el enorme pino a su cuerpo, pero la manera en que lo transportó podría representar una infracción de tránsito",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/motociclista-se-vuelve-viral-por-llevar-un-arbol-de-navidad-en-la-espalda-en-cdmx-esto-dice-el-reglamento/",
-    "category": "Estados",
-    "date": "2026-12-08 14:00",
-    "image": "https://www.infobae.com/resizer/v2/RUHJUKLMOVFEXPNJB22XVI5ZKU.jpg?auth=d3b3a55478a3582c67111d6f1e01f6488155f4866b670bce1e07f0f502f209c8&smart=true&width=1920&height=1080",
-    "resumen": "Un motociclista se vuelve viral por llevar un árbol de Navidad en la espalda en la CDMX: el hombre recibió ayuda para sujetar el enorme pino a su cuerpo, pero la manera en que lo transportó podría representar una infracción de tránsito.",
-    "title_en": "Motorcyclist gets viral with a Christmas tree on his back at CDMX: this says regulations",
-    "summary_en": "The man was helped to hold his huge pine to his body, but his transport could represent a traffic violation",
-    "resumen_en": "A biker gets viral with a Christmas tree on his back at the CDMX: man was helped to hold the huge pine to his body but his transport could represent a traffic violation."
   },
   {
     "title": "Robos menores a 6 mil pesos no quedarán impunes, afirma Brugada; atención en juzgados cívicos será opcional",
@@ -1079,8 +1169,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.eluniversal.com.mx/resizer/v2/HR7SZMQDKJG6BKDKM6INLMMX2A.jpg?auth=0eb6fba2fa6d4f9413aa89ed262fad61b438b29a2c24142ab3c44f9f4c6c24a5&smart=true&width=500",
     "resumen": "Estados Unidos asestó un golpe a los cárteles de Sinaloa y Jalisco Nueva Generación e incautó precursores de metanfetamina por un valor de 500 millones de dólares.",
     "title_en": "EU attacks Sinaloa and Jalisco New Generation cartels and seizes 500 mdd methamphetamine precursors",
-    "resumen_en": "The U.S. hit the Sinaloa and Jalisco New Generation cartels and seized methamphetamine precursors amounting to $500 million.",
-    "summary_en": "According to The New York Post, chemicals were directed to Mexican laboratories from the port town of Qingdao, China"
+    "summary_en": "According to The New York Post, chemicals were directed to Mexican laboratories from the port town of Qingdao, China",
+    "resumen_en": "The U.S. hit the Sinaloa and Jalisco New Generation cartels and seized methamphetamine precursors amounting to $500 million."
   },
   {
     "title": "Avanza en Michoacán segundo anillo periférico de Morelia con inversión estatal y sin deuda pública",
@@ -1278,6 +1368,17 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "Mexico holds fourth place in employment expectations for the first quarter of 2027 with a projection of 350,000 to 350,000 jobs by the end of the year."
   },
   {
+    "title": "Ya puedes reservar hotel desde Uber con Expedia: así quiere competir en el negocio del turismo",
+    "summary": "México es el primer país de América Latina donde la compañía incorpora este servicio, con el que busca ampliar su negocio más allá de la movilidad y fortalecer su programa de suscripción Uber One.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/tecnologia/2026/12/08/ya-se-puede-reservar-hotel-uber-expedia",
+    "category": "Economía",
+    "date": "2026-12-08 12:00",
+    "image": "https://cdn-3.expansion.mx/dims4/default/0f1df88/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F90%2Fea%2Fa57da8204f5e98329f5698db7f32%2Fuber-hoteles-viaja-con-expedia.png",
+    "title_en": "Now you can book hotel from Uber with Expedia: That's how she wants to compete with the tourism business",
+    "summary_en": "Mexico is the first country in Latin America where the company incorporates this service and aims to expand its business beyond mobility and strengthen its Uber One subscription program."
+  },
+  {
     "title": "ADO quiere vender internet y telefonía móvil en México: ya tiene los permisos para hacerlo",
     "summary": "Mobility ADO , el grupo de transporte detrás de marcas como ADO, ADO Platino y Estrella de Oro, obtuvo dos autorizaciones para comercializar servicios de telecomunicaciones en México. Los permisos, expedidos por la Comisión Reguladora de Telecomunicaciones (CRT) a dos empresas vinculadas con el grupo, tendrán una vigencia de 10 años, hasta octubre de 2036,…",
     "source": "Xataka México",
@@ -1356,30 +1457,15 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "The CDC cautioned that the change of VAT criterion for maquiladoras will stop investments and that 'projects will no longer be given' while Sheinbaum argues that this interpretation is wrong."
   },
   {
-    "title": "Trump urge al Senado aprobar \"inmediatamente\" a todos sus jueces antes de llegada de los demócratas",
-    "summary": "Donald Trump instó al Senado a aprobar \"inmediatamente\" todos los jueces candidatos que ha propuesto para ocupar de manera vitalicia plaza en tribunales federales antes de que los demócratas asuman el control de la cámara.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/internacionales/trump-urge-senado-aprobar-inmediatamente-todos-jueces-llegada-democratas-20261208-847891.html",
-    "category": "Política",
-    "date": "2026-12-08 11:43",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b1841b7b36c2.jpeg",
-    "resumen": "Donald Trump urgió al Senado a aprobar 'inmediatamente' a todos sus candidatos a jueces federales vitalicios antes de que los demócratas asuman el control de la cámara.",
-    "title_en": "Trump urgently challenges the Senate to approve \"immediately\" all its judges before the arrival of the Democrats",
-    "summary_en": "Donald Trump called on the Senate to approve \"immediately\" all the elected judges he has put forward to have his place in federal courts for his life before the Democrats have been held by the House.",
-    "resumen_en": "Donald Trump called on the Senate to approve \"immediately\" all his candidates for civil service federal judges before the Democrats assumed control of the camera."
-  },
-  {
-    "title": "Conmemora Felifer 30 años del Centro Histórico de Querétaro como Patrimonio Mundial",
-    "summary": "El presidente municipal de Querétaro, Felipe Fernando Macías, conmemoró el 30 aniversario de la declaratoria del Centro Histórico de Querétaro como Patrimonio Mundial, otorgada en 1996 por la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura (UNESCO), en reconocimiento a la conservación de su traza histórica, plazas, barrios,…",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/politica/conmemora-felifer-30-anos-centro-historico-queretaro-patrimonio-mundial-20261208-847888.html",
-    "category": "Deportes",
-    "date": "2026-12-08 11:35",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b183fe042a93.jpeg",
-    "resumen": "Querétaro conmemoró 30 años de que su Centro Histórico fuera declarado Patrimonio Mundial por la UNESCO en 1996, en reconocimiento a la conservación de su traza, sus plazas y sus barrios.",
-    "title_en": "Commemoration Fifer 30 years of the historic centre of Querétaro as World Heritage",
-    "summary_en": "The town president of Querétaro, Felipe Fernando Macías, commemorated the 30th anniversary of the declaration of the historic centre of Querétaro as a World Heritage, awarded in 1996 by the United Nations Educational, Scientific and Cultural Organization (UNESCO), in recognition of the maintenance of its historic trail, squares, neighborhoods and...",
-    "resumen_en": "He commemorated 30 years after his historic centre was declared a World Heritage by UNESCO in 1996, in recognition of the conservation of his track, his squares and his neighborhoods."
+    "title": "Manufactureras de exportación acotan el alcance del fallo sobre el “doble IVA” de la SCJN",
+    "summary": "Index apunta que las operaciones habituales con proveedores locales y filiales quedan fuera del fallo de la Suprema Corte. Aún evalúa qué efectos tendrá la decisión para las empresas.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/12/08/doble-iva-maquiladoras-fallo-suprema-corte-index",
+    "category": "Economía",
+    "date": "2026-12-08 11:31",
+    "image": "https://cdn-3.expansion.mx/dims4/default/e0ad4e2/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F1c%2F4b%2F791a66024d029693fcbd19fd5608%2Fdoble-iva-maquiladoras-fallo-suprema-corte.jpeg",
+    "title_en": "Export manufactures cover the scope of SCJN's \"double VAT\" decision",
+    "summary_en": "Index indicates that regular operations with local vendors and subsidiaries are outside the Supreme Court's decision. It still assesses what impact the decision will have on businesses."
   },
   {
     "title": "En estas fiestas compartimos con el narco la mesa",
@@ -1395,17 +1481,17 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "The increased food production in Mexico isn't just about droughts, fertilizers or far-off wars: there's another factor that's characteristic of the country and that's also at the table at these parties."
   },
   {
-    "title": "¡Everybody rock your body! Backstreet Boys CONFIRMA tercera fecha en CDMX",
-    "summary": "¿Cuándo son los conciertos de Backstreet Boys en la Ciudad de México? La banda llegará a la capital durante abril del próximo año con tres fechas.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/08/backstreet-boys-agrega-tercer-concierto-en-cdmx-esta-es-la-fecha-de-preventa/",
-    "category": "Estados",
-    "date": "2026-12-08 10:55",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/6deZvHc0QjoqkbWRsXhdVtKg3rY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/SRTXCWELOBAV3G3K7VZ6UIPHH4.jpg",
-    "resumen": "Nadie se va a quedar fuera del regreso de Backstreet Boys a la Ciudad de México, o al menos eso es lo que la banda quiere garantizar. Después de que la primera ronda de venta anticipada volara, el grupo integrado por A. J. McLean, Howie Dorough, Brian Littrell, Nick Carter y Kevin Richardson confirmó una tercera fecha en la capital, y la noticia cayó como un regalo anticipado para quienes crecieron coreando sus canciones en los noventa y para las nuevas generaciones que los descubrieron después.\n\nLa gira Into the Millennium llegará al Estadio GNP Seguros con tres presentaciones: el sábado 17 de abril de 2027, el domingo 18 de abril y la nueva fecha, el martes 20 de abril de 2027, con los espectáculos programados para comenzar a las 21:00 horas. La fecha elegida no es casualidad: el 20 de abril también es conocido como el Día de Backstreet Boys, así que la banda lo anunció como un día especial e invitó a todos sus fans a acudir a esa celebración. Será una noche para escuchar en vivo los himnos que los convirtieron en un fenómeno mundial, como I Want It That Way, Everybody y As Long as You Love Me, en un recinto que ya se ha vuelto la casa de los grandes conciertos en la capital.\n\nQuien quiera asegurar su lugar tendrá que estar atento a las fases de venta, porque no todas abren al mismo tiempo ni para todos. La preventa para fans, reservada a quienes son miembros de BSB Army y pagan una suscripción, comenzó el 8 de diciembre con un código especial para ingresar a través de la página oficial de la banda, donde también estarán disponibles los boletos VIP. Para quienes no tienen esa membresía, todavía hay otra oportunidad: los clientes de Banamex tendrán acceso a una preventa el 9 de diciembre de 2026 a las 14:00 horas, tiempo del centro de México. Y después llegará la venta general, el 10 de diciembre, a través de Ticketmaster, sin necesidad de contar con una membresía ni ser cliente de un banco en específico.\n\nEl costo de asistir dependerá de la ubicación dentro del Estadio GNP Seguros, con entradas que oscilan entre mil 339 y 14 mil 500 pesos, mientras que las experiencias VIP alcanzan los 24 mil 117 pesos. A esas tarifas se suma un cargo de 50 pesos por procesamiento de la compra, y los montos ya incluyen las comisiones por servicio de Ticketmaster. La recomendación es clara: tener las tarjetas listas y el reloj en mano, porque con una tercera fecha confirmada por la demanda, todo indica que los boletos para ver a una de las boy bands más queridas de todos los tiempos no van a durar mucho en taquilla.",
-    "title_en": "Everyone rock your body! Backstreet Boys CONFIRMA third date at CDMX",
-    "summary_en": "When are Backstreet Boys concerts in Mexico City? The band will get to the capital for April next year with three dates.",
-    "resumen_en": "Everyone rock your body! Backstreet Boys confirms a third date at the CDMX: the band will come to the capital during April next year with three concerts."
+    "title": "Ferrero perdió una oportunidad de marketing y terminó entre reclamos por un despido en Farmacias Guadalajara",
+    "summary": "Una broma con un exhibidor de Ferrero en TikTok terminó en una denuncia contra Farmacias Guadalajara. Las críticas ya alcanzan a las dos empresas.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/mercadotecnia/2026/12/08/ferrero-rocher-despido-farmacia-guadalajara-que-paso",
+    "category": "Economía",
+    "date": "2026-12-08 10:35",
+    "image": "https://cdn-3.expansion.mx/dims4/default/7b23c17/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F34%2Ffd%2Fca0fbfc846b4b322bf0bf03b1700%2Fferrero-rocher-exhibidor-farmacias-guadalajara.jpg",
+    "resumen": "Una broma con un exhibidor de Ferrero en TikTok terminó en una denuncia contra Farmacias Guadalajara: las críticas ya alcanzan a las dos empresas.",
+    "title_en": "Ferrero lost a marketing opportunity and ended up with claims for a dismissal at Guadalajara Farms",
+    "summary_en": "A joke with a Ferrero Exhibitor at TikTok ended up with a complaint against Farms Guadalajara. The challenges have reached both companies.",
+    "resumen_en": "A joke with a Ferrero Exhibitor at TikTok ended up with a complaint about Guadalajara pharmacies: the challenges have reached both companies."
   },
   {
     "title": "Amazon tiene a precio de remate la pantalla compacta perfecta para tu cuarto: LG Smart TV 2026 de 32 pulgadas",
@@ -1419,6 +1505,58 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Amazon has at a price to remove the compact screen perfect for your room: LG Smart TV 2026 32-inch",
     "summary_en": "If you have to have a TV in your room, then you should have a look at this 2026 model LG Smart TV AI screen that's 32 cm perfect for any space and can even watch free TV channels without an antenna. You find her at Amazon Mexico for only 2.499 pesos, though if you want a bigger...",
     "resumen_en": "Amazon has at a price to remove the compact screen perfect for your room: The LG Smart TV AI model 2026 32-inch with a perfect size for any space."
+  },
+  {
+    "title": "El dólar roza los 20 pesos y las bolsas suben en el arranque de la Fed",
+    "summary": "El peso mexicano se depreció llevando la paridad a 19.95 por dólar antes de moderar su avance. La Bolsa Mexicana ganó 0.65%, con Peñoles y Carso entre las mayores alzas, mientras las tecnológicas subieron en Wall Street.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/mercados/2026/12/08/tipo-cambio-20-pesos-dolar-bolsas-suben-arranque-fed",
+    "category": "Tecnología",
+    "date": "2026-12-08 10:24",
+    "image": "https://cdn-3.expansion.mx/dims4/default/e17213a/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F1e%2F5b%2F2c7b61ab40bb9815813713014bf1%2Ftipo-de-cambio-20-pesos-por-dolar.jpeg",
+    "resumen": "El peso mexicano se depreció y llevó la paridad a 19.95 por dólar antes de moderar su avance, mientras la Bolsa Mexicana ganó 0.65% y las tecnológicas subieron en Wall Street.",
+    "title_en": "The dollar pounding up the 20 pesos and the bags up at Fed's start",
+    "summary_en": "The Mexican peso depreciated with parity at 19.95 dollars before moderate progress. The Mexican Stock Exchange earned 0.65% with Peñoles and Carso among the highest elevations while technologies went up at Wall Street.",
+    "resumen_en": "The Mexican weight was depreciated and brought parity to 19.95 dollars before moderate its advance while the Mexican Stock Exchange earned 0.65% and technologies went up on Wall Street."
+  },
+  {
+    "title": "Aumento al salario mínimo 2027 cambiará el aguinaldo y las utilidades aunque no todos verán el beneficio",
+    "summary": "Las dos prestaciones están sujetas a la cantidad de dinero que se recibe de sueldo, pero solo una aumentará para 2027 con el nuevo salario.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/finanzas-personales/2026/12/08/salario-minimo-2027-cambiara-el-aguinaldo-las-utilidades",
+    "category": "Economía",
+    "date": "2026-12-08 09:42",
+    "image": "https://cdn-3.expansion.mx/dims4/default/51da648/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F1a%2Fed%2F498edb7b47d6b04d9a7c261d427a%2Fsalario-minimo-2027-pago-de-aguinaldo-y-utilidades.jpg",
+    "resumen": "El aumento al salario mínimo 2027 cambiará el aguinaldo y las utilidades, porque ambas prestaciones dependen del sueldo, aunque solo una aumentará para 2027.",
+    "title_en": "Increase to minimum wage 2027 will change water and utilities but not all will see benefits",
+    "summary_en": "Both benefits are subject to the amount of money received from pay but only one will increase by 2027 with the new salary.",
+    "resumen_en": "The increase to minimum wage 2027 will change water and utilities as both benefits depend on pay but only one will increase by 2027."
+  },
+  {
+    "title": "El salario mínimo en México plantea otro costo para las empresas al ajustar sus tabuladores",
+    "summary": "Las empresas deben presupuestar ajustes para quienes ya ganan por encima del mínimo si quieren conservar la diferencia de pago por experiencia, especialización y responsabilidad.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/carrera/2026/12/08/salario-minimo-ajuste-otros-sueldos",
+    "category": "Economía",
+    "date": "2026-12-08 05:05",
+    "image": "https://cdn-3.expansion.mx/dims4/default/bb703e0/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F66%2F9d%2Fa11460e74df5809a381f7b8bec64%2Fsalario-minimo-ajuste-sueldos-mexico.jpeg",
+    "resumen": "El aumento al salario mínimo no solo mueve el piso salarial: también obliga a las empresas a repensar toda su escala de sueldos, porque quienes ya ganan por encima del mínimo esperan conservar la diferencia que reconoce su experiencia, su especialización y su responsabilidad.",
+    "title_en": "The minimum wage in Mexico puts another cost to businesses by adjusting their tipboards",
+    "summary_en": "Companies have to budget adjustments for those who have already earned above the minimum if they wish to preserve the difference of payment by experience, specialization and liability.",
+    "resumen_en": "The increase to minimum wage does not only move the wage floor: it also forces companies to rethink their whole salary scale, because those who have already earned above the minimum hope to preserve the difference that their experience, skills and responsibility recognizes."
+  },
+  {
+    "title": "El relevo de Jonathan Heath pone a prueba el equilibrio en Banxico ante perfiles de Hacienda",
+    "summary": "Un cuarto integrante en la Junta de Gobierno proveniente de la Secretaría de Hacienda inquietará más al mercado, que exige un perfil con un compromiso inquebrantable con la meta de 3% de inflación.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/12/08/relevo-jonathan-heath-prueba-banxico-frente-a-hacienda",
+    "category": "Economía",
+    "date": "2026-12-08 05:05",
+    "image": "https://cdn-3.expansion.mx/dims4/default/5bc05e4/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fa9%2F30%2F4e9635ce40dfbb886efc646f3408%2F07.12.26.JonatanHeath.MediaPrincipal%20%281%29.jpg",
+    "resumen": "La salida de Jonathan Heath de la Junta de Gobierno de Banxico abre un debate clave: si su relevo llega desde Hacienda, el mercado pedirá un perfil con un compromiso inquebrantable con la meta de 3 por ciento de inflación para no poner en duda la autonomía del banco central.",
+    "title_en": "Jonathan Heath's Replay Test Banxico's Balance To Fairy Profiles",
+    "summary_en": "A fourth member of the Board of Government from the Finance Secretariat will be more concerned about the market, with an unwavering commitment to the 3% inflation target.",
+    "resumen_en": "Jonathan Heath's departure from the Banxico Board of Government opens up a key debate: if his relief arrives from the Treasury, the market will demand a profile with an unwavering commitment with the 3 percent inflation target to avoid questioning the autonomy of the central bank."
   },
   {
     "title": "Senado, Morena y gobiernos dan 297 mdp a red de firmas de “empresarios” que no sabían que lo son; “si tengo tantas empresas, ¿por qué estoy tan jodida?”, reclaman",
@@ -1848,6 +1986,123 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "The minimum wage goes up in January, but when will you really see the increase reflected in your first 2027 payment?",
     "summary_en": "The arrival of 2027 will also change the income of those with the minimum wage. That's what you have to take into account about the first payment of the year.",
     "resumen_en": "The minimum wage goes up in January 2027 but when will you see the increase reflected in your first payment of the year? That's what you have to figure out."
+  },
+  {
+    "title": "¿Qué está pasando en el Metro y Metrobús hoy martes 8 de diciembre? Línea 8 del STC con retrasos de hasta media hora",
+    "summary": "Información y actualización del servicio de transporte público en la capital este martes en vivo minuto a minuto",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/que-esta-pasando-en-el-metro-y-metrobus-hoy-martes-8-de-diciembre/",
+    "category": "Nación",
+    "date": "2026-12-08 16:09",
+    "image": "https://www.infobae.com/resizer/v2/TGT52UAAYVH65CK325QA5V5OTY.jpeg?auth=3f1debda68a5b17a8261e48388dbc7171c1ca11c6c4916250093442abf357db6&smart=true&width=5712&height=4284",
+    "resumen": "¿Qué está pasando en el Metro y Metrobús hoy martes 8 de diciembre? Información y actualización del servicio de transporte público en la capital, en vivo minuto a minuto.",
+    "title_en": "What's going on at Metro and Metrobus today, Tuesday, December 8?",
+    "summary_en": "Information and update of public transport service in the capital this Tuesday live minute by minute",
+    "resumen_en": "What's going on at Metro and Metrobus today, Tuesday, December 8? Information and update of public transport service in the capital, live minute to minute."
+  },
+  {
+    "title": "Marchan en Puebla para exigir justicia por Valeria, niña víctima de feminicidio",
+    "summary": "PUEBLA.- El feminicidio de Valeria, una niña de siete años, generó una manifestación de vecinos de la colonia Los Héroes, en Puebla, quienes salieron a las calles para exigir justicia. Con flores, veladoras, peluches y pancartas, los asistentes recordaron a la menor y pidieron que se aplique la pena máxima contra el presunto responsable. La […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/12/08/marchan-en-puebla-para-exigir-justicia-por-valeria-nina-victima-de-feminicidio.html",
+    "category": "Seguridad",
+    "date": "2026-12-08 14:55",
+    "image": "",
+    "resumen": "La colonia Los Héroes, en Puebla, salió a la calle con flores, veladoras, peluches y pancartas para exigir justicia por Valeria Sánchez, una niña de siete años víctima de feminicidio. Vecinos y familiares caminaron juntos en una marcha que se detuvo frente a una caseta de vigilancia, el lugar donde, según las investigaciones, la pequeña habría sido asesinada. Ahí dejaron flores y muñecos de peluche en su memoria, y pidieron que se aplique la pena máxima contra el presunto responsable. No era una protesta más: era un barrio entero diciendo que una niña de siete años no puede desaparecer sin que nadie responda.\n\nValeria desapareció el 1 de diciembre en el fraccionamiento Los Héroes y su cuerpo fue localizado 24 horas después en el fondo de un pozo, en la junta auxiliar de San Francisco Ocotlán, en el municipio conurbado de Coronango. Las autoridades detuvieron a Miguel Ángel \"N\", señalado como presunto responsable del feminicidio, a quien se le atribuye haber atacado a la menor en esa caseta de vigilancia, a la que la niña había ingresado para ir al baño. La rapidez con la que apareció el cuerpo contrasta con la lentitud con la que, tantas veces, avanzan estos casos; esta vez, la indignación vecinal no dejó que la historia se quedara en un reporte más.\n\nPero la investigación reveló una segunda capa, todavía más dolorosa. La mamá de Valeria, Nadia \"N\", de 27 años, y sus abuelos maternos, Isabel \"N\", de 51, y Enrique \"N\", de 50, fueron detenidos y acusados formalmente de trata de personas en la modalidad de trabajos forzados. Según la Fiscalía General del Estado de Puebla, desde 2024 las niñas eran obligadas por su madre y sus abuelos a vender dulces en distintos recorridos de la ciudad, en la calle y en antros, por las tardes y hasta altas horas de la noche, y los adultos se quedaban con los beneficios económicos. Cuando Valeria y su hermana de 10 años no cumplían con lo exigido, presuntamente se les impedía entrar a su domicilio o se les encerraba en una habitación a oscuras. La fiscalía formuló imputación contra los tres por su probable participación en ese delito, cometido en agravio de dos niñas de 7 y 10 años, una de ellas ya fallecida.\n\nEl caso de Valeria también pone sobre la mesa una realidad que se repite en muchas colonias del país: la violencia contra las niñas no siempre llega de fuera, y a veces quienes deberían protegerlas forman parte del problema. Por eso la marcha no solo pedía castigo para el presunto feminicida, también reclamaba respuestas sobre cómo una niña de siete años pudo pasar años vendiendo dulces en la calle y en antros hasta altas horas de la noche. La exigencia de los vecinos no se limita a una sentencia: piden que el caso sirva para que ninguna otra familia tenga que salir con veladoras a la calle a pedir lo que debería estar garantizado, que sus hijas estén a salvo en su propio barrio.\n\nEn la audiencia inicial, los tres solicitaron la ampliación del plazo constitucional para resolver su situación jurídica, y la autoridad judicial les impuso prisión preventiva oficiosa. La continuación de la audiencia está programada para este miércoles 9 de diciembre, y las órdenes de aprehensión se cumplieron en la colonia Balcones del Sur, en la capital poblana. Mientras tanto, la marcha de Los Héroes deja una imagen que no se borra fácil: un barrio con veladoras en la mano, pidiendo que la muerte de una niña de siete años no quede impune y que la justicia alcance a todos los responsables, dentro y fuera de su propia casa.",
+    "title_en": "March in Puebla to demand justice for Valeria, a child victim of femicide",
+    "summary_en": "_ The feminicide of Valeria, a seven-year-old girl, generated a demonstration of neighbours of the colony Los Heroes, in Puebla, who went out to demand justice. With flowers, stewards, stuffed and banners, the attendees reminded the minor and requested that the maximum sentence be applied against the alleged person. The [...]",
+    "resumen_en": "The colony of Los Heroes, in Puebla, went out with flowers, stewards, stuffed and banners to demand justice from Valeria Sánchez, a seven-year-old girl who was a victim of femicide. Neighbors and families walked together in a march that stopped in front of a surveillance shed, the place where, according to research, the little girl had been killed. That's where they leave stuffed flowers and dolls in their memory and demand that the maximum sentence be applied against the alleged person. It was no more protest: it was an entire neighborhood saying that a seven-year-old girl cannot disappear without an answer.\n\nValeria disappeared on 1 December at the Los Heroes fractionation and his body was located 24 hours later at the bottom of a well, at the auxiliary board of San Francisco Ocotlan, in the conurban town of Coronango. The authorities arrested Miguel Ángel \"N,\" referred to as an alleged liability for the femicide, who was allegedly attacked by the minor at that monitoring shed and had been admitted to the bathroom. The rapidity with which his body appeared contrasts with how slow these cases have been so often advanced, and this time his neighbor outrage did not let his story be put into another report.\n\nBut research revealed a second and more painful cape. Valeria's mother, Nadia \"N,\" 27, and her mother's grandparents, Isabel \"N, 51 and Enrique\" N, 50, were formally arrested and charged with human trafficking as forced labour. According to the Procuraduría General de Estado de Puebla, since 2024 girls have been forced by their mother and their grandparents to sell sweets at different tours of the city, at the street and at an end of the day and at high hours at night and adults have been keeping their economic benefits. When Valeria and his 10-year-old sister did not meet their demand, they were allegedly prevented from entering his home or were put into a dark room. The prosecution charged the three of them with their probable participation in this crime, committed to an assault of two girls aged 7 and 10, one of them already killed.\n\nThe Valeria case also puts on the table a reality that is repeated in many colonies of the country: violence against girls does not always come from outside and sometimes those who should protect them are part of the problem. That's why the march did not only demand punishment for the alleged femicide, but also called for answers about how a seven-year-old girl could spend years selling candy on the street and at an hour high at night. The demand of the neighbours isn't limited to a sentence: they demand that the case be useful so that no other family will have to go out with their stewards to demand what should be guaranteed, that their daughters be safe in their own neighborhood.\n\nAt the initial hearing, all three requested an extension of the constitutional period to resolve their status and they were put under informal pretrial detention by the judicial authority. The continuation of the hearing is scheduled for Wednesday, 9 December, and apprehend orders have been met at South balconies colony, in the town capital. Meanwhile, the march of The Heroes leaves an image that isn't easy to erase: a neighborhood with stewards in its hand, asking that the death of a seven-year-old girl be free and that justice reach all those responsible, both inside and outside its own house."
+  },
+  {
+    "title": "Movimiento Ciudadano registra a dos candidatos para buscar la Alcaldía de Monterrey en las elecciones de 2027",
+    "summary": "Dante Delgado informó que ambos candidatos podrán iniciar sus precampañas el 13 de diciembre, sin hacer llamados al voto y manteniendo el respeto entre contendientes",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/movimiento-ciudadano-registra-a-dos-candidatos-para-buscar-la-alcaldia-de-monterrey-en-las-elecciones-de-2027/",
+    "category": "Política",
+    "date": "2026-12-08 14:04",
+    "image": "https://www.infobae.com/resizer/v2/6SLOWNRTTBFEXPJADPOPX224X4.jpg?auth=a0a0fdf907cd896045bacd56a45407f2f0b175e5f9db045bd9bbc4b61353c584&smart=true&width=1920&height=1080",
+    "resumen": "Movimiento Ciudadano registró a dos candidatos para buscar la Alcaldía de Monterrey en las elecciones de 2027: Dante Delgado informó que ambos podrán iniciar sus precampañas el 13 de diciembre, sin hacer llamados al voto y manteniendo el respeto entre contendientes.",
+    "title_en": "Civil Movement Registered Two Candidates To Search Monterrey Mayor's Office at 2027 Elections",
+    "summary_en": "Dante Delgado reported that both candidates will be able to start their precampaigns on December 13, without calling to vote and keeping respect among contenders",
+    "resumen_en": "Civil Movement registered two candidates to search for Monterrey's mayor's office at the 2027 elections: Dante Delgado reported that they can start their precampaigns on December 13, without calling for a vote and keeping respect among contenders."
+  },
+  {
+    "title": "Ante falta del INAI, Sheinbaum duda sobre quién resuelve consultas ciudadanas y pide que ministros transparenten gastos con dinero público",
+    "summary": "La mandataria no pudo responder cuando fue cuestionada sobre qué institución garantiza la transparencia a la ciudadanía y pidió que la secretaria de Anticorrupción y Buen Gobierno, Raquel Buenrostro, lo aclare",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/ante-falta-del-inai-sheinbaum-duda-sobre-quien-resuelve-consultas-ciudadanas-y-pide-que-ministros-transparenten-gastos-con-dinero-publico/",
+    "category": "Política",
+    "date": "2026-12-08 14:03",
+    "image": "https://www.infobae.com/resizer/v2/3WLAODWU5BCALDLANSHEEUM5BE.png?auth=3a2fd74078b4afdbd81c424941446ea130e399c4414d59a09888ccc2da010734&smart=true&width=1920&height=1080",
+    "resumen": "Ante la falta del INAI, Sheinbaum dudó sobre quién resuelve las consultas ciudadanas y pidió que los ministros transparenten sus gastos con dinero público: la mandataria no pudo responder qué institución garantiza la transparencia y pidió que la secretaria de Anticorrupción y Buen Gobierno, Raquel Buenrostro, lo aclare.",
+    "title_en": "In the absence of INAI, Sheinbaum challenges who resolves citizen consultations and calls for ministers to translate spending with public money",
+    "summary_en": "The mandataria was unable to answer when she was questioned about what institution guarantees transparency to the public and requested that the secretary of anti-corruption and good governance, Raquel Buencara, explain",
+    "resumen_en": "In the absence of INAI, Sheinbaum hesitated about who resolves citizen consultations and requested ministers to translate their expenses with public money: the mandataria was unable to answer what institution guarantees transparency and requested that the secretary of anti-corruption and good governance, Raquel Buencara, explain that."
+  },
+  {
+    "title": "Vecinos cuestionan Plan General de Desarrollo de CDMX; piden proteger áreas verdes y espacio público",
+    "summary": "Colectivos alertaron sobre posibles afectaciones a las áreas verdes, el espacio público y la vivienda",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/vecinos-cuestionan-plan-general-de-desarrollo-de-cdmx-piden-proteger-areas-verdes-y-espacio-publico/",
+    "category": "Estados",
+    "date": "2026-12-08 14:00",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/CVYBNBVJVZCDFDHTGSRAZGLWEU.jpg?auth=1ab6bdf6b06df638d0a92aca61108cde759290ab90ea29a085aac628e0eaf984&smart=true&width=500",
+    "resumen": "Vecinos cuestionan el Plan General de Desarrollo de la CDMX y piden proteger las áreas verdes y el espacio público: colectivos alertaron sobre posibles afectaciones a las áreas verdes, el espacio público y la vivienda.",
+    "title_en": "Neighbors challenge CDMX's General Development Plan and demand to protect green areas and public space",
+    "summary_en": "Collectivos alerted about potential affections to green areas, public space and housing",
+    "resumen_en": "Neighbors challenge the CDMX's General Development Plan and demand to protect green areas and public space: collective warns about potential affections to green areas, public space and housing."
+  },
+  {
+    "title": "Motociclista se vuelve viral por llevar un árbol de Navidad en la espalda en CDMX: esto dice el reglamento",
+    "summary": "El hombre recibió ayuda para sujetar el enorme pino a su cuerpo, pero la manera en que lo transportó podría representar una infracción de tránsito",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/motociclista-se-vuelve-viral-por-llevar-un-arbol-de-navidad-en-la-espalda-en-cdmx-esto-dice-el-reglamento/",
+    "category": "Estados",
+    "date": "2026-12-08 14:00",
+    "image": "https://www.infobae.com/resizer/v2/RUHJUKLMOVFEXPNJB22XVI5ZKU.jpg?auth=d3b3a55478a3582c67111d6f1e01f6488155f4866b670bce1e07f0f502f209c8&smart=true&width=1920&height=1080",
+    "resumen": "Un motociclista se vuelve viral por llevar un árbol de Navidad en la espalda en la CDMX: el hombre recibió ayuda para sujetar el enorme pino a su cuerpo, pero la manera en que lo transportó podría representar una infracción de tránsito.",
+    "title_en": "Motorcyclist gets viral with a Christmas tree on his back at CDMX: this says regulations",
+    "summary_en": "The man was helped to hold his huge pine to his body, but his transport could represent a traffic violation",
+    "resumen_en": "A biker gets viral with a Christmas tree on his back at the CDMX: man was helped to hold the huge pine to his body but his transport could represent a traffic violation."
+  },
+  {
+    "title": "Trump urge al Senado aprobar \"inmediatamente\" a todos sus jueces antes de llegada de los demócratas",
+    "summary": "Donald Trump instó al Senado a aprobar \"inmediatamente\" todos los jueces candidatos que ha propuesto para ocupar de manera vitalicia plaza en tribunales federales antes de que los demócratas asuman el control de la cámara.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/internacionales/trump-urge-senado-aprobar-inmediatamente-todos-jueces-llegada-democratas-20261208-847891.html",
+    "category": "Política",
+    "date": "2026-12-08 11:43",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b1841b7b36c2.jpeg",
+    "resumen": "Donald Trump urgió al Senado a aprobar 'inmediatamente' a todos sus candidatos a jueces federales vitalicios antes de que los demócratas asuman el control de la cámara.",
+    "title_en": "Trump urgently challenges the Senate to approve \"immediately\" all its judges before the arrival of the Democrats",
+    "summary_en": "Donald Trump called on the Senate to approve \"immediately\" all the elected judges he has put forward to have his place in federal courts for his life before the Democrats have been held by the House.",
+    "resumen_en": "Donald Trump called on the Senate to approve \"immediately\" all his candidates for civil service federal judges before the Democrats assumed control of the camera."
+  },
+  {
+    "title": "Conmemora Felifer 30 años del Centro Histórico de Querétaro como Patrimonio Mundial",
+    "summary": "El presidente municipal de Querétaro, Felipe Fernando Macías, conmemoró el 30 aniversario de la declaratoria del Centro Histórico de Querétaro como Patrimonio Mundial, otorgada en 1996 por la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura (UNESCO), en reconocimiento a la conservación de su traza histórica, plazas, barrios,…",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/conmemora-felifer-30-anos-centro-historico-queretaro-patrimonio-mundial-20261208-847888.html",
+    "category": "Deportes",
+    "date": "2026-12-08 11:35",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b183fe042a93.jpeg",
+    "resumen": "Querétaro conmemoró 30 años de que su Centro Histórico fuera declarado Patrimonio Mundial por la UNESCO en 1996, en reconocimiento a la conservación de su traza, sus plazas y sus barrios.",
+    "title_en": "Commemoration Fifer 30 years of the historic centre of Querétaro as World Heritage",
+    "summary_en": "The town president of Querétaro, Felipe Fernando Macías, commemorated the 30th anniversary of the declaration of the historic centre of Querétaro as a World Heritage, awarded in 1996 by the United Nations Educational, Scientific and Cultural Organization (UNESCO), in recognition of the maintenance of its historic trail, squares, neighborhoods and...",
+    "resumen_en": "He commemorated 30 years after his historic centre was declared a World Heritage by UNESCO in 1996, in recognition of the conservation of his track, his squares and his neighborhoods."
+  },
+  {
+    "title": "¡Everybody rock your body! Backstreet Boys CONFIRMA tercera fecha en CDMX",
+    "summary": "¿Cuándo son los conciertos de Backstreet Boys en la Ciudad de México? La banda llegará a la capital durante abril del próximo año con tres fechas.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/08/backstreet-boys-agrega-tercer-concierto-en-cdmx-esta-es-la-fecha-de-preventa/",
+    "category": "Estados",
+    "date": "2026-12-08 10:55",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/6deZvHc0QjoqkbWRsXhdVtKg3rY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/SRTXCWELOBAV3G3K7VZ6UIPHH4.jpg",
+    "resumen": "Nadie se va a quedar fuera del regreso de Backstreet Boys a la Ciudad de México, o al menos eso es lo que la banda quiere garantizar. Después de que la primera ronda de venta anticipada volara, el grupo integrado por A. J. McLean, Howie Dorough, Brian Littrell, Nick Carter y Kevin Richardson confirmó una tercera fecha en la capital, y la noticia cayó como un regalo anticipado para quienes crecieron coreando sus canciones en los noventa y para las nuevas generaciones que los descubrieron después.\n\nLa gira Into the Millennium llegará al Estadio GNP Seguros con tres presentaciones: el sábado 17 de abril de 2027, el domingo 18 de abril y la nueva fecha, el martes 20 de abril de 2027, con los espectáculos programados para comenzar a las 21:00 horas. La fecha elegida no es casualidad: el 20 de abril también es conocido como el Día de Backstreet Boys, así que la banda lo anunció como un día especial e invitó a todos sus fans a acudir a esa celebración. Será una noche para escuchar en vivo los himnos que los convirtieron en un fenómeno mundial, como I Want It That Way, Everybody y As Long as You Love Me, en un recinto que ya se ha vuelto la casa de los grandes conciertos en la capital.\n\nQuien quiera asegurar su lugar tendrá que estar atento a las fases de venta, porque no todas abren al mismo tiempo ni para todos. La preventa para fans, reservada a quienes son miembros de BSB Army y pagan una suscripción, comenzó el 8 de diciembre con un código especial para ingresar a través de la página oficial de la banda, donde también estarán disponibles los boletos VIP. Para quienes no tienen esa membresía, todavía hay otra oportunidad: los clientes de Banamex tendrán acceso a una preventa el 9 de diciembre de 2026 a las 14:00 horas, tiempo del centro de México. Y después llegará la venta general, el 10 de diciembre, a través de Ticketmaster, sin necesidad de contar con una membresía ni ser cliente de un banco en específico.\n\nEl costo de asistir dependerá de la ubicación dentro del Estadio GNP Seguros, con entradas que oscilan entre mil 339 y 14 mil 500 pesos, mientras que las experiencias VIP alcanzan los 24 mil 117 pesos. A esas tarifas se suma un cargo de 50 pesos por procesamiento de la compra, y los montos ya incluyen las comisiones por servicio de Ticketmaster. La recomendación es clara: tener las tarjetas listas y el reloj en mano, porque con una tercera fecha confirmada por la demanda, todo indica que los boletos para ver a una de las boy bands más queridas de todos los tiempos no van a durar mucho en taquilla.",
+    "title_en": "Everyone rock your body! Backstreet Boys CONFIRMA third date at CDMX",
+    "summary_en": "When are Backstreet Boys concerts in Mexico City? The band will get to the capital for April next year with three dates.",
+    "resumen_en": "Everyone rock your body! Backstreet Boys confirms a third date at the CDMX: the band will come to the capital during April next year with three concerts."
   },
   {
     "title": "SpaceX acelera su carrera hacia Marte, pero sus cohetes dejan una huella ambiental en las costas de México",
@@ -2299,239 +2554,5 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Guadalajara and Ferrero Roche pharmacies React to the Fan about a Worker's Retirement",
     "summary_en": "Both companies set their posture after an ex-employee denouncing his leave after returning a promotional cardboard display and netizens requested to stop buying products from the brands",
     "resumen_en": "It all started with a cardboard display and ended up at a national controversy. Farmacias Guadalajara and Ferrero de México have been reported separately after a worker's report that she claims to have been fired after posting a video about a promotional display of Ferrero Rocher. The case originated from a cardboard display that she found among the remains of Guadalajara Pharmaces, where she worked, and shown in a video of TikTok. The creator stated that she intended to use it to get his cats to play and that after demand from a brand representative, she returned the material. What seemed to be a minor misconception became a labour scandal that today is discussed throughout the Internet.\n\nThe worker reported that she had been instructed, on 3 December, to leave his place of employment as she normally did and to report to Human Resources. The following day, she stated that she was told of her leave for an alleged non-compliance with internal policies and did not explain to her what provision had been breached. He will now seek employment advice. Her version was that of an employee who returned the exhibitor, believed that the matter with the supplier had been solved and, however, remained unemployed, without a clear explanation of what rule had been violated.\n\nThe two companies set their posture but with quite different tones. Ferrero from Mexico noted that his publications about his brand's promotional display and recognized the concerns that have been generated by his case, but was quite clear: 'Ferrero did not have any participation in his decision to clear up his person,' the company stated, and added that this is an issue that lies exclusively with his employer and his employee. The company also stated that it remains committed to respecting the rights of workers, but the document does not specify when it was issued and does not give details about how she had contact with a representative to get his display back. For his part, Farmacias Guadalajara noted that she understands the concern generated by publications on social networks and reiterated her commitment to 'respect, dignity and rights' for people who are or have been part of the company.\n\nThe network explained that, out of respect for privacy, its institutional policy is to avoid making public the particular circumstances of its partners' employment relations and thus did not confirm and specifically deny the youth's version of his leave. He stated in his statement that \"employment situations have to be analysed in their integral context and not only from a social networking publication,\" and that they respect freedom of expression and say that they promote the \"responsible use\" of their facilities, uniform and institutional image, consistent with their values of respect, integrity and professionalism. He also expressed his willingness to discuss and stated that his care will be with sensitivities, responsibility and compliance with labour law. Meanwhile, the case generated a wave of reactions online: users questioned the response of the chocolatera and called for them to avoid buying their products in the Christmas season, the reviews expressed themselves in publications and in memes that they reproach withdrawing the exhibitor and the loss of employment of the young lady, and other users noted that the brand gave way to using the video as free advertising as have been done by other companies with viral situations. To date these are spontaneous calls in networks, without an organized campaign being reported, but damage to the image of both brands has been put and the question remains open: did a piece of cardboard really work?"
-  },
-  {
-    "title": "Ganan tiempo aseguradoras; Senado pospone hasta febrero reforma que regula seguros de gastos médicos mayores",
-    "summary": "Ignacio Mier confirmó que la minuta aprobada en la Cámara de Diputados no será discutida en el actual periodo ordinario",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/ganan-tiempo-aseguradoras-senado-pospone-hasta-febrero-reforma-que-regula-seguros-de-gastos-medicos-mayores/",
-    "category": "Salud",
-    "date": "2026-12-08 11:57",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/ZKCVY256N5ACDHOYCXFRCTIEJQ.jpg?auth=21b7345d06e666a76a92b4ae8f6760c7c8f72c091cc41e1ace73609463045f1c&smart=true&width=500",
-    "resumen": "Las aseguradoras ganaron tiempo: el Senado pospuso hasta febrero la reforma que regula los seguros de gastos médicos mayores, pues la minuta aprobada en Diputados no se discutirá en este periodo ordinario.",
-    "title_en": "They gain insurance time, Senate challenges reform that regulates higher health care insurance till February",
-    "summary_en": "Ignacio Mier confirmed that the minute passed by the House of Deputies will not be discussed at this regular period",
-    "resumen_en": "The insurers have earned time: The Senate has postponed until February the reform that regulates the insurance of major medical expenses, as the minute passed by deputies will not be discussed at this regular period."
-  },
-  {
-    "title": "Maquiladoras malinterpretaron el tema de la doble tributación: Claudia Sheinbaum",
-    "summary": "Sostuvo que las maquiladoras malinterpretaron las disposiciones fiscales y aclaró que las empresas que no destinan sus productos a la exportación deben pagar el IVA.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/empresas/maquiladoras-malinterpretaron-tema-doble-tributacion-claudia-sheinbaum-20261208-847887.html",
-    "category": "Economía",
-    "date": "2026-12-08 11:30",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b183e773ada2.png",
-    "resumen": "Las maquiladoras malinterpretaron el tema de la doble tributación, sostuvo Sheinbaum: las empresas que no destinan sus productos a la exportación sí deben pagar el IVA.",
-    "title_en": "Maquiladoras misinterpreted the issue of double taxation: Claudia Sheinbaum",
-    "summary_en": "He argued that maquiladoras misinterpreted fiscal provisions and clarified that companies that did not export their products have to pay VAT.",
-    "resumen_en": "The maquiladoras misinterpreted the issue of double taxation, Sheinbaum said: companies that do not put their products to export have to pay VAT."
-  },
-  {
-    "title": "Seguritech: tres décadas de innovación en infraestructura tecnológica, ciberseguridad y estándares globales",
-    "summary": "La empresa mexicana ha integrado inteligencia artificial, ciberseguridad y sistemas de monitoreo en su oferta tecnológica para responder a los nuevos desafíos de seguridad e infraestructura crítica.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/empresas/seguritech-tres-decadas-innovacion-infraestructura-tecnologica-ciberseguridad-estandares-globales-20261208-847739.html",
-    "category": "Tecnología",
-    "date": "2026-12-08 11:21",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b1741efcfc92.jpeg",
-    "resumen": "Seguritech cumple tres décadas innovando en infraestructura tecnológica, ciberseguridad y estándares globales, con inteligencia artificial y sistemas de monitoreo en su oferta.",
-    "title_en": "Resuscitech: 3 decades of innovation in technological infrastructure, cyber security and global standards",
-    "summary_en": "The Mexican company has integrated artificial intelligence, cyber security and monitoring systems into its technological offer to meet new challenges of security and critical infrastructure.",
-    "resumen_en": "Resuretech's three decades of innovation in technological infrastructure, cyber security and global standards with artificial intelligence and monitoring systems in its offer."
-  },
-  {
-    "title": "Las apps mexicanas siguen rezagadas en su propio mercado",
-    "summary": "En 2025, el mercado de apps en México creció 9.5% y generó 3,110 millones de dólares, mientras que los desarrolladores nacionales captaron cerca de 7% de las descargas locales, la menor proporción entre los 23 mercados analizados por Centro-i.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/tecnologia/apps-mexicanas-siguen-rezagadas-propio-mercado-20261208-847885.html",
-    "category": "Economía",
-    "date": "2026-12-08 11:15",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/09/08/6aa0662780d50.webp",
-    "resumen": "El mercado de apps en México creció 9.5% en 2025 y generó 3 mil 110 millones de dólares, pero los desarrolladores nacionales captaron apenas cerca del 7% de las descargas, la menor proporción entre 23 mercados.",
-    "title_en": "The Mexican apps are still lagging behind their own market",
-    "summary_en": "In 2025, Mexico's Apps market grew by 9.5% and generated $3.110 million while national developers caught about 7% of local downloads, the lower share of the 23 markets analysed by Central-i.",
-    "resumen_en": "The Apps market in Mexico grew by 9.5% in 2025 and generated 3 billion dollars, but national developers barely caught about 7% of the downloads, the lowest share among 23 markets."
-  },
-  {
-    "title": "EY prevé que el gasto en IA lleve a empresas en México a combinar modelos",
-    "summary": "EY anticipa que en 2027 las empresas en México prestarán mayor atención al gasto en tokens, buscando reducir su factura de inteligencia artificial al asignar cada tarea al modelo adecuado según su costo y capacidad.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/tecnologia/ey-preve-gasto-ia-lleve-empresas-mexico-combinar-modelos-20261208-847884.html",
-    "category": "Tecnología",
-    "date": "2026-12-08 11:03",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/16/6a5997bbd93f9.jpeg",
-    "resumen": "EY prevé que en 2027 el gasto en inteligencia artificial lleve a las empresas en México a combinar modelos, asignando cada tarea al adecuado según su costo y capacidad para reducir su factura.",
-    "title_en": "EY expects IA spending to lead companies in Mexico to combine models",
-    "summary_en": "EY anticipates that by 2027 companies in Mexico will pay more attention to tokens spending, seeking to reduce their artificial intelligence bill by assign each task to the appropriate model according to its cost and capacity.",
-    "resumen_en": "EY expects that by 2027 artificial intelligence spending will lead companies in Mexico to combine models, with each task assigned to them according to their cost and capacity to reduce their bills."
-  },
-  {
-    "title": "IMSS endurece revisión en pensiones: implicaciones para los actuales y futuros jubilados",
-    "summary": "El IMSS tiene, desde el 3 de diciembre, mayores facultades y herramientas para analizar y detectar posibles inconsistencias en las solicitudes de pensión e incluso para modificar o revocar aquellas que otorgó previamente.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/finanzaspersonales/imss-endurece-revision-pensiones-implicaciones-actuales-futuros-jubilados-20261208-847517.html",
-    "category": "Economía",
-    "date": "2026-12-08 11:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2021/08/01/66e8c6f5a8bd0.r_d.802-472-0.jpeg",
-    "resumen": "El IMSS tiene, desde el 3 de diciembre, mayores facultades y herramientas para analizar y detectar posibles inconsistencias en las solicitudes de pensión, e incluso para modificar o revocar las que ya otorgó.",
-    "title_en": "IMSS tightens pension review: implications for current and future retirement",
-    "summary_en": "The IMSS has, as of 3 December, more powers and tools to analyse and detect potential inconsistencies in pension applications and even to modify or revoke those previously awarded.",
-    "resumen_en": "The IMSS has been with an increased power and tools as of 3 December to analyse and detect potential inconsistencies in pension claims and even to modify or revoke those that have been awarded."
-  },
-  {
-    "title": "México protege seis redes satelitales ante las pruebas de Starlink",
-    "summary": "La Comisión Reguladora de Telecomunicaciones estableció que las operaciones experimentales de la compañía de Elon Musk no deberán limitar los derechos satelitales del Estado mexicano ni generar interferencias perjudiciales al Gran Telescopio Milimétrico.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/empresas/mexico-protege-seis-redes-satelitales-pruebas-starlink-20261208-847883.html",
-    "category": "Ciencia",
-    "date": "2026-12-08 10:58",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/09/28/6abafccd895fe.png",
-    "resumen": "México le puso condiciones claras a Starlink antes de dejarla probar sus nuevas tecnologías en el cielo mexicano, y el mensaje de fondo es que el espacio también se defiende con reglas. La Comisión Reguladora de Telecomunicaciones autorizó a la empresa de Elon Musk a experimentar con frecuencias de 17.3 a 17.7 GHz y con diversos segmentos entre los 92 y los 114.25 GHz, pero con una advertencia que no admite interpretaciones: esas pruebas no deberán limitar los derechos del Estado mexicano sobre sus redes satelitales ni estorbar a la ciencia que se hace desde territorio nacional.\n\nLas redes que México busca proteger son seis y tienen nombre propio: MEX01SUR, MEX-TDH1, QUETZSAT-77, QUETZSAT-77 TTC, MEX02SUR y MEX02NTE. Todas están registradas ante la Unión Internacional de Telecomunicaciones, y la autorización, notificada a la compañía estadounidense el 19 de octubre de 2026, establece que las operaciones experimentales de Starlink no deberán limitar los derechos de México respecto de sus adjudicaciones nacionales, identificadas en el Plan de los Apéndices 30 y 30A del Reglamento de Radiocomunicaciones. Si la situación regulatoria internacional de esas redes llegara a cambiar, la empresa deberá sujetarse a las medidas técnicas y de coordinación que correspondan para evitar interferencias perjudiciales. Además, cuando experimente con frecuencias de 17.3 a 17.7 GHz, Starlink no podrá reclamar protección frente a las asignaciones del Servicio de Radiodifusión por Satélite, conforme a las disposiciones internacionales aplicables.\n\nLa autorización va más allá de una sola prueba. Starlink también consiguió permiso para experimentar durante dos años con tecnología Direct-to-Device en la banda de 1.9 GHz, lo que le permitirá probar la conectividad satelital directa con hasta 15 mil teléfonos celulares de usuarios de operadores móviles en 15 estados del país. Y obtuvo además una autorización por un año para experimentar con frecuencias de 17 GHz y superiores a los 100 GHz, con el propósito de evaluar nuevas capacidades de transporte de datos entre su constelación de satélites y cinco estaciones terrenas en territorio mexicano. Es decir, no se trata de un experimento aislado, sino de una puerta de entrada para probar servicios que podrían cambiar la forma en que millones de personas se conectan, sobre todo donde hoy no llega la red terrestre.\n\nPero hay una parte de esta historia que no tiene que ver con el negocio, sino con la ciencia. La incursión de Starlink en frecuencias superiores a los 92 GHz motivó obligaciones específicas para proteger las actividades de investigación científica en México, porque varios segmentos del espectro autorizados a la empresa coinciden con el rango de operación del Gran Telescopio Milimétrico. La compañía deberá adoptar medidas técnicas para evitar interferencias perjudiciales a ese instrumento y al servicio de radioastronomía, y si llegara a generarlas, tendrá que actuar de inmediato: reducciones de potencia, modificaciones de parámetros técnicos o incluso la suspensión de sus transmisiones. Y si las operaciones se suspenden, su reanudación quedará sujeta a que la Comisión determine que las medidas adoptadas resuelven las interferencias y garantizan el funcionamiento de los servicios involucrados. En el fondo, México le dice a una de las empresas más poderosas del mundo que puede probar el futuro desde su cielo, siempre y cuando no apague ni las señales del Estado ni los oídos con los que el país escucha el universo.",
-    "title_en": "Mexico protects 6 satellite networks from Starlink's tests",
-    "summary_en": "The Telecommunications Regulation Commission established that the pilot operations of the company of Elon Musk should not restrict the satellite rights of the Mexican state or generate harmful interference with the Gran Telescope Militeter.",
-    "resumen_en": "Mexico put clear conditions to Starlink before letting her try his new technologies in the Mexican sky, and the bottom line message is that space also stands up with rules. The Commission for Telecommunications authorized the company of Elon Musk to conduct an examination with frequencies from 17.3 to 17.7 GHz and with different segments between the 92 and the 114.25 GHz but with a warning that cannot be interpreted: these tests should not restrict the rights of the Mexican State to its satellite networks or obstruct science from national territory.\n\nThe networks that Mexico aims to protect are 6 and have its own name: MEX01SUR, MEX-TDH1, QUETZSAT-77, QUETZSAT-77 TTC, MEX02SUR and MEX02NTE. They are all registered with the International Telecommunication Union and the authorisation, notified to the US company on October 19, 2026, lays down that Starlink's experimental operations shall not restrict Mexico's rights with respect to its national awards as identified in the Appendices 30 and 30A Plan of the Radio Regulations. If the international regulatory status of these networks changes, the company shall be subject to appropriate technical and coordinating measures to avoid harmful interference. Furthermore, if you experience frequencies from 17.3 to 17.7 GHz, Starlink will be unable to claim protection from satellite broadcasting service assignments as required by applicable international provisions.\n\nThe authorization goes beyond a single test. Starlink also got permission to experiment for two years with Direct-to-Device technologies in the 1.9 GHz band, enabling you to test direct satellite connectivity with up to 15,000 mobile operator users in 15 states of the country. He also obtained an authorisation for a year to experiment with frequencies of 17 GHz and more than 100 GHz with the aim of evaluating new data transport capabilities between his constellation of satellites and five ground stations on Mexican territory. That is to say, this isn't an isolated experiment but an entrance door to prove services that could change how millions of people connect, especially where today's ground network doesn't come.\n\nBut there's a part of this story that doesn't have anything to do with business but with science. Starlink's incursion at frequencies above 92 GHz resulted in specific obligations to protect scientific research activities in Mexico, as several segments of the spectrum authorized to the company coincide with the operation range of the Grand Militetric Telescope. The company will have to take technical measures to avoid interference with that instrument and with the radio astronomy service and if they have been generated, they will have to act at once: power reductions, modifications of technical parameters or even suspension of their transmission. And if operations are suspended, their resumption will be subject to a Commission decision that the measures taken will resolve interference and guarantee the functioning of the services concerned. At bottom, Mexico tells one of the most powerful companies in the world that it can prove the future from its sky, as long as it doesn't put out the state's signs and the ears with which the country hears the universe."
-  },
-  {
-    "title": "¿Debes pagar ISR por el dinero heredado de una afore? Esto decidió la Suprema Corte",
-    "summary": "La Suprema Corte estableció una jurisprudencia que equipara los recursos de una cuenta de afore de un trabajador fallecido como un legado, lo que tiene implicaciones fiscales positivas.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/finanzaspersonales/debes-pagar-isr-dinero-heredado-afore-esto-decidio-suprema-corte-20261208-847743.html",
-    "category": "Economía",
-    "date": "2026-12-08 10:55",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b174baf63999.jpeg",
-    "resumen": "Hay preguntas que duelen dos veces: primero por la pérdida y después por el trámite. Una de ellas persiguió durante casi cuatro años a la viuda de un trabajador fallecido, a quien en 2022 le entregaron los ahorros de la cuenta de afore de su esposo y el Servicio de Administración Tributaria le retuvo una parte por concepto de Impuesto Sobre la Renta. Ella consideró que ese cobro era indebido y lo impugnó ante los tribunales, y así comenzó un debate legal y fiscal que llegó hasta la Suprema Corte de Justicia de la Nación: ¿deben los beneficiarios pagar ISR por recibir los recursos para el retiro de un trabajador fallecido?\n\nLa respuesta de la Corte fue que no. El máximo tribunal resolvió que los recursos de una cuenta de afore están exentos de impuestos porque pueden compararse a un legado, es decir, a una herencia. El caso llegó a la Corte por una contradicción entre dos tribunales: uno señaló que esos recursos están exentos, ya que pueden equipararse a una herencia o legado según el artículo 93, fracción XXII de la Ley del Impuesto sobre la Renta; el otro juzgado, en cambio, declaró que solo adquieren ese carácter cuando están en un testamento y que, de lo contrario, sí serían sujetos del impuesto. Tras la votación, la Corte oficializó la primera postura a través de una jurisprudencia publicada el 20 de noviembre de 2026 en el Semanario Judicial de la Federación, y obligatoria desde el 23 de noviembre.\n\nEl criterio jurídico es contundente: los recursos económicos de una persona trabajadora fallecida que provienen de su cuenta individual del Sistema de Ahorro para el Retiro, entregados a la persona beneficiaria, constituyen ingresos exentos del impuesto sobre la renta porque son equiparables materialmente a los recursos provenientes de legados. Abimael Zavala Martínez, abogado experto en materia fiscal, explicó que un legado consiste en que una cantidad de dinero o un bien pueda transmitirse directamente a una persona como parte de su patrimonio, y que la Corte equiparó el ahorro del trabajador con esa figura jurídica. Al reconocerse esa cualidad, entra en juego la exención del pago de impuestos que establece la ley. Esto es muy beneficioso para quien recibe el dinero, porque no tiene que pagar ISR por esos recursos, señaló el abogado.\n\nPero la decisión también resolvió una duda que angustia a muchas familias: ¿qué pasa si el titular de la cuenta no designó a un beneficiario ni dejó un testamento que diga quién es su heredero? La publicación de la Corte refiere que la designación de un beneficiario cumple una función materialmente análoga a la de un legado, pues permite que una persona determinada reciba, con motivo del fallecimiento de otra, un bien o derecho individualizado. Sin embargo, reconoce que la falta de ese nombramiento no debe considerarse suficiente ni determinante para negar la exención, ya que puede generar un trato inequitativo. En esos casos, lo que procede es una sucesión intestamentaria o legítima para designar a los herederos, quienes no tendrán que pagar ningún impuesto para recibir los ahorros para el retiro. Los ingresos que percibe un heredero, derivados de una sucesión, están exentos de contribuciones conforme a las disposiciones de la Ley del Impuesto sobre la Renta, explicó el especialista. Durante el proceso, los familiares deben comprobar su vínculo, ya sea con el acta de matrimonio en el caso de un cónyuge, o con el acta de nacimiento en el caso de los hijos, y la sucesión puede hacerse a través de un notario o de un juzgado. Para miles de familias, la jurisprudencia no es solo un criterio técnico: es la certeza de que el ahorro de toda una vida de trabajo llegará completo a quienes más lo necesitan.",
-    "title_en": "Do you have to pay RSI for the money inherited from an hour? That's what the Supreme Court decided",
-    "summary_en": "The Supreme Court established a case law that equates the appeals of an apand account of a deceased worker as a legacy, with positive fiscal implications.",
-    "resumen_en": "There are questions that hurt twice: first by loss and then by procedure. One of them chased for nearly four years the widow of a dead worker, to whom in 2022 they gave his husband's money and his share of his income tax was retained by the Tax Administration Service. She felt that this collection was bad and challenged him before the courts and so began a legal and fiscal debate that reached the Supreme Court of Justice of the Nation: should the beneficiaries pay RSI for receiving the remedies for retirement of a dead worker?\n\nThe Court's answer was no. The highest court ruled that an Afore account's resources are tax-free because they can be compared to a legacy, that is, an inheritance. The case came to the Court because of a contradiction between two courts: one stated that these remedies are exempt as they can be equal to an inheritance or legacy under Section 93, Section XXII of the Income Tax Act and the other court stated that they only gain that character while they are in a will and otherwise they would be subject to tax. Following the vote, the Court formalised its first position through a case law published on 20 November 2026 at the Federation's Judicial Semanary and binding from 23 November.\n\nThe legal criterion is clear: the financial resources of a dead worker that come from his or her individual account of the Retirement Savings System, given to the recipient person, are income-free income as they are materially equal to resources from legates. Abimael Zavala Martínez, an expert lawyer for tax matters, explained that a legacy was that a quantity of money or an asset could be referred directly to a person as part of his or her property and that the Court had put the worker's saving with that figure. That quality was recognized and the tax exemption established by law came into play. That's very beneficial to whoever gets the money, because you don't have to pay RSI for these resources, the lawyer said.\n\nBut the decision also solved a doubt that angered many families: what if the account holder did not select a recipient or leave a will to say who his heir was? The Court's publication referred to the fact that the designation of a recipient had a materially similar role to that of a legacy, as it allowed a person to have an individualised good or right as a result of his death. It recognizes, however, that the lack of such an appointment should not be regarded as sufficient or determinant to deny an exemption as it can lead to unequal treatment. In these cases, what is appropriate is an internal or legitimate succession to designate heiors, who will have to pay no tax to receive retirement savings. The income earned by an heir from a succession is exempt from contributions under the provisions of the Income Tax Act, the specialist explained. During the proceedings, family members have to check their link, whether with a marriage report for a spouse or with a birth report for their children and their succession can be through a notary or a court. For thousands of families, jurisprudence isn't just a technical criterion: it's the certainty that saving a whole working life will be complete to those who need it most."
-  },
-  {
-    "title": "CAMe mantiene fase 1 de contingencia ambiental y Doble Hoy No Circula en el Valle de México",
-    "summary": "La Comisión Ambiental de la Megalópolis (CAMe) decidió mantener este martes la fase 1 de contingencia ambiental por ozono y el Doble Hoy No Circula, ante la persistencia de contaminantes en el ambiente de la Zona Metropolitana del Valle de México (ZMVM).",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/politica/came-mantiene-fase-1-contingencia-ambiental-doble-hoy-circula-valle-mexico-20261208-847882.html",
-    "category": "Economía",
-    "date": "2026-12-08 10:53",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/03/12/69b35712c2e83.png",
-    "resumen": "La Comisión Ambiental de la Megalópolis decidió mantener este martes la fase 1 de contingencia ambiental por ozono y el Doble Hoy No Circula en el Valle de México, ante la persistencia de la contaminación.",
-    "title_en": "Caime keeps phase 1 of environmental contingency and Double Today No Circulates in the Valle de México",
-    "summary_en": "The Megalópolis Environmental Commission (Caime) decided to maintain phase 1 of environmental contingency by ozone and the Double Today No Circula, with persistent pollutants in the environment of the Metropolitan Zone of Mexico's Valle (ZMVM).",
-    "resumen_en": "The Megalópolis Environmental Commission decided to maintain phase 1 of an environmental ozone contingency and the Double Today No Circulates in the Valle de México, with the persistence of pollution."
-  },
-  {
-    "title": "Depreciación le ‘respira en la nuca’ al peso: Tipo de cambio, cerca de brincar a las 20 unidades",
-    "summary": "El dólar se vende por arriba de los 20 pesos en ventanillas bancarias, mientras que los analistas de la Encuesta Citi empeoran sus pronósticos para el tipo de cambio en 2026 y 2027.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/mercados/2026/12/08/peso-dolar-tipo-de-cambio-precio-hoy-8-de-diciembre-de-2026/",
-    "category": "Economía",
-    "date": "2026-12-08 10:43",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ugFnjeySoD_Fnkkt3DzuaYQ5SyM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/QJYONFCSFJE7XCACLC37ISQCMQ.png",
-    "resumen": "La depreciación le respira en la nuca al peso: el dólar se vende por arriba de los 20 pesos en ventanillas bancarias y los analistas empeoran sus pronósticos para el tipo de cambio en 2026 y 2027.",
-    "title_en": "Depreciation of \"breathing at the back of his head 'to his weight: Type of exchange, close to bouncing at 20 units",
-    "summary_en": "The dollar is sold up to 20 pesos at bank windows while analysts from the Citi Survey worse their forecasts for the exchange rate in 2026 and 2027.",
-    "resumen_en": "Depreciation breathes at his back to his weight: the dollar's selling up to 20 pesos at his bank window and analysts worse his forecasts for his exchange rate in 2026 and 2027."
-  },
-  {
-    "title": "¿Cómo usan las startups mexicanas la IA?",
-    "summary": "¿Qué trabajo vale la pena automatizar cuando estás construyendo una empresa? En este episodio de Futuro 2050, Rodrigo Riquelme conversa con emprendedores mexicanos sobre cómo incorporan la inteligencia artificial a sus negocios y qué necesitan comprobar antes de invertir más. Nowports ya empezó a automatizar parte del trabajo de cotizar envíos. Aquacalli…",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/podcasts/startups-mexicanas-ia-20261208-847881.html",
-    "category": "Tecnología",
-    "date": "2026-12-08 10:42",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/11/05/690baabe2eee9.png",
-    "resumen": "¿Qué trabajo vale la pena automatizar cuando estás construyendo una empresa? En este episodio, emprendedores mexicanos conversan sobre cómo usan la inteligencia artificial en sus startups.",
-    "title_en": "How do Mexican startups use IA?",
-    "summary_en": "What work's worth automating while you're building a company? In this episode of Future 2050, Rodrigo Riquelme converts with Mexican entrepreneurs about how they integrate artificial intelligence into their businesses and what they need to check before investing more. Nowports has already begun to automate some of the work of quote shipments. Aquacalli...",
-    "resumen_en": "What work's worth automating while you're building a company? In this episode, Mexican entrepreneurs discuss how they use artificial intelligence in their startups."
-  },
-  {
-    "title": "Ferrero perdió una oportunidad de marketing y terminó entre reclamos por un despido en Farmacias Guadalajara",
-    "summary": "Una broma con un exhibidor de Ferrero en TikTok terminó en una denuncia contra Farmacias Guadalajara. Las críticas ya alcanzan a las dos empresas.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/mercadotecnia/2026/12/08/ferrero-rocher-despido-farmacia-guadalajara-que-paso",
-    "category": "Economía",
-    "date": "2026-12-08 10:35",
-    "image": "https://cdn-3.expansion.mx/dims4/default/7b23c17/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F34%2Ffd%2Fca0fbfc846b4b322bf0bf03b1700%2Fferrero-rocher-exhibidor-farmacias-guadalajara.jpg",
-    "resumen": "Una broma con un exhibidor de Ferrero en TikTok terminó en una denuncia contra Farmacias Guadalajara: las críticas ya alcanzan a las dos empresas.",
-    "title_en": "Ferrero lost a marketing opportunity and ended up with claims for a dismissal at Guadalajara Farms",
-    "summary_en": "A joke with a Ferrero Exhibitor at TikTok ended up with a complaint against Farms Guadalajara. The challenges have reached both companies.",
-    "resumen_en": "A joke with a Ferrero Exhibitor at TikTok ended up with a complaint about Guadalajara pharmacies: the challenges have reached both companies."
-  },
-  {
-    "title": "Sheinbaum niega que maquiladoras tendrán que pagar doble IVA: ‘Se malinterpretó’",
-    "summary": "¿Las maquiladoras tendrán que pagar doble IVA? Claudia Sheinbaum negó que la resolución de la Suprema Corte implique un nuevo cobro para estas empresas.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/08/claudia-sheinbaum-mananera-temas-hoy-8-de-diciembre-de-2026-en-vivo/",
-    "category": "Economía",
-    "date": "2026-12-08 10:32",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/_6BSRvjWe6bFQPVKWeuFv1ZKJdY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/FKZ52GE4IVCO5LYBY6BDWDIGZI.png",
-    "resumen": "Cada mañana, antes de que la ciudad termine de despertar, Palacio Nacional se convierte en el centro de la conversación pública del país. La conferencia matutina de la presidenta Claudia Sheinbaum, la mañanera, es el espacio donde el gobierno fija la agenda del día, responde preguntas de la prensa y anuncia decisiones que después se discuten en oficinas, redes sociales y sobremesas de todo México. La edición de este martes 8 de diciembre sigue esa misma lógica: un repaso en vivo de los temas que la mandataria pone sobre la mesa, con las preguntas de los reporteros y las respuestas que van marcando el pulso de la jornada. Para millones de personas, lo que se dice en ese salón es la primera noticia del día y el punto de partida de los debates que ocuparán las horas siguientes.\n\nSeguir la mañanera en vivo se ha vuelto un hábito para quienes quieren enterarse de primera mano de lo que ocurre en el gobierno federal. Ahí se han anunciado programas sociales, se han explicado reformas, se han dado cifras de seguridad y economía, y también se han respondido críticas de la oposición y de los medios. No es solo una rueda de prensa: es el principal canal de comunicación directa entre la Presidencia y la ciudadanía, y por eso cada frase, cada dato y cada anuncio se analiza al momento. La transmisión en directo permite ver el tono, el contexto y los matices que luego se pierden en los resúmenes, y permite distinguir entre lo que el gobierno anuncia y lo que los reporteros logran preguntar.\n\nLa cita de hoy llega en un momento cargado de temas. El país discute el aumento al salario mínimo, los acuerdos de seguridad con Estados Unidos, la situación del campo y el ganado, y los preparativos de fin de año, entre muchos otros asuntos que forman parte de la agenda nacional. En ese contexto, lo que se diga desde el salón de Palacio Nacional puede anticipar decisiones o aclarar posiciones del gobierno frente a los debates de la semana. Por eso conviene estar atento no solo a los anuncios, sino también a las preguntas que hacen los periodistas, porque muchas veces revelan las preocupaciones que están en la calle y que no aparecen en los comunicados oficiales.\n\nPara quienes no pueden ver la transmisión completa, el seguimiento minuto a minuto es la mejor manera de no perderse nada. Ahí quedan registrados los temas tratados, las frases más relevantes y los anuncios concretos, en el orden en que ocurrieron, para que cada persona pueda consultar lo que le interesa sin tener que ver las dos horas completas. La mañanera de este martes es, como cada día, una ventana abierta al gobierno en tiempo real: un espacio para informarse, para contrastar y para formarse una opinión propia sobre lo que se decide en el país, con la información de primera mano y sin intermediarios.",
-    "title_en": "Claudia Sheinbaum's' morning 'conference today, 8 December: Follow her here live",
-    "summary_en": "These were the themes of Sheinbaum's morning this Tuesday, December 8.",
-    "resumen_en": "Each morning, before the town ends awaking, National Palace became the centre of public conversation with the country. The morning conference of President Claudia Sheinbaum, the morning, is the place where the government sets the agenda for the day, answers questions from the press and announces decisions that are later discussed at office and social networks and across Mexico. The issue of Tuesday 8 December follows that same logic: a live review of the issues that the Mandataria puts on the table with the questions of the journalists and the answers that are marking the pulse of the day. For millions of people, what's been said in that living room is the first news of the day and the starting point for the discussions that will be held next few hours.\n\nFollowing the morning live has become a habit for those who wish to get first-hand information about what's happening in the federal government. Social programs have been announced, reforms have been explained, security and economic figures have been given and opposition and media challenges have been responded to. It's not just a press conference: it's the main channel of direct communication between the Presidency and the public, and so every sentence, every data and every announcement is analysed at the moment. The live broadcast allows you to see the tone, context and nuances that are later lost in the abstracts and allows you to distinguish between what the government announces and what journalists get to ask.\n\nToday's date arrives at a time filled with themes. The country challenges an increase to the minimum wage, security agreements with the United States, the rural and livestock situation and year-end preparations, among many other matters that are part of the national agenda. In that context, what we say from the National Palace Hall can anticipate decisions or clear up government positions with respect to the discussions of the week. That's why we have to care about them and about them. That's why we have to pay attention to them. That's why we have to pay attention to them.\n\nFor those who cannot see complete transmission, minute to minute monitoring is the best way to avoid missing anything. That's how they have been and how they have been and how they have been and how they have been and how they have been and how they have been. The morning of this Tuesday is, as every day, an open window to the government in real time: a space to information, to contrast and to form an opinion of its own about what is decided in the country with first-hand information and without intermediaries."
-  },
-  {
-    "title": "‘Hay nepotismo en eso’: Sheinbaum ‘reprueba’ que Mariana Rodríguez busque gubernatura de Nuevo León",
-    "summary": "Sheinbaum cuestionó las aspiraciones de Mariana Rodríguez para gobernar Nuevo León y señaló que no está de acuerdo con que un familiar suceda a otro en un cargo público.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/08/hay-nepotismo-en-eso-sheinbaum-reprueba-que-mariana-rodriguez-busque-gubernatura-de-nuevo-leon/",
-    "category": "Estados",
-    "date": "2026-12-08 10:28",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/WJ5yH8f3ZkcMxdy-pd9cxq6KFPY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/7LVK6Z2Y7NF3PBGLTRMLFYB2SY.png",
-    "resumen": "'Hay nepotismo en eso': Sheinbaum 'reprobó' que Mariana Rodríguez busque la gubernatura de Nuevo León y señaló que no está de acuerdo con que un familiar suceda a otro en un cargo público.",
-    "title_en": "'There's nepotism about that ': Sheinbaum' reproves' that Mariana Rodriguez looks for Nuevo León governorate ature",
-    "summary_en": "Sheinbaum questioned Mariana Rodriguez's aspirations to govern Nuevo León and noted that she does not agree with a relative passing another person into public office.",
-    "resumen_en": "'There's nepotism about that ': Sheinbaum' refused 'that Mariana Rodriguez looks for Nuevo León's governorate and says she doesn't agree with a relative passing another person into public office."
-  },
-  {
-    "title": "Oye Cracks | Inversión industrial en México: ¿dónde están las oportunidades?",
-    "summary": "¿Qué oportunidades y retos enfrenta el mercado inmobiliario industrial en México? En este episodio de Oye.Cracks, Maribel Gaytán, de Cushman & Wakefield, analiza el impacto del nearshoring, las tendencias de inversión y los factores que definirán la competitividad industrial del país. ¡No te lo pierdas!",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/podcasts/oye-cracks-inversion-industrial-mexico-oportunidades-20261208-847879.html",
-    "category": "Economía",
-    "date": "2026-12-08 10:26",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b182f8b8d1a2.png",
-    "resumen": "¿Qué oportunidades y retos enfrenta el mercado inmobiliario industrial en México? En este episodio se analiza el impacto del nearshoring en la inversión industrial del país.",
-    "title_en": "Hey Crack.124 Industrial Investment in Mexico: where are the opportunities?",
-    "summary_en": "What opportunities and challenges are faced with the industrial housing market in Mexico? In this episode of Oy.Cracks, Maribel Gaytan, from Cushman & Wakefield, analyzes the impact of the challenges, investment trends and factors that will define the country's industrial competitiveness. Don't miss it!",
-    "resumen_en": "What opportunities and challenges are faced with the industrial housing market in Mexico? That episode analyzes the impact of neartering on the country's industrial investment."
-  },
-  {
-    "title": "El dólar roza los 20 pesos y las bolsas suben en el arranque de la Fed",
-    "summary": "El peso mexicano se depreció llevando la paridad a 19.95 por dólar antes de moderar su avance. La Bolsa Mexicana ganó 0.65%, con Peñoles y Carso entre las mayores alzas, mientras las tecnológicas subieron en Wall Street.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/mercados/2026/12/08/tipo-cambio-20-pesos-dolar-bolsas-suben-arranque-fed",
-    "category": "Tecnología",
-    "date": "2026-12-08 10:24",
-    "image": "https://cdn-3.expansion.mx/dims4/default/e17213a/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F1e%2F5b%2F2c7b61ab40bb9815813713014bf1%2Ftipo-de-cambio-20-pesos-por-dolar.jpeg",
-    "resumen": "El peso mexicano se depreció y llevó la paridad a 19.95 por dólar antes de moderar su avance, mientras la Bolsa Mexicana ganó 0.65% y las tecnológicas subieron en Wall Street.",
-    "title_en": "The dollar pounding up the 20 pesos and the bags up at Fed's start",
-    "summary_en": "The Mexican peso depreciated with parity at 19.95 dollars before moderate progress. The Mexican Stock Exchange earned 0.65% with Peñoles and Carso among the highest elevations while technologies went up at Wall Street.",
-    "resumen_en": "The Mexican weight was depreciated and brought parity to 19.95 dollars before moderate its advance while the Mexican Stock Exchange earned 0.65% and technologies went up on Wall Street."
-  },
-  {
-    "title": "Doble Hoy No Circula este martes",
-    "summary": "Las autoridades locales y federales continuarán con el monitoreo de las condiciones meteorológicas en la Zona Metropolitana del Valle de México y emitirán un reporte actualizado a las 10:00 horas del martes 8 de diciembre.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/videos/doble-hoy-circula-martes-20261208-847878.html",
-    "category": "Economía",
-    "date": "2026-12-08 10:17",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b182d0cda510.webp",
-    "resumen": "Doble Hoy No Circula este martes: las autoridades locales y federales continuarán con el monitoreo de las condiciones meteorológicas en la Zona Metropolitana del Valle de México y emitirán un reporte actualizado a las 10:00 horas del martes 8 de diciembre.",
-    "title_en": "Double Today No Circulates this Tuesday",
-    "summary_en": "Local and federal authorities will continue monitoring the weather conditions in Mexico's Valle Metropolitan Zone and will issue an updated report at 10 a.m. on Tuesday, 8 December.",
-    "resumen_en": "Double Today No Circulates this Tuesday: local and federal authorities will continue monitoring the weather conditions in Mexico's Valle Metropolitan Zone and will issue an updated report at 10: 00 p.m. on Tuesday, December 8."
-  },
-  {
-    "title": "Sector financiero en México apuesta por la transición climática",
-    "summary": "En México, bancos, afores y casas de bolsa acuerdan impulsar inversiones sostenibles y medir sus impactos",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/los-especiales/sector-financiero-mexico-apuesta-transicion-climatica-20261208-847756.html",
-    "category": "Medio Ambiente",
-    "date": "2026-12-08 10:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b17541d7c9dc.jpeg",
-    "resumen": "El sector financiero en México apuesta por la transición climática: bancos, afores y casas de bolsa acuerdan impulsar inversiones sostenibles y medir sus impactos.",
-    "title_en": "Mexico's financial sector challenges climate transition",
-    "summary_en": "In Mexico, banks, interested parties and stockmarkets agree to boost sustainable investment and measure its impact",
-    "resumen_en": "The financial sector in Mexico aims at climate transition: banks, care and stockmarkets agree to boost sustainable investment and measure its impact."
   }
 ];
