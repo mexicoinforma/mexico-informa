@@ -7,7 +7,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-07 22:32",
     "image": "https://www.infobae.com/resizer/v2/FADTA7Y6LZEJFES2I7DQJ27BXA.png?auth=9ec8a7056214ac445d41c06308f3263741e1ca0c09363b08535b2589c4fc049d&smart=true&width=1920&height=1080",
-    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen": "Antes de salir este martes 8 de diciembre, checa cómo pinta el día en Mazatlán: el pronóstico trae la temperatura y la probabilidad de lluvia para que planees sin sorpresas."
   },
   {
     "title": "Previsión meteorológica del clima en Ecatepec para este martes 8 de diciembre",
@@ -17,7 +18,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-07 22:32",
     "image": "https://www.infobae.com/resizer/v2/FX6332MQ2FGB3PWRU2BGD6TNGA.png?auth=d39486afde159e5feac8cad4c720549ff9e7a4b49acbd607a3af99a07b7343b2&smart=true&width=1920&height=1080",
-    "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees"
+    "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees",
+    "resumen": "Si vives en Ecatepec, este es el pronóstico para este martes 8 de diciembre: temperatura, lluvia y todo lo que necesitas saber antes de salir de casa."
   },
   {
     "title": "Clima en Cancún: la previsión meteorológica para este 8 de diciembre",
@@ -27,7 +29,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-07 22:31",
     "image": "https://www.infobae.com/resizer/v2/4AL5PWA3E5DI7EPR6JF6Z3NAPI.png?auth=06fddb4478a20df16db0ad60d3fdd8dbc108d20b776716821e510833dd830488&smart=true&width=1920&height=1080",
-    "summary_en": "The highest temperature in Mexico was that of 6 July 1966, as the thermometer increased to 58.5 degrees"
+    "summary_en": "The highest temperature in Mexico was that of 6 July 1966, as the thermometer increased to 58.5 degrees",
+    "resumen": "Cancún amanece con su pronóstico listo para este 8 de diciembre: revisa la temperatura y las condiciones del día antes de armar tus planes."
   },
   {
     "title": "Temperaturas en Culiacán Rosales: prepárate antes de salir de casa",
@@ -37,7 +40,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 22:19",
     "image": "https://www.infobae.com/resizer/v2/LKSZU72PPFBCNCTAN3EYUOSYGY.png?auth=29194d3058a3a50b319665d1a0255e537b3615c5182dc01a963d82465b089c6b&smart=true&width=1920&height=1080",
-    "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees"
+    "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees",
+    "resumen": "Prepárate antes de salir en Culiacán: aquí está el pronóstico de temperaturas para este martes, con lo que se espera durante el día en la capital sinaloense."
   },
   {
     "title": "Clima en Acapulco de Juárez: conoce el pronóstico y prepárate antes de salir",
@@ -47,7 +51,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-07 22:18",
     "image": "https://www.infobae.com/resizer/v2/G7ZVMA422RFDPEEGA5U4YF3EMI.png?auth=3de95826ae9621998688bbc0c3309c929c97664b2b9e90f7ffbcf203345e65fe&smart=true&width=1920&height=1080",
-    "summary_en": "The lowest temperature in the country was that of 27 December 1997, when the thermometer decreased to -25 degrees"
+    "summary_en": "The lowest temperature in the country was that of 27 December 1997, when the thermometer decreased to -25 degrees",
+    "resumen": "Acapulco te espera con su pronóstico para este martes 8 de diciembre: conoce la temperatura y la probabilidad de lluvia antes de salir."
   },
   {
     "title": "Mérida: el pronóstico del tiempo para este 8 de diciembre",
@@ -57,7 +62,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 22:18",
     "image": "https://www.infobae.com/resizer/v2/Y3FNBVBOPNCKHFJZL3AKLI6QMQ.png?auth=431ffac8602fbcd8a81416d98289ddb0a10edce449d0c18c397017b1b5216c8b&smart=true&width=1920&height=1080",
-    "summary_en": "The lowest temperature in the country was that of 27 December 1997, as the thermometer declined to -25 degrees"
+    "summary_en": "The lowest temperature in the country was that of 27 December 1997, as the thermometer declined to -25 degrees",
+    "resumen": "Mérida ya tiene listo su pronóstico para este 8 de diciembre: revisa cómo estará el tiempo en la capital yucateca antes de salir de casa."
   },
   {
     "title": "Clima: temperatura y probabilidad de lluvia para Puebla de Zaragoza este 8 de diciembre",
@@ -67,7 +73,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-07 22:17",
     "image": "https://www.infobae.com/resizer/v2/BHOGCUQVUVAM5A3ZTOJUYT67HI.png?auth=c9d121d20dfdc701c22cb5cb4999c3fc99641a9ff464eed4036c67a2d425075e&smart=true&width=1920&height=1080",
-    "summary_en": "The lowest temperature in the country was that of 27 December 1997, as the thermometer declined to -25 degrees"
+    "summary_en": "The lowest temperature in the country was that of 27 December 1997, as the thermometer declined to -25 degrees",
+    "resumen": "Puebla de Zaragoza amanece con pronóstico para este 8 de diciembre: temperatura y probabilidad de lluvia para que organices tu día sin contratiempos."
   },
   {
     "title": "Las últimas previsiones para Monterrey: temperatura, lluvias y viento este 8 de diciembre",
@@ -77,7 +84,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-07 22:17",
     "image": "https://www.infobae.com/resizer/v2/H3VVX23BAFAUXMSL4DO4PCCFAY.png?auth=388ad03c4736ab179f6fda5d75c8dd8efbaa7960a4c8984c3c355ab7bd08aab2&smart=true&width=1920&height=1080",
-    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen": "Monterrey trae sus últimas previsiones para este 8 de diciembre: temperatura, lluvias y viento, todo lo que necesitas saber antes de salir."
   },
   {
     "title": "Conoce el clima de este 8 de diciembre en Tijuana",
@@ -87,7 +95,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-07 22:17",
     "image": "https://www.infobae.com/resizer/v2/ES3SLBIXOZCRHMVSFGKG7W244E.png?auth=38ea33f9517573cc0e2306d0dead9168d77ae6de48262ea4bf24867035b5e5a9&smart=true&width=1920&height=1080",
-    "summary_en": "The lowest recorded temperature in the Mexican territory was that of December 27, 1997, as the thermometer declined to the -25 degrees."
+    "summary_en": "The lowest recorded temperature in the Mexican territory was that of December 27, 1997, as the thermometer declined to the -25 degrees.",
+    "resumen": "Conoce cómo estará el clima en Tijuana este 8 de diciembre: el pronóstico del día para que salgas preparado."
   },
   {
     "title": "Adiós a la incertidumbre, conoce las condiciones climáticas en Guadalajara este 8 de diciembre",
@@ -97,7 +106,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 22:16",
     "image": "https://www.infobae.com/resizer/v2/SGDHSU6UNNDWRODNWHHK6QZ6AY.png?auth=c17e95996fc72d9b217616f87ad35325a406f14310efb838234096ebada94750&smart=true&width=1920&height=1080",
-    "summary_en": "The highest temperature in Mexico was that of 6 July 1966, as the thermometer increased to 58.5 degrees"
+    "summary_en": "The highest temperature in Mexico was that of 6 July 1966, as the thermometer increased to 58.5 degrees",
+    "resumen": "Adiós a la incertidumbre: aquí están las condiciones climáticas en Guadalajara para este 8 de diciembre, con el pronóstico completo del día."
   },
   {
     "title": "Predicción del estado del tiempo en Ciudad de México para este martes 8 de diciembre",
@@ -107,7 +117,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-07 22:16",
     "image": "https://www.infobae.com/resizer/v2/YOGPMCAX35AUTA5AXKI3YUQERE.jpg?auth=ca76ef97b88ab648c59ba50c469ffb22fc4920bb278ec54e56baab9fe16ccff3&smart=true&width=1456&height=816",
-    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen": "La Ciudad de México ya tiene su predicción del estado del tiempo para este martes 8 de diciembre: revisa el pronóstico antes de salir."
   },
   {
     "title": "Avanza en Congreso CDMX que robos cuyo monto sea menor a 50 UMA se resuelvan en Juzgados Cívicos; en 2026 sería equivalente a 5 mil 865 pesos",
@@ -116,7 +127,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/metropoli/avanza-en-congreso-cdmx-que-robos-menores-se-resuelvan-en-juzgados-civicos-aplicaria-a-montos-de-hasta-5-mil-865-pesos/",
     "category": "Estados",
     "date": "2026-12-07 22:03",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/KYIOJYR2A5A6NLGJL4EAVDUSAI.jpg?auth=2d2bb65804020a9aea45e7ecd3f559fff40c8b81757104aedf59fdccd4e1daa4&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/KYIOJYR2A5A6NLGJL4EAVDUSAI.jpg?auth=2d2bb65804020a9aea45e7ecd3f559fff40c8b81757104aedf59fdccd4e1daa4&smart=true&width=500",
+    "resumen": "En la Ciudad de México, robar algo de poco valor podría dejar de ser automáticamente un asunto de Ministerio Público. La Comisión de Administración y Procuración de Justicia del Congreso capitalino aprobó un dictamen que abre la puerta a que los robos sin violencia de hasta 50 veces la Unidad de Medida y Actualización, equivalentes a 5 mil 865 pesos en 2026, se resuelvan en un Juzgado Cívico, a solicitud de la víctima, con sanciones como multa, arresto o trabajo comunitario. Todavía no es ley: el dictamen debe discutirse y votarse en el pleno del Congreso, algo que se prevé ocurra esta misma semana, pero el aval en comisión ya marca la dirección que quiere tomar la capital frente a los delitos menores.\n\nLa propuesta modifica el Código Penal local y pone condiciones claras para que alguien pueda optar por esta salida. Solo aplicaría cuando el robo haya sido sin violencia, cuando no se haya cometido ningún otro delito en el mismo acto, cuando sea la primera vez que la persona incurre en esa conducta, cuando el Ministerio Público no haya conocido de los hechos y cuando el daño se repare de forma inmediata, a entera satisfacción de la víctima. Es decir, no se trata de una vía para cualquier robo, sino de una alternativa acotada a casos pequeños, sin agresiones y con reparación al momento, en la que la persona afectada decide si prefiere el camino cívico en lugar del proceso penal.\n\nDetrás de la iniciativa hay una idea que lleva años discutiéndose en la justicia mexicana: que no todos los conflictos tienen que terminar en un juicio penal para resolverse bien. El dictamen lo plantea como una medida compositiva y proporcional, que privilegia la reparación pronta y expedita del daño y le da a quien cometió el robo la posibilidad de restituir el bien o reparar íntegramente a la víctima, sin que se le abra un proceso penal. El texto también lo enmarca como un asunto de derechos humanos, al señalar que este enfoque se centra en las necesidades de la víctima y responsabiliza a la persona infractora con participación de la comunidad, en lugar de limitarse al castigo. Y hay un argumento práctico que pesa mucho: ayudaría a abatir la carga excesiva de trabajo que hoy soportan las instituciones de procuración y de administración de justicia, saturadas de carpetas por delitos de bajo impacto.\n\nLa votación no fue unánime y el debate promete seguir en el pleno. Los diputados del PAN y el PRI votaron en contra del dictamen y acusaron que con esta medida se busca premiar a los delincuentes y, de paso, reducir las estadísticas delictivas. Es el choque de dos visiones que se repite cada vez que se discute la justicia para delitos menores: quienes defienden la vía cívica dicen que la víctima recupera lo perdido más rápido y que el sistema deja de ahogarse en casos pequeños, mientras quienes se oponen temen que se mande un mensaje de impunidad y que los números oficiales dejen de reflejar lo que realmente pasa en las calles. Lo que se decida en los próximos días definirá si, en la capital, un robo de menos de seis mil pesos se sigue resolviendo siempre en el Ministerio Público o si, por primera vez, la víctima podrá elegir una salida más rápida y cercana, con el juez cívico como alternativa."
   },
   {
     "title": "Muere Conchita Solís, actriz y cantante mexicana, a los 84 años",
@@ -125,7 +137,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/espectaculos/muere-conchita-solis-actriz-y-cantante-mexicana-a-los-84-anos/",
     "category": "Cultura",
     "date": "2026-12-07 22:03",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/BJE4BYPC6FAZFL7LQFKNB5KFS4.jpg?auth=265a6c84add4b8b3ab5c8493e61671b9c77afed78dd8379014e600c56706f97d&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/BJE4BYPC6FAZFL7LQFKNB5KFS4.jpg?auth=265a6c84add4b8b3ab5c8493e61671b9c77afed78dd8379014e600c56706f97d&smart=true&width=500",
+    "resumen": "La música tradicional mexicana amaneció de luto. María Concepción Solís Mozqueda, conocida en el mundo del espectáculo como Conchita Solís, falleció la mañana del lunes 7 de diciembre, apenas unas horas después de celebrar su cumpleaños número 84. La noticia la dio a conocer la Asociación Nacional de Actores, la ANDA, a través de sus redes sociales, con un mensaje en el que lamentó el fallecimiento de su compañera y agradeció su trayectoria y su entrega al gremio. La asociación extendió sus condolencias a la familia de la artista, pero no dio detalles sobre las causas del deceso, por lo que lo único confirmado hasta ahora es la pérdida y la huella que deja.\n\nConchita Solís era originaria de Tampico, Tamaulipas, y su historia es la de una artista que se formó con disciplina y que nunca soltó sus raíces. En los años cincuenta se mudó a la Ciudad de México, donde estudió danza en el Instituto Nacional de Bellas Artes y se tituló como maestra de baile regional, una formación que marcó toda su carrera: su propuesta no era solo cantar, era interpretar la cultura mexicana con el cuerpo y con la voz. Por eso el público la conoció como La Dama del Folklore Mexicano, un título que resume lo que defendió durante décadas: la canción mexicana acompañada de mariachi, con los sonidos y las interpretaciones de siempre, sin concesiones a las modas pasajeras.\n\nSu carrera discográfica comenzó a mediados de los años sesenta, cuando lanzó sus primeras grabaciones profesionales, entre ellas Viva mi patria y Caminito de Contreras, y se consolidó con discos como México lindo, de 1968, y La voz audaz, de 1979. Su voz también cruzó la frontera: a finales de los sesenta se presentó en el Pabellón Mexicano de la HemisFair de San Antonio, Texas, llevando el folklore mexicano a un escenario internacional en una época en la que pocos artistas de su género tenían esa proyección. Y su talento no se quedó en la música: participó en cintas como Mi caballo prieto rebelde, de 1967, Los valientes de Guerrero, de 1974, Lo mejor de Noches Tapatías II, de 1989, y Oro sin ley, películas que la colocaron en el cine popular mexicano de esas décadas.\n\nLa muerte de Conchita Solís, horas después de soplar las velas de sus 84 años, tiene algo de símbolo: se fue justo cuando acababa de celebrar una vida entera dedicada a la música y al cine de su país. Perteneció a una generación de artistas que mantuvo vivo el mariachi y la canción ranchera cuando la industria empezaba a mirar hacia otros géneros, y que entendió el folklore no como un adorno del pasado, sino como una forma de identidad que se canta y se baila. Su nombre quizá no ocupó los titulares de las grandes estrellas, pero su trayectoria, reconocida por su propio gremio, queda como testimonio de una época y de una manera de hacer arte mexicano. Hoy su voz se apaga y queda su obra: los discos, las películas y el recuerdo de una dama del folklore que llevó a Tampico, a México y a Texas un pedazo de la tradición que tanto amó."
   },
   {
     "title": "Canelo Álvarez vuelve a hablar de la revancha con Bivol pero presume las opciones de rivales que tiene",
@@ -134,7 +147,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/deportes/2026/12/08/canelo-alvarez-vuelve-a-hablar-de-la-revancha-con-bivol-pero-presume-las-opciones-de-rivales-que-tiene/",
     "category": "Deportes",
     "date": "2026-12-07 22:00",
-    "image": "https://www.infobae.com/resizer/v2/T4C2RRKKJ5VVX2MUPY7IZIYBQQ.jpg?auth=0012459cbea51bf71f72bf96237abbfd3afb6db4ef6ef3f344eb823092fbd157&smart=true&width=5077&height=3385"
+    "image": "https://www.infobae.com/resizer/v2/T4C2RRKKJ5VVX2MUPY7IZIYBQQ.jpg?auth=0012459cbea51bf71f72bf96237abbfd3afb6db4ef6ef3f344eb823092fbd157&smart=true&width=5077&height=3385",
+    "resumen": "El 2027 se perfila para ser el año en el que Saúl Canelo Álvarez tenga más peleas como campeón de los supermedianos, y el mexicano ya empezó a mover las piezas. El tapatío recuperó el cinturón del Consejo Mundial de Boxeo en octubre, al vencer a Christian Mbilli, y ahora mira hacia su primera defensa del próximo año con una lista de opciones sobre la mesa. Entre todas ellas, hay un nombre que vuelve una y otra vez a sus conversaciones: Dmitry Bivol, el ruso que lo venció en 2022 y con quien el público mexicano sigue esperando una revancha. Canelo volvió a hablar del tema y dejó claro que esa pelea sigue siendo una de sus prioridades, aunque no la única, y que está dispuesto a subir a las 175 libras para buscarla.\n\nFue al término de un conversatorio en la Cineteca de la Universidad de Guadalajara, donde presentó su cortometraje Para los contrincantes, que el campeón se refirió a sus planes en una breve charla con Fight Hub TV. Ahí aseguró que solo subiría a la división de los semipesados si se concreta la revancha con Bivol; de lo contrario, analizará las otras opciones que tiene para su primera pelea del 2027. Sus palabras fueron directas: sí subiría a las 175 libras, solo si tiene la revancha con Bivol, pero ya verá, porque tiene muchas opciones. No dio más detalles sobre el rival ni la sede, pero sí adelantó el calendario: le gustaría pelear a finales de marzo, en el primer trimestre del año, con la posibilidad de volver a hacerlo en Arabia Saudita, donde ha disputado sus últimas funciones.\n\nLa historia, sin embargo, tiene una segunda versión que enfría el entusiasmo. Bivol aseguró que Canelo no le ha presentado una oferta formal para la revancha, pese al interés público del mexicano por volver a enfrentarlo en 2027, y calculó que la posibilidad de concretarla es de apenas cinco por ciento. El campeón unificado de peso semipesado afirmó que aceptaría una segunda pelea y que no ha existido contacto directo con Álvarez ni con el Canelo Team: no han hablado, simplemente han dicho que quieren la revancha, y si Canelo la quiere, se la darán. Es el clásico juego de declaraciones del boxeo de élite, donde lo que se dice en público y lo que se negocia en privado no siempre van al mismo ritmo, y donde el propio Canelo y su entrenador, Eddy Reynoso, han mencionado también a Terence Crawford entre las opciones para el próximo combate.\n\nMientras el rival se define, la agenda de Canelo ya está en marcha. El pugilista explicó que viajará a Suiza para atender asuntos de negocios y después asistirá a la pelea entre Anthony Joshua y Tyson Fury, programada para el 11 de diciembre, un viaje en el que planea reunirse con Turki Alalshikh, asesor de la Corte Real de Arabia Saudí y promotor de sus últimas peleas, para revisar las alternativas de su siguiente presentación. Sus palabras lo resumen todo: va a ver a su padrino Turki para ver qué es lo que sigue, y aunque Alalshikh quiere que pelee otra vez en Arabia, habrá que ver qué surge. Por ahora, lo único seguro es la fecha tentativa de finales de marzo y el cinturón supermediano del CMB esperando rival; lo demás, incluida la revancha con Bivol, sigue siendo una de las grandes incógnitas del boxeo para 2027."
   },
   {
     "title": "Senado pospone por segunda vez discusión de reforma a seguros médicos; sesión queda hasta nuevo aviso",
@@ -143,7 +157,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/senado-pospone-por-segunda-vez-discusion-de-reforma-a-seguros-medicos-sesion-queda-hasta-nuevo-aviso/",
     "category": "Salud",
     "date": "2026-12-07 21:59",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/PQFDLWJ5ENB57I6TXC2GOV2OSM.jpg?auth=70fcb2086100eb0a9afd775e58d20216eb336f2a894685b5e34ddbab6c7e9271&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/PQFDLWJ5ENB57I6TXC2GOV2OSM.jpg?auth=70fcb2086100eb0a9afd775e58d20216eb336f2a894685b5e34ddbab6c7e9271&smart=true&width=500",
+    "resumen": "Por segunda ocasión en la misma semana, el Senado pospuso la discusión de la reforma a los seguros de gastos médicos mayores, una iniciativa que toca directamente el bolsillo y la salud de miles de familias mexicanas. La sesión de las comisiones unidas de Hacienda y Estudios Legislativos Primera, donde se debía discutir y votar la minuta enviada por la Cámara de Diputados, quedó cancelada sin una nueva fecha, con la promesa de convocarla hasta nuevo aviso. La minuta busca imponer nuevas obligaciones a las aseguradoras y a los hospitales privados para fortalecer los derechos de quienes contratan un seguro de gastos médicos mayores, y su aplazamiento deja en el aire una de las reformas más esperadas por los usuarios de estos servicios.\n\nLa cronología del aplazamiento muestra lo accidentado del proceso. La semana pasada, los presidentes de ambas comisiones convocaron a una sesión conjunta para este 7 de diciembre a las 9:30 de la mañana, pero de última hora se publicó el aviso de cambio de fecha para que la reunión se llevara a cabo el martes 8 de diciembre a la misma hora. Sin embargo, la noche de este lunes 7 la sesión se eliminó de la agenda del día y se informó a los integrantes de las dos comisiones que se volverá a convocar hasta nuevo aviso. Unas horas antes, representantes de la Asociación Mexicana de Instituciones de Seguros, la AMIS, fueron recibidos en el Senado por el presidente de la Comisión de Hacienda, Miguel Ángel Yunes, con quien sostuvieron una reunión de una hora a puerta cerrada. Y por la noche, la Junta de Coordinación Política informó que el Senado está abierto a escuchar las inquietudes de los empresarios del sector y dejó entrever que la reforma podría posponerse hasta el periodo ordinario que inicia el 1 de febrero.\n\nLo que está en juego no es menor. Entre los cambios que se analizan en la cámara alta está otorgar mayores atribuciones a la Profeco para intervenir frente a los abusos de las aseguradoras, pues actualmente las reclamaciones relacionadas con estos servicios se canalizan a la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros, la Condusef. Otro punto fundamental es impedir que los hospitales condicionen la atención de urgencias a la llegada de un ajustador o a la autorización de la aseguradora, así como evitar que las altas médicas se retrasen por esos mismos motivos. Son quejas que cualquier persona con un seguro de gastos médicos mayores reconoce de inmediato: la espera en urgencias mientras se autoriza la cobertura, la llamada al ajustador antes de recibir atención, el alta que se retrasa por un trámite. La reforma busca, justamente, que la salud vaya primero y el papeleo después.\n\nEl doble aplazamiento en una sola semana deja ver la tensión entre la industria aseguradora y el Poder Legislativo, y también la dificultad de legislar sobre un tema en el que chocan intereses millonarios con derechos de los pacientes. Que la AMIS se haya reunido a puerta cerrada con el presidente de la Comisión de Hacienda el mismo día en que se canceló la sesión, y que la Junta de Coordinación Política hable ya de escuchar a los empresarios y de un posible aplazamiento hasta febrero, sugiere que la negociación está lejos de cerrarse. Mientras tanto, los usuarios de seguros de gastos médicos mayores siguen esperando una ley que les dé más herramientas frente a las aseguradoras y los hospitales. La próxima convocatoria, cuando llegue, dirá si el Senado está listo para votar o si la reforma seguirá esperando turno en la agenda."
   },
   {
     "title": "Estados Unidos mantiene inspecciones de aguacate en Michoacán; asociación aclara medidas preventivas",
@@ -152,7 +167,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/estados/estados-unidos-mantiene-inspecciones-de-aguacate-en-michoacan-asociacion-aclara-medidas-preventivas/",
     "category": "Estados",
     "date": "2026-12-07 21:55",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/PYN3FAXXWRHGBAIJHXJPFUUDGY.jpeg?auth=255316d649649fb4c70de84da59086a757894196849730e3a4b03782cc42ecf3&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/PYN3FAXXWRHGBAIJHXJPFUUDGY.jpeg?auth=255316d649649fb4c70de84da59086a757894196849730e3a4b03782cc42ecf3&smart=true&width=500",
+    "resumen": "Fue un lunes de sobresaltos para el aguacate michoacano, el producto que sostiene a miles de familias y que pone a México en las mesas de todo el mundo. Por la mañana, la Asociación de Productores y Empacadores de Aguacate de México, la APEAM, anunció una suspensión de las inspecciones que realiza el Departamento de Agricultura de Estados Unidos en la entidad, una noticia que implicaba, en la práctica, un paro en las exportaciones. Por la tarde, la misma asociación emitió un segundo comunicado para aclarar que no había tal suspensión: el Departamento de Agricultura estadounidense mantiene sus operaciones y actividades con absoluta normalidad, y las medidas de la mañana fueron de carácter preventivo. En cuestión de horas, el sector pasó de la alarma a la calma, pero el episodio dejó al descubierto la tensión que hoy vive la cadena del aguacate en Michoacán.\n\nEl primer comunicado de la mañana explicaba que el Departamento de Seguridad de la embajada estadounidense había solicitado no enviar, por el momento, a los Oficiales Regulatorios de USDA-APHIS a los empaques, lo que implicaba frenar el flujo de la fruta hacia Estados Unidos. Horas después, la APEAM matizó su propio anuncio y aseguró que esas medidas no representan una suspensión de las actividades del Departamento de Agricultura. El cambio de versión, en un mismo día, muestra lo delicado del tema: cualquier señal de interrupción en las inspecciones enciende las alertas en un sector que depende por completo de la certificación estadounidense para exportar, y en el que un solo día de paro puede traducirse en pérdidas millonarias y en fruta detenida en los empaques.\n\nEl trasfondo del episodio está en el campo. La mañana de este lunes, Productores Unidos del Aguacate de Michoacán, la PUAM, convocaron a un paro total e indefinido de corte en varios puntos de la entidad para exigir precios justos, transparencia comercial y cumplimiento de las disposiciones fitosanitarias. Es decir, mientras la APEAM hablaba de medidas preventivas, los productores organizaban un paro para presionar por mejores condiciones. La asociación dijo que recibió con gusto a un grupo importante de productores que le compartieron sus legítimas preocupaciones sobre varios temas, entre ellos los precios justos, y ratificó que no interviene ni negocia nada para generar una manipulación del mercado. También reconoció que debe fortalecer los canales de información con quienes forman parte de la cadena, y anunció que impulsará mecanismos de acercamiento más directos para mantener informados a sus integrantes, atender sus inquietudes y asegurar que la información llegue clara y oportuna.\n\nMichoacán es el corazón del aguacate mexicano y el principal proveedor del mercado estadounidense, por lo que cualquier ruido en su cadena de exportación se escucha en los dos lados de la frontera. El lunes dejó dos realidades conviviendo: las inspecciones estadounidenses siguen operando con normalidad, según la APEAM, pero el paro de corte convocado por los productores sigue en pie como una exigencia de precios justos y transparencia. La aclaración de la tarde tranquilizó a los empacadores y a los compradores, pero no resolvió el conflicto de fondo entre quienes cultivan la fruta y quienes la comercializan. En los próximos días se verá si el diálogo que prometió la APEAM alcanza para desactivar el paro, o si la tensión en las huertas michoacanas vuelve a poner en vilo las exportaciones del oro verde."
   },
   {
     "title": "Embajadora de México presenta copias de sus cartas credenciales en Perú; reactiva agenda de cooperación",
@@ -161,7 +177,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/internacionales/embajadora-mexico-presenta-copias-cartas-credenciales-peru-reactiva-agenda-cooperacion-20261207-847799.html",
     "category": "Economía",
     "date": "2026-12-07 21:55",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b177f118a77d.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b177f118a77d.jpeg",
+    "resumen": "México y Perú abren un nuevo capítulo: la embajadora presentó sus cartas credenciales en Lima y dejó claro que hay terreno para ampliar el diálogo, la cooperación y el comercio entre ambos países."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy lunes 7 de diciembre?: Línea A con retrasos y afluencia de pasajeros",
@@ -183,7 +200,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/mexico-y-eu-firman-dos-acuerdos-de-seguridad-fortaleceran-rastreo-de-armas-y-capacidades-de-la-fgr/",
     "category": "Nación",
     "date": "2026-12-07 21:47",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/5B4B6D3VJJHDRC3ANKSFLKQTUY.jpg?auth=3056f3a215a1166a931d1ccd88c720eddd111268df5e568d2a93e6fef17ded68&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/5B4B6D3VJJHDRC3ANKSFLKQTUY.jpg?auth=3056f3a215a1166a931d1ccd88c720eddd111268df5e568d2a93e6fef17ded68&smart=true&width=500",
+    "resumen": "México y Estados Unidos firmaron dos acuerdos para seguirle la pista a las armas y reforzar a la FGR, con las 32 entidades federativas participando en el sistema de rastreo y con capacitación, equipo y mejor infraestructura."
   },
   {
     "title": "Canaco Mérida lanza Academia de Inteligencia Artificial para capacitar a comerciantes",
@@ -192,7 +210,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/merida/2026/12/07/canaco-merida-academia-inteligencia-artificial-cursos-comerciantes-yucatan.html",
     "category": "Tecnología",
     "date": "2026-12-07 21:46",
-    "image": ""
+    "image": "",
+    "resumen": "Los comerciantes de Mérida podrán aprender a usar la inteligencia artificial en su negocio: la Canaco lanzó una academia para capacitarlos en las herramientas digitales que ya están cambiando el comercio."
   },
   {
     "title": "Delfina Gómez reporta baja de 27% en incidencia delictiva; homicidio doloso disminuye 38%",
@@ -201,7 +220,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/metropoli/delfina-gomez-reporta-baja-de-27-en-incidencia-delictiva-homicidio-doloso-disminuye-38/",
     "category": "Seguridad",
     "date": "2026-12-07 21:45",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/WFBOCWLLYBCHREF54BKIPMMVGA.jpg?auth=7bd12af02b86f2b93056e052ee22f3867c48e23705d239841e25ecb54575f96a&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/WFBOCWLLYBCHREF54BKIPMMVGA.jpg?auth=7bd12af02b86f2b93056e052ee22f3867c48e23705d239841e25ecb54575f96a&smart=true&width=500",
+    "resumen": "El Estado de México reporta una baja de 27% en la incidencia delictiva y de 38% en el homicidio doloso, un resultado que las autoridades atribuyen a la capacitación policial y a la detención de objetivos prioritarios."
   },
   {
     "title": "México y Estados Unidos firman memorando para rastrear armas y debilitar a cárteles",
@@ -210,7 +230,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/mexico-y-estados-unidos-firman-memorando-para-rastrear-armas-y-debilitar-a-carteles/",
     "category": "Nación",
     "date": "2026-12-07 21:45",
-    "image": "https://www.infobae.com/resizer/v2/GNELZLUXENF4LFMTUXOAKJC7DE.jpg?auth=9f8894a33a85f19e75f13984a8d2fd6bb127b3200163f98edb9c79256ba3f5a4&smart=true&width=1280&height=782"
+    "image": "https://www.infobae.com/resizer/v2/GNELZLUXENF4LFMTUXOAKJC7DE.jpg?auth=9f8894a33a85f19e75f13984a8d2fd6bb127b3200163f98edb9c79256ba3f5a4&smart=true&width=1280&height=782",
+    "resumen": "México y Estados Unidos ya operan los acuerdos para rastrear armas y debilitar a los cárteles: el embajador Ronald Johnson anunció que el trabajo alcanza a las 32 entidades federativas."
   },
   {
     "title": "Salario mínimo le gana la batalla a la inflación en México; así ha aumentado el poder adquisitivo desde 2019",
@@ -219,7 +240,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/cartera/salario-minimo-le-gana-la-batalla-a-la-inflacion-en-mexico-asi-ha-aumentado-el-poder-adquisitivo-desde-2019/",
     "category": "Economía",
     "date": "2026-12-07 21:44",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/H5A6ADK7RFEDFM4E7WZYSTQ7LY.jpg?auth=65b114e1f9a3d50247a985ac654426b66c0d3c7245c75cd40f623e76b69c3477&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/H5A6ADK7RFEDFM4E7WZYSTQ7LY.jpg?auth=65b114e1f9a3d50247a985ac654426b66c0d3c7245c75cd40f623e76b69c3477&smart=true&width=500",
+    "resumen": "El salario mínimo le ha ganado terreno a la inflación desde 2019, y una gráfica interactiva muestra cómo ha crecido el poder adquisitivo de las y los trabajadores mexicanos en los últimos años."
   },
   {
     "title": "Inauguran Paseo de la Amistad en García, Nuevo León; preparan nuevas conexiones y banquetas iluminadas",
@@ -228,7 +250,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/estados/inauguran-paseo-de-la-amistad-en-garcia-nuevo-leon-preparan-nuevas-conexiones-y-banquetas-iluminadas/",
     "category": "Estados",
     "date": "2026-12-07 21:44",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/EXN5NJZQ75CT3DSEQIC3FF6KDE.jpg?auth=1e6739e09835d7e5cb7c3a007d9ed6abcfb06a646edc8d52762b74195887e903&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/EXN5NJZQ75CT3DSEQIC3FF6KDE.jpg?auth=1e6739e09835d7e5cb7c3a007d9ed6abcfb06a646edc8d52762b74195887e903&smart=true&width=500",
+    "resumen": "García, Nuevo León, estrenó el Paseo de la Amistad, una nueva conexión vial con banquetas iluminadas que busca darles a los vecinos más alternativas para moverse por el municipio."
   },
   {
     "title": "La BMV y BIVA ligaron tres sesiones a la baja este lunes",
@@ -237,7 +260,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/mercados/bmv-biva-ligaron-tres-sesiones-baja-lunes-20261207-847790.html",
     "category": "Economía",
     "date": "2026-12-07 21:41",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/10/24/671b0bec21bea.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/10/24/671b0bec21bea.jpeg",
+    "resumen": "Las bolsas mexicanas ligaron su tercera sesión a la baja este lunes: el S&P/BMV IPC cerró en 70,972.50 puntos, con una caída de 0.81%, y el FTSE-BIVA retrocedió 0.79%."
   },
   {
     "title": "Los rusos se llevan a los niños ucranianos de los orfanatos",
@@ -246,7 +270,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/internacionales/rusos-llevan-ninos-ucranianos-orfanatos-20261207-847782.html",
     "category": "Economía",
     "date": "2026-12-07 21:40",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b177c1ad1a2d.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b177c1ad1a2d.jpeg",
+    "resumen": "Maksym Maksymov dirige la coalición internacional que recupera a los menores ucranianos llevados de los orfanatos por el régimen ruso, y desea que México se sume a ese esfuerzo."
   },
   {
     "title": "Sheinbaum viajará a Miami para participar en la cumbre del G20; estará fuera de México del 13 al 15 de diciembre",
@@ -255,7 +280,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-viajara-a-miami-para-participar-en-la-cumbre-del-g20-estara-fuera-de-mexico-del-13-al-15-de-diciembre/",
     "category": "Nación",
     "date": "2026-12-07 21:38",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/T6W22DAW2VDJJJD4YOMSOKC47Q.jpg?auth=7aa3ed4e25e8655a855fa67a0ec951e4285b5a9c0c2ce604cfe0b99c7ba23ba0&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/T6W22DAW2VDJJJD4YOMSOKC47Q.jpg?auth=7aa3ed4e25e8655a855fa67a0ec951e4285b5a9c0c2ce604cfe0b99c7ba23ba0&smart=true&width=500",
+    "resumen": "La presidenta Claudia Sheinbaum viajará a Miami para participar en la cumbre del G20 y estará fuera de México del 13 al 15 de diciembre, según el oficio que la SRE envió al Senado."
   },
   {
     "title": "Instalan bazar navideño cerca del Portal de Granos en Mérida: 45 puestos",
@@ -264,7 +290,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/merida/2026/12/07/instalan-bazar-navideno-cerca-del-portal-de-granos-en-merida-45-puestos.html",
     "category": "Estados",
     "date": "2026-12-07 21:37",
-    "image": ""
+    "image": "",
+    "resumen": "El Centro Histórico de Mérida ya huele a Navidad: cerca del Portal de Granos instalaron un mercadito con 45 puestos de artículos de temporada para las familias que van de compras."
   },
   {
     "title": "CDMX coloca Bono Rosa y mantiene meta de reducir la deuda en 9.3%: Juan Pablo de Botton",
@@ -273,7 +300,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/mercados/cdmx-coloca-bono-rosa-mantiene-meta-reducir-deuda-9-3-juan-pablo-botton-20261207-847788.html",
     "category": "Estados",
     "date": "2026-12-07 21:32",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b177a156c89b.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b177a156c89b.jpeg",
+    "resumen": "La CDMX colocó su Bono Rosa y mantiene la meta de reducir la deuda pública en 9.3% e incrementar la inversión pública en 58% para 2027, según el secretario de Finanzas capitalino."
   },
   {
     "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy lunes 7 de diciembre: suspenden audiencia de Michelle Núñez, alcaldesa de Valle de Bravo acusada de extorsión",
@@ -295,7 +323,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/una-mujer-mexicana-admitio-en-eeuu-traficar-personas-desde-mexico-hacia-texas-siete-murieron-encerrados-en-un-contenedor/",
     "category": "Nación",
     "date": "2026-12-07 21:32",
-    "image": "https://www.infobae.com/resizer/v2/LENSLN2TOREDLPYBJHP24T52KE.png?auth=602e3eb48941dfe8737ab419f6e4e0000d664f978e9f2b5969a66d9d186140eb&smart=true&width=1536&height=1024"
+    "image": "https://www.infobae.com/resizer/v2/LENSLN2TOREDLPYBJHP24T52KE.png?auth=602e3eb48941dfe8737ab419f6e4e0000d664f978e9f2b5969a66d9d186140eb&smart=true&width=1536&height=1024",
+    "resumen": "Una mujer mexicana de 26 años admitió ante un tribunal federal en Estados Unidos haber traficado personas de México a Texas, en una tragedia en la que siete personas murieron sofocadas dentro de un vagón de carga sin ventilación."
   },
   {
     "title": "Ángeles y diablitos llegan a la CDMX con pastorela gratuita en el Centro Histórico: sede y horario",
@@ -304,7 +333,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/angeles-y-diablitos-llegan-a-la-cdmx-con-pastorela-gratuita-en-el-centro-historico-sede-y-horario/",
     "category": "Estados",
     "date": "2026-12-07 21:31",
-    "image": "https://www.infobae.com/resizer/v2/VA5EM7RA4REXNI6AKFHTIJS7GA.png?auth=975b88bc666a383b2779aae0f08f58071045895416fbac4b2ef7666f85260836&smart=true&width=2752&height=1536"
+    "image": "https://www.infobae.com/resizer/v2/VA5EM7RA4REXNI6AKFHTIJS7GA.png?auth=975b88bc666a383b2779aae0f08f58071045895416fbac4b2ef7666f85260836&smart=true&width=2752&height=1536",
+    "resumen": "Ángeles y diablitos llegan al Centro Histórico con una pastorela gratuita que recupera la tradición virreinal con humor y picardía, en un duelo eterno entre el bien y el mal. Consulta la sede y el horario para no perdértela."
   },
   {
     "title": "Sheinbaum viajará a Miami para participar en la Cumbre del G20 del 13 al 15 de diciembre",
@@ -313,7 +343,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/sheinbaum-viajara-a-miami-para-participar-en-la-cumbre-del-g20-del-13-al-15-de-diciembre/",
     "category": "Nación",
     "date": "2026-12-07 21:28",
-    "image": "https://www.infobae.com/resizer/v2/R4ON5JLZL5AJJJQKMY5HSJA6SU.jpg?auth=54253f24f21057488e8a24ce9361197d50b60fed331201f1d582cfb13261bfc2&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/R4ON5JLZL5AJJJQKMY5HSJA6SU.jpg?auth=54253f24f21057488e8a24ce9361197d50b60fed331201f1d582cfb13261bfc2&smart=true&width=1920&height=1080",
+    "resumen": "La presidenta saldrá de México el 13 de diciembre y regresará el día 15, cuando concluya en Florida el encuentro de líderes internacionales del G20."
   },
   {
     "title": "Llegan peregrinos a la Basílica de Guadalupe en CDMX; familias mantienen tradición rumbo al 12 de diciembre",
@@ -322,7 +353,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/metropoli/llegan-los-primeros-peregrinos-a-la-basilica-de-guadalupe-en-cdmx-familias-mantienen-tradicion-rumbo-al-12-de-diciembre/",
     "category": "Estados",
     "date": "2026-12-07 21:27",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/FMVJJUSDS5EQLFKQUNHCVDZKTU.jpg?auth=c1909ed33993ab30f91da6629be8522f2aff01d3d9efe54365ee504359608705&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/FMVJJUSDS5EQLFKQUNHCVDZKTU.jpg?auth=c1909ed33993ab30f91da6629be8522f2aff01d3d9efe54365ee504359608705&smart=true&width=500",
+    "resumen": "Ya llegaron los primeros peregrinos a la Basílica de Guadalupe: familias de todo el país mantienen viva la tradición rumbo al 12 de diciembre, algunas por sexto año consecutivo."
   },
   {
     "title": "¡Llega a García el H-E-B más grande de México!",
@@ -331,7 +363,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/cartera/llega-a-garcia-el-h-e-b-mas-grande-de-mexico/",
     "category": "Estados",
     "date": "2026-12-07 21:20",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/M4WMFAKVDBAGNBWJJOCXTBEM24.jpg?auth=039ca094085a83693d7e1905ae3f94a110b03c85b85e3fae8e0ff4d17d172327&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/M4WMFAKVDBAGNBWJJOCXTBEM24.jpg?auth=039ca094085a83693d7e1905ae3f94a110b03c85b85e3fae8e0ff4d17d172327&smart=true&width=500",
+    "resumen": "El H-E-B más grande de México llega a García, Nuevo León: el complejo de Dominio Cumbres generará más de 300 empleos directos y promete impulsar el desarrollo económico del municipio."
   },
   {
     "title": "Conciertos de Luis Miguel en CDMX costarán hasta 15 mil pesos; lista de precios oficiales",
@@ -340,7 +373,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/espectaculos/conciertos-de-luis-miguel-en-cmdx-costaran-hasta-15-mil-pesos-lista-de-precios-oficiales/",
     "category": "Estados",
     "date": "2026-12-07 21:04",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/5GGDUIRFOVGT7OT7CCDVI5TS74.jpg?auth=aaaaffa7417985858fe03aa3af3319df724629bcada2e5ae52300b80da402261&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/5GGDUIRFOVGT7OT7CCDVI5TS74.jpg?auth=aaaaffa7417985858fe03aa3af3319df724629bcada2e5ae52300b80da402261&smart=true&width=500",
+    "resumen": "El Sol volverá a iluminar la capital los próximos 3 y 5 de junio de 2027, y los boletos para sus conciertos en CDMX costarán hasta 15 mil pesos: aquí está la lista de precios oficiales."
   },
   {
     "title": "México y Perú dan nuevas señales de reconciliación tras la crisis diplomática que los separó",
@@ -349,7 +383,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/mexico-y-peru-dan-nuevas-senales-de-reconciliacion-tras-la-crisis-diplomatica-que-los-separo/",
     "category": "Nación",
     "date": "2026-12-07 21:03",
-    "image": "https://www.infobae.com/resizer/v2/ASXAIHFUZBFB3J746PISXSPWRY.jpg?auth=c5d15f52c25ce6d8ae848b73c4c79751401e6be0c0a210b72bc1ba0a2fc3a455&smart=true&width=1600&height=1064"
+    "image": "https://www.infobae.com/resizer/v2/ASXAIHFUZBFB3J746PISXSPWRY.jpg?auth=c5d15f52c25ce6d8ae848b73c4c79751401e6be0c0a210b72bc1ba0a2fc3a455&smart=true&width=1600&height=1064",
+    "resumen": "México y Perú siguen recomponiendo su relación: la entrega de cartas credenciales de la embajadora en Lima marca un nuevo avance en la normalización de los vínculos, restablecidos en agosto de 2026."
   },
   {
     "title": "Por encima de Taylor Swift: Claudia Sheinbaum es la cuarta mujer más poderosa del mundo",
@@ -358,7 +393,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.elfinanciero.com.mx/nacional/2026/12/07/claudia-sheinbaum-es-la-cuarta-mujer-mas-poderosa-del-mundo-en-2026/",
     "category": "Economía",
     "date": "2026-12-07 21:02",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/uktKvKcCYOUR_Ai59KjBGF5JF9s=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/KJP4XKVX3ZBZTMDPWQ2YJFK7WI.jpeg"
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/uktKvKcCYOUR_Ai59KjBGF5JF9s=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/KJP4XKVX3ZBZTMDPWQ2YJFK7WI.jpeg",
+    "resumen": "Claudia Sheinbaum se colocó como la cuarta mujer más poderosa del mundo, solo por debajo de las primeras ministras de Italia y Japón y de la presidenta de la Comisión Europea, incluso por encima de Taylor Swift."
   },
   {
     "title": "ONU exige búsqueda inmediata de Carlos Emilio, desaparecido en Mazatlán; emite 17 recomendaciones a México",
@@ -367,7 +403,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/estados/onu-exige-busqueda-inmediata-de-carlos-emilio-desaparecido-en-mazatlan-emite-17-recomendaciones-a-mexico/",
     "category": "Seguridad",
     "date": "2026-12-07 20:59",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/J2UXA2Z6E5CIBCQVZTK6LEXUPI.jpg?auth=45fba29336196398affc682194e74eda399c95fc973b568d852742f85af25f5c&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/J2UXA2Z6E5CIBCQVZTK6LEXUPI.jpg?auth=45fba29336196398affc682194e74eda399c95fc973b568d852742f85af25f5c&smart=true&width=500",
+    "resumen": "La ONU exigió la búsqueda inmediata de Carlos Emilio, desaparecido en Mazatlán, y emitió 17 recomendaciones a México, luego de que el Comité contra la Desaparición Forzada registrara la acción urgente que promovió su madre."
   },
   {
     "title": "Filtran que César Arturo Ramos podría quedarse en México para silbar la final Chivas vs Cruz Azul",
@@ -376,7 +413,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/deportes/2026/12/08/filtran-que-cesar-arturo-ramos-podria-quedarse-en-mexico-para-silbar-la-final-chivas-vs-cruz-azul/",
     "category": "Deportes",
     "date": "2026-12-07 20:59",
-    "image": "https://www.infobae.com/resizer/v2/T26OY5TTVNGV5AO2ZY4P2LMCWU.JPG?auth=6dee6e9afe1ae06d532bf2072e890aa1bee36f0b9a3e53161b926bbb57261b0a&smart=true&width=2790&height=1936"
+    "image": "https://www.infobae.com/resizer/v2/T26OY5TTVNGV5AO2ZY4P2LMCWU.JPG?auth=6dee6e9afe1ae06d532bf2072e890aa1bee36f0b9a3e53161b926bbb57261b0a&smart=true&width=2790&height=1936",
+    "resumen": "La final Chivas vs Cruz Azul podría tener árbitro mundialista: se filtró que César Arturo Ramos podría quedarse en México para silbarla, aunque la Comisión de Árbitros aún no define a los silbantes."
   },
   {
     "title": "Desmantelan presunto laboratorio de drogas sintéticas en Cuautepec, Hidalgo",
@@ -385,7 +423,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/mexico/2026/12/07/desmantelan-presunto-laboratorio-de-drogas-sinteticas-en-cuautepec-hidalgo.html",
     "category": "Estados",
     "date": "2026-12-07 20:58",
-    "image": ""
+    "image": "",
+    "resumen": "Fuerzas federales y estatales desmantelaron en Cuautepec, Hidalgo, un presunto laboratorio de drogas sintéticas con calderas, condensadores, centrifugadoras y tanques de gas LP."
   },
   {
     "title": "Coparmex respalda alza del 10.5% al salario mínimo en 2027: pide que llegue completo a los trabajadores",
@@ -394,7 +433,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/mexico/2026/12/07/coparmex-aumento-salario-minimo-2027-costos-empresas-completo-a-trabajadores.html",
     "category": "Estados",
     "date": "2026-12-07 20:50",
-    "image": ""
+    "image": "",
+    "resumen": "La Coparmex respaldó el alza de 10.5% al salario mínimo para 2027, pero pidió medidas para que el aumento llegue completo a los trabajadores sin frenar la creación de empleos formales."
   },
   {
     "title": "Kate del Castillo gana amparo tras caso de “El Chapo”: será reconocida como víctima",
@@ -403,7 +443,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/mexico/2026/12/07/kate-del-castillo-gana-amparo-tras-caso-de-el-chapo-sera-reconocida-como-victima.html",
     "category": "Ciencia",
     "date": "2026-12-07 20:49",
-    "image": ""
+    "image": "",
+    "resumen": "Kate del Castillo ganó el amparo: un tribunal federal la reconoció como víctima de la investigación por su encuentro con Joaquín 'El Chapo' Guzmán en 2015, junto con su productora."
   },
   {
     "title": "Fiscalía de Oaxaca tardó más de 7 años en investigar agresiones sexuales a alumnas en Ixtepec; Defensoría señala omisiones",
@@ -412,7 +453,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/estados/fiscalia-de-oaxaca-tardo-mas-de-7-anos-en-investigar-agresiones-sexuales-a-alumnas-en-ixtepec-defensoria-senala-omisiones/",
     "category": "Seguridad",
     "date": "2026-12-07 20:48",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/C5KVVPZFF5CUPG5FDKHN3DQPLU.jpg?auth=ba5cf7ec45741243b60400718cc35f5715aa813a500667c536028f9b9421dfd3&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/C5KVVPZFF5CUPG5FDKHN3DQPLU.jpg?auth=ba5cf7ec45741243b60400718cc35f5715aa813a500667c536028f9b9421dfd3&smart=true&width=500",
+    "resumen": "La Defensoría acreditó que las agresiones sexuales contra alumnas de Ixtepec ocurrieron de forma reiterada dentro del salón de clases, y que la Fiscalía de Oaxaca tardó más de siete años en investigarlas."
   },
   {
     "title": "¿Por qué tantos jóvenes dibujan al estilo anime? | Entrevista con Milo Manara",
@@ -421,7 +463,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/videos/tantos-jovenes-dibujan-estilo-anime-entrevista-milo-manara-20261207-847774.html",
     "category": "Economía",
     "date": "2026-12-07 20:44",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b176eee9749b.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b176eee9749b.jpeg",
+    "resumen": "¿Por qué tantos jóvenes dibujan al estilo anime? En la FIL Guadalajara, el maestro italiano del cómic Milo Manara habla de la influencia del manga y del anime en las nuevas generaciones y del reto de encontrar un estilo propio."
   },
   {
     "title": "Morena vuelve a cerrar el paso a Rafael Marín Mollinedo y lo deja fuera de la contienda por Cancún",
@@ -443,7 +486,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/autos/toyota-grand-highlander-2027-mexico-precio-20261207-847772.html",
     "category": "Economía",
     "date": "2026-12-07 20:42",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b176bc3a4905.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b176bc3a4905.jpeg",
+    "resumen": "La Toyota Grand Highlander 2027 ya tiene precio en México: la híbrida de tres filas para la familia llegará en dos versiones, de 999,900 a 1,132,000 pesos."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy lunes 7 de diciembre: cierre parcial en Calzada de Tlalpan por presencia de manifestantes",
@@ -830,7 +874,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:52",
     "image": "https://cdn-3.expansion.mx/dims4/default/99ab363/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fb4%2F3d%2F6f94776f45cc99fddfbcad5a0d5b%2Festafas-con-rentas-en-cdmx.jpg",
     "title_en": "\"You have an outstanding payment for your rent,\" the new scammer that gets by message SMS at CDMX",
-    "summary_en": "The offenders use purported maintenance mismatches, penalties and fines to put pressure on the tenants to make transfers or get into fraudulent pages."
+    "summary_en": "The offenders use purported maintenance mismatches, penalties and fines to put pressure on the tenants to make transfers or get into fraudulent pages.",
+    "resumen": "Si te llega un mensaje diciendo que tienes un pago pendiente de tu renta, cuidado: delincuentes usan supuestos adeudos de mantenimiento, sanciones y multas para presionar a los inquilinos a transferir dinero o entrar a páginas fraudulentas."
   },
   {
     "title": "Doble tributación del IVA eleva costos de las maquiladoras; CCE prevé afectaciones a la inversión",
