@@ -1,5 +1,148 @@
 window.MEXICO_INFORMA_NEWS = [
   {
+    "title": "El salario mínimo de 2027 estará en el nivel de 1982",
+    "summary": "Si la inflación cierra este año en 4 por ciento, como anticipa la encuesta del Banco de México, el salario mínimo de enero comprará 195 por ciento más que el de diciembre de 2016. Casi se habrá triplicado en diez años. La cuenta oficial, que parte de diciembre de 2018, registra 173 por ciento.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/opinion/enrique-quintana/2026/12/08/el-salario-minimo-de-2027-estara-en-el-nivel-de-1982/",
+    "category": "Economía",
+    "date": "2026-12-08 00:33",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/athEwXtaS5zoCtpLYi3OvXs2vS0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/TKZH7NHJANDZPLY7ZRXP3LKJUM.jpg",
+    "title_en": "The minimum wage of 2027 will be at the 1982 level",
+    "summary_en": "If inflation close this year by 4% as anticipated by the Bank of Mexico survey, the minimum wage of January will buy 195% more than that of December 2016. He'll have tripled in ten years. The official account, that part of December 2018, accounts for 173 percent."
+  },
+  {
+    "title": "EN VIVO | Clima CDMX y resto de México hoy martes 8 de diciembre: lluvias intensas, evento de Norte y heladas en gran parte del país",
+    "summary": "Consulta en tiempo real actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en el país",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/en-vivo-clima-cdmx-y-resto-de-mexico-hoy-martes-8-de-diciembre/",
+    "category": "Medio Ambiente",
+    "date": "2026-12-08 00:10",
+    "image": "https://www.infobae.com/resizer/v2/6EBQ2XHYHVBFBJ4YVAEPJCYOWU.JPG?auth=8149268d7b7c79ec450ee2b0e28c7b244459bc27022bbc0a4d2564397463a320&smart=true&width=5000&height=3333",
+    "title_en": "EN VIVO À124; Climate CDMX and the rest of Mexico today Tuesday, December 8: intense rain, event from North and frosts in much of the country",
+    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country"
+  },
+  {
+    "title": "Salarios mínimos llegaron a su punto de inflexión: Scotiabank",
+    "summary": "Scotiabank advierte que los aumentos al salario mínimo podrían generar más efectos negativos que beneficios si continúan sin mejoras en productividad. El banco anticipa mayores costos empresariales, menor contratación formal, crecimiento de la informalidad y presiones inflacionarias.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/capital-humano/salarios-minimos-llegaron-punto-inflexion-scotiabank-20261208-847777.html",
+    "category": "Economía",
+    "date": "2026-12-08 00:05",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/23/6b04ae099a858.webp",
+    "title_en": "Minimum wages reached its turning point: Scotiabank",
+    "summary_en": "Stitiabank warns that increases to the minimum wage could have more negative impact than benefits if they continue without improvements in productivity. The Bank anticipates higher corporate costs, lower formal recruitment, increased information and inflationary pressures."
+  },
+  {
+    "title": "Aseguran 54 toneladas y 64 mil litros de químicos en Eldorado, Sinaloa; los utilizaban para fabricar drogas sintéticas",
+    "summary": "Todo el material encontrado en el operativo quedó a disposición de autoridades competentes",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/aseguran-54-toneladas-y-64-mil-litros-de-quimicos-en-eldorado-sinaloa-los-utilizaban-para-fabricar-drogas-sinteticas/",
+    "category": "Estados",
+    "date": "2026-12-07 23:57",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/H2M7UVW25FGDZDR77XYBH46IJQ.jpg?auth=da9c2e8d3a565f4bf391e0a95f466fc1dfdb7d7f6e37698b59f1c94a397f0b8e&smart=true&width=500",
+    "title_en": "They secure 54 tons and 64 thousand litres of chemicals in Eldorado, Sinaloa and used them to manufacture synthetic drugs.",
+    "summary_en": "All material found at the operation was available to competent authorities"
+  },
+  {
+    "title": "Salario mínimo 2027: Coparmex pide que quienes ganen menos de 42,000 pesos al mes no paguen impuestos sobre sueldo",
+    "summary": "La confederación patronal respaldó el incremento del 10.5% para 2027, aunque exige al gobierno modificar las tasas del ISR para que los salarios lleguen íntegros a millones de trabajadores formales",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/salario-minimo-2027-coparmex-pide-que-quienes-ganen-menos-de-42000-pesos-al-mes-no-paguen-impuestos-sobre-sueldo/",
+    "category": "Economía",
+    "date": "2026-12-07 23:54",
+    "image": "https://www.infobae.com/resizer/v2/3FUKRJ2NGBHIJBLXIJT5F2SXJI.jpg?auth=4093bf31f07a210d22eb00dfd2429598e063e25a744d9312f014ac5c50dc4b34&smart=true&width=1920&height=1080",
+    "title_en": "Minimum Wage 2027: Coparmex asks that those who gain less than 42,000 pesos a month do not pay salary taxes",
+    "summary_en": "The employer's confederation supported an increase of 10.5% by 2027, but requires the government to change the RSI's fees so that wages reach hundreds of million formal workers"
+  },
+  {
+    "title": "Chihuahua y CDMX dirigen el ritmo de la economía mexicana",
+    "summary": "Durante el año pasado, las 10 economías locales más grandes del país concentraron 63.5% del PIB.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/estados/chihuahua-cdmx-dirigen-ritmo-economia-mexicana-20261207-847819.html",
+    "category": "Estados",
+    "date": "2026-12-07 23:45",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/06/6a4c3990d325b.jpeg",
+    "title_en": "Chihuahua and CDMX lead the Mexican economy",
+    "summary_en": "Last year, the 10 largest local economies in the country have focused 63.5% of GDP."
+  },
+  {
+    "title": "Línea 3 del Metro CDMX: ¿Recortarán el horario de servicio por las obras en 2027?",
+    "summary": "Los trabajos comenzarán en 2027 y se realizarán por las noches para evitar cierres de estaciones; sin embargo, el Metro podría dejar de operar más temprano.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/cdmx/2026/12/07/linea-3-del-metro-cdmx-recortaran-el-horario-de-servicio-por-las-obras-en-2027/",
+    "category": "Estados",
+    "date": "2026-12-07 23:41",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Un8mTJcwSnwB7qYLDhdo6CfFlnc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OQSHI276GBCATPGYF5QGF5DHN4.jpg",
+    "title_en": "CDMX Metro line 3: Do they cut their service schedule by 2027?",
+    "summary_en": "The jobs will start in 2027 and will be performed at nights to avoid station closures, but the Metro could stop operating earlier."
+  },
+  {
+    "title": "Más nómina, menos formalidad y seguridad",
+    "summary": "¿Cómo se dio el anuncio del incremento al salario mínimo para el 2027? Pues con una indiscreción presidencial el domingo en un afán de decir “yo” les tengo una buena noticia, pero se las damos mañana. Así, con un cálculo político, vuelve a repetirse la historia: el gobierno presume un logro que se negocia de manera tripartita, pero que básicamente pagan los…",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/opinion/nomina-formalidad-seguridad-20261207-847815.html",
+    "category": "Política",
+    "date": "2026-12-07 23:24",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/05/14/682563b603f23.png",
+    "title_en": "More payroll, less formality and security",
+    "summary_en": "How was the announcement of an increase to the minimum wage by 2027? I have good news with an indiscretion to say \"I,\" but we give them tomorrow. Thus, with a political calculation, we have to repeat our story again: the government presupposes an accomplishment that is negotiated tritially but basically paid for by..."
+  },
+  {
+    "title": "Senado cede ante aseguradoras; hará cambios a reforma de gastos médicos",
+    "summary": "Ignacio Mier Velazco, presidente de la Junta de Coordinación Política del Senado, adelantó que se le realizarán modificaciones a la reforma de seguros pero se mantendrá la esencia.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/economia/senado-cede-aseguradoras-hara-cambios-reforma-gastos-medicos-20261207-847813.html",
+    "category": "Salud",
+    "date": "2026-12-07 23:18",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b1791833bce3.jpeg",
+    "title_en": "Senate cedes to insurers and will make changes to Medical Reforms",
+    "summary_en": "Ignacio Mier Velazco, President of the Senate's Political Coordination Board, advanced that amendments to the insurance reform will be made but that the essence will be maintained."
+  },
+  {
+    "title": "Resolución de la SCJN no supone doble tributación ni nuevo impuesto: SHCP",
+    "summary": "La Secretaría de Hacienda y Crédito Público (SHCP) aclaró que la resolución de la Suprema Corte de Justicia de la Nación (SCJN), en materia de comercio exterior, no supone una doble tributación o un nuevo impuesto para las empresas.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/economia/resolucion-scjn-supone-doble-tributacion-nuevo-impuesto-shcp-20261207-847812.html",
+    "category": "Economía",
+    "date": "2026-12-07 23:15",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/01/6b0e70c043267.jpeg",
+    "title_en": "SCJN resolution does not involve double taxation or new tax: SHCP",
+    "summary_en": "The Ministry of Finance and Public Credit (SHCP) clarified that the decision of the Supreme Court of Justice of the Nation (SCJN) with respect to foreign trade does not mean double taxation or a new tax for businesses."
+  },
+  {
+    "title": "Bronco en La México 2027: fecha, precios y todo sobre el “Inquebrantable Tour”",
+    "summary": "Lupe Esparza descarta el retiro y asegura que prepara a nuevas generaciones dentro de la agrupación para continuar el legado musical que inició hace 34 años",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/bronco-en-la-mexico-2027-fecha-precios-y-todo-sobre-el-inquebrantable-tour/",
+    "category": "Cultura",
+    "date": "2026-12-07 23:14",
+    "image": "https://www.infobae.com/resizer/v2/HLCL24G555COHLB3PJTQZH6AXE.jpg?auth=dc65f4529668564112db7c449951b5e809befbfc822dbc155f461d39499023d8&smart=true&width=1920&height=1080",
+    "title_en": "Bronco in Mexico 2027: date, prices and all about \"Unbreakable Tour\"",
+    "summary_en": "Lupe Esparza discard retirement and claims to prepare new generations within the grouping to continue the musical legacy that began 34 years ago"
+  },
+  {
+    "title": "Asesinan a Justo Guzmán, agente municipal en Oaxaca que denunció corrupción en Santiago Juxtlahuaca",
+    "summary": "Justo Guzmán declaró que habían irregularidades y presunta corrupción en el municipio de Santiago juxtlahuaca. Tres días después fue asesinado.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/estados/2026/12/07/asesinan-a-justo-guzman-agente-municipal-en-oaxaca-que-denuncio-corrupcion-en-santiago-juxtlahuaca/",
+    "category": "Estados",
+    "date": "2026-12-07 23:09",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/B0dpvIPVPRg7c83gzAzxDYPI5DA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/IARFZ7ROUVH5ZMHEDZLYW2KWEM.jpeg",
+    "title_en": "Justo Guzmán, Oaxaca Municipal Officer Reported Corruption at Santiago Juxtlahuaca killed",
+    "summary_en": "Justo Guzmán stated that there were irregularities and alleged corruption in the municipality of Santiago juxtlahuaca. He was killed three days later."
+  },
+  {
+    "title": "ONU exige a México buscar a Carlos Emilio Galván e investigar a agentes del Estado: da plazo hasta enero",
+    "summary": "El Comité contra la Desaparición Forzada urgió investigar irregularidades en las primeras diligencias por el caso del joven duranguense, visto por última vez hace más de un año en un bar de Mazatlán",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/onu-exige-a-mexico-buscar-a-carlos-emilio-galvan-e-investigar-a-agentes-del-estado-da-plazo-hasta-enero/",
+    "category": "Nación",
+    "date": "2026-12-07 23:01",
+    "image": "https://www.infobae.com/resizer/v2/XW7TGYUNPNBJNMOLF5HGSGHUEA.jpg?auth=021cca9f710b0ab46e1c507b703714328ef54122a09a8b18e4001a139efa49a4&smart=true&width=1920&height=1080",
+    "title_en": "UN requires Mexico to seek out Carlos Emilio Galvan and investigate agents from the state: it gives deadline till January",
+    "summary_en": "The Committee on Enforced Disappearances called for an investigation into irregularities in the first proceedings with regard to the case of the young person from Duranguense, last seen more than a year ago at a bar in Mazatlan"
+  },
+  {
     "title": "Clima en Mazatlán: temperatura y probabilidad de lluvia para este martes 8 de diciembre",
     "summary": "Debido a su ubicación geográfica, que le dan una gran variedad de climas, México es uno de los países con mayor biodiversidad y es hogar de al menos 12% de las especies del mundo",
     "source": "Infobae México",
@@ -7,8 +150,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-07 22:32",
     "image": "https://www.infobae.com/resizer/v2/FADTA7Y6LZEJFES2I7DQJ27BXA.png?auth=9ec8a7056214ac445d41c06308f3263741e1ca0c09363b08535b2589c4fc049d&smart=true&width=1920&height=1080",
+    "resumen": "Antes de salir este martes 8 de diciembre, checa cómo pinta el día en Mazatlán: el pronóstico trae la temperatura y la probabilidad de lluvia para que planees sin sorpresas.",
     "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
-    "resumen": "Antes de salir este martes 8 de diciembre, checa cómo pinta el día en Mazatlán: el pronóstico trae la temperatura y la probabilidad de lluvia para que planees sin sorpresas."
+    "title_en": "Climate in Mazatlan: temperature and rain probability for this Tuesday 8 December",
+    "resumen_en": "Before we leave this Tuesday, December 8, check how the day looks at Mazatlan: the prognosis brings the temperature and probability of rain for you to plan without surprises."
   },
   {
     "title": "Previsión meteorológica del clima en Ecatepec para este martes 8 de diciembre",
@@ -18,8 +163,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-07 22:32",
     "image": "https://www.infobae.com/resizer/v2/FX6332MQ2FGB3PWRU2BGD6TNGA.png?auth=d39486afde159e5feac8cad4c720549ff9e7a4b49acbd607a3af99a07b7343b2&smart=true&width=1920&height=1080",
+    "resumen": "Si vives en Ecatepec, este es el pronóstico para este martes 8 de diciembre: temperatura, lluvia y todo lo que necesitas saber antes de salir de casa.",
     "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees",
-    "resumen": "Si vives en Ecatepec, este es el pronóstico para este martes 8 de diciembre: temperatura, lluvia y todo lo que necesitas saber antes de salir de casa."
+    "title_en": "Weather forecast of climate at Ecatepec for Tuesday, 8 December",
+    "resumen_en": "If you live at Ecatepec, this is the prognosis for Tuesday, December 8: temperature, rain and anything you need to know before you leave the house."
   },
   {
     "title": "Clima en Cancún: la previsión meteorológica para este 8 de diciembre",
@@ -29,8 +176,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-07 22:31",
     "image": "https://www.infobae.com/resizer/v2/4AL5PWA3E5DI7EPR6JF6Z3NAPI.png?auth=06fddb4478a20df16db0ad60d3fdd8dbc108d20b776716821e510833dd830488&smart=true&width=1920&height=1080",
+    "resumen": "Cancún amanece con su pronóstico listo para este 8 de diciembre: revisa la temperatura y las condiciones del día antes de armar tus planes.",
     "summary_en": "The highest temperature in Mexico was that of 6 July 1966, as the thermometer increased to 58.5 degrees",
-    "resumen": "Cancún amanece con su pronóstico listo para este 8 de diciembre: revisa la temperatura y las condiciones del día antes de armar tus planes."
+    "title_en": "Climate at Cancún: The weather forecast for this December 8",
+    "resumen_en": "Cancún dawns with his prognosis ready for this 8 December: check the temperature and conditions of the day before setting up your plans."
   },
   {
     "title": "Temperaturas en Culiacán Rosales: prepárate antes de salir de casa",
@@ -40,8 +189,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 22:19",
     "image": "https://www.infobae.com/resizer/v2/LKSZU72PPFBCNCTAN3EYUOSYGY.png?auth=29194d3058a3a50b319665d1a0255e537b3615c5182dc01a963d82465b089c6b&smart=true&width=1920&height=1080",
+    "resumen": "Prepárate antes de salir en Culiacán: aquí está el pronóstico de temperaturas para este martes, con lo que se espera durante el día en la capital sinaloense.",
     "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees",
-    "resumen": "Prepárate antes de salir en Culiacán: aquí está el pronóstico de temperaturas para este martes, con lo que se espera durante el día en la capital sinaloense."
+    "title_en": "Temperatures at Culiacan Rosales: get ready before you leave the house",
+    "resumen_en": "Be ready before you leave Culiacan: here's the temperature forecast for this Tuesday, with what's expected during the day in the Sinalean capital."
   },
   {
     "title": "Clima en Acapulco de Juárez: conoce el pronóstico y prepárate antes de salir",
@@ -51,8 +202,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-07 22:18",
     "image": "https://www.infobae.com/resizer/v2/G7ZVMA422RFDPEEGA5U4YF3EMI.png?auth=3de95826ae9621998688bbc0c3309c929c97664b2b9e90f7ffbcf203345e65fe&smart=true&width=1920&height=1080",
+    "resumen": "Acapulco te espera con su pronóstico para este martes 8 de diciembre: conoce la temperatura y la probabilidad de lluvia antes de salir.",
     "summary_en": "The lowest temperature in the country was that of 27 December 1997, when the thermometer decreased to -25 degrees",
-    "resumen": "Acapulco te espera con su pronóstico para este martes 8 de diciembre: conoce la temperatura y la probabilidad de lluvia antes de salir."
+    "title_en": "Climate at Acapulco de Juárez: Know the prognosis and get ready before you leave",
+    "resumen_en": "Acapulco expects you with his prognosis for Tuesday, December 8: Know the temperature and probability of rain before leaving."
   },
   {
     "title": "Mérida: el pronóstico del tiempo para este 8 de diciembre",
@@ -62,8 +215,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 22:18",
     "image": "https://www.infobae.com/resizer/v2/Y3FNBVBOPNCKHFJZL3AKLI6QMQ.png?auth=431ffac8602fbcd8a81416d98289ddb0a10edce449d0c18c397017b1b5216c8b&smart=true&width=1920&height=1080",
+    "resumen": "Mérida ya tiene listo su pronóstico para este 8 de diciembre: revisa cómo estará el tiempo en la capital yucateca antes de salir de casa.",
     "summary_en": "The lowest temperature in the country was that of 27 December 1997, as the thermometer declined to -25 degrees",
-    "resumen": "Mérida ya tiene listo su pronóstico para este 8 de diciembre: revisa cómo estará el tiempo en la capital yucateca antes de salir de casa."
+    "title_en": "Méride: weather forecast for this 8 of December",
+    "resumen_en": "Merida has his prognosis ready for this December 8: check how his time will be in the capital of Yucateca before leaving the house."
   },
   {
     "title": "Clima: temperatura y probabilidad de lluvia para Puebla de Zaragoza este 8 de diciembre",
@@ -73,8 +228,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-07 22:17",
     "image": "https://www.infobae.com/resizer/v2/BHOGCUQVUVAM5A3ZTOJUYT67HI.png?auth=c9d121d20dfdc701c22cb5cb4999c3fc99641a9ff464eed4036c67a2d425075e&smart=true&width=1920&height=1080",
+    "resumen": "Puebla de Zaragoza amanece con pronóstico para este 8 de diciembre: temperatura y probabilidad de lluvia para que organices tu día sin contratiempos.",
     "summary_en": "The lowest temperature in the country was that of 27 December 1997, as the thermometer declined to -25 degrees",
-    "resumen": "Puebla de Zaragoza amanece con pronóstico para este 8 de diciembre: temperatura y probabilidad de lluvia para que organices tu día sin contratiempos."
+    "title_en": "Climate: temperature and rain probability for Puebla de Zaragoza this December 8",
+    "resumen_en": "Puebla de Zaragoza dawns with a prognosis for this December 8: temperature and rain probability so that you organize your day without challenges."
   },
   {
     "title": "Las últimas previsiones para Monterrey: temperatura, lluvias y viento este 8 de diciembre",
@@ -84,8 +241,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-07 22:17",
     "image": "https://www.infobae.com/resizer/v2/H3VVX23BAFAUXMSL4DO4PCCFAY.png?auth=388ad03c4736ab179f6fda5d75c8dd8efbaa7960a4c8984c3c355ab7bd08aab2&smart=true&width=1920&height=1080",
+    "resumen": "Monterrey trae sus últimas previsiones para este 8 de diciembre: temperatura, lluvias y viento, todo lo que necesitas saber antes de salir.",
     "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
-    "resumen": "Monterrey trae sus últimas previsiones para este 8 de diciembre: temperatura, lluvias y viento, todo lo que necesitas saber antes de salir."
+    "title_en": "Recent forecasts for Monterrey: temperature, rain and wind this December 8",
+    "resumen_en": "Monterrey brings his final forecasts for this 8 December: temperature, rain and wind, everything you need to know before you leave."
   },
   {
     "title": "Conoce el clima de este 8 de diciembre en Tijuana",
@@ -95,8 +254,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-07 22:17",
     "image": "https://www.infobae.com/resizer/v2/ES3SLBIXOZCRHMVSFGKG7W244E.png?auth=38ea33f9517573cc0e2306d0dead9168d77ae6de48262ea4bf24867035b5e5a9&smart=true&width=1920&height=1080",
+    "resumen": "Conoce cómo estará el clima en Tijuana este 8 de diciembre: el pronóstico del día para que salgas preparado.",
     "summary_en": "The lowest recorded temperature in the Mexican territory was that of December 27, 1997, as the thermometer declined to the -25 degrees.",
-    "resumen": "Conoce cómo estará el clima en Tijuana este 8 de diciembre: el pronóstico del día para que salgas preparado."
+    "title_en": "Know the climate of this December 8 in Tijuana",
+    "resumen_en": "Know how the climate will be at Tijuana this December 8: the day's prognosis for you to get ready."
   },
   {
     "title": "Adiós a la incertidumbre, conoce las condiciones climáticas en Guadalajara este 8 de diciembre",
@@ -106,8 +267,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 22:16",
     "image": "https://www.infobae.com/resizer/v2/SGDHSU6UNNDWRODNWHHK6QZ6AY.png?auth=c17e95996fc72d9b217616f87ad35325a406f14310efb838234096ebada94750&smart=true&width=1920&height=1080",
+    "resumen": "Adiós a la incertidumbre: aquí están las condiciones climáticas en Guadalajara para este 8 de diciembre, con el pronóstico completo del día.",
     "summary_en": "The highest temperature in Mexico was that of 6 July 1966, as the thermometer increased to 58.5 degrees",
-    "resumen": "Adiós a la incertidumbre: aquí están las condiciones climáticas en Guadalajara para este 8 de diciembre, con el pronóstico completo del día."
+    "title_en": "Farewell to uncertainty, know climate conditions at Guadalajara on December 8",
+    "resumen_en": "Farewell to uncertainty: here are climate conditions in Guadalajara for this December 8 with complete prognosis of the day."
   },
   {
     "title": "Predicción del estado del tiempo en Ciudad de México para este martes 8 de diciembre",
@@ -117,8 +280,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-07 22:16",
     "image": "https://www.infobae.com/resizer/v2/YOGPMCAX35AUTA5AXKI3YUQERE.jpg?auth=ca76ef97b88ab648c59ba50c469ffb22fc4920bb278ec54e56baab9fe16ccff3&smart=true&width=1456&height=816",
+    "resumen": "La Ciudad de México ya tiene su predicción del estado del tiempo para este martes 8 de diciembre: revisa el pronóstico antes de salir.",
     "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
-    "resumen": "La Ciudad de México ya tiene su predicción del estado del tiempo para este martes 8 de diciembre: revisa el pronóstico antes de salir."
+    "title_en": "Projection of the state of time in Mexico City for this Tuesday, 8 December",
+    "resumen_en": "Mexico City already has its status prediction for this Tuesday, December 8: Check his prognosis before leaving."
   },
   {
     "title": "Avanza en Congreso CDMX que robos cuyo monto sea menor a 50 UMA se resuelvan en Juzgados Cívicos; en 2026 sería equivalente a 5 mil 865 pesos",
@@ -128,7 +293,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 22:03",
     "image": "https://www.eluniversal.com.mx/resizer/v2/KYIOJYR2A5A6NLGJL4EAVDUSAI.jpg?auth=2d2bb65804020a9aea45e7ecd3f559fff40c8b81757104aedf59fdccd4e1daa4&smart=true&width=500",
-    "resumen": "En la Ciudad de México, robar algo de poco valor podría dejar de ser automáticamente un asunto de Ministerio Público. La Comisión de Administración y Procuración de Justicia del Congreso capitalino aprobó un dictamen que abre la puerta a que los robos sin violencia de hasta 50 veces la Unidad de Medida y Actualización, equivalentes a 5 mil 865 pesos en 2026, se resuelvan en un Juzgado Cívico, a solicitud de la víctima, con sanciones como multa, arresto o trabajo comunitario. Todavía no es ley: el dictamen debe discutirse y votarse en el pleno del Congreso, algo que se prevé ocurra esta misma semana, pero el aval en comisión ya marca la dirección que quiere tomar la capital frente a los delitos menores.\n\nLa propuesta modifica el Código Penal local y pone condiciones claras para que alguien pueda optar por esta salida. Solo aplicaría cuando el robo haya sido sin violencia, cuando no se haya cometido ningún otro delito en el mismo acto, cuando sea la primera vez que la persona incurre en esa conducta, cuando el Ministerio Público no haya conocido de los hechos y cuando el daño se repare de forma inmediata, a entera satisfacción de la víctima. Es decir, no se trata de una vía para cualquier robo, sino de una alternativa acotada a casos pequeños, sin agresiones y con reparación al momento, en la que la persona afectada decide si prefiere el camino cívico en lugar del proceso penal.\n\nDetrás de la iniciativa hay una idea que lleva años discutiéndose en la justicia mexicana: que no todos los conflictos tienen que terminar en un juicio penal para resolverse bien. El dictamen lo plantea como una medida compositiva y proporcional, que privilegia la reparación pronta y expedita del daño y le da a quien cometió el robo la posibilidad de restituir el bien o reparar íntegramente a la víctima, sin que se le abra un proceso penal. El texto también lo enmarca como un asunto de derechos humanos, al señalar que este enfoque se centra en las necesidades de la víctima y responsabiliza a la persona infractora con participación de la comunidad, en lugar de limitarse al castigo. Y hay un argumento práctico que pesa mucho: ayudaría a abatir la carga excesiva de trabajo que hoy soportan las instituciones de procuración y de administración de justicia, saturadas de carpetas por delitos de bajo impacto.\n\nLa votación no fue unánime y el debate promete seguir en el pleno. Los diputados del PAN y el PRI votaron en contra del dictamen y acusaron que con esta medida se busca premiar a los delincuentes y, de paso, reducir las estadísticas delictivas. Es el choque de dos visiones que se repite cada vez que se discute la justicia para delitos menores: quienes defienden la vía cívica dicen que la víctima recupera lo perdido más rápido y que el sistema deja de ahogarse en casos pequeños, mientras quienes se oponen temen que se mande un mensaje de impunidad y que los números oficiales dejen de reflejar lo que realmente pasa en las calles. Lo que se decida en los próximos días definirá si, en la capital, un robo de menos de seis mil pesos se sigue resolviendo siempre en el Ministerio Público o si, por primera vez, la víctima podrá elegir una salida más rápida y cercana, con el juez cívico como alternativa."
+    "resumen": "En la Ciudad de México, robar algo de poco valor podría dejar de ser automáticamente un asunto de Ministerio Público. La Comisión de Administración y Procuración de Justicia del Congreso capitalino aprobó un dictamen que abre la puerta a que los robos sin violencia de hasta 50 veces la Unidad de Medida y Actualización, equivalentes a 5 mil 865 pesos en 2026, se resuelvan en un Juzgado Cívico, a solicitud de la víctima, con sanciones como multa, arresto o trabajo comunitario. Todavía no es ley: el dictamen debe discutirse y votarse en el pleno del Congreso, algo que se prevé ocurra esta misma semana, pero el aval en comisión ya marca la dirección que quiere tomar la capital frente a los delitos menores.\n\nLa propuesta modifica el Código Penal local y pone condiciones claras para que alguien pueda optar por esta salida. Solo aplicaría cuando el robo haya sido sin violencia, cuando no se haya cometido ningún otro delito en el mismo acto, cuando sea la primera vez que la persona incurre en esa conducta, cuando el Ministerio Público no haya conocido de los hechos y cuando el daño se repare de forma inmediata, a entera satisfacción de la víctima. Es decir, no se trata de una vía para cualquier robo, sino de una alternativa acotada a casos pequeños, sin agresiones y con reparación al momento, en la que la persona afectada decide si prefiere el camino cívico en lugar del proceso penal.\n\nDetrás de la iniciativa hay una idea que lleva años discutiéndose en la justicia mexicana: que no todos los conflictos tienen que terminar en un juicio penal para resolverse bien. El dictamen lo plantea como una medida compositiva y proporcional, que privilegia la reparación pronta y expedita del daño y le da a quien cometió el robo la posibilidad de restituir el bien o reparar íntegramente a la víctima, sin que se le abra un proceso penal. El texto también lo enmarca como un asunto de derechos humanos, al señalar que este enfoque se centra en las necesidades de la víctima y responsabiliza a la persona infractora con participación de la comunidad, en lugar de limitarse al castigo. Y hay un argumento práctico que pesa mucho: ayudaría a abatir la carga excesiva de trabajo que hoy soportan las instituciones de procuración y de administración de justicia, saturadas de carpetas por delitos de bajo impacto.\n\nLa votación no fue unánime y el debate promete seguir en el pleno. Los diputados del PAN y el PRI votaron en contra del dictamen y acusaron que con esta medida se busca premiar a los delincuentes y, de paso, reducir las estadísticas delictivas. Es el choque de dos visiones que se repite cada vez que se discute la justicia para delitos menores: quienes defienden la vía cívica dicen que la víctima recupera lo perdido más rápido y que el sistema deja de ahogarse en casos pequeños, mientras quienes se oponen temen que se mande un mensaje de impunidad y que los números oficiales dejen de reflejar lo que realmente pasa en las calles. Lo que se decida en los próximos días definirá si, en la capital, un robo de menos de seis mil pesos se sigue resolviendo siempre en el Ministerio Público o si, por primera vez, la víctima podrá elegir una salida más rápida y cercana, con el juez cívico como alternativa.",
+    "title_en": "Advances at CDMX Congress that robberies with an amount of less than 50 MUNA are settled at Civil Courts and by 2026 would be equivalent to 5,000 865 pesos",
+    "summary_en": "The members of the NAP and PRI voted against the report by ensuring, inter alia, that they seek to \"reward\" offenders and at the same time reduce crime statistics",
+    "resumen_en": "In Mexico City, stealing something of little value could automatically stop being a matter of public prosecution. The Board of Administration and Procuration of Justice of the capital Congress adopted an opinion opening the door to the fact that violence-free robberies of up to 50 times the Unit of Measurement and Updating, amounting to 5,000 865 pesos in 2026, are decided at a Civil Court at the request of the victim with penalties such as fine, arrest or community work. It's not yet law: the report should be discussed and voted at the plenary session, something that's been scheduled to occur this week, but the Commission's endorsement already sets out the direction that the capital wants to take with regard to minor crime.\n\nThe proposal amends the local Penal Code and lays down clear conditions for an individual to choose his or her way out. It would only apply if the theft had been without violence, if no other crime had been committed at the same time, if it was the first time that the person had committed that conduct, if the Public Prosecutor's Office had been unaware and if the damage was immediately repaired to the full satisfaction of the victim. That is to say, this isn't a means of robbing anything but an alternative with small cases, without assault and with remedy at the moment, where the person concerned decides whether his or her civic path rather than his or her criminal proceedings.\n\nBehind this initiative, there has been an idea that has been under discussion in Mexican justice for years: that not all conflicts have to end up with a criminal trial to resolve them well. The report puts them forward as a positive and proportional measure, giving priority to prompt and prompt compensation for damage and giving the person who committed the crime an opportunity to restore his or her property or fully remedy his or her victim without his or her prosecution. The text also forms an issue of human rights, noting that this approach focuses on the needs of the victim and holds the offender with the participation of the community accountable, rather than confined to punishment. And there's a useful argument that weighs a great deal: it would help to put down the excessive burden of work currently put up with by institutions of prosecution and administration of justice, saturated with folders for low impact crime.\n\nThe vote was not unanimous and the debate promise to continue at the plenary. The members of the NAP and the PRI voted against the report and argued that this measure aims to reward offenders and, as a matter of passing, to reduce crime statistics. It's a clash of two visions that's been repeated every time justice for minor crime is discussed: those who uphold the civic path say that the victim recovers his lost most quickly and that the system stops drowning in small cases, while those who opposition fear that a message of impunity will be sent and that official numbers will stop reflecting what really happens on the streets. What will be decided in the next few days will define whether, in the capital, a burglary of less than 6 000 pesos will continue to be resolved at the Public Prosecutor's Office or whether, for the first time, the victim will be able to choose a faster and closer exit with the civic judge as an alternative."
   },
   {
     "title": "Muere Conchita Solís, actriz y cantante mexicana, a los 84 años",
@@ -138,7 +306,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Cultura",
     "date": "2026-12-07 22:03",
     "image": "https://www.eluniversal.com.mx/resizer/v2/BJE4BYPC6FAZFL7LQFKNB5KFS4.jpg?auth=265a6c84add4b8b3ab5c8493e61671b9c77afed78dd8379014e600c56706f97d&smart=true&width=500",
-    "resumen": "La música tradicional mexicana amaneció de luto. María Concepción Solís Mozqueda, conocida en el mundo del espectáculo como Conchita Solís, falleció la mañana del lunes 7 de diciembre, apenas unas horas después de celebrar su cumpleaños número 84. La noticia la dio a conocer la Asociación Nacional de Actores, la ANDA, a través de sus redes sociales, con un mensaje en el que lamentó el fallecimiento de su compañera y agradeció su trayectoria y su entrega al gremio. La asociación extendió sus condolencias a la familia de la artista, pero no dio detalles sobre las causas del deceso, por lo que lo único confirmado hasta ahora es la pérdida y la huella que deja.\n\nConchita Solís era originaria de Tampico, Tamaulipas, y su historia es la de una artista que se formó con disciplina y que nunca soltó sus raíces. En los años cincuenta se mudó a la Ciudad de México, donde estudió danza en el Instituto Nacional de Bellas Artes y se tituló como maestra de baile regional, una formación que marcó toda su carrera: su propuesta no era solo cantar, era interpretar la cultura mexicana con el cuerpo y con la voz. Por eso el público la conoció como La Dama del Folklore Mexicano, un título que resume lo que defendió durante décadas: la canción mexicana acompañada de mariachi, con los sonidos y las interpretaciones de siempre, sin concesiones a las modas pasajeras.\n\nSu carrera discográfica comenzó a mediados de los años sesenta, cuando lanzó sus primeras grabaciones profesionales, entre ellas Viva mi patria y Caminito de Contreras, y se consolidó con discos como México lindo, de 1968, y La voz audaz, de 1979. Su voz también cruzó la frontera: a finales de los sesenta se presentó en el Pabellón Mexicano de la HemisFair de San Antonio, Texas, llevando el folklore mexicano a un escenario internacional en una época en la que pocos artistas de su género tenían esa proyección. Y su talento no se quedó en la música: participó en cintas como Mi caballo prieto rebelde, de 1967, Los valientes de Guerrero, de 1974, Lo mejor de Noches Tapatías II, de 1989, y Oro sin ley, películas que la colocaron en el cine popular mexicano de esas décadas.\n\nLa muerte de Conchita Solís, horas después de soplar las velas de sus 84 años, tiene algo de símbolo: se fue justo cuando acababa de celebrar una vida entera dedicada a la música y al cine de su país. Perteneció a una generación de artistas que mantuvo vivo el mariachi y la canción ranchera cuando la industria empezaba a mirar hacia otros géneros, y que entendió el folklore no como un adorno del pasado, sino como una forma de identidad que se canta y se baila. Su nombre quizá no ocupó los titulares de las grandes estrellas, pero su trayectoria, reconocida por su propio gremio, queda como testimonio de una época y de una manera de hacer arte mexicano. Hoy su voz se apaga y queda su obra: los discos, las películas y el recuerdo de una dama del folklore que llevó a Tampico, a México y a Texas un pedazo de la tradición que tanto amó."
+    "resumen": "La música tradicional mexicana amaneció de luto. María Concepción Solís Mozqueda, conocida en el mundo del espectáculo como Conchita Solís, falleció la mañana del lunes 7 de diciembre, apenas unas horas después de celebrar su cumpleaños número 84. La noticia la dio a conocer la Asociación Nacional de Actores, la ANDA, a través de sus redes sociales, con un mensaje en el que lamentó el fallecimiento de su compañera y agradeció su trayectoria y su entrega al gremio. La asociación extendió sus condolencias a la familia de la artista, pero no dio detalles sobre las causas del deceso, por lo que lo único confirmado hasta ahora es la pérdida y la huella que deja.\n\nConchita Solís era originaria de Tampico, Tamaulipas, y su historia es la de una artista que se formó con disciplina y que nunca soltó sus raíces. En los años cincuenta se mudó a la Ciudad de México, donde estudió danza en el Instituto Nacional de Bellas Artes y se tituló como maestra de baile regional, una formación que marcó toda su carrera: su propuesta no era solo cantar, era interpretar la cultura mexicana con el cuerpo y con la voz. Por eso el público la conoció como La Dama del Folklore Mexicano, un título que resume lo que defendió durante décadas: la canción mexicana acompañada de mariachi, con los sonidos y las interpretaciones de siempre, sin concesiones a las modas pasajeras.\n\nSu carrera discográfica comenzó a mediados de los años sesenta, cuando lanzó sus primeras grabaciones profesionales, entre ellas Viva mi patria y Caminito de Contreras, y se consolidó con discos como México lindo, de 1968, y La voz audaz, de 1979. Su voz también cruzó la frontera: a finales de los sesenta se presentó en el Pabellón Mexicano de la HemisFair de San Antonio, Texas, llevando el folklore mexicano a un escenario internacional en una época en la que pocos artistas de su género tenían esa proyección. Y su talento no se quedó en la música: participó en cintas como Mi caballo prieto rebelde, de 1967, Los valientes de Guerrero, de 1974, Lo mejor de Noches Tapatías II, de 1989, y Oro sin ley, películas que la colocaron en el cine popular mexicano de esas décadas.\n\nLa muerte de Conchita Solís, horas después de soplar las velas de sus 84 años, tiene algo de símbolo: se fue justo cuando acababa de celebrar una vida entera dedicada a la música y al cine de su país. Perteneció a una generación de artistas que mantuvo vivo el mariachi y la canción ranchera cuando la industria empezaba a mirar hacia otros géneros, y que entendió el folklore no como un adorno del pasado, sino como una forma de identidad que se canta y se baila. Su nombre quizá no ocupó los titulares de las grandes estrellas, pero su trayectoria, reconocida por su propio gremio, queda como testimonio de una época y de una manera de hacer arte mexicano. Hoy su voz se apaga y queda su obra: los discos, las películas y el recuerdo de una dama del folklore que llevó a Tampico, a México y a Texas un pedazo de la tradición que tanto amó.",
+    "title_en": "Diere Conchita Solís, Mexican actress and singer at age 84",
+    "summary_en": "The actress and singer was known as La Dama del Folklore Mexican",
+    "resumen_en": "The traditional Mexican music dawned with mourning. María Concepción Solís Mozsejo, known as Conchita Solís, died on the morning of Monday, December 7, just a few hours after his 84th birthday. The news was published by the National Association of Actors (ANDA) through its social networks with a message that expressed his regret about his partner's death and expressed his gratitude for his path and his surrender to his family. The association extended its condolences to the family of the artist, but did not give details about the cause of death, so the only thing confirmed so far was his loss and his fingerprint.\n\nConchita Solís was native to Tampico, Tamaulipas, and his story was that of an artist who formed with discipline and never released his roots. In the 1950s she moved to Mexico City, where she studied dance at the National Institute of Fine Arts and became a regional dance teacher, a training that signaled his whole career: his proposal was not just to sing, but to interpret Mexican culture with his body and his voice. That's why the public met her as La Dama del Folklore Mexicano, a title that sums up what she defended for decades: the Mexican song with mariachi, with the usual sounds and performances, with no concessions to passing fashions.\n\nHis record race began in the mid-sixties, as he released his first professional recordings, including Viva mi país and Caminito de Contreras, and was consolidated with albums such as Mexico Linda, from 1968, and La voca audaz, from 1979. His voice also crossed the border: at the end of the sixties he came to the Mexican Pavilion of the HemisFair of San Antonio, Texas, bringing his Mexican folklore to an international stage at a time when few artists of his kind had that projection. And his talent did not stay with his music: He participated in tapes such as My Rebel Priet Horse of 1967, The brave of Guerrero of 1974, The best of NocHoes Tapatías II of 1989 and Oro without law, films that put her in popular Mexican cinema of those decades.\n\nThe death of Conchita Solís, hours after blowing his 84-year-old candles, has some symbol: He's gone just as his whole life had been dedicated to his country's music and cinema. It belonged to a generation of artists who have been keeping mariachi and ranchera alive as industry began to look at other genres and who have been understanding folklore as an ornament of the past but as a form of identity that is sung and danced. His name perhaps did not occupy the headlines of the great stars, but his path, recognized by his own guild, remains as a testimony of an age and a way to do Mexican art. Today his voice goes out and his work remains: the discs, films and memory of a lady from the folklore that brought Tampico, Mexico and Texas a piece of tradition she so loved."
   },
   {
     "title": "Canelo Álvarez vuelve a hablar de la revancha con Bivol pero presume las opciones de rivales que tiene",
@@ -148,7 +319,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-07 22:00",
     "image": "https://www.infobae.com/resizer/v2/T4C2RRKKJ5VVX2MUPY7IZIYBQQ.jpg?auth=0012459cbea51bf71f72bf96237abbfd3afb6db4ef6ef3f344eb823092fbd157&smart=true&width=5077&height=3385",
-    "resumen": "El 2027 se perfila para ser el año en el que Saúl Canelo Álvarez tenga más peleas como campeón de los supermedianos, y el mexicano ya empezó a mover las piezas. El tapatío recuperó el cinturón del Consejo Mundial de Boxeo en octubre, al vencer a Christian Mbilli, y ahora mira hacia su primera defensa del próximo año con una lista de opciones sobre la mesa. Entre todas ellas, hay un nombre que vuelve una y otra vez a sus conversaciones: Dmitry Bivol, el ruso que lo venció en 2022 y con quien el público mexicano sigue esperando una revancha. Canelo volvió a hablar del tema y dejó claro que esa pelea sigue siendo una de sus prioridades, aunque no la única, y que está dispuesto a subir a las 175 libras para buscarla.\n\nFue al término de un conversatorio en la Cineteca de la Universidad de Guadalajara, donde presentó su cortometraje Para los contrincantes, que el campeón se refirió a sus planes en una breve charla con Fight Hub TV. Ahí aseguró que solo subiría a la división de los semipesados si se concreta la revancha con Bivol; de lo contrario, analizará las otras opciones que tiene para su primera pelea del 2027. Sus palabras fueron directas: sí subiría a las 175 libras, solo si tiene la revancha con Bivol, pero ya verá, porque tiene muchas opciones. No dio más detalles sobre el rival ni la sede, pero sí adelantó el calendario: le gustaría pelear a finales de marzo, en el primer trimestre del año, con la posibilidad de volver a hacerlo en Arabia Saudita, donde ha disputado sus últimas funciones.\n\nLa historia, sin embargo, tiene una segunda versión que enfría el entusiasmo. Bivol aseguró que Canelo no le ha presentado una oferta formal para la revancha, pese al interés público del mexicano por volver a enfrentarlo en 2027, y calculó que la posibilidad de concretarla es de apenas cinco por ciento. El campeón unificado de peso semipesado afirmó que aceptaría una segunda pelea y que no ha existido contacto directo con Álvarez ni con el Canelo Team: no han hablado, simplemente han dicho que quieren la revancha, y si Canelo la quiere, se la darán. Es el clásico juego de declaraciones del boxeo de élite, donde lo que se dice en público y lo que se negocia en privado no siempre van al mismo ritmo, y donde el propio Canelo y su entrenador, Eddy Reynoso, han mencionado también a Terence Crawford entre las opciones para el próximo combate.\n\nMientras el rival se define, la agenda de Canelo ya está en marcha. El pugilista explicó que viajará a Suiza para atender asuntos de negocios y después asistirá a la pelea entre Anthony Joshua y Tyson Fury, programada para el 11 de diciembre, un viaje en el que planea reunirse con Turki Alalshikh, asesor de la Corte Real de Arabia Saudí y promotor de sus últimas peleas, para revisar las alternativas de su siguiente presentación. Sus palabras lo resumen todo: va a ver a su padrino Turki para ver qué es lo que sigue, y aunque Alalshikh quiere que pelee otra vez en Arabia, habrá que ver qué surge. Por ahora, lo único seguro es la fecha tentativa de finales de marzo y el cinturón supermediano del CMB esperando rival; lo demás, incluida la revancha con Bivol, sigue siendo una de las grandes incógnitas del boxeo para 2027."
+    "resumen": "El 2027 se perfila para ser el año en el que Saúl Canelo Álvarez tenga más peleas como campeón de los supermedianos, y el mexicano ya empezó a mover las piezas. El tapatío recuperó el cinturón del Consejo Mundial de Boxeo en octubre, al vencer a Christian Mbilli, y ahora mira hacia su primera defensa del próximo año con una lista de opciones sobre la mesa. Entre todas ellas, hay un nombre que vuelve una y otra vez a sus conversaciones: Dmitry Bivol, el ruso que lo venció en 2022 y con quien el público mexicano sigue esperando una revancha. Canelo volvió a hablar del tema y dejó claro que esa pelea sigue siendo una de sus prioridades, aunque no la única, y que está dispuesto a subir a las 175 libras para buscarla.\n\nFue al término de un conversatorio en la Cineteca de la Universidad de Guadalajara, donde presentó su cortometraje Para los contrincantes, que el campeón se refirió a sus planes en una breve charla con Fight Hub TV. Ahí aseguró que solo subiría a la división de los semipesados si se concreta la revancha con Bivol; de lo contrario, analizará las otras opciones que tiene para su primera pelea del 2027. Sus palabras fueron directas: sí subiría a las 175 libras, solo si tiene la revancha con Bivol, pero ya verá, porque tiene muchas opciones. No dio más detalles sobre el rival ni la sede, pero sí adelantó el calendario: le gustaría pelear a finales de marzo, en el primer trimestre del año, con la posibilidad de volver a hacerlo en Arabia Saudita, donde ha disputado sus últimas funciones.\n\nLa historia, sin embargo, tiene una segunda versión que enfría el entusiasmo. Bivol aseguró que Canelo no le ha presentado una oferta formal para la revancha, pese al interés público del mexicano por volver a enfrentarlo en 2027, y calculó que la posibilidad de concretarla es de apenas cinco por ciento. El campeón unificado de peso semipesado afirmó que aceptaría una segunda pelea y que no ha existido contacto directo con Álvarez ni con el Canelo Team: no han hablado, simplemente han dicho que quieren la revancha, y si Canelo la quiere, se la darán. Es el clásico juego de declaraciones del boxeo de élite, donde lo que se dice en público y lo que se negocia en privado no siempre van al mismo ritmo, y donde el propio Canelo y su entrenador, Eddy Reynoso, han mencionado también a Terence Crawford entre las opciones para el próximo combate.\n\nMientras el rival se define, la agenda de Canelo ya está en marcha. El pugilista explicó que viajará a Suiza para atender asuntos de negocios y después asistirá a la pelea entre Anthony Joshua y Tyson Fury, programada para el 11 de diciembre, un viaje en el que planea reunirse con Turki Alalshikh, asesor de la Corte Real de Arabia Saudí y promotor de sus últimas peleas, para revisar las alternativas de su siguiente presentación. Sus palabras lo resumen todo: va a ver a su padrino Turki para ver qué es lo que sigue, y aunque Alalshikh quiere que pelee otra vez en Arabia, habrá que ver qué surge. Por ahora, lo único seguro es la fecha tentativa de finales de marzo y el cinturón supermediano del CMB esperando rival; lo demás, incluida la revancha con Bivol, sigue siendo una de las grandes incógnitas del boxeo para 2027.",
+    "title_en": "Cinelo Alvarez goes back to talking about the rematch with Birol but I presume his rival choices",
+    "summary_en": "The Mexican champion analyzes his challenges to formalizing his first fight of 2027",
+    "resumen_en": "The 2027 sets out to be the year that Saul Canelo Alvarez had more fight as a champion of the super middlees and the Mexican had already begun to move the pieces. The cover regained his WBC belt in October, beating Christian Mbilli, and now looks to his first defense next year with a list of options on his table. Among them, there's a name that goes back and forth to his talks: Dmitry Birol, the Russian who beat him in 2022 and with whom the Mexican public keeps expecting a rematch. Cinelo referred again to the issue and made clear that that fight remains one of his priorities, but not the only one, and that she's ready to get up to 175 pounds to get it.\n\nIt was at the end of a talk at the Cineteca at the University of Guadalajara, where she presented his short film for the opposition, that the champion referred to his plans in a brief talk with Fight Hub TV. That's where she stated that she would only get up to the division of the semiheavy if she put her back with Birol and otherwise she will discuss her other options for his first fight of 2027. Her words were straight: if she did get up to 175 pounds, only if she's got a rematch with Birol, but you'll see, because she's got a lot of options. He gave no more details about his rival or his headquarters but advanced his schedule: he would have been interested in fighting at the end of March, in the first quarter of the year, with his opportunity to do so again in Saudi Arabia, where his final roles have been held.\n\nHistory, however, has a second version that coils enthusiasm. Birol stated that Canelo did not have a formal offer for his rematch, despite the public interest of the Mexican to face him again in 2027, and estimated that his possibility of concrete his rematch was barely five percent. The united semiheavy champion stated that he would accept a second fight and that there have been no direct contact with Alvarez and with the Canelo Team: they have not been talking, they have simply said they want a rematch and if Canelo wants it, they will give it to them. It's the classic elite boxing statement game, where what's been said and negotiated in public aren't always at the same rate and where Canelo and his coach, Eddy Reynoso, have also mentioned Terence Crawford as an option for his next fight.\n\nWhile the rival's been defined, Canelo's agenda's up and up. The pugilist explained that he will travel to Switzerland to conduct business and later attend the fight between Anthony Joshua and Tyson Fury, scheduled for 11 December, a journey that plans to meet with Turki Alalshikh, an advisor to the Royal Court of Saudi Arabia and promoter of his last fight, to review his next presentation's alternatives. His words sum up everything: He's going to see his best man Turki to see what's next and while Alalshikh wants him to fight again in Arabia, we have to see what's coming up. For now, the only thing that's sure is an attempt date at the end of March and the CMB's super-medium belt waiting for competition, and the rest, including with Birol's rematch, remains one of the great nines of boxing by 2027."
   },
   {
     "title": "Senado pospone por segunda vez discusión de reforma a seguros médicos; sesión queda hasta nuevo aviso",
@@ -158,7 +332,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Salud",
     "date": "2026-12-07 21:59",
     "image": "https://www.eluniversal.com.mx/resizer/v2/PQFDLWJ5ENB57I6TXC2GOV2OSM.jpg?auth=70fcb2086100eb0a9afd775e58d20216eb336f2a894685b5e34ddbab6c7e9271&smart=true&width=500",
-    "resumen": "Por segunda ocasión en la misma semana, el Senado pospuso la discusión de la reforma a los seguros de gastos médicos mayores, una iniciativa que toca directamente el bolsillo y la salud de miles de familias mexicanas. La sesión de las comisiones unidas de Hacienda y Estudios Legislativos Primera, donde se debía discutir y votar la minuta enviada por la Cámara de Diputados, quedó cancelada sin una nueva fecha, con la promesa de convocarla hasta nuevo aviso. La minuta busca imponer nuevas obligaciones a las aseguradoras y a los hospitales privados para fortalecer los derechos de quienes contratan un seguro de gastos médicos mayores, y su aplazamiento deja en el aire una de las reformas más esperadas por los usuarios de estos servicios.\n\nLa cronología del aplazamiento muestra lo accidentado del proceso. La semana pasada, los presidentes de ambas comisiones convocaron a una sesión conjunta para este 7 de diciembre a las 9:30 de la mañana, pero de última hora se publicó el aviso de cambio de fecha para que la reunión se llevara a cabo el martes 8 de diciembre a la misma hora. Sin embargo, la noche de este lunes 7 la sesión se eliminó de la agenda del día y se informó a los integrantes de las dos comisiones que se volverá a convocar hasta nuevo aviso. Unas horas antes, representantes de la Asociación Mexicana de Instituciones de Seguros, la AMIS, fueron recibidos en el Senado por el presidente de la Comisión de Hacienda, Miguel Ángel Yunes, con quien sostuvieron una reunión de una hora a puerta cerrada. Y por la noche, la Junta de Coordinación Política informó que el Senado está abierto a escuchar las inquietudes de los empresarios del sector y dejó entrever que la reforma podría posponerse hasta el periodo ordinario que inicia el 1 de febrero.\n\nLo que está en juego no es menor. Entre los cambios que se analizan en la cámara alta está otorgar mayores atribuciones a la Profeco para intervenir frente a los abusos de las aseguradoras, pues actualmente las reclamaciones relacionadas con estos servicios se canalizan a la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros, la Condusef. Otro punto fundamental es impedir que los hospitales condicionen la atención de urgencias a la llegada de un ajustador o a la autorización de la aseguradora, así como evitar que las altas médicas se retrasen por esos mismos motivos. Son quejas que cualquier persona con un seguro de gastos médicos mayores reconoce de inmediato: la espera en urgencias mientras se autoriza la cobertura, la llamada al ajustador antes de recibir atención, el alta que se retrasa por un trámite. La reforma busca, justamente, que la salud vaya primero y el papeleo después.\n\nEl doble aplazamiento en una sola semana deja ver la tensión entre la industria aseguradora y el Poder Legislativo, y también la dificultad de legislar sobre un tema en el que chocan intereses millonarios con derechos de los pacientes. Que la AMIS se haya reunido a puerta cerrada con el presidente de la Comisión de Hacienda el mismo día en que se canceló la sesión, y que la Junta de Coordinación Política hable ya de escuchar a los empresarios y de un posible aplazamiento hasta febrero, sugiere que la negociación está lejos de cerrarse. Mientras tanto, los usuarios de seguros de gastos médicos mayores siguen esperando una ley que les dé más herramientas frente a las aseguradoras y los hospitales. La próxima convocatoria, cuando llegue, dirá si el Senado está listo para votar o si la reforma seguirá esperando turno en la agenda."
+    "resumen": "Por segunda ocasión en la misma semana, el Senado pospuso la discusión de la reforma a los seguros de gastos médicos mayores, una iniciativa que toca directamente el bolsillo y la salud de miles de familias mexicanas. La sesión de las comisiones unidas de Hacienda y Estudios Legislativos Primera, donde se debía discutir y votar la minuta enviada por la Cámara de Diputados, quedó cancelada sin una nueva fecha, con la promesa de convocarla hasta nuevo aviso. La minuta busca imponer nuevas obligaciones a las aseguradoras y a los hospitales privados para fortalecer los derechos de quienes contratan un seguro de gastos médicos mayores, y su aplazamiento deja en el aire una de las reformas más esperadas por los usuarios de estos servicios.\n\nLa cronología del aplazamiento muestra lo accidentado del proceso. La semana pasada, los presidentes de ambas comisiones convocaron a una sesión conjunta para este 7 de diciembre a las 9:30 de la mañana, pero de última hora se publicó el aviso de cambio de fecha para que la reunión se llevara a cabo el martes 8 de diciembre a la misma hora. Sin embargo, la noche de este lunes 7 la sesión se eliminó de la agenda del día y se informó a los integrantes de las dos comisiones que se volverá a convocar hasta nuevo aviso. Unas horas antes, representantes de la Asociación Mexicana de Instituciones de Seguros, la AMIS, fueron recibidos en el Senado por el presidente de la Comisión de Hacienda, Miguel Ángel Yunes, con quien sostuvieron una reunión de una hora a puerta cerrada. Y por la noche, la Junta de Coordinación Política informó que el Senado está abierto a escuchar las inquietudes de los empresarios del sector y dejó entrever que la reforma podría posponerse hasta el periodo ordinario que inicia el 1 de febrero.\n\nLo que está en juego no es menor. Entre los cambios que se analizan en la cámara alta está otorgar mayores atribuciones a la Profeco para intervenir frente a los abusos de las aseguradoras, pues actualmente las reclamaciones relacionadas con estos servicios se canalizan a la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros, la Condusef. Otro punto fundamental es impedir que los hospitales condicionen la atención de urgencias a la llegada de un ajustador o a la autorización de la aseguradora, así como evitar que las altas médicas se retrasen por esos mismos motivos. Son quejas que cualquier persona con un seguro de gastos médicos mayores reconoce de inmediato: la espera en urgencias mientras se autoriza la cobertura, la llamada al ajustador antes de recibir atención, el alta que se retrasa por un trámite. La reforma busca, justamente, que la salud vaya primero y el papeleo después.\n\nEl doble aplazamiento en una sola semana deja ver la tensión entre la industria aseguradora y el Poder Legislativo, y también la dificultad de legislar sobre un tema en el que chocan intereses millonarios con derechos de los pacientes. Que la AMIS se haya reunido a puerta cerrada con el presidente de la Comisión de Hacienda el mismo día en que se canceló la sesión, y que la Junta de Coordinación Política hable ya de escuchar a los empresarios y de un posible aplazamiento hasta febrero, sugiere que la negociación está lejos de cerrarse. Mientras tanto, los usuarios de seguros de gastos médicos mayores siguen esperando una ley que les dé más herramientas frente a las aseguradoras y los hospitales. La próxima convocatoria, cuando llegue, dirá si el Senado está listo para votar o si la reforma seguirá esperando turno en la agenda.",
+    "title_en": "Senate challenges second-time health insurance reform discussion and session remains till further notice",
+    "summary_en": "Although the session was originally scheduled for 7 December and then moved to 8, it was finally cancelled without setting a new date",
+    "resumen_en": "For the second time in the same week, the Senate postponed the discussion of reform to major health care insurance, an initiative that directly touches the pocket and health of thousands of Mexican families. The meeting of the united committees of Finance and First Legislative Studies, where the minutes sent by the Chamber of Deputies were to be discussed and voted on, was cancelled without a new date with the promise to call them up until further notice. The minutes seek to impose new obligations on insurers and private hospitals to strengthen the rights of those who hire a higher health care insurance, and their postponement leaves with them one of the most awaited reforms by users of these services.\n\nThe timing of the postponement shows how bad the process was. Last week, the chairmen of both committees called for a joint meeting at 9: 30 a.m. on 7 December, but last hour a date change notice was published for the meeting to be held at the same time on Tuesday, 8 December. The sitting was, however, removed from the agenda of the day and members of the two committees were told that they will be reconvened until further notice. A few hours earlier, representatives of the Mexican Association of Insurance Institutions, AMIS, were welcomed to the Senate by the president of the Finance Commission, Miguel Ángel Yunes, with whom they held an hour's closed meeting. At night, the Political Coordination Board reported that the Senate was open to listening to the concerns of industry entrepreneurs and noted that reform could be postponed to the regular period starting on 1 February.\n\nWhat's at stake isn't minor. The changes currently being analysed at the upper chamber have been to give more authority to the Profect to intervene with abuses by insurers as claims related to these services are currently referred to the National Commission for the Protection and Defence of Financial Service Users, the Condusef. A second key point is to prevent hospital care from undergoing emergency care after an adjustment or after an insurer's authorisation and to prevent high doctors from being delayed for the same reasons. They are complaints that any person with an advanced health care insurance recognizes at once: an emergency waiting while the cover is authorized, a call to an attester before receiving care, and a release delayed by a procedure. The reform seeks, quite rightly, to have health first and paperwork later.\n\nThe double postponement in a single week indicates the tension between the insurance industry and the Legislature and also the difficulty of legislating about an issue that challenges million interests with patient rights. That AMIS met in private with the president of the Finance Committee on the same day as the sitting was cancelled and that the Political Coordination Board should have been talking about listening to the entrepreneurs and about a potential postponement to February, suggests that negotiations are far from closed. Meanwhile, older health insurance users are still expecting a law that will give them more tools with respect to insurers and hospitals. The next call, as soon as I get there, will say if the Senate's ready to vote or if the reform will continue to await an agenda shift."
   },
   {
     "title": "Estados Unidos mantiene inspecciones de aguacate en Michoacán; asociación aclara medidas preventivas",
@@ -168,7 +345,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 21:55",
     "image": "https://www.eluniversal.com.mx/resizer/v2/PYN3FAXXWRHGBAIJHXJPFUUDGY.jpeg?auth=255316d649649fb4c70de84da59086a757894196849730e3a4b03782cc42ecf3&smart=true&width=500",
-    "resumen": "Fue un lunes de sobresaltos para el aguacate michoacano, el producto que sostiene a miles de familias y que pone a México en las mesas de todo el mundo. Por la mañana, la Asociación de Productores y Empacadores de Aguacate de México, la APEAM, anunció una suspensión de las inspecciones que realiza el Departamento de Agricultura de Estados Unidos en la entidad, una noticia que implicaba, en la práctica, un paro en las exportaciones. Por la tarde, la misma asociación emitió un segundo comunicado para aclarar que no había tal suspensión: el Departamento de Agricultura estadounidense mantiene sus operaciones y actividades con absoluta normalidad, y las medidas de la mañana fueron de carácter preventivo. En cuestión de horas, el sector pasó de la alarma a la calma, pero el episodio dejó al descubierto la tensión que hoy vive la cadena del aguacate en Michoacán.\n\nEl primer comunicado de la mañana explicaba que el Departamento de Seguridad de la embajada estadounidense había solicitado no enviar, por el momento, a los Oficiales Regulatorios de USDA-APHIS a los empaques, lo que implicaba frenar el flujo de la fruta hacia Estados Unidos. Horas después, la APEAM matizó su propio anuncio y aseguró que esas medidas no representan una suspensión de las actividades del Departamento de Agricultura. El cambio de versión, en un mismo día, muestra lo delicado del tema: cualquier señal de interrupción en las inspecciones enciende las alertas en un sector que depende por completo de la certificación estadounidense para exportar, y en el que un solo día de paro puede traducirse en pérdidas millonarias y en fruta detenida en los empaques.\n\nEl trasfondo del episodio está en el campo. La mañana de este lunes, Productores Unidos del Aguacate de Michoacán, la PUAM, convocaron a un paro total e indefinido de corte en varios puntos de la entidad para exigir precios justos, transparencia comercial y cumplimiento de las disposiciones fitosanitarias. Es decir, mientras la APEAM hablaba de medidas preventivas, los productores organizaban un paro para presionar por mejores condiciones. La asociación dijo que recibió con gusto a un grupo importante de productores que le compartieron sus legítimas preocupaciones sobre varios temas, entre ellos los precios justos, y ratificó que no interviene ni negocia nada para generar una manipulación del mercado. También reconoció que debe fortalecer los canales de información con quienes forman parte de la cadena, y anunció que impulsará mecanismos de acercamiento más directos para mantener informados a sus integrantes, atender sus inquietudes y asegurar que la información llegue clara y oportuna.\n\nMichoacán es el corazón del aguacate mexicano y el principal proveedor del mercado estadounidense, por lo que cualquier ruido en su cadena de exportación se escucha en los dos lados de la frontera. El lunes dejó dos realidades conviviendo: las inspecciones estadounidenses siguen operando con normalidad, según la APEAM, pero el paro de corte convocado por los productores sigue en pie como una exigencia de precios justos y transparencia. La aclaración de la tarde tranquilizó a los empacadores y a los compradores, pero no resolvió el conflicto de fondo entre quienes cultivan la fruta y quienes la comercializan. En los próximos días se verá si el diálogo que prometió la APEAM alcanza para desactivar el paro, o si la tensión en las huertas michoacanas vuelve a poner en vilo las exportaciones del oro verde."
+    "resumen": "Fue un lunes de sobresaltos para el aguacate michoacano, el producto que sostiene a miles de familias y que pone a México en las mesas de todo el mundo. Por la mañana, la Asociación de Productores y Empacadores de Aguacate de México, la APEAM, anunció una suspensión de las inspecciones que realiza el Departamento de Agricultura de Estados Unidos en la entidad, una noticia que implicaba, en la práctica, un paro en las exportaciones. Por la tarde, la misma asociación emitió un segundo comunicado para aclarar que no había tal suspensión: el Departamento de Agricultura estadounidense mantiene sus operaciones y actividades con absoluta normalidad, y las medidas de la mañana fueron de carácter preventivo. En cuestión de horas, el sector pasó de la alarma a la calma, pero el episodio dejó al descubierto la tensión que hoy vive la cadena del aguacate en Michoacán.\n\nEl primer comunicado de la mañana explicaba que el Departamento de Seguridad de la embajada estadounidense había solicitado no enviar, por el momento, a los Oficiales Regulatorios de USDA-APHIS a los empaques, lo que implicaba frenar el flujo de la fruta hacia Estados Unidos. Horas después, la APEAM matizó su propio anuncio y aseguró que esas medidas no representan una suspensión de las actividades del Departamento de Agricultura. El cambio de versión, en un mismo día, muestra lo delicado del tema: cualquier señal de interrupción en las inspecciones enciende las alertas en un sector que depende por completo de la certificación estadounidense para exportar, y en el que un solo día de paro puede traducirse en pérdidas millonarias y en fruta detenida en los empaques.\n\nEl trasfondo del episodio está en el campo. La mañana de este lunes, Productores Unidos del Aguacate de Michoacán, la PUAM, convocaron a un paro total e indefinido de corte en varios puntos de la entidad para exigir precios justos, transparencia comercial y cumplimiento de las disposiciones fitosanitarias. Es decir, mientras la APEAM hablaba de medidas preventivas, los productores organizaban un paro para presionar por mejores condiciones. La asociación dijo que recibió con gusto a un grupo importante de productores que le compartieron sus legítimas preocupaciones sobre varios temas, entre ellos los precios justos, y ratificó que no interviene ni negocia nada para generar una manipulación del mercado. También reconoció que debe fortalecer los canales de información con quienes forman parte de la cadena, y anunció que impulsará mecanismos de acercamiento más directos para mantener informados a sus integrantes, atender sus inquietudes y asegurar que la información llegue clara y oportuna.\n\nMichoacán es el corazón del aguacate mexicano y el principal proveedor del mercado estadounidense, por lo que cualquier ruido en su cadena de exportación se escucha en los dos lados de la frontera. El lunes dejó dos realidades conviviendo: las inspecciones estadounidenses siguen operando con normalidad, según la APEAM, pero el paro de corte convocado por los productores sigue en pie como una exigencia de precios justos y transparencia. La aclaración de la tarde tranquilizó a los empacadores y a los compradores, pero no resolvió el conflicto de fondo entre quienes cultivan la fruta y quienes la comercializan. En los próximos días se verá si el diálogo que prometió la APEAM alcanza para desactivar el paro, o si la tensión en las huertas michoacanas vuelve a poner en vilo las exportaciones del oro verde.",
+    "title_en": "The U.S. keeps avocado inspections in Michoacan and Association clarifies preventive measures",
+    "summary_en": "The morning of this Monday, Productires Unidad del Aguacate de Michoacan (PUAM) called for a complete and indefinite unemployment",
+    "resumen_en": "It was an outstanding Monday for the Michoacan avocado, the product that holds thousands of families and puts Mexico at the tables around the world. In the morning, Mexico's Association of Aguacate Producers and Packers, APEAM, announced a suspension of inspections by the U.S. Department of Agriculture at the entity, a news that involved, in practice, an export stop. In the afternoon, the same association issued a second communiqué to explain that there was no such suspension: the U.S. Department of Agriculture keeps its operations and activities completely normal and the morning measures were preventive. In a matter of hours, the sector moved from alarm to calm, but the episode revealed the tension currently living with the avocado chain at Michoacan.\n\nThe first statement of the morning explained that the Security Department of the U.S. embassy had requested that at the moment they did not send the Security Officer of USDA-APHIS to the packages, and that this meant curbing the flow of fruit to the U.S.. Hours later, APEAM nuanced its own announcement and stated that these measures do not represent a suspension of the activities of the Department of Agriculture. The change of version, at the same day, shows how delicate the issue is: any sign of an interruption at inspections lights up alerts in a sector that relies completely on American certification to export and where a single day of unemployment can result in million-million losses and fruit stopped in packaging.\n\nThe background of the episode's in the field. On Monday morning, producers from Michoacan's Aguacate, the PUAM, called for a complete and indefinite cut-off at several points of the entity to demand fair prices, commercial transparency and compliance with phytosanitary provisions. That is, while APEAM was talking about preventive measures, producers were organizing an unemployment to put pressure on better conditions. The association said that it welcomed an important group of producers who shared their legitimate concerns about several issues, including fair prices, and confirmed that they have nothing to do with or negotiate with to generate market manipulation. It also recognized that it should strengthen information channels with its partners and announced that it will promote more direct approaches to keeping its members aware, addressing their concerns and ensuring that information became clear and timely.\n\nMichoacan is the heart of the Mexican avocado and the leading supplier of the American market, so any noise in its export chain is heard on both sides of the border. On Monday she put two realities together: U.S. inspections continue to operate normally, according to APEAM, but the cut-off called by producers remains a demand for fair prices and transparency. The evening's clarification remanded the packers and the buyers but did not resolve the serious conflict between those who cultivate and market fruit. The next few days will be seen if the dialogue that the APEAM has promised to achieve to put an end to unemployment, or if the tension at Michoacan gardens puts green gold exports back on track."
   },
   {
     "title": "Embajadora de México presenta copias de sus cartas credenciales en Perú; reactiva agenda de cooperación",
@@ -178,7 +358,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 21:55",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b177f118a77d.jpeg",
-    "resumen": "México y Perú abren un nuevo capítulo: la embajadora presentó sus cartas credenciales en Lima y dejó claro que hay terreno para ampliar el diálogo, la cooperación y el comercio entre ambos países."
+    "resumen": "México y Perú abren un nuevo capítulo: la embajadora presentó sus cartas credenciales en Lima y dejó claro que hay terreno para ampliar el diálogo, la cooperación y el comercio entre ambos países.",
+    "title_en": "Ambassador of Mexico presents copies of his credentials in Peru and challenges cooperation",
+    "summary_en": "Lydia Antonio de la Garza stated that there's space to expand dialogue and links of cooperation and trade",
+    "resumen_en": "Mexico and Peru have been opening a new chapter: the ambassador put forward her letters of credentials in Lima and made clear that there is ground for broadening dialogue, cooperation and trade between them."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy lunes 7 de diciembre?: Línea A con retrasos y afluencia de pasajeros",
@@ -201,7 +384,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 21:47",
     "image": "https://www.eluniversal.com.mx/resizer/v2/5B4B6D3VJJHDRC3ANKSFLKQTUY.jpg?auth=3056f3a215a1166a931d1ccd88c720eddd111268df5e568d2a93e6fef17ded68&smart=true&width=500",
-    "resumen": "México y Estados Unidos firmaron dos acuerdos para seguirle la pista a las armas y reforzar a la FGR, con las 32 entidades federativas participando en el sistema de rastreo y con capacitación, equipo y mejor infraestructura."
+    "resumen": "México y Estados Unidos firmaron dos acuerdos para seguirle la pista a las armas y reforzar a la FGR, con las 32 entidades federativas participando en el sistema de rastreo y con capacitación, equipo y mejor infraestructura.",
+    "title_en": "Mexico and the US sign two Security Agreements and strengthen FGR arms and capabilities",
+    "summary_en": "The agreements cover the participation of the 32 federal authorities in the eTrace system and training, equipment and infrastructure improvements for FGR",
+    "resumen_en": "Mexico and the United States signed two agreements to track arms and strengthen FGR with 32 federal entities participating in monitoring and with training, equipment and better infrastructure."
   },
   {
     "title": "Canaco Mérida lanza Academia de Inteligencia Artificial para capacitar a comerciantes",
@@ -211,7 +397,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Tecnología",
     "date": "2026-12-07 21:46",
     "image": "",
-    "resumen": "Los comerciantes de Mérida podrán aprender a usar la inteligencia artificial en su negocio: la Canaco lanzó una academia para capacitarlos en las herramientas digitales que ya están cambiando el comercio."
+    "resumen": "Los comerciantes de Mérida podrán aprender a usar la inteligencia artificial en su negocio: la Canaco lanzó una academia para capacitarlos en las herramientas digitales que ya están cambiando el comercio.",
+    "title_en": "Kanak Merida launches Academy of Artificial Intelligence to train traders",
+    "summary_en": "Kanak presents for new training academy",
+    "resumen_en": "Merida traders will be able to learn how to use artificial intelligence in their business: The Kanak launched an academy to train them in the digital tools that are already changing trade."
   },
   {
     "title": "Delfina Gómez reporta baja de 27% en incidencia delictiva; homicidio doloso disminuye 38%",
@@ -221,7 +410,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-07 21:45",
     "image": "https://www.eluniversal.com.mx/resizer/v2/WFBOCWLLYBCHREF54BKIPMMVGA.jpg?auth=7bd12af02b86f2b93056e052ee22f3867c48e23705d239841e25ecb54575f96a&smart=true&width=500",
-    "resumen": "El Estado de México reporta una baja de 27% en la incidencia delictiva y de 38% en el homicidio doloso, un resultado que las autoridades atribuyen a la capacitación policial y a la detención de objetivos prioritarios."
+    "resumen": "El Estado de México reporta una baja de 27% en la incidencia delictiva y de 38% en el homicidio doloso, un resultado que las autoridades atribuyen a la capacitación policial y a la detención de objetivos prioritarios.",
+    "title_en": "Delfina Gomez reported a low crime incidence of 27% and malicious homicide decreased 38%",
+    "summary_en": "The Secretary of Security of the State of Mexico noted that police training and training have allowed priority targets to be stopped",
+    "resumen_en": "The State of Mexico reported a decline of 27 per cent in crime and 38 per cent in malicious homicide, a result that the authorities attributed to police training and to the retention of priority targets."
   },
   {
     "title": "México y Estados Unidos firman memorando para rastrear armas y debilitar a cárteles",
@@ -231,7 +423,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 21:45",
     "image": "https://www.infobae.com/resizer/v2/GNELZLUXENF4LFMTUXOAKJC7DE.jpg?auth=9f8894a33a85f19e75f13984a8d2fd6bb127b3200163f98edb9c79256ba3f5a4&smart=true&width=1280&height=782",
-    "resumen": "México y Estados Unidos ya operan los acuerdos para rastrear armas y debilitar a los cárteles: el embajador Ronald Johnson anunció que el trabajo alcanza a las 32 entidades federativas."
+    "resumen": "México y Estados Unidos ya operan los acuerdos para rastrear armas y debilitar a los cárteles: el embajador Ronald Johnson anunció que el trabajo alcanza a las 32 entidades federativas.",
+    "title_en": "Mexico and the U.S. sign memorandum to track arms and weaken cartels",
+    "summary_en": "Ambassador Ronald Johnson announced the bilateral agreements that have been established and have been established and have been established and have been established.",
+    "resumen_en": "Mexico and the U.S. have been following up with agreements to track arms and weaken cartels: Ambassador Ronald Johnson announced that jobs reach 32 federal entities."
   },
   {
     "title": "Salario mínimo le gana la batalla a la inflación en México; así ha aumentado el poder adquisitivo desde 2019",
@@ -241,7 +436,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 21:44",
     "image": "https://www.eluniversal.com.mx/resizer/v2/H5A6ADK7RFEDFM4E7WZYSTQ7LY.jpg?auth=65b114e1f9a3d50247a985ac654426b66c0d3c7245c75cd40f623e76b69c3477&smart=true&width=500",
-    "resumen": "El salario mínimo le ha ganado terreno a la inflación desde 2019, y una gráfica interactiva muestra cómo ha crecido el poder adquisitivo de las y los trabajadores mexicanos en los últimos años."
+    "resumen": "El salario mínimo le ha ganado terreno a la inflación desde 2019, y una gráfica interactiva muestra cómo ha crecido el poder adquisitivo de las y los trabajadores mexicanos en los últimos años.",
+    "title_en": "Minimum wage wins the battle to inflation in Mexico, thus increasing purchasing power since 2019",
+    "summary_en": "In an interactive graph by THE UNIVERSAL, you can see how the minimum wage has been increased above inflation",
+    "resumen_en": "The minimum wage has earned ground to inflation since 2019 and an interactive graph shows how the purchasing power of Mexican workers has grown in recent years."
   },
   {
     "title": "Inauguran Paseo de la Amistad en García, Nuevo León; preparan nuevas conexiones y banquetas iluminadas",
@@ -251,7 +449,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 21:44",
     "image": "https://www.eluniversal.com.mx/resizer/v2/EXN5NJZQ75CT3DSEQIC3FF6KDE.jpg?auth=1e6739e09835d7e5cb7c3a007d9ed6abcfb06a646edc8d52762b74195887e903&smart=true&width=500",
-    "resumen": "García, Nuevo León, estrenó el Paseo de la Amistad, una nueva conexión vial con banquetas iluminadas que busca darles a los vecinos más alternativas para moverse por el municipio."
+    "resumen": "García, Nuevo León, estrenó el Paseo de la Amistad, una nueva conexión vial con banquetas iluminadas que busca darles a los vecinos más alternativas para moverse por el municipio.",
+    "title_en": "Inaugurate Paseo de la Amiste in García, Nuevo León and prepare new connections and light banquetes",
+    "summary_en": "A statement by the Municipal President emphasized that this interplay responded to the need to offer new road alternatives",
+    "resumen_en": "García, Nuevo León, premiered the Paseo de la Amistad, a new road connection with light banquetes that aims to give neighbours more alternatives to move through the town."
   },
   {
     "title": "La BMV y BIVA ligaron tres sesiones a la baja este lunes",
@@ -261,7 +462,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 21:41",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/10/24/671b0bec21bea.jpeg",
-    "resumen": "Las bolsas mexicanas ligaron su tercera sesión a la baja este lunes: el S&P/BMV IPC cerró en 70,972.50 puntos, con una caída de 0.81%, y el FTSE-BIVA retrocedió 0.79%."
+    "resumen": "Las bolsas mexicanas ligaron su tercera sesión a la baja este lunes: el S&P/BMV IPC cerró en 70,972.50 puntos, con una caída de 0.81%, y el FTSE-BIVA retrocedió 0.79%.",
+    "title_en": "The BMV and BIVA tied three sessions down this Monday",
+    "summary_en": "The S & P / BMV IPC index of the Mexican Stock Exchange closed at 70.972.50 points, with a fall of 0.81% and FTSE-BIVA, from the Institutional Stock Exchange ended at 1.444.58 integers after receding 0.79 percent.",
+    "resumen_en": "The Mexican bags tied their third session down this Monday: S & P / BMV IPC closed at 70.972.50 points with a fall of 0.81% and FTSE-BIVA retreated 0.79%."
   },
   {
     "title": "Los rusos se llevan a los niños ucranianos de los orfanatos",
@@ -271,7 +475,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 21:40",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b177c1ad1a2d.jpeg",
-    "resumen": "Maksym Maksymov dirige la coalición internacional que recupera a los menores ucranianos llevados de los orfanatos por el régimen ruso, y desea que México se sume a ese esfuerzo."
+    "resumen": "Maksym Maksymov dirige la coalición internacional que recupera a los menores ucranianos llevados de los orfanatos por el régimen ruso, y desea que México se sume a ese esfuerzo.",
+    "title_en": "Russians get Ukrainian children from orphanages",
+    "summary_en": "Maksym Maksymov leads bring Kids Back UA, a coalition of countries that regains minors abducted by Vladimir Putin's regime and wants Mexico to participate.",
+    "resumen_en": "Maksym Maksymov leads the international coalition that recovers Ukrainian children brought from orphanages by the Russian regime and wants Mexico to join that effort."
   },
   {
     "title": "Sheinbaum viajará a Miami para participar en la cumbre del G20; estará fuera de México del 13 al 15 de diciembre",
@@ -281,7 +488,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 21:38",
     "image": "https://www.eluniversal.com.mx/resizer/v2/T6W22DAW2VDJJJD4YOMSOKC47Q.jpg?auth=7aa3ed4e25e8655a855fa67a0ec951e4285b5a9c0c2ce604cfe0b99c7ba23ba0&smart=true&width=500",
-    "resumen": "La presidenta Claudia Sheinbaum viajará a Miami para participar en la cumbre del G20 y estará fuera de México del 13 al 15 de diciembre, según el oficio que la SRE envió al Senado."
+    "resumen": "La presidenta Claudia Sheinbaum viajará a Miami para participar en la cumbre del G20 y estará fuera de México del 13 al 15 de diciembre, según el oficio que la SRE envió al Senado.",
+    "title_en": "Sheinbaum will travel to Miami to participate in the G20 summit and will be outside Mexico from December 13th to 15th",
+    "summary_en": "The Board of Directors of the upper office was given the office of the Secretariat for External Relations concerning the absence of the President",
+    "resumen_en": "President Claudia Sheinbaum will be travelling to Miami to participate in the G20 summit and will be outside Mexico from December 13th to 15th, according to the office that the SRE sent to the Senate."
   },
   {
     "title": "Instalan bazar navideño cerca del Portal de Granos en Mérida: 45 puestos",
@@ -291,7 +501,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 21:37",
     "image": "",
-    "resumen": "El Centro Histórico de Mérida ya huele a Navidad: cerca del Portal de Granos instalaron un mercadito con 45 puestos de artículos de temporada para las familias que van de compras."
+    "resumen": "El Centro Histórico de Mérida ya huele a Navidad: cerca del Portal de Granos instalaron un mercadito con 45 puestos de artículos de temporada para las familias que van de compras.",
+    "title_en": "They install Christmas bazaar near the Grain Portal at Mérida: 45 jobs",
+    "summary_en": "In the area around the market Lucas de Gálvez, the town hall set up 45 modules close to the Portal de Granos where Christmas items are offered in a space conditioned as a Christmas market, as families come to the historic centre for seasonal purchases. According to José Alfonso Lozano Poveda, technical secretary of [...]",
+    "resumen_en": "The historic centre of Mérida currently smells about Christmas: close to the Portal de Granos they have established a commercial with 45 jobs of seasonal goods for families that go shopping."
   },
   {
     "title": "CDMX coloca Bono Rosa y mantiene meta de reducir la deuda en 9.3%: Juan Pablo de Botton",
@@ -301,7 +514,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 21:32",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b177a156c89b.jpeg",
-    "resumen": "La CDMX colocó su Bono Rosa y mantiene la meta de reducir la deuda pública en 9.3% e incrementar la inversión pública en 58% para 2027, según el secretario de Finanzas capitalino."
+    "resumen": "La CDMX colocó su Bono Rosa y mantiene la meta de reducir la deuda pública en 9.3% e incrementar la inversión pública en 58% para 2027, según el secretario de Finanzas capitalino.",
+    "title_en": "CDMX puts Bono Rosa and holds debt reduction goal by 9.3%: Juan Pablo de Botton",
+    "summary_en": "The capital government keeps its targets of reducing public debt by 9.3% and increasing public investment by 58% by 2027, says the capital government's Secretary of Administration and Finance.",
+    "resumen_en": "The CDMX put its Rosa Bonus and keeps the goal of reducing public debt by 9.3% and increasing public investment by 58% by 2027, according to the capital's Finance Secretary."
   },
   {
     "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy lunes 7 de diciembre: suspenden audiencia de Michelle Núñez, alcaldesa de Valle de Bravo acusada de extorsión",
@@ -324,7 +540,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 21:32",
     "image": "https://www.infobae.com/resizer/v2/LENSLN2TOREDLPYBJHP24T52KE.png?auth=602e3eb48941dfe8737ab419f6e4e0000d664f978e9f2b5969a66d9d186140eb&smart=true&width=1536&height=1024",
-    "resumen": "Una mujer mexicana de 26 años admitió ante un tribunal federal en Estados Unidos haber traficado personas de México a Texas, en una tragedia en la que siete personas murieron sofocadas dentro de un vagón de carga sin ventilación."
+    "resumen": "Una mujer mexicana de 26 años admitió ante un tribunal federal en Estados Unidos haber traficado personas de México a Texas, en una tragedia en la que siete personas murieron sofocadas dentro de un vagón de carga sin ventilación.",
+    "title_en": "A Mexican woman admitted in the U.S. to traffic people from Mexico to Texas: 7 killed locked up in a bin",
+    "summary_en": "The 26-year-old accused admitted to a federal court his guilt for the tragedy where seven people were killed and choked into an unventilated cargo car during the clandestine move",
+    "resumen_en": "A 26-year-old Mexican woman admitted that she had trafficked people from Mexico to Texas before a federal court, in a tragedy in which seven people had been killed by an unventilated cargo car."
   },
   {
     "title": "Ángeles y diablitos llegan a la CDMX con pastorela gratuita en el Centro Histórico: sede y horario",
@@ -334,7 +553,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 21:31",
     "image": "https://www.infobae.com/resizer/v2/VA5EM7RA4REXNI6AKFHTIJS7GA.png?auth=975b88bc666a383b2779aae0f08f58071045895416fbac4b2ef7666f85260836&smart=true&width=2752&height=1536",
-    "resumen": "Ángeles y diablitos llegan al Centro Histórico con una pastorela gratuita que recupera la tradición virreinal con humor y picardía, en un duelo eterno entre el bien y el mal. Consulta la sede y el horario para no perdértela."
+    "resumen": "Ángeles y diablitos llegan al Centro Histórico con una pastorela gratuita que recupera la tradición virreinal con humor y picardía, en un duelo eterno entre el bien y el mal. Consulta la sede y el horario para no perdértela.",
+    "title_en": "Angels and devils get to the CDMX with free grazing at the historic centre: headquarters and schedule",
+    "summary_en": "The playwright Norma Roman Calvo regains the virReinal tradition of pawns with humour, picardy and the eternal duel between good and bad",
+    "resumen_en": "Angels and devils come to the historic centre with a free herdsman that regains the virReinal tradition with humour and picardy, in an eternal duel between good and bad. Check headquarters and schedule to avoid missing them."
   },
   {
     "title": "Sheinbaum viajará a Miami para participar en la Cumbre del G20 del 13 al 15 de diciembre",
@@ -344,7 +566,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 21:28",
     "image": "https://www.infobae.com/resizer/v2/R4ON5JLZL5AJJJQKMY5HSJA6SU.jpg?auth=54253f24f21057488e8a24ce9361197d50b60fed331201f1d582cfb13261bfc2&smart=true&width=1920&height=1080",
-    "resumen": "La presidenta saldrá de México el 13 de diciembre y regresará el día 15, cuando concluya en Florida el encuentro de líderes internacionales del G20."
+    "resumen": "La presidenta saldrá de México el 13 de diciembre y regresará el día 15, cuando concluya en Florida el encuentro de líderes internacionales del G20.",
+    "title_en": "Sheinbaum will travel to Miami to participate at the G20 Summit from December 13th to 15th",
+    "summary_en": "The president will leave Mexico on December 13 and come back on the 15th, after the meeting of international leaders will end in Florida",
+    "resumen_en": "The president will leave Mexico on December 13 and will come back on the 15th after the meeting of international G20 leaders in Florida."
   },
   {
     "title": "Llegan peregrinos a la Basílica de Guadalupe en CDMX; familias mantienen tradición rumbo al 12 de diciembre",
@@ -354,7 +579,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 21:27",
     "image": "https://www.eluniversal.com.mx/resizer/v2/FMVJJUSDS5EQLFKQUNHCVDZKTU.jpg?auth=c1909ed33993ab30f91da6629be8522f2aff01d3d9efe54365ee504359608705&smart=true&width=500",
-    "resumen": "Ya llegaron los primeros peregrinos a la Basílica de Guadalupe: familias de todo el país mantienen viva la tradición rumbo al 12 de diciembre, algunas por sexto año consecutivo."
+    "resumen": "Ya llegaron los primeros peregrinos a la Basílica de Guadalupe: familias de todo el país mantienen viva la tradición rumbo al 12 de diciembre, algunas por sexto año consecutivo.",
+    "title_en": "Pilgrims come to the Basilica of Guadalupe at CDMX and families have a tradition about December 12",
+    "summary_en": "Angeles DelIVano, who prepared his suitcase from Ometepec, in the state of Guerrero, noted that this is his sixth year to come to the Basilica to conduct this pilgrimage",
+    "resumen_en": "The first pilgrims have come to the Basilica of Guadalupe: families throughout the country have been keeping their tradition alive on December 12, some for the sixth consecutive year."
   },
   {
     "title": "¡Llega a García el H-E-B más grande de México!",
@@ -364,7 +592,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 21:20",
     "image": "https://www.eluniversal.com.mx/resizer/v2/M4WMFAKVDBAGNBWJJOCXTBEM24.jpg?auth=039ca094085a83693d7e1905ae3f94a110b03c85b85e3fae8e0ff4d17d172327&smart=true&width=500",
-    "resumen": "El H-E-B más grande de México llega a García, Nuevo León: el complejo de Dominio Cumbres generará más de 300 empleos directos y promete impulsar el desarrollo económico del municipio."
+    "resumen": "El H-E-B más grande de México llega a García, Nuevo León: el complejo de Dominio Cumbres generará más de 300 empleos directos y promete impulsar el desarrollo económico del municipio.",
+    "title_en": "He arrives at García the largest H-E-B in Mexico!",
+    "summary_en": "The commercial complex, located at Dominio Cumbres, will generate more than 300 direct jobs and represent an impetus to the economic development of the municipality",
+    "resumen_en": "The largest H-E-B in Mexico arrives at García, Nuevo León: Domino Cumbres complex will generate more than 300 jobs and promise to advance the economic development of the municipality."
   },
   {
     "title": "Conciertos de Luis Miguel en CDMX costarán hasta 15 mil pesos; lista de precios oficiales",
@@ -374,7 +605,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 21:04",
     "image": "https://www.eluniversal.com.mx/resizer/v2/5GGDUIRFOVGT7OT7CCDVI5TS74.jpg?auth=aaaaffa7417985858fe03aa3af3319df724629bcada2e5ae52300b80da402261&smart=true&width=500",
-    "resumen": "El Sol volverá a iluminar la capital los próximos 3 y 5 de junio de 2027, y los boletos para sus conciertos en CDMX costarán hasta 15 mil pesos: aquí está la lista de precios oficiales."
+    "resumen": "El Sol volverá a iluminar la capital los próximos 3 y 5 de junio de 2027, y los boletos para sus conciertos en CDMX costarán hasta 15 mil pesos: aquí está la lista de precios oficiales.",
+    "title_en": "Luis Miguel's concerts at CDMX will cost up to 15,000 pesos and list of official prices",
+    "summary_en": "The \"Sun\" will light up the Mexican capital June 3 and 5, 2027",
+    "resumen_en": "The Sun will re-light the capital on June 3 and 5, 2027, and tickets for its CDMX concerts will cost up to 15,000 pesos: here's an official price list."
   },
   {
     "title": "México y Perú dan nuevas señales de reconciliación tras la crisis diplomática que los separó",
@@ -384,7 +618,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 21:03",
     "image": "https://www.infobae.com/resizer/v2/ASXAIHFUZBFB3J746PISXSPWRY.jpg?auth=c5d15f52c25ce6d8ae848b73c4c79751401e6be0c0a210b72bc1ba0a2fc3a455&smart=true&width=1600&height=1064",
-    "resumen": "México y Perú siguen recomponiendo su relación: la entrega de cartas credenciales de la embajadora en Lima marca un nuevo avance en la normalización de los vínculos, restablecidos en agosto de 2026."
+    "resumen": "México y Perú siguen recomponiendo su relación: la entrega de cartas credenciales de la embajadora en Lima marca un nuevo avance en la normalización de los vínculos, restablecidos en agosto de 2026.",
+    "title_en": "Mexico and Peru give new signs of reconciliation following the diplomatic crisis that separated them",
+    "summary_en": "The surrender of credit letters from Lydia Antonio de la Garza in Lima marks a new advance in normalizing links, re-established in August 2026",
+    "resumen_en": "Mexico and Peru continue to reclaim their relationship: the surrender of letters of credit from the ambassador to Lima marks a new advance in normalizing the links, re-established in August 2026."
   },
   {
     "title": "Por encima de Taylor Swift: Claudia Sheinbaum es la cuarta mujer más poderosa del mundo",
@@ -394,7 +631,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 21:02",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/uktKvKcCYOUR_Ai59KjBGF5JF9s=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/KJP4XKVX3ZBZTMDPWQ2YJFK7WI.jpeg",
-    "resumen": "Claudia Sheinbaum se colocó como la cuarta mujer más poderosa del mundo, solo por debajo de las primeras ministras de Italia y Japón y de la presidenta de la Comisión Europea, incluso por encima de Taylor Swift."
+    "resumen": "Claudia Sheinbaum se colocó como la cuarta mujer más poderosa del mundo, solo por debajo de las primeras ministras de Italia y Japón y de la presidenta de la Comisión Europea, incluso por encima de Taylor Swift.",
+    "title_en": "Above Taylor Swift: Claudia Sheinbaum is the fourth most powerful woman in the world",
+    "summary_en": "President Claudia Sheinbaum is the fourth most powerful woman in the world, only under first ministers from Italy, Japan and the President of the European Commission.",
+    "resumen_en": "Claudia Sheinbaum became the fourth most powerful woman in the world, only under the first ministers of Italy and Japan and the President of the European Commission, even above Taylor Swift."
   },
   {
     "title": "ONU exige búsqueda inmediata de Carlos Emilio, desaparecido en Mazatlán; emite 17 recomendaciones a México",
@@ -404,7 +644,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-07 20:59",
     "image": "https://www.eluniversal.com.mx/resizer/v2/J2UXA2Z6E5CIBCQVZTK6LEXUPI.jpg?auth=45fba29336196398affc682194e74eda399c95fc973b568d852742f85af25f5c&smart=true&width=500",
-    "resumen": "La ONU exigió la búsqueda inmediata de Carlos Emilio, desaparecido en Mazatlán, y emitió 17 recomendaciones a México, luego de que el Comité contra la Desaparición Forzada registrara la acción urgente que promovió su madre."
+    "resumen": "La ONU exigió la búsqueda inmediata de Carlos Emilio, desaparecido en Mazatlán, y emitió 17 recomendaciones a México, luego de que el Comité contra la Desaparición Forzada registrara la acción urgente que promovió su madre.",
+    "title_en": "UN Requires Immediate Search for Carlos Emilio, Missing in Mazatlan. Issues 17 Recommendations to Mexico",
+    "summary_en": "Brenda Valenzuela Gil, mother of Carlos Emilio, reported on social networks that today the UN's Committee against Enforced Disappearances registered urgent action",
+    "resumen_en": "The UN called for an immediate search for Carlos Emilio, who was missing at Mazatlan, and issued 17 recommendations to Mexico after his mother's urgent action was registered by the Committee against Enforced Disappearances."
   },
   {
     "title": "Filtran que César Arturo Ramos podría quedarse en México para silbar la final Chivas vs Cruz Azul",
@@ -414,7 +657,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-07 20:59",
     "image": "https://www.infobae.com/resizer/v2/T26OY5TTVNGV5AO2ZY4P2LMCWU.JPG?auth=6dee6e9afe1ae06d532bf2072e890aa1bee36f0b9a3e53161b926bbb57261b0a&smart=true&width=2790&height=1936",
-    "resumen": "La final Chivas vs Cruz Azul podría tener árbitro mundialista: se filtró que César Arturo Ramos podría quedarse en México para silbarla, aunque la Comisión de Árbitros aún no define a los silbantes."
+    "resumen": "La final Chivas vs Cruz Azul podría tener árbitro mundialista: se filtró que César Arturo Ramos podría quedarse en México para silbarla, aunque la Comisión de Árbitros aún no define a los silbantes.",
+    "title_en": "They report that César Arturo Ramos could stay in Mexico to whistle the Chivas vs Cruz Azul final",
+    "summary_en": "The Commission of Arbiters still doesn't figure out who will be the arbitrators for the final Mexican championship parties. The possibility of the world's referee's participation came up.",
+    "resumen_en": "The Chivas vs Cruz Azul final could have a global referee: it was leaked that César Arturo Ramos could stay in Mexico to whistle, but the Commission of Arbiters still doesn't define the whistleblowers."
   },
   {
     "title": "Desmantelan presunto laboratorio de drogas sintéticas en Cuautepec, Hidalgo",
@@ -424,7 +670,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 20:58",
     "image": "",
-    "resumen": "Fuerzas federales y estatales desmantelaron en Cuautepec, Hidalgo, un presunto laboratorio de drogas sintéticas con calderas, condensadores, centrifugadoras y tanques de gas LP."
+    "resumen": "Fuerzas federales y estatales desmantelaron en Cuautepec, Hidalgo, un presunto laboratorio de drogas sintéticas con calderas, condensadores, centrifugadoras y tanques de gas LP.",
+    "title_en": "Suspected synthetic drug lab dismantled in Cuautepec, Hidalgo",
+    "summary_en": "PACHUC.- A property with industrial equipment and chemicals, allegedly intended for the manufacture of synthetic drugs, was interacted during an operation of federal and state forces at Cuautepec, Hidalgo. At the place, authorities found boilers, capacitors, centrifuges and LP gas tanks, among other implements. The...",
+    "resumen_en": "Federal and state forces dismantled an alleged synthetic drug lab with boilers, capacitors, centrifuges and LP gas tanks at Cuautepec, Hidalgo."
   },
   {
     "title": "Coparmex respalda alza del 10.5% al salario mínimo en 2027: pide que llegue completo a los trabajadores",
@@ -434,7 +683,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 20:50",
     "image": "",
-    "resumen": "La Coparmex respaldó el alza de 10.5% al salario mínimo para 2027, pero pidió medidas para que el aumento llegue completo a los trabajadores sin frenar la creación de empleos formales."
+    "resumen": "La Coparmex respaldó el alza de 10.5% al salario mínimo para 2027, pero pidió medidas para que el aumento llegue completo a los trabajadores sin frenar la creación de empleos formales.",
+    "title_en": "Coparmex supports an increase of 10.5% to the minimum wage by 2027: demand that it reach complete workers",
+    "summary_en": "The Civil Confederation of the Mexican Republic (Coparmex) supported an increase of 10.5% to the general minimum wage that will come into force by 2027 but noted that measures will have to be put into place to ensure that benefits come fully to workers without affecting the generation of formal jobs. According to the company, the...",
+    "resumen_en": "The Coparmex supported an increase of 10.5% to the minimum wage by 2027 but called for measures to achieve a complete increase for workers without curbing the creation of formal jobs."
   },
   {
     "title": "Kate del Castillo gana amparo tras caso de “El Chapo”: será reconocida como víctima",
@@ -444,7 +696,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Ciencia",
     "date": "2026-12-07 20:49",
     "image": "",
-    "resumen": "Kate del Castillo ganó el amparo: un tribunal federal la reconoció como víctima de la investigación por su encuentro con Joaquín 'El Chapo' Guzmán en 2015, junto con su productora."
+    "resumen": "Kate del Castillo ganó el amparo: un tribunal federal la reconoció como víctima de la investigación por su encuentro con Joaquín 'El Chapo' Guzmán en 2015, junto con su productora.",
+    "title_en": "Kate del Castillo wins amparo after \"El Chapo\": she will be recognized as a victim",
+    "summary_en": "The First Collegiate Court of Criminal Matters in Mexico City awarded an amparo that recognizes actress Kate del Castillo and his company, Kate del Castillo Productions, as a victim of a federal investigation into his meeting with Joaquín \"El Chapo\" Guzmán in 2015. The judges confirmed the [...]",
+    "resumen_en": "Kate del Castillo earned his amparo: a federal court recognized her as an investigation victim for his meeting with Joaquín 'El Chapo' Guzmán in 2015 with his production company."
   },
   {
     "title": "Fiscalía de Oaxaca tardó más de 7 años en investigar agresiones sexuales a alumnas en Ixtepec; Defensoría señala omisiones",
@@ -454,7 +709,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-07 20:48",
     "image": "https://www.eluniversal.com.mx/resizer/v2/C5KVVPZFF5CUPG5FDKHN3DQPLU.jpg?auth=ba5cf7ec45741243b60400718cc35f5715aa813a500667c536028f9b9421dfd3&smart=true&width=500",
-    "resumen": "La Defensoría acreditó que las agresiones sexuales contra alumnas de Ixtepec ocurrieron de forma reiterada dentro del salón de clases, y que la Fiscalía de Oaxaca tardó más de siete años en investigarlas."
+    "resumen": "La Defensoría acreditó que las agresiones sexuales contra alumnas de Ixtepec ocurrieron de forma reiterada dentro del salón de clases, y que la Fiscalía de Oaxaca tardó más de siete años en investigarlas.",
+    "title_en": "Oaxaca Public Prosecutor's Office has been more than 7 years to investigate sexual assault on students at Ixtepec.",
+    "summary_en": "The Office of the Public Prosecutor attested that the sexual attacks committed against a group of girls occurred repeatedly within the classroom",
+    "resumen_en": "The Office of the Prosecutor attested that the sexual attacks against Ixtepec's pupils occurred repeatedly within the classroom and that the Oaxaca Public Prosecutor's Office had been investigating them for more than seven years."
   },
   {
     "title": "¿Por qué tantos jóvenes dibujan al estilo anime? | Entrevista con Milo Manara",
@@ -464,7 +722,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 20:44",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b176eee9749b.jpeg",
-    "resumen": "¿Por qué tantos jóvenes dibujan al estilo anime? En la FIL Guadalajara, el maestro italiano del cómic Milo Manara habla de la influencia del manga y del anime en las nuevas generaciones y del reto de encontrar un estilo propio."
+    "resumen": "¿Por qué tantos jóvenes dibujan al estilo anime? En la FIL Guadalajara, el maestro italiano del cómic Milo Manara habla de la influencia del manga y del anime en las nuevas generaciones y del reto de encontrar un estilo propio.",
+    "title_en": "Why do so many young people draw with an anime style? 124",
+    "summary_en": "What about an anime that's inspiring so many young people to get their pencil? At FIL Guadalajara we have been talking with the Italian master of comics, Milo manara about the influence of manga and anime on new generations and about the challenge of finding his own style while drawing.",
+    "resumen_en": "Why are so many young people drawing anime style? At FIL Guadalajara, the Italian master of the comic mill Milo Manara talks about the influence of manga and anime on new generations and about the challenge of finding his own style."
   },
   {
     "title": "Morena vuelve a cerrar el paso a Rafael Marín Mollinedo y lo deja fuera de la contienda por Cancún",
@@ -487,7 +748,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 20:42",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b176bc3a4905.jpeg",
-    "resumen": "La Toyota Grand Highlander 2027 ya tiene precio en México: la híbrida de tres filas para la familia llegará en dos versiones, de 999,900 a 1,132,000 pesos."
+    "resumen": "La Toyota Grand Highlander 2027 ya tiene precio en México: la híbrida de tres filas para la familia llegará en dos versiones, de 999,900 a 1,132,000 pesos.",
+    "title_en": "Toyota Grand Highlander 2027 arrives to Mexico: this costs the 3-row hybrids for the family",
+    "summary_en": "The Toyota Grand Highlander 2027 will be available in Mexico in two hybrid versions with prices ranging from 999,900 to 1,132,000 pesos.",
+    "resumen_en": "The Toyota Grand Highlander 2027 currently prices in Mexico: the three-row hybrids for the family will come in two versions from 999.900 to 1.132.000 pesos."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy lunes 7 de diciembre: cierre parcial en Calzada de Tlalpan por presencia de manifestantes",
@@ -514,19 +778,6 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Double Today No Circulates this Tuesday: Caime keeps contingency with bad air quality at ZMVM",
     "summary_en": "Local and federal authorities will continue monitoring the weather conditions in Mexico's Valle Metropolitan Zone and will issue an updated report at 10 a.m. on Tuesday, 8 December.",
     "resumen_en": "Double Today No Circulates this Tuesday: The Caime keeps up with bad air quality at ZMVM while local and federal authorities will continue monitoring and issue an updated report at 10: 00 p.m. on Tuesday, 8 December."
-  },
-  {
-    "title": "¿Qué es el cinabrio, rojo sagrado maya que envenenó cenotes en la Península de Yucatán?",
-    "summary": "En el mundo maya, el rojo brillante era el color de la sangre, de los dioses y del poder de los reyes, por eso se bañaba con él las pirámides. Nadie imaginaba que ese mismo pigmento sagrado se convertía en un veneno silencioso que acababa en el agua de la que dependía la ciudad. Así […]",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/merida/2026/12/07/cinabrio-rojo-sagrado-maya-enveneno-cenotes-peninsula-de-yucatan.html",
-    "category": "Estados",
-    "date": "2026-12-07 20:35",
-    "image": "",
-    "resumen": "En el mundo maya, el rojo brillante era el color de la sangre, de los dioses y del poder de los reyes, y por eso se bañaba con él las pirámides. Nadie imaginaba que ese mismo pigmento sagrado se convertía en un veneno silencioso que acababa en el agua de la que dependía la ciudad. Así lo sugiere un estudio publicado el 4 de noviembre de 2026 en la revista Science Advances, dirigido por el paleoecólogo Matthew Waters, de la Universidad de Auburn. La investigación sostiene que el uso intensivo del cinabrio, un mineral rico en mercurio, causó una grave contaminación en el lago Cobá y en el cenote Xcach, en la Península de Yucatán, que dañó sus ecosistemas acuáticos durante cientos de años.\n\n¿Qué es el cinabrio? Es un mineral de color rojo intenso, químicamente sulfuro de mercurio, que para la civilización maya simbolizaba la vida y el renacimiento. Aunque disponían de otros pigmentos similares, locales e inocuos, como la hematita —un óxido de hierro—, las élites reservaban el cinabrio para los espacios sagrados de mayor jerarquía, debido a su brillo particular y a su alto valor como bien de prestigio. Al tratarse de un mineral escaso en las Tierras Bajas, debía importarse a través de redes comerciales de larga distancia, principalmente desde regiones volcánicas de las Tierras Altas de Guatemala y Honduras. Una vez en las ciudades, los artesanos lo trituraban hasta obtener un polvo fino que usaban para pintar fachadas de templos, murales, estuco y cerámica ritual, y también para espolvorearlo sobre los restos funerarios de los gobernantes, como ocurrió en tumbas célebres de Palenque o Tikal.\n\nEsa manipulación constante constituía un primer foco de riesgo para los propios pintores y sacerdotes, que inhalaban el polvo o entraban en contacto directo con el mineral durante las ceremonias. Pero el mayor impacto llegaba después: las lluvias tropicales y el lavado continuo de las superficies pintadas acababan arrastrando las partículas de cinabrio hacia las cuencas cercanas. Y en un territorio como la Península de Yucatán, donde prácticamente no existen ríos superficiales —solo subterráneos— y la población depende de lagunas, aguadas y acuíferos formados en la roca caliza por el suelo kárstico, cualquier sustancia vertida en el entorno urbano tiende a concentrarse en los cuerpos de agua disponibles. Para reconstruir esta historia, el equipo extrajo en mayo de 2023 testigos de sedimento del fondo del lago que se localiza en Quintana Roo y del cenote de Yucatán. Esas capas de barro conservan más de 2,000 años de registro ambiental y muestran cómo la actividad ritual y urbana de las antiguas ciudades mayas alteró la química del agua mucho antes de la era industrial.\n\nEl análisis permitió fechar con precisión cuándo comenzó y cuánto duró ese proceso en cada sitio. En el lago Cobá, junto a la ciudad que llegó a albergar entre 50,000 y 90,000 habitantes, las concentraciones de mercurio comenzaron a aumentar alrededor del año 40 d. C., alcanzaron su punto máximo entre los años 250 y 300 d. C. y volvieron a sus niveles naturales hacia el año 520 d. C. En el cenote Xcach —un cuerpo de agua natural no turístico de unos 100 metros de diámetro, ubicado en el norte de la Península, dentro del entorno hidrogeológico vinculado con el anillo de cenotes y rodeado por al menos cuatro estructuras cívico-ceremoniales mayas sin excavaciones sistemáticas— la contaminación fue todavía más aguda y prolongada, sobre todo entre los años 535 y 820 d. C., manteniendo niveles elevados hasta el final del periodo Clásico. Mientras las concentraciones de mercurio superaban ampliamente los umbrales de toxicidad actuales, las comunidades biológicas de ambos cuerpos de agua sufrieron un deterioro marcado: en las mismas capas en las que se dispara el metal, los investigadores documentaron la desaparición o el descenso drástico de las poblaciones de algas, caracoles y larvas de insectos acuáticos, eslabones básicos de la cadena alimentaria de estos ecosistemas. Los resultados refuerzan hallazgos previos en otros centros mayas, como Tikal, en Guatemala, en cuyos embalses también se habían detectado niveles elevados de mercurio asociados al uso ritual del cinabrio. Los autores aclaran que las muestras de sedimento no prueban directamente casos clínicos de envenenamiento en la población humana, pero sí indican que los habitantes de Cobá y de los asentamientos cercanos a Xcach habrían estado expuestos de forma continuada al mercurio si utilizaban esa agua para beber o consumían peces y otra fauna de esas aguas contaminadas. Una advertencia del pasado sobre la estrecha dependencia que los mayas mantenían de sus fuentes de agua, y sobre cómo una práctica sagrada pudo dejar una huella química que duró siglos.",
-    "title_en": "What's the cynabre, a holy maya red that poisoned cenotes at the Yucatan Peninsula?",
-    "summary_en": "In the Mayan world, the bright red was the color of blood and gods and the power of kings, and his pyramids were washed with them. No one thought that that same holy pigment became a silent poison that ended up in the water that the town depended on. Thus [...]",
-    "resumen_en": "What's cynabra, the holy maya Red that poisoned cenotes at Yucatan Peninsula? In the Mayan world, the bright red was the color of blood and gods and the power of kings, and his pyramids were bathing with him without imagining that that same holy pigment became a silent poison."
   },
   {
     "title": "El Chavo del 8 prepara su regreso con dos series y una película: así crecerá el universo de Chespirito",
@@ -607,19 +858,6 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "A total of 41% of the population's workers will be paid with an average of 4,000 pesos, of which 20% will be paid for debt, credit cards and loans."
   },
   {
-    "title": "Se mantiene la Fase 1 de Contingencia Ambiental en CDMX: martes aplica doble Hoy No Circula",
-    "summary": "La CAMe reportó una concentración de 161 ppb de ozono en la Ciudad de México y anunció la aplicación de medidas para reducir la contaminación",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/07/nuevamente-se-activa-fase-1-de-contingencia-ambiental-en-cdmx-martes-aplica-doble-hoy-no-circula/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-07 20:19",
-    "image": "https://www.infobae.com/resizer/v2/2DF7KSYBGFHBZJULDDTHAQ435A.jpg?auth=744b5bcaca8e9f380b94dd675978e6925fdda845eaaca814036ff6ccf41a87c2&smart=true&width=1920&height=1279",
-    "resumen": "Nuevamente se activó la Fase 1 de Contingencia Ambiental en la CDMX: la CAMe reportó una concentración de 161 ppb de ozono y anunció medidas para reducir la contaminación, por lo que el martes aplica el Doble Hoy No Circula.",
-    "title_en": "Reactivated Environmental Contingency phase 1 at CDMX: Tuesday applying double Today No Circula",
-    "summary_en": "The Caime reported an ozone concentration of 161 ppb in Mexico City and announced measures to reduce pollution",
-    "resumen_en": "The Environmental Contingency phase 1 was once again activated at the CDMX: The Caime reported a concentration of 161 ppb ozone and announced measures to reduce pollution and so on Tuesday applying the Double Today No Circulates."
-  },
-  {
     "title": "Se mantiene contingencia este martes en Valle de México; descansan hologramas 0 y 00 con terminación 7 y 8",
     "summary": "Ante esta situación, las autoridades mantienen las medidas para reducir la emisión de contaminantes y proteger la salud de los habitantes",
     "source": "El Universal",
@@ -646,19 +884,6 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "All that lies after the celebration of December 12: The commemoration of the Guadalupan appearances at Mount Tepeyac brings together every year millions of devotees and articulate history, faith and culture around the Basilica."
   },
   {
-    "title": "Ocho personas son halladas sin vida en Copalillo, Guerrero; presentaban huellas de tortura",
-    "summary": "Chilpancingo.- Dos hallazgos registrados en distintas comunidades de Copalillo, Guerrero, dejaron un saldo de ocho personas sin vida. Los primeros cuatro cuerpos aparecieron durante la madrugada en un camino rural, mientras que horas después localizaron otras cuatro víctimas en la comunidad de San Miguel. Según con el reporte policiaco, alrededor de las 4…",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/mexico/2026/12/07/ocho-personas-son-halladas-sin-vida-en-copalillo-guerrero-presentaban-huellas-de-tortura.html",
-    "category": "Estados",
-    "date": "2026-12-07 20:09",
-    "image": "",
-    "resumen": "Ocho personas fueron halladas sin vida en Copalillo, Guerrero, con huellas de tortura: dos hallazgos en distintas comunidades dejaron ese saldo, y los primeros cuatro cuerpos aparecieron durante la madrugada en un camino rural.",
-    "title_en": "Eight people found homeless in Copalillo, Guerrero and had traces of torture",
-    "summary_en": "Childcare Two findings registered in different communities of Copalillo, Guerrero, leave an eight-person balance alive. The first four bodies appeared at an early hour on a rural road while hours later they found another four victims in the community of San Miguel. According to police report, about 4: 00...",
-    "resumen_en": "Eight people were found lifeless in Copalillo, Guerrero, with traces of torture: two findings in different communities leave that balance and the first four bodies appear at dawn on a rural path."
-  },
-  {
     "title": "Sinaloa capta más de 31,900 millones de pesos por turismo en el 2026",
     "summary": "La entidad recibió más de 5 millones de visitantes entre enero y noviembre, mientras que el puerto de Mazatlán concentró 4.05 millones de turistas.",
     "source": "El Economista",
@@ -672,32 +897,6 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "Sinaloa caught more than 31.9 billion pesos for tourism in 2026: the entity received more than 5 million visitors between January and November, while the port of Mazatlan focused 4.05 million tourists."
   },
   {
-    "title": "Cómo preparar buñuelos: la receta fácil y rápida para preparar este típico postre mexicano",
-    "summary": "Sin duda este postre es ideal para compartir con la familia durante esta temporada navideña",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/como-preparar-bunuelos-la-receta-facil-y-rapida-para-preparar-este-tipico-postre-mexicano/",
-    "category": "Nación",
-    "date": "2026-12-07 20:07",
-    "image": "https://www.infobae.com/resizer/v2/T7EHZQ5DYVA55P5DCV3ZNWX4SE.png?auth=11ece8528a1b9050343050d58396486f3dc431108e4a4f38e9abb79c66c64d6c&smart=true&width=2752&height=1536",
-    "resumen": "Cómo preparar buñuelos: la receta fácil y rápida de este típico postre mexicano, ideal para compartir con la familia durante esta temporada navideña.",
-    "title_en": "How to prepare fringes: an easy and quick recipe to prepare this typical Mexican dessert",
-    "summary_en": "Without a doubt this dessert is ideal for sharing with the family during this Christmas season",
-    "resumen_en": "How to prepare fringes: The easy and quick recipe for this typical Mexican dessert, ideal for sharing with families during this Christmas season."
-  },
-  {
-    "title": "Veracruz se mantiene como la sexta economía del país",
-    "summary": "El campo fue uno de los sectores más dinámicos: las actividades primarias crecieron 4.1%, ubicando a la entidad en el tercer lugar nacional con el 7.9% del PIB agropecuario.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/estados/veracruz-mantiene-sexta-economia-pais-20261207-847768.html",
-    "category": "Estados",
-    "date": "2026-12-07 20:06",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2023/02/09/66e87349e8bc1.jpeg",
-    "resumen": "Veracruz se mantiene como la sexta economía del país: el campo fue uno de los sectores más dinámicos, con las actividades primarias creciendo 4.1% y ubicando a la entidad en el tercer lugar nacional con el 7.9% del PIB agropecuario.",
-    "title_en": "Veracruz remains the country's sixth economy",
-    "summary_en": "The countryside was one of the most dynamic sectors: primary activity grew 4.1%, with the entity ranked third as a national with 7.9% of agricultural GDP.",
-    "resumen_en": "Veracruz remains the country's sixth economy: the countryside was one of the most dynamic sectors, with primary activity growing 4.1% and placing the entity at third place national with 7.9% of agricultural GDP."
-  },
-  {
     "title": "Refuerzan seguridad en Coyoacán e Iztapalapa por vacaciones decembrinas; participan Marina y Guardia Nacional",
     "summary": "El operativo, encabezado por el alcalde Giovani Gutiérrez Aguilar, intensificará los recorridos en colonias, barrios, unidades habitacionales, centros comerciales y sucursales bancarias",
     "source": "El Universal",
@@ -709,32 +908,6 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Security strengthening at Coyoacan and Iztapalapa for Decembrine Holiday and Marina and National Guard participation",
     "summary_en": "The operation, headed by Mayor Giovani Gutiérrez Aguilar, will intensify the tours in colonies, neighborhoods, housing units, commercial centers and banking branches",
     "resumen_en": "They strengthen security at Coyoacan and Iztapalapa with the participation of the Navy and the National Guard: the operation, headed by Mayor Giovani Gutiérrez Aguilar, will intensify the tours in colonies, neighborhoods, housing units, commercial centers and banking branches."
-  },
-  {
-    "title": "Vasanta busca crecer fuera de México con el negocio de las eSIM",
-    "summary": "La empresa originaria del sureste mexicano iniciará su expansión internacional en Reino Unido, en un mercado de conectividad para viajeros que podría generar ingresos anuales por 8,700 millones de dólares hacia 2030.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/empresas/vasanta-busca-crecer-fuera-mexico-negocio-esim-20261207-847765.html",
-    "category": "Economía",
-    "date": "2026-12-07 19:52",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2024/09/26/66f61e0ee2921.r_d.947-485-0.jpeg",
-    "resumen": "Vasanta busca crecer fuera de México con el negocio de las eSIM: la empresa originaria del sureste mexicano iniciará su expansión internacional en Reino Unido, en un mercado de conectividad para viajeros que podría generar ingresos anuales por 8,700 millones de dólares hacia 2030.",
-    "title_en": "Vasanta wants to grow up outside Mexico with the eSIM business",
-    "summary_en": "The company originally from South-South Mexico will start its international expansion in the UK, with a market of connectivity for passengers that could generate an annual income of $8.7 billion by 2030.",
-    "resumen_en": "Vasanta aims to grow out of Mexico with the eSIM business: the company that originated from South-South Mexico will start its international expansion in the UK, with a market of connectivity for passengers that could generate an annual income of 8,7 billion dollars by 2030."
-  },
-  {
-    "title": "Amplía gobierno estatal capacidad de respuesta policial con entrega de 129 patrullas",
-    "summary": "“No podemos ser omisos frente a la delincuencia. Omisión es complicidad”, sentenció el gobernador Alejandro Armenta Mier.Con una inversión superior a 84 millones de pesos, se amplía la capacidad operativa de las corporaciones policiales y se refuerza la coordinación entre los tres órdenes de gobierno.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/politica/amplia-gobierno-estatal-capacidad-respuesta-policial-entrega-129-patrullas-20261207-847764.html",
-    "category": "Estados",
-    "date": "2026-12-07 19:43",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b1760a7d2d64.jpeg",
-    "resumen": "El gobierno estatal amplió su capacidad de respuesta policial con la entrega de 129 patrullas, con una inversión superior a 84 millones de pesos: 'No podemos ser omisos frente a la delincuencia. Omisión es complicidad', sentenció el gobernador Alejandro Armenta Mier.",
-    "title_en": "Expand state government police response capacity with surrender of 129 patrols",
-    "summary_en": "\"We cannot be omyses about crime. The opposition's complicity,\" stated Governor Alejandro Armenta Mier. With an investment of more than 84 million pesos, police corporations have increased their operational capacity and co-ordinated the three government orders.",
-    "resumen_en": "The state government increased its police response capacity with the surrender of 129 patrols with an investment of more than 84 million pesos: 'We cannot be omisos about crime. The opposition is complicity, \"Governor Alejandro Armenta Mier pronounced."
   },
   {
     "title": "Cinépolis lanza super promoción en México: su “combo lunes” podrá comprarse de lunes a viernes",
@@ -763,19 +936,6 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "Kate del Castillo earned an amparo to be recognized as a victim for the case of \"El Chapo\": an actress and her company, Kate del Castillo Productions, are recognized as a victim by the Mexican authorities and can have access to federal research."
   },
   {
-    "title": "Especialistas mejoran proyección de crecimiento de la economía mexicana en 2026; ven peso más débil",
-    "summary": "Para este año, hay especialistas que prevén un crecimiento económico del Producto Interno Bruto desde solo 1.2% anual hasta 2.1 por ciento, según resultados de la Encuesta Citi de Expectativas.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/economia/especialistas-mejoran-proyeccion-crecimiento-economia-mexicana-2026-ven-peso-debil-20261207-847762.html",
-    "category": "Economía",
-    "date": "2026-12-07 19:26",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/08/6ac8329a0f6dd.png",
-    "resumen": "Especialistas mejoraron la proyección de crecimiento de la economía mexicana en 2026 y ven un peso más débil: prevén un crecimiento del PIB desde solo 1.2% anual hasta 2.1%, según la Encuesta Citi de Expectativas.",
-    "title_en": "Specialists improve production of the Mexican economy by 2026 with weaker weight",
-    "summary_en": "For this year, specialists have been planning an economic growth of gross domestic product from only 1.2% per year to 2.1%, according to the Citi Expectives Survey.",
-    "resumen_en": "Specialists improved the growth projection of the Mexican economy by 2026 and see a weaker weight: they anticipate GDP growth from only 1.2% per year to 2.1%, according to the Citi Survey of Expectations."
-  },
-  {
     "title": "Iglesia católica pide ayuda para localizar a la hermana Catalina Baltazar; desapareció en Jalisco",
     "summary": "",
     "source": "El Universal",
@@ -786,19 +946,6 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen": "La Iglesia católica pide ayuda para localizar a la hermana Catalina Baltazar, desaparecida en Jalisco.",
     "title_en": "Catholic Church Asks Help To Locate Sister Catherine Baltazar, Failed To Jalisco",
     "resumen_en": "The Catholic Church calls for help to find sister Catherine Baltazar, missing at Jalisco."
-  },
-  {
-    "title": "Checo Pérez, un nombre inmune a la falta de puntos",
-    "summary": "Finalizar la temporada sin sumar no afecta el valor deportivo ni comercial del piloto mexicano, explican expertos; tuvo más de 20 patrocinadores en su regreso a Fórmula 1.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/deportes/checo-perez-nombre-inmune-falta-puntos-20261207-847761.html",
-    "category": "Deportes",
-    "date": "2026-12-07 19:17",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b17595c7781d.jpeg",
-    "resumen": "Checo Pérez, un nombre inmune a la falta de puntos: finalizar la temporada sin sumar no afecta el valor deportivo ni comercial del piloto mexicano, explican expertos, que tuvo más de 20 patrocinadores en su regreso a Fórmula 1.",
-    "title_en": "Czech Perez, an immune name to lack of points",
-    "summary_en": "To complete the season without adding up does not affect the sports and commercial value of the Mexican pilot, explain experts and had more than 20 sponsors while returning to Formula 1.",
-    "resumen_en": "Czech Pérez, an immune name to the lack of points: ending the season without adding up does not affect the sports and commercial value of the Mexican pilot, explain experts, who had more than 20 sponsors on his return to Formula 1."
   },
   {
     "title": "Fiscalía del Edomex cumplimenta segunda orden contra Michelle Núñez; enfrenta acusación por secuestro",
@@ -840,19 +987,6 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "The Fintech are betting on artificial intelligence to bring financing to millions of Mexicans who today have no access to formal credit. A huge market starts to move."
   },
   {
-    "title": "San Luis Potosí capital buscará mantener inversión pública de 1,000 millones de pesos en 2027",
-    "summary": "El alcalde plantea mantener los incentivos fiscales para atraer nuevas industrias y dar continuidad a la Feria de la Proveeduría en la siguiente administración.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/estados/san-luis-potosi-capital-buscara-mantener-inversion-publica-1-000-millones-pesos-20261207-847759.html",
-    "category": "Estados",
-    "date": "2026-12-07 19:08",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/25/6adee05365ac3.jpeg",
-    "resumen": "San Luis Potosí capital buscará mantener una inversión pública de 1,000 millones de pesos en 2027: el alcalde plantea mantener los incentivos fiscales para atraer nuevas industrias y dar continuidad a la Feria de la Proveeduría.",
-    "title_en": "San Luis Potosí capital will seek to maintain public investment of 1 billion pesos by 2027",
-    "summary_en": "The mayor aims to maintain fiscal incentives to attract new industries and to give continuity to the Supply Fair in the next administration.",
-    "resumen_en": "San Luis Potosí capital will seek to maintain a public investment of 1 billion pesos by 2027: the mayor wants to maintain fiscal incentives to attract new industries and give continuity to the Feria de la Providedería."
-  },
-  {
     "title": "Selección Mexicana Femenil queda en el Bombo 3 del Mundial 2027; conoce a sus posibles rivales",
     "summary": "El Tricolor está cerca de conocer a sus contrincantes para la Copa del Mundo",
     "source": "El Universal",
@@ -873,61 +1007,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 18:52",
     "image": "https://cdn-3.expansion.mx/dims4/default/99ab363/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fb4%2F3d%2F6f94776f45cc99fddfbcad5a0d5b%2Festafas-con-rentas-en-cdmx.jpg",
+    "resumen": "Si te llega un mensaje diciendo que tienes un pago pendiente de tu renta, cuidado: delincuentes usan supuestos adeudos de mantenimiento, sanciones y multas para presionar a los inquilinos a transferir dinero o entrar a páginas fraudulentas.",
     "title_en": "\"You have an outstanding payment for your rent,\" the new scammer that gets by message SMS at CDMX",
     "summary_en": "The offenders use purported maintenance mismatches, penalties and fines to put pressure on the tenants to make transfers or get into fraudulent pages.",
-    "resumen": "Si te llega un mensaje diciendo que tienes un pago pendiente de tu renta, cuidado: delincuentes usan supuestos adeudos de mantenimiento, sanciones y multas para presionar a los inquilinos a transferir dinero o entrar a páginas fraudulentas."
-  },
-  {
-    "title": "Doble tributación del IVA eleva costos de las maquiladoras; CCE prevé afectaciones a la inversión",
-    "summary": "Canacintra también advirtió sobre las consecuencias de la resolución de la SCJN, mientras que el sector industrial señaló la carga fiscal y la sobrerregulación",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/cartera/doble-tributacion-del-iva-eleva-costos-de-las-maquiladoras-cce-preve-afectaciones-a-la-inversion/",
-    "category": "Economía",
-    "date": "2026-12-07 18:51",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/WFLNNF26NVDUBMZYOPUSQT327Q.jpg?auth=f5b0a06987d7cd5f2fd3d81fb12d79928ea41d329c12e973b4f9cc7dbdf2d370&smart=true&width=500",
-    "resumen": "La doble tributación del IVA eleva los costos de las maquiladoras y el CCE prevé afectaciones a la inversión: Canacintra también advirtió sobre las consecuencias de la resolución de la SCJN, mientras el sector industrial señaló la carga fiscal y la sobrerregulación.",
-    "title_en": "Double VAT taxation elevates costs for maquiladoras and EC expects to have an impact on investment",
-    "summary_en": "Canacintra also cautioned about the consequences of the SCJN resolution while the industry referred to fiscal burden and overregulation",
-    "resumen_en": "The double VAT tax increases the costs of maquiladoras and the CDC foresees an impact on investment: Canacintra also warned about the consequences of the resolution of the SCJN while the industry noted the fiscal burden and overregulation."
-  },
-  {
-    "title": "California y Texas: nuevas oportunidades para la cooperación binacional",
-    "summary": "Los resultados electorales del pasado 3 de noviembre en Estados Unidos podrían marcar un punto de inflexión para el futuro de la relación entre bilateral con México.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/opinion/california-texas-nuevas-oportunidades-cooperacion-binacional-20261207-847755.html",
-    "category": "Economía",
-    "date": "2026-12-07 18:48",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/06/03/683f1fdbba0b2.r_d.1000-562-0.png",
-    "resumen": "California y Texas: nuevas oportunidades para la cooperación binacional, pues los resultados electorales del pasado 3 de noviembre en Estados Unidos podrían marcar un punto de inflexión para el futuro de la relación bilateral con México.",
-    "title_en": "California and Texas: new opportunities for binational cooperation",
-    "summary_en": "The election results of 3 November last in the U.S. could mark a turning point for the future of the bilateral relationship with Mexico.",
-    "resumen_en": "California and Texas: new opportunities for binational cooperation as last November 3 election results in the U.S. could mark a turning point for the future of the bilateral relationship with Mexico."
-  },
-  {
-    "title": "Hallan ocho hombres asesinados en Copalillo, Guerrero; las víctimas presentaban impactos de bala y huellas de tortura",
-    "summary": "En el lugar, según el reporte policiaco, fueron hallados unos 30 casquillos percutidos de rifles de alto poder",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/estados/hallan-cuatro-hombres-asesinados-en-copalillo-guerrero-las-victimas-presentaban-impactos-de-bala-y-huellas-de-tortura/",
-    "category": "Estados",
-    "date": "2026-12-07 18:45",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/ATDMTUYEFVHKFF5XEEXEVOO4K4.jpg?auth=fe43933bd3f1de2030b4abbf5ae45b8a27c341c5ad98f9547804e7bd7cdc622c&smart=true&width=500",
-    "resumen": "Hallan ocho hombres asesinados en Copalillo, Guerrero, con impactos de bala y huellas de tortura: en el lugar, según el reporte policiaco, fueron hallados unos 30 casquillos percutidos de rifles de alto poder.",
-    "title_en": "They found eight men killed in Copalillo, Guerrero. The victims had been hit with bullets and prints of torture.",
-    "summary_en": "At the place, according to police report, about 30 high-power high-impact rifle shells were found",
-    "resumen_en": "They found eight men killed at Copalillo, Guerrero, with gunshots and prints of torture: at the place, according to police report, about 30 high-power and high-power rifle dusts were found."
-  },
-  {
-    "title": "Jalisco creció 1.8% y duplicó avance de economía nacional: SEDECO",
-    "summary": "Según el Inegi, la entidad se mantiene como la cuarta economía del país con un PIB de 1.9 billones de pesos, equivalente a 7.4% del total nacional.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/estados/jalisco-crecio-1-8-duplico-avance-economia-nacional-sedeco-20261207-847752.html",
-    "category": "Estados",
-    "date": "2026-12-07 18:37",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2019/03/11/66e8b152bc481.jpeg",
-    "resumen": "Jalisco creció 1.8% y duplicó el avance de la economía nacional, según SEDECO: el Inegi señala que la entidad se mantiene como la cuarta economía del país, con un PIB de 1.9 billones de pesos, equivalente a 7.4% del total nacional.",
-    "title_en": "Jalisco grew 1.8% and doubled his national economy: SEDECO",
-    "summary_en": "According to Ineg, the entity remains the fourth economy with a GDP of 1.9 billion pesos, equivalent to 7.4% of the national total.",
-    "resumen_en": "Jalisco grew 1.8% and doubled the advance of the national economy, according to SEDECO: Inegi indicates that the entity remains as the fourth economy of the country with a GDP of 1.9 billion pesos, equivalent to 7.4% of the national total."
+    "resumen_en": "If you get a message saying you have an outstanding payment of your rent, care: criminals use supposed maintenance mismatches, sanctions and fines to put pressure on tenants to transfer money or get into fraudulent pages."
   },
   {
     "title": "Alertan por prácticas de OMA que ponen en riesgo la modernización del Aeropuerto de Monterrey",
@@ -965,7 +1048,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/4sK1CGIiFAvoBbXEcv0ghvi4qtQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/P4DBN3NUGFEDVPQPXIZ6B5755A.png",
     "resumen": "Los pronósticos para el peso se movieron de golpe: cuatro instituciones financieras ya ven al dólar cerrando 2026 en 20 pesos o más, según la Encuesta Citi, que también dejó ver que los analistas mantienen sus expectativas sobre la tasa de interés de Banxico para 2027.",
     "title_en": "A 58-cent exchange rate estimate at Citi Survey: how soon will the weight be closed by 2026?",
-    "summary_en": "Four financial institutions anticipate that the dollar will close 2026 at 20 pesos or more while analysts maintain their expectations about Banxico's interest rate by 2027."
+    "summary_en": "Four financial institutions anticipate that the dollar will close 2026 at 20 pesos or more while analysts maintain their expectations about Banxico's interest rate by 2027.",
+    "resumen_en": "The forecasts for the weight moved at once: four financial institutions have already seen the dollar closing 2026 at 20 pesos or more, according to the Citi Survey, that also let us see that analysts have their expectations about Banxico's interest rate by 2027."
   },
   {
     "title": "Wall Street cae por tropiezo de tecnológicas y Nasdaq pierde 1.49%; BMV baja 0.81%",
@@ -977,7 +1061,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/w_8OfjqvkVGhfIKonXnCg8eGis4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/4UJX6MC6FZG3HAB2KGJU5A5TKY.jpg",
     "resumen": "Los mercados cerraron en rojo: Wall Street cayó por el tropiezo de las tecnológicas, con el Nasdaq perdiendo 1.49 por ciento, y en México la BMV retrocedió 0.81 por ciento al cierre de este lunes.",
     "title_en": "Wall Street drops by technological stumbling and Nasdaq lose 1.49% and BMV low 0.81%",
-    "summary_en": "In Mexico, BMV retreated 0.18 percent at the close of this Monday, while the indicators at Wall Street had losses up to 1%."
+    "summary_en": "In Mexico, BMV retreated 0.18 percent at the close of this Monday, while the indicators at Wall Street had losses up to 1%.",
+    "resumen_en": "The markets closed in red: Wall Street fell through the stumbling of technologies, with Nasdaq losing 1.49 percent, and in Mexico BMV retreated 0.81 percent at the close of this Monday."
   },
   {
     "title": "La SCJN avala el doble IVA a maquilas por productos que nunca salen de México, ¿revés para Samsung?",
@@ -989,7 +1074,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/cc6ffd6/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F47%2Ff2%2F50f8349a40128feb27bcbd262ec4%2Fscjn-doble-iva-maquiladoras-compras-retorno-virtual.jpeg",
     "resumen": "La Suprema Corte avaló el doble IVA a las maquiladoras por productos que nunca salen de México: el criterio señala que los trámites para registrar el retorno de productos al extranjero no eliminan las obligaciones fiscales cuando la entrega ocurre en territorio nacional.",
     "title_en": "The SCJN pays double VAT to maquila for products that never leave Mexico, back for Samsung?",
-    "summary_en": "The Court found that the proceedings to register the return of products abroad did not remove fiscal obligations if the surrender of goods occurred at national level."
+    "summary_en": "The Court found that the proceedings to register the return of products abroad did not remove fiscal obligations if the surrender of goods occurred at national level.",
+    "resumen_en": "The Supreme Court supported double VAT for maquiladoras for products that never leave Mexico: the criterion indicates that the procedure for registering the return of products abroad does not remove tax obligations when delivery takes place on national territory."
   },
   {
     "title": "Amazon México está rematando el fabuloso Nintendo Switch Pro Controller para los regalos de Navidad 2026",
@@ -1001,7 +1087,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Si buscas regalos de Navidad, Amazon México remata el Nintendo Switch Pro Controller, un accesorio que muchos querrán tras comprar consolas en la temporada de ofertas.",
     "title_en": "Amazon Mexico Is Rekilling Fashionable Nintendo Switch Pro Controller for Christmas 2026 Gifts",
-    "summary_en": "The video games will surely be something that will come with the most gift at the Decompines. Also, with the manifold consoles that thousands of people bought at the offer season, it's inevitable that many people will have to buy some extra equipment. That's why next we'll talk about the irresistible promotion that offers..."
+    "summary_en": "The video games will surely be something that will come with the most gift at the Decompines. Also, with the manifold consoles that thousands of people bought at the offer season, it's inevitable that many people will have to buy some extra equipment. That's why next we'll talk about the irresistible promotion that offers...",
+    "resumen_en": "If you're looking for Christmas gifts, Amazon Mexico's Nintendo Switch Pro Controller, an accessory that many will have after buying consoles at the offer season."
   },
   {
     "title": "Centrales camioneras en México: Grupo Senda alerta por concentración y prácticas monopólicas",
@@ -1026,7 +1113,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/f83d998/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Ff8%2F01%2Fe9132d7d4ea9a5ed2720310f0b57%2F10-201706061652394-92a4106.jpeg",
     "resumen": "El nuevo salario mínimo alcanzará para comprar 20 por ciento más de la canasta básica: será de 10,589 pesos al mes, el 52.4 por ciento del salario promedio registrado en el IMSS en octubre, y el aumento equivale a una quinta parte de una canasta básica urbana.",
     "title_en": "New minimum wage will reach to buy 20% more of basic basket",
-    "summary_en": "The new minimum wage will be 10.589 pesos a month and 52.4% of the average wage registered at IMSS in October. The increase equals one fifth of an urban basic basket."
+    "summary_en": "The new minimum wage will be 10.589 pesos a month and 52.4% of the average wage registered at IMSS in October. The increase equals one fifth of an urban basic basket.",
+    "resumen_en": "The new minimum wage will reach to buy 20 percent more of the basic basket: it will be 10.589 pesos a month, 52.4 percent of the average wage registered at IMSS in October, and the increase equals a fifth of an urban basic basket."
   },
   {
     "title": "La competencia que prometía la reforma energética se enfría y Pemex recupera terreno frente a BP, Shell y Repsol",
@@ -1038,7 +1126,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/0e109d4/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F41%2F2b%2F8007791744ff80ac10cffbe3bf3f%2F4-gasolinera-shell-1034172-salida-mercado-shell-impreso.jpeg",
     "resumen": "La competencia que prometía la reforma energética se enfría y Pemex recupera terreno frente a BP, Shell y Repsol: la petrolera ofrece descuentos en ventas al mayoreo que dejan en desventaja a los importadores privados y atraen de vuelta a los gasolineros.",
     "title_en": "The competition that challenges energy reform gets cold and pemex regains ground with BP, Shell and Repsol",
-    "summary_en": "The oil industry offers market conditions that place private importers at a disadvantage, such as wholesale sales discounts, and this leads gas companies to return to the pemex brand."
+    "summary_en": "The oil industry offers market conditions that place private importers at a disadvantage, such as wholesale sales discounts, and this leads gas companies to return to the pemex brand.",
+    "resumen_en": "The competition that promised the energy reform gets cold and pemex regains ground versus BP, Shell and Repsol: the oil company offers wholesale sales discounts that put private importers at a disadvantage and attract them back to petrol stations."
   },
   {
     "title": "Tras cinco horas de receso, Senado aprueba lista para magistraturas electorales; pasa a la Jucopo",
@@ -1063,7 +1152,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/6204b35/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F24%2F5d%2F21f372964411b0e1dc6afd3f56ee%2Fsalario-minimo-2027-albanileria.jpeg",
     "resumen": "El tabulador de salarios mínimos 2027 ya se conoce: oficios como carpintería, pegado de azulejo o despacho de gasolina recibirán menos de 400 pesos al día, según la actualización de la Conasami.",
     "title_en": "Minimum Wage Tab 2027: Know best and worse paid jobs, according to Conasami",
-    "summary_en": "Carpentry, tile gluing, or petrol clearance are among the activities that will get a wage less than 400 pesos a day, according to the update of the minimum wage for next year."
+    "summary_en": "Carpentry, tile gluing, or petrol clearance are among the activities that will get a wage less than 400 pesos a day, according to the update of the minimum wage for next year.",
+    "resumen_en": "The minimum wage tabulator 2027 is already known: jobs such as carpentry, tile gluing or petrol office will get less than 400 pesos a day, as updated by the Conasami."
   },
   {
     "title": "Aumento al salario mínimo 2027: ¿Cuánto debes pagar a las trabajadoras del hogar por día y al mes?",
@@ -1220,19 +1310,6 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "The Mexico City made a financial market history: it put a Rosa Bonus for 3 billion pesos, the first role with a gender perspective in Latin America and the first with an R label in the history of the Mexican capital market. The money will not stay at the office of government: it will fund the construction of lines 5 and 6 of the Cablebus, two works thought from its design so that women will travel safer and lose less time on their way.\n\nThe announcement was made during the issue's billing ceremony at the Mexican Stock Exchange, where the capital's Secretary of Administration and Finance, Juan Pablo de Botton Falcón, revealed that demand was far more than expected: investors offered 7 billion pesos, 2.25 times the issue's amount. The bonus was put within 10 years and, according to the official, the market response shows an interest in sustainable tools with a gender perspective as well as enabling the city to achieve better financial conditions. The operation forms part of a strategy that aims to invest more while public debt cuts in real terms: by 2027 a fall of 9.3% and that year's fiscal package includes an increase of 58% in investment relative to 2024, the highest amount among all states of the country.\n\nThe head of government, Clara Brugada, explained that the two new lines of the Cablebus will incorporate a gender perspective into every detail. The line 5, which will be the longest cable car in the world, will connect the high areas of La Magdalena Contreras with Metro Mixcoac, while line 6 will approach Milpa Alta to Tláhuac and will reduce more than 50 percent the passing times. Both will have light paths to stations, help buttons, breastfeeding rooms and other services related to public care system. The Mandataria emphasized an unusual problem: nearly 3 million women, more than half of the city's women, have been suffering from time poverty and those living in the peripheries or remote areas have been suffering twice.\n\nThe president of the Grupo Bolsa Mexicana de Valores, Marco Martínez Gavica, recalled that since his first incursion in 2003 the capital Government has put more than 39 billion pesos through 22 issues, resources that have supported works of daily life such as Metrobus, drinking water infrastructure, waste water treatment and public light. For her part, Finance Assistant Secretary María del Carmen Bonilla emphasized that the bonus shows how the stock market can fund public projects that embody a gender perspective from its design and recalled that in the 2027 budget the Transversal Gender Annex includes 636 billion pesos of expenditure for the benefit of women."
   },
   {
-    "title": "‘Encontraron su casa destrozada’: MC desconoce paradero de alcaldesa de Malinalco tras Operativo Enjambre",
-    "summary": "La dirigencia de MC en Edomex confirmó que Marlen Nieto, alcaldesa de Malinalco, está como 'ilocalizable' desde hace días.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/edomex/2026/12/07/encontraron-su-casa-destrozada-mc-desconoce-paradero-de-alcaldesa-de-malinalco-tras-operativo-enjambre/",
-    "category": "Estados",
-    "date": "2026-12-07 14:12",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/2R17DLlv3JyjScvAANKLs4lQXOY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OD2AIDQBIZDOVAHB4UKT2XRPXM.jpeg",
-    "resumen": "La dirigencia de Movimiento Ciudadano en el Estado de México confirmó que se desconoce el paradero de Marlen Nieto, alcaldesa de Malinalco, quien está ilocalizable desde hace días tras el Operativo Enjambre y cuya casa fue encontrada destrozada.",
-    "title_en": "'They found his house broken down ': MC knows about the whereabouts of mayor of Malinalco after Operation",
-    "summary_en": "The leadership of MC at Edomex confirmed that Marlen Nieto, mayor of Malinalco, has been as \"ilocalizable\" for days.",
-    "resumen_en": "The leadership of Civil Movement in Mexico confirmed that the whereabouts of Marlen Nieto, mayor of Malinalco, have been unknown and that his house had been broken up and his place had been broken up for few days."
-  },
-  {
     "title": "Ante aumento del salario mínimo en 2027, empresas elegirán entre informalidad o productividad",
     "summary": "Scotiabank advierte que, sin mejoras de productividad, algunas empresas podrían recortar personal o contratar en la informalidad. Empresas del IPC de la BMV ya alertan sobre las presiones salariales.",
     "source": "Expansión",
@@ -1244,19 +1321,6 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Following an increase in minimum wage by 2027, companies will choose between information and productivity",
     "summary_en": "Scotiabank warns that, without productivity improvements, some companies could cut personnel or hire information. BMV's IPC companies have already been alert about wage pressures.",
     "resumen_en": "The 2027 minimum wage increase puts businesses at a crossroads: to be more productive or to fall into information. Scotiabank warns that without that leap cuts and outlays could come."
-  },
-  {
-    "title": "¡Que vuelva a brillar ‘El Sol’! Luis Miguel anuncia conciertos en México: Fechas, sedes, preventa y más",
-    "summary": "Luis Miguel reveló pistas sobre su Gira 2027, pero finalmente se revelaron los primeros detalles de sus conciertos en México.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/07/luis-miguel-gira-2027-fechas-y-conciertos-en-mexico/",
-    "category": "Economía",
-    "date": "2026-12-07 13:55",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/t5k-Q9nQlcJX5PRdzCzhmaBMRSQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/6WOC547LDJA7FL35PHHM3VDSII.jpg",
-    "resumen": "Luis Miguel por fin reveló los primeros detalles de sus conciertos en México dentro de su Gira 2027: fechas, sedes y preventa para que sus fans no se queden fuera del regreso del Sol.",
-    "title_en": "Reshine The Sun! Luis Miguel Announces concerts in Mexico: Dates, headquarters, challenges and more",
-    "summary_en": "Luis Miguel revealed clues about his Tour 2027 but finally revealed his first details of his concerts in Mexico.",
-    "resumen_en": "Luis Miguel finally revealed his first details of his concerts in Mexico as part of his 2027 tour: dates, headquarters and challenges so that his fans will not stay outside of his return to the Sun."
   },
   {
     "title": "Star Wars Outlaws alcanza un precio nunca antes visto en México: el juego de la guerra de las galaxias ya cuesta 255 pesos para PS5",
@@ -1283,19 +1347,6 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "If you have already been pensioned under Act 73, care with when and how you get back to work: IMSS can suspend your payments",
     "summary_en": "The type of IMSS pension you get lays down the conditions for re-entering a formal employment and using your new contributions.",
     "resumen_en": "To get back to work after retirement under Act 73 isn't as simple as that: depending on how much pension you get, the IMSS could suspend your payments. He knows the rules before his job."
-  },
-  {
-    "title": "¿Lloverá en Jalisco? Pronóstico del clima para este martes 8 de diciembre, con calor y cielo despejado",
-    "summary": "Conoce el pronóstico del tiempo para Guadalajara, Zapopan y otros municipios este martes.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/estados/2026/12/07/clima-en-jalisco-martes-8-de-diciembre-con-calor-y-cielo-despejado-source-ia/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-07 12:51",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/WFbSPl9nMH9uNoluzXRJSnX-7PI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/4CLUHXVJXFEMXIDJILDG6QUMPQ.jpg",
-    "resumen": "¿Lloverá en Jalisco este martes 8 de diciembre? Aquí tienes el pronóstico del clima para Guadalajara, Zapopan y otros municipios, con calor y cielo despejado.",
-    "title_en": "It's gonna rain at Jalisco? Climate forecasts for Tuesday, December 8 with clear sky and heat",
-    "summary_en": "Know about the weather forecast for Guadalajara, Zapopan and other municipalities this Tuesday.",
-    "resumen_en": "Do you have to rain at Jalisco this Tuesday, December 8? Here are climate forecasts for Guadalajara, Zapopan and other municipalities with clear sky and heat."
   },
   {
     "title": "Parque Industrial Alianza atrae inversión nacional y extranjera",
@@ -1673,6 +1724,227 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "AMIS warns that health care insurance reform would involve a triple regulation and raise the costs of policies with a strong blow to the user."
   },
   {
+    "title": "¿Qué es el cinabrio, rojo sagrado maya que envenenó cenotes en la Península de Yucatán?",
+    "summary": "En el mundo maya, el rojo brillante era el color de la sangre, de los dioses y del poder de los reyes, por eso se bañaba con él las pirámides. Nadie imaginaba que ese mismo pigmento sagrado se convertía en un veneno silencioso que acababa en el agua de la que dependía la ciudad. Así […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/merida/2026/12/07/cinabrio-rojo-sagrado-maya-enveneno-cenotes-peninsula-de-yucatan.html",
+    "category": "Estados",
+    "date": "2026-12-07 20:35",
+    "image": "",
+    "resumen": "En el mundo maya, el rojo brillante era el color de la sangre, de los dioses y del poder de los reyes, y por eso se bañaba con él las pirámides. Nadie imaginaba que ese mismo pigmento sagrado se convertía en un veneno silencioso que acababa en el agua de la que dependía la ciudad. Así lo sugiere un estudio publicado el 4 de noviembre de 2026 en la revista Science Advances, dirigido por el paleoecólogo Matthew Waters, de la Universidad de Auburn. La investigación sostiene que el uso intensivo del cinabrio, un mineral rico en mercurio, causó una grave contaminación en el lago Cobá y en el cenote Xcach, en la Península de Yucatán, que dañó sus ecosistemas acuáticos durante cientos de años.\n\n¿Qué es el cinabrio? Es un mineral de color rojo intenso, químicamente sulfuro de mercurio, que para la civilización maya simbolizaba la vida y el renacimiento. Aunque disponían de otros pigmentos similares, locales e inocuos, como la hematita —un óxido de hierro—, las élites reservaban el cinabrio para los espacios sagrados de mayor jerarquía, debido a su brillo particular y a su alto valor como bien de prestigio. Al tratarse de un mineral escaso en las Tierras Bajas, debía importarse a través de redes comerciales de larga distancia, principalmente desde regiones volcánicas de las Tierras Altas de Guatemala y Honduras. Una vez en las ciudades, los artesanos lo trituraban hasta obtener un polvo fino que usaban para pintar fachadas de templos, murales, estuco y cerámica ritual, y también para espolvorearlo sobre los restos funerarios de los gobernantes, como ocurrió en tumbas célebres de Palenque o Tikal.\n\nEsa manipulación constante constituía un primer foco de riesgo para los propios pintores y sacerdotes, que inhalaban el polvo o entraban en contacto directo con el mineral durante las ceremonias. Pero el mayor impacto llegaba después: las lluvias tropicales y el lavado continuo de las superficies pintadas acababan arrastrando las partículas de cinabrio hacia las cuencas cercanas. Y en un territorio como la Península de Yucatán, donde prácticamente no existen ríos superficiales —solo subterráneos— y la población depende de lagunas, aguadas y acuíferos formados en la roca caliza por el suelo kárstico, cualquier sustancia vertida en el entorno urbano tiende a concentrarse en los cuerpos de agua disponibles. Para reconstruir esta historia, el equipo extrajo en mayo de 2023 testigos de sedimento del fondo del lago que se localiza en Quintana Roo y del cenote de Yucatán. Esas capas de barro conservan más de 2,000 años de registro ambiental y muestran cómo la actividad ritual y urbana de las antiguas ciudades mayas alteró la química del agua mucho antes de la era industrial.\n\nEl análisis permitió fechar con precisión cuándo comenzó y cuánto duró ese proceso en cada sitio. En el lago Cobá, junto a la ciudad que llegó a albergar entre 50,000 y 90,000 habitantes, las concentraciones de mercurio comenzaron a aumentar alrededor del año 40 d. C., alcanzaron su punto máximo entre los años 250 y 300 d. C. y volvieron a sus niveles naturales hacia el año 520 d. C. En el cenote Xcach —un cuerpo de agua natural no turístico de unos 100 metros de diámetro, ubicado en el norte de la Península, dentro del entorno hidrogeológico vinculado con el anillo de cenotes y rodeado por al menos cuatro estructuras cívico-ceremoniales mayas sin excavaciones sistemáticas— la contaminación fue todavía más aguda y prolongada, sobre todo entre los años 535 y 820 d. C., manteniendo niveles elevados hasta el final del periodo Clásico. Mientras las concentraciones de mercurio superaban ampliamente los umbrales de toxicidad actuales, las comunidades biológicas de ambos cuerpos de agua sufrieron un deterioro marcado: en las mismas capas en las que se dispara el metal, los investigadores documentaron la desaparición o el descenso drástico de las poblaciones de algas, caracoles y larvas de insectos acuáticos, eslabones básicos de la cadena alimentaria de estos ecosistemas. Los resultados refuerzan hallazgos previos en otros centros mayas, como Tikal, en Guatemala, en cuyos embalses también se habían detectado niveles elevados de mercurio asociados al uso ritual del cinabrio. Los autores aclaran que las muestras de sedimento no prueban directamente casos clínicos de envenenamiento en la población humana, pero sí indican que los habitantes de Cobá y de los asentamientos cercanos a Xcach habrían estado expuestos de forma continuada al mercurio si utilizaban esa agua para beber o consumían peces y otra fauna de esas aguas contaminadas. Una advertencia del pasado sobre la estrecha dependencia que los mayas mantenían de sus fuentes de agua, y sobre cómo una práctica sagrada pudo dejar una huella química que duró siglos.",
+    "title_en": "What's the cynabre, a holy maya red that poisoned cenotes at the Yucatan Peninsula?",
+    "summary_en": "In the Mayan world, the bright red was the color of blood and gods and the power of kings, and his pyramids were washed with them. No one thought that that same holy pigment became a silent poison that ended up in the water that the town depended on. Thus [...]",
+    "resumen_en": "What's cynabra, the holy maya Red that poisoned cenotes at Yucatan Peninsula? In the Mayan world, the bright red was the color of blood and gods and the power of kings, and his pyramids were bathing with him without imagining that that same holy pigment became a silent poison."
+  },
+  {
+    "title": "Se mantiene la Fase 1 de Contingencia Ambiental en CDMX: martes aplica doble Hoy No Circula",
+    "summary": "La CAMe reportó una concentración de 161 ppb de ozono en la Ciudad de México y anunció la aplicación de medidas para reducir la contaminación",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/07/nuevamente-se-activa-fase-1-de-contingencia-ambiental-en-cdmx-martes-aplica-doble-hoy-no-circula/",
+    "category": "Medio Ambiente",
+    "date": "2026-12-07 20:19",
+    "image": "https://www.infobae.com/resizer/v2/2DF7KSYBGFHBZJULDDTHAQ435A.jpg?auth=744b5bcaca8e9f380b94dd675978e6925fdda845eaaca814036ff6ccf41a87c2&smart=true&width=1920&height=1279",
+    "resumen": "Nuevamente se activó la Fase 1 de Contingencia Ambiental en la CDMX: la CAMe reportó una concentración de 161 ppb de ozono y anunció medidas para reducir la contaminación, por lo que el martes aplica el Doble Hoy No Circula.",
+    "title_en": "Reactivated Environmental Contingency phase 1 at CDMX: Tuesday applying double Today No Circula",
+    "summary_en": "The Caime reported an ozone concentration of 161 ppb in Mexico City and announced measures to reduce pollution",
+    "resumen_en": "The Environmental Contingency phase 1 was once again activated at the CDMX: The Caime reported a concentration of 161 ppb ozone and announced measures to reduce pollution and so on Tuesday applying the Double Today No Circulates."
+  },
+  {
+    "title": "Ocho personas son halladas sin vida en Copalillo, Guerrero; presentaban huellas de tortura",
+    "summary": "Chilpancingo.- Dos hallazgos registrados en distintas comunidades de Copalillo, Guerrero, dejaron un saldo de ocho personas sin vida. Los primeros cuatro cuerpos aparecieron durante la madrugada en un camino rural, mientras que horas después localizaron otras cuatro víctimas en la comunidad de San Miguel. Según con el reporte policiaco, alrededor de las 4…",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/12/07/ocho-personas-son-halladas-sin-vida-en-copalillo-guerrero-presentaban-huellas-de-tortura.html",
+    "category": "Estados",
+    "date": "2026-12-07 20:09",
+    "image": "",
+    "resumen": "Ocho personas fueron halladas sin vida en Copalillo, Guerrero, con huellas de tortura: dos hallazgos en distintas comunidades dejaron ese saldo, y los primeros cuatro cuerpos aparecieron durante la madrugada en un camino rural.",
+    "title_en": "Eight people found homeless in Copalillo, Guerrero and had traces of torture",
+    "summary_en": "Childcare Two findings registered in different communities of Copalillo, Guerrero, leave an eight-person balance alive. The first four bodies appeared at an early hour on a rural road while hours later they found another four victims in the community of San Miguel. According to police report, about 4: 00...",
+    "resumen_en": "Eight people were found lifeless in Copalillo, Guerrero, with traces of torture: two findings in different communities leave that balance and the first four bodies appear at dawn on a rural path."
+  },
+  {
+    "title": "Cómo preparar buñuelos: la receta fácil y rápida para preparar este típico postre mexicano",
+    "summary": "Sin duda este postre es ideal para compartir con la familia durante esta temporada navideña",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/como-preparar-bunuelos-la-receta-facil-y-rapida-para-preparar-este-tipico-postre-mexicano/",
+    "category": "Nación",
+    "date": "2026-12-07 20:07",
+    "image": "https://www.infobae.com/resizer/v2/T7EHZQ5DYVA55P5DCV3ZNWX4SE.png?auth=11ece8528a1b9050343050d58396486f3dc431108e4a4f38e9abb79c66c64d6c&smart=true&width=2752&height=1536",
+    "resumen": "Cómo preparar buñuelos: la receta fácil y rápida de este típico postre mexicano, ideal para compartir con la familia durante esta temporada navideña.",
+    "title_en": "How to prepare fringes: an easy and quick recipe to prepare this typical Mexican dessert",
+    "summary_en": "Without a doubt this dessert is ideal for sharing with the family during this Christmas season",
+    "resumen_en": "How to prepare fringes: The easy and quick recipe for this typical Mexican dessert, ideal for sharing with families during this Christmas season."
+  },
+  {
+    "title": "Veracruz se mantiene como la sexta economía del país",
+    "summary": "El campo fue uno de los sectores más dinámicos: las actividades primarias crecieron 4.1%, ubicando a la entidad en el tercer lugar nacional con el 7.9% del PIB agropecuario.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/estados/veracruz-mantiene-sexta-economia-pais-20261207-847768.html",
+    "category": "Estados",
+    "date": "2026-12-07 20:06",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2023/02/09/66e87349e8bc1.jpeg",
+    "resumen": "Veracruz se mantiene como la sexta economía del país: el campo fue uno de los sectores más dinámicos, con las actividades primarias creciendo 4.1% y ubicando a la entidad en el tercer lugar nacional con el 7.9% del PIB agropecuario.",
+    "title_en": "Veracruz remains the country's sixth economy",
+    "summary_en": "The countryside was one of the most dynamic sectors: primary activity grew 4.1%, with the entity ranked third as a national with 7.9% of agricultural GDP.",
+    "resumen_en": "Veracruz remains the country's sixth economy: the countryside was one of the most dynamic sectors, with primary activity growing 4.1% and placing the entity at third place national with 7.9% of agricultural GDP."
+  },
+  {
+    "title": "Vasanta busca crecer fuera de México con el negocio de las eSIM",
+    "summary": "La empresa originaria del sureste mexicano iniciará su expansión internacional en Reino Unido, en un mercado de conectividad para viajeros que podría generar ingresos anuales por 8,700 millones de dólares hacia 2030.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/empresas/vasanta-busca-crecer-fuera-mexico-negocio-esim-20261207-847765.html",
+    "category": "Economía",
+    "date": "2026-12-07 19:52",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2024/09/26/66f61e0ee2921.r_d.947-485-0.jpeg",
+    "resumen": "Vasanta busca crecer fuera de México con el negocio de las eSIM: la empresa originaria del sureste mexicano iniciará su expansión internacional en Reino Unido, en un mercado de conectividad para viajeros que podría generar ingresos anuales por 8,700 millones de dólares hacia 2030.",
+    "title_en": "Vasanta wants to grow up outside Mexico with the eSIM business",
+    "summary_en": "The company originally from South-South Mexico will start its international expansion in the UK, with a market of connectivity for passengers that could generate an annual income of $8.7 billion by 2030.",
+    "resumen_en": "Vasanta aims to grow out of Mexico with the eSIM business: the company that originated from South-South Mexico will start its international expansion in the UK, with a market of connectivity for passengers that could generate an annual income of 8,7 billion dollars by 2030."
+  },
+  {
+    "title": "Amplía gobierno estatal capacidad de respuesta policial con entrega de 129 patrullas",
+    "summary": "“No podemos ser omisos frente a la delincuencia. Omisión es complicidad”, sentenció el gobernador Alejandro Armenta Mier.Con una inversión superior a 84 millones de pesos, se amplía la capacidad operativa de las corporaciones policiales y se refuerza la coordinación entre los tres órdenes de gobierno.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/amplia-gobierno-estatal-capacidad-respuesta-policial-entrega-129-patrullas-20261207-847764.html",
+    "category": "Estados",
+    "date": "2026-12-07 19:43",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b1760a7d2d64.jpeg",
+    "resumen": "El gobierno estatal amplió su capacidad de respuesta policial con la entrega de 129 patrullas, con una inversión superior a 84 millones de pesos: 'No podemos ser omisos frente a la delincuencia. Omisión es complicidad', sentenció el gobernador Alejandro Armenta Mier.",
+    "title_en": "Expand state government police response capacity with surrender of 129 patrols",
+    "summary_en": "\"We cannot be omyses about crime. The opposition's complicity,\" stated Governor Alejandro Armenta Mier. With an investment of more than 84 million pesos, police corporations have increased their operational capacity and co-ordinated the three government orders.",
+    "resumen_en": "The state government increased its police response capacity with the surrender of 129 patrols with an investment of more than 84 million pesos: 'We cannot be omisos about crime. The opposition is complicity, \"Governor Alejandro Armenta Mier pronounced."
+  },
+  {
+    "title": "Especialistas mejoran proyección de crecimiento de la economía mexicana en 2026; ven peso más débil",
+    "summary": "Para este año, hay especialistas que prevén un crecimiento económico del Producto Interno Bruto desde solo 1.2% anual hasta 2.1 por ciento, según resultados de la Encuesta Citi de Expectativas.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/economia/especialistas-mejoran-proyeccion-crecimiento-economia-mexicana-2026-ven-peso-debil-20261207-847762.html",
+    "category": "Economía",
+    "date": "2026-12-07 19:26",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/08/6ac8329a0f6dd.png",
+    "resumen": "Especialistas mejoraron la proyección de crecimiento de la economía mexicana en 2026 y ven un peso más débil: prevén un crecimiento del PIB desde solo 1.2% anual hasta 2.1%, según la Encuesta Citi de Expectativas.",
+    "title_en": "Specialists improve production of the Mexican economy by 2026 with weaker weight",
+    "summary_en": "For this year, specialists have been planning an economic growth of gross domestic product from only 1.2% per year to 2.1%, according to the Citi Expectives Survey.",
+    "resumen_en": "Specialists improved the growth projection of the Mexican economy by 2026 and see a weaker weight: they anticipate GDP growth from only 1.2% per year to 2.1%, according to the Citi Survey of Expectations."
+  },
+  {
+    "title": "Checo Pérez, un nombre inmune a la falta de puntos",
+    "summary": "Finalizar la temporada sin sumar no afecta el valor deportivo ni comercial del piloto mexicano, explican expertos; tuvo más de 20 patrocinadores en su regreso a Fórmula 1.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/deportes/checo-perez-nombre-inmune-falta-puntos-20261207-847761.html",
+    "category": "Deportes",
+    "date": "2026-12-07 19:17",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b17595c7781d.jpeg",
+    "resumen": "Checo Pérez, un nombre inmune a la falta de puntos: finalizar la temporada sin sumar no afecta el valor deportivo ni comercial del piloto mexicano, explican expertos, que tuvo más de 20 patrocinadores en su regreso a Fórmula 1.",
+    "title_en": "Czech Perez, an immune name to lack of points",
+    "summary_en": "To complete the season without adding up does not affect the sports and commercial value of the Mexican pilot, explain experts and had more than 20 sponsors while returning to Formula 1.",
+    "resumen_en": "Czech Pérez, an immune name to the lack of points: ending the season without adding up does not affect the sports and commercial value of the Mexican pilot, explain experts, who had more than 20 sponsors on his return to Formula 1."
+  },
+  {
+    "title": "San Luis Potosí capital buscará mantener inversión pública de 1,000 millones de pesos en 2027",
+    "summary": "El alcalde plantea mantener los incentivos fiscales para atraer nuevas industrias y dar continuidad a la Feria de la Proveeduría en la siguiente administración.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/estados/san-luis-potosi-capital-buscara-mantener-inversion-publica-1-000-millones-pesos-20261207-847759.html",
+    "category": "Estados",
+    "date": "2026-12-07 19:08",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/25/6adee05365ac3.jpeg",
+    "resumen": "San Luis Potosí capital buscará mantener una inversión pública de 1,000 millones de pesos en 2027: el alcalde plantea mantener los incentivos fiscales para atraer nuevas industrias y dar continuidad a la Feria de la Proveeduría.",
+    "title_en": "San Luis Potosí capital will seek to maintain public investment of 1 billion pesos by 2027",
+    "summary_en": "The mayor aims to maintain fiscal incentives to attract new industries and to give continuity to the Supply Fair in the next administration.",
+    "resumen_en": "San Luis Potosí capital will seek to maintain a public investment of 1 billion pesos by 2027: the mayor wants to maintain fiscal incentives to attract new industries and give continuity to the Feria de la Providedería."
+  },
+  {
+    "title": "Doble tributación del IVA eleva costos de las maquiladoras; CCE prevé afectaciones a la inversión",
+    "summary": "Canacintra también advirtió sobre las consecuencias de la resolución de la SCJN, mientras que el sector industrial señaló la carga fiscal y la sobrerregulación",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/cartera/doble-tributacion-del-iva-eleva-costos-de-las-maquiladoras-cce-preve-afectaciones-a-la-inversion/",
+    "category": "Economía",
+    "date": "2026-12-07 18:51",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/WFLNNF26NVDUBMZYOPUSQT327Q.jpg?auth=f5b0a06987d7cd5f2fd3d81fb12d79928ea41d329c12e973b4f9cc7dbdf2d370&smart=true&width=500",
+    "resumen": "La doble tributación del IVA eleva los costos de las maquiladoras y el CCE prevé afectaciones a la inversión: Canacintra también advirtió sobre las consecuencias de la resolución de la SCJN, mientras el sector industrial señaló la carga fiscal y la sobrerregulación.",
+    "title_en": "Double VAT taxation elevates costs for maquiladoras and EC expects to have an impact on investment",
+    "summary_en": "Canacintra also cautioned about the consequences of the SCJN resolution while the industry referred to fiscal burden and overregulation",
+    "resumen_en": "The double VAT tax increases the costs of maquiladoras and the CDC foresees an impact on investment: Canacintra also warned about the consequences of the resolution of the SCJN while the industry noted the fiscal burden and overregulation."
+  },
+  {
+    "title": "California y Texas: nuevas oportunidades para la cooperación binacional",
+    "summary": "Los resultados electorales del pasado 3 de noviembre en Estados Unidos podrían marcar un punto de inflexión para el futuro de la relación entre bilateral con México.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/opinion/california-texas-nuevas-oportunidades-cooperacion-binacional-20261207-847755.html",
+    "category": "Economía",
+    "date": "2026-12-07 18:48",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/06/03/683f1fdbba0b2.r_d.1000-562-0.png",
+    "resumen": "California y Texas: nuevas oportunidades para la cooperación binacional, pues los resultados electorales del pasado 3 de noviembre en Estados Unidos podrían marcar un punto de inflexión para el futuro de la relación bilateral con México.",
+    "title_en": "California and Texas: new opportunities for binational cooperation",
+    "summary_en": "The election results of 3 November last in the U.S. could mark a turning point for the future of the bilateral relationship with Mexico.",
+    "resumen_en": "California and Texas: new opportunities for binational cooperation as last November 3 election results in the U.S. could mark a turning point for the future of the bilateral relationship with Mexico."
+  },
+  {
+    "title": "Hallan ocho hombres asesinados en Copalillo, Guerrero; las víctimas presentaban impactos de bala y huellas de tortura",
+    "summary": "En el lugar, según el reporte policiaco, fueron hallados unos 30 casquillos percutidos de rifles de alto poder",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/hallan-cuatro-hombres-asesinados-en-copalillo-guerrero-las-victimas-presentaban-impactos-de-bala-y-huellas-de-tortura/",
+    "category": "Estados",
+    "date": "2026-12-07 18:45",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/ATDMTUYEFVHKFF5XEEXEVOO4K4.jpg?auth=fe43933bd3f1de2030b4abbf5ae45b8a27c341c5ad98f9547804e7bd7cdc622c&smart=true&width=500",
+    "resumen": "Hallan ocho hombres asesinados en Copalillo, Guerrero, con impactos de bala y huellas de tortura: en el lugar, según el reporte policiaco, fueron hallados unos 30 casquillos percutidos de rifles de alto poder.",
+    "title_en": "They found eight men killed in Copalillo, Guerrero. The victims had been hit with bullets and prints of torture.",
+    "summary_en": "At the place, according to police report, about 30 high-power high-impact rifle shells were found",
+    "resumen_en": "They found eight men killed at Copalillo, Guerrero, with gunshots and prints of torture: at the place, according to police report, about 30 high-power and high-power rifle dusts were found."
+  },
+  {
+    "title": "Jalisco creció 1.8% y duplicó avance de economía nacional: SEDECO",
+    "summary": "Según el Inegi, la entidad se mantiene como la cuarta economía del país con un PIB de 1.9 billones de pesos, equivalente a 7.4% del total nacional.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/estados/jalisco-crecio-1-8-duplico-avance-economia-nacional-sedeco-20261207-847752.html",
+    "category": "Estados",
+    "date": "2026-12-07 18:37",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2019/03/11/66e8b152bc481.jpeg",
+    "resumen": "Jalisco creció 1.8% y duplicó el avance de la economía nacional, según SEDECO: el Inegi señala que la entidad se mantiene como la cuarta economía del país, con un PIB de 1.9 billones de pesos, equivalente a 7.4% del total nacional.",
+    "title_en": "Jalisco grew 1.8% and doubled his national economy: SEDECO",
+    "summary_en": "According to Ineg, the entity remains the fourth economy with a GDP of 1.9 billion pesos, equivalent to 7.4% of the national total.",
+    "resumen_en": "Jalisco grew 1.8% and doubled the advance of the national economy, according to SEDECO: Inegi indicates that the entity remains as the fourth economy of the country with a GDP of 1.9 billion pesos, equivalent to 7.4% of the national total."
+  },
+  {
+    "title": "‘Encontraron su casa destrozada’: MC desconoce paradero de alcaldesa de Malinalco tras Operativo Enjambre",
+    "summary": "La dirigencia de MC en Edomex confirmó que Marlen Nieto, alcaldesa de Malinalco, está como 'ilocalizable' desde hace días.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/edomex/2026/12/07/encontraron-su-casa-destrozada-mc-desconoce-paradero-de-alcaldesa-de-malinalco-tras-operativo-enjambre/",
+    "category": "Estados",
+    "date": "2026-12-07 14:12",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/2R17DLlv3JyjScvAANKLs4lQXOY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OD2AIDQBIZDOVAHB4UKT2XRPXM.jpeg",
+    "resumen": "La dirigencia de Movimiento Ciudadano en el Estado de México confirmó que se desconoce el paradero de Marlen Nieto, alcaldesa de Malinalco, quien está ilocalizable desde hace días tras el Operativo Enjambre y cuya casa fue encontrada destrozada.",
+    "title_en": "'They found his house broken down ': MC knows about the whereabouts of mayor of Malinalco after Operation",
+    "summary_en": "The leadership of MC at Edomex confirmed that Marlen Nieto, mayor of Malinalco, has been as \"ilocalizable\" for days.",
+    "resumen_en": "The leadership of Civil Movement in Mexico confirmed that the whereabouts of Marlen Nieto, mayor of Malinalco, have been unknown and that his house had been broken up and his place had been broken up for few days."
+  },
+  {
+    "title": "¡Que vuelva a brillar ‘El Sol’! Luis Miguel anuncia conciertos en México: Fechas, sedes, preventa y más",
+    "summary": "Luis Miguel reveló pistas sobre su Gira 2027, pero finalmente se revelaron los primeros detalles de sus conciertos en México.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/07/luis-miguel-gira-2027-fechas-y-conciertos-en-mexico/",
+    "category": "Economía",
+    "date": "2026-12-07 13:55",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/t5k-Q9nQlcJX5PRdzCzhmaBMRSQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/6WOC547LDJA7FL35PHHM3VDSII.jpg",
+    "resumen": "Luis Miguel por fin reveló los primeros detalles de sus conciertos en México dentro de su Gira 2027: fechas, sedes y preventa para que sus fans no se queden fuera del regreso del Sol.",
+    "title_en": "Reshine The Sun! Luis Miguel Announces concerts in Mexico: Dates, headquarters, challenges and more",
+    "summary_en": "Luis Miguel revealed clues about his Tour 2027 but finally revealed his first details of his concerts in Mexico.",
+    "resumen_en": "Luis Miguel finally revealed his first details of his concerts in Mexico as part of his 2027 tour: dates, headquarters and challenges so that his fans will not stay outside of his return to the Sun."
+  },
+  {
+    "title": "¿Lloverá en Jalisco? Pronóstico del clima para este martes 8 de diciembre, con calor y cielo despejado",
+    "summary": "Conoce el pronóstico del tiempo para Guadalajara, Zapopan y otros municipios este martes.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/estados/2026/12/07/clima-en-jalisco-martes-8-de-diciembre-con-calor-y-cielo-despejado-source-ia/",
+    "category": "Medio Ambiente",
+    "date": "2026-12-07 12:51",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/WFbSPl9nMH9uNoluzXRJSnX-7PI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/4CLUHXVJXFEMXIDJILDG6QUMPQ.jpg",
+    "resumen": "¿Lloverá en Jalisco este martes 8 de diciembre? Aquí tienes el pronóstico del clima para Guadalajara, Zapopan y otros municipios, con calor y cielo despejado.",
+    "title_en": "It's gonna rain at Jalisco? Climate forecasts for Tuesday, December 8 with clear sky and heat",
+    "summary_en": "Know about the weather forecast for Guadalajara, Zapopan and other municipalities this Tuesday.",
+    "resumen_en": "Do you have to rain at Jalisco this Tuesday, December 8? Here are climate forecasts for Guadalajara, Zapopan and other municipalities with clear sky and heat."
+  },
+  {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy lunes 7 de diciembre?: retrasos en el servicio de la Línea 7 del MB",
     "summary": "Información y actualización del servicio de transporte público en la capital este viernes en vivo minuto a minuto",
     "source": "Infobae México",
@@ -1980,7 +2252,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.eluniversal.com.mx/resizer/v2/AKTTFXXF7NB7DPKLKNGSAEYFXM.jpg?auth=3373428a1148d4c1b57d0f024598ccc1edf2a67662c406e9688294043799dde9&smart=true&width=500",
     "title_en": "Treasury Department removes from its list 4 Mexican noses, including Arturo Beltran Leyva and \"Tony Tormenta\"",
     "summary_en": "The OFAC withdrew the names of Marcos Arturo and Hector Beltran Leyva, Antonio Ezekiel Cárdenas Guillén and Hector Contreras Novoa as part of a review of their sanctions records",
-    "resumen": "El Departamento del Tesoro de Estados Unidos sacó de su lista de sancionados a cuatro narcotraficantes mexicanos, entre ellos Arturo Beltrán Leyva y Tony Tormenta, como parte de una revisión de sus registros de sanciones."
+    "resumen": "El Departamento del Tesoro de Estados Unidos sacó de su lista de sancionados a cuatro narcotraficantes mexicanos, entre ellos Arturo Beltrán Leyva y Tony Tormenta, como parte de una revisión de sus registros de sanciones.",
+    "resumen_en": "The U.S. Treasury Department pulled four Mexican drug traffickers, including Arturo Beltran Leyva and Tony Tormenta from their list as part of a review of their sanctions records."
   },
   {
     "title": "Hidalgo: 10 anuncios, 139 proyectos y más de 164 mil millones de pesos en inversión",
@@ -1992,7 +2265,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b174c504e7b9.jpeg",
     "title_en": "Hidalgo: 10 ads, 139 projects and more than 164 billion pesos in investment",
     "summary_en": "At the 10th Investment Announcer, Julio Menchaca released 9 new projects for more than 16 billion pesos",
-    "resumen": "Hidalgo sigue sumando inversión: en su décimo anuncio, el gobernador Julio Menchaca presentó 9 proyectos nuevos por más de 16 mil millones de pesos, dentro de un paquete de 139 proyectos y más de 164 mil millones en total."
+    "resumen": "Hidalgo sigue sumando inversión: en su décimo anuncio, el gobernador Julio Menchaca presentó 9 proyectos nuevos por más de 16 mil millones de pesos, dentro de un paquete de 139 proyectos y más de 164 mil millones en total.",
+    "resumen_en": "Hidalgo continues to add up to an investment: in his tenth announcement, Governor Julio Menchaca submitted 9 new projects with more than 16 billion pesos, with 139 projects and more than 164 billion in total."
   },
   {
     "title": "HR Ratings califica con triple A bono rosa de la CDMX; le otorga perspectiva estable",
@@ -2004,7 +2278,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.eluniversal.com.mx/resizer/v2/XVVTYWGVQVAVZGEJ4TZXLCOGJE.jpg?auth=242295c96523a2e7847288a13cf75d6e8ee6f6db713b6a8406d94a984e007bf4&smart=true&width=500",
     "title_en": "HR Ratings with a pink triple A bonus from the CDMX",
     "summary_en": "The rating considers the support and guarantee that the Federal Government grants to the entity's debt obligations, as required by Section 1 of the Federal Civil Debt Act",
-    "resumen": "El bono rosa de la Ciudad de México recibió la máxima nota: HR Ratings le otorgó la calificación triple A con perspectiva estable, tomando en cuenta el respaldo y la garantía del Gobierno Federal a las obligaciones de deuda de la capital."
+    "resumen": "El bono rosa de la Ciudad de México recibió la máxima nota: HR Ratings le otorgó la calificación triple A con perspectiva estable, tomando en cuenta el respaldo y la garantía del Gobierno Federal a las obligaciones de deuda de la capital.",
+    "resumen_en": "The pink bonus from Mexico City received the highest note: HR Ratings gave them the triple A rating with a stable perspective, taking into account the support and guarantee of the Federal Government to the capital's debt obligations."
   },
   {
     "title": "Tres trayectorias destacadas buscan conquistar y gobernar tres municipios importantes de México",
@@ -2016,7 +2291,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.eluniversal.com.mx/resizer/v2/UEDSLLOXLZFBDMEQEN52ET66PM.png?auth=ca4cd968869f45c6dcfde4222c0bedbdd1fa3038f5fb487d6a3c8ff33dcf5902&smart=true&width=500",
     "title_en": "Three outstanding trajectories seek to conquer and govern three important municipalities of Mexico",
     "summary_en": "For Esmeralda Estrada Chacón, Ridora de Chiapa de Corzo, the Chiapaneca women are ready to govern any municipality and even reach the government, although machismo remains one of the main barriers to opening up their way into public life.",
-    "resumen": "Tres mujeres con trayectoria buscan gobernar tres municipios importantes de México, y para la regidora de Chiapa de Corzo, Esmeralda Estrada Chacón, las chiapanecas están preparadas para gobernar cualquier municipio e incluso llegar a la gubernatura, aunque el machismo sigue siendo una de las principales barreras."
+    "resumen": "Tres mujeres con trayectoria buscan gobernar tres municipios importantes de México, y para la regidora de Chiapa de Corzo, Esmeralda Estrada Chacón, las chiapanecas están preparadas para gobernar cualquier municipio e incluso llegar a la gubernatura, aunque el machismo sigue siendo una de las principales barreras.",
+    "resumen_en": "Three women with a trajectory seek to govern three important municipalities of Mexico, and for the Ridora of Chiapa de Corzo, Esmeralda Estrada Chacón, the Chiapanecas are ready to govern any municipality and even reach the governorate, although machismo remains one of the main barriers."
   },
   {
     "title": "Zapatistas y madres buscadoras: un abrazo entre el dolor, la memoria y la esperanza",
@@ -2028,7 +2304,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.eluniversal.com.mx/resizer/v2/QLAJYMEEUZE6BAXHH5ERPE4GLY.png?auth=bbdb343b13d5162869ace8c47e819fe2fef4f5ca02eaa7f171ded88dd41731bc&smart=true&width=500",
     "title_en": "Zapatistas and Mother Seekers: A Gap Between Pain, Memory and Hope",
     "summary_en": "The members of the EZLN came to Mexico City to listen to the stories of families of more than 130 million missing A Zapatista doll, a USB memory with 400 songs and a book were the gifts that were received by the search mothers with Zapatista hands.",
-    "resumen": "Integrantes del EZLN llegaron a la Ciudad de México para escuchar a las madres buscadoras, en un encuentro entre el dolor, la memoria y la esperanza: las familias de los más de 130 mil desaparecidos compartieron sus historias y recibieron de regalo una muñeca zapatista, una memoria USB con 400 canciones y un libro."
+    "resumen": "Integrantes del EZLN llegaron a la Ciudad de México para escuchar a las madres buscadoras, en un encuentro entre el dolor, la memoria y la esperanza: las familias de los más de 130 mil desaparecidos compartieron sus historias y recibieron de regalo una muñeca zapatista, una memoria USB con 400 canciones y un libro.",
+    "resumen_en": "The members of the EZLN came to Mexico City to listen to the searching mothers, at an encounter between pain, memory and hope: families of more than 130 million missing shared their stories and received a gift a Zapatista doll, a USB memory with 400 songs and a book."
   },
   {
     "title": "Grupo Xcaret y Volaris lanzan alianza invernal para impulsar el turismo en el Caribe mexicano",
@@ -2040,7 +2317,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/03/27/69c62b6b23b68.jpeg",
     "title_en": "Xcaret and Volaris Group launch winter partnership to boost tourism in the Mexican Caribbean",
     "summary_en": "The passengers from selected flights to Cancún will have an opportunity to get free tickets to Xcaret de Noche and some of them will have a gourmet dinner of seven times during the show and an exclusive backstage tour.",
-    "resumen": "Grupo Xcaret y Volaris se aliaron para impulsar el turismo en el Caribe mexicano este invierno: los pasajeros de vuelos seleccionados a Cancún podrán recibir entradas de cortesía a Xcaret de Noche y algunos disfrutarán de una cena gourmet de siete tiempos y un recorrido exclusivo."
+    "resumen": "Grupo Xcaret y Volaris se aliaron para impulsar el turismo en el Caribe mexicano este invierno: los pasajeros de vuelos seleccionados a Cancún podrán recibir entradas de cortesía a Xcaret de Noche y algunos disfrutarán de una cena gourmet de siete tiempos y un recorrido exclusivo.",
+    "resumen_en": "The Xcaret and Volaris group have been united to boost tourism in the Mexican Caribbean this winter: passengers from selected flights to Cancún will be able to receive courtesy tickets to XCaret de Noche and some will have a seven-tiered gourmet dinner and an exclusive tour."
   },
   {
     "title": "IMSS: cierra guarderías subrogadas",
@@ -2052,7 +2330,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/06/18/685303d58f033.r_d.258-236-0.png",
     "title_en": "IMSS: Expand day care centre closed",
     "summary_en": "The claims of families and workers at the Spanish high school's day care centre have been cancelled as a child care stay under the supervision of the IMSS, who have been protesting about the closure and have been at Acapulco last week and have attracted attention to the closure of undercare care throughout the country.",
-    "resumen": "El IMSS cerró guarderías subrogadas, entre ellas la del Colegio Español en Acapulco, y las madres de familia y trabajadoras de la estancia marcharon la semana pasada para protestar por la clausura."
+    "resumen": "El IMSS cerró guarderías subrogadas, entre ellas la del Colegio Español en Acapulco, y las madres de familia y trabajadoras de la estancia marcharon la semana pasada para protestar por la clausura.",
+    "resumen_en": "The IMSS closed subrogated day care centers, including that of Spanish College in Acapulco, and the mothers and workers of the stay marched last week to protest the closure."
   },
   {
     "title": "Leonardo Daniel, alias \"Donald\", habría asesinado a una persona por una deuda de drogas en el Edomex: ya fue capturado",
@@ -2064,7 +2343,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/OBQP6MUKFNGLRDFK5SXL7DHDQE.jpg?auth=d76ea592c95ec25fdcb25d123789a1e75eb950f26c85afa2d5449f68e0d3fb42&smart=true&width=1920&height=1080",
     "title_en": "Leonardo Daniel, alias \"Donald,\" would have killed a person for a drug debt at the Edomex: He was already captured",
     "summary_en": "The authorities of the State of Mexico note that they may be held for up to 70 years",
-    "resumen": "Leonardo Daniel, alias Donald, fue capturado en el Estado de México, señalado de haber asesinado a una persona por una deuda de drogas, un delito por el que podría recibir hasta 70 años de prisión."
+    "resumen": "Leonardo Daniel, alias Donald, fue capturado en el Estado de México, señalado de haber asesinado a una persona por una deuda de drogas, un delito por el que podría recibir hasta 70 años de prisión.",
+    "resumen_en": "Leonardo Daniel, alias Donald, was captured in the State of Mexico, reported to have killed a person for a drug debt, a crime for which he could be held up to 70 years."
   },
   {
     "title": "Ecobici organiza recorridos gratuitos por la Ciclovía de Tlalpan en CDMX; conoce la ruta a recorrer",
@@ -2076,7 +2356,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.eluniversal.com.mx/resizer/v2/6PHN5POSBRH4BIZDPPUNBF63NY.jpg?auth=a107963c9043453a260ca51ff727f015d97903fc2f5e93485dc2a6187fa48dfa&smart=true&width=500",
     "title_en": "Ecotici organizes free tours through the Tlalpan Ciclocamino at CDMX.",
     "summary_en": "On social networks, Ecotici detailed that the departures will be at 17: 00 from the cyclstation of the capital Zócalo",
-    "resumen": "Ecobici invita a rodar gratis por la Ciclovía de Tlalpan: las salidas serán a las 17:00 horas desde la cicloestación del Zócalo capitalino, con la ruta detallada en sus redes sociales."
+    "resumen": "Ecobici invita a rodar gratis por la Ciclovía de Tlalpan: las salidas serán a las 17:00 horas desde la cicloestación del Zócalo capitalino, con la ruta detallada en sus redes sociales.",
+    "resumen_en": "Ecotici invites free rolling by the Tlalpan Cyclopia: the departures will be at 1700 hours from the town's Zócalo station with the detailed path on its social networks."
   },
   {
     "title": "CDMX pronostica heladas de hasta 1° Celsius y activa doble alerta para 8 alcaldías",
@@ -2088,7 +2369,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b174425145d3.jpeg",
     "title_en": "CDMX challenges frost up to 1 ° Celsius and activates double alert for 8 mayors",
     "summary_en": "Cold Front 11 will cause a gelded atmosphere in most of the Republic as well as rain in eastern and south-eastern Mexico.",
-    "resumen": "El frente frío 11 traerá ambiente gélido a gran parte del país: la Ciudad de México pronostica heladas de hasta 1 grado Celsius y activó doble alerta para 8 alcaldías, además de lluvias en el este y sureste."
+    "resumen": "El frente frío 11 traerá ambiente gélido a gran parte del país: la Ciudad de México pronostica heladas de hasta 1 grado Celsius y activó doble alerta para 8 alcaldías, además de lluvias en el este y sureste.",
+    "resumen_en": "The cold front 11 will bring a gelded atmosphere to much of the country: Mexico City forecasts frost up to 1 degree Celsius and activated double alert for 8 mayors as well as rain in the east and south-east."
   },
   {
     "title": "Impulsan la competitividad de empresas de Aguascalientes con capacitación en Japón",
@@ -2100,7 +2382,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b1744681e3e8.jpeg",
     "title_en": "They drive the competitiveness of Aguascalientes with training in Japan",
     "summary_en": ") Governor Tere Jiménez met with a lively voice about the experiences and knowledge gained by participants during this training",
-    "resumen": "Empresas de Aguascalientes se preparan para competir mejor: la gobernadora Tere Jiménez conoció de viva voz las experiencias de quienes se capacitaron en Japón para llevar ese conocimiento a sus compañías."
+    "resumen": "Empresas de Aguascalientes se preparan para competir mejor: la gobernadora Tere Jiménez conoció de viva voz las experiencias de quienes se capacitaron en Japón para llevar ese conocimiento a sus compañías.",
+    "resumen_en": "Aguascalientes's companies are preparing to compete better: Governor Tere Jiménez met with a strong voice the experiences of those who trained in Japan to bring that knowledge to her companies."
   },
   {
     "title": "Transparencia médica en México: TecSalud impulsa indicadores de calidad para empoderar al paciente",
@@ -2112,7 +2395,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/02/6b1040a0dc9ec.jpeg",
     "title_en": "Medical Transparency in Mexico: TecHealth promotes quality indicators to empower patients",
     "summary_en": "That health system aims to transform the practice of medicine in Mexico through several initiatives, including an open publication of its quality and safety indicators.",
-    "resumen": "TecSalud quiere poner al paciente en el centro: el sistema de salud impulsa la publicación abierta de sus indicadores de calidad y seguridad para transformar la práctica de la medicina en México con más transparencia."
+    "resumen": "TecSalud quiere poner al paciente en el centro: el sistema de salud impulsa la publicación abierta de sus indicadores de calidad y seguridad para transformar la práctica de la medicina en México con más transparencia.",
+    "resumen_en": "TecHealth wants to put patients at the centre: the health system promotes an open publication of its quality and safety indicators to transform the practice of medicine in Mexico with more transparency."
   },
   {
     "title": "Aguinaldos en Jalisco crecerán 6.2%, por debajo del año pasado: Coparmex",
@@ -2124,7 +2408,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/12/13/675c5f6156b12.jpeg",
     "title_en": "Iguinaldos at Jalisco will grow 6.2%, under last year: Coparmex",
     "summary_en": "The companies will give up 24694 million pesos to their workers but the lower generation of formal employment this year resulted in a lower growth rate than that of 2025.",
-    "resumen": "Los aguinaldos en Jalisco crecerán 6.2 por ciento este año, por debajo del año pasado: las empresas entregarán 24,694 millones de pesos a sus trabajadores, aunque la menor generación de empleo formal frenó el ritmo de crecimiento, según Coparmex."
+    "resumen": "Los aguinaldos en Jalisco crecerán 6.2 por ciento este año, por debajo del año pasado: las empresas entregarán 24,694 millones de pesos a sus trabajadores, aunque la menor generación de empleo formal frenó el ritmo de crecimiento, según Coparmex.",
+    "resumen_en": "The Ichilinds at Jalisco will grow 6.2 percent this year, under last year: companies will give up 24.694 million pesos to their workers, although the lower generation of formal jobs slowed the rate of growth, according to Coparmex."
   },
   {
     "title": "Compresión de remuneraciones por salario mínimo desafía a las empresas",
@@ -2136,7 +2421,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/23/6b04d77b870fd.jpeg",
     "title_en": "Compression of minimum wage pay challenges companies",
     "summary_en": "The increase to the minimum wage will deepen the wage compression in Mexico: 30% of companies have already reduced their tabulations. Specialists note increased costs, pressures on benefits and risks of inequality for workers.",
-    "resumen": "El aumento al salario mínimo está apretando las nóminas: el 30 por ciento de las empresas ya redujo categorías en sus tabuladores y los especialistas advierten mayores costos, presión sobre las prestaciones y riesgos de inequidad para los trabajadores."
+    "resumen": "El aumento al salario mínimo está apretando las nóminas: el 30 por ciento de las empresas ya redujo categorías en sus tabuladores y los especialistas advierten mayores costos, presión sobre las prestaciones y riesgos de inequidad para los trabajadores.",
+    "resumen_en": "The minimum wage rise is tightening the payoffs: 30 percent of companies have already reduced their tabulators and specialists have increased costs, pressures on benefits and risks of inequity for workers."
   },
   {
     "title": "Suprema Corte fija la retención del IVA a empresas maquiladoras",
@@ -2148,7 +2434,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/CBZNPSDJB5EI5ONBLZ3DSCBLYU.jpg?auth=e47b8f10c2cbef757a2b1274eb392fef4fd635433612e6e5a7987528606c750c&smart=true&width=1920&height=1080",
     "title_en": "Supreme Court fixes VAT retention to maquiladora companies",
     "summary_en": "The obligatory criterion indicates that disposal occurs within the country even if the property remains physically on national territory",
-    "resumen": "La Suprema Corte fijó el criterio obligatorio sobre la retención del IVA a las maquiladoras: la enajenación ocurre dentro del país aunque los bienes permanezcan físicamente en territorio nacional."
+    "resumen": "La Suprema Corte fijó el criterio obligatorio sobre la retención del IVA a las maquiladoras: la enajenación ocurre dentro del país aunque los bienes permanezcan físicamente en territorio nacional.",
+    "resumen_en": "The Supreme Court established an obligatory criterion on the retention of VAT to maquiladoras: disposal takes place within the country even if the property remains physically at national level."
   },
   {
     "title": "Sismo de 5.0 de magnitud se registra en Chiapas",
@@ -2160,7 +2447,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/IVAV5TIJM5FS3JVFJ2YGPI2FEQ.jpg?auth=cc126fd72c9b26bf7cab7aa7113d1512c68c51b58e8e2731c2a95f2c6a8cfe6e&smart=true&width=1920&height=1080",
     "title_en": "That's an earthquake with a magnitude of 5.0 in Chiapas.",
     "summary_en": "The National Sismological Service documented in real time all information related to this movement",
-    "resumen": "Un sismo de magnitud 5.0 se registró en Chiapas y el Servicio Sismológico Nacional documentó en tiempo real toda la información del movimiento telúrico."
+    "resumen": "Un sismo de magnitud 5.0 se registró en Chiapas y el Servicio Sismológico Nacional documentó en tiempo real toda la información del movimiento telúrico.",
+    "resumen_en": "A magnitude 5.0 earthquake was registered in Chiapas and the National Sismological Service documented all information about the Teluric movement in real time."
   },
   {
     "title": "Baja California registra sismo de 4.3 de intensidad en San Felipe",
@@ -2172,7 +2460,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/IVAV5TIJM5FS3JVFJ2YGPI2FEQ.jpg?auth=cc126fd72c9b26bf7cab7aa7113d1512c68c51b58e8e2731c2a95f2c6a8cfe6e&smart=true&width=1920&height=1080",
     "title_en": "Baja California Record 4.3 Intensified Seism in San Felipe",
     "summary_en": "The tremor happened at 04: 13, at a distance of 69 km from St. Philip and had a depth of 13.5 km",
-    "resumen": "Baja California también tembló: un sismo de 4.3 de intensidad se registró en San Felipe a las 04:13 horas, a 69 kilómetros de distancia y con una profundidad de 13.5 kilómetros."
+    "resumen": "Baja California también tembló: un sismo de 4.3 de intensidad se registró en San Felipe a las 04:13 horas, a 69 kilómetros de distancia y con una profundidad de 13.5 kilómetros.",
+    "resumen_en": "Baja California also trembled: an earthquake of 4.3 intensity was registered at San Felipe at 04: 13, 69 km and with a depth of 13.5 km."
   },
   {
     "title": "Destaca Delfina Gómez baja de delitos en EdoMéx, durante celebración del Día del Policía Mexiquense",
@@ -2184,7 +2473,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b173d9695eb7.jpeg",
     "title_en": "Highlights Delfina Gomez's low crime at EdoMéx, during Mexico's police day",
     "summary_en": ") Recognizes President Claudia Sheinbaum Pardo and the federal authorities for their coordinated work with respect to security, in operations such as Liberation, Retirement and Retirement.",
-    "resumen": "La gobernadora Delfina Gómez destacó la baja de delitos en el Estado de México durante la celebración del Día del Policía Mexiquense, y reconoció a la presidenta Claudia Sheinbaum y a las autoridades federales por el trabajo coordinado en operaciones como Liberación, Enjambre y Restitución."
+    "resumen": "La gobernadora Delfina Gómez destacó la baja de delitos en el Estado de México durante la celebración del Día del Policía Mexiquense, y reconoció a la presidenta Claudia Sheinbaum y a las autoridades federales por el trabajo coordinado en operaciones como Liberación, Enjambre y Restitución.",
+    "resumen_en": "Governor Delfina Gómez highlighted the fall of crime in Mexico's state during the celebration of Mexiquense Police Day and recognized President Claudia Sheinbaum and the federal authorities for their coordinated work in operations such as liberation, enjambre and Restitution."
   },
   {
     "title": "El precio del jitomate se dispara en Puebla por escasez, reporta Ceagro, sube hasta 300% el costo",
@@ -2196,7 +2486,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/01/07/677d5badb6445.jpeg",
     "title_en": "The price of the tomato is fired in Puebla because of shortages, reports Ceagro, up to 300% the cost",
     "summary_en": "The president of the State Agricultural Council, Carlos Enrique Martínez and Rivera, recognized that \"the cost of this 18 to 20 pesos in local markets was fired\" in two weeks.",
-    "resumen": "El jitomate se disparó en Puebla por escasez: su precio subió hasta 300 por ciento en dos semanas y rondaba entre 18 y 20 pesos en los mercados locales, según el Consejo Estatal Agropecuario."
+    "resumen": "El jitomate se disparó en Puebla por escasez: su precio subió hasta 300 por ciento en dos semanas y rondaba entre 18 y 20 pesos en los mercados locales, según el Consejo Estatal Agropecuario.",
+    "resumen_en": "The Jitomate was fired at Puebla for shortages: its price increased to 300 percent in two weeks and was about 18 to 20 pesos in local markets, according to the State Agricultural Council."
   },
   {
     "title": "CCE del Caribe advierte sobre impacto del aumento al salario mínimo en mipymes",
@@ -2208,7 +2499,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2022/10/28/66e4832b8ff5d.png",
     "title_en": "EC Caribbean warns about the impact of increased minimum wage in SMEs",
     "summary_en": "The President of the Caribbean Coordinating Council fully agreed with the need to continue strengthening the purchasing power of workers but cautioned that it should be felt that SMEs face important challenges with regard to costs, profitability and competitiveness at Quintana Roo.",
-    "resumen": "El Consejo Coordinador del Caribe respalda que se fortalezca el poder adquisitivo de los trabajadores, pero advierte que el aumento al salario mínimo no debe perder de vista a las micro, pequeñas y medianas empresas, que enfrentan el mayor impacto."
+    "resumen": "El Consejo Coordinador del Caribe respalda que se fortalezca el poder adquisitivo de los trabajadores, pero advierte que el aumento al salario mínimo no debe perder de vista a las micro, pequeñas y medianas empresas, que enfrentan el mayor impacto.",
+    "resumen_en": "The Caribbean Coordinating Council supported strengthening the purchasing power of workers but cautioned that an increase to the minimum wage should not lose sight of small and medium-sized enterprises that faced the greatest impact."
   },
   {
     "title": "Beca Benito Juárez 2026: quiénes cobran del lunes 7 al viernes 11 de diciembre",
@@ -2220,7 +2512,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/4IXND7EHUBASTIPJE3EKE24OUQ.png?auth=1bc80cf6057acd9ea190056407c8609026f489f38e7afbbb93bd422f04c2e548&smart=true&width=1536&height=1024",
     "title_en": "Benito Juárez 2026 Fellowship: Those charged from Monday 7 to Friday 11 December",
     "summary_en": "The National Coordination of Welfare Fellowships has published and official schedule of bimestre novelre - December 2026",
-    "resumen": "Ya hay calendario oficial para la Beca Benito Juárez: la Coordinación Nacional de Becas publicó quiénes cobran del lunes 7 al viernes 11 de diciembre, correspondientes al bimestre noviembre-diciembre 2026."
+    "resumen": "Ya hay calendario oficial para la Beca Benito Juárez: la Coordinación Nacional de Becas publicó quiénes cobran del lunes 7 al viernes 11 de diciembre, correspondientes al bimestre noviembre-diciembre 2026.",
+    "resumen_en": "There's an official schedule for the Benito Juárez Fellowship: The National Fellowship Coordination published those charged from Monday, 7 to Friday, 11 December, for the bimestre nubiembre - December 2026."
   },
   {
     "title": "Iniciativa Privada de Querétaro ve claroscuros en alza al salario mínimo en 2027",
@@ -2232,7 +2525,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/31/69559decea245.webp",
     "title_en": "Private Initiative of Queretaro sees clear rise to minimum wage by 2027",
     "summary_en": "At an increased wage level, entrepreneurs from Queretaro propose incentives and reduce payroll tax.",
-    "resumen": "En Querétaro, la Iniciativa Privada ve claroscuros en el alza al salario mínimo para 2027 y plantea incentivos y reducir el impuesto sobre nóminas para enfrentar el aumento."
+    "resumen": "En Querétaro, la Iniciativa Privada ve claroscuros en el alza al salario mínimo para 2027 y plantea incentivos y reducir el impuesto sobre nóminas para enfrentar el aumento.",
+    "resumen_en": "At Querétaro, the Private Initiative looks clear at the rise to the minimum wage by 2027 and puts forward incentives and reduce the payroll tax to face the increase."
   },
   {
     "title": "Línea 3 del Metro CDMX podría cerrar más temprano durante obras de remodelación nocturnas",
@@ -2244,7 +2538,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/FDSJY34HP5BC7GQ4ITWHENW6AA.jpg?auth=a6b4346c2f200b1e16025c7ec9fd2a07238ffb1871b4b3fac75f6f3cc1844173&smart=true&width=1920&height=1280",
     "title_en": "CDMX Metro line 3 could close earlier during night remodeling",
     "summary_en": "The capital authorities discuss the construction plan for jobs at the University - Green Indians line and will avoid the prolonged closure of stations as happened at Line 1",
-    "resumen": "La Línea 3 del Metro de la Ciudad de México podría cerrar más temprano durante las obras de remodelación nocturnas: las autoridades analizan el plan para evitar un cierre prolongado de estaciones como ocurrió con la Línea 1."
+    "resumen": "La Línea 3 del Metro de la Ciudad de México podría cerrar más temprano durante las obras de remodelación nocturnas: las autoridades analizan el plan para evitar un cierre prolongado de estaciones como ocurrió con la Línea 1.",
+    "resumen_en": "The Mexico City Metro Line 3 could close earlier during the night remodeling work: authorities discuss the plan to avoid a prolonged closure of stations as with Line 1."
   },
   {
     "title": "La construcción pierde empleo y producción durante el 2025",
@@ -2256,7 +2551,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/06/6a4c34efe6c1a.webp",
     "title_en": "The construction lost jobs and production during 2025",
     "summary_en": "The production value of construction companies fell 13.7% per year, with a reduction of 10.6% for employed personnel and 13.1% for worked hours, according to Ineg",
-    "resumen": "La construcción cerró 2025 en números rojos: el valor de producción de las empresas constructoras cayó 13.7 por ciento anual, con una reducción de 10.6 por ciento en el personal ocupado y de 13.1 por ciento en las horas trabajadas, según el Inegi."
+    "resumen": "La construcción cerró 2025 en números rojos: el valor de producción de las empresas constructoras cayó 13.7 por ciento anual, con una reducción de 10.6 por ciento en el personal ocupado y de 13.1 por ciento en las horas trabajadas, según el Inegi.",
+    "resumen_en": "The construction closed 2025 in red numbers: the production value of construction companies fell 13.7 percent a year, with a reduction of 10.6 percent for employed personnel and 13.1 percent for worked hours, according to Inegi."
   },
   {
     "title": "Noroña no abandona a Rocha Moya: defiende su amistad pese a las acusaciones de EEEUU y revela dónde está el gobernador con licencia",
@@ -2270,171 +2566,5 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Norogne doesn't leave Rocha Moya: He defends his friendship despite the accusations of EEUU and reveals where the Governor's licensed",
     "summary_en": "The Senator of Brunette confirmed his exchange with his former president of Sinaloa and stated his place of residence",
     "resumen_en": "Senator Gerardo Fernández Noroña expressed his support to the Governor of Sinaloa with a license, Rubén Rocha Moya, at the briefings by U.S. authorities about alleged links with drug trafficking. At a press conference in Culiacan, the Morenist legislator defended his friendship with Sinalean politician and felt that his charges should be clarified. He also noted that the state's former agent's situation was complicated but made clear that his intention was not to leave him: he confirmed that his whereabouts had been communicated with him through messages and had been known about his whereabouts, an issue that had been a matter that had been put up with challenges since Rocha Moya had been separated from his governorate.\n\nOne of the points that the Senator addressed was exactly where the Governor's licensed. Fernández Noroña stated that his politician did not leave his home and found that there was no mystery about his location. Upon questions from the media, she held that she still had information about him, but she recognized that they have been reunited personally since before the dispute about American accusations began. The legislator recalled that his most recent face-to-face meetings with Rocha Moya occurred before his office became office and that at that time they shared a dinner and breakfast. He also told him that he had been recommending some books to read during this period, five reading about his words about fascism, and that he could even get them to send them to him if Rocha Moya had not acquired them.\n\nThe Senator supported his position by stating that from his perspective, the U.S. authorities have submitted no evidence attesting to alleged illicit activity attributed to Sinalean politician. The indictments against the licensed Governor were published at the end of April 2026, when the U.S. Department of Justice brought charges against him and other officials and former officials of Sinaloa. De acuerdo con las imputaciones de fiscal Estados Unidos, los señaladas habrían sumotiado mantener intertema con miembros de Los Chapitos, compartimiento del Cartel de Sinaloa, para facilitar operaciones de narco a territorio Estados a por exchange de bribes y aprobo político. Rocha Moya rejected the charges since they were spread and argued that they had no basis and truthfulness. The dispute resulted in his separation from the state government by applying for a license while U.S. authorities maintain his claims.\n\nDuring his visit to Culiacan, Fernández Norogna reiterated that she believes that the legal status of the licensed governor will have to be clarified and that the truth will come to an end. The Senator was at Sinaloa to accompany Legislator Anne Francis Chiquete Elizalde at the opening of his office of office of office, an event that was also attended by the Interim Governor, Graciela Domínguez Nava, and representatives of Morena's movement at the entity. Rereferring to his friend, the legislator expressed confidence that his statements will have a resolution and held his position of closeness with Sinalean politician. He thus published his decision to maintain his personal relationship with Rocha Moya while continuing his investigations with respect to his claims by U.S. authorities, a posture that mixes personal loyalty with a political difference about the weight of evidence."
-  },
-  {
-    "title": "El padre Filiberto Velásquez denuncia ante la FGR los ataques con drones ligados a La Nueva Familia Michoacana en Guerrero",
-    "summary": "El sacerdote acudió a las oficinas de la Fiscalía para aportar una memoria recuperada de uno de los drones, con grabaciones que documentan los ataques",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/07/el-padre-filiberto-velasquez-denuncia-ante-la-fgr-los-ataques-con-drones-ligados-a-la-nueva-familia-michoacana-en-guerrero/",
-    "category": "Seguridad",
-    "date": "2026-12-07 16:46",
-    "image": "https://www.infobae.com/resizer/v2/WQKD42X73BFLTIKIZSRAUSJ2RA.JPG?auth=c9e35fdfcdb375422f12ce233e9f414e693cea9028f0ed3ce60dd83669dcc500&smart=true&width=6000&height=3376",
-    "title_en": "Father Filiberto Velásquez denounces attacks with drones linked to The New Michoacana Family in Guerrero",
-    "summary_en": "The priest came to the office of the Prosecutor to give a memory retrieved from one of the drones with recordings documenting the attacks",
-    "resumen": "El padre Filiberto Velásquez denunció ante la FGR los ataques con drones ligados a La Nueva Familia Michoacana en Guerrero y aportó una memoria recuperada de uno de los drones, con grabaciones que documentan los ataques."
-  },
-  {
-    "title": "Precio del jitomate, al rojo vivo: se vende en más de 100 pesos el kilo y afecta economía familiar",
-    "summary": "La Profeco detectó, en su sitio Quién es quién en los precios, que el jitomate se vende hasta en 109.5 pesos en la CDMX, mientras que en mercados populares se comercializa entre 55 y 80 pesos.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/finanzaspersonales/precio-jitomate-rojo-vivo-vende-100-pesos-kilo-afecta-economia-familiar-20261207-847729.html",
-    "category": "Estados",
-    "date": "2026-12-07 16:42",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/04/17/69e28329da34c.jpeg",
-    "title_en": "Jitomate price, to live red: more than 100 pesos a kilo and affects family economy",
-    "summary_en": "The Prophet found, at his place who's who's who's at prices, that the tomato's sales up to 109.5 pesos at the CDMX while at popular markets are about 55 to 80 pesos.",
-    "resumen": "El precio del jitomate está al rojo vivo: se vende hasta en 109.5 pesos el kilo en la Ciudad de México, según Profeco, mientras que en mercados populares se comercializa entre 55 y 80 pesos, golpeando la economía familiar."
-  },
-  {
-    "title": "México refuerza su presencia en el mercado estadounidense como principal proveedor de autopartes",
-    "summary": "La INA estima que la producción se mantenga por arriba del valor promedio, debido al comportamiento del mercado en Estados Unidos, en ventas y producción de vehículos.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/empresas/mexico-refuerza-presencia-mercado-estadounidense-principal-proveedor-autopartes-20261207-847723.html",
-    "category": "Economía",
-    "date": "2026-12-07 16:40",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/12/6acd7ce46ce3e.jpeg",
-    "title_en": "Mexico strengthens its presence in the US market as its leading autoparty provider",
-    "summary_en": "The INA estimates that production remains above the average value, as a result of market conduct in the US, in sales and production of vehicles.",
-    "resumen": "México refuerza su presencia en Estados Unidos como principal proveedor de autopartes: la Industria Nacional de Autopartes estima que la producción se mantenga por arriba del valor promedio, impulsada por las ventas y la producción de vehículos en ese mercado."
-  },
-  {
-    "title": "¿Cómo protege el IPAB tu dinero en los bancos de México?",
-    "summary": "El seguro de depósitos protege los depósitos bancarios hasta por 400,000 UDIS por persona y banco. Conoce cómo funciona y qué debes revisar al elegir una cuenta.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/empresas/protege-ipab-dinero-bancos-mexico-20261207-847725.html",
-    "category": "Economía",
-    "date": "2026-12-07 16:39",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b172f3deb286.jpeg",
-    "resumen": "Guardar el dinero en el banco parece un trámite sencillo: se abre una cuenta, llega el depósito y listo. Pero detrás de esa operación cotidiana hay una red de protección que conviene conocer antes de elegir dónde dejar los ahorros. En México, uno de los respaldos más importantes para quienes guardan su dinero en una institución financiera es el Instituto para la Protección al Ahorro Bancario, el IPAB, que funciona como un seguro de depósitos: protege los depósitos elegibles hasta por 400,000 Unidades de Inversión, las UDIS, por persona y por institución. Esa cifra es el tope de la cobertura y se calcula sobre el conjunto de las cuentas elegibles que una persona tenga en el mismo banco, es decir, no se otorgan 400,000 UDIS de protección por cada cuenta, sino que el límite se aplica sumando lo que esa persona tiene depositado en esa institución. Entender ese detalle cambia por completo la forma de repartir los ahorros, porque quien concentra todo su dinero en un solo banco queda cubierto solo hasta ese límite, mientras que repartirlo entre varias instituciones puede ampliar la protección total.\n\nAntes de contratar cualquier producto bancario conviene revisar si la cuenta es elegible para esta protección y bajo qué condiciones opera. No todas las cuentas ni todos los productos se comportan igual, y por eso vale la pena fijarse en el tipo de cuenta, en sus límites de operación, en las comisiones que cobra y en los canales disponibles para consultar movimientos y resolver dudas. También es importante conservar la documentación del contrato y utilizar siempre los medios oficiales de atención del banco cuando surja cualquier pregunta. La supervisión de las instituciones de banca múltiple corre a cargo de la Comisión Nacional Bancaria y de Valores y del Banco de México, cada uno dentro de sus atribuciones, y ese marco regulatorio es el que da orden y vigilancia al sistema financiero en el que se mueven los depósitos de millones de personas.\n\nHay una confusión frecuente que vale la pena aclarar: la protección de los depósitos no es lo mismo que la seguridad digital. El IPAB respalda los depósitos elegibles ante los supuestos que establece la ley, mientras que la seguridad digital tiene que ver con proteger las cuentas y las operaciones electrónicas del día a día, un riesgo distinto que depende en buena medida de los hábitos de cada usuario. Por eso, además de contar con la cobertura correspondiente, se recomienda usar contraseñas seguras, no compartir nunca los códigos de verificación, activar las notificaciones del banco y revisar periódicamente los movimientos. Ante cualquier operación no reconocida, el camino es contactar al banco por sus canales oficiales y reportarla de inmediato, sin esperar a que el problema crezca.\n\nConocer las condiciones de una cuenta y los mecanismos de protección disponibles permite tomar decisiones financieras más informadas y administrar el dinero con mayor claridad. No se trata de volverse experto en regulación bancaria, sino de hacer las preguntas correctas antes de firmar: ¿qué protege este producto?, ¿hasta cuánto?, ¿qué comisiones tiene?, ¿cómo consulto mis movimientos? Las respuestas a esas preguntas son las que separan una cuenta elegida por costumbre de una cuenta elegida con información. El dinero que se guarda con conocimiento trabaja más tranquilo, y en un país donde el ahorro de las familias es el colchón frente a los imprevistos, saber quién lo respalda y hasta dónde llega ese respaldo es una de las decisiones financieras más prácticas que se pueden tomar.",
-    "title_en": "How does IPAB protect your money at Mexico's banks?",
-    "summary_en": "Deposit insurance protects bank deposits up to 400,000 UDIS per person and bank. Know how it works and what you have to check while choosing an account.",
-    "resumen_en": "To save money at the bank looks a simple procedure: an account will be opened, the deposit will come and ready. But after that day-to-day operation, there's a protective network that's best known before choosing where to leave the savings. In Mexico, one of the most important backups to those with their money in a financial institution is the Institute for Bank Savings Protection, the IPAB, which operates as a deposit insurance: it protects eligible deposits up to 400,000 Investment Units, the UDIS, per person and per institution. That figure is an upper cover and an estimate of all eligible accounts that a person holds at the same bank, that's to say, they are not awarded 400,000 UDIS of protection for each account, but they are applied by adding what that person has deposited with that institution. Understanding that detail completely changes how to distribute savings, because whoever concentrates all his money on a single bench gets covered only up to that limit while sharing it between several institutions can extend total protection.\n\nBefore hiring any banking products, we have to review whether and under what conditions an account is eligible for this protection. Not all accounts and products conduct the same conduct and that's why it's worth setting at the account type, its operating limits, its charges and available channels to check movements and resolve doubts. It is also important to retain contract documentation and to always use the official means of care of the Bank as any questions arise. The supervision of multiple banking institutions is exercised by the National Banking and Securities Commission and by the Bank of Mexico, each within its terms of reference, and that regulatory framework gives order and monitoring to the financial system in which the deposits of millions of people are moved.\n\nThere's a common confusion that's worth clarifying: the protection of deposits isn't the same as digital security. The IPAB supports eligible deposits with respect to law-established considerations, while digital security has to do with protecting day-to-day electronic accounts and operations, a different risk that depends to a great extent on each user's habits. That's why, as well as with the appropriate cover, we recommend using secure passwords, never sharing the verification codes, activate the bank's notifications and regularly review movements. Before an unrecognised operation, the path is to contact the bank through its official channels and report them at once, without waiting for the problem to grow.\n\nTo know the terms and conditions of an account and the protection mechanisms available allows better information and better management of money. It's not about becoming an expert in banking regulations but about asking the right questions before signing: what's protecting this product? how far? What have you got? how do I check with my movements? The answers to these questions are those that separate an account chosen by custom from an account chosen with information. The money that's been held up with knowledge works more calmly and in a country where families are saving their families from contingencies, knowing who's back them up and how far that back up goes is one of the best financial decisions they can make."
-  },
-  {
-    "title": "Bolsa mexicana registra tercer caída consecutiva; Orbia lideró el descenso",
-    "summary": "El S&P/BMV IPC ya acumula una pérdida de 1.36% en lo que va de diciembre, mientras espera el anuncio de política monetaria de la Fed, este miércoles.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/mercados/bolsa-mexicana-registra-tercer-caida-consecutiva-orbia-lidero-descenso-20261207-847724.html",
-    "category": "Economía",
-    "date": "2026-12-07 16:37",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/10/30/6904048e02d81.webp",
-    "resumen": "Las bolsas de valores de México cerraron este lunes con pérdidas y encadenaron su tercera jornada consecutiva a la baja. El índice principal de la Bolsa Mexicana de Valores, el S&P/BMV IPC, que agrupa a las acciones locales más negociadas, cedió 0.81% y terminó en 70,972.50 puntos, mientras que el FTSE BIVA, de la Bolsa Institucional de Valores, perdió 0.79% y se ubicó en 1,444.58 unidades. La sesión había empezado con un tono moderadamente positivo, pero el ánimo se fue apagando conforme avanzó el día, siguiendo las pérdidas de los mercados del exterior. Al interior del índice de referencia, la mayoría de los valores cerraron en rojo, y los descensos más pronunciados fueron los del conglomerado Orbia, que cayó 6.24% hasta 20 pesos; Grupo Carso, que retrocedió 5.06% hasta 186.75 pesos; y Cemex, que bajó 4.23% hasta 19.69 pesos.\n\nEl tropiezo de este lunes no es un hecho aislado: el índice ya venía de caer la semana pasada y con la baja de hoy acumula un descenso de 1.36% en lo que va de diciembre, el último mes del año. Tres jornadas seguidas en negativo bastan para que los inversionistas empiecen a mirar con más cautela el cierre del año, sobre todo porque la atención del mercado está puesta en lo que ocurrirá el miércoles, cuando la Reserva Federal de Estados Unidos anuncie su decisión de política monetaria. Ese tipo de anuncios suele mover a los mercados de todo el mundo, porque de las tasas de interés en Estados Unidos dependen en buena medida los flujos de dinero que entran o salen de economías como la mexicana.\n\nPara entender lo que pasó hoy conviene recordar qué mide el IPC: es el indicador que resume el comportamiento de las empresas más representativas y más negociadas de la bolsa mexicana, por lo que su caída refleja un ánimo generalizado de precaución y no solo el problema de una empresa en particular. Cuando un índice cae varios días seguidos, los inversionistas suelen estar ajustando sus expectativas, vendiendo posiciones o esperando noticias que aclaren el panorama. En este caso, la espera por la Fed pesa más que cualquier dato local: si el banco central estadounidense da señales de que las tasas bajarán pronto, el dinero suele buscar mejores rendimientos en mercados emergentes; si, por el contrario, mantiene un tono estricto, los capitales se refugian y las bolsas de la región lo resienten.\n\nEl caso de Orbia, la mayor caída del día, muestra cómo un solo valor puede arrastrar el ánimo de toda la sesión, sobre todo cuando se trata de un conglomerado con presencia en varios sectores. Lo mismo ocurre con nombres pesados como Grupo Carso y Cemex, cuyas bajas de más de 4% y 5% se notan de inmediato en el índice. Por ahora, el mercado mexicano entra a la mitad de la semana con la mirada puesta en Washington: el miércoles se sabrá si la Reserva Federal mueve sus tasas o las deja donde están, y esa decisión marcará el tono con el que la Bolsa cerrará el año. Hasta entonces, la racha de tres caídas seguidas queda como el retrato de un mercado en pausa, esperando una señal clara para decidir hacia dónde moverse.",
-    "title_en": "Mexican stock market registers third consecutive fall; Orbia led the decline",
-    "summary_en": "The S & P / BMV IPC already accumulates a 1.36% loss as far as December goes while awaiting Fed's monetary policy announcement this Wednesday.",
-    "resumen_en": "Mexico's stock markets closed this Monday with losses and chained their third consecutive day down. The main index of the Mexican Stock Exchange, the S & P / BMV IPC, that brings together the most negotiated local actions, gave up 0.81% and ended at 70.972.50 points while the FTSE BIVA, from the Institutional Stock Exchange, lost 0.79% and was located at 1.444.58 units. The session had begun with a moderately positive tone but his mood had been turned off as his day advanced, following losses from outside markets. At the end of the reference index, most of the values closed in red and the most pronounced decreases were those of Orbia conglomerate, which fell 6.24% to 20 pesos, Carso Group, which retreated 5.06% to 186.75 pesos and Cemex, that fell 4.23% to 19.69 pesos.\n\nThe stumbling block of this Monday isn't an isolated fact: the index came from falling last week and with today's fall a 1.36% decline as far as December goes, last month of the year. Three consecutive negative days are sufficient for investors to start looking more cautiously at the end of the year, especially as market attention is put at what will be happening on Wednesday, as the U.S. Federal Reserve announces its decision on monetary policy. That type of advertising often moves to markets around the world, because from interest rates in the US depend to a great extent on money flows that come or come from economies such as Mexico.\n\nTo understand what happened today, we have to remember what the IPC measures: an indicator that sums up the conduct of the most representative and most negotiated companies of the Mexican stock market and its fall accordingly reflects a widespread spirit of caution and not just the problem of a particular company. When an index falls several days in a row, investors are often tipping their expectations, selling jobs or expecting news to clear up the picture. In this case, Fed's expectations weigh more than any local data: if the U.S. central bank indicates that prices will soon fall, money usually looks for better returns in emerging markets and if, on the contrary, keeps a strict tone, capital takes refuge and stock markets in the region resist them.\n\nThe case of Orbia, the greatest fall of the day, shows how a single value can drag the mood of the whole session, especially with a conglomerate with presence in several sectors. The same goes for heavy names such as Grupo Carso and Cemex, with casualties of more than 4 and 5% shown at once in the index. For now, the Mexican market enters half a week with his look at Washington: on Wednesday we will know if the Federal Reserve moves his fees or leaves them where they are and that decision will mark the tone with which the Stock Exchange will close the year. Until then, the three-fall streak remains as a portrait of a pause market, expecting a clear sign to decide where to move."
-  },
-  {
-    "title": "CAMe activa contigengia ambiental y Doble Hoy No Circula en ZMVM: ¿Qué autos no transitarán el martes?",
-    "summary": "Esta es la segunda ocasión en lo que va del mes de diciembre que se activa la contingencia ambiental en la capital y el Estado de México.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/politica/came-activa-contigengia-ambiental-doble-hoy-circula-zmvm-autos-transitaran-martes-20261207-847731.html",
-    "category": "Estados",
-    "date": "2026-12-07 16:33",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/03/12/69b35712c2e83.png",
-    "resumen": "La Comisión Ambiental de la Megalópolis, la CAMe, activó la tarde de este lunes la fase 1 de contingencia ambiental por ozono en la Zona Metropolitana del Valle de México, por lo que este martes 8 de diciembre se aplicará otra vez, en menos de una semana, el programa Doble Hoy No Circula. Es la segunda ocasión en lo que va de diciembre que se activa la contingencia en la capital y el Estado de México: la medida anterior se levantó el pasado viernes, tras aproximadamente tres días en los que se detectó calidad del aire de mala a muy mala en la zona metropolitana. La CAMe detalló en su reporte vespertino que a las 15:00 horas de este 7 de diciembre se registraron concentraciones máximas de ozono de 161 partes por billón en la estación Benito Juárez, ubicada en la alcaldía del mismo nombre, en la Ciudad de México.\n\nEl Sistema de Monitoreo Atmosférico de la capital advirtió sobre el transporte y la acumulación de precursores de ozono hacia el suroeste del Valle de México, donde el ozono se formó y se acumuló hasta provocar una condición de muy mala calidad del aire en la región. Las autoridades explicaron que durante este lunes se fortaleció la influencia de un sistema anticiclónico ubicado sobre el centro del país, lo que generó una fuerte estabilidad atmosférica, viento débil en la superficie y una entrada limitada de humedad, que a su vez produjeron cielo despejado y radiación solar intensa. Además, se presentó una inversión térmica cercana a la superficie, que se rompió hasta las 12:00 horas. Esa combinación es la receta clásica de las contingencias invernales en el Valle de México: el aire se queda estancado, el sol cocina los contaminantes y el ozono se dispara por la tarde.\n\nPara este martes 8 de diciembre, los vehículos que deberán suspender su circulación entre las 5:00 y las 22:00 horas son los de uso particular con holograma de verificación 2; los de uso particular con holograma 1 y terminación de placa 2, 4, 6, 7, 8 y 0; y los de uso particular con holograma 0 y 00, engomado rosa y terminación de placa 7 u 8. Las unidades que no porten holograma de verificación, como los vehículos antiguos, de demostración o traslado, nuevos, con permiso de circulación, pase turístico, placas foráneas o placas formadas por letras, tendrán la misma restricción que los de holograma 2. También se aplicará la restricción a la circulación del 50% de las unidades de reparto de gas LP a tanques estacionarios que no cuenten con válvula de desconexión seca y cuya terminación de matrícula sea par. Los vehículos de carga local o federal deberán dejar de circular entre las 6:00 y las 10:00 horas, con excepción de los que se encuentren en el Programa de Autorregulación de la Ciudad de México o del Estado de México, y los taxis con holograma 00, 0, 1 o 2 que deban dejar de circular según las disposiciones anteriores tendrán la restricción de las 10:00 a las 22:00 horas.\n\nLas autoridades locales y federales detallaron que continuarán con el monitoreo de las condiciones meteorológicas en la Zona Metropolitana del Valle de México y emitirán un reporte actualizado alrededor de las 20:00 horas de este lunes. La repetición de la contingencia en menos de una semana muestra que diciembre llegó con el aire estancado: apenas se levantó una medida y ya se tuvo que activar otra. Para quienes viven en la capital y su zona conurbada, la recomendación de siempre sigue vigente: revisar el holograma y la terminación de placa antes de salir, evitar actividades físicas intensas al aire libre en las horas de mayor contaminación y estar atentos a los reportes oficiales, porque la contingencia se levanta o se mantiene según lo que digan los monitores en las próximas horas.",
-    "title_en": "Caime activates environmental contigengia and Double Today doesn't Circulate at ZMVM: What cars aren't passing by Tuesday?",
-    "summary_en": "That's the second time of December that an environmental contingency was activated in the capital and state of Mexico.",
-    "resumen_en": "The Megalópolis Environmental Commission, the Caime, activated phase 1 of ozone environmental contingency this Monday and this Tuesday, December 8, will be followed again by the Double Today No Circulates program. That's the second time in December that the contingency in Mexico's capital and state will be activated: the earlier measure was lifted last Friday after about three days with bad to bad air quality found in the metropolitan area. The Caime detailed in its evening report that at 3: 00 p.m. this December 7, high ozone concentrations of 161 parts per billion were registered at Benito Juárez station, located at the mayor's office of the same name, in Mexico City.\n\nThe Atmospheric Monitoring System of the capital cautioned about the transport and accumulation of ozone precursors to the south-west of the Valle de México, where ozone was formed and accumulated to provoke a condition of very bad air quality in the region. The authorities explained that an anti-cyclone system located at the centre of the country was more powerful this Monday, leading to strong atmospheric stability, weak wind at the surface and a limited entrance of moisture, with clear sky and intense solar radiation. A thermal investment close to the surface was also shown and broken up till 12: 00. That combination is the classic recipe for winter contingencies in the Mexico Valley: the air gets stalled, the sun cooks the pollutants and ozone fires in the afternoon.\n\nFor this Tuesday, 8 December, vehicles that have to suspend their movement between 5: 00 and 22: 00 are vehicles for particular use with a monitoring hologram 2, vehicles for particular use with a hologram 1 and plate completion 2, 4, 6, 7, 8 and 0 and vehicles for special use with a hologram 0 and 00, pink engoming and plate completion 7 or 8. Units with no hologram of verification, such as old vehicles, demonstration or transport, new with permission of movement, tourist pass, foreign plates or plates formed by letters, have the same restriction as those of hologram 2. The movement restriction of 50% of the LP gas delivery units shall also be applied to stationary tanks with no dry disconnected valve and with an end to registration. Local and / or federal cargo vehicles shall stop travelling between 6: 00 and 10: 00, with the exception of those found in the Social Security Programme of Mexico City or the State of Mexico, and taxes with hologram 00, 0, 1 or 2 that have to stop travelling under the above provisions shall have a restriction from 10: 00 to 22: 00.\n\nLocal and federal authorities have detailed that they will continue monitoring the weather conditions in the Metropolitan Zone of Mexico and will issue an updated report about 8: 00 p.m. this Monday. The recurrence of the contingency in less than a week shows that December came with an air stalling: barely one measure was lifted and another had to be activated. For those living in the capital and its conurban area, the usual recommendation remains valid: to review the hologram and plate completion before leaving, to avoid intense physical activity outdoors at high pollution and to be attentive to official reports, because the contingency gets up or remains as the monitors say in the next few hours."
-  },
-  {
-    "title": "Cielo despejado en la Península de Yucatán: Así estará el clima este martes 8 de diciembre",
-    "summary": "El Servicio Meteorológico Nacional informa que este martes 8 de diciembre habrá cielo despejado en gran parte de la Península de Yucatán.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/estados/2026/12/07/clima-en-peninsula-de-yucatan-martes-8-de-diciembre-con-calor-de-hasta-35c-source-ia/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-07 12:51",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/AiWM-OBvgfgajpzcXS30RIHwy_4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/BOW4GI5DBRA2DGKHVUCBMW2KM4.jpg",
-    "resumen": "El Servicio Meteorológico Nacional prevé cielo despejado en gran parte de la Península de Yucatán para este martes 8 de diciembre: así estará el clima en la región.",
-    "title_en": "clear sky on Yucatan Peninsula: Thus will be the climate this Tuesday, December 8",
-    "summary_en": "The National Meteorological Service reports that this Tuesday, December 8, there will be clear sky in much of the Yucatan Peninsula.",
-    "resumen_en": "The National Meteorological Service anticipates clear sky to most of the Yucatan Peninsula for Tuesday, December 8: so will climate be in the region."
-  },
-  {
-    "title": "Aumento al salario mínimo: ¿En qué quincena recibirás el incremento de 10.5%?",
-    "summary": "La presidenta Sheinbaum aseguró que con dicho aumento el salario mínimo alcanzará para 2.1 canastas básicas.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/07/aumento-al-salario-minimo-en-que-quincena-recibiras-el-incremento-de-105/",
-    "category": "Economía",
-    "date": "2026-12-07 12:41",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/9TJUJN62b-Al_aMcDHYxNrxgh8k=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OOH6LY2SL5EFNKHSRQRUD5LQVY.jpg",
-    "resumen": "La presidenta Sheinbaum aseguró que con el aumento de 10.5% el salario mínimo alcanzará para 2.1 canastas básicas: aquí te decimos en qué quincena recibirás el incremento.",
-    "title_en": "Increase to minimum wage: What half will you get an increase of 10.5%?",
-    "summary_en": "President Sheinbaum stated that with that increase the minimum wage will reach 2.1 basic baskets.",
-    "resumen_en": "President Sheinbaum stated that with an increase of 10.5% the minimum wage will reach 2.1 basic baskets: here we tell you how half you will get an increase."
-  },
-  {
-    "title": "Colectivo reúne 23 mil firmas para legalizar la muerte asistida en CDMX; prevén entregar la propuesta al Congreso CDMX en febrero",
-    "summary": "Colectivo planea llevarlas al Congreso local para respaldar propuesta el próximo 1 de febrero al recabar 23 mil de las 20 mil rúbricas necesarias",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/metropoli/alcanzan-firmas-para-iniciativa-de-bien-morir/",
-    "category": "Estados",
-    "date": "2026-12-07 02:56",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/KSVWOE4WCND5DLBVRWCYQIS6CY.jpg?auth=a3c2f7a486e0e75f4e0ddc487bc7bba08207446c4c311bb4201e37cc319f3127&smart=true&width=500",
-    "resumen": "Un colectivo superó la meta: reunió 23 mil firmas, más de las 20 mil necesarias, para impulsar la legalización de la muerte asistida en la Ciudad de México, y entregará su propuesta al Congreso local en febrero.",
-    "title_en": "Collective gathers 23,000 signatures to legalize assisted death at CDMX and they propose to surrender the proposal to CDMX Congress in February",
-    "summary_en": "Collective plans to bring them to local Congress to support proposal next February 1 as they get 23 thousand of the 20 thousand necessary headings",
-    "resumen_en": "A collective advanced its goal: it assembled 23,000 signatures, more than 20,000 necessary, to promote legalization of assisted death in Mexico City and will give its proposal to local Congress in February."
-  },
-  {
-    "title": "Mariana Rodríguez y Alma Rosa Marroquín se registran como precandidatas para la gubernatura de NL",
-    "summary": "Movimiento Ciudadano inició su registro de precandidaturas para la gubernatura de Nuevo León, que se disputará en las elecciones de 2027.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/estados/2026/12/07/mariana-rodriguez-y-alma-rosa-marroquin-se-registran-como-precandidatas-para-la-gubernatura-de-nl/",
-    "category": "Estados",
-    "date": "2026-12-07 12:38",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/lYTdjKXN2yaUbYM824l9EVG7XDE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ILUBQ6ROQZDYFJH7T2425JPV2Y.png",
-    "resumen": "Movimiento Ciudadano abrió este lunes el registro de aspirantes a su precandidatura por la gubernatura de Nuevo León, y la jornada dejó dos nombres al frente de la contienda interna: Mariana Rodríguez Cantú y Alma Rosa Marroquín. El acto se realizó en la sede nacional del partido en la Ciudad de México, con la presencia del coordinador nacional Jorge Álvarez Máynez y del dirigente Dante Delgado. Marroquín, secretaria de Salud estatal con licencia, fue la primera en recibir el reconocimiento como aspirante, y después Mariana Rodríguez entregó sus documentos y recibió su constancia de participación. Con ese trámite, ambas quedaron formalmente inscritas en el proceso interno que definirá quién abandera al partido naranja en las elecciones de 2027.\n\nMariana Rodríguez estructuró su mensaje alrededor de dos preguntas que, dijo, se hizo antes de decidirse: por qué y para qué quiere ser gobernadora. Afirmó que conoce el estado de norte a sur porque lo ha recorrido municipio por municipio, y que ha visto lo que pasa cuando un gobierno se atreve. También recordó que hace dos años, cuando compitió por la alcaldía de Monterrey, le robaron la elección, y subrayó que Nuevo León nunca ha tenido una gobernadora. Aclaró que no pide un lugar en el proceso solo por ser mujer, pero pidió que no se les niegue a las mujeres el acceso a estos cargos. En uno de los momentos más aplaudidos de su intervención, señaló que las mujeres sostienen el estado: son las que abren el negocio antes de que salga el sol, las que cuidan a los hijos, a los papás y a los enfermos, y las que trabajan doble turno sin que se los paguen, mientras las decisiones sobre el presupuesto, la seguridad y el futuro se siguen tomando en mesas llenas de hombres.\n\nRodríguez, esposa del actual gobernador Samuel García, dijo también que quiere ser un ejemplo para sus tres hijas: Marian, Isabel y Raquel, quien nació apenas en octubre de 2026. Por su parte, Alma Rosa Marroquín declaró al entregar su registro que inicia una nueva etapa en su trayectoria en el servicio público y que encuentra en los principios de Movimiento Ciudadano una coincidencia con los valores que han guiado su vida. Álvarez Máynez celebró su registro como un símbolo de orgullo y destacó los resultados de Nuevo León en los servicios públicos de salud, al describirla como una persona sumamente honesta, profesional y sensible.\n\nLa precampaña inicia el próximo 13 de diciembre y, al concluir el proceso, el partido realizará dos encuestas que permitan postular a la candidatura idónea para lograr la gubernatura de Nuevo León. La contienda interna apenas empieza, pero ya dejó claro su tono: dos mujeres con trayectorias distintas disputan encabezar al partido que hoy gobierna el estado, una desde la salud pública y otra desde el trabajo social y territorial, mientras el resto de los aspirantes completa el registro. En los próximos días se verá si la competencia se define por la cercanía con la gente, por la experiencia de gobierno o por la capacidad de cada aspirante para convencer a un electorado que en 2027 elegirá quién gobierna uno de los estados más importantes del país.",
-    "title_en": "Mariana Rodriguez and Alma Rosa Marroquín register as presenters for NL's governorate",
-    "summary_en": "Civil Movement began its registration of presenters for Nuevo León's governorate, to be held at the 2027 elections.",
-    "resumen_en": "The Civil Movement opened its register of candidates for his candidacy for the Nuevo León governorate, and the day left two names at the forefront of the internal contest: Mariana Rodriguez Cantú and Alma Rosa Marroquín. The event was held at the national headquarters of the party in Mexico City with the presence of national coordinator Jorge Álvarez Máynez and Dante Delgado. Marroquín, a licensed state health secretary, was the first to receive recognition as an aspirant, and later Mariana Rodriguez gave his papers and received his participation. Following this procedure, both were formally registered with the internal proceedings that will determine who will leave the Orange Party at the 2027 elections.\n\nMariana Rodriguez structured his message about two questions that, she said, was put before she decided: why and why she wants to be a Governor. He stated that he knows his state from north to south because he's been through town by town and that he's seen what happens when a government dares. He also recalled that two years ago, while competing for Monterrey's mayor's office, his election was stolen and emphasized that Nuevo León had never had a governorate. He clarified that he did not demand a place in the proceedings just as a woman but requested that women be denied access to these jobs. At one of the most applauded moments of his intervention, she noted that women hold up the state: they are the ones that open up the business before the sun comes up, those that care for children, dads and sick and those that work double shift without them being paid, while decisions about budget, security and the future are still made at tables filled with men.\n\nRodriguez, wife of currently Governor Samuel García, also said that she wants to be an example for his three daughters: Marian, Isabel and Raquel, who was born only in October 2026. Alma Rosa Marroquín, for his part, stated by giving his record that his public service path begins a new stage and that his Civil Movement principles have been consistent with his life-leading values. Alvarez Máynez held his registration as a symbol of pride and emphasized Nuevo León's results in public health care, describing her as an extremely honest, professional and sensitive person.\n\nThe campaign begins next December 13th and, at the end of the process, the party will conduct two polls that will allow them to run for an apt candidacy to achieve Nuevo León's governorate. The internal contest barely begins but has been clear about its tone: two women with different trajectories fight to lead the party that currently governs the state, one from public health and another from social and territorial work, while the rest of the seekers complete registration. The next few days will see if competition will be defined by closeness with people, by government experience or by the ability of every seeker to convince an electorate that by 2027 will choose who will rule one of the most important states of the country."
-  },
-  {
-    "title": "Reporte sobre OpenAI arrastra al Nasdaq; el peso cierra en 19.80 por dólar",
-    "summary": "Las dudas sobre los ingresos de OpenAI golpearon a las tecnológicas. En México, el IPC perdió 0.12% y el peso se depreció 0.52% pese a la debilidad del dólar.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/mercados/2026/12/04/reporte-sobre-openai-arrastra-al-nasdaq-el-peso-cierra-en-19-80-por-dolar",
-    "category": "Tecnología",
-    "date": "2026-12-04 17:13",
-    "image": "https://cdn-3.expansion.mx/dims4/default/2e2236e/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F7f%2F09%2F326d7eda4ea09911f99287dd9422%2Fopenai-reporte-nasdaq.jpeg",
-    "resumen": "Las dudas sobre los ingresos de OpenAI golpearon a las tecnológicas y arrastraron al Nasdaq; en México, el IPC perdió 0.12% y el peso cerró en 19.80 por dólar.",
-    "title_en": "Report about OpenAI drags the Nasdaq and its weight close at 19.80 dollars",
-    "summary_en": "Doubts about OpenAI's income hit technologies. In Mexico, the CPI lost 0.12% and its weight depreciated 0.52% despite the weak dollar.",
-    "resumen_en": "Doubts about OpenAI's revenues hit technologies and dragged into the Nasdaq. In Mexico, IPC lost 0.12% and its weight closed at 19.80 dollars."
-  },
-  {
-    "title": "Los trucos que usaba tu abuelo para cuidar su carro del frío, que hoy pueden dañar el tuyo hasta costarte miles de pesos",
-    "summary": "Los motores de inyección electrónica, los parabrisas laminados y los sistemas de enfriamiento actuales requieren cuidados distintos en invierno.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/tendencias/2026/12/04/trucos-cuidar-carro-del-frio-que-danan-motor",
-    "category": "Economía",
-    "date": "2026-12-04 16:18",
-    "image": "https://cdn-3.expansion.mx/dims4/default/9665f2b/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F92%2F04%2Fe4ca82874c4fa28c69a8ec40efe0%2Fcarro-frio.jpg",
-    "resumen": "Los trucos de antes para cuidar el carro del frío ya no funcionan con los autos de hoy: los motores de inyección electrónica, los parabrisas laminados y los sistemas de enfriamiento actuales necesitan otros cuidados.",
-    "title_en": "The tricks your grandfather used to care for his cold car, that today can damage yours to cost you thousands of pesos",
-    "summary_en": "The electronic injection engines, laminated windscreen and current cooling systems require different care in winter.",
-    "resumen_en": "The tricks before to care for the cold car no longer work with today's cars: electronic injection engines, laminated windscreens and current cooling systems require other care."
-  },
-  {
-    "title": "Barclays descarta que México pierda el grado de inversión, pero advierte baja de calificación por parte de S&P Ratings",
-    "summary": "La firma financiera inglesa prevé que S&P Ratings haga una revisión a la baja en el corto plazo, para colocar a México en el último peldaño del grado de inversión.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/economia/2026/12/04/barclays-grado-inversion-mexico-calificadoras",
-    "category": "Economía",
-    "date": "2026-12-04 14:33",
-    "image": "https://cdn-3.expansion.mx/dims4/default/f82fb2a/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Ff9%2Fa6%2Fbcad1e6c420f8bf90b26c4a3a812%2Fbarclays-grado-de-inversion-mexico-calificadoras-s-p-ratings.jpeg",
-    "resumen": "Barclays descarta que México pierda el grado de inversión, pero advierte que S&P Ratings podría bajar su calificación en el corto plazo, hasta el último peldaño del grado de inversión.",
-    "title_en": "Barclays excludes Mexico from losing its degree of investment but warns low rating by S & P Ratings",
-    "summary_en": "The UK financial firm expects S & P Ratings to conduct a downward review in the short term, to put Mexico at the last step in the level of investment.",
-    "resumen_en": "Barclays ruled out that Mexico would lose its level of investment but warns that S & P Ratings could lower its rating in the short term, to the last step of its level of investment."
   }
 ];
