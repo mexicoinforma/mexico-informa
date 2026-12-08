@@ -7,7 +7,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 20:43",
     "image": "https://www.infobae.com/resizer/v2/W3YZTSSXONAY3AUAPSICEMY3XM.png?auth=d1f3d1325dffd24dda6a476113a1c4847e48bd97481a377ad65802c1fcc0b101&smart=true&width=1920&height=1080",
-    "resumen": "Morena volvió a cerrarle el paso a Rafael Marín Mollinedo y lo dejó fuera de la contienda por Cancún: el exdirector de Aduanas tampoco consiguió la coordinación municipal de Benito Juárez, luego de perder la contienda interna por la dirigencia estatal de Morena en Quintana Roo.",
+    "resumen": "La Comisión Nacional de Elecciones de Morena dio a conocer el domingo 7 de diciembre los primeros nombramientos de coordinadores municipales de los Comités de Defensa de la Transformación y la Soberanía Nacional en Quintana Roo, y con esa lista llegó el segundo revés en pocos meses para Rafael Marín Mollinedo. El exdirector de la Agencia Nacional de Aduanas de México tampoco consiguió la coordinación municipal de Benito Juárez, el municipio cuya cabecera es Cancún, después de haber perdido también la coordinación estatal del partido. Para Benito Juárez, la designación recayó en Luis Pablo Bustamante Beltrán, exsecretario del Bienestar durante la administración de la gobernadora Mara Lezama e identificado con el Partido Verde Ecologista de México.\n\nLa historia de Marín Mollinedo en este proceso interno es la de una aspiración que se fue achicando paso a paso. Tras quedar fuera de la definición estatal —en septiembre pasado el partido eligió al senador Eugenio Segura Vázquez como coordinador estatal—, el exfuncionario federal trasladó sus aspiraciones al municipio de Benito Juárez. El 11 de octubre anunció su intención de participar en el proceso interno, en un encuentro con simpatizantes en el domo deportivo de la Región 228, en Cancún, y luego formalizó su registro; el periodo de inscripción concluyó el 18 de octubre. Su objetivo era obtener la posición que perfila a quien podría convertirse en el eventual candidato del partido a la presidencia municipal en las elecciones de 2027. Sin embargo, la Comisión Nacional de Elecciones optó por Bustamante Beltrán, quien el 20 de julio había anunciado su intención de separarse de la administración estatal para buscar la alcaldía de Cancún.\n\nMarín Mollinedo es una figura con peso dentro del movimiento: encabezó la Agencia Nacional de Aduanas de México durante dos periodos, primero en el gobierno de Andrés Manuel López Obrador y después en la administración de Claudia Sheinbaum. A principios de 2026, la presidenta lo nombró delegado del Bienestar en Yucatán, pero dejó el cargo poco después para concentrarse en sus aspiraciones políticas en Quintana Roo y buscar la coordinación estatal. El 15 de septiembre, el partido designó a Eugenio Segura como responsable de esa estructura y, tras conocerse el resultado, Marín reconoció que había quedado en tercer lugar en las encuestas internas. Días después, ambos políticos sostuvieron un encuentro que Segura difundió en redes sociales, en el que el senador lo describió como uno de los fundadores de Morena en Quintana Roo y señaló que la reunión tenía como propósito hablar sobre la unidad del movimiento.\n\nCon la designación de Bustamante en Benito Juárez, Morena avanzó en la integración de sus estructuras municipales, aunque todavía quedan seis de los 11 municipios de la entidad por definir. Hasta el domingo, el partido había dado a conocer los nombres de sus coordinadores municipales en cinco demarcaciones. Uno de los casos pendientes es Playa del Carmen, donde la actual presidenta municipal, Estefanía Mercado Asencio, busca la reelección. Las designaciones forman parte de la organización política del partido rumbo a los comicios de 2027, en los que se renovarán los ayuntamientos de Quintana Roo, entre otros cargos. En ese escenario, la decisión sobre Cancún representa un segundo resultado desfavorable para Marín Mollinedo dentro de los procesos internos de Morena en el estado, y deja abierta la pregunta de cuál será su siguiente paso dentro del movimiento.",
     "title_en": "Brunette once again closed his way to Rafael Marín Mollinedo and put him out of the contest for Cancún",
     "summary_en": "The former Customs Director also did not get the town's co-ordination of Benito Juárez after losing his internal contest with Morena's state leadership at Quintana Roo",
     "resumen_en": "Brunette once again closed his way to Rafael Marín Mollinedo and put him out of the contest for Cancún: his former Customs Director did not get the town's co-ordination of Benito Juárez, after his internal contest was lost by the state leadership of Brunena at Quintana Roo."
@@ -33,7 +33,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-07 20:38",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/09/13/6aa6ee429521c.webp",
-    "resumen": "Doble Hoy No Circula este martes: la CAMe mantiene la contingencia ante la mala calidad del aire en la ZMVM, mientras las autoridades locales y federales continuarán con el monitoreo de las condiciones meteorológicas y emitirán un reporte actualizado a las 10:00 horas del martes 8 de diciembre.",
+    "resumen": "La mala calidad del aire no da tregua en la Zona Metropolitana del Valle de México. Ante la persistencia de contaminantes en el ambiente, la Comisión Ambiental de la Megalópolis decidió mantener la fase 1 de contingencia ambiental por ozono y, por lo tanto, aplicar el Doble Hoy No Circula este martes 8 de diciembre. Los modelos de pronóstico meteorológico indican que durante el martes se mantendrá la calidad del aire Mala y Muy Mala, porque persistirá la influencia del sistema anticiclónico en los niveles bajos y medios de la tropósfera sobre la región centro del país, y se prevé que se fortalezca durante el transcurso del día, lo que empeorará las condiciones para que se dispersen los contaminantes. Las autoridades locales y federales continuarán con el monitoreo y emitirán un reporte actualizado a las 10:00 horas del martes.\n\n¿Qué autos no circulan? De las 5:00 a las 22:00 horas del martes 8 de diciembre deberán suspender su circulación los vehículos de uso particular con holograma de verificación 2; los de holograma 1 con terminación de placa 2, 4, 6, 7, 8 y 0; y los de holograma 0 y 00 con engomado rosa y terminación de placa 7 u 8. Las unidades que no porten holograma de verificación —como los vehículos antiguos, de demostración o traslado, nuevos, los que circulan con permisos, pase turístico, placas foráneas o placas formadas por letras— deberán acatar la misma restricción que los de holograma 2. Además, se restringe la circulación del 50 por ciento de las unidades de reparto de gas L.P. a tanques estacionarios que no cuenten con válvula de desconexión seca y cuya terminación de matrícula sea par. Los vehículos de carga local o federal deberán dejar de circular entre las 6:00 y las 10:00 horas, con excepción de aquellos que se encuentren en el Programa de Autorregulación de la Ciudad de México o del Estado de México. Y los taxis con holograma 00, 0, 1 o 2 que deban dejar de circular según estas disposiciones tendrán la restricción de las 10:00 a las 22:00 horas.\n\nNo todo el parque vehicular queda detenido. Las motocicletas están exentas de la Fase I, al igual que los vehículos eléctricos e híbridos y los que cuenten con matrícula ecológica u holograma tipo exento. También podrán circular los vehículos con holograma 0 o 00 vigente, cualquiera que sea su uso y sin importar la entidad federativa donde estén matriculados, siempre que tengan un engomado diferente al color rosa y terminación de placa diferente a 7 u 8. La lista de excepciones incluye además los vehículos de uso particular destinados a atender una emergencia médica, los taxis entre las 5:00 y las 10:00 horas en los días que tengan restricción, los vehículos de servicios urbanos destinados a emergencias médicas, salud, seguridad pública, bomberos, rescate, protección civil, vigilancia ambiental y abastecimiento de agua, el transporte escolar y de personal que cumpla con las especificaciones vigentes, los cortejos fúnebres, los vehículos para personas con discapacidad con el permiso correspondiente, el transporte de residuos y materiales peligrosos autorizado —excepto los que transportan combustibles— y el transporte público de pasajeros y turismo, así como las unidades que transportan mercancías perecederas con refrigeración o concreto.\n\nLa autoridad también pidió a la población cuidarse ante la exposición al aire contaminado: suspender cualquier actividad al aire libre, organizada por instituciones públicas o privadas, entre las 13:00 y las 19:00 horas; evitar actividades cívicas, culturales y de recreo; no hacer ejercicio al aire libre; no fumar, especialmente en espacios cerrados; y mantenerse informados sobre la calidad del aire con la aplicación Aire y en el sitio web oficial. La recomendación es revisar el reporte de las 10:00 horas del martes, porque de su evolución dependerá si la contingencia se mantiene o se levanta en los próximos días.",
     "title_en": "Double Today No Circulates this Tuesday: Caime keeps contingency with bad air quality at ZMVM",
     "summary_en": "Local and federal authorities will continue monitoring the weather conditions in Mexico's Valle Metropolitan Zone and will issue an updated report at 10 a.m. on Tuesday, 8 December.",
     "resumen_en": "Double Today No Circulates this Tuesday: The Caime keeps up with bad air quality at ZMVM while local and federal authorities will continue monitoring and issue an updated report at 10: 00 p.m. on Tuesday, 8 December."
@@ -46,7 +46,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 20:35",
     "image": "",
-    "resumen": "¿Qué es el cinabrio, el rojo sagrado maya que envenenó cenotes en la Península de Yucatán? En el mundo maya, el rojo brillante era el color de la sangre, de los dioses y del poder de los reyes, por eso se bañaba con él las pirámides, sin imaginar que ese mismo pigmento sagrado se convertía en un veneno silencioso.",
+    "resumen": "En el mundo maya, el rojo brillante era el color de la sangre, de los dioses y del poder de los reyes, y por eso se bañaba con él las pirámides. Nadie imaginaba que ese mismo pigmento sagrado se convertía en un veneno silencioso que acababa en el agua de la que dependía la ciudad. Así lo sugiere un estudio publicado el 4 de noviembre de 2026 en la revista Science Advances, dirigido por el paleoecólogo Matthew Waters, de la Universidad de Auburn. La investigación sostiene que el uso intensivo del cinabrio, un mineral rico en mercurio, causó una grave contaminación en el lago Cobá y en el cenote Xcach, en la Península de Yucatán, que dañó sus ecosistemas acuáticos durante cientos de años.\n\n¿Qué es el cinabrio? Es un mineral de color rojo intenso, químicamente sulfuro de mercurio, que para la civilización maya simbolizaba la vida y el renacimiento. Aunque disponían de otros pigmentos similares, locales e inocuos, como la hematita —un óxido de hierro—, las élites reservaban el cinabrio para los espacios sagrados de mayor jerarquía, debido a su brillo particular y a su alto valor como bien de prestigio. Al tratarse de un mineral escaso en las Tierras Bajas, debía importarse a través de redes comerciales de larga distancia, principalmente desde regiones volcánicas de las Tierras Altas de Guatemala y Honduras. Una vez en las ciudades, los artesanos lo trituraban hasta obtener un polvo fino que usaban para pintar fachadas de templos, murales, estuco y cerámica ritual, y también para espolvorearlo sobre los restos funerarios de los gobernantes, como ocurrió en tumbas célebres de Palenque o Tikal.\n\nEsa manipulación constante constituía un primer foco de riesgo para los propios pintores y sacerdotes, que inhalaban el polvo o entraban en contacto directo con el mineral durante las ceremonias. Pero el mayor impacto llegaba después: las lluvias tropicales y el lavado continuo de las superficies pintadas acababan arrastrando las partículas de cinabrio hacia las cuencas cercanas. Y en un territorio como la Península de Yucatán, donde prácticamente no existen ríos superficiales —solo subterráneos— y la población depende de lagunas, aguadas y acuíferos formados en la roca caliza por el suelo kárstico, cualquier sustancia vertida en el entorno urbano tiende a concentrarse en los cuerpos de agua disponibles. Para reconstruir esta historia, el equipo extrajo en mayo de 2023 testigos de sedimento del fondo del lago que se localiza en Quintana Roo y del cenote de Yucatán. Esas capas de barro conservan más de 2,000 años de registro ambiental y muestran cómo la actividad ritual y urbana de las antiguas ciudades mayas alteró la química del agua mucho antes de la era industrial.\n\nEl análisis permitió fechar con precisión cuándo comenzó y cuánto duró ese proceso en cada sitio. En el lago Cobá, junto a la ciudad que llegó a albergar entre 50,000 y 90,000 habitantes, las concentraciones de mercurio comenzaron a aumentar alrededor del año 40 d. C., alcanzaron su punto máximo entre los años 250 y 300 d. C. y volvieron a sus niveles naturales hacia el año 520 d. C. En el cenote Xcach —un cuerpo de agua natural no turístico de unos 100 metros de diámetro, ubicado en el norte de la Península, dentro del entorno hidrogeológico vinculado con el anillo de cenotes y rodeado por al menos cuatro estructuras cívico-ceremoniales mayas sin excavaciones sistemáticas— la contaminación fue todavía más aguda y prolongada, sobre todo entre los años 535 y 820 d. C., manteniendo niveles elevados hasta el final del periodo Clásico. Mientras las concentraciones de mercurio superaban ampliamente los umbrales de toxicidad actuales, las comunidades biológicas de ambos cuerpos de agua sufrieron un deterioro marcado: en las mismas capas en las que se dispara el metal, los investigadores documentaron la desaparición o el descenso drástico de las poblaciones de algas, caracoles y larvas de insectos acuáticos, eslabones básicos de la cadena alimentaria de estos ecosistemas. Los resultados refuerzan hallazgos previos en otros centros mayas, como Tikal, en Guatemala, en cuyos embalses también se habían detectado niveles elevados de mercurio asociados al uso ritual del cinabrio. Los autores aclaran que las muestras de sedimento no prueban directamente casos clínicos de envenenamiento en la población humana, pero sí indican que los habitantes de Cobá y de los asentamientos cercanos a Xcach habrían estado expuestos de forma continuada al mercurio si utilizaban esa agua para beber o consumían peces y otra fauna de esas aguas contaminadas. Una advertencia del pasado sobre la estrecha dependencia que los mayas mantenían de sus fuentes de agua, y sobre cómo una práctica sagrada pudo dejar una huella química que duró siglos.",
     "title_en": "What's the cynabre, a holy maya red that poisoned cenotes at the Yucatan Peninsula?",
     "summary_en": "In the Mayan world, the bright red was the color of blood and gods and the power of kings, and his pyramids were washed with them. No one thought that that same holy pigment became a silent poison that ended up in the water that the town depended on. Thus [...]",
     "resumen_en": "What's cynabra, the holy maya Red that poisoned cenotes at Yucatan Peninsula? In the Mayan world, the bright red was the color of blood and gods and the power of kings, and his pyramids were bathing with him without imagining that that same holy pigment became a silent poison."
@@ -72,7 +72,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Cultura",
     "date": "2026-12-07 20:32",
     "image": "",
-    "resumen": "El Chavo del 8 prepara su regreso con dos series y una película: la vecindad más famosa de la televisión mexicana volverá a la animación con una nueva serie que recuperará a personajes como Don Ramón, Quico y Doña Florinda, y así crecerá el universo de Chespirito.",
+    "resumen": "La vecindad más famosa de la televisión mexicana está de regreso. El Chavo del 8 volverá a la animación con una nueva serie, y el proyecto es apenas el inicio de una apuesta mayor: el universo creado por Roberto Gómez Bolaños crecerá con dos series y una película. La producción recuperará a los personajes que varias generaciones crecieron viendo —Don Ramón, Quico y Doña Florinda— y tendrá además una incorporación que muchos esperaban desde hace años: La Chilindrina estará de vuelta en esta adaptación, de vuelta en la vecindad que la vio nacer como personaje.\n\nEl anuncio llega en un momento en el que la nostalgia por la televisión clásica mexicana vive un segundo aire. El Chavo del 8 es uno de los programas más queridos y repetidos del continente: durante décadas, las tardes de millones de hogares en México y en toda América Latina estuvieron marcadas por las travesuras del niño del barril, los enredos de Don Ramón con el Señor Barriga, las cachetadas de Doña Florinda y los gritos de Quico. Su humor, basado en la vida de vecindad, en la picardía y en personajes entrañables, trascendió generaciones y fronteras, y se convirtió en parte de la memoria colectiva de todo un continente. Que vuelva ahora, en animación, es una manera de tender un puente entre quienes lo vieron por primera vez y quienes lo descubrirán en pantalla por primera vez.\n\nLo que se sabe del proyecto es que la nueva etapa será animada y que no se quedará en una sola entrega: se preparan dos series y una película para hacer crecer el universo de Chespirito. La decisión de recuperar a La Chilindrina es especialmente significativa, porque su ausencia durante años en las nuevas versiones del programa había sido uno de los reclamos más constantes de los seguidores. Su regreso, junto con el resto de los personajes clásicos, apunta a reconstruir la vecindad completa, con sus dinámicas, sus pleitos y sus reconciliaciones, tal como la recuerdan los fans.\n\nPara millones de espectadores, el regreso del Chavo no es solo una noticia de entretenimiento: es la vuelta de un pedazo de infancia. La vecindad fue, para varias generaciones, un espejo de la vida en comunidad, con sus carencias y sus afectos, y sus frases se volvieron parte del lenguaje cotidiano en México y en muchos países. La apuesta por dos series y una película sugiere que los responsables del proyecto no quieren un simple homenaje, sino una nueva vida para estos personajes, que puedan convivir con el público de hoy sin perder lo que los hizo inolvidables. Habrá que esperar los detalles —fechas, voces y formatos—, pero la vecindad ya abrió su puerta otra vez.",
     "title_en": "The 8's Chavo prepares his return with two series and a film: thus will the Universe of Chespito grow",
     "summary_en": "The most famous neighborhood of Mexican television will come back to animation with a new series by El Chavez of 8. The project will recover characters such as Don Ramón, Quico and Dona Florinda but will also have an important incorporation: La Chilindrina will be back in this adaptation. The production was presented by Roberto Gómez Fernández during his...",
     "resumen_en": "The 8's Chavo prepares his return with two series and a film: the most famous neighborhood of Mexican television will come back to animation with a new series that will get back to characters such as Don Ramón, Chico and Dona Florinda and thus will grow the Universe of Chespito."
@@ -85,7 +85,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 20:30",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/B6Ig_70uejVYA-EABanG5cRr9wA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/BIY5T4NM2NGO7O5VURRNF54EDQ.jpg",
-    "resumen": "Nuevo Doble Hoy No Circula: activaron la contingencia ambiental y estos autos se quedarán encerrados este martes 8 de diciembre en la CDMX y el Edomex. Consulta las placas, hologramas y horarios.",
+    "resumen": "La Comisión Ambiental de la Megalópolis informó que para este martes 8 de diciembre se mantiene activada la contingencia ambiental, por lo que se aplicarán restricciones a la circulación vehicular en la Zona Metropolitana del Valle de México. En el reporte de las 20:00 horas se dio a conocer que las condiciones ambientales no han mejorado, por lo que se mantienen la contingencia y las restricciones. Como parte del programa Doble Hoy No Circula, diversos automóviles particulares deberán suspender sus actividades de las 5:00 a las 22:00 horas, con el objetivo de reducir las emisiones contaminantes y mejorar la calidad del aire.\n\n¿Por qué se activó la contingencia? A las 15:00 horas de este lunes se registraron 161 partes por billón de ozono en la estación de la alcaldía Benito Juárez. Además, un sistema anticiclónico sobre el centro del país fortaleció su influencia sobre el Valle de México, por lo que la estabilidad atmosférica ha sido fuerte durante el día, con viento débil y humedad limitada. También se presentó una inversión térmica cercana a la superficie, que se rompió hasta las 12:00 horas. La combinación de estos factores ocasionó la acumulación y el transporte de los precursores de ozono hacia el suroeste del Valle de México, donde el ozono se formó y también se acumuló, dando paso a una condición de Muy Mala Calidad del Aire.\n\n¿Qué autos no circulan este martes? No podrán circular todos los vehículos particulares con holograma de verificación 2, así como aquellos con holograma 1 cuyas placas terminen en 2, 4, 6, 7, 8 y 0. La medida también incluye a los automóviles con holograma 0 y 00 que tengan engomado rosa y terminación de matrícula 7 u 8. Las limitaciones también aplicarán para los vehículos que no cuenten con holograma de verificación, como los automóviles antiguos, de demostración, traslado y nuevos, así como aquellos que circulen con permisos, pase turístico, placas foráneas o matrículas conformadas por letras: estas unidades deberán acatar las mismas disposiciones que los vehículos con holograma 2. Asimismo, se restringirá la circulación del 50 por ciento de las unidades de reparto de gas LP a tanques estacionarios que no tengan válvula de desconexión seca y cuya matrícula termine en número par. Los vehículos de carga local y federal deberán suspender su circulación entre las 6:00 y las 10:00 horas, con excepción de aquellos incorporados a los programas de autorregulación de la Ciudad de México y el Estado de México. En el caso de los taxis con holograma 00, 0, 1 y 2 que estén sujetos a las restricciones del Doble Hoy No Circula, la limitación será de las 10:00 a las 22:00 horas.\n\nLas autoridades exhortaron a los automovilistas a consultar las disposiciones oficiales y respetar las medidas para contribuir a la reducción de emisiones contaminantes. La recomendación general ante la contingencia es evitar las actividades al aire libre en las horas de mayor concentración de ozono, no hacer ejercicio en exteriores y mantenerse informados a través de los reportes oficiales de calidad del aire. El siguiente reporte, previsto para las 10:00 horas del martes, dirá si la contingencia se mantiene o si las condiciones mejoran lo suficiente para levantarla; mientras tanto, la recomendación es planear los traslados con anticipación y, si es posible, optar por el transporte público o compartir el auto.",
     "title_en": "New Double Today No Circulates: Fan contingency and these cars will be locked up this Tuesday",
     "summary_en": "See what cars do not run this Tuesday, December 8 for an environmental contingency at CDMX and Edomex. Know the plates, holograms and schedules of the Double Today No Circulates.",
     "resumen_en": "New Double Today No Circulates: they activated the environmental contingency and these cars will be locked up on Tuesday, December 8 at the CDMX and Edomex. Check with plates, holograms and schedules."
@@ -797,7 +797,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:21",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/4sK1CGIiFAvoBbXEcv0ghvi4qtQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/P4DBN3NUGFEDVPQPXIZ6B5755A.png",
     "title_en": "A 58-cent exchange rate estimate at Citi Survey: how soon will the weight be closed by 2026?",
-    "summary_en": "Four financial institutions anticipate that the dollar will close 2026 at 20 pesos or more while analysts maintain their expectations about Banxico's interest rate by 2027."
+    "summary_en": "Four financial institutions anticipate that the dollar will close 2026 at 20 pesos or more while analysts maintain their expectations about Banxico's interest rate by 2027.",
+    "resumen": "Los pronósticos para el peso se movieron de golpe: cuatro instituciones financieras ya ven al dólar cerrando 2026 en 20 pesos o más, según la Encuesta Citi, que también dejó ver que los analistas mantienen sus expectativas sobre la tasa de interés de Banxico para 2027."
   },
   {
     "title": "Departamento del Tesoro elimina de su lista de sancionados a 4 narcos mexicanos; entre ellos Arturo Beltrán Leyva y \"Tony Tormenta\"",
@@ -808,7 +809,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:18",
     "image": "https://www.eluniversal.com.mx/resizer/v2/AKTTFXXF7NB7DPKLKNGSAEYFXM.jpg?auth=3373428a1148d4c1b57d0f024598ccc1edf2a67662c406e9688294043799dde9&smart=true&width=500",
     "title_en": "Treasury Department removes from its list 4 Mexican noses, including Arturo Beltran Leyva and \"Tony Tormenta\"",
-    "summary_en": "The OFAC withdrew the names of Marcos Arturo and Hector Beltran Leyva, Antonio Ezekiel Cárdenas Guillén and Hector Contreras Novoa as part of a review of their sanctions records"
+    "summary_en": "The OFAC withdrew the names of Marcos Arturo and Hector Beltran Leyva, Antonio Ezekiel Cárdenas Guillén and Hector Contreras Novoa as part of a review of their sanctions records",
+    "resumen": "El Departamento del Tesoro de Estados Unidos sacó de su lista de sancionados a cuatro narcotraficantes mexicanos, entre ellos Arturo Beltrán Leyva y Tony Tormenta, como parte de una revisión de sus registros de sanciones."
   },
   {
     "title": "Hidalgo: 10 anuncios, 139 proyectos y más de 164 mil millones de pesos en inversión",
@@ -819,7 +821,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:16",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b174c504e7b9.jpeg",
     "title_en": "Hidalgo: 10 ads, 139 projects and more than 164 billion pesos in investment",
-    "summary_en": "At the 10th Investment Announcer, Julio Menchaca released 9 new projects for more than 16 billion pesos"
+    "summary_en": "At the 10th Investment Announcer, Julio Menchaca released 9 new projects for more than 16 billion pesos",
+    "resumen": "Hidalgo sigue sumando inversión: en su décimo anuncio, el gobernador Julio Menchaca presentó 9 proyectos nuevos por más de 16 mil millones de pesos, dentro de un paquete de 139 proyectos y más de 164 mil millones en total."
   },
   {
     "title": "HR Ratings califica con triple A bono rosa de la CDMX; le otorga perspectiva estable",
@@ -830,7 +833,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:07",
     "image": "https://www.eluniversal.com.mx/resizer/v2/XVVTYWGVQVAVZGEJ4TZXLCOGJE.jpg?auth=242295c96523a2e7847288a13cf75d6e8ee6f6db713b6a8406d94a984e007bf4&smart=true&width=500",
     "title_en": "HR Ratings with a pink triple A bonus from the CDMX",
-    "summary_en": "The rating considers the support and guarantee that the Federal Government grants to the entity's debt obligations, as required by Section 1 of the Federal Civil Debt Act"
+    "summary_en": "The rating considers the support and guarantee that the Federal Government grants to the entity's debt obligations, as required by Section 1 of the Federal Civil Debt Act",
+    "resumen": "El bono rosa de la Ciudad de México recibió la máxima nota: HR Ratings le otorgó la calificación triple A con perspectiva estable, tomando en cuenta el respaldo y la garantía del Gobierno Federal a las obligaciones de deuda de la capital."
   },
   {
     "title": "Tres trayectorias destacadas buscan conquistar y gobernar tres municipios importantes de México",
@@ -841,7 +845,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:01",
     "image": "https://www.eluniversal.com.mx/resizer/v2/UEDSLLOXLZFBDMEQEN52ET66PM.png?auth=ca4cd968869f45c6dcfde4222c0bedbdd1fa3038f5fb487d6a3c8ff33dcf5902&smart=true&width=500",
     "title_en": "Three outstanding trajectories seek to conquer and govern three important municipalities of Mexico",
-    "summary_en": "For Esmeralda Estrada Chacón, Ridora de Chiapa de Corzo, the Chiapaneca women are ready to govern any municipality and even reach the government, although machismo remains one of the main barriers to opening up their way into public life."
+    "summary_en": "For Esmeralda Estrada Chacón, Ridora de Chiapa de Corzo, the Chiapaneca women are ready to govern any municipality and even reach the government, although machismo remains one of the main barriers to opening up their way into public life.",
+    "resumen": "Tres mujeres con trayectoria buscan gobernar tres municipios importantes de México, y para la regidora de Chiapa de Corzo, Esmeralda Estrada Chacón, las chiapanecas están preparadas para gobernar cualquier municipio e incluso llegar a la gubernatura, aunque el machismo sigue siendo una de las principales barreras."
   },
   {
     "title": "Zapatistas y madres buscadoras: un abrazo entre el dolor, la memoria y la esperanza",
@@ -852,7 +857,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:01",
     "image": "https://www.eluniversal.com.mx/resizer/v2/QLAJYMEEUZE6BAXHH5ERPE4GLY.png?auth=bbdb343b13d5162869ace8c47e819fe2fef4f5ca02eaa7f171ded88dd41731bc&smart=true&width=500",
     "title_en": "Zapatistas and Mother Seekers: A Gap Between Pain, Memory and Hope",
-    "summary_en": "The members of the EZLN came to Mexico City to listen to the stories of families of more than 130 million missing A Zapatista doll, a USB memory with 400 songs and a book were the gifts that were received by the search mothers with Zapatista hands."
+    "summary_en": "The members of the EZLN came to Mexico City to listen to the stories of families of more than 130 million missing A Zapatista doll, a USB memory with 400 songs and a book were the gifts that were received by the search mothers with Zapatista hands.",
+    "resumen": "Integrantes del EZLN llegaron a la Ciudad de México para escuchar a las madres buscadoras, en un encuentro entre el dolor, la memoria y la esperanza: las familias de los más de 130 mil desaparecidos compartieron sus historias y recibieron de regalo una muñeca zapatista, una memoria USB con 400 canciones y un libro."
   },
   {
     "title": "Grupo Xcaret y Volaris lanzan alianza invernal para impulsar el turismo en el Caribe mexicano",
@@ -863,7 +869,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:01",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/03/27/69c62b6b23b68.jpeg",
     "title_en": "Xcaret and Volaris Group launch winter partnership to boost tourism in the Mexican Caribbean",
-    "summary_en": "The passengers from selected flights to Cancún will have an opportunity to get free tickets to Xcaret de Noche and some of them will have a gourmet dinner of seven times during the show and an exclusive backstage tour."
+    "summary_en": "The passengers from selected flights to Cancún will have an opportunity to get free tickets to Xcaret de Noche and some of them will have a gourmet dinner of seven times during the show and an exclusive backstage tour.",
+    "resumen": "Grupo Xcaret y Volaris se aliaron para impulsar el turismo en el Caribe mexicano este invierno: los pasajeros de vuelos seleccionados a Cancún podrán recibir entradas de cortesía a Xcaret de Noche y algunos disfrutarán de una cena gourmet de siete tiempos y un recorrido exclusivo."
   },
   {
     "title": "IMSS: cierra guarderías subrogadas",
@@ -874,7 +881,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:57",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/06/18/685303d58f033.r_d.258-236-0.png",
     "title_en": "IMSS: Expand day care centre closed",
-    "summary_en": "The claims of families and workers at the Spanish high school's day care centre have been cancelled as a child care stay under the supervision of the IMSS, who have been protesting about the closure and have been at Acapulco last week and have attracted attention to the closure of undercare care throughout the country."
+    "summary_en": "The claims of families and workers at the Spanish high school's day care centre have been cancelled as a child care stay under the supervision of the IMSS, who have been protesting about the closure and have been at Acapulco last week and have attracted attention to the closure of undercare care throughout the country.",
+    "resumen": "El IMSS cerró guarderías subrogadas, entre ellas la del Colegio Español en Acapulco, y las madres de familia y trabajadoras de la estancia marcharon la semana pasada para protestar por la clausura."
   },
   {
     "title": "Leonardo Daniel, alias \"Donald\", habría asesinado a una persona por una deuda de drogas en el Edomex: ya fue capturado",
@@ -885,7 +893,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:53",
     "image": "https://www.infobae.com/resizer/v2/OBQP6MUKFNGLRDFK5SXL7DHDQE.jpg?auth=d76ea592c95ec25fdcb25d123789a1e75eb950f26c85afa2d5449f68e0d3fb42&smart=true&width=1920&height=1080",
     "title_en": "Leonardo Daniel, alias \"Donald,\" would have killed a person for a drug debt at the Edomex: He was already captured",
-    "summary_en": "The authorities of the State of Mexico note that they may be held for up to 70 years"
+    "summary_en": "The authorities of the State of Mexico note that they may be held for up to 70 years",
+    "resumen": "Leonardo Daniel, alias Donald, fue capturado en el Estado de México, señalado de haber asesinado a una persona por una deuda de drogas, un delito por el que podría recibir hasta 70 años de prisión."
   },
   {
     "title": "Ecobici organiza recorridos gratuitos por la Ciclovía de Tlalpan en CDMX; conoce la ruta a recorrer",
@@ -896,7 +905,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:51",
     "image": "https://www.eluniversal.com.mx/resizer/v2/6PHN5POSBRH4BIZDPPUNBF63NY.jpg?auth=a107963c9043453a260ca51ff727f015d97903fc2f5e93485dc2a6187fa48dfa&smart=true&width=500",
     "title_en": "Ecotici organizes free tours through the Tlalpan Ciclocamino at CDMX.",
-    "summary_en": "On social networks, Ecotici detailed that the departures will be at 17: 00 from the cyclstation of the capital Zócalo"
+    "summary_en": "On social networks, Ecotici detailed that the departures will be at 17: 00 from the cyclstation of the capital Zócalo",
+    "resumen": "Ecobici invita a rodar gratis por la Ciclovía de Tlalpan: las salidas serán a las 17:00 horas desde la cicloestación del Zócalo capitalino, con la ruta detallada en sus redes sociales."
   },
   {
     "title": "Wall Street cae por tropiezo de tecnológicas y Nasdaq pierde 1.49%; BMV baja 0.81%",
@@ -907,7 +917,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:45",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/w_8OfjqvkVGhfIKonXnCg8eGis4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/4UJX6MC6FZG3HAB2KGJU5A5TKY.jpg",
     "title_en": "Wall Street drops by technological stumbling and Nasdaq lose 1.49% and BMV low 0.81%",
-    "summary_en": "In Mexico, BMV retreated 0.18 percent at the close of this Monday, while the indicators at Wall Street had losses up to 1%."
+    "summary_en": "In Mexico, BMV retreated 0.18 percent at the close of this Monday, while the indicators at Wall Street had losses up to 1%.",
+    "resumen": "Los mercados cerraron en rojo: Wall Street cayó por el tropiezo de las tecnológicas, con el Nasdaq perdiendo 1.49 por ciento, y en México la BMV retrocedió 0.81 por ciento al cierre de este lunes."
   },
   {
     "title": "CDMX pronostica heladas de hasta 1° Celsius y activa doble alerta para 8 alcaldías",
@@ -918,7 +929,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:45",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b174425145d3.jpeg",
     "title_en": "CDMX challenges frost up to 1 ° Celsius and activates double alert for 8 mayors",
-    "summary_en": "Cold Front 11 will cause a gelded atmosphere in most of the Republic as well as rain in eastern and south-eastern Mexico."
+    "summary_en": "Cold Front 11 will cause a gelded atmosphere in most of the Republic as well as rain in eastern and south-eastern Mexico.",
+    "resumen": "El frente frío 11 traerá ambiente gélido a gran parte del país: la Ciudad de México pronostica heladas de hasta 1 grado Celsius y activó doble alerta para 8 alcaldías, además de lluvias en el este y sureste."
   },
   {
     "title": "Impulsan la competitividad de empresas de Aguascalientes con capacitación en Japón",
@@ -929,7 +941,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:43",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b1744681e3e8.jpeg",
     "title_en": "They drive the competitiveness of Aguascalientes with training in Japan",
-    "summary_en": ") Governor Tere Jiménez met with a lively voice about the experiences and knowledge gained by participants during this training"
+    "summary_en": ") Governor Tere Jiménez met with a lively voice about the experiences and knowledge gained by participants during this training",
+    "resumen": "Empresas de Aguascalientes se preparan para competir mejor: la gobernadora Tere Jiménez conoció de viva voz las experiencias de quienes se capacitaron en Japón para llevar ese conocimiento a sus compañías."
   },
   {
     "title": "Transparencia médica en México: TecSalud impulsa indicadores de calidad para empoderar al paciente",
@@ -940,7 +953,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:38",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/02/6b1040a0dc9ec.jpeg",
     "title_en": "Medical Transparency in Mexico: TecHealth promotes quality indicators to empower patients",
-    "summary_en": "That health system aims to transform the practice of medicine in Mexico through several initiatives, including an open publication of its quality and safety indicators."
+    "summary_en": "That health system aims to transform the practice of medicine in Mexico through several initiatives, including an open publication of its quality and safety indicators.",
+    "resumen": "TecSalud quiere poner al paciente en el centro: el sistema de salud impulsa la publicación abierta de sus indicadores de calidad y seguridad para transformar la práctica de la medicina en México con más transparencia."
   },
   {
     "title": "Aguinaldos en Jalisco crecerán 6.2%, por debajo del año pasado: Coparmex",
@@ -951,7 +965,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:34",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/12/13/675c5f6156b12.jpeg",
     "title_en": "Iguinaldos at Jalisco will grow 6.2%, under last year: Coparmex",
-    "summary_en": "The companies will give up 24694 million pesos to their workers but the lower generation of formal employment this year resulted in a lower growth rate than that of 2025."
+    "summary_en": "The companies will give up 24694 million pesos to their workers but the lower generation of formal employment this year resulted in a lower growth rate than that of 2025.",
+    "resumen": "Los aguinaldos en Jalisco crecerán 6.2 por ciento este año, por debajo del año pasado: las empresas entregarán 24,694 millones de pesos a sus trabajadores, aunque la menor generación de empleo formal frenó el ritmo de crecimiento, según Coparmex."
   },
   {
     "title": "Compresión de remuneraciones por salario mínimo desafía a las empresas",
@@ -962,7 +977,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:30",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/23/6b04d77b870fd.jpeg",
     "title_en": "Compression of minimum wage pay challenges companies",
-    "summary_en": "The increase to the minimum wage will deepen the wage compression in Mexico: 30% of companies have already reduced their tabulations. Specialists note increased costs, pressures on benefits and risks of inequality for workers."
+    "summary_en": "The increase to the minimum wage will deepen the wage compression in Mexico: 30% of companies have already reduced their tabulations. Specialists note increased costs, pressures on benefits and risks of inequality for workers.",
+    "resumen": "El aumento al salario mínimo está apretando las nóminas: el 30 por ciento de las empresas ya redujo categorías en sus tabuladores y los especialistas advierten mayores costos, presión sobre las prestaciones y riesgos de inequidad para los trabajadores."
   },
   {
     "title": "La SCJN avala el doble IVA a maquilas por productos que nunca salen de México, ¿revés para Samsung?",
@@ -973,7 +989,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:30",
     "image": "https://cdn-3.expansion.mx/dims4/default/cc6ffd6/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F47%2Ff2%2F50f8349a40128feb27bcbd262ec4%2Fscjn-doble-iva-maquiladoras-compras-retorno-virtual.jpeg",
     "title_en": "The SCJN pays double VAT to maquila for products that never leave Mexico, back for Samsung?",
-    "summary_en": "The Court found that the proceedings to register the return of products abroad did not remove fiscal obligations if the surrender of goods occurred at national level."
+    "summary_en": "The Court found that the proceedings to register the return of products abroad did not remove fiscal obligations if the surrender of goods occurred at national level.",
+    "resumen": "La Suprema Corte avaló el doble IVA a las maquiladoras por productos que nunca salen de México: el criterio señala que los trámites para registrar el retorno de productos al extranjero no eliminan las obligaciones fiscales cuando la entrega ocurre en territorio nacional."
   },
   {
     "title": "Amazon México está rematando el fabuloso Nintendo Switch Pro Controller para los regalos de Navidad 2026",
@@ -984,7 +1001,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:30",
     "image": "",
     "title_en": "Amazon Mexico Is Rekilling Fashionable Nintendo Switch Pro Controller for Christmas 2026 Gifts",
-    "summary_en": "The video games will surely be something that will come with the most gift at the Decompines. Also, with the manifold consoles that thousands of people bought at the offer season, it's inevitable that many people will have to buy some extra equipment. That's why next we'll talk about the irresistible promotion that offers..."
+    "summary_en": "The video games will surely be something that will come with the most gift at the Decompines. Also, with the manifold consoles that thousands of people bought at the offer season, it's inevitable that many people will have to buy some extra equipment. That's why next we'll talk about the irresistible promotion that offers...",
+    "resumen": "Si buscas regalos de Navidad, Amazon México remata el Nintendo Switch Pro Controller, un accesorio que muchos querrán tras comprar consolas en la temporada de ofertas."
   },
   {
     "title": "Suprema Corte fija la retención del IVA a empresas maquiladoras",
@@ -995,7 +1013,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:27",
     "image": "https://www.infobae.com/resizer/v2/CBZNPSDJB5EI5ONBLZ3DSCBLYU.jpg?auth=e47b8f10c2cbef757a2b1274eb392fef4fd635433612e6e5a7987528606c750c&smart=true&width=1920&height=1080",
     "title_en": "Supreme Court fixes VAT retention to maquiladora companies",
-    "summary_en": "The obligatory criterion indicates that disposal occurs within the country even if the property remains physically on national territory"
+    "summary_en": "The obligatory criterion indicates that disposal occurs within the country even if the property remains physically on national territory",
+    "resumen": "La Suprema Corte fijó el criterio obligatorio sobre la retención del IVA a las maquiladoras: la enajenación ocurre dentro del país aunque los bienes permanezcan físicamente en territorio nacional."
   },
   {
     "title": "Centrales camioneras en México: Grupo Senda alerta por concentración y prácticas monopólicas",
@@ -1019,7 +1038,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:17",
     "image": "https://www.infobae.com/resizer/v2/IVAV5TIJM5FS3JVFJ2YGPI2FEQ.jpg?auth=cc126fd72c9b26bf7cab7aa7113d1512c68c51b58e8e2731c2a95f2c6a8cfe6e&smart=true&width=1920&height=1080",
     "title_en": "That's an earthquake with a magnitude of 5.0 in Chiapas.",
-    "summary_en": "The National Sismological Service documented in real time all information related to this movement"
+    "summary_en": "The National Sismological Service documented in real time all information related to this movement",
+    "resumen": "Un sismo de magnitud 5.0 se registró en Chiapas y el Servicio Sismológico Nacional documentó en tiempo real toda la información del movimiento telúrico."
   },
   {
     "title": "Baja California registra sismo de 4.3 de intensidad en San Felipe",
@@ -1030,7 +1050,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:16",
     "image": "https://www.infobae.com/resizer/v2/IVAV5TIJM5FS3JVFJ2YGPI2FEQ.jpg?auth=cc126fd72c9b26bf7cab7aa7113d1512c68c51b58e8e2731c2a95f2c6a8cfe6e&smart=true&width=1920&height=1080",
     "title_en": "Baja California Record 4.3 Intensified Seism in San Felipe",
-    "summary_en": "The tremor happened at 04: 13, at a distance of 69 km from St. Philip and had a depth of 13.5 km"
+    "summary_en": "The tremor happened at 04: 13, at a distance of 69 km from St. Philip and had a depth of 13.5 km",
+    "resumen": "Baja California también tembló: un sismo de 4.3 de intensidad se registró en San Felipe a las 04:13 horas, a 69 kilómetros de distancia y con una profundidad de 13.5 kilómetros."
   },
   {
     "title": "Destaca Delfina Gómez baja de delitos en EdoMéx, durante celebración del Día del Policía Mexiquense",
@@ -1041,7 +1062,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:14",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b173d9695eb7.jpeg",
     "title_en": "Highlights Delfina Gomez's low crime at EdoMéx, during Mexico's police day",
-    "summary_en": ") Recognizes President Claudia Sheinbaum Pardo and the federal authorities for their coordinated work with respect to security, in operations such as Liberation, Retirement and Retirement."
+    "summary_en": ") Recognizes President Claudia Sheinbaum Pardo and the federal authorities for their coordinated work with respect to security, in operations such as Liberation, Retirement and Retirement.",
+    "resumen": "La gobernadora Delfina Gómez destacó la baja de delitos en el Estado de México durante la celebración del Día del Policía Mexiquense, y reconoció a la presidenta Claudia Sheinbaum y a las autoridades federales por el trabajo coordinado en operaciones como Liberación, Enjambre y Restitución."
   },
   {
     "title": "El precio del jitomate se dispara en Puebla por escasez, reporta Ceagro, sube hasta 300% el costo",
@@ -1052,7 +1074,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:14",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/01/07/677d5badb6445.jpeg",
     "title_en": "The price of the tomato is fired in Puebla because of shortages, reports Ceagro, up to 300% the cost",
-    "summary_en": "The president of the State Agricultural Council, Carlos Enrique Martínez and Rivera, recognized that \"the cost of this 18 to 20 pesos in local markets was fired\" in two weeks."
+    "summary_en": "The president of the State Agricultural Council, Carlos Enrique Martínez and Rivera, recognized that \"the cost of this 18 to 20 pesos in local markets was fired\" in two weeks.",
+    "resumen": "El jitomate se disparó en Puebla por escasez: su precio subió hasta 300 por ciento en dos semanas y rondaba entre 18 y 20 pesos en los mercados locales, según el Consejo Estatal Agropecuario."
   },
   {
     "title": "Nuevo salario mínimo alcanzará para comprar 20% más de la canasta básica",
@@ -1063,7 +1086,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:14",
     "image": "https://cdn-3.expansion.mx/dims4/default/f83d998/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Ff8%2F01%2Fe9132d7d4ea9a5ed2720310f0b57%2F10-201706061652394-92a4106.jpeg",
     "title_en": "New minimum wage will reach to buy 20% more of basic basket",
-    "summary_en": "The new minimum wage will be 10.589 pesos a month and 52.4% of the average wage registered at IMSS in October. The increase equals one fifth of an urban basic basket."
+    "summary_en": "The new minimum wage will be 10.589 pesos a month and 52.4% of the average wage registered at IMSS in October. The increase equals one fifth of an urban basic basket.",
+    "resumen": "El nuevo salario mínimo alcanzará para comprar 20 por ciento más de la canasta básica: será de 10,589 pesos al mes, el 52.4 por ciento del salario promedio registrado en el IMSS en octubre, y el aumento equivale a una quinta parte de una canasta básica urbana."
   },
   {
     "title": "CCE del Caribe advierte sobre impacto del aumento al salario mínimo en mipymes",
@@ -1074,7 +1098,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2022/10/28/66e4832b8ff5d.png",
     "title_en": "EC Caribbean warns about the impact of increased minimum wage in SMEs",
-    "summary_en": "The President of the Caribbean Coordinating Council fully agreed with the need to continue strengthening the purchasing power of workers but cautioned that it should be felt that SMEs face important challenges with regard to costs, profitability and competitiveness at Quintana Roo."
+    "summary_en": "The President of the Caribbean Coordinating Council fully agreed with the need to continue strengthening the purchasing power of workers but cautioned that it should be felt that SMEs face important challenges with regard to costs, profitability and competitiveness at Quintana Roo.",
+    "resumen": "El Consejo Coordinador del Caribe respalda que se fortalezca el poder adquisitivo de los trabajadores, pero advierte que el aumento al salario mínimo no debe perder de vista a las micro, pequeñas y medianas empresas, que enfrentan el mayor impacto."
   },
   {
     "title": "Beca Benito Juárez 2026: quiénes cobran del lunes 7 al viernes 11 de diciembre",
@@ -1085,7 +1110,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:05",
     "image": "https://www.infobae.com/resizer/v2/4IXND7EHUBASTIPJE3EKE24OUQ.png?auth=1bc80cf6057acd9ea190056407c8609026f489f38e7afbbb93bd422f04c2e548&smart=true&width=1536&height=1024",
     "title_en": "Benito Juárez 2026 Fellowship: Those charged from Monday 7 to Friday 11 December",
-    "summary_en": "The National Coordination of Welfare Fellowships has published and official schedule of bimestre novelre - December 2026"
+    "summary_en": "The National Coordination of Welfare Fellowships has published and official schedule of bimestre novelre - December 2026",
+    "resumen": "Ya hay calendario oficial para la Beca Benito Juárez: la Coordinación Nacional de Becas publicó quiénes cobran del lunes 7 al viernes 11 de diciembre, correspondientes al bimestre noviembre-diciembre 2026."
   },
   {
     "title": "La competencia que prometía la reforma energética se enfría y Pemex recupera terreno frente a BP, Shell y Repsol",
@@ -1096,7 +1122,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:57",
     "image": "https://cdn-3.expansion.mx/dims4/default/0e109d4/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F41%2F2b%2F8007791744ff80ac10cffbe3bf3f%2F4-gasolinera-shell-1034172-salida-mercado-shell-impreso.jpeg",
     "title_en": "The competition that challenges energy reform gets cold and pemex regains ground with BP, Shell and Repsol",
-    "summary_en": "The oil industry offers market conditions that place private importers at a disadvantage, such as wholesale sales discounts, and this leads gas companies to return to the pemex brand."
+    "summary_en": "The oil industry offers market conditions that place private importers at a disadvantage, such as wholesale sales discounts, and this leads gas companies to return to the pemex brand.",
+    "resumen": "La competencia que prometía la reforma energética se enfría y Pemex recupera terreno frente a BP, Shell y Repsol: la petrolera ofrece descuentos en ventas al mayoreo que dejan en desventaja a los importadores privados y atraen de vuelta a los gasolineros."
   },
   {
     "title": "Iniciativa Privada de Querétaro ve claroscuros en alza al salario mínimo en 2027",
@@ -1107,7 +1134,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:56",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/31/69559decea245.webp",
     "title_en": "Private Initiative of Queretaro sees clear rise to minimum wage by 2027",
-    "summary_en": "At an increased wage level, entrepreneurs from Queretaro propose incentives and reduce payroll tax."
+    "summary_en": "At an increased wage level, entrepreneurs from Queretaro propose incentives and reduce payroll tax.",
+    "resumen": "En Querétaro, la Iniciativa Privada ve claroscuros en el alza al salario mínimo para 2027 y plantea incentivos y reducir el impuesto sobre nóminas para enfrentar el aumento."
   },
   {
     "title": "Línea 3 del Metro CDMX podría cerrar más temprano durante obras de remodelación nocturnas",
@@ -1118,7 +1146,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:51",
     "image": "https://www.infobae.com/resizer/v2/FDSJY34HP5BC7GQ4ITWHENW6AA.jpg?auth=a6b4346c2f200b1e16025c7ec9fd2a07238ffb1871b4b3fac75f6f3cc1844173&smart=true&width=1920&height=1280",
     "title_en": "CDMX Metro line 3 could close earlier during night remodeling",
-    "summary_en": "The capital authorities discuss the construction plan for jobs at the University - Green Indians line and will avoid the prolonged closure of stations as happened at Line 1"
+    "summary_en": "The capital authorities discuss the construction plan for jobs at the University - Green Indians line and will avoid the prolonged closure of stations as happened at Line 1",
+    "resumen": "La Línea 3 del Metro de la Ciudad de México podría cerrar más temprano durante las obras de remodelación nocturnas: las autoridades analizan el plan para evitar un cierre prolongado de estaciones como ocurrió con la Línea 1."
   },
   {
     "title": "La construcción pierde empleo y producción durante el 2025",
@@ -1129,7 +1158,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:48",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/06/6a4c34efe6c1a.webp",
     "title_en": "The construction lost jobs and production during 2025",
-    "summary_en": "The production value of construction companies fell 13.7% per year, with a reduction of 10.6% for employed personnel and 13.1% for worked hours, according to Ineg"
+    "summary_en": "The production value of construction companies fell 13.7% per year, with a reduction of 10.6% for employed personnel and 13.1% for worked hours, according to Ineg",
+    "resumen": "La construcción cerró 2025 en números rojos: el valor de producción de las empresas constructoras cayó 13.7 por ciento anual, con una reducción de 10.6 por ciento en el personal ocupado y de 13.1 por ciento en las horas trabajadas, según el Inegi."
   },
   {
     "title": "Noroña no abandona a Rocha Moya: defiende su amistad pese a las acusaciones de EEEUU y revela dónde está el gobernador con licencia",
@@ -1153,7 +1183,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:46",
     "image": "https://www.infobae.com/resizer/v2/WQKD42X73BFLTIKIZSRAUSJ2RA.JPG?auth=c9e35fdfcdb375422f12ce233e9f414e693cea9028f0ed3ce60dd83669dcc500&smart=true&width=6000&height=3376",
     "title_en": "Father Filiberto Velásquez denounces attacks with drones linked to The New Michoacana Family in Guerrero",
-    "summary_en": "The priest came to the office of the Prosecutor to give a memory retrieved from one of the drones with recordings documenting the attacks"
+    "summary_en": "The priest came to the office of the Prosecutor to give a memory retrieved from one of the drones with recordings documenting the attacks",
+    "resumen": "El padre Filiberto Velásquez denunció ante la FGR los ataques con drones ligados a La Nueva Familia Michoacana en Guerrero y aportó una memoria recuperada de uno de los drones, con grabaciones que documentan los ataques."
   },
   {
     "title": "Precio del jitomate, al rojo vivo: se vende en más de 100 pesos el kilo y afecta economía familiar",
@@ -1164,7 +1195,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:42",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/04/17/69e28329da34c.jpeg",
     "title_en": "Jitomate price, to live red: more than 100 pesos a kilo and affects family economy",
-    "summary_en": "The Prophet found, at his place who's who's who's at prices, that the tomato's sales up to 109.5 pesos at the CDMX while at popular markets are about 55 to 80 pesos."
+    "summary_en": "The Prophet found, at his place who's who's who's at prices, that the tomato's sales up to 109.5 pesos at the CDMX while at popular markets are about 55 to 80 pesos.",
+    "resumen": "El precio del jitomate está al rojo vivo: se vende hasta en 109.5 pesos el kilo en la Ciudad de México, según Profeco, mientras que en mercados populares se comercializa entre 55 y 80 pesos, golpeando la economía familiar."
   },
   {
     "title": "México refuerza su presencia en el mercado estadounidense como principal proveedor de autopartes",
@@ -1175,7 +1207,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:40",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/12/6acd7ce46ce3e.jpeg",
     "title_en": "Mexico strengthens its presence in the US market as its leading autoparty provider",
-    "summary_en": "The INA estimates that production remains above the average value, as a result of market conduct in the US, in sales and production of vehicles."
+    "summary_en": "The INA estimates that production remains above the average value, as a result of market conduct in the US, in sales and production of vehicles.",
+    "resumen": "México refuerza su presencia en Estados Unidos como principal proveedor de autopartes: la Industria Nacional de Autopartes estima que la producción se mantenga por arriba del valor promedio, impulsada por las ventas y la producción de vehículos en ese mercado."
   },
   {
     "title": "¿Cómo protege el IPAB tu dinero en los bancos de México?",
@@ -1225,7 +1258,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:25",
     "image": "https://cdn-3.expansion.mx/dims4/default/6204b35/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F24%2F5d%2F21f372964411b0e1dc6afd3f56ee%2Fsalario-minimo-2027-albanileria.jpeg",
     "title_en": "Minimum Wage Tab 2027: Know best and worse paid jobs, according to Conasami",
-    "summary_en": "Carpentry, tile gluing, or petrol clearance are among the activities that will get a wage less than 400 pesos a day, according to the update of the minimum wage for next year."
+    "summary_en": "Carpentry, tile gluing, or petrol clearance are among the activities that will get a wage less than 400 pesos a day, according to the update of the minimum wage for next year.",
+    "resumen": "El tabulador de salarios mínimos 2027 ya se conoce: oficios como carpintería, pegado de azulejo o despacho de gasolina recibirán menos de 400 pesos al día, según la actualización de la Conasami."
   },
   {
     "title": "Aumento al salario mínimo 2027: ¿Cuánto debes pagar a las trabajadoras del hogar por día y al mes?",
@@ -1947,7 +1981,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:11",
     "image": "",
     "title_en": "The best dairy powder according to Profect: best brands for children",
-    "summary_en": "If you thought that walking through the corridors of the supermarket and choosing a milk powder - whether for your small or some recipe - was a simple task, you have to know that among so many presentations and brands, there are elements that are worth revising before buying them. To help you with his decision, his [...]"
+    "summary_en": "If you thought that walking through the corridors of the supermarket and choosing a milk powder - whether for your small or some recipe - was a simple task, you have to know that among so many presentations and brands, there are elements that are worth revising before buying them. To help you with his decision, his [...]",
+    "resumen": "¿Cuál es la mejor leche en polvo para los niños? Profeco revisó las marcas del mercado y estas son las ideales, con los elementos que vale la pena revisar antes de elegir entre tantas presentaciones."
   },
   {
     "title": "Aumento al salario mínimo 2027: empresarios piden incentivos fiscales y mayor productividad",
@@ -1958,7 +1993,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:09",
     "image": "",
     "title_en": "Increase to minimum wage 2027: entrepreneurs demand fiscal incentives and increased productivity",
-    "summary_en": "MÉXICO.- The increase to the minimum wage scheduled for 2027 opened up a new debate among representatives of the corporate sector: as well as supporting the increase, they feel that they have to review the taxes paid by workers so that they have full benefits. They also propose strengthening productivity and formal employment as a part..."
+    "summary_en": "MÉXICO.- The increase to the minimum wage scheduled for 2027 opened up a new debate among representatives of the corporate sector: as well as supporting the increase, they feel that they have to review the taxes paid by workers so that they have full benefits. They also propose strengthening productivity and formal employment as a part...",
+    "resumen": "El aumento al salario mínimo de 2027 abrió un nuevo debate: los empresarios respaldan el incremento, pero piden incentivos fiscales y mayor productividad, además de revisar los impuestos que pagan los trabajadores para que el aumento rinda más."
   },
   {
     "title": "El bisturí necesario: cómo la reforma a los seguros médicos corrige abusos y qué debe ajustar el Senado",
@@ -1969,7 +2005,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:58",
     "image": "https://www.eluniversal.com.mx/resizer/v2/XGEQ6VPHGRDNNFV6IHNO4EPJHQ.png?auth=ad5b676255d6279a6cd73573ca204aca4562c89bf0f8f788e1f06ceb149eb54f&smart=true&width=500",
     "title_en": "The necessary scalpel: how health insurance reform fixes abuses and what the Senate should adapt",
-    "summary_en": "Fifteen million insured require a halt to medical inflation. Transparency has scientific support. Portability requires technical adjustments. A road map to shield reform without dismantling it."
+    "summary_en": "Fifteen million insured require a halt to medical inflation. Transparency has scientific support. Portability requires technical adjustments. A road map to shield reform without dismantling it.",
+    "resumen": "Quince millones de asegurados exigen frenar la inflación médica: la reforma a los seguros médicos busca corregir abusos con transparencia y portabilidad, aunque todavía debe ajustar detalles técnicos en el Senado para no desmantelarla."
   },
   {
     "title": "El futuro del INE y el impacto del sistema de sobrerrepresentación en la era de la 4T",
@@ -1980,7 +2017,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:58",
     "image": "https://www.eluniversal.com.mx/resizer/v2/MPSXTNP67NFLRI2XSGHXPSSELU.png?auth=b7ffcddc9c74721196a3edcc6f3aae442906bb82ded841903626005fecea349f&smart=true&width=500",
     "title_en": "The future of the INE and the impact of an overrepresentation system on the 4T age",
-    "summary_en": "The dispute about the rules of power: between electoral transformation, the legislative majority and the autonomy of the institutions The discussion about the future of the National Electoral Institute (INE) and legislative overrepresentation has become one of the main issues of the dispute for political power in Mexico."
+    "summary_en": "The dispute about the rules of power: between electoral transformation, the legislative majority and the autonomy of the institutions The discussion about the future of the National Electoral Institute (INE) and legislative overrepresentation has become one of the main issues of the dispute for political power in Mexico.",
+    "resumen": "El futuro del INE y la sobrerrepresentación legislativa están en disputa: la discusión gira en torno a las reglas del poder, la mayoría legislativa y la autonomía de las instituciones en la era de la transformación electoral."
   },
   {
     "title": "Aseguran 96 animales en tienda de mascotas en Mérida: Profepa detectó estas anomalías",
@@ -1991,7 +2029,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:36",
     "image": "",
     "title_en": "They secure 96 animals at the pet tent in Mérida: Profepta spotted these anomalies",
-    "summary_en": "Profpa assured 96 copies of wildlife at an establishment related to the sale of animals, at Mérida, Yucatan, for irregularities in documentation to prove the legal origin of the animals as well as maltreatment and respect in some cases. On Monday, 7 December 2026, the federal office reported that [...]"
+    "summary_en": "Profpa assured 96 copies of wildlife at an establishment related to the sale of animals, at Mérida, Yucatan, for irregularities in documentation to prove the legal origin of the animals as well as maltreatment and respect in some cases. On Monday, 7 December 2026, the federal office reported that [...]",
+    "resumen": "Profepa aseguró 96 animales en una tienda de mascotas de Mérida, Yucatán, por irregularidades en la documentación para acreditar su origen legal y faltas al trato digno y respetuoso."
   },
   {
     "title": "Explosión de tanque de gas deja una mujer muerta en Matamoros, Tamaulipas",
@@ -2002,7 +2041,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:24",
     "image": "",
     "title_en": "Gas tank explosion leaves a dead woman at Matamoros, Tamaulipas",
-    "summary_en": "TAMAULIPAS.- A late-morning explosion at the model colony at Matamoros, Tamaulipas, left a woman homeless and caused material damage to local property and vehicles. According to Civil Protection of Matamoros, a high-capacity gas tank exploded at the place of [...]"
+    "summary_en": "TAMAULIPAS.- A late-morning explosion at the model colony at Matamoros, Tamaulipas, left a woman homeless and caused material damage to local property and vehicles. According to Civil Protection of Matamoros, a high-capacity gas tank exploded at the place of [...]",
+    "resumen": "Una explosión de un tanque de gas durante la madrugada en la colonia Modelo de Matamoros, Tamaulipas, dejó una mujer sin vida y causó daños materiales en inmuebles y vehículos de la zona, según Protección Civil."
   },
   {
     "title": "Brittany Zúñiga se convierte en la primera médica trans de Yucatán; celebra su titulación como cirujana",
@@ -2013,7 +2053,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:09",
     "image": "https://www.eluniversal.com.mx/resizer/v2/PMTQGGFKHFAGHPVWRYZF3SZYAM.jpg?auth=e3d1b6be2b39d328852237bfc4074e0fc0e61794a706b3cdf81edc399f14b396&smart=true&width=500",
     "title_en": "Brittany Zúñiga becomes Yucatan's first trans doctor and celebrates his degree as a surgeon",
-    "summary_en": "During her message, the doctor Zúñiga Carrillo emphasized the relevance of this accomplishment not only at the personal but also collective level"
+    "summary_en": "During her message, the doctor Zúñiga Carrillo emphasized the relevance of this accomplishment not only at the personal but also collective level",
+    "resumen": "Brittany Zúñiga se convirtió en la primera médica trans de Yucatán al titularse como cirujana, un logro que celebró como relevante no solo en lo personal, sino también en lo colectivo."
   },
   {
     "title": "Luis Miguel anuncia gira en 2027: Fechas en México y cuándo es la venta de boletos",
@@ -2024,7 +2065,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:05",
     "image": "",
     "title_en": "Luis Miguel Announces Tour in 2027: Dates in Mexico and When The Sale of Tickets",
-    "summary_en": "Luis Miguel's back with his new music and as we have known, his tour of Mexico, Latin America and the United States will take place next year. These are the dates of Luis Miguel's concerts in Mexico 2027 and what states will be visiting. Just a few days ago, the launch of \"Mi [...]"
+    "summary_en": "Luis Miguel's back with his new music and as we have known, his tour of Mexico, Latin America and the United States will take place next year. These are the dates of Luis Miguel's concerts in Mexico 2027 and what states will be visiting. Just a few days ago, the launch of \"Mi [...]",
+    "resumen": "Luis Miguel está de regreso: además de nueva música, en 2027 emprenderá una gira por México, Latinoamérica y Estados Unidos, y ya se conocen las fechas de sus conciertos en México y cuándo será la venta de boletos."
   },
   {
     "title": "Claudia Sheinbaum es la cuarta mujer más poderosa del mundo, según Forbes 2026",
@@ -2035,7 +2077,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:01",
     "image": "",
     "title_en": "Claudia Sheinbaum is the fourth most powerful woman in the world, according to Forbes 2026",
-    "summary_en": "MÉXICO.- Mexico's president, Claudia Sheinbaum, holds fourth place on the list of the 100 most powerful women in the world of 2026, that makes Forbes magazine. The mandataria appears after Sanae Takaichi, Prime Minister of Japan, Ursula von der Leyen, President of the European Commission and Giorgia Meloni, Prime Minister of [...]"
+    "summary_en": "MÉXICO.- Mexico's president, Claudia Sheinbaum, holds fourth place on the list of the 100 most powerful women in the world of 2026, that makes Forbes magazine. The mandataria appears after Sanae Takaichi, Prime Minister of Japan, Ursula von der Leyen, President of the European Commission and Giorgia Meloni, Prime Minister of [...]",
+    "resumen": "Claudia Sheinbaum es la cuarta mujer más poderosa del mundo, según Forbes 2026: la presidenta de México aparece detrás de Sanae Takaichi, primera ministra de Japón, en la lista de las 100 mujeres más poderosas."
   },
   {
     "title": "Chihuahua desplegará 300 policías por fiestas decembrinas; vigilarán carreteras, bancos y zonas comerciales",
@@ -2046,7 +2089,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:57",
     "image": "https://www.eluniversal.com.mx/resizer/v2/X5OCDZXNKNHB3GWZ4HN7HYJFSY.jpg?auth=0fd212f6c64256e7348ca2f3e53150f42f7a5b279aa21036914302613cc9c11f&smart=true&width=500",
     "title_en": "Chihuahua will deploy 300 police officers for Decompines and will monitor roads, banks and commercial areas",
-    "summary_en": "According to what was reported, the operation aims to avoid incidents in commercial, banking, tourism and roads"
+    "summary_en": "According to what was reported, the operation aims to avoid incidents in commercial, banking, tourism and roads",
+    "resumen": "Chihuahua desplegará 300 policías por las fiestas decembrinas para vigilar carreteras, bancos y zonas comerciales y evitar incidentes durante la temporada."
   },
   {
     "title": "Sheinbaum entra al top 4 de las mujeres más poderosas del mundo en 2026; primera ministra de Japón lidera lista de Forbes",
@@ -2057,7 +2101,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 16:55",
     "image": "https://www.eluniversal.com.mx/resizer/v2/3ONW52RHYZGHHBDW65BEQWZU4I.jpg?auth=c92ae7650010471f57516e1535bba2fa8c6f20c0648e9fcf47704b1ae38c94d3&smart=true&width=500",
     "title_en": "Sheinbaum enters top 4 of the most powerful women in the world by 2026, Prime Minister of Japan leading list of Forbes",
-    "summary_en": "Takaichi, Von der Leyen, Meloni and Sheinbaum became the first women to hold their respective jobs"
+    "summary_en": "Takaichi, Von der Leyen, Meloni and Sheinbaum became the first women to hold their respective jobs",
+    "resumen": "Claudia Sheinbaum entró al top 4 de las mujeres más poderosas del mundo en 2026, según Forbes: Takaichi, Von der Leyen, Meloni y Sheinbaum hicieron historia al convertirse en las primeras mujeres en ocupar sus respectivos cargos."
   },
   {
     "title": "Operativo en Sonora: aseguran cámaras de vigilancia por posible halconeo en 17 municipios",
