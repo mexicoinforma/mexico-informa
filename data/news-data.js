@@ -8,7 +8,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:35",
     "image": "",
     "title_en": "INE appoints Alejandro Andrade Jaimes at the head of the Federal Electoral Registry",
-    "summary_en": "MÉXICO.- The management of the area of the National Electoral Institute (INE) with responsibility for managing the Electoral headquarters and issuing the Voting Credit has a new responsibility. It's about Alejandro Andrade Jaimes, who assumed as his office manager of the Executive Board of the Federal Electoral Registry (RFE) last December 4. [...]"
+    "summary_en": "MÉXICO.- The management of the area of the National Electoral Institute (INE) with responsibility for managing the Electoral headquarters and issuing the Voting Credit has a new responsibility. It's about Alejandro Andrade Jaimes, who assumed as his office manager of the Executive Board of the Federal Electoral Registry (RFE) last December 4. [...]",
+    "resumen": "El INE designó a Alejandro Andrade Jaimes al frente del Registro Federal de Electores: la dirección del área del Instituto encargada de administrar el Padrón Electoral y emitir la Credencial para Votar tiene un nuevo responsable."
   },
   {
     "title": "Presidencia de la Corte podría no ser para Lenia Batres en 2027: Diputados van por corrección a la Reforma Judicial",
@@ -19,7 +20,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:33",
     "image": "https://www.infobae.com/resizer/v2/3CYTYZDGMVDK7GFF3JSZ62RBIQ.jpg?auth=ae716fb8a3a69fb1618ad87a997b5ad61c969ec8127d6f71b131adc1f419fff8&smart=true&width=1920&height=1280",
     "title_en": "The President of the Court may have been otherwise for Lenia Batres in 2027: Reforms of Reforms have been rectified by deputies",
-    "summary_en": "The initiative modifies Articles 94, 99 and 100 of the Constitution to replace current mechanisms without altering the popular choice of judges"
+    "summary_en": "The initiative modifies Articles 94, 99 and 100 of the Constitution to replace current mechanisms without altering the popular choice of judges",
+    "resumen": "La Presidencia de la Corte podría no ser para Lenia Batres en 2027: los diputados van por una corrección a la Reforma Judicial que modifica los artículos 94, 99 y 100 constitucionales para sustituir mecanismos actuales sin alterar la elección popular de juzgadores."
   },
   {
     "title": "Avanza remodelación de la Línea 3 del Metro CDMX: Congreso garantiza presupuesto",
@@ -30,7 +32,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:32",
     "image": "https://www.infobae.com/resizer/v2/F4BLDGPKEJFPTGBUQ3SLRVQR3M.jpg?auth=00e06e329ce9e85da4c79c39165cede83bd91cc535581d60d85db45a22c2a553&smart=true&width=1920&height=1145",
     "title_en": "Remodel of line 3 of the CDMX Metro: Congress guarantees budget",
-    "summary_en": "The complete remodeling will have an estimated cost of about 60 billion and will be in co-investment with the company that won the bid"
+    "summary_en": "The complete remodeling will have an estimated cost of about 60 billion and will be in co-investment with the company that won the bid",
+    "resumen": "Avanza la remodelación de la Línea 3 del Metro CDMX y el Congreso garantiza el presupuesto: la remodelación integral tendrá un costo estimado de casi 60 mil millones y será en coinversión con la empresa que ganó la licitación."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy martes 8 de diciembre: liberan Eje Central a la altura de Hidalgo y Tacuba",
@@ -54,7 +57,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:28",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/NbWVZ4eQivoD-72lQV1j8p-cfGY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/7FBWBI3FXNFKPEHGR3UL2G5RCA.jpeg",
     "title_en": "Profepa fine with 90,000 pesos to CFE for environmental pollution at the Nava thermoelectric",
-    "summary_en": "That first fine, about a million pesos, stemmed from the prolonged omission of the parastatal company by its failure to care for and remedy two accumulated environmental observations."
+    "summary_en": "That first fine, about a million pesos, stemmed from the prolonged omission of the parastatal company by its failure to care for and remedy two accumulated environmental observations.",
+    "resumen": "La Profepa multó con 900 mil pesos a la CFE por contaminación ambiental en la termoeléctrica de Nava: esta primera multa, cercana al millón de pesos, deriva de la omisión prolongada de la empresa paraestatal al no atender ni subsanar dos observaciones ambientales acumuladas."
   },
   {
     "title": "AMIA ya no espera que EU elimine aranceles a autos mexicanos: ‘Hay que ser realista’",
@@ -78,7 +82,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:25",
     "image": "https://www.eluniversal.com.mx/resizer/v2/FANLUTC735FHRNZKDYTHKQJKVY.png?auth=42c5ae43a212b044a2ce6c1f5cbfacabe77b6f8a2c6ffc6cc44fd4fbc588d504&smart=true&width=500",
     "title_en": "Beast Sister Juana Ines of the Cross 2026: How to upload your documents to get support at Edomex",
-    "summary_en": "Students from public schools in Mexico have until December 8 to complete their registration"
+    "summary_en": "Students from public schools in Mexico have until December 8 to complete their registration",
+    "resumen": "Beca Sor Juana Inés de la Cruz 2026: cómo subir tus documentos para obtener el apoyo en el Edomex. Estudiantes de escuelas públicas del Estado de México tienen hasta este 8 de diciembre para completar su registro."
   },
   {
     "title": "Sheinbaum rechaza injerencia extranjera antes de reunirse con Trump en el G20: ‘Provoca más violencia’",
@@ -89,7 +94,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:23",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/iq4tUDSRd9rgM3rR1cX3q2FVu0s=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/J37AVNGRKBGGHPT7U5VWVP7SEU.png",
     "title_en": "Sheinbaum rejects foreign interference before meeting with Trump at G20: 'Provocates more violence'",
-    "summary_en": "President Claudia Sheinbaum noted that drug use and illicit arms traffic fuel violence from organized crime in Mexico."
+    "summary_en": "President Claudia Sheinbaum noted that drug use and illicit arms traffic fuel violence from organized crime in Mexico.",
+    "resumen": "Sheinbaum rechazó la injerencia extranjera antes de reunirse con Trump en el G20: 'Provoca más violencia'. La presidenta señaló que el consumo de drogas en Estados Unidos y el tráfico ilegal de armas alimentan la violencia del crimen organizado en México."
   },
   {
     "title": "Morena acusa a la oposición de utilizar la defensa del INE para disputar espacios en 2027",
@@ -100,7 +106,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:22",
     "image": "https://www.infobae.com/resizer/v2/5G3W4AGAF5HLXPSH632R7LMLXY.jpg?auth=97f9a380f8d6513139a6a311ae052efe78c3583045a75afa96a93faed7693f5c&smart=true&width=2047&height=1175",
     "title_en": "Brunette accuses opposition of using INE defense to contest spaces by 2027",
-    "summary_en": "Ariadna Montiel minimized Marea's mobilization and unleashed an organization's response, accused the Morenist leadership of spreading a false photo"
+    "summary_en": "Ariadna Montiel minimized Marea's mobilization and unleashed an organization's response, accused the Morenist leadership of spreading a false photo",
+    "resumen": "Morena acusó a la oposición de utilizar la defensa del INE para disputar espacios en 2027: Ariadna Montiel minimizó la movilización de Marea Mexicana y desató una respuesta de la organización, que acusó a la dirigente morenista de difundir una fotografía falsa."
   },
   {
     "title": "Sigue el camino de Santa Claus hacia México en Santa Trucker; sorprende a los más pequeños con esta app",
@@ -111,7 +118,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:21",
     "image": "https://www.eluniversal.com.mx/resizer/v2/SDTTSUH2JNGO5MQKLEVTSVPP5Y.png?auth=a231df096c42ecc542deb5061d50960eb2c43cf99def628b34597b1d35680611&smart=true&width=500",
     "title_en": "Following the path of Santa Claus to Mexico at Santa Trucker, surprising the little ones with this app",
-    "summary_en": "This interactive experience created by Google is ideal to spread the Christmas spirit among the little ones at home with challenges and challenges"
+    "summary_en": "This interactive experience created by Google is ideal to spread the Christmas spirit among the little ones at home with challenges and challenges",
+    "resumen": "Sigue el camino de Santa Claus hacia México en Santa Trucker y sorprende a los más pequeños con esta app: esta experiencia interactiva creada por Google es ideal para contagiar el espíritu navideño entre los más pequeños del hogar, con juegos y retos."
   },
   {
     "title": "Activan Alerta Amarilla por frío en CDMX; prevén temperaturas de hasta 4 grados",
@@ -122,7 +130,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:16",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/29/69529fff59710.jpeg",
     "title_en": "They activate hot yellow alert at CDMX with temperatures up to 4 degrees",
-    "summary_en": "The temperature is expected to fall mainly by 6 mayors of the CDMX while there will be rain throughout the country."
+    "summary_en": "The temperature is expected to fall mainly by 6 mayors of the CDMX while there will be rain throughout the country.",
+    "resumen": "Activaron la Alerta Amarilla por frío en la CDMX y prevén temperaturas de hasta 4 grados: la temperatura disminuirá principalmente en seis alcaldías, mientras que habrá lluvias en el resto del país."
   },
   {
     "title": "Canciller Velasco llama a enfrentar cambio climático; \"es una oportunidad para construir economías resilientes y sostenibles\"",
@@ -133,7 +142,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:14",
     "image": "https://www.eluniversal.com.mx/resizer/v2/JS3DY2DJ5JCH7PDPOLG6NOQMRU.jpg?auth=dd9846829bf31a63069c743126eb2c30fb353b49e65ebd28e805e13f9e45f680&smart=true&width=500",
     "title_en": "Chancellor Velasco calls for climate change, \"an opportunity to build resilient and sustainable economies\"",
-    "summary_en": "At the opening of the 9th Meeting of the Parliamentary Network for Climate Change and Sustainability, she emphasized the climate policy of the Mexican government"
+    "summary_en": "At the opening of the 9th Meeting of the Parliamentary Network for Climate Change and Sustainability, she emphasized the climate policy of the Mexican government",
+    "resumen": "El canciller Velasco llamó a enfrentar el cambio climático: 'es una oportunidad para construir economías resilientes y sostenibles'. En la inauguración del 9° Encuentro de la Red Parlamentaria de Cambio Climático y Sostenibilidad, destacó la política climática del gobierno de México."
   },
   {
     "title": "IMSS: cuánto cuesta una consulta en sus clínicas si no eres derechohabiente",
@@ -144,7 +154,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:13",
     "image": "https://www.infobae.com/resizer/v2/BI5XLH5QNFBGROABCFJ2HBI6RE.JPG?auth=7b53c962f384fc9c0e269d0e8ed51760931e12669ac52e420d9400ecb5a68a92&smart=true&width=3450&height=2250",
     "title_en": "IMSS: how much an office at his clinics costs if you aren't right",
-    "summary_en": "Not only state workers have access to this service"
+    "summary_en": "Not only state workers have access to this service",
+    "resumen": "IMSS: cuánto cuesta una consulta en sus clínicas si no eres derechohabiente. No solo los trabajadores del estado pueden acceder a este servicio."
   },
   {
     "title": "Defensa ‘llama a la caballería’: Ejército recibirá asesoramiento para mejorar Tren Maya, AIFA y Mexicana",
@@ -168,7 +179,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:12",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2017/10/20/66e94c23de6bf.jpeg",
     "title_en": "Cancún airport drops 5.8% and loses 1.5 million passengers as of November 2026",
-    "summary_en": "According to ASUR's report, the terminal mobilized 25 million passengers in the first 11 months of 2026 versus the previous year. The decline was mainly driven by the international market, with a contraction of 6.6%."
+    "summary_en": "According to ASUR's report, the terminal mobilized 25 million passengers in the first 11 months of 2026 versus the previous year. The decline was mainly driven by the international market, with a contraction of 6.6%.",
+    "resumen": "El Aeropuerto de Cancún cae 5.8% y pierde 1.5 millones de pasajeros a noviembre de 2026: de acuerdo con el reporte de ASUR, la terminal movilizó 25.09 millones de viajeros en los primeros once meses de 2026 frente al año previo, con el retroceso impulsado principalmente por el mercado internacional."
   },
   {
     "title": "Desde Sinaloa, Sheinbaum cuestiona la injerencia extranjera y defiende la soberanía nacional",
@@ -179,7 +191,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:10",
     "image": "https://www.infobae.com/resizer/v2/ZTAHMPTAVZHFRPTM4AVOU66FTY.jpg?auth=e684b156b416fd25b1b8c8b294f2ca89ad490197b5140c5b13a9ebd3fa1860ad&smart=true&width=1706&height=1034",
     "title_en": "From Sinaloa, Sheinbaum challenges foreign interference and challenges national sovereignty",
-    "summary_en": "The words of the President of Mexico are given prior to the G20 meeting, where a trade agreement with Donald Trump is to be signed"
+    "summary_en": "The words of the President of Mexico are given prior to the G20 meeting, where a trade agreement with Donald Trump is to be signed",
+    "resumen": "Desde Sinaloa, Sheinbaum cuestionó la injerencia extranjera y defendió la soberanía nacional, previo a la reunión del G20, donde se espera la firma de un acuerdo comercial con Donald Trump."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy martes 8 de diciembre? Línea 8 del STC con retrasos de hasta media hora",
@@ -216,7 +229,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:08",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/17/6afbf69acfdb5.jpeg",
     "title_en": "Economy of Queretaro grows 1.3% in 2025 driven by services and construction",
-    "summary_en": "According to Inegi, the State's Gross Internal Product reached 632 billion pesos at constant values. The advance was led by dynamic professional and financial services and primary activities, beyond the national average."
+    "summary_en": "According to Inegi, the State's Gross Internal Product reached 632 billion pesos at constant values. The advance was led by dynamic professional and financial services and primary activities, beyond the national average.",
+    "resumen": "La economía de Querétaro crece 1.3% en 2025 impulsada por los servicios y la construcción: de acuerdo con el Inegi, el Producto Interno Bruto estatal alcanzó los 632 mil 899 millones de pesos en valores constantes, con el avance liderado por el dinamismo en los servicios profesionales y financieros."
   },
   {
     "title": "Continúa la mala calidad del aire en la CDMX: la CAMe mantiene la contingencia ambiental este martes",
@@ -227,7 +241,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:06",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/03/11/69b1ac94819fd.jpeg",
     "title_en": "The bad air quality at the CDMX continues: the Caime keeps up the environmental contingency this Tuesday",
-    "summary_en": "The Megalópolis Environmental Commission detailed that this environmental condition is because throughout this Tuesday, the Valle de México has been held under the effect of a stationary anti-cyclonic circulation, involving low and medium troposphere levels."
+    "summary_en": "The Megalópolis Environmental Commission detailed that this environmental condition is because throughout this Tuesday, the Valle de México has been held under the effect of a stationary anti-cyclonic circulation, involving low and medium troposphere levels.",
+    "resumen": "Continúa la mala calidad del aire en la CDMX: la CAMe mantiene la contingencia ambiental este martes, porque el Valle de México se ha mantenido bajo el efecto de una circulación anticiclónica estacionada."
   },
   {
     "title": "Sonora reanudará la exportación de ganado a EEUU a partir del 10 de diciembre",
@@ -238,7 +253,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:04",
     "image": "https://www.infobae.com/resizer/v2/IC7VREZQU5FLTN46N3TZK6UJR4.jpg?auth=4073e0dded5bf6f3bc2eca55c173ea5dd035811188c80074958edc0c82fcb0a8&smart=true&width=1920&height=1080",
     "title_en": "Sonora will resume export of cattle to the US as of December 10",
-    "summary_en": "Good news for the entity's winners after the quarantine that stopped shipments to the American Union has been put back"
+    "summary_en": "Good news for the entity's winners after the quarantine that stopped shipments to the American Union has been put back",
+    "resumen": "Sonora reanudará la exportación de ganado a Estados Unidos a partir del 10 de diciembre: buenas noticias para los ganaderos de la entidad, luego de que ha quedado atrás la cuarentena que frenó los envíos hacia la Unión Americana."
   },
   {
     "title": "DEA celebra ratificación de condena contra Genaro García Luna en Estados Unidos",
@@ -249,7 +265,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:04",
     "image": "",
     "title_en": "DEA celebrates conviction ratification against Genaro García Luna in Estados Unidos",
-    "summary_en": "MÉXICO.- Terry Cole, head of the U.S. anti-drug agency (DEA), emphasized his ratification of his sentence against Genaro García Luna, former public security secretary of Mexico, for his collaboration with the Sinaloa cartel for bribes. Cole published at X: \"HISTORIC! The EU TRIBUNAL has ratified the 38-year conviction [...]"
+    "summary_en": "MÉXICO.- Terry Cole, head of the U.S. anti-drug agency (DEA), emphasized his ratification of his sentence against Genaro García Luna, former public security secretary of Mexico, for his collaboration with the Sinaloa cartel for bribes. Cole published at X: \"HISTORIC! The EU TRIBUNAL has ratified the 38-year conviction [...]",
+    "resumen": "La DEA celebró la ratificación de la condena contra Genaro García Luna en Estados Unidos: Terry Cole, jefe de la agencia antidrogas, destacó la ratificación de la sentencia contra el exsecretario de Seguridad Pública de México, por colaborar con el Cártel de Sinaloa."
   },
   {
     "title": "Alzas de hasta 86.1% en los servicios del IMSS en 2027",
@@ -260,7 +277,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:55",
     "image": "",
     "title_en": "Highes up to 86.1% in IMSS services by 2027",
-    "summary_en": "The new costs of IMSS services will come into place as at 1 January 2027, including up to 86.1% increases and 15.7% reductions."
+    "summary_en": "The new costs of IMSS services will come into place as at 1 January 2027, including up to 86.1% increases and 15.7% reductions.",
+    "resumen": "Alzas de hasta 86.1% en los servicios del IMSS en 2027: el 1 de enero entrarán los nuevos costos, que incluyen aumentos de hasta el 86.1% y reducciones de 15.7% máximo."
   },
   {
     "title": "Se extiende la Contingencia Ambiental en el Valle de México: se mantiene Doble Hoy No Circula para el 9 de diciembre",
@@ -284,7 +302,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:52",
     "image": "https://www.infobae.com/resizer/v2/PF5OL7NMPNENDE7USLDXEV6SCU.png?auth=32268ac8e22e2be1d2cde5f95b847daaa63a7613cba42c184d371dadb3e7ecb9&smart=true&width=2752&height=1536",
     "title_en": "Hugo Sánchez says good-bye to his dream of leading the Mexican Team: \"They didn't trust me.\"",
-    "summary_en": "The \"Golden Boy\" believes his opportunity ended and regrets that his project did not get continuity among South Africa's 2010, Brazil 2014 and Russia 2018 worlds"
+    "summary_en": "The \"Golden Boy\" believes his opportunity ended and regrets that his project did not get continuity among South Africa's 2010, Brazil 2014 and Russia 2018 worlds",
+    "resumen": "Hugo Sánchez le dice adiós al sueño de dirigir a la Selección Mexicana: 'No confiaron en mí'. El 'Niño de Oro' considera que su oportunidad terminó y lamenta que su proyecto no recibiera continuidad entre los Mundiales de Sudáfrica 2010, Brasil 2014 y Rusia 2018."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy martes 8 de diciembre:",
@@ -308,7 +327,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:46",
     "image": "",
     "title_en": "CNDH warns about the environmental impact of artificial intelligence",
-    "summary_en": "MÉXICO.- The growth of artificial intelligence also challenges both environmental and human rights challenges. The National Commission for Human Rights (CNDH) noted that this technology can have serious repercussions for people and communities as a result of excessive water consumption and air pollution and found it necessary to..."
+    "summary_en": "MÉXICO.- The growth of artificial intelligence also challenges both environmental and human rights challenges. The National Commission for Human Rights (CNDH) noted that this technology can have serious repercussions for people and communities as a result of excessive water consumption and air pollution and found it necessary to...",
+    "resumen": "La CNDH advirtió sobre el impacto ambiental de la inteligencia artificial: el crecimiento de esta tecnología también plantea desafíos ambientales y de derechos humanos, y puede generar afectaciones."
   },
   {
     "title": "Mexicanos reaccionan al primer vistazo de Voldemort en la nueva serie de Harry Potter: en qué escena aparecerá",
@@ -319,7 +339,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:39",
     "image": "https://www.infobae.com/resizer/v2/LPA7A5IQ3VH57EWQZ2KH5I4DBE.png?auth=f274fc1e285408dbd1521880548b27f2a37dfe94691d9e0fa0dc7400ffc16702&smart=true&width=1660&height=933",
     "title_en": "Mexicans React to Voldemort's First View at Harry Potter's New Series: What Scene will appear",
-    "summary_en": "The followers of Rowling's work finally had an advance from the Dark Lord for the HBO show"
+    "summary_en": "The followers of Rowling's work finally had an advance from the Dark Lord for the HBO show",
+    "resumen": "Los mexicanos reaccionaron al primer vistazo de Voldemort en la nueva serie de Harry Potter: los seguidores de la obra de Rowling por fin tuvieron un adelanto del Señor Tenebroso para el show de HBO."
   },
   {
     "title": "¿Miércoles de Doble Hoy No Circula? Calidad del aire está ‘puerca’ en Benito Juárez y Coyoacán",
@@ -343,7 +364,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:38",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/cWkjCSgGFgt79WvaXRi3ZtdsWSo=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/CQC6TR4GZJDTNFW4QDAJQIPVNM.jpg",
     "title_en": "Who's Juan Montes de Oca, Michelle's ex-husband, who's looking for a contest in Valle de Bravo for Brunette?",
-    "summary_en": "It was in 2017 that Montes de Oca joined the ranks of Morena and at Valle de Bravo he's known as an entrepreneur. He was also an honorary president of DIF."
+    "summary_en": "It was in 2017 that Montes de Oca joined the ranks of Morena and at Valle de Bravo he's known as an entrepreneur. He was also an honorary president of DIF.",
+    "resumen": "¿Quién es Juan Montes de Oca, exesposo de Michelle 'N', que busca candidatura en Valle de Bravo por Morena? En 2017 Montes de Oca se unió a las filas de Morena y en Valle de Bravo es conocido como un empresario; también fue presidente honorífico del DIF."
   },
   {
     "title": "Ni China ni Canadá: México paga menos aranceles a EU desde los nuevos gravámenes de Trump",
@@ -354,7 +376,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:38",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/cmkabNxgtW6ZGpC8mP3xu7lTzXQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/TIMGD7CZ2ZGWBENIUWTR6LN434.jpg",
     "title_en": "Neither China nor Canada: Mexico pays less tariffs to US since new Trump charges",
-    "summary_en": "Mexico reduced its export prices to 2.7% as of October 2026, its lowest level since 2025."
+    "summary_en": "Mexico reduced its export prices to 2.7% as of October 2026, its lowest level since 2025.",
+    "resumen": "Ni China ni Canadá: México paga menos aranceles a Estados Unidos desde los nuevos gravámenes de Trump. México redujo a 2.7% el arancel efectivo de sus exportaciones a Estados Unidos en octubre de 2026, su nivel más bajo desde 2025."
   },
   {
     "title": "Se mantiene Fase 1 de contingencia ambiental en el Valle de México; persiste mala calidad del aire",
@@ -365,7 +388,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:35",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ORUVR33INJBSZM2EM32VWFFHME.jpg?auth=a0c55fc4563ed80b111d04e0077431e997b81b2329969fb0e0e4389d32f6218b&smart=true&width=500",
     "title_en": "Environmental contingency phase 1 remains in the Valle de México and bad air quality remains",
-    "summary_en": "Environmental authorities maintain measures to reduce pollutant exposure"
+    "summary_en": "Environmental authorities maintain measures to reduce pollutant exposure",
+    "resumen": "Se mantiene la Fase 1 de contingencia ambiental en el Valle de México y persiste la mala calidad del aire: las autoridades ambientales mantienen las medidas para reducir la exposición a contaminantes."
   },
   {
     "title": "Nueva York refuerza seguridad en metro tras asesinato de cocinero chino; amplía despliegue de la Guardia Nacional",
@@ -376,7 +400,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:34",
     "image": "https://www.eluniversal.com.mx/resizer/v2/LWCZWED52RAMVKPNQC6WZVTHU4.jpeg?auth=8eace0fc37dc10394f879c4dfab1ccfbb4d50e01a346b2276f82b5b2d62a3427&smart=true&width=500",
     "title_en": "New York strengthens metro security after murder of Chinese cook and Expands National Guard Deployment",
-    "summary_en": "Kathy Hochul announced that she will extend police presence to 200 stations and prepare 300 other elements"
+    "summary_en": "Kathy Hochul announced that she will extend police presence to 200 stations and prepare 300 other elements",
+    "resumen": "Nueva York reforzó la seguridad en el metro tras el asesinato de un cocinero chino y amplió el despliegue de la Guardia Nacional: Kathy Hochul anunció que extenderá la presencia de efectivos a 200 estaciones y preparará a otros 300 elementos."
   },
   {
     "title": "Otra explosión en la Línea 1 del Metro CDMX provoca el desalojo de usuarios en San Lázaro",
@@ -387,7 +412,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:34",
     "image": "https://www.infobae.com/resizer/v2/ZNQGMSOWNZFCLCY6J3BKRJQBZA.jpg?auth=35de6081e86f865616038e61ac9c823f4ab6b9b7eb4ee2dd6cbb47687c4083c3&smart=true&width=1920&height=1080",
     "title_en": "Another explosion at Line 1 of the CDMX Metro leads to the eviction of users at San Lazaro",
-    "summary_en": "SSC personnel evicted passengers from the station from the presence of smoke, and the service took a few minutes to re-established"
+    "summary_en": "SSC personnel evicted passengers from the station from the presence of smoke, and the service took a few minutes to re-established",
+    "resumen": "Otra explosión en la Línea 1 del Metro CDMX provocó el desalojo de usuarios en San Lázaro: personal de la SSC desalojó a los pasajeros de la estación por la presencia de humo, y el servicio tardó unos minutos en restablecerse."
   },
   {
     "title": "Nochebuena: ¿es seguro comer esta flor?",
@@ -398,7 +424,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:32",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b1877680afe8.webp",
     "title_en": "Christmas Eve: Is it safe to eat this flower?",
-    "summary_en": "Although its toxicity is lower than widely believed, Christmas flower is not recommended for human consumption. Mexican researchers have studied their food potential."
+    "summary_en": "Although its toxicity is lower than widely believed, Christmas flower is not recommended for human consumption. Mexican researchers have studied their food potential.",
+    "resumen": "Nochebuena: ¿es seguro comer esta flor? Aunque su toxicidad es menor de lo que popularmente se cree, la flor de nochebuena no está recomendada para el consumo humano, e investigadores mexicanos han estudiado su potencial alimentario."
   },
   {
     "title": "Cuál es la calidad del aire en CDMX este 8 de diciembre",
@@ -409,7 +436,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:31",
     "image": "https://www.infobae.com/resizer/v2/5O4OAWENAZBZFNMGZAMUR5XWAA.jpg?auth=e4de4dedfd6d92e40494d027e056706c79dd31ce1cfb41cd5b12af9f27b43e3f&smart=true&width=1456&height=816",
     "title_en": "What's the air quality at CDMX this December 8",
-    "summary_en": "The report of the state of oxygen is published every hour and daily by the Atmospheric Monitoring Unit of the capital of the country"
+    "summary_en": "The report of the state of oxygen is published every hour and daily by the Atmospheric Monitoring Unit of the capital of the country",
+    "resumen": "Cuál es la calidad del aire en la CDMX este 8 de diciembre: el reporte del estado del oxígeno es publicado cada hora y diariamente por la Dirección de Monitoreo Atmosférico de la capital del país."
   },
   {
     "title": "Última oportunidad del año para comprar una Nintendo Switch 2 en menos de 7,999 pesos y con entrega antes de Navidad 2026",
@@ -420,7 +448,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:30",
     "image": "",
     "title_en": "Last opportunity of the year to buy a Nintendo Switch 2 at less than 7.999 pesos and with delivery before Christmas 2026",
-    "summary_en": "It's no secret to anyone that the video game department will be one of the best selling and requested for Christmas 2026 gifts. To this end, we cannot put aside what is, for many, the most currently desired console: Nintendo Switch 2. Well, today Amazon Mexico has good news for you, as it now offers a 30% coupon of..."
+    "summary_en": "It's no secret to anyone that the video game department will be one of the best selling and requested for Christmas 2026 gifts. To this end, we cannot put aside what is, for many, the most currently desired console: Nintendo Switch 2. Well, today Amazon Mexico has good news for you, as it now offers a 30% coupon of...",
+    "resumen": "Última oportunidad del año para comprar una Nintendo Switch 2 en menos de 7,999 pesos y con entrega antes de Navidad 2026: el departamento de videojuegos será uno de los más vendidos y solicitados para los regalos de Navidad."
   },
   {
     "title": "México podría bajar hasta cuatro pesos el litro de gasolina con bioetanol de caña: hay azúcar de sobra, falta que Pemex dé el siguiente paso",
@@ -431,7 +460,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:30",
     "image": "",
     "title_en": "Mexico could lower up to four pesos a liter of petrol with cane bioethanol: there's plenty of sugar, pemex's missing from next step",
-    "summary_en": "Mexico imports a good share of the components that it needs to produce gasoline, but it has a resource that could help it spend less and leave the sugarcane fields. Bioethanol could reduce the cost of every liter of fuel to up to four pesos. The problem is that turning surplus sugar into fuel requires something quite..."
+    "summary_en": "Mexico imports a good share of the components that it needs to produce gasoline, but it has a resource that could help it spend less and leave the sugarcane fields. Bioethanol could reduce the cost of every liter of fuel to up to four pesos. The problem is that turning surplus sugar into fuel requires something quite...",
+    "resumen": "México podría bajar hasta cuatro pesos el litro de gasolina con bioetanol de caña: hay azúcar de sobra. México importa buena parte de los componentes que necesita para producir gasolina, pero el bioetanol podría reducir hasta cuatro pesos el litro."
   },
   {
     "title": "Congreso CDMX avala garantía por casi 60 mil mdp para rehabilitación de L3 del Metro; pagos se extenderán hasta 2046",
@@ -442,7 +472,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:29",
     "image": "https://www.eluniversal.com.mx/resizer/v2/K4XIZT5IZVDEBIEVAVZAIOUGBI.jpg?auth=1087e49a5c3c2930c40db60d9d3290fe0d252e019c1c81bab324909bbe0579ab&smart=true&width=500",
     "title_en": "CDMX Congress guarantees for about 60,000 mdp for Rehab of L3 from Metro and will extend up to 2046",
-    "summary_en": "Ms Valentin Batres detailed that this authorisation is limited exclusively to the guarantee of payment of that amount as the regular source of payment will be the resources of Metro itself"
+    "summary_en": "Ms Valentin Batres detailed that this authorisation is limited exclusively to the guarantee of payment of that amount as the regular source of payment will be the resources of Metro itself",
+    "resumen": "El Congreso CDMX avaló una garantía por casi 60 mil mdp para la rehabilitación de la L3 del Metro, con pagos que se extenderían hasta 2046: la diputada Valentina Batres detalló que esta autorización se limita exclusivamente a la garantía del pago de ese monto, pues la fuente ordinaria de pago serán los recursos del propio Metro."
   },
   {
     "title": "Así operaba presunta red de despojo de viviendas en CDMX: Usaban documentos falsos y perros agresivos",
@@ -453,7 +484,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:29",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/i6smIyQuZnKQYcJPbRT4VzJ2m70=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3GOXVECV4FCIPOOEN5EJKOJVYQ.png",
     "title_en": "That's how they operated an alleged network of housing offsetting at CDMX: they used false documents and aggressive dogs",
-    "summary_en": "The CDMX public prosecutor's office secured a property located at the Rome colony, where a crime group related to offal allegedly operated."
+    "summary_en": "The CDMX public prosecutor's office secured a property located at the Rome colony, where a crime group related to offal allegedly operated.",
+    "resumen": "Así operaba una presunta red de despojo de viviendas en la CDMX: usaban documentos falsos y perros agresivos. La fiscalía aseguró un inmueble ubicado en la colonia Roma, donde presuntamente operaba un grupo delictivo relacionado con el despojo."
   },
   {
     "title": "La DEA celebra condena de Genaro García Luna y promete desmantelar todas las redes criminales",
@@ -503,7 +535,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:20",
     "image": "",
     "title_en": "More than 350,000 people used Va and Ven to go to the Xmatkuil fair 2026",
-    "summary_en": "MÉRID.- The public transport system Va and Ves mobilized more than 350,000 passengers during the 25-day Yucatan Xmatkuil Feria 2026, using the special transport service that operated from 6 to 30 November. According to information from the Yucatan Transport Agency (ATY), for [...]"
+    "summary_en": "MÉRID.- The public transport system Va and Ves mobilized more than 350,000 passengers during the 25-day Yucatan Xmatkuil Feria 2026, using the special transport service that operated from 6 to 30 November. According to information from the Yucatan Transport Agency (ATY), for [...]",
+    "resumen": "Más de 350 mil personas usaron Va y Ven para ir a la Feria Xmatkuil 2026: el sistema de transporte público movilizó a más de 350 mil pasajeros durante los 25 días de actividades de la feria, mediante un servicio especial de transporte."
   },
   {
     "title": "Tulum pierde más vuelos: Mexicana se suma a las aerolíneas que reducen su oferta desde el AIFA",
@@ -514,7 +547,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:19",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/UebZBhXPGr86ti9cS1HjpcrlYoo=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/W6GHJUARURCT3NUD5CIHPWY7SU.jpeg",
     "title_en": "Tulum misses more flights: Mexican adds to airlines that reduce their offer from AIFA",
-    "summary_en": "Mexican will reduce 14.7 percent of its flights from Aifa to Tulum between November 2026 and January 2027."
+    "summary_en": "Mexican will reduce 14.7 percent of its flights from Aifa to Tulum between November 2026 and January 2027.",
+    "resumen": "Tulum pierde más vuelos: Mexicana se suma a las aerolíneas que reducen su oferta desde el AIFA. Mexicana reducirá 14.7 por ciento sus vuelos desde el AIFA hacia Tulum entre noviembre de 2026 y enero de 2027."
   },
   {
     "title": "(VIDEO) El Malilla acudió a macromódulo e hizo fila para sacar su licencia para conducir permanente",
@@ -525,7 +559,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:18",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/m_DSKq6HfUzRRMMzZlSU8307VfE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OUTYPG76RBEV5ASJXYEVLCYRTU.jpg",
     "title_en": "(VIDEO) The Malilla went to macronodule and tipped up to get his license to drive permanently",
-    "summary_en": "The Mill went to the weapons room's macronodule to process his permanent CDMX license. He's aware of the cost, the requirements and the schedules."
+    "summary_en": "The Mill went to the weapons room's macronodule to process his permanent CDMX license. He's aware of the cost, the requirements and the schedules.",
+    "resumen": "(VIDEO) El Malilla acudió a un macromódulo e hizo fila para sacar su licencia para conducir permanente: acudió al macromódulo de la Sala de Armas para tramitar su licencia permanente en CDMX. Conoce el costo, los requisitos y los horarios."
   },
   {
     "title": "Peso mexicano registra cuarta caída consecutiva frente al dólar; pierde 1.80% en su racha negativa",
@@ -536,7 +571,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:17",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/08/13/689d15073c688.jpeg",
     "title_en": "Mexican peso record fourth consecutive fall against the dollar and lose 1.80% at its negative streak",
-    "summary_en": "The weight spread its fall for a fourth consecutive day and hit a new minimum year, at a market that's leading for Fed's announcement."
+    "summary_en": "The weight spread its fall for a fourth consecutive day and hit a new minimum year, at a market that's leading for Fed's announcement.",
+    "resumen": "El peso mexicano registra su cuarta caída consecutiva frente al dólar y pierde 1.80% en su racha negativa: extendió su caída por una cuarta jornada consecutiva y tocó un nuevo mínimo anual, en un mercado que se alista para el anuncio de la Fed."
   },
   {
     "title": "Hoy No Circula del miércoles en CDMX y Edomex",
@@ -547,7 +583,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:17",
     "image": "https://www.infobae.com/resizer/v2/BTJY6JAKQRDMVPHGMG7KNLGXBE.jpg?auth=8b1f90aaf1a1b406ae304098b6739aa8dc37f73b16050d1e6897996b0d049c32&smart=true&width=1920&height=1080",
     "title_en": "Today No Wednesday Circulates at CDMX and Edomex",
-    "summary_en": "Are you going to drive in Mexico City and its conurban area as well as in the valleys of Toluca and Santiago Tianguistenco? Czech here what cars are covered by the car restriction program and prevents a fine"
+    "summary_en": "Are you going to drive in Mexico City and its conurban area as well as in the valleys of Toluca and Santiago Tianguistenco? Czech here what cars are covered by the car restriction program and prevents a fine",
+    "resumen": "Hoy No Circula del miércoles en la CDMX y el Edomex: si vas a manejar en la Ciudad de México y su zona conurbada, así como en los valles de Toluca y de Santiago Tianguistenco, checa aquí cuáles son los automóviles contemplados en el programa de restricción vehicular."
   },
   {
     "title": "Entregan vehículos tácticos a policías de Mazatlán; \"fortalecer es indispensable para que seguridad perdure\": Harfuch",
@@ -558,7 +595,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:16",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ILQ5WLCEA5FODEQF6MITJ4JE7Q.jpg?auth=88b293343e821d7b00d83dda72755ebac97625fbd5aa82d8ed7b215c181491b2&smart=true&width=500",
     "title_en": "They give tactical vehicles to police from Mazatlan and \"strengthening is necessary for security to last\": Harface",
-    "summary_en": "The Secretary of Security and Civil Protection expressed his recognition to police elements and remarked that they \"have the support of the Armed Forces.\""
+    "summary_en": "The Secretary of Security and Civil Protection expressed his recognition to police elements and remarked that they \"have the support of the Armed Forces.\"",
+    "resumen": "Entregaron vehículos tácticos a policías de Mazatlán: 'fortalecer es indispensable para que seguridad perdure', dijo Harfuch. El secretario de Seguridad y Protección Ciudadana expresó su reconocimiento a elementos policíacos y comentó que 'cuentan con el apoyo de las fuerzas armadas'."
   },
   {
     "title": "Euro hoy en México: cotización de cierre del 8 de diciembre",
@@ -569,7 +607,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:16",
     "image": "https://www.infobae.com/resizer/v2/SECPEQ3UEBEPTO5YTGXHZONXVI.jpg?auth=a60350129f91e378d96790852b7884fc2c37d962671cef376b5cbfad9b031a16&smart=true&width=1920&height=1080",
     "title_en": "Euro today in Mexico: closing quote of December 8",
-    "summary_en": "That was the conduct of the main European currency during the final minutes of the sitting"
+    "summary_en": "That was the conduct of the main European currency during the final minutes of the sitting",
+    "resumen": "Euro hoy en México: cotización de cierre del 8 de diciembre. Este fue el comportamiento de la principal moneda europea durante los últimos minutos de la sesión."
   },
   {
     "title": "Sheinbaum reivindica autoridad del Estado en seguridad; rechaza injerencia extranjera y control criminal de gobiernos",
@@ -580,7 +619,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:15",
     "image": "https://www.eluniversal.com.mx/resizer/v2/YDLNNP2SPRGH7AFAJ3IGB4TM4I.jpg?auth=7e688eb54c7287fbbe45d42ab4fdebaf2cd50f76cd78c4b5e0d20c453c4456f3&smart=true&width=500",
     "title_en": "Sheinbaum claims State authority in security and rejects foreign interference and criminal monitoring by governments",
-    "summary_en": "In Mazatlan, Sinaloa, Mexico's president rejected foreign interference with security, as she stated she caused more violence"
+    "summary_en": "In Mazatlan, Sinaloa, Mexico's president rejected foreign interference with security, as she stated she caused more violence",
+    "resumen": "Sheinbaum reivindicó la autoridad del Estado en seguridad y rechazó la injerencia extranjera y el control criminal de gobiernos: en Mazatlán, Sinaloa, la presidenta rechazó la injerencia extranjera en seguridad, debido a que, afirmó, causa más violencia."
   },
   {
     "title": "Hyatt suma tres resorts todo incluido en México tras acuerdo con filiales de Grupo Hotelero Santa Fe",
@@ -591,7 +631,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:15",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b1871de54f95.jpeg",
     "title_en": "Hyatt adds up to 3 resorts all included in Mexico after agreement with branches of Grupo Hotelero Santa Fe",
-    "summary_en": "Grupo Hotelero Santa Fe will preserve the ownership and operational responsibility of the tourist complexes, that will maintain their current names."
+    "summary_en": "Grupo Hotelero Santa Fe will preserve the ownership and operational responsibility of the tourist complexes, that will maintain their current names.",
+    "resumen": "Hyatt suma tres resorts todo incluido en México tras un acuerdo con filiales de Grupo Hotelero Santa Fe: el grupo conservará la propiedad y la responsabilidad operativa de los complejos turísticos, que mantendrán sus nombres actuales."
   },
   {
     "title": "Amargos recuerdos rojiblancos: ¿Quiénes son los árbitros de la final Chivas vs. Cruz Azul?",
@@ -602,7 +643,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:12",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/TjKBZP138VzcK4fzTrrGmIVhASU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ZCWIR62EJVGPBCESJXMEZIC34Y.png",
     "title_en": "Boring Red-White memories: Who are the arbitrators of the Chivas vs. final. Blue Cross?",
-    "summary_en": "He knows about the challenges of Victor Alfonso Cáceres and César Arturo Ramos, the arbitrators at the end of the 2026 Opening between Chivas and Cruz Azul."
+    "summary_en": "He knows about the challenges of Victor Alfonso Cáceres and César Arturo Ramos, the arbitrators at the end of the 2026 Opening between Chivas and Cruz Azul.",
+    "resumen": "Amargos recuerdos rojiblancos: ¿quiénes son los árbitros de la final Chivas vs. Cruz Azul? Conoce las polémicas de Víctor Alfonso Cáceres y César Arturo Ramos, los árbitros de la final del Apertura 2026 entre Chivas y Cruz Azul."
   },
   {
     "title": "Peso se deprecia ante el dólar previo a la decisión de la Fed: Cierra en 19.87 unidades",
@@ -626,7 +668,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:09",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/11/10/691280db02559.jpeg",
     "title_en": "A minimum wage increase should be accompanied by a review of the fiscal system: Oxfam Mexico",
-    "summary_en": "Oxfam Mexico explained that out of every 100 pesos that are collected in Mexico 65 come from consumption and jobs while billions contribute only 21 cents."
+    "summary_en": "Oxfam Mexico explained that out of every 100 pesos that are collected in Mexico 65 come from consumption and jobs while billions contribute only 21 cents.",
+    "resumen": "El aumento del salario mínimo debe ir acompañado de una revisión al sistema fiscal, señaló Oxfam México: la organización explicó que de cada 100 pesos que se recaudan en México, 65 provienen del consumo y el trabajo, mientras que los milmillonarios aportan solo 21 centavos."
   },
   {
     "title": "Ricardo Monreal pide al Senado no congelar la reforma que busca poner orden a aseguradoras",
@@ -637,7 +680,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:03",
     "image": "https://www.infobae.com/resizer/v2/YNUAR3L2AFFUJFLZ7APIZLGJYY.jpg?auth=1c13454c1f8b5212af5fbbe1c38f47a70b6b36f67f43a2bf8e101860054c06ee&smart=true&width=1920&height=1080",
     "title_en": "Ricardo Monreal asks the Senate to stop the reform that aims to put an order to insurers",
-    "summary_en": "The initiative's promoter does not want the initiative adopted at San Lazaro to be stopped at the upper house"
+    "summary_en": "The initiative's promoter does not want the initiative adopted at San Lazaro to be stopped at the upper house",
+    "resumen": "Ricardo Monreal pidió al Senado no congelar la reforma que busca poner orden a aseguradoras: el diputado impulsor de la iniciativa no quiere que la iniciativa aprobada en San Lázaro sea frenada en la Cámara Alta."
   },
   {
     "title": "INE designa a Alejandro Andrade como encargado de despacho del Registro Federal de Electores",
@@ -661,7 +705,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 15:02",
     "image": "https://www.infobae.com/resizer/v2/7E7UGAQ42NFUFMOIUORWLPTKNE.jpg?auth=a6813bebe80ac2255e4c1ea876298709ce2edebba86b22a4efb81967940ebc02&smart=true&width=1920&height=1080",
     "title_en": "U.S. managed to secure $500 million in chemicals to production JNG and Sinaloa's Met, according to New York Post",
-    "summary_en": "The Department of Justice intercepted commercial containers in international waters with clandestine laboratories as their final destination"
+    "summary_en": "The Department of Justice intercepted commercial containers in international waters with clandestine laboratories as their final destination",
+    "resumen": "Estados Unidos logró asegurar 500 millones de dólares en químicos para producir metanfetamina del CJNG y el Cártel de Sinaloa: el Departamento de Justicia interceptó contenedores comerciales en aguas internacionales que tenían como destino final laboratorios clandestinos."
   },
   {
     "title": "Diputados avalan nuevas reglas contra el cobro de cargos ocultos en comercio electrónico",
