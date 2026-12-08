@@ -8,7 +8,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 10:58",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/09/28/6abafccd895fe.png",
     "title_en": "Mexico protects 6 satellite networks from Starlink's tests",
-    "summary_en": "The Telecommunications Regulation Commission established that the pilot operations of the company of Elon Musk should not restrict the satellite rights of the Mexican state or generate harmful interference with the Gran Telescope Militeter."
+    "summary_en": "The Telecommunications Regulation Commission established that the pilot operations of the company of Elon Musk should not restrict the satellite rights of the Mexican state or generate harmful interference with the Gran Telescope Militeter.",
+    "resumen": "México le puso condiciones claras a Starlink antes de dejarla probar sus nuevas tecnologías en el cielo mexicano, y el mensaje de fondo es que el espacio también se defiende con reglas. La Comisión Reguladora de Telecomunicaciones autorizó a la empresa de Elon Musk a experimentar con frecuencias de 17.3 a 17.7 GHz y con diversos segmentos entre los 92 y los 114.25 GHz, pero con una advertencia que no admite interpretaciones: esas pruebas no deberán limitar los derechos del Estado mexicano sobre sus redes satelitales ni estorbar a la ciencia que se hace desde territorio nacional.\n\nLas redes que México busca proteger son seis y tienen nombre propio: MEX01SUR, MEX-TDH1, QUETZSAT-77, QUETZSAT-77 TTC, MEX02SUR y MEX02NTE. Todas están registradas ante la Unión Internacional de Telecomunicaciones, y la autorización, notificada a la compañía estadounidense el 19 de octubre de 2026, establece que las operaciones experimentales de Starlink no deberán limitar los derechos de México respecto de sus adjudicaciones nacionales, identificadas en el Plan de los Apéndices 30 y 30A del Reglamento de Radiocomunicaciones. Si la situación regulatoria internacional de esas redes llegara a cambiar, la empresa deberá sujetarse a las medidas técnicas y de coordinación que correspondan para evitar interferencias perjudiciales. Además, cuando experimente con frecuencias de 17.3 a 17.7 GHz, Starlink no podrá reclamar protección frente a las asignaciones del Servicio de Radiodifusión por Satélite, conforme a las disposiciones internacionales aplicables.\n\nLa autorización va más allá de una sola prueba. Starlink también consiguió permiso para experimentar durante dos años con tecnología Direct-to-Device en la banda de 1.9 GHz, lo que le permitirá probar la conectividad satelital directa con hasta 15 mil teléfonos celulares de usuarios de operadores móviles en 15 estados del país. Y obtuvo además una autorización por un año para experimentar con frecuencias de 17 GHz y superiores a los 100 GHz, con el propósito de evaluar nuevas capacidades de transporte de datos entre su constelación de satélites y cinco estaciones terrenas en territorio mexicano. Es decir, no se trata de un experimento aislado, sino de una puerta de entrada para probar servicios que podrían cambiar la forma en que millones de personas se conectan, sobre todo donde hoy no llega la red terrestre.\n\nPero hay una parte de esta historia que no tiene que ver con el negocio, sino con la ciencia. La incursión de Starlink en frecuencias superiores a los 92 GHz motivó obligaciones específicas para proteger las actividades de investigación científica en México, porque varios segmentos del espectro autorizados a la empresa coinciden con el rango de operación del Gran Telescopio Milimétrico. La compañía deberá adoptar medidas técnicas para evitar interferencias perjudiciales a ese instrumento y al servicio de radioastronomía, y si llegara a generarlas, tendrá que actuar de inmediato: reducciones de potencia, modificaciones de parámetros técnicos o incluso la suspensión de sus transmisiones. Y si las operaciones se suspenden, su reanudación quedará sujeta a que la Comisión determine que las medidas adoptadas resuelven las interferencias y garantizan el funcionamiento de los servicios involucrados. En el fondo, México le dice a una de las empresas más poderosas del mundo que puede probar el futuro desde su cielo, siempre y cuando no apague ni las señales del Estado ni los oídos con los que el país escucha el universo."
   },
   {
     "title": "¡Everybody rock your body! Backstreet Boys CONFIRMA tercera fecha en CDMX",
@@ -18,7 +19,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 10:55",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/6deZvHc0QjoqkbWRsXhdVtKg3rY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/SRTXCWELOBAV3G3K7VZ6UIPHH4.jpg",
-    "resumen": "¡Everybody rock your body! Backstreet Boys confirma una tercera fecha en la CDMX: la banda llegará a la capital durante abril del próximo año con tres conciertos.",
+    "resumen": "Nadie se va a quedar fuera del regreso de Backstreet Boys a la Ciudad de México, o al menos eso es lo que la banda quiere garantizar. Después de que la primera ronda de venta anticipada volara, el grupo integrado por A. J. McLean, Howie Dorough, Brian Littrell, Nick Carter y Kevin Richardson confirmó una tercera fecha en la capital, y la noticia cayó como un regalo anticipado para quienes crecieron coreando sus canciones en los noventa y para las nuevas generaciones que los descubrieron después.\n\nLa gira Into the Millennium llegará al Estadio GNP Seguros con tres presentaciones: el sábado 17 de abril de 2027, el domingo 18 de abril y la nueva fecha, el martes 20 de abril de 2027, con los espectáculos programados para comenzar a las 21:00 horas. La fecha elegida no es casualidad: el 20 de abril también es conocido como el Día de Backstreet Boys, así que la banda lo anunció como un día especial e invitó a todos sus fans a acudir a esa celebración. Será una noche para escuchar en vivo los himnos que los convirtieron en un fenómeno mundial, como I Want It That Way, Everybody y As Long as You Love Me, en un recinto que ya se ha vuelto la casa de los grandes conciertos en la capital.\n\nQuien quiera asegurar su lugar tendrá que estar atento a las fases de venta, porque no todas abren al mismo tiempo ni para todos. La preventa para fans, reservada a quienes son miembros de BSB Army y pagan una suscripción, comenzó el 8 de diciembre con un código especial para ingresar a través de la página oficial de la banda, donde también estarán disponibles los boletos VIP. Para quienes no tienen esa membresía, todavía hay otra oportunidad: los clientes de Banamex tendrán acceso a una preventa el 9 de diciembre de 2026 a las 14:00 horas, tiempo del centro de México. Y después llegará la venta general, el 10 de diciembre, a través de Ticketmaster, sin necesidad de contar con una membresía ni ser cliente de un banco en específico.\n\nEl costo de asistir dependerá de la ubicación dentro del Estadio GNP Seguros, con entradas que oscilan entre mil 339 y 14 mil 500 pesos, mientras que las experiencias VIP alcanzan los 24 mil 117 pesos. A esas tarifas se suma un cargo de 50 pesos por procesamiento de la compra, y los montos ya incluyen las comisiones por servicio de Ticketmaster. La recomendación es clara: tener las tarjetas listas y el reloj en mano, porque con una tercera fecha confirmada por la demanda, todo indica que los boletos para ver a una de las boy bands más queridas de todos los tiempos no van a durar mucho en taquilla.",
     "title_en": "Everyone rock your body! Backstreet Boys CONFIRMA third date at CDMX",
     "summary_en": "When are Backstreet Boys concerts in Mexico City? The band will get to the capital for April next year with three dates.",
     "resumen_en": "Everyone rock your body! Backstreet Boys confirms a third date at the CDMX: the band will come to the capital during April next year with three concerts."
@@ -32,7 +33,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 10:55",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b174baf63999.jpeg",
     "title_en": "Do you have to pay RSI for the money inherited from an hour? That's what the Supreme Court decided",
-    "summary_en": "The Supreme Court established a case law that equates the appeals of an apand account of a deceased worker as a legacy, with positive fiscal implications."
+    "summary_en": "The Supreme Court established a case law that equates the appeals of an apand account of a deceased worker as a legacy, with positive fiscal implications.",
+    "resumen": "Hay preguntas que duelen dos veces: primero por la pérdida y después por el trámite. Una de ellas persiguió durante casi cuatro años a la viuda de un trabajador fallecido, a quien en 2022 le entregaron los ahorros de la cuenta de afore de su esposo y el Servicio de Administración Tributaria le retuvo una parte por concepto de Impuesto Sobre la Renta. Ella consideró que ese cobro era indebido y lo impugnó ante los tribunales, y así comenzó un debate legal y fiscal que llegó hasta la Suprema Corte de Justicia de la Nación: ¿deben los beneficiarios pagar ISR por recibir los recursos para el retiro de un trabajador fallecido?\n\nLa respuesta de la Corte fue que no. El máximo tribunal resolvió que los recursos de una cuenta de afore están exentos de impuestos porque pueden compararse a un legado, es decir, a una herencia. El caso llegó a la Corte por una contradicción entre dos tribunales: uno señaló que esos recursos están exentos, ya que pueden equipararse a una herencia o legado según el artículo 93, fracción XXII de la Ley del Impuesto sobre la Renta; el otro juzgado, en cambio, declaró que solo adquieren ese carácter cuando están en un testamento y que, de lo contrario, sí serían sujetos del impuesto. Tras la votación, la Corte oficializó la primera postura a través de una jurisprudencia publicada el 20 de noviembre de 2026 en el Semanario Judicial de la Federación, y obligatoria desde el 23 de noviembre.\n\nEl criterio jurídico es contundente: los recursos económicos de una persona trabajadora fallecida que provienen de su cuenta individual del Sistema de Ahorro para el Retiro, entregados a la persona beneficiaria, constituyen ingresos exentos del impuesto sobre la renta porque son equiparables materialmente a los recursos provenientes de legados. Abimael Zavala Martínez, abogado experto en materia fiscal, explicó que un legado consiste en que una cantidad de dinero o un bien pueda transmitirse directamente a una persona como parte de su patrimonio, y que la Corte equiparó el ahorro del trabajador con esa figura jurídica. Al reconocerse esa cualidad, entra en juego la exención del pago de impuestos que establece la ley. Esto es muy beneficioso para quien recibe el dinero, porque no tiene que pagar ISR por esos recursos, señaló el abogado.\n\nPero la decisión también resolvió una duda que angustia a muchas familias: ¿qué pasa si el titular de la cuenta no designó a un beneficiario ni dejó un testamento que diga quién es su heredero? La publicación de la Corte refiere que la designación de un beneficiario cumple una función materialmente análoga a la de un legado, pues permite que una persona determinada reciba, con motivo del fallecimiento de otra, un bien o derecho individualizado. Sin embargo, reconoce que la falta de ese nombramiento no debe considerarse suficiente ni determinante para negar la exención, ya que puede generar un trato inequitativo. En esos casos, lo que procede es una sucesión intestamentaria o legítima para designar a los herederos, quienes no tendrán que pagar ningún impuesto para recibir los ahorros para el retiro. Los ingresos que percibe un heredero, derivados de una sucesión, están exentos de contribuciones conforme a las disposiciones de la Ley del Impuesto sobre la Renta, explicó el especialista. Durante el proceso, los familiares deben comprobar su vínculo, ya sea con el acta de matrimonio en el caso de un cónyuge, o con el acta de nacimiento en el caso de los hijos, y la sucesión puede hacerse a través de un notario o de un juzgado. Para miles de familias, la jurisprudencia no es solo un criterio técnico: es la certeza de que el ahorro de toda una vida de trabajo llegará completo a quienes más lo necesitan."
   },
   {
     "title": "Viaje de Sheinbaum a EEUU por G20 depende de reunión con Trump, señala avances en acuerdo comercial",
@@ -42,7 +44,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-08 10:55",
     "image": "https://www.infobae.com/resizer/v2/IXVUDDI6URBNFCPCVN2A3R45TQ.jpeg?auth=bbb5983daee9874bc8a25453bbe3060a98dd07c370e294152a65ca3bf1e3ede6&smart=true&width=2048&height=1364",
-    "resumen": "El viaje de Sheinbaum a Estados Unidos por el G20 depende de una reunión con Trump, y señala avances en el acuerdo comercial: la cumbre se realizará en Miami el próximo 14 y 15 de diciembre.",
+    "resumen": "La presidenta Claudia Sheinbaum todavía no tiene las fechas confirmadas para su viaje a Miami, donde se celebrará la cumbre del G20 el 14 y 15 de diciembre, y la razón no es un detalle menor de agenda: todo depende de la reunión que sostenga con el presidente de Estados Unidos, Donald Trump. Así lo dio a conocer la mandataria durante la conferencia matutina de este 8 de diciembre en Palacio Nacional, donde explicó que su agenda en el evento internacional dependerá de las reuniones que tenga a lo largo de su estancia, en la cual estará acompañada del secretario de Economía, Marcelo Ebrard, y del secretario de Relaciones Exteriores, Roberto Velasco.\n\nSobre el encuentro con su homólogo estadounidense, Sheinbaum mencionó que las autoridades de ambas naciones siguen concretando la fecha para la mesa de diálogo, y que de eso depende cuándo sale del país y cuándo regresa. Ante la pregunta de cuándo informará los detalles, respondió con una frase que dejó la puerta abierta: les informo mañana, yo creo mañana o pasado mañana. La expectativa, entonces, no es solo por el viaje en sí, sino por lo que pueda salir de esa conversación bilateral, que se ha convertido en el eje de la relación entre México y Estados Unidos en los últimos meses.\n\nLa otra gran pregunta es si durante esos días podría firmarse un acuerdo comercial. La presidenta manifestó que las dependencias encargadas están trabajando en eso, pero puntualizó que si no se logra en esa visita, espera que puedan acordar algunos de los temas que han venido conversando desde hace meses. Marcelo Ebrard todavía está en Washington con el grupo de trabajo, detallando los últimos acuerdos, y la postura oficial es de paciencia calculada: vamos a esperar a que podamos realmente llegar a eso; si no, tampoco hay tanto problema porque seguimos trabajando en ello, dijo la mandataria. Hace unos días, la líder mexicana informó que entre las solicitudes de Estados Unidos para concretar el pacto se encuentran el aumento de las inversiones y de las importaciones de productos mexicanos a territorio estadounidense, mientras que para el gobierno mexicano es primordial la reducción de aranceles en el sector automotriz, acero, aluminio y cobre.\n\nUn ejemplo de cómo se han venido resolviendo estas negociaciones es la compra de turbinas para la generación eléctrica de las nuevas plantas de ciclo combinado, que suelen adquirirse con empresas internacionales, pero cuya administración decidió realizar un pacto con General Electric, lo que benefició a la compañía y a la Comisión Federal de Electricidad. Y eso hace que disminuya la diferencia en la balanza comercial entre México y Estados Unidos, explicó Sheinbaum, quien adelantó que esperará esta y la próxima semana para hacer público en caso de que se llegue a un acuerdo.\n\nEn el mismo mensaje, la presidenta trazó una línea que no piensa cruzar: rechazó que las negociaciones comerciales impliquen ceder aspectos relacionados con la soberanía nacional, como la propiedad del petróleo y los recursos energéticos, y declaró que no pondrá en riesgo la Constitución, las leyes ni las facultades del país sobre sus recursos. Mientras tanto, el Tratado entre México, Estados Unidos y Canadá continúa vigente, a pesar de que Estados Unidos no aceptó renovarlo por 16 años en la primera revisión conjunta, lo que dio paso a consultas anuales entre las naciones implicadas hasta 2036. La cumbre de Miami, entonces, no es solo una foto diplomática: es la siguiente parada de una negociación que se juega en varios frentes a la vez, con el comercio, los aranceles y la soberanía sobre la mesa.",
     "title_en": "Travel from Sheinbaum to the US by G20 depends on meeting with Trump, indicates advances in trade agreement",
     "summary_en": "The summit will be held in Miami on December 14 and 15",
     "resumen_en": "The journey of Sheinbaum to the U.S. by G20 depends on a meeting with Trump and indicates progress with the trade agreement: the summit will be held in Miami on December 14 and 15."
@@ -55,7 +57,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-08 10:53",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ZMEMGNRGC5HKRF2DFLBYTWW5YI.png?auth=0924ead12998fa1919b0794dd0d8a1d1f20aace5bec0bac31afc9777ec5d0f9d&smart=true&width=500",
-    "title_en": "John Lennon: The \"lunatic\" who was expecting him in front of his house to kill him. That's how news was known in Mexico"
+    "title_en": "John Lennon: The \"lunatic\" who was expecting him in front of his house to kill him. That's how news was known in Mexico",
+    "resumen": "La noche del 8 de diciembre de 1980, el mundo de la música se detuvo frente a una noticia que parecía imposible: John Lennon, exintegrante de The Beatles, había sido asesinado a balazos frente al edificio Dakota, en Nueva York. A 46 años de su muerte, las páginas de la hemeroteca permiten reconstruir cómo se conoció la noticia en México y cuáles fueron los primeros detalles que se difundieron sobre el ataque que terminó con la vida del músico británico, que apenas dos meses antes había cumplido 40 años.\n\nLa información llegó inicialmente desde Nueva York mediante un despacho de la agencia United Press International, que reportó que Lennon había sido atacado frente a su residencia. En las primeras líneas, la Policía confirmó que había un sospechoso detenido, aunque todavía no proporcionaba mayores detalles sobre el crimen. Uno de los aspectos que más llamó la atención en ese reporte fue la hipótesis que compartió un vocero policial sobre el posible móvil: al descartar que se tratara de un robo, señaló que probablemente el músico había sido atacado por algún lunático que lo estaba aguardando frente a su residencia. Esa palabra, dicha en medio de la confusión de las primeras horas, quedó pegada para siempre a la historia de aquella noche.\n\nEl despacho también describió el escenario del crimen: el edificio Dakota, un lujoso complejo de apartamentos ubicado en la esquina de la calle 72 Oeste y Central Park West, donde Lennon vivía con su esposa, Yoko Ono, y su pequeño hijo. Los primeros testimonios difundidos aportaron detalles sobre la manera en que ocurrió el ataque. Sean Strub, uno de los testigos, relató que el agresor parecía esperar al músico desde varias horas antes en el vestíbulo del edificio y que, según otros residentes, el hombre había permanecido en el lugar desde mucho antes de la llegada de la pareja. Descrito como un hombre blanco, de cabello oscuro y chaqueta de cuero, se acercó a Lennon cuando este regresaba a casa acompañado de su esposa y otras personas, y Strub aseguró que el atacante tenía casi una sonrisa en el rostro cuando disparó. En las primeras versiones hubo confusión sobre el número de disparos: un peatón aseguró haber escuchado cuatro detonaciones y otras personas reportaron seis, y los datos policiales iniciales tampoco coincidían sobre cuántos proyectiles habían alcanzado al músico. El productor Jack Douglas, quien había trabajado con Lennon y Yoko Ono, aportó otro dato sobre las horas previas: la pareja había estado en los estudios de grabación The Record Plant y decidió regresar a su domicilio alrededor de las 22:30 horas locales. El cantante recibió varios disparos y fue trasladado al Hospital Roosevelt, donde murió poco después de su llegada, con Ono a su lado. El atacante fue identificado como Mark David Chapman, de 25 años, quien solo tenía 7 años cuando Los Beatles saltaron a la fama en 1963. Y horas antes de ser asesinado, Lennon le había firmado un autógrafo a su propio asesino, en una fotografía lograda por Paul Goresh, quien fue el que identificó al criminal.\n\nLa noticia también provocó reacciones inmediatas en la industria del entretenimiento. Un portavoz de Warner Brothers calificó a Lennon como uno de los grandes talentos musicales de su época y lo describió como uno de los genios que iba a dejar para el futuro el presente siglo. La compañía comenzaba entonces a distribuir en Estados Unidos Double Fantasy, el álbum que Lennon había realizado junto con Yoko Ono y que marcaba su regreso discográfico después de varios años alejado de la actividad musical. El reporte también intentó recoger las primeras reacciones de sus antiguos compañeros de The Beatles, pero Ringo Starr, quien pasaba largas temporadas en Hollywood, no pudo ser localizado para ofrecer declaraciones sobre el asesinato de su amigo. Cuatro décadas y media después, la historia sigue doliendo igual: un músico que había vuelto a grabar, que caminaba a casa con su esposa y que fue esperado durante horas por un desconocido en el vestíbulo de su propio edificio, en una noche que la música nunca olvidó."
   },
   {
     "title": "CAMe mantiene fase 1 de contingencia ambiental y Doble Hoy No Circula en el Valle de México",
@@ -66,7 +69,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 10:53",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/03/12/69b35712c2e83.png",
     "title_en": "Caime keeps phase 1 of environmental contingency and Double Today No Circulates in the Valle de México",
-    "summary_en": "The Megalópolis Environmental Commission (Caime) decided to maintain phase 1 of environmental contingency by ozone and the Double Today No Circula, with persistent pollutants in the environment of the Metropolitan Zone of Mexico's Valle (ZMVM)."
+    "summary_en": "The Megalópolis Environmental Commission (Caime) decided to maintain phase 1 of environmental contingency by ozone and the Double Today No Circula, with persistent pollutants in the environment of the Metropolitan Zone of Mexico's Valle (ZMVM).",
+    "resumen": "La Comisión Ambiental de la Megalópolis decidió mantener este martes la fase 1 de contingencia ambiental por ozono y el Doble Hoy No Circula en el Valle de México, ante la persistencia de la contaminación."
   },
   {
     "title": "Ante falta del INAI, Sheinbaum duda sobre quién resuelve consultas ciudadanas y pide que ministros transparenten gastos con dinero público",
@@ -90,7 +94,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 10:50",
     "image": "https://www.eluniversal.com.mx/resizer/v2/4HQREXBYYVHQNOA2NPLYL2HVAM.jpg?auth=fa976890bd726046c2dfbe98013fc56e857291875caa362804778a06bbc467f5&smart=true&width=500",
     "title_en": "No proof that workers are going to information after an increase to the minimum wage: Sheinbaum and rejects an increase in inflation",
-    "summary_en": "The President recalled that, during the neoliberal period, inequalities increased rather than the minimum wage"
+    "summary_en": "The President recalled that, during the neoliberal period, inequalities increased rather than the minimum wage",
+    "resumen": "La presidenta aseguró que no hay prueba de que los trabajadores se vayan a la informalidad tras el aumento al salario mínimo y rechazó que la medida dispare la inflación: recordó que en el periodo neoliberal crecieron las desigualdades, no los salarios."
   },
   {
     "title": "México enfrenta desigualdad en la prevención del VIH pese a los avances médicos; especialistas piden agilizar los diagnósticos",
@@ -101,7 +106,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 10:50",
     "image": "https://www.infobae.com/resizer/v2/NKUE5XQO3VG4JACIGNEXDH2KQA.png?auth=3aa8a36152e45460de9b433b32577f585c3cabf745b1f43d9e449e1880789204&smart=true&width=2752&height=1536",
     "title_en": "Mexico faces unequal HIV prevention despite medical advances and specialists demand to expedite diagnoses",
-    "summary_en": "Stigma and discrimination against peoples of sexual and gender diversity can hamper diagnosis and prevention"
+    "summary_en": "Stigma and discrimination against peoples of sexual and gender diversity can hamper diagnosis and prevention",
+    "resumen": "A pesar de los avances médicos, México enfrenta desigualdad en la prevención del VIH: el estigma y la discriminación hacia las poblaciones de la diversidad sexual y de género pueden obstaculizar el diagnóstico, advierten especialistas."
   },
   {
     "title": "Sheinbaum arremete contra gobiernos de oposición por bajo aumento del salario mínimo: “México llegó a estar debajo de Haití”",
@@ -125,7 +131,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 10:49",
     "image": "",
     "title_en": "FGR opens new criminal proceedings against former Guerrero Governor Angel Aguirre for human trafficking",
-    "summary_en": "MEXICO.- On Tuesday the Public Prosecutor's Office of Mexico (FGR) reported about the opening of a new criminal procedure against the former Governor of Guerrero, Ángel Aguirre Rivero, for his potential participation in the crime of human trafficking in the form of labour exploitation. That investigation was independent of the 43 [...]"
+    "summary_en": "MEXICO.- On Tuesday the Public Prosecutor's Office of Mexico (FGR) reported about the opening of a new criminal procedure against the former Governor of Guerrero, Ángel Aguirre Rivero, for his potential participation in the crime of human trafficking in the form of labour exploitation. That investigation was independent of the 43 [...]",
+    "resumen": "La Fiscalía General de la República abrió un nuevo proceso penal contra el exgobernador de Guerrero, Ángel Aguirre Rivero, por trata de personas."
   },
   {
     "title": "Aparecen narcomantas en Sinaloa para Sheinbaum y el Gabinete de Seguridad previo a su visita: acusan protección a Los Cabrera Sarabia",
@@ -149,7 +156,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 10:48",
     "image": "",
     "title_en": "Inés Gómez Mont prevents extradition to Mexico after obtaining an amparo",
-    "summary_en": "MÉXICO CIUDAD. - Inés Gómez Mont has once again taken care of public and mass media, as it has been reported that a federal judge admitted to the procedure the amparo promoted by the former TV conductor and granted him a provisional suspension against his extradition from Spain to Mexico. Nevertheless, it was emphasized that [...]"
+    "summary_en": "MÉXICO CIUDAD. - Inés Gómez Mont has once again taken care of public and mass media, as it has been reported that a federal judge admitted to the procedure the amparo promoted by the former TV conductor and granted him a provisional suspension against his extradition from Spain to Mexico. Nevertheless, it was emphasized that [...]",
+    "resumen": "Inés Gómez Mont evitó por ahora la extradición a México, luego de que un juez federal admitió a trámite el amparo que promovió."
   },
   {
     "title": "Depreciación le ‘respira en la nuca’ al peso: Tipo de cambio, cerca de brincar a las 20 unidades",
@@ -160,7 +168,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 10:43",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ugFnjeySoD_Fnkkt3DzuaYQ5SyM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/QJYONFCSFJE7XCACLC37ISQCMQ.png",
     "title_en": "Depreciation of \"breathing at the back of his head 'to his weight: Type of exchange, close to bouncing at 20 units",
-    "summary_en": "The dollar is sold up to 20 pesos at bank windows while analysts from the Citi Survey worse their forecasts for the exchange rate in 2026 and 2027."
+    "summary_en": "The dollar is sold up to 20 pesos at bank windows while analysts from the Citi Survey worse their forecasts for the exchange rate in 2026 and 2027.",
+    "resumen": "La depreciación le respira en la nuca al peso: el dólar se vende por arriba de los 20 pesos en ventanillas bancarias y los analistas empeoran sus pronósticos para el tipo de cambio en 2026 y 2027."
   },
   {
     "title": "CAMe mantienen contingencia ambiental en CDMX y Edomex: el Doble Hoy NO Circula continúa",
@@ -184,7 +193,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 10:42",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/11/05/690baabe2eee9.png",
     "title_en": "How do Mexican startups use IA?",
-    "summary_en": "What work's worth automating while you're building a company? In this episode of Future 2050, Rodrigo Riquelme converts with Mexican entrepreneurs about how they integrate artificial intelligence into their businesses and what they need to check before investing more. Nowports has already begun to automate some of the work of quote shipments. Aquacalli..."
+    "summary_en": "What work's worth automating while you're building a company? In this episode of Future 2050, Rodrigo Riquelme converts with Mexican entrepreneurs about how they integrate artificial intelligence into their businesses and what they need to check before investing more. Nowports has already begun to automate some of the work of quote shipments. Aquacalli...",
+    "resumen": "¿Qué trabajo vale la pena automatizar cuando estás construyendo una empresa? En este episodio, emprendedores mexicanos conversan sobre cómo usan la inteligencia artificial en sus startups."
   },
   {
     "title": "Médicos cubanos han resuelto operatividad de muchos hospitales, afirma Sheinbaum: Gobierno promete mejor atención médica en febrero",
@@ -208,7 +218,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 10:37",
     "image": "https://www.eluniversal.com.mx/resizer/v2/J4GBCWSB2VFVJIZD2CPZBLSYU4.jpeg?auth=179575d31dad8b35d1eabcb4d96ad6967a562c3d3fa1b900178cd0bdf52eb3c3&smart=true&width=500",
     "title_en": "A cold front 11 leads to a closure of the road in the north of Chiapas and rain leads to whiteness and sink",
-    "summary_en": "The pichucalco river and negations are also registered at the entrance to pichucalco, a town near Teapa, Tabasco"
+    "summary_en": "The pichucalco river and negations are also registered at the entrance to pichucalco, a town near Teapa, Tabasco",
+    "resumen": "El frente frío 11 provocó el cierre de una carretera en el norte de Chiapas: las lluvias causaron reblandecimientos y hundimientos, además del desbordamiento del río Pichucalco y anegaciones en los accesos al municipio."
   },
   {
     "title": "“Estamos tres”: Sheinbaum desestima reconocimiento como una de las mujeres más poderosas del mundo",
@@ -219,7 +230,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 10:37",
     "image": "https://www.infobae.com/resizer/v2/R3JPZVXLFBGWNC5IQVTM3IWP3U.jpg?auth=23badf4f7e1cf834e4561c8a189b07f6b818e3ac3ca74e4cef57f5db88e8f0af&smart=true&width=1920&height=1080",
     "title_en": "\"We are three\": Sheinbaum rejects recognition as one of the most powerful women in the world",
-    "summary_en": "The Mexican mandataria first appears in the annual list of the American publication, that puts money, presence in means and fields of influence of hundreds of participants around the world"
+    "summary_en": "The Mexican mandataria first appears in the annual list of the American publication, that puts money, presence in means and fields of influence of hundreds of participants around the world",
+    "resumen": "Sheinbaum desestimó con humor su inclusión en la lista de las 100 mujeres más poderosas del mundo: la mandataria aparece por primera vez en el listado anual que pondera dinero, presencia en medios y ámbitos de influencia."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy martes 8 de diciembre: transportistas cierran Av. Insurgentes y Eje 2 Norte",
@@ -347,7 +359,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 10:26",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b182f8b8d1a2.png",
     "title_en": "Hey Crack.124 Industrial Investment in Mexico: where are the opportunities?",
-    "summary_en": "What opportunities and challenges are faced with the industrial housing market in Mexico? In this episode of Oy.Cracks, Maribel Gaytan, from Cushman & Wakefield, analyzes the impact of the challenges, investment trends and factors that will define the country's industrial competitiveness. Don't miss it!"
+    "summary_en": "What opportunities and challenges are faced with the industrial housing market in Mexico? In this episode of Oy.Cracks, Maribel Gaytan, from Cushman & Wakefield, analyzes the impact of the challenges, investment trends and factors that will define the country's industrial competitiveness. Don't miss it!",
+    "resumen": "¿Qué oportunidades y retos enfrenta el mercado inmobiliario industrial en México? En este episodio se analiza el impacto del nearshoring en la inversión industrial del país."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy martes 8 de diciembre?",
@@ -927,7 +940,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 08:51",
     "image": "https://www.infobae.com/resizer/v2/I3AR5NCN45BB7M2537OJUK6JSM.jpg?auth=becb36b0a8602dbe9ed833611fbd15c0d59cfd01153bdb6be9491910d5d6ef39&smart=true&width=1280&height=816",
     "title_en": "Fuckin 'Neighbourhood will hold his traditional Posada with two concerts at CDMX: date, place and place to buy tickets",
-    "summary_en": "The iconic band will open up two spaces for its fans to enjoy their great success before the end of 2026"
+    "summary_en": "The iconic band will open up two spaces for its fans to enjoy their great success before the end of 2026",
+    "resumen": "La banda más pachuca de México cierra el año como manda la tradición: dos conciertos en la capital para cantar sus grandes éxitos en su ya clásica posada antes de que termine 2026."
   },
   {
     "title": "Beca Benito Juárez 2026: quién cobra su dinero hoy 8 y mañana 9 de diciembre",
@@ -938,7 +952,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 08:43",
     "image": "https://www.infobae.com/resizer/v2/GZYBWA2RPZGGFFQ7ITZB7XDPY4.jpg?auth=f73573755b77cfbecf25c7c8d8caefff4aa2a8deaa24991c3bc21892d60ca0fb&smart=true&width=1920&height=1080",
     "title_en": "Beast Benito Juárez 2026: who charges his money today and tomorrow 9 December",
-    "summary_en": "Payments for continuity students began last Monday"
+    "summary_en": "Payments for continuity students began last Monday",
+    "resumen": "Los pagos de la Beca Benito Juárez para estudiantes de continuidad ya están en marcha desde el lunes pasado: revisa quién cobra su dinero hoy 8 y mañana 9 de diciembre."
   },
   {
     "title": "Panteón Rococó pierde batalla legal ante la SCJN a semanas de su último show: tendrá que pagar más de 11 millones",
@@ -949,7 +964,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 08:41",
     "image": "https://www.infobae.com/resizer/v2/DAXP4HR6KRERBAKHEXOHSKCU3U.jpg?auth=22e9a3e0f3eeac387d231e9386ce73bb0510ed24e6e8a476d14152fa58efe40f&smart=true&width=2970&height=1820",
     "title_en": "Pantheon Rococó loses his legal battle with the SCJN a few weeks after his last show: will have to pay more than 11 million",
-    "summary_en": "The SCJN gave its final decision forcing Panteón Rococo to pay more than 11.6 million pesos to his former drummer Hirare Paniagua, weeks after the concert with which the band will close its 30-year tour"
+    "summary_en": "The SCJN gave its final decision forcing Panteón Rococo to pay more than 11.6 million pesos to his former drummer Hirare Paniagua, weeks after the concert with which the band will close its 30-year tour",
+    "resumen": "La Suprema Corte dejó firme la sentencia que obliga a Panteón Rococó a pagar más de 11.6 millones de pesos a su exbaterista Hiram Paniagua, justo a semanas del concierto con el que la banda cerrará su gira por 30 años."
   },
   {
     "title": "Localizan sin vida a turista que fue arrastrado por la corriente en playa de Sinaloa; rescatan a otros seis",
@@ -960,7 +976,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 08:40",
     "image": "https://www.eluniversal.com.mx/resizer/v2/2JXFAUE2FNE5PDBWV2NINM2ZUI.jpg?auth=4309ab2c20b34504dedf754d44e85f810cd02f9750c2926cf656332c494393a6&smart=true&width=500",
     "title_en": "They have found homeless a tourist who was dragged by the stream at Sinaloa beach and rescued another 6",
-    "summary_en": "Bruno \"N\" was trapped in an area of rocks at sacbalos square 2"
+    "summary_en": "Bruno \"N\" was trapped in an area of rocks at sacbalos square 2",
+    "resumen": "Un turista murió arrastrado por la corriente en una playa de Sinaloa, donde quedó atrapado en una zona de rocas; otros seis bañistas fueron rescatados con vida."
   },
   {
     "title": "Carlos Slim fija postura sobre el alza al salario mínimo y el crecimiento económico",
@@ -971,7 +988,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 08:40",
     "image": "https://www.infobae.com/resizer/v2/EHT5UPP4DRBQ5EIOASX3QXGM74.jpg?auth=4d62d6cf1b4b50be67328d1ff49b041ede25ccbf89dabff4faaf7486e7935003&smart=true&width=1920&height=1080",
     "title_en": "Carlos Slim lays his posture on rising to minimum wage and economic growth",
-    "summary_en": "Mexico's richest man met with President Cluadia Sheinbaum a few days ago and shows constant support for his government"
+    "summary_en": "Mexico's richest man met with President Cluadia Sheinbaum a few days ago and shows constant support for his government",
+    "resumen": "El hombre más rico de México fijó postura sobre el aumento al salario mínimo y el crecimiento económico, tras reunirse hace unos días con la presidenta y mostrar un apoyo constante a su gobierno."
   },
   {
     "title": "Más inversión inmobiliaria, menos acceso a la vivienda: el problema que crece en CDMX",
@@ -982,7 +1000,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 08:40",
     "image": "https://www.infobae.com/resizer/v2/QFOL4V35WVERNLXZXYQ45V4CDQ.jpg?auth=f71c78d8e69702e11e29c508df5bfb9ef1aab07f8023b59bfc86b8ef6198e664&smart=true&width=1920&height=1080",
     "title_en": "More real estate investment, less access to housing: the problem growing at CDMX",
-    "summary_en": "According to 2023 figures, for the previous two decades, the CDMX had an average of 23,000 low-income households every year as a result of housing increases."
+    "summary_en": "According to 2023 figures, for the previous two decades, the CDMX had an average of 23,000 low-income households every year as a result of housing increases.",
+    "resumen": "La vivienda en la capital se encarece mientras se construye más: en las dos décadas anteriores a 2023, la ciudad expulsó en promedio a 23 mil hogares de bajos ingresos cada año por el costo habitacional."
   },
   {
     "title": "¡Que vuelva a brillar ‘El Sol’! Luis Miguel anuncia conciertos en México: Fechas, sedes, preventa y más",
@@ -1006,7 +1025,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 08:20",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/C_KAs6v4UbQpBDiNAcSZfRKCEsI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/DNCS2CKYLZC7BMCMRLHPJ2EZUY.jpg",
     "title_en": "Serious incident at SAICM and Aifa: Airlines, close to colliding with air traffic control malfunctions",
-    "summary_en": "A couple of aircraft from SAICM and Aifa were close to colliding with air traffic monitoring at the Mexico Control Centre."
+    "summary_en": "A couple of aircraft from SAICM and Aifa were close to colliding with air traffic monitoring at the Mexico Control Centre.",
+    "resumen": "Dos aviones, uno del AICM y otro del AIFA, estuvieron a punto de colisionar por fallas en el control de tránsito aéreo en el Centro de Control México: un incidente grave que pone bajo la lupa la seguridad en el aire."
   },
   {
     "title": "Lista de salarios mínimos profesionales se revisará en 2027: Conasami",
@@ -1017,7 +1037,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 08:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/20/6ad7e6ef03560.webp",
     "title_en": "List of minimum occupational wages to be revised in 2027: Conasami",
-    "summary_en": "Conasami plans to revise the list of minimum occupational wages by 2027 to upgrade protected jobs, integrate new activities and eliminate outdated jobs."
+    "summary_en": "Conasami plans to revise the list of minimum occupational wages by 2027 to upgrade protected jobs, integrate new activities and eliminate outdated jobs.",
+    "resumen": "La Conasami prevé revisar en 2027 la lista de salarios mínimos profesionales para actualizar los oficios protegidos, incorporar nuevas actividades y eliminar las ocupaciones obsoletas."
   },
   {
     "title": "Salario mínimo, comercio exterior, IED minera y evaluación presidencial",
@@ -1028,7 +1049,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 07:59",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b180d2515e3b.jpeg",
     "title_en": "Minimum wage, foreign trade, mining FDI and presidential appraisal",
-    "summary_en": "\"The First of The Economist\" concentrates the most important notes of the paper's cover with the context and analysis that mark the economic agenda of the day."
+    "summary_en": "\"The First of The Economist\" concentrates the most important notes of the paper's cover with the context and analysis that mark the economic agenda of the day.",
+    "resumen": "Un repaso a lo más relevante de la portada del día: salario mínimo, comercio exterior, inversión extranjera en minería y la evaluación presidencial, con el contexto que marca la agenda económica."
   },
   {
     "title": "Alexandria Ocasio-Cortez afirma que se presentará como candidata al Senado de EU en 2028",
@@ -1039,7 +1061,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 07:37",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2019/05/29/66e96c633861d.jpeg",
     "title_en": "Alexandria Ocasio-Cortez claims that she will run for the U.S. Senate in 2028",
-    "summary_en": "Democratic Congressman Alexandria Ocasio-Cortez stated this Tuesday that she intended to run as a candidate for the U.S. Senate in 2028 after Democratic Leader at the upper house Chuck Schumer announced that she will not run for re-election."
+    "summary_en": "Democratic Congressman Alexandria Ocasio-Cortez stated this Tuesday that she intended to run as a candidate for the U.S. Senate in 2028 after Democratic Leader at the upper house Chuck Schumer announced that she will not run for re-election.",
+    "resumen": "La congresista demócrata Alexandria Ocasio-Cortez declaró este martes que tiene la intención de presentarse como candidata al Senado de Estados Unidos en 2028."
   },
   {
     "title": "La mañanera de Sheinbaum, 08 de diciembre, minuto a minuto",
@@ -1050,7 +1073,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 07:25",
     "image": "https://www.eluniversal.com.mx/resizer/v2/3ONW52RHYZGHHBDW65BEQWZU4I.jpg?auth=c92ae7650010471f57516e1535bba2fa8c6f20c0648e9fcf47704b1ae38c94d3&smart=true&width=500",
     "title_en": "The morning of Sheinbaum, December 08, minute by minute",
-    "summary_en": "Following the most important of the morning conference of the President of Mexico"
+    "summary_en": "Following the most important of the morning conference of the President of Mexico",
+    "resumen": "Sigue en vivo lo más relevante de la conferencia matutina de la presidenta de este 8 de diciembre, minuto a minuto."
   },
   {
     "title": "Cómo aumentar los salarios de manera general y permanente",
@@ -1060,7 +1084,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 07:25",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/i_a-PzVobSH9FfFBqiYT_E6ohmE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/X5HX6RSAYFDSHJBIQFJ55XUS5M.jpg",
-    "title_en": "How to increase wages in a general and continuous manner"
+    "title_en": "How to increase wages in a general and continuous manner",
+    "resumen": "Una reflexión sobre qué haría falta para que los salarios suban de forma general y permanente, más allá de un solo aumento."
   },
   {
     "title": "Los negocios ya no podrán rechazar tu tarjeta AMEX: México cambia las reglas para las terminales bancarias",
@@ -1604,7 +1629,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 17:00",
     "image": "",
     "title_en": "Your next LG TV could be built by a Chinese company: That's what's known about Reorganisation of LG",
-    "summary_en": "Updating (December 8, 2026): LG contacted Xataka Mexico to give his official stance with respect to reports, denying that there are grounds for negotiations with third party manufacturers. LG would be reorganizing his television business: his middleand low ranges would be made by BOE, a Chinese company, according to the medium..."
+    "summary_en": "Updating (December 8, 2026): LG contacted Xataka Mexico to give his official stance with respect to reports, denying that there are grounds for negotiations with third party manufacturers. LG would be reorganizing his television business: his middleand low ranges would be made by BOE, a Chinese company, according to the medium...",
+    "resumen": "LG salió a desmentir los reportes sobre su reorganización: la empresa asegura que no hay fundamentos detrás de las supuestas negociaciones con fabricantes de terceros."
   },
   {
     "title": "La competencia que prometía la reforma energética se enfría y Pemex recupera terreno frente a BP, Shell y Repsol",
@@ -1808,7 +1834,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 08:36",
     "image": "https://www.infobae.com/resizer/v2/GYY3O3VXHBCIVO7HU5UVFDSBI4.png?auth=97b790db23bfca55c0b35438a782751a60d9da4725aee20139c0e3218c1e3123&smart=true&width=1536&height=1024",
     "title_en": "Trump Pressure and Financial Times report forced the detention of Mayor of Valle de Bravo, Riva Palacio says",
-    "summary_en": "The columnist Raymundo Riva Palacio claims that the administrations of López Obrador and Claudia Sheinbaum tolerated the expansion of La Nueva Familia Michoacana in the state of Mexico in exchange for electoral profitability, until the media display in London forced them to play"
+    "summary_en": "The columnist Raymundo Riva Palacio claims that the administrations of López Obrador and Claudia Sheinbaum tolerated the expansion of La Nueva Familia Michoacana in the state of Mexico in exchange for electoral profitability, until the media display in London forced them to play",
+    "resumen": "El columnista Raymundo Riva Palacio asegura que la presión de Trump y un reportaje del Financial Times forzaron la detención de la alcaldesa de Valle de Bravo, y sostiene que las administraciones de López Obrador y Sheinbaum toleraron la expansión de La Nueva Familia Michoacana en el Estado de México."
   },
   {
     "title": "Saskia Niño de Rivera apoya a Mariana Rodríguez tras buscar la gubernatura de Nuevo León",
@@ -1819,7 +1846,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 08:32",
     "image": "https://www.infobae.com/resizer/v2/YQYH4DRBDVGUTOAIXNHUAMEDE4.jpg?auth=e6e9e1d3e4bf70bb5375ff64b3f899710c89112a1846685dab65943f318fff16&smart=true&width=1920&height=1080",
     "title_en": "Saskia Niño de Rivera supports Mariana Rodriguez after searching for Nuevo León's governorate",
-    "summary_en": "Activist and writer shared an emotional message at Instagram to celebrate her friend's political decision"
+    "summary_en": "Activist and writer shared an emotional message at Instagram to celebrate her friend's political decision",
+    "resumen": "La activista Saskia Niño de Rivera celebró con un emotivo mensaje en Instagram la decisión de su amiga Mariana Rodríguez de buscar la gubernatura de Nuevo León."
   },
   {
     "title": "¿Cuántas personas ya murieron por Covid-19 en Yucatán y México?",
@@ -1830,7 +1858,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 08:30",
     "image": "",
     "title_en": "How many people have been killed by Covid-19 in Yucatan and Mexico?",
-    "summary_en": "He knows how many people have been killed by Covid-19 in Yucatan and other states of Mexico since 2020, according to Inegi and SSA."
+    "summary_en": "He knows how many people have been killed by Covid-19 in Yucatan and other states of Mexico since 2020, according to Inegi and SSA.",
+    "resumen": "¿Cuántas personas han muerto por Covid-19 en Yucatán y en el resto de México desde 2020? Las cifras oficiales del Inegi y la Secretaría de Salud, estado por estado."
   },
   {
     "title": "Sheinbaum alista entrega de patrullas en Sinaloa; evalúa mañanera en el C5 carretero",
@@ -1841,7 +1870,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 08:24",
     "image": "https://www.eluniversal.com.mx/resizer/v2/6VYU6GPKQFG6JESQU3WSFAVQHU.jpg?auth=f6309db06c9402db633c2e7113fbd2b36c3365bcaffdb0b97453f348a4efc5ea&smart=true&width=500",
     "title_en": "Sheinbaum Realist's conduct of patrols at Sinaloa and evaluating mornings at C5 Reel",
-    "summary_en": "The C5 Reel of the Security Secretariat was recently inaugurated at CDMX"
+    "summary_en": "The C5 Reel of the Security Secretariat was recently inaugurated at CDMX",
+    "resumen": "La presidenta alista la entrega de patrullas en Sinaloa y evalúa realizar la mañanera desde el C5 carretero, inaugurado recientemente en la Ciudad de México."
   },
   {
     "title": "Vinculan a proceso a exgobernador Ángel Aguirre por trata de personas; queda preso en el Altiplano",
@@ -1852,7 +1882,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 08:20",
     "image": "https://www.eluniversal.com.mx/resizer/v2/HFPSRC3VGNF3DB6KQI5ZQHRNUM.jpg?auth=83cdb997e99c2f402c99c749f86e66f9aaa2725a5fa61f1c7e59d759a9d10ba4&smart=true&width=500",
     "title_en": "Reunited with former Governor Ángel Aguirre for human trafficking and imprisoned at the Altiplano",
-    "summary_en": "The former Governor of Guerrero was accused of recruiting 6 indigenous women for his domestic service"
+    "summary_en": "The former Governor of Guerrero was accused of recruiting 6 indigenous women for his domestic service",
+    "resumen": "El exgobernador de Guerrero, Ángel Aguirre, fue vinculado a proceso por trata de personas, acusado de reclutar a seis mujeres indígenas para su servicio doméstico, y quedó preso en el Altiplano."
   },
   {
     "title": "Calor y menos lluvias para la Península de Yucatán previo a la llegada del frente frío número 11",
@@ -1863,7 +1894,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 07:55",
     "image": "",
     "title_en": "Heat and less rain for Yucatan Peninsula prior to cold front arrival number 11",
-    "summary_en": "MÉRIDA, Yucatan. - The Regional Hydrometeorological Centre \"Mérida,\" of the Yucatan Peninsula Basin Agency, issue on Tuesday, 8 December 2026 the notice number 342 about the weather prognosis for the Yucatan Peninsula for the next 24 hours. The potential for storms will decline significantly by Tuesday, without..."
+    "summary_en": "MÉRIDA, Yucatan. - The Regional Hydrometeorological Centre \"Mérida,\" of the Yucatan Peninsula Basin Agency, issue on Tuesday, 8 December 2026 the notice number 342 about the weather prognosis for the Yucatan Peninsula for the next 24 hours. The potential for storms will decline significantly by Tuesday, without...",
+    "resumen": "Calor y menos lluvias en la Península de Yucatán antes de la llegada del frente frío número 11: el pronóstico de este martes 8 de diciembre."
   },
   {
     "title": "IMPI busca impulsar la comercialización de productos regionales",
@@ -1874,7 +1906,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 07:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2021/07/20/66e9613db2e87.jpeg",
     "title_en": "IMPI aims to boost the marketing of regional products",
-    "summary_en": "The first Mexico Festival: Heritage and Origin will bring together 600 producers from 29 countries with products with a name and geographical indication."
+    "summary_en": "The first Mexico Festival: Heritage and Origin will bring together 600 producers from 29 countries with products with a name and geographical indication.",
+    "resumen": "El primer Festival México: Herencia y Origen reunirá a 600 productores de 29 entidades del país que cuentan con productos con denominación de origen e indicación geográfica, para impulsar su comercialización."
   },
   {
     "title": "Salario mínimo: ¿cómo pueden las mipymes absorber el aumento sin perder rentabilidad?",
@@ -1885,7 +1918,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 07:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/08/31/6a9627b987a39.jpeg",
     "summary_en": "The challenge for SMEs will be to adapt their spending and improve productivity without compromising their profitability margins.",
-    "title_en": "Minimum wage: how can SMEs absorb the increase without losing profitability?"
+    "title_en": "Minimum wage: how can SMEs absorb the increase without losing profitability?",
+    "resumen": "Para las micro, pequeñas y medianas empresas, el reto será ajustar sus gastos y mejorar la productividad para absorber el aumento al salario mínimo sin perder rentabilidad."
   },
   {
     "title": "Pymes necesitan créditos, incentivos y menos regulación ante el alza al salario mínimo: Canacintra",
@@ -2130,7 +2164,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 05:53",
     "image": "https://www.eluniversal.com.mx/resizer/v2/AIEBWNWD25AMLHTGI3DTAATQUU.jpg?auth=0d79afc2a0e2579baed44061f7f27991dba15ed9b2861197938fe9e2427efa20&smart=true&width=500",
     "title_en": "Blue Cross has an extensive domain about Chivas in Liguilla, and this is his record.",
-    "summary_en": "The Holy Reband and The Machine are measured by third Liguilla to the thread and the Cemeteries have earned the previous two but this is decisive"
+    "summary_en": "The Holy Reband and The Machine are measured by third Liguilla to the thread and the Cemeteries have earned the previous two but this is decisive",
+    "resumen": "El Rebaño y La Máquina se miden por tercera Liguilla al hilo: Cruz Azul ganó las dos previas, pero esta es la decisiva."
   },
   {
     "title": "El complejo regreso de Checo Pérez a la F1; así le fue al mexicano",
@@ -2141,7 +2176,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 05:45",
     "image": "https://www.eluniversal.com.mx/resizer/v2/FRW6HTPJR5DWXJI5WO6UVYZMSA.jpg?auth=fc99dee55fe3f0a55d3936767354d887d86c148b96625cce4495669375a3bbd6&smart=true&width=500",
     "title_en": "The complex return of Czech Pérez to F1 and that's how it was to the Mexican",
-    "summary_en": "The first year of Sergio Pérez with Cadillac was of great learning"
+    "summary_en": "The first year of Sergio Pérez with Cadillac was of great learning",
+    "resumen": "El primer año de Sergio Pérez con Cadillac fue de gran aprendizaje: así fue el complejo regreso del mexicano a la Fórmula 1."
   },
   {
     "title": "¿En dónde se respira el peor oxígeno en CDMX y zona conurbada? Aquí el reporte",
@@ -2152,7 +2188,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 05:30",
     "image": "https://www.infobae.com/resizer/v2/ISEQRCWOGRD57G2H4FNVYMU3OA.jpg?auth=5b7314bbc4daaeeec3788aafc2d2e48a7c06c3077319b5cfe3253f2742f850ef&smart=true&width=1456&height=816",
     "title_en": "Where do you breathe the worse oxygen at CDMX and conurban area? Here's the report.",
-    "summary_en": "The air status report is published every hour and every day by the town's Atmospheric Monitoring Section"
+    "summary_en": "The air status report is published every hour and every day by the town's Atmospheric Monitoring Section",
+    "resumen": "¿En qué zonas de la CDMX y la zona conurbada se respira el peor aire? El reporte, actualizado cada hora por la Dirección de Monitoreo Atmosférico."
   },
   {
     "title": "Temblor hoy 8 de diciembre en México: se registró un sismo de magnitud 4.2 en Chiapas",
@@ -2176,7 +2213,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 05:17",
     "image": "https://www.infobae.com/resizer/v2/NGOMXOHEH5HFPLLVMJCWBF63QM.jpg?auth=3d9dd252e303d70a3c49fa8ad0ad8103dc5fae4895167e03b01a722ced2290f1&smart=true&width=1920&height=1080",
     "summary_en": "The cost of gas stations in Mexico can change as a result of multiple factors such as the exchange rate versus the dollar, taxes and even logistics for the move",
-    "title_en": "Gas prices in Puebla today Tuesday, December 8: how far's the liter of Magna and Premium?"
+    "title_en": "Gas prices in Puebla today Tuesday, December 8: how far's the liter of Magna and Premium?",
+    "resumen": "¿En cuánto está el litro de Magna y Premium en Puebla este martes 8 de diciembre? Los precios del día y los factores que pueden cambiarlos."
   },
   {
     "title": "Clases de natación gratis en CDMX: fechas, horarios y requisitos para inscribirte en las Utopías en diciembre 2026",
@@ -2187,7 +2225,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 05:02",
     "image": "https://www.infobae.com/resizer/v2/LBMCV4RCUZGURDWURXWMVI6NNY.jpg?auth=4014c0a0d035990d9ea4e4d25191008c59f5522de816c62f2ea82d2a24f5b7a8&smart=true&width=1920&height=1080",
     "title_en": "Free swimming classes at CDMX: dates, schedules and requirements to register with Utopies in December 2026",
-    "summary_en": "The inscriptions start this 9 December at at least 21 Utopies of the capital"
+    "summary_en": "The inscriptions start this 9 December at at least 21 Utopies of the capital",
+    "resumen": "Las inscripciones para las clases de natación gratis en las Utopías de la capital comienzan este 9 de diciembre: fechas, horarios y requisitos para anotarte."
   },
   {
     "title": "Inseguridad empresarial en Yucatán: la percepción es “una señal de alerta temprana”",
@@ -2198,7 +2237,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 05:00",
     "image": "",
     "title_en": "Business insecurity in Yucatan: perception is \"an early warning sign\"",
-    "summary_en": "The perception is \"an early warning sign.\""
+    "summary_en": "The perception is \"an early warning sign.\"",
+    "resumen": "Empresarios de Yucatán ven la inseguridad con preocupación: la percepción, advierten, es una señal de alerta temprana."
   },
   {
     "title": "Chiapas registra sismo de 4.2 de intensidad en Mapastepec",
@@ -2209,7 +2249,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 04:46",
     "image": "https://www.infobae.com/resizer/v2/IVAV5TIJM5FS3JVFJ2YGPI2FEQ.jpg?auth=cc126fd72c9b26bf7cab7aa7113d1512c68c51b58e8e2731c2a95f2c6a8cfe6e&smart=true&width=1920&height=1080",
     "title_en": "Chiapas Record 4.2 Intensified Seism at Mapaceae",
-    "summary_en": "The tremor happened at 04: 13 hours, at a distance of 186 km from Mapabepec and had a depth of 10.0 km"
+    "summary_en": "The tremor happened at 04: 13 hours, at a distance of 186 km from Mapabepec and had a depth of 10.0 km",
+    "resumen": "Chiapas registró un sismo de magnitud 4.2 en Mapastepec a las 04:13 horas, a 186 kilómetros de distancia y con una profundidad de 10 kilómetros."
   },
   {
     "title": "Plaza Grande: la “bola cantada” de una virtual candidatura, en reacciones encontradas desde la militancia guinda en Yucatán",
@@ -2220,7 +2261,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 04:45",
     "image": "",
     "title_en": "Plaza Grande: The \"singing ball\" of a virtual candidacy, in reactions found from the Guinda militancy in Yucatan",
-    "summary_en": "Reactions found The recent designation of Morena's municipal co-ordinates - figures that in practice profiled future candidates to mayor's office in 2027 - have generated a number of reactions between guinda militancy and political circles. In the rows of Brunette cross messages have been launched, some of them let them see [...]"
+    "summary_en": "Reactions found The recent designation of Morena's municipal co-ordinates - figures that in practice profiled future candidates to mayor's office in 2027 - have generated a number of reactions between guinda militancy and political circles. In the rows of Brunette cross messages have been launched, some of them let them see [...]",
+    "resumen": "La designación de los coordinadores municipales de Morena en Yucatán, que en la práctica perfilan a los futuros candidatos a las alcaldías en 2027, generó reacciones encontradas entre la militancia guinda."
   },
   {
     "title": "Cupón Expedia en Diciembre 2026",
