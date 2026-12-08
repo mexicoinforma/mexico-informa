@@ -8,7 +8,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:32",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/z78o038oKLNP437eFDsJJ1NN-FI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/5M3SEK24R5HMLO5JSQK6U3XO6A.jpeg",
     "title_en": "Ángel 'N', former Governor of Guerrero, is linked to proceedings for labour exploitation of indigenous women",
-    "summary_en": "On 2 December 2026 a Colloquized Court of Appeal with a residence in the town of Toluca, Edomex, ordered the release of Angel 'N' after being arrested for the Ayotzinapa case."
+    "summary_en": "On 2 December 2026 a Colloquized Court of Appeal with a residence in the town of Toluca, Edomex, ordered the release of Angel 'N' after being arrested for the Ayotzinapa case.",
+    "resumen": "La justicia le cerró una puerta a Ángel 'N' y, al mismo tiempo, le abrió otra que puede resultarle todavía más pesada. La Fiscalía General de la República (FGR) informó que el exgobernador de Guerrero fue vinculado a proceso por su probable participación en el delito de trata de personas, en la modalidad de explotación laboral, cometido en agravio de mujeres indígenas. La imputación fue formulada por el Ministerio Público de la Unidad Especial de Investigación y Litigación para el Caso Ayotzinapa, que aportó los datos de prueba para obtener la resolución. El juez dictó como medida cautelar la prisión preventiva y fijó un plazo de dos meses para la investigación complementaria, por lo que Ángel 'N' permanecerá en el Centro Federal de Readaptación Social No. 1 'Altiplano', en Almoloya de Juárez, Estado de México.\n\nEl giro del caso tiene algo de escena de película. El 2 de diciembre de 2026, un Tribunal Colegiado de Apelación con residencia en la ciudad de Toluca, Estado de México, ordenó la liberación de Ángel 'N'. Pero la libertad le duró apenas unos pasos: afuera de la cárcel se le cumplimentó una nueva orden de aprehensión por el probable delito de trata de personas en agravio de mujeres indígenas, y fue regresado a una celda de máxima seguridad. Afuera de esas instalaciones, su defensa, el abogado Luis Enrique González, calificó la cumplimentación del mandamiento judicial como irrisoria y absurda, una reacción que anticipa que el litigio por este nuevo proceso será tan disputado como los anteriores.\n\nPara entender por qué este nombre pesa tanto hay que mirar hacia atrás. Ángel 'N' fue gobernador de Guerrero de 2011 a 2014 y renunció al cargo tras la desaparición de los 43 normalistas de Ayotzinapa. En agosto de 2026 fue detenido porque presuntamente ocultó y ordenó borrar videos relacionados con lo acontecido la noche del 26 de septiembre de 2014 en Iguala, Guerrero; las cámaras citadas en una carpeta de investigación posiblemente estuvieron conectadas afuera del palacio de justicia de Iguala. La FGR informó entonces que había sido detenido en el Estado de México y que se le investigaba por delitos contra la administración de justicia y desaparición forzada de personas.\n\nLa propia Fiscalía subrayó un punto clave: esta investigación es distinta e independiente de los procesos relacionados con la desaparición de los 43 estudiantes de Ayotzinapa. La vinculación a proceso no es una condena: significa que un juez consideró que hay elementos suficientes para que el proceso continúe y se investigue a fondo, mientras se mantiene la presunción de inocencia. En los próximos dos meses, el Ministerio Público deberá reunir más pruebas sobre la presunta explotación laboral de mujeres indígenas, y la defensa tendrá su oportunidad de rebatirlas. También quedará por aclarar quiénes son las víctimas señaladas en la carpeta y en qué condiciones habrían trabajado, porque ese es el corazón de la acusación y lo que determinará si el caso se sostiene en juicio. El caso, que ya arrastraba una década de historia, suma ahora un frente nuevo y delicado, en el que lo que está en juego ya no es solo el pasado de un exgobernador, sino la protección de víctimas indígenas presuntamente explotadas."
   },
   {
     "title": "Popocatépetl lanza 71 exhalaciones en el último día",
@@ -19,7 +20,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:31",
     "image": "https://www.infobae.com/resizer/v2/D7S2Y4X6PRB3ZDCSXRIB7AJHYU.jpg?auth=62c0b74c760baefe30b4da5f6b15c04dd6dc6649d3cc6e787188cb50a91484ad&smart=true&width=1920&height=1279",
     "title_en": "Popocatépetl throws 71 exhalations on the last day",
-    "summary_en": "Being an active volcano and one of the most at risk throughout the country, the Popocatépetl state is of main concern to people from neighbouring areas in Morelos, Puebla and the State of Mexico"
+    "summary_en": "Being an active volcano and one of the most at risk throughout the country, the Popocatépetl state is of main concern to people from neighbouring areas in Morelos, Puebla and the State of Mexico",
+    "resumen": "Don Goyo volvió a hacerse notar. El volcán Popocatépetl reportó 71 exhalaciones en las últimas 24 horas, de acuerdo con el monitoreo diario que realizan el Centro Nacional de Prevención de Desastres (Cenapred) junto con la Universidad Nacional Autónoma de México (UNAM). La cifra suena alta, pero por ahora no cambia el panorama: el coloso se encuentra en Amarillo Fase 2 del Semáforo de Alerta Volcánica, el nivel que las autoridades mantienen desde hace tiempo para un volcán que vive en actividad constante y que se vigila todos los días.\n\nLas recomendaciones de las autoridades son las de siempre y conviene no tomarlas a la ligera. Se hace un llamado a la comunidad a no acercarse al volcán, sobre todo al cráter, por el peligro que implica la caída de fragmentos balísticos. Y en caso de que se reporten aguaceros fuertes en la zona del Popocatépetl, es importante mantenerse lejos de los fondos de las barrancas, por el peligro que significan los flujos de lodo y escombros. Las autoridades federales también pidieron a la ciudadanía no hacer caso a rumores y estar atentos únicamente a la información que emita la Coordinación Nacional de Protección Civil por sus canales oficiales, en www.gob.mx/cenapred y en la cuenta @CNPC_MX. Además, el Cenapred cuenta con los números 800-713-4147 y 911 para reportar emergencias relacionadas con la actividad volcánica.\n\nEl Popocatépetl es uno de los volcanes más vigilados del país por una razón sencilla: en México existen al menos 46 volcanes activos, de los cuales seis son señalados como de alto riesgo, y Don Goyo es el que más preocupa a los pobladores de las zonas vecinas en Morelos, Puebla y el Estado de México. Sus últimas erupciones han sido de actividad moderada y constante, con emisiones frecuentes de fumarolas, cenizas y explosiones menores. Entre los eventos recientes más destacados está el del 25 de diciembre de 2005, cuando el coloso registró una explosión que lanzó una columna de humo y ceniza de 3 kilómetros de altura y expulsó lava. En 2011 y 2012 se reportaron varias explosiones y emisiones de ceniza y fragmentos de roca, y en 2013 hubo una erupción con columnas de ceniza de 3 kilómetros y expulsión de fragmentos incandescentes a 700 metros del cráter.\n\nDe acuerdo con el Cenapred, durante 2025 Don Goyo mantiene un régimen de conducto abierto, con emisiones de baja a media amplitud, explosiones esporádicas y exhalaciones con ceniza y gases. En abril y mayo de 2025 se registraron múltiples exhalaciones diarias, por ejemplo 41 exhalaciones en 24 horas el 16 de mayo y 10 exhalaciones el 18 de mayo, acompañadas de tremor volcánico y emisiones de vapor y ceniza, sin cambios significativos en la alerta volcánica, que se mantiene en Amarillo Fase 2. Para advertir el peligro, el Cenapred y la UNAM cuentan con el Semáforo de Alerta Volcánica, que funciona como cualquier otro semáforo: el verde significa normalidad, con dos fases; el amarillo señala que la actividad es mayor y se divide en tres fases, desde manifestaciones claras de actividad hasta actividad explosiva de escala intermedia a alta; y el rojo significa peligro y que hay que estar listos para la evacuación, con dos fases. Por ahora, Don Goyo sigue en amarillo, y la tarea de quienes viven cerca es la misma de siempre: mirar, informarse por canales oficiales y no acercarse."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy martes 8 de diciembre",
@@ -43,7 +45,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:30",
     "image": "",
     "title_en": "Amazon's cutting one of the most thin but powerful loaders: UGREEN Nexode Air 100W",
-    "summary_en": "If you have to have an accessory to load your phone that you can get anywhere without being a nuisance, then you should have an eye at this 100W UGREEN Nexode Air charger that isn't only powerful but have one of the most thin and light designs of the brand. You find him at Amazon Mexico for only 881 pesos and if you use..."
+    "summary_en": "If you have to have an accessory to load your phone that you can get anywhere without being a nuisance, then you should have an eye at this 100W UGREEN Nexode Air charger that isn't only powerful but have one of the most thin and light designs of the brand. You find him at Amazon Mexico for only 881 pesos and if you use...",
+    "resumen": "Si tu cargador ya no da abasto, este es uno de esos descuentos que vale la pena mirar con calma. Amazon México tiene en oferta el UGREEN Nexode Air de 100W, un cargador que no solo es potente, sino que presume uno de los diseños más delgados y livianos de la marca. Lo encuentras por solo 881 pesos y, si utilizas una suscripción de Amazon Prime, el envío sería gratis y más rápido. Es el tipo de accesorio que se agradece todos los días: uno que carga rápido, ocupa poco espacio y no se convierte en un estorbo en la mochila ni en el bolsillo.\n\nEl producto destacado es el UGREEN Nexode Air 100W, un cargador tipo C de carga rápida, ultradelgado y con tres puertos, que en Amazon se anuncia en 881.01 pesos, aunque el precio podría variar. Su gran atractivo es la combinación de potencia y tamaño: con 100 vatios puede cargar no solo un celular, sino también dispositivos más exigentes como una laptop, y sus tres puertos USB-C permiten cargar varios aparatos a la vez, algo cada vez más necesario en casas donde conviven el teléfono, la tableta, los audífonos y la computadora. En la práctica, eso significa salir de casa con un solo cargador en lugar de tres, y no tener que decidir qué se queda sin batería. Además, incorpora la seguridad GANInfinity, que protege a los dispositivos conectados de altas temperaturas, sobrecalentamientos y cortocircuitos, tres de los miedos más comunes cuando se deja un equipo cargando toda la noche.\n\nLa clave de que un cargador tan potente pueda ser tan delgado está en la tecnología de nitruro de galio, conocida como GaN, que permite construir cargadores más pequeños y eficientes que los tradicionales de silicio, desperdiciando menos energía en forma de calor. Por eso este tipo de cargadores se ha vuelto el favorito de quienes viajan o trabajan fuera de casa: un solo cubo reemplaza varios cargadores viejos y cabe hasta en el bolsillo. La misma línea Nexode Air también cuenta con modelos de 65 W y 45 W que son aún más delgados, pensados para quienes necesitan menos potencia y priorizan todavía más la portabilidad.\n\nUGREEN es descrita como una de las mejores marcas en accesorios para celulares y computadoras, y este modelo encaja justo en esa reputación: potencia seria en un cuerpo mínimo. Como siempre ocurre con este tipo de ofertas, conviene revisar el precio antes de comprar, porque el precio y la disponibilidad del producto están sujetos a cambios sin previo aviso. Si llevas tiempo buscando un cargador que sirva para todo, que no ocupe media maleta y que no te deje tirado a mitad del día, este Nexode Air de 100W por 881 pesos es una de esas ofertas que se entienden en cuanto lo sacas de la caja."
   },
   {
     "title": "¿Contaminación extenderá el Doble Hoy No Circula? Mala calidad del aire se expande en CDMX y Edomex",
@@ -80,7 +83,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:26",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/SP8mhgojJXBUTPVLxYE6NOdD-as=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/BJMZ55WGZVGJ7NQC3NICMRKMFE.jpeg",
     "title_en": "Mexico's No Filling: Record breaking of US Exports with sales by 67 Mdd in October",
-    "summary_en": "Mexico broke a new export record to the U.S. in full review of T-MEC while the US trade deficit with our country also increased."
+    "summary_en": "Mexico broke a new export record to the U.S. in full review of T-MEC while the US trade deficit with our country also increased.",
+    "resumen": "México no se cansa de romper récords. En octubre, nuestro país envió a Estados Unidos mercancías por un valor de 67 mil millones de dólares, un nuevo máximo histórico que representó un incremento anual de 38 por ciento. Con ese monto, México concentró 17.3 por ciento de las importaciones totales de Estados Unidos, por encima de Vietnam, que tuvo una participación de 9.5 por ciento; Canadá, con 9.1 por ciento; Taiwán, con 8.6 por ciento, y China, con 8.1 por ciento, de acuerdo con cifras de la Oficina del Censo de Estados Unidos. Octubre de 2026 también fue el cuarto mes del año en que las ventas mexicanas al mercado estadounidense superaron los 60 mil millones de dólares.\n\nEl avance de las exportaciones mexicanas ocurre en un contexto de revisión del T-MEC, que podría renovarse en la próxima reunión de la presidenta Claudia Sheinbaum con el presidente Donald Trump en el marco de la cumbre del G-20. Y hay un dato que explica buena parte del éxito: en octubre, 79 por ciento de las mercancías que ingresaron a Estados Unidos desde México lo hicieron bajo las preferencias del acuerdo comercial, por lo que entraron sin pagar aranceles. Es decir, el tratado no es un adorno en esta historia, sino el mecanismo que mantiene competitivos a los productos mexicanos frente a sus rivales asiáticos.\n\nLa relación comercial también mostró dinamismo en sentido contrario. Durante octubre, Estados Unidos exportó a México mercancías por 36 mil 600 millones de dólares, un crecimiento anual de 24 por ciento, con lo que el país se mantuvo como el principal destino de las ventas estadounidenses. México concentró 16.1 por ciento de las exportaciones totales de Estados Unidos, superando a Canadá, que representó 13.3 por ciento, y a China, con 5.4 por ciento. Con ambos flujos comerciales, México se mantuvo como el socio comercial número uno de Estados Unidos, una posición que el país ha defendido en los últimos años gracias a su cercanía, su manufactura y el propio T-MEC.\n\nPero el récord tiene su otra cara. México también registró el segundo mayor déficit comercial de Estados Unidos, un punto que el presidente Trump pidió disminuir para renovar el T-MEC. En octubre, el déficit comercial estadounidense con México ascendió a aproximadamente 30 mil 400 millones de dólares. En las cifras acumuladas, entre enero y octubre, las exportaciones mexicanas a Estados Unidos sumaron 548 mil 600 millones de dólares, un crecimiento de 22.6 por ciento respecto al mismo periodo del año anterior y el monto más elevado para un periodo similar. Con este resultado, México conservó el primer lugar como proveedor de mercancías de Estados Unidos, con una participación de 17.4 por ciento de sus importaciones totales. En el mismo periodo, las exportaciones estadounidenses hacia México totalizaron 334 mil 200 millones de dólares, lo que colocó al país como el principal destino de los bienes vendidos por Estados Unidos, por encima de Canadá y Países Bajos. Y el desequilibrio también creció: entre enero y octubre, el déficit de Estados Unidos con México alcanzó 214 mil 400 millones de dólares, el segundo más elevado entre sus socios comerciales, solamente por debajo de Vietnam, cuyo saldo negativo ascendió a 225 mil 500 millones de dólares. El mensaje es doble: México vende como nunca, pero el superávit es también el tema que más tensión genera en la negociación que viene."
   },
   {
     "title": "Farmacias Guadalajara y Ferrero Roche reaccionan al escándalo por el despido de un trabajador",
@@ -91,7 +95,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:25",
     "image": "https://www.infobae.com/resizer/v2/EBI5SQG4XZETBBGFR7BGYRL6QE.jpeg?auth=819373ad200550c630ded5894518fb46191a339480729d90f9df8661ce235dce&smart=true&width=1920&height=1080",
     "title_en": "Guadalajara and Ferrero Roche pharmacies React to the Fan about a Worker's Retirement",
-    "summary_en": "Both companies set their posture after an ex-employee denouncing his leave after returning a promotional cardboard display and netizens requested to stop buying products from the brands"
+    "summary_en": "Both companies set their posture after an ex-employee denouncing his leave after returning a promotional cardboard display and netizens requested to stop buying products from the brands",
+    "resumen": "Todo empezó con un exhibidor de cartón y terminó en una polémica nacional. Farmacias Guadalajara y Ferrero de México difundieron comunicados por separado tras la denuncia de una trabajadora que aseguró haber sido despedida luego de publicar un video sobre un exhibidor promocional de Ferrero Rocher. El caso se originó por un exhibidor de cartón que la joven encontró entre los desechos de Farmacias Guadalajara, donde trabajaba, y mostró en un video de TikTok. La creadora afirmó que pensaba utilizarlo para que sus gatos jugaran y que, tras el reclamo de un representante de la marca, devolvió el material. Lo que parecía un malentendido menor se convirtió en un escándalo laboral que hoy se discute en todo internet.\n\nLa trabajadora relató que el 3 de diciembre recibió instrucciones de no acudir a su centro laboral como lo hacía normalmente y presentarse ante Recursos Humanos. Al día siguiente, afirmó que le comunicaron su baja por un presunto incumplimiento de políticas internas, sin explicarle cuál era la disposición infringida. Ahora buscará asesoría en materia laboral. Su versión es la de una empleada que devolvió el exhibidor, creyó que el asunto con el proveedor había quedado resuelto y, aun así, se quedó sin empleo, sin una explicación clara de qué norma había violado.\n\nLas dos empresas fijaron postura, pero con tonos muy distintos. Ferrero de México señaló que conoce las publicaciones sobre un exhibidor promocional de su marca y reconoció las preocupaciones que el caso ha generado, pero fue tajante: 'Ferrero no tuvo ninguna participación en la decisión de desvincular a esta persona', indicó la compañía, y añadió que se trata de un asunto que compete exclusivamente al empleador y a su empleado. La empresa también afirmó que mantiene el compromiso de respetar los derechos de los trabajadores, aunque el documento no especifica cuándo fue emitido ni ofrece detalles sobre el contacto que, según el testimonio de la joven, tuvo con un representante para recuperar el exhibidor. Por su parte, Farmacias Guadalajara señaló que comprende la inquietud generada por las publicaciones en redes sociales y reiteró su compromiso con 'el respeto, la dignidad y los derechos' de las personas que forman o han formado parte de la empresa.\n\nLa cadena explicó que, por respeto a la privacidad, su política institucional es no hacer públicas las circunstancias particulares de las relaciones laborales de sus colaboradores, por lo que no confirmó ni desmintió de manera específica la versión de la joven sobre su baja. En su comunicado, sostuvo que 'las situaciones laborales deben analizarse en su contexto integral y no únicamente a partir de una publicación en redes sociales', afirmó que respeta la libertad de expresión y dijo que promueve el 'uso responsable' de sus instalaciones, uniforme e imagen institucional, conforme a sus valores de respeto, integridad y profesionalismo. También manifestó disposición al diálogo y aseguró que atenderá el caso con sensibilidad, responsabilidad y apego a la legislación laboral. Mientras tanto, el caso generó una ola de reacciones en internet: usuarios cuestionaron la respuesta de la chocolatera y llamaron a no comprar sus productos en la temporada navideña, las críticas se expresaron en publicaciones y en memes que reprochan haber retirado el exhibidor y la pérdida del empleo de la joven, y otros usuarios señalaron que la marca dejó pasar la oportunidad de aprovechar el video como publicidad gratuita, como han hecho otras compañías con situaciones virales. Hasta ahora se trata de llamados espontáneos en redes, sin que se haya reportado una campaña organizada, pero el daño a la imagen de ambas marcas ya está hecho y la pregunta sigue abierta: ¿de verdad valía un empleo un pedazo de cartón?"
   },
   {
     "title": "Christian Nodal acusa a la empresa de su padre de presunta falsificación de documentos",
@@ -102,7 +107,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:24",
     "image": "",
     "title_en": "Christian Nodal accused his father's company of alleged document forgery",
-    "summary_en": "- In recent hours the legal dispute between Christian Nodal and his father, Jesus Jaime González Terrazas have unleashed comments of every kind. And while several have found an abuse that the singer's parent holds 100% of his rights to his artistic name up to 2031, other [...]"
+    "summary_en": "- In recent hours the legal dispute between Christian Nodal and his father, Jesus Jaime González Terrazas have unleashed comments of every kind. And while several have found an abuse that the singer's parent holds 100% of his rights to his artistic name up to 2031, other [...]",
+    "resumen": "Christian Nodal acusó a la empresa de su padre de presunta falsificación de documentos, en plena disputa legal por los derechos de su nombre artístico, que su progenitor mantiene al 100% hasta 2031."
   },
   {
     "title": "Secretaría de Buen Gobierno se deslinda de los viáticos de ministros y magistrados: deja el caso en manos de la Suprema Corte",
@@ -113,7 +119,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:20",
     "image": "https://www.infobae.com/resizer/v2/QFAFOBNRURBU7CT24Y4AFTYBVE.png?auth=588362f9d6771f134435eb2c921b2c8b516c44458adf3f2c379688c6d42eecdd&smart=true&width=3600&height=2025",
     "title_en": "Secretariat of good governance and ministers and magistrates have been cut off: leave the case to the Supreme Court",
-    "summary_en": "President Sheinbaum's inability to explain what body today guarantees the right to public information reveals the institutional challenges that have been brought about by the elimination of the autonomous guarantor body"
+    "summary_en": "President Sheinbaum's inability to explain what body today guarantees the right to public information reveals the institutional challenges that have been brought about by the elimination of the autonomous guarantor body",
+    "resumen": "La Secretaría de Buen Gobierno se deslindó de los viáticos de ministros y magistrados y dejó el caso en manos de la Suprema Corte, en medio de las dudas sobre qué organismo garantiza hoy el derecho a la información tras la desaparición del INAI."
   },
   {
     "title": "Desmantelan punto de almacenamiento de armas largas en Monterrey: había cuatro granadas y más de 4 mil cartuchos",
@@ -124,7 +131,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:19",
     "image": "https://www.infobae.com/resizer/v2/RA674T3JJ5AO5DOOLODKFMFO2Q.jpeg?auth=d38f0eb5327cc1def033611e3736c9cf0092d2245968e40aac1e50dcc9b9ec2c&smart=true&width=1280&height=720",
     "title_en": "Long arms storage point dismantled at Monterrey: four grenades and more than 4 thousand cartridges",
-    "summary_en": "The arsenal was found during a catereo at a building of the Villa Mitas colony in the poniente area of Nuevo León capital and found also Silencers, Loaders and Tactical and Communications equipment"
+    "summary_en": "The arsenal was found during a catereo at a building of the Villa Mitas colony in the poniente area of Nuevo León capital and found also Silencers, Loaders and Tactical and Communications equipment",
+    "resumen": "En un cateo en la colonia Villa Mitras, en Monterrey, desmantelaron un punto de almacenamiento de armas largas: había cuatro granadas, más de 4 mil cartuchos, silenciadores y equipo táctico y de comunicación."
   },
   {
     "title": "Aplican ley seca en dos alcaldías de CDMX durante diciembre; conoce fechas y colonias",
@@ -135,7 +143,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:16",
     "image": "https://www.eluniversal.com.mx/resizer/v2/VGJ6W2XBNVC7HPSK2YB5ZFECRE.jpg?auth=44e7e33613c12cbb0939449f720ee76710f1e151b2eedfc83ff94f63238f2e6e&smart=true&width=500",
     "title_en": "They apply dry law to two CDMX mayors during December and they know dates and colonies",
-    "summary_en": "The sales suspension will start from 19: 00 to 3: 59 p.m."
+    "summary_en": "The sales suspension will start from 19: 00 to 3: 59 p.m.",
+    "resumen": "Dos alcaldías de la CDMX tendrán ley seca durante diciembre, con la venta de alcohol suspendida de las 19:00 a las 23:59 horas en las fechas y colonias señaladas."
   },
   {
     "title": "Exportaciones mexicanas a Estados Unidos crecen 22.6% a octubre",
@@ -146,7 +155,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:16",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/08/18/68a36ab4a887b.jpeg",
     "title_en": "Mexican Exports to the U.S. Growing 22.6% To October",
-    "summary_en": "Exports of products from Mexico to the United States grew at an interyear rate of 22.6% from January to October 2026, to 548.630 million dollars, reported the Census Bureau this Tuesday."
+    "summary_en": "Exports of products from Mexico to the United States grew at an interyear rate of 22.6% from January to October 2026, to 548.630 million dollars, reported the Census Bureau this Tuesday.",
+    "resumen": "Las exportaciones mexicanas a Estados Unidos crecieron 22.6% entre enero y octubre, a 548 mil 630 millones de dólares, informó la Oficina del Censo."
   },
   {
     "title": "Modalidad 40 del IMSS: crecen los amparos por modificación a las aportaciones",
@@ -157,7 +167,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:15",
     "image": "https://www.infobae.com/resizer/v2/6NX663CDURCYRBCROIDMU27REE.png?auth=bbc71469738da2b98f4136abef662809e22b64225248c7d417253c4121483c5e&smart=true&width=2752&height=1536",
     "title_en": "IMSS Modality 40: The benefits are growing by amending inputs",
-    "summary_en": "Two collegiate courts, in Durango and Nuevo León, gave first temporary suspensions to workers who challenged by amparo the pay ceiling that the IMSS put at Modality 40 on October 22"
+    "summary_en": "Two collegiate courts, in Durango and Nuevo León, gave first temporary suspensions to workers who challenged by amparo the pay ceiling that the IMSS put at Modality 40 on October 22",
+    "resumen": "Dos tribunales colegiados, en Durango y Nuevo León, otorgaron las primeras suspensiones provisionales a trabajadores que impugnaron con un amparo el tope salarial que el IMSS impuso a la Modalidad 40 el 22 de octubre."
   },
   {
     "title": "Farmacias Guadalajara responde tras video del cartón de Ferrero: ‘Promovemos el uso responsable del uniforme’",
@@ -168,7 +179,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:14",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/kNira9ZLCIkc4-3GjATidtrIg5Q=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/VTTNJPOJUNE45NXZYL3KSVOQBU.png",
     "title_en": "Farmacias Guadalajara responded after video from Ferrero's cardboard: 'We promote the responsible wear of the uniform'",
-    "summary_en": "A cardboard by Ferrero Rocher became a viral controversy involving Guadalajara Pharmacies and the chocolate brand. That's what they both said after social media challenges about a worker's dismissal."
+    "summary_en": "A cardboard by Ferrero Rocher became a viral controversy involving Guadalajara Pharmacies and the chocolate brand. That's what they both said after social media challenges about a worker's dismissal.",
+    "resumen": "Farmacias Guadalajara respondió tras el video viral del cartón de Ferrero: aseguró que promueve 'el uso responsable del uniforme' en una polémica que también involucra a la marca de chocolates."
   },
   {
     "title": "Aseguran 96 ejemplares de vida silvestre en Yucatán; tortugas, iguanas y serpientes entre las especies",
@@ -179,7 +191,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:13",
     "image": "https://www.eluniversal.com.mx/resizer/v2/MQ7GYAHZTNC2JNZJFLFBJAYKSQ.jpg?auth=6d209afe727c6c31e1dfd17dbbd911d2ae96890985b1affe18db099ab9db59c0&smart=true&width=500",
     "title_en": "They secure 96 wildlife copies in Yucatan, turtles, iguanas and snakes among species",
-    "summary_en": "La Profepa reported that the person inspected was unable to prove the legal provenance of the animals"
+    "summary_en": "La Profepa reported that the person inspected was unable to prove the legal provenance of the animals",
+    "resumen": "La Profepa aseguró 96 ejemplares de vida silvestre en Yucatán, tortugas, iguanas y serpientes entre las especies, porque la persona inspeccionada no logró acreditar su legal procedencia."
   },
   {
     "title": "Quién es el exbaterista de Panteón Rococó que demandó a la banda por más de 11 millones de pesos",
@@ -190,7 +203,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:10",
     "image": "https://www.infobae.com/resizer/v2/6LNF4MAVQBG75CDIIVTEB5LRME.png?auth=7044d913ed7f7579b4b4888edc6527103dbcfc0398952e1a841e7302e8d468a2&smart=true&width=1536&height=1024",
     "title_en": "Who's the ex-drummer from Panteón Rococó who sued the band for more than 11 million pesos",
-    "summary_en": "The drummer and founding member of the ska grouping, faced a prolonged conflict after claiming that it was excluded from the band's concerts in 2018"
+    "summary_en": "The drummer and founding member of the ska grouping, faced a prolonged conflict after claiming that it was excluded from the band's concerts in 2018",
+    "resumen": "El exbaterista y miembro fundador de Panteón Rococó demandó a la banda por más de 11 millones de pesos, tras un prolongado conflicto por su exclusión de los conciertos desde 2018."
   },
   {
     "title": "Bacalao noruego para Navidad ¿Cómo elegir uno de calidad y dónde comprarlo en CDMX?",
@@ -201,7 +215,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:08",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/12/20/67658a2892cf7.jpeg",
     "title_en": "Norwegian cod for Christmas How to choose a quality and where to buy it at CDMX?",
-    "summary_en": "The smell, texture, species and cutting are key to choosing good cod. Two specialized shops from Mexico City offer different presentations to prepare this Christmas classic."
+    "summary_en": "The smell, texture, species and cutting are key to choosing good cod. Two specialized shops from Mexico City offer different presentations to prepare this Christmas classic.",
+    "resumen": "Elegir un buen bacalao para Navidad tiene su ciencia: el aroma, la textura, la especie y el corte son la clave, y dos comercios especializados de la CDMX ofrecen distintas presentaciones de este clásico navideño."
   },
   {
     "title": "Sheinbaum exige a ministros de la Corte transparentar recursos: ‘Deben informar cuánto gastan en viajes’",
@@ -212,7 +227,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:07",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/jW37j3-19B0L_ZBItskTRjP5i3o=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/S4LFG6UR7FH45FFYZIMPAQ4RLQ.jpg",
     "title_en": "Sheinbaum challenges Court ministers to transparent resources: 'They have to report how much they spend on voyages'",
-    "summary_en": "The Anti-Corruption and Good Government Secretariat clarified that it had no power to conduct an audit of ministers of the Court as that responsibility lay with a specialized committee of the Court itself."
+    "summary_en": "The Anti-Corruption and Good Government Secretariat clarified that it had no power to conduct an audit of ministers of the Court as that responsibility lay with a specialized committee of the Court itself.",
+    "resumen": "Sheinbaum exigió a los ministros de la Corte transparentar cuánto gastan en viajes, aunque la Secretaría Anticorrupción aclaró que no puede auditarlos: esa tarea recae en un comité especializado del propio tribunal."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy martes 8 de diciembre: lluvias intensas, evento de Norte y heladas en gran parte del país",
@@ -236,7 +252,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:07",
     "image": "",
     "title_en": "Narcomantas appear at Culiacan before Claudia Sheinbaum's visit to Sinaloa",
-    "summary_en": "MEXICO.- A few hours after President Claudia Sheinbaum Pardo's visit to Sinaloa, narcomantas appeared at different bridges of Culiacan, with messages addressed to members of the federal Government and information about the security strategy. The messages were located at Miguel Hidalgo bridge, at the crossing of Alvaro Avenue..."
+    "summary_en": "MEXICO.- A few hours after President Claudia Sheinbaum Pardo's visit to Sinaloa, narcomantas appeared at different bridges of Culiacan, with messages addressed to members of the federal Government and information about the security strategy. The messages were located at Miguel Hidalgo bridge, at the crossing of Alvaro Avenue...",
+    "resumen": "A unas horas de la visita de Claudia Sheinbaum a Sinaloa, aparecieron narcomantas en distintos puentes de Culiacán con mensajes dirigidos a integrantes del Gobierno federal y señalamientos sobre la estrategia de seguridad."
   },
   {
     "title": "Sheinbaum asegura que su equipo continúa trabajando para cerrar T-MEC en G20; afina detalles para visita a Miami",
@@ -247,7 +264,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:06",
     "image": "https://www.eluniversal.com.mx/resizer/v2/4DARJQRUBNBIVMOWEYSFA545YA.jpg?auth=479db81e489ddb2a215a07f00282464cfc92d0c5bda02379c51bbf8dc9bb8c70&smart=true&width=500",
     "title_en": "Sheinbaum claims his team continues to work to close T-MEC at G20 with details to visit Miami",
-    "summary_en": "The Mandataria advanced that tomorrow or after tomorrow will report about the details of the journey"
+    "summary_en": "The Mandataria advanced that tomorrow or after tomorrow will report about the details of the journey",
+    "resumen": "Sheinbaum aseguró que su equipo sigue trabajando para cerrar el T-MEC en el G20 y afina los detalles de su visita a Miami, sobre la que informará mañana o pasado mañana."
   },
   {
     "title": "Ropa de marca desde 20 pesos: los tres tianguis de CDMX para renovar tu outfit de Navidad y Año Nuevo",
@@ -258,7 +276,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:06",
     "image": "https://www.infobae.com/resizer/v2/GXNPFBTHKNBLLED73RLQU6ICOI.jpg?auth=1ee39d72f4455929cecfcd4c8ad9967ac641644b2bf8eb3ef5e03931d0da9a26&smart=true&width=1920&height=1080",
     "title_en": "Wear from 20 pesos: the three tiangus of CDMX to renew your Christmas and New Year outfit",
-    "summary_en": "Among these options, paca clothing remains an alternative for those looking for clothing at affordable prices"
+    "summary_en": "Among these options, paca clothing remains an alternative for those looking for clothing at affordable prices",
+    "resumen": "Renovar el outfit de Navidad y Año Nuevo sin gastar de más es posible: en tres tianguis de la CDMX hay ropa de marca desde 20 pesos, y la ropa de paca sigue siendo la aliada de los presupuestos ajustados."
   },
   {
     "title": "México es top 4 en las expectativas de empleo de Manpower para el primer trimestre de 2027",
@@ -269,7 +288,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:04",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/06/12/684a8c1159cc3.jpeg",
     "title_en": "Mexico's top 4 jobs expectations for the first quarter of 2027",
-    "summary_en": "With a projection of 350,000 to 450,000 jobs by 2027 closure, Mexico holds fourth place in recruitment expectations for the first quarter of 2027."
+    "summary_en": "With a projection of 350,000 to 450,000 jobs by 2027 closure, Mexico holds fourth place in recruitment expectations for the first quarter of 2027.",
+    "resumen": "México ocupa el cuarto lugar en expectativas de empleo para el primer trimestre de 2027, con una proyección de entre 350 mil y 450 mil puestos de trabajo para el cierre del año."
   },
   {
     "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy martes 8 de diciembre: Mayito Flaco habría escapado de un operativo federal en Sinaloa, afirma Luis Chaparro",
@@ -293,7 +313,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 12:00",
     "image": "",
     "title_en": "ADO wants to sell internet and mobile phone in Mexico: have permission to do so",
-    "summary_en": "Móbility ADO, the transport group behind brands as ADO, ADO Platinum and Star of Gold, obtained two authorisations to market telecommunications services in Mexico. The permits, issued by the Telecommunications Regulatory Commission (CRT) to two companies related to the group, shall have been valid for 10 years, up to October 2036,..."
+    "summary_en": "Móbility ADO, the transport group behind brands as ADO, ADO Platinum and Star of Gold, obtained two authorisations to market telecommunications services in Mexico. The permits, issued by the Telecommunications Regulatory Commission (CRT) to two companies related to the group, shall have been valid for 10 years, up to October 2036,...",
+    "resumen": "El grupo detrás de ADO, ADO Platino y Estrella de Oro obtuvo dos permisos para vender internet y telefonía móvil en México, con vigencia de 10 años, hasta octubre de 2036."
   },
   {
     "title": "Estaba en Texas y “firmó” en Monterrey: Nodal exhibe presunta falsificación ligada a su papá",
@@ -304,7 +325,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:58",
     "image": "https://www.infobae.com/resizer/v2/6FPUJYWFFBGUHK5257K533O6KQ.jpg?auth=8f74519de2ec81ef5cfae886b6dbf1217832cbee4175539a40315878f45128e2&smart=true&width=1920&height=1080",
     "title_en": "He was in Texas and \"signed\" at Monterrey: Nodal exhibits alleged forgery linked to his father",
-    "summary_en": "In a dispute about regaining his artistic name rights up to 2036, the singer dismantled a key document used to register his brand"
+    "summary_en": "In a dispute about regaining his artistic name rights up to 2036, the singer dismantled a key document used to register his brand",
+    "resumen": "Estaba en Texas y 'firmó' en Monterrey: Nodal exhibió una presunta falsificación ligada a su papá y desmontó un documento clave usado para registrar su marca, en su disputa por recuperar los derechos de su nombre hasta 2036."
   },
   {
     "title": "Cuándo llegará la masa de aire frío a México: estados con heladas, granizo y tormenta negra",
@@ -315,7 +337,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:58",
     "image": "https://www.infobae.com/resizer/v2/VW4HCKVKYBF47D56DYK7YP62PA.png?auth=c70929a210269ff0a7e8d859f9ad7ac80e889462b7ca40795c930a18ab3e2b0b&smart=true&width=2752&height=1536",
     "title_en": "When the cold air mass will come to Mexico: states with frost, hail and black storm",
-    "summary_en": "The first cold air mass associated with the front already holds north winds at the isthmus and gulf of Tehuantipec as well as at the coasts of Tabasco and Veracruz"
+    "summary_en": "The first cold air mass associated with the front already holds north winds at the isthmus and gulf of Tehuantipec as well as at the coasts of Tabasco and Veracruz",
+    "resumen": "La primera masa de aire frío ya se deja sentir con vientos del norte en el istmo y el golfo de Tehuantepec y en las costas de Tabasco y Veracruz; revisa qué estados tendrán heladas, granizo y tormenta negra."
   },
   {
     "title": "Ganan tiempo aseguradoras; Senado pospone hasta febrero reforma que regula seguros de gastos médicos mayores",
@@ -326,7 +349,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:57",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ZKCVY256N5ACDHOYCXFRCTIEJQ.jpg?auth=21b7345d06e666a76a92b4ae8f6760c7c8f72c091cc41e1ace73609463045f1c&smart=true&width=500",
     "title_en": "They gain insurance time, Senate challenges reform that regulates higher health care insurance till February",
-    "summary_en": "Ignacio Mier confirmed that the minute passed by the House of Deputies will not be discussed at this regular period"
+    "summary_en": "Ignacio Mier confirmed that the minute passed by the House of Deputies will not be discussed at this regular period",
+    "resumen": "Las aseguradoras ganaron tiempo: el Senado pospuso hasta febrero la reforma que regula los seguros de gastos médicos mayores, pues la minuta aprobada en Diputados no se discutirá en este periodo ordinario."
   },
   {
     "title": "Incidente grave en AICM y AIFA: Aeronaves, cerca de colisionar por fallas en control de tránsito aéreo",
@@ -350,7 +374,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:56",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/wMRyUgDGF1x6Piv6uXlML7nQNUI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/YNUQDOAAYFG43HKM3TEAHX2MNM.jpg",
     "title_en": "Who is Felipe de la Mata, the judge who requires first class flights to care for his health?",
-    "summary_en": "Felipe de la Mata has taught at the Law School of the National Autonomous University of Mexico (UNAM)."
+    "summary_en": "Felipe de la Mata has taught at the Law School of the National Autonomous University of Mexico (UNAM).",
+    "resumen": "El magistrado Felipe de la Mata, que exige vuelos en primera clase 'para procurar su salud', ha dado clases en la Facultad de Derecho de la UNAM: conoce quién es."
   },
   {
     "title": "Senado aplaza a febrero de 2027 la aprobación de la reforma de seguros de gastos médicos mayores",
@@ -361,7 +386,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:54",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/26/6b08d4953e522.png",
     "title_en": "Senate challenges approval of higher health care insurance reform to February 2027",
-    "summary_en": "Ignacio Mier Velazco, president of the High House's Political Coordination Board (JCP), ruled out that the growing amendment will be discussed and voted on at the regular session that will end after tomorrow."
+    "summary_en": "Ignacio Mier Velazco, president of the High House's Political Coordination Board (JCP), ruled out that the growing amendment will be discussed and voted on at the regular session that will end after tomorrow.",
+    "resumen": "El Senado aplazó a febrero de 2027 la aprobación de la reforma de seguros de gastos médicos mayores: Ignacio Mier Velazco descartó que se discuta y vote en el periodo de sesiones que termina pasado mañana."
   },
   {
     "title": "Los Crocs de Doctor Doom llegan a México; así es el diseño",
@@ -372,7 +398,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:52",
     "image": "https://www.eluniversal.com.mx/resizer/v2/DKI4N2VR5JGR7E3BL6Y365ZYWU.png?auth=cc131b9288ff8988b97e7ab48cc5979423f51bc76b0d8c6b2f6223f49d65398b&smart=true&width=500",
     "title_en": "Dr. Doom's Crocs come to Mexico, and so's the design.",
-    "summary_en": "Crocs and Marvel feature a Classic Clog inspired by Victor Von Doom's armor with silver finish and metal details"
+    "summary_en": "Crocs and Marvel feature a Classic Clog inspired by Victor Von Doom's armor with silver finish and metal details",
+    "resumen": "Crocs y Marvel lanzaron en México un Classic Clog inspirado en la armadura de Victor Von Doom, con acabado plateado y detalles metálicos: así es el diseño."
   },
   {
     "title": "Acusada por 3 mil millones, Inés Gómez Mont obtiene suspensión con solo 8,500 pesos: por qué esto no frena su extradición",
@@ -396,7 +423,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:49",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/5mlf9Rv9Au_yCFly9qFN0FZqCmQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/HM3SCJW4E5AQFBGKZ676ADRYTA.jpg",
     "title_en": "Let's rescue the success of revolutionary nationalism",
-    "summary_en": "Revolutionary nationalism and the Mexican miracle as a model to get back public companies and boost national industry."
+    "summary_en": "Revolutionary nationalism and the Mexican miracle as a model to get back public companies and boost national industry.",
+    "resumen": "Una mirada al nacionalismo revolucionario y al llamado milagro mexicano como modelo para recuperar empresas públicas e impulsar la industria nacional."
   },
   {
     "title": "Farmacias Guadalajara responde a polémica por despido de empleada; Ferrero Rocher se deslinda del caso",
@@ -407,7 +435,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:48",
     "image": "https://www.eluniversal.com.mx/resizer/v2/UVP4U3I45FEE7HY6QTKUDDSTO4.png?auth=46931a583a9dd98ae59bcab8ac9f63152230f361edad1d321267142c423dd44c&smart=true&width=500",
     "title_en": "Guadalajara pharmacies responded to controversy about dismissal of an employee and Ferrero Rocher became clear of his case",
-    "summary_en": "The Mexican Federation stated that it was open to dialogue and stated that it will conduct the case under current labour law"
+    "summary_en": "The Mexican Federation stated that it was open to dialogue and stated that it will conduct the case under current labour law",
+    "resumen": "La cadena mexicana manifestó estar abierta al diálogo y aseguró que atenderá el caso conforme a la legislación laboral vigente, luego de la polémica por el despido de una empleada y el deslinde de Ferrero Rocher."
   },
   {
     "title": "CCE advierte que cambio en IVA para maquiladoras parará inversiones: ‘Proyectos ya no se darán’",
@@ -418,7 +447,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:47",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/U5d4Bqiqa61wK4FvCh06gHxtiuU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/PITGSJRYIZE5PAAZONRPKDDWOM.png",
     "title_en": "CDC warns that a change in VAT for maquiladoras will stop investments: 'Projects will no longer be given'",
-    "summary_en": "The CDC warned that the Supreme Court's decision will cause some companies in Mexico to pay double VAT. President Claudia Sheinbaum said that that interpretation was wrong."
+    "summary_en": "The CDC warned that the Supreme Court's decision will cause some companies in Mexico to pay double VAT. President Claudia Sheinbaum said that that interpretation was wrong.",
+    "resumen": "El CCE advirtió que el cambio de criterio sobre el IVA para maquiladoras frenará inversiones y que 'proyectos ya no se darán', mientras Sheinbaum sostiene que esa interpretación es errónea."
   },
   {
     "title": "Trump urge al Senado aprobar \"inmediatamente\" a todos sus jueces antes de llegada de los demócratas",
@@ -429,7 +459,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:43",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b1841b7b36c2.jpeg",
     "title_en": "Trump urgently challenges the Senate to approve \"immediately\" all its judges before the arrival of the Democrats",
-    "summary_en": "Donald Trump called on the Senate to approve \"immediately\" all the elected judges he has put forward to have his place in federal courts for his life before the Democrats have been held by the House."
+    "summary_en": "Donald Trump called on the Senate to approve \"immediately\" all the elected judges he has put forward to have his place in federal courts for his life before the Democrats have been held by the House.",
+    "resumen": "Donald Trump urgió al Senado a aprobar 'inmediatamente' a todos sus candidatos a jueces federales vitalicios antes de que los demócratas asuman el control de la cámara."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy martes 8 de diciembre?",
@@ -452,7 +483,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-08 11:36",
     "image": "https://www.eluniversal.com.mx/resizer/v2/MQOLEBLHVVCTLGYQCV7P26JPPQ.jpg?auth=c9f3040e67640ecf4ca1341e401005cff432bd899e43f83c1edef2d9ce40a760&smart=true&width=500",
-    "title_en": "Backstreet Boys Announces third date in Mexico and Can Buy Tickets"
+    "title_en": "Backstreet Boys Announces third date in Mexico and Can Buy Tickets",
+    "resumen": "Backstreet Boys anunció una tercera fecha en México y los boletos ya están disponibles para comprarse."
   },
   {
     "title": "Conmemora Felifer 30 años del Centro Histórico de Querétaro como Patrimonio Mundial",
@@ -463,7 +495,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:35",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b183fe042a93.jpeg",
     "title_en": "Commemoration Fifer 30 years of the historic centre of Querétaro as World Heritage",
-    "summary_en": "The town president of Querétaro, Felipe Fernando Macías, commemorated the 30th anniversary of the declaration of the historic centre of Querétaro as a World Heritage, awarded in 1996 by the United Nations Educational, Scientific and Cultural Organization (UNESCO), in recognition of the maintenance of its historic trail, squares, neighborhoods and..."
+    "summary_en": "The town president of Querétaro, Felipe Fernando Macías, commemorated the 30th anniversary of the declaration of the historic centre of Querétaro as a World Heritage, awarded in 1996 by the United Nations Educational, Scientific and Cultural Organization (UNESCO), in recognition of the maintenance of its historic trail, squares, neighborhoods and...",
+    "resumen": "Querétaro conmemoró 30 años de que su Centro Histórico fuera declarado Patrimonio Mundial por la UNESCO en 1996, en reconocimiento a la conservación de su traza, sus plazas y sus barrios."
   },
   {
     "title": "Ante falta del INAI, Sheinbaum duda sobre quién resuelve consultas ciudadanas y pide que ministros transparenten gastos con dinero público",
@@ -487,7 +520,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:31",
     "image": "https://www.infobae.com/resizer/v2/D5U4W7TETFA6TJRLMAGJZMJDRA.png?auth=61038312aa196edbaae3c386247192a5a76b16d4ba2bed20292ce3a62deaddcd&smart=true&width=1536&height=1024",
     "title_en": "Mexico leads heritage recovery in Latin America, but auctions abroad continue to be its greatest obstacle",
-    "summary_en": "UNESCO puts Mexico as the most heritage-regaining country in Latin America while curbing auctions in the US, Germany and France"
+    "summary_en": "UNESCO puts Mexico as the most heritage-regaining country in Latin America while curbing auctions in the US, Germany and France",
+    "resumen": "México lidera la recuperación de patrimonio en América Latina, según la UNESCO, aunque las subastas en el extranjero siguen siendo su mayor obstáculo."
   },
   {
     "title": "En estas fiestas compartimos con el narco la mesa",
@@ -498,7 +532,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:30",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/XrMZKYoXpKPUHbwCgE8d194tce4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ABHCQMQVNVENXDEQZKHFK6WKHY.jpg",
     "title_en": "At these parties we share with the narco the table",
-    "summary_en": "We often explain how food increased by droughts, fertilizers, fuels and exchange and even wars across the world. But we have an additional problem in Mexico."
+    "summary_en": "We often explain how food increased by droughts, fertilizers, fuels and exchange and even wars across the world. But we have an additional problem in Mexico.",
+    "resumen": "El encarecimiento de los alimentos en México no se explica solo por sequías, fertilizantes o guerras lejanas: hay un factor más, propio del país, que también se sienta a la mesa en estas fiestas."
   },
   {
     "title": "Maquiladoras malinterpretaron el tema de la doble tributación: Claudia Sheinbaum",
@@ -509,7 +544,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:30",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b183e773ada2.png",
     "title_en": "Maquiladoras misinterpreted the issue of double taxation: Claudia Sheinbaum",
-    "summary_en": "He argued that maquiladoras misinterpreted fiscal provisions and clarified that companies that did not export their products have to pay VAT."
+    "summary_en": "He argued that maquiladoras misinterpreted fiscal provisions and clarified that companies that did not export their products have to pay VAT.",
+    "resumen": "Las maquiladoras malinterpretaron el tema de la doble tributación, sostuvo Sheinbaum: las empresas que no destinan sus productos a la exportación sí deben pagar el IVA."
   },
   {
     "title": "Protouch: resultados ganadores del sorteo 898 del 8 de diciembre",
@@ -520,7 +556,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:30",
     "image": "https://www.infobae.com/resizer/v2/VCO5P5Q2SRET7LTM6FRAL2IP5I.jpg?auth=5cb7256b461d539b4bf3aa8e71b31e8aa2be9348a62281fd2ee15406b1c2eb82&smart=true&width=1920&height=1080",
     "title_en": "Protock: winners of 898 of 8 December",
-    "summary_en": "At the end of every day, the Mexican lottery puts forward Protock's results"
+    "summary_en": "At the end of every day, the Mexican lottery puts forward Protock's results",
+    "resumen": "La lotería mexicana publicó los números ganadores del sorteo 898 del Protouch de este 8 de diciembre."
   },
   {
     "title": "Viaje de Sheinbaum a EEUU por G20 depende de reunión con Trump, señala avances en acuerdo comercial",
@@ -544,7 +581,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:25",
     "image": "https://www.eluniversal.com.mx/resizer/v2/T7HGNAZUABH4RIO5CRDKYCQQGI.jpg?auth=27e7ca0dca0551109b0e088ce841e2e69896aed605dac88b1bc2cc4fd3558318&smart=true&width=500",
     "title_en": "\"It's misinterpreted,\" says Sheinbaum after decision by the Court to pay double VAT to maquilas and guarantees review",
-    "summary_en": "The President said that the Court's decision was that non-export companies did not have to discount VAT"
+    "summary_en": "The President said that the Court's decision was that non-export companies did not have to discount VAT",
+    "resumen": "'Está mal interpretado', dijo Sheinbaum sobre la decisión de la Corte del pago de doble IVA a maquilas, y garantizó una revisión del tema."
   },
   {
     "title": "El Mayito Flaco habría escapado de un operativo federal en Sinaloa, afirma Luis Chaparro: cae su piloto personal",
@@ -555,7 +593,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:22",
     "image": "https://www.infobae.com/resizer/v2/5LT7GLLLFBG3ZP4CKAI5RSW2JY.jpg?auth=02bb700fe5e8c31f715a56c3d4ad8e394cb16f48fedc1f171adc6bba57da4f2f&smart=true&width=1920&height=1080",
     "title_en": "El Mayito Flaco habría escapado de una operador federal en Sinaloa, denuncia Luis Chaparro: caja su piloto personal",
-    "summary_en": "Journalist Luis Chaparro reported that SSPC elements identified a clandestine hangar south of Culiacan, where El Mayito Flaco landed, however, the Sinaloa cartel leader managed to escape"
+    "summary_en": "Journalist Luis Chaparro reported that SSPC elements identified a clandestine hangar south of Culiacan, where El Mayito Flaco landed, however, the Sinaloa cartel leader managed to escape",
+    "resumen": "El Mayito Flaco habría escapado de un operativo federal en Sinaloa, afirmó el periodista Luis Chaparro: elementos de la SSPC identificaron un hangar clandestino al sur de Culiacán donde aterrizó, pero el líder del Cártel de Sinaloa logró escapar y cayó su piloto personal."
   },
   {
     "title": "Aparecen narcomantas en Sinaloa para Sheinbaum y el Gabinete de Seguridad previo a su visita: acusan protección a Los Cabrera Sarabia",
@@ -579,7 +618,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:21",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b1741efcfc92.jpeg",
     "title_en": "Resuscitech: 3 decades of innovation in technological infrastructure, cyber security and global standards",
-    "summary_en": "The Mexican company has integrated artificial intelligence, cyber security and monitoring systems into its technological offer to meet new challenges of security and critical infrastructure."
+    "summary_en": "The Mexican company has integrated artificial intelligence, cyber security and monitoring systems into its technological offer to meet new challenges of security and critical infrastructure.",
+    "resumen": "Seguritech cumple tres décadas innovando en infraestructura tecnológica, ciberseguridad y estándares globales, con inteligencia artificial y sistemas de monitoreo en su oferta."
   },
   {
     "title": "Alistan Luces de Invierno 2026 en el Zócalo; festival arrancará el 13 de diciembre",
@@ -590,7 +630,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:19",
     "image": "https://www.eluniversal.com.mx/resizer/v2/UQRKSSIJXZCOLC4UAMG2WLBL7U.jpeg?auth=ab78379f9a1f3b3fac25348ac3d609525630d684b72d25ba6930b1c8d780fa38&smart=true&width=500",
     "title_en": "Alistan Winter lights 2026 at Zócalo, festival will start on December 13",
-    "summary_en": "A colorful paper pineapple and a green car with a drawing of a nightfall are found among the décors"
+    "summary_en": "A colorful paper pineapple and a green car with a drawing of a nightfall are found among the décors",
+    "resumen": "El festival Luces de Invierno 2026 arrancará el 13 de diciembre en el Zócalo, con decoros que incluyen una piñata de papel de colores y un vehículo verde con una nochebuena."
   },
   {
     "title": "Las apps mexicanas siguen rezagadas en su propio mercado",
@@ -601,7 +642,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:15",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/09/08/6aa0662780d50.webp",
     "title_en": "The Mexican apps are still lagging behind their own market",
-    "summary_en": "In 2025, Mexico's Apps market grew by 9.5% and generated $3.110 million while national developers caught about 7% of local downloads, the lower share of the 23 markets analysed by Central-i."
+    "summary_en": "In 2025, Mexico's Apps market grew by 9.5% and generated $3.110 million while national developers caught about 7% of local downloads, the lower share of the 23 markets analysed by Central-i.",
+    "resumen": "El mercado de apps en México creció 9.5% en 2025 y generó 3 mil 110 millones de dólares, pero los desarrolladores nacionales captaron apenas cerca del 7% de las descargas, la menor proporción entre 23 mercados."
   },
   {
     "title": "“Había cajas registradoras en todos los hospitales”: Ponen a Yucatán como ejemplo de cobros antes del IMSS-Bienestar",
@@ -612,7 +654,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:15",
     "image": "",
     "title_en": "\"There were register boxes at all hospitals\": They put Yucatan as an example of collection before the IMSS-Welfare",
-    "summary_en": "MÉXICO.- President Claudia Sheinbaum stated that it's \"a lie\" that the currently extinct Popular Security was free and as an example she referred to the case of Yucatan, that this year was integrated into the IMSS- Welfare system. From the National Palace, the president revealed that at Yucatan \"there were boxes registered\" at every hospital at the Public Security, [...]"
+    "summary_en": "MÉXICO.- President Claudia Sheinbaum stated that it's \"a lie\" that the currently extinct Popular Security was free and as an example she referred to the case of Yucatan, that this year was integrated into the IMSS- Welfare system. From the National Palace, the president revealed that at Yucatan \"there were boxes registered\" at every hospital at the Public Security, [...]",
+    "resumen": "'Había cajas registradoras en todos los hospitales': Sheinbaum puso a Yucatán como ejemplo de los cobros antes del IMSS-Bienestar y aseguró que es 'mentira' que el Seguro Popular era gratuito."
   },
   {
     "title": "Gobierno arremete contra estados sin IMSS-Bienestar: “En hospitales de Yucatán había cajas registradoras”, acusa Sheinbaum",
@@ -623,7 +666,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:13",
     "image": "https://www.infobae.com/resizer/v2/ZP3YUCAMXNARHGGNLA5JZH5RCE.jpg?auth=41f84287ac875412b5c5dc260aa3f541acac69c4f03bac6286d5e84a1218f1d4&smart=true&width=1920&height=1080",
     "title_en": "The government attacks states without IMSS-Welfare: \"At Yucatan's hospital there were register boxes,\" says Sheinbaum",
-    "summary_en": "The president contrasted with the free federal with state bills and argued that the model increased specialized consultations and hospital care of millions of Mexican patients"
+    "summary_en": "The president contrasted with the free federal with state bills and argued that the model increased specialized consultations and hospital care of millions of Mexican patients",
+    "resumen": "El gobierno arremetió contra los estados sin IMSS-Bienestar: Sheinbaum contrastó la gratuidad federal con los cobros estatales y defendió que el modelo elevó las consultas y la atención hospitalaria de millones de pacientes."
   },
   {
     "title": "Sheinbaum reacciona a movilización en defensa del INE; \"fue una marcha de partidos políticos\", asegura",
@@ -634,7 +678,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:12",
     "image": "https://www.eluniversal.com.mx/resizer/v2/DY2P4CW635BYXHRLYUMLCKTTIM.jpg?auth=75ce5dc742cf686194c1c16bb6f39ffb3d0a902f4cb94cfa7db2aa2dc8fadb08&smart=true&width=500",
     "title_en": "Sheinbaum Reacts to Mobilization in Defense of the INE, \"It was a March of Political Parties,\" says",
-    "summary_en": "The President emphasized that \"there is freedom of expression, assembly and demonstration\""
+    "summary_en": "The President emphasized that \"there is freedom of expression, assembly and demonstration\"",
+    "resumen": "Sheinbaum reaccionó a la movilización en defensa del INE y aseguró que 'fue una marcha de partidos políticos', al tiempo que destacó que 'hay libertad de expresión, reunión y manifestación'."
   },
   {
     "title": "Changan refuerza su apuesta híbrida en México; estos son sus 3 nuevos modelos 2027",
@@ -645,7 +690,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:09",
     "image": "https://www.eluniversal.com.mx/resizer/v2/F3NUQ2EH5FBMND6HSJD5P37XAM.jpg?auth=2849a25c9d0b559b2c7575a25d6ccadfb0f01698839d832506eee722829b8c3c&smart=true&width=500",
     "title_en": "Changan strengthens his hybrid bet in Mexico and these are his 3 new models 2027",
-    "summary_en": "Changan introduces 3 new 2027 hybrid models in Mexico: Eado Plus HEV, CS55 Plus HEV and CS55 Plus PHEV. Know their prices, performance and characteristics"
+    "summary_en": "Changan introduces 3 new 2027 hybrid models in Mexico: Eado Plus HEV, CS55 Plus HEV and CS55 Plus PHEV. Know their prices, performance and characteristics",
+    "resumen": "Changan refuerza su apuesta híbrida en México con tres nuevos modelos 2027: Eado Plus HEV, CS55 Plus HEV y CS55 Plus PHEV, con sus precios, rendimiento y características."
   },
   {
     "title": "Beca Sor Juana Inés de la Cruz 2026: quién se inscribe hoy, último día de registro para recibir 8 mil pesos",
@@ -656,7 +702,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:09",
     "image": "https://www.infobae.com/resizer/v2/6656UOC275F2JD3FOXPZRF6IL4.png?auth=295b319f291a1a4f8c63d80829fb684ada9009db785794d884aa51dd6ee231b3&smart=true&width=1536&height=1024",
     "title_en": "SorJuana Ines de la Cruz Fellowship 2026: who's signing up today, last day's registration to get 8000 pesos",
-    "summary_en": "Today's Tuesday, December 8 is the last opportunity to be a part of an academic development fellowship"
+    "summary_en": "Today's Tuesday, December 8 is the last opportunity to be a part of an academic development fellowship",
+    "resumen": "Hoy, martes 8 de diciembre, es el último día para inscribirse a la Beca Sor Juana Inés de la Cruz 2026 y recibir 8 mil pesos: revisa quién puede registrarse."
   },
   {
     "title": "Ximena Santaolalla se reúne con Secretaría de las Mujeres, buscarán “que ninguna historia de abuso quede en el silencio”",
@@ -667,7 +714,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:05",
     "image": "https://www.infobae.com/resizer/v2/BRFW4VQ4T5GBHETRHRRKSQ6VR4.jpg?auth=74e7728886fce22f0590ae196f42fc868cd65a0894dede2e6c433fbf16390a4a&smart=true&width=1920&height=1080",
     "title_en": "Ximena Santaolalla Reunited with Women's Secretariat and They will seek \"That No History of Abuse Be Reunited\"",
-    "summary_en": "The Unit noted that listening to and accompanying women with their rights are part of their commitments"
+    "summary_en": "The Unit noted that listening to and accompanying women with their rights are part of their commitments",
+    "resumen": "Ximena Santaolalla se reunió con la Secretaría de las Mujeres, que buscará 'que ninguna historia de abuso quede en el silencio' y acompañar a las mujeres en el ejercicio de sus derechos."
   },
   {
     "title": "EY prevé que el gasto en IA lleve a empresas en México a combinar modelos",
@@ -678,7 +726,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:03",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/16/6a5997bbd93f9.jpeg",
     "title_en": "EY expects IA spending to lead companies in Mexico to combine models",
-    "summary_en": "EY anticipates that by 2027 companies in Mexico will pay more attention to tokens spending, seeking to reduce their artificial intelligence bill by assign each task to the appropriate model according to its cost and capacity."
+    "summary_en": "EY anticipates that by 2027 companies in Mexico will pay more attention to tokens spending, seeking to reduce their artificial intelligence bill by assign each task to the appropriate model according to its cost and capacity.",
+    "resumen": "EY prevé que en 2027 el gasto en inteligencia artificial lleve a las empresas en México a combinar modelos, asignando cada tarea al adecuado según su costo y capacidad para reducir su factura."
   },
   {
     "title": "Sheinbaum arremete contra gobiernos de oposición por bajo aumento del salario mínimo: “México llegó a estar debajo de Haití”",
@@ -702,7 +751,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 11:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2021/08/01/66e8c6f5a8bd0.r_d.802-472-0.jpeg",
     "title_en": "IMSS tightens pension review: implications for current and future retirement",
-    "summary_en": "The IMSS has, as of 3 December, more powers and tools to analyse and detect potential inconsistencies in pension applications and even to modify or revoke those previously awarded."
+    "summary_en": "The IMSS has, as of 3 December, more powers and tools to analyse and detect potential inconsistencies in pension applications and even to modify or revoke those previously awarded.",
+    "resumen": "El IMSS tiene, desde el 3 de diciembre, mayores facultades y herramientas para analizar y detectar posibles inconsistencias en las solicitudes de pensión, e incluso para modificar o revocar las que ya otorgó."
   },
   {
     "title": "Sheinbaum destaca resultados del plan \"12 acciones en 120 días\" en sector salud; IMSS, IMSS Bienestar e ISSSTE presumen logros",
@@ -713,7 +763,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 10:59",
     "image": "https://www.eluniversal.com.mx/resizer/v2/4WM52VFXORHW5HHYKBNCLR4YPU.jpg?auth=50f73749d6b59a3ca59d0a48622c8f4d5bd3f4448213dbfc96023fcdc995142f&smart=true&width=500",
     "title_en": "Sheinbaum Highlights \"12 actions in 120 Days\" Plan Results in Health Sector, IMSS, IMSS Wellbeing and ISSSTE Reapes Achievements",
-    "summary_en": "The federal Mandataria emphasized that the health system has been modernized and digitalised"
+    "summary_en": "The federal Mandataria emphasized that the health system has been modernized and digitalised",
+    "resumen": "Sheinbaum destacó los resultados del plan '12 acciones en 120 días' en el sector salud, con IMSS, IMSS Bienestar e ISSSTE presumiendo logros en la modernización y digitalización del sistema."
   },
   {
     "title": "México protege seis redes satelitales ante las pruebas de Starlink",
@@ -918,7 +969,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 10:35",
     "image": "https://cdn-3.expansion.mx/dims4/default/7b23c17/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F34%2Ffd%2Fca0fbfc846b4b322bf0bf03b1700%2Fferrero-rocher-exhibidor-farmacias-guadalajara.jpg",
     "title_en": "Ferrero lost a marketing opportunity and ended up with claims for a dismissal at Guadalajara Farms",
-    "summary_en": "A joke with a Ferrero Exhibitor at TikTok ended up with a complaint against Farms Guadalajara. The challenges have reached both companies."
+    "summary_en": "A joke with a Ferrero Exhibitor at TikTok ended up with a complaint against Farms Guadalajara. The challenges have reached both companies.",
+    "resumen": "Una broma con un exhibidor de Ferrero en TikTok terminó en una denuncia contra Farmacias Guadalajara: las críticas ya alcanzan a las dos empresas."
   },
   {
     "title": "Sheinbaum niega que maquiladoras tendrán que pagar doble IVA: ‘Se malinterpretó’",
@@ -994,7 +1046,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 10:24",
     "image": "https://cdn-3.expansion.mx/dims4/default/e17213a/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F1e%2F5b%2F2c7b61ab40bb9815813713014bf1%2Ftipo-de-cambio-20-pesos-por-dolar.jpeg",
     "title_en": "The dollar pounding up the 20 pesos and the bags up at Fed's start",
-    "summary_en": "The Mexican peso depreciated with parity at 19.95 dollars before moderate progress. The Mexican Stock Exchange earned 0.65% with Peñoles and Carso among the highest elevations while technologies went up at Wall Street."
+    "summary_en": "The Mexican peso depreciated with parity at 19.95 dollars before moderate progress. The Mexican Stock Exchange earned 0.65% with Peñoles and Carso among the highest elevations while technologies went up at Wall Street.",
+    "resumen": "El peso mexicano se depreció y llevó la paridad a 19.95 por dólar antes de moderar su avance, mientras la Bolsa Mexicana ganó 0.65% y las tecnológicas subieron en Wall Street."
   },
   {
     "title": "Doble Hoy No Circula este martes",
@@ -1109,7 +1162,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 09:42",
     "image": "https://cdn-3.expansion.mx/dims4/default/51da648/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F1a%2Fed%2F498edb7b47d6b04d9a7c261d427a%2Fsalario-minimo-2027-pago-de-aguinaldo-y-utilidades.jpg",
     "title_en": "Increase to minimum wage 2027 will change water and utilities but not all will see benefits",
-    "summary_en": "Both benefits are subject to the amount of money received from pay but only one will increase by 2027 with the new salary."
+    "summary_en": "Both benefits are subject to the amount of money received from pay but only one will increase by 2027 with the new salary.",
+    "resumen": "El aumento al salario mínimo 2027 cambiará el aguinaldo y las utilidades, porque ambas prestaciones dependen del sueldo, aunque solo una aumentará para 2027."
   },
   {
     "title": "Solo 2 de cada 100 alojamientos de Airbnb en CDMX están registrados: la regulación sigue sin despegar",
