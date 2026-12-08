@@ -8,7 +8,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 04:30",
     "image": "https://www.eluniversal.com.mx/resizer/v2/RRK2R75L2JDZPJW74A7NBWEOHU.jpg?auth=bcde5b7ac17f184ad99dabd97239bebe5c74529ca120e7b32f8ac33cb6738ac2&smart=true&width=500",
     "title_en": "Expedia cupon in December 2026",
-    "summary_en": "Expedia discount in December: up to 50% at resort and pet friendly hotels, 40% at villas and Guadalajara and 10% with code."
+    "summary_en": "Expedia discount in December: up to 50% at resort and pet friendly hotels, 40% at villas and Guadalajara and 10% with code.",
+    "resumen": "Diciembre es temporada alta para planear escapadas y Expedia lo sabe: la plataforma concentra en un solo lugar hoteles, paquetes y vuelos con descuentos que se pueden combinar en tres capas, la oferta de temporada, un código promocional y el programa de lealtad One Key, que acumula crédito para futuras reservas. La promesa de este mes es generosa: hasta 50% en resorts y hoteles que aceptan mascotas, 40% en villas y en Guadalajara, y un 10% extra al aplicar un código. La clave está en el orden: primero se elige el destino y las fechas, luego se revisa qué promoción aplica y al final se suma el código en el checkout, porque no todos los descuentos se acumulan con todos los hoteles.\n\nEl código que más conviene conocer es UNIVERSAL10BEX, que da 10% extra en destinos seleccionados como Cancún, Ciudad de México, Guadalajara, Playa del Carmen, Querétaro, Aguascalientes y Manzanillo, además de París y Nueva York, y que se mantiene vigente hasta enero de 2027. Para los socios de One Key, el programa gratuito de Expedia, hay precios exclusivos y crédito acumulable: cada reserva en Expedia, Hotels.com o Vrbo suma OneKeyCash que después se descuenta de otro viaje. En destinos nacionales de playa, Cancún llega hasta 15% en hoteles seleccionados, con el 10% del código encima; Mérida alcanza hasta 40%, el porcentaje más alto del catálogo nacional; y en la Ciudad de México hay habitaciones desde 990 pesos por noche para socios. Diciembre es además un mes en el que conviene comparar entre varias fechas, porque mover la salida un día puede cambiar el precio más que cualquier cupón, y las escapadas de fin de semana suelen concentrar las mejores ofertas de hotel y paquete.\n\nEl paquete que combina hotel y vuelo merece atención aparte, porque puede ahorrar hasta 20% adicional frente a comprar cada cosa por separado, y el código se puede apilar sobre el precio del paquete. En Cancún, donde esa combinación es muy frecuente, la diferencia se nota en el total. Para viajes internacionales, la recomendación cambia: reservar con anticipación mueve más la aguja que cualquier código, y la venta anticipada deja desde 20% de ahorro en Europa o Estados Unidos. Quien ya tiene el viaje definido puede reservar ahora con el código y acumular crédito para la siguiente escapada, de modo que un viaje termina pagando parte del otro.\n\nAntes de pagar conviene verificar tres cosas: que el destino y las fechas participen en la promoción, que la reserva cumpla el monto mínimo y que el código aplique al tipo de reserva elegida, porque algunos solo funcionan en hospedaje en pesos y no en paquetes. Con Banorte y BBVA hay hasta 18 meses sin intereses en reservas seleccionadas. Y si el plan incluye experiencias, la misma lógica aplica a otras páginas de descuentos: Hoteles.com con noche gratis cada diez reservas, Booking con su programa Genius y Xcaret con paquetes 3x2 en la Riviera Maya. El mejor descuento no es un solo código, es la combinación correcta de oferta, código y crédito acumulado."
   },
   {
     "title": "La vejez de las mexicanas, entre enfermedades y discapacidad",
@@ -19,7 +20,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 04:30",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/dOClBv7A4VbD2E7wdxoc0p6_nxQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OUKVFDQ43JFUNP7BA6UIEXLIDM.jpg",
     "title_en": "The old age of Mexican women, between disease and disability",
-    "summary_en": "The old age of women in Mexico was marked by high blood pressure, diabetes, disability and care tasks that affected their autonomy."
+    "summary_en": "The old age of women in Mexico was marked by high blood pressure, diabetes, disability and care tasks that affected their autonomy.",
+    "resumen": "No todas envejecemos igual, y mucho menos cuando se es mujer en México. En 2020 éramos casi 65 millones de mujeres frente a 61 millones de hombres, y los datos más recientes del INEGI confirman lo que ya se siente en la vida cotidiana: nacen menos personas, pero vivimos más años. Hoy, más de la mitad de la población del país, el 56.4%, tiene 30 años o más. Las mujeres vivimos en promedio 6.5 años más que los hombres y alcanzamos los 79.2 años. Esa longevidad se presenta a menudo como un logro de las políticas sociales y de los avances culturales, pero la pregunta que abre esta columna es incómoda y urgente: ¿cómo vivimos realmente las mujeres ese aumento de la longevidad?\n\nLa respuesta está en los cuerpos. Entre 2012 y 2024, el 37% de las mexicanas de entre 50 y 59 años vivió con hipertensión, diez puntos por encima de los hombres, que registraron 26.6%. Con la diabetes ocurre algo similar: afecta al 27.6% de las mujeres y sube casi al 30% a partir de los 60 años. No se trata de malestares menores: en 2024, la Organización Mundial de la Salud advirtió que la hipertensión arterial es una de las principales causas de infartos, accidentes cerebrovasculares y demencias, además de estar directamente asociada con la aparición de discapacidades físicas, sensoriales y psicosociales. Vivir más no necesariamente es vivir mejor, y esas enfermedades crónicas derivan en discapacidades que luego quedan a la deriva, sin respuesta real ni en el sector salud, ni en la educación, ni en el empleo. La transición demográfica mexicana, con menos nacimientos y una población que envejece, hace que este problema crezca año con año: cada vez habrá más mujeres mayores viviendo con enfermedades crónicas y menos manos jóvenes para cuidarlas.\n\nEl panorama se agrava porque el cuidado no se detiene. La Encuesta Nacional sobre Salud y Envejecimiento en México de 2026 muestra que el 9.3% de las mujeres entre los 50 y 59 años reportó tener al menos una limitación para realizar actividades de la vida diaria. Y en ese mismo rango de edad, el 43.8% expresó cuidar a menores, a otros adultos con enfermedades o a personas con alguna discapacidad. Es decir, las mujeres sostienen el cuidado de otros mientras su propio cuerpo les pide ayuda. La columna insiste en que esto no es infortunio ni falta de autocuidado: es violencia estructural la que produce cuerpos feminizados, enfermos y discapacitados, y tampoco se trata de presentar la discapacidad como una desgracia, porque en las personas con discapacidad habita una enorme potencia de vida.\n\nLa pregunta que queda flotando es qué ocurre cuando la vejez es feminizada y enferma, y si estamos construyendo las condiciones económicas, culturales y políticas para acoger a las mujeres adultas y adultas mayores que habitan el dolor crónico y la discapacidad. En México, las mujeres vivimos más, con más enfermedades crónicas y mayor probabilidad de adquirir una discapacidad, y en medio de ese dolor seguimos cargando las tareas de cuidado no remunerado. Vivimos en hogares donde las mujeres son más longevas que los hombres de sus familias y comunidades, pero su envejecimiento se da entre el olvido y el cansancio. El texto no ofrece consuelo fácil: exige mirar de frente una deuda pendiente con quienes sostienen la vida de los demás."
   },
   {
     "title": "Vacuna Patria sigue sin aplicarse",
@@ -30,7 +32,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 04:30",
     "image": "",
     "title_en": "Homeland Vaccine remains unapplied",
-    "summary_en": "They have three campaigns without use despite the endorsement of the Coffee"
+    "summary_en": "They have three campaigns without use despite the endorsement of the Coffee",
+    "resumen": "La vacuna mexicana Patria contra el Covid-19 sigue sin estar disponible para la población. El antígeno suma tres campañas de vacunación consecutivas sin aplicarse en las instituciones públicas de salud, pese a que la Comisión Federal para la Protección contra Riesgos Sanitarios autorizó su uso de emergencia en junio de 2024. Es el capítulo más reciente de un proyecto que nació como símbolo de soberanía científica y que, a más de cinco años de su anuncio, no ha logrado poner una sola dosis en el brazo de la gente.\n\nLa historia empezó en febrero de 2021, en plena pandemia, cuando el entonces presidente Andrés Manuel López Obrador anunció el proyecto. El Conacyt y el laboratorio mexicano Avimex colaboraron en su desarrollo y en mayo de ese año, tras las pruebas en animales, ya habían iniciado los ensayos clínicos en humanos. En mayo de 2023, la entonces directora del Conacyt, María Elena Álvarez-Buylla, afirmó que México ya contaba con la vacuna y presentó el proyecto como un paso hacia la recuperación de la soberanía en materia de vacunas, además de sostener que su costo era menor al de los desarrollos de compañías como AstraZeneca, Moderna y Pfizer. El 6 de junio de 2024, la Cofepris autorizó su uso de emergencia al señalar que cumplía con los estándares de calidad, seguridad y eficacia, y la resolución permitió su aplicación en instituciones públicas de salud, donde la vacuna todavía no se ha utilizado.\n\nLo más grave no es solo la ausencia de dosis, sino la ausencia de información. En respuesta a una solicitud de transparencia, la Secretaría de Ciencia, Humanidades, Tecnología e Innovación informó que, tras revisar sus archivos físicos y electrónicos, no localizó información sobre la situación actual de la vacuna ni sobre la inversión total en su desarrollo y eventual producción, incluidas las aportaciones privadas. La dependencia identificó cinco proyectos relacionados con Patria por 549 millones 783 mil 502 pesos, una cifra muy distinta a la que se había informado en mayo de 2023, cuando los recursos destinados al proyecto ascendían a 973 millones de pesos. Los recursos documentados se otorgaron a Avimex entre octubre de 2021 y mayo de 2023, y la dependencia no reportó gastos en 2024, 2025 ni 2026, además de precisar que los montos corresponden a proyectos de un solo programa presupuestario, por lo que la inversión total podría incluir aportaciones de otras dependencias o incluso del sector privado.\n\nLa falta de información sobre la producción ya se había hecho pública en diciembre de 2024, cuando la Secretaría de Salud y la Presidencia respondieron que carecían de datos para establecer si se había comenzado a fabricar la vacuna para la campaña invernal 2024-2025. El diputado panista Ernesto Sánchez señaló que, según la presidenta Claudia Sheinbaum, la producción de Patria continúa pese a los problemas que enfrentó su desarrollo, pero sostuvo que siguen sin aclararse la disponibilidad de las dosis y la fecha en que podrían aplicarse. Mientras tanto, las campañas de vacunación pasan, el virus sigue circulando y la vacuna que debía demostrar que México podía producir sus propios biológicos permanece en un limbo de cifras contradictorias y archivos vacíos. El proyecto nació en plena pandemia, cuando depender de vacunas fabricadas en otros países dejó al descubierto la vulnerabilidad de no contar con producción propia, y esa promesa de autonomía es justo lo que hoy sigue sin cumplirse."
   },
   {
     "title": "Alcaldes en México, bajo presión: Ricardo Monreal niega que solo Morena tenga problemas",
@@ -41,7 +44,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 04:30",
     "image": "",
     "title_en": "Mayors in Mexico, under pressure: Ricardo Monreal denies that only Brunette has problems",
-    "summary_en": "Monreal says that not only Brunette has problems"
+    "summary_en": "Monreal says that not only Brunette has problems",
+    "resumen": "Todos los alcaldes del país están sometidos a presiones del crimen organizado. Lo dijo el presidente de la Junta de Coordinación Política de la Cámara de Diputados, Ricardo Monreal, al referirse a la detención de la presidenta municipal de Valle de Bravo, Michelle Núñez, por presunta extorsión agravada, como parte de la llamada Operación Enjambre. La frase no es una exageración retórica: es el diagnóstico de un legislador que conoce desde dentro cómo opera el poder en los municipios, el eslabón más expuesto de la vida pública mexicana.\n\nMonreal sostuvo que esta situación no es exclusiva de Morena, sino que afecta a presidentes municipales de distintas fuerzas políticas. Sus palabras fueron directas: la alcaldesa de Malinalco es de Movimiento Ciudadano, hay del PAN en Morelos y hay del PRI en otros lados, es parejo, todos los alcaldes están sometidos y presionados por el crimen organizado. Con esa enumeración, el coordinador buscó quitarle el sesgo partidista a un problema que suele leerse como un escándalo de un solo color. La detención de Núñez, cuya audiencia se realizará hoy después de que la defensa lograra aplazarla un día, es apenas la cara más visible de una presión que, según Monreal, se ejerce todos los días y en todos los municipios.\n\nEl legislador pidió a los partidos políticos extremar precauciones al seleccionar a sus candidatos, al considerar que los municipios y ayuntamientos representan el eslabón más vulnerable para la infiltración de intereses vinculados con la delincuencia organizada. Su exigencia fue clara: los partidos deberían extremar precauciones y hacer un llamado para que nadie que tenga presunción o pruebas de estar involucrado con el crimen organizado fuera candidato, una exigencia que debería ser de todos los partidos y todos los institutos políticos. En el Estado de México, la semana pasada la Fiscalía estatal detuvo a cuatro alcaldes en funciones, un exalcalde y otros 23 funcionarios, como parte de las investigaciones relacionadas con la Operación Enjambre.\n\nMonreal afirmó que los vínculos entre el crimen organizado y funcionarios públicos no surgieron durante la actual administración estatal, sino que se remontan a por lo menos dos décadas. La gobernadora Delfina Gómez tiene tres años en el cargo, y el diputado consideró ingenuo atribuir la presencia de estos grupos delictivos únicamente a los últimos tres años: sostuvo que anteriormente operaban con impunidad y bajo la protección de gobiernos estatales. El mensaje de fondo es que la infiltración no es un accidente reciente ni un problema de un partido, sino una estructura que lleva años enquistada en los gobiernos locales, y que mientras los partidos no filtren a sus candidatos, los ayuntamientos seguirán siendo la puerta de entrada del crimen a la vida pública. Los municipios son, al final, la autoridad más cercana a la gente: ahí se decide la policía local, los permisos y los servicios, y por eso controlar un ayuntamiento vale tanto para quien busca operar al margen de la ley."
   },
   {
     "title": "Gasolina en Jalisco: precio de la magna, premium y diésel este lunes 7 de diciembre",
@@ -52,7 +56,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 04:17",
     "image": "https://www.infobae.com/resizer/v2/6NUTLUQRYVHCBJQ7HUJKEHJVOA.jpg?auth=663a3822d70c158a01430fb0aa7acc996edbf6d7a8bd451eaf579c1a42ae4da2&smart=true&width=1920&height=1080",
     "title_en": "Gasoline in Jalisco: Magnma price, premium and diesel this Monday December 7",
-    "summary_en": "The price of fuel in the country can change as a result of a number of factors, such as the value of the dollar in the exchange rate, taxes and logistics for transport"
+    "summary_en": "The price of fuel in the country can change as a result of a number of factors, such as the value of the dollar in the exchange rate, taxes and logistics for transport",
+    "resumen": "Este lunes 7 de diciembre, la gasolina magna se ubicó en Jalisco en un promedio de 24.007 pesos por litro, la premium en 29.374 pesos y el diésel en 27.115 pesos por litro. Son los precios promedio que reportan las dependencias encargadas de vigilar el mercado de combustibles, y cambian todos los días, tomando en ocasiones por sorpresa a los usuarios que llegan a la gasolinera sin haber revisado cuánto cuesta el litro. Para quien maneja a diario, esa diferencia de centavos se acumula en el tanque y en el presupuesto de la semana.\n\nEl precio no se mueve por capricho. El costo de la gasolina y el diésel depende de distintos factores nacionales e internacionales, como la cotización del petróleo, el tipo de cambio frente al dólar, el margen de utilidad de las marcas gasolineras, los costos de logística e incluso los subsidios. Por eso dependencias gubernamentales como la Comisión Nacional de Energía y la Procuraduría Federal del Consumidor publican constantemente los precios actualizados de las gasolinas en todo el territorio mexicano, para que el consumidor pueda comparar antes de cargar.\n\nDespués de la eliminación de la Comisión Reguladora de Energía, la Comisión Nacional de Energía entró en funciones como el único organismo regulador del sector energético en México en marzo de 2025. El objetivo de este órgano de carácter técnico es regular, supervisar e imponer sanciones en las actividades en materia energética. La CNE tiene como misión garantizar la soberanía, seguridad y autosuficiencia en el sector, acorde con la política que establezca la Secretaría de Energía. Entre sus actividades principales en tema de hidrocarburos están regular precios y tarifas, otorgar permisos para almacenar, transportar y vender gasolina, y llevar un control público y actualizado de todas estas actividades. La organización no trabaja de forma aislada: está coordinada con la Secretaría de Energía para mantener su autonomía técnica y operativa, con el fin de garantizar que todas sus decisiones partan de criterios profesionales.\n\nEl precio final de la gasolina es determinado por los costos de producción, distribución, logística, impuestos y el precio de los hidrocarburos en los mercados internacionales. Los combustibles son un componente muy importante en la economía y en la determinación de la inflación de cada país, por eso el tema no es solo de automovilistas: cuando sube la gasolina, sube el costo de mover mercancías y eso termina reflejándose en los precios de los alimentos y de casi todo lo que se transporta por carretera. La presidenta Claudia Sheinbaum y el sector empresarial firmaron a inicios de 2025 un acuerdo en el cual se busca que la gasolina tipo Magna cueste como máximo 24 pesos el litro, un tope que en Jalisco se cumple apenas por los pelos: la magna promedia 24.007 pesos. Revisar el precio antes de salir sigue siendo la mejor forma de no pagar de más, y comparar entre estaciones cercanas puede dejar un ahorro real a final de mes."
   },
   {
     "title": "Nuevo León: así quedó el precio de la gasolina hoy lunes 7 de diciembre",
@@ -63,7 +68,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 04:17",
     "image": "https://www.infobae.com/resizer/v2/HAGRJXU5YJFRHJTUKOO3SXEUAU.jpg?auth=611deb3d672514101c91b67ee35d380161841759da01a480cf7cbcee3431172d&smart=true&width=1920&height=1080",
     "title_en": "New Lion: Thus remained the price of gasoline today Monday, December 7",
-    "summary_en": "The National Energy Commission (NEC) is the body charged with daily information about the cost of fuel in the country"
+    "summary_en": "The National Energy Commission (NEC) is the body charged with daily information about the cost of fuel in the country",
+    "resumen": "El precio de la gasolina cambia todos los días y depende del petróleo, el dólar, los impuestos y la logística, por eso conviene revisarlo antes de cargar. La Comisión Nacional de Energía publica cada mañana los promedios de la magna, la premium y el diésel en Nuevo León."
   },
   {
     "title": "Ciudad de México: así quedó el precio de la gasolina hoy lunes 7 de diciembre",
@@ -74,7 +80,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 04:16",
     "image": "https://www.infobae.com/resizer/v2/7FSD6LWXONAJFKYGTVPFDIFWFU.jpg?auth=7399177e06f91d15746f9ca9f6e669980d9041f1bc1e432f7817962df3a28e10&smart=true&width=1920&height=1080",
     "title_en": "Mexico City: Thus remained the price of gasoline today Monday, December 7",
-    "summary_en": "The cost of fuel in the country depends on a number of factors, including reference costs, tax burden and costs associated with transport logistics"
+    "summary_en": "The cost of fuel in the country depends on a number of factors, including reference costs, tax burden and costs associated with transport logistics",
+    "resumen": "En la Ciudad de México el litro también amaneció con precio nuevo este lunes: la Comisión Nacional de Energía y la Profeco actualizan a diario lo que cuesta la magna, la premium y el diésel. Antes de pasar por la gasolinera, vale la pena comparar entre estaciones."
   },
   {
     "title": "¿Cuál es el precio de la gasolina hoy lunes 7 de diciembre en México?",
@@ -85,7 +92,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 04:16",
     "image": "https://www.infobae.com/resizer/v2/B53OPX2RMJCKLJDQFU4PBIHCTQ.jpg?auth=ae72fcfc1c8d83a1876d0fbc90464918ffa68ad640e92bebfff686bc3c7ebe32&smart=true&width=1920&height=1080",
     "title_en": "What's the price of gasoline today, Monday, December 7, in Mexico?",
-    "summary_en": "The National Energy Commission (NEC) is the body that reports daily about the costs of gas stations in Mexico"
+    "summary_en": "The National Energy Commission (NEC) is the body that reports daily about the costs of gas stations in Mexico",
+    "resumen": "¿Por qué hoy la gasolina cuesta distinto que ayer? El precio se mueve con el petróleo, el tipo de cambio, los impuestos y la logística, y la Comisión Nacional de Energía lo reporta todos los días. Esta es la fotografía de hoy para la magna, la premium y el diésel en todo el país."
   },
   {
     "title": "Contrastes en pobreza laboral en Yucatán",
@@ -96,7 +104,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 04:15",
     "image": "",
     "title_en": "Labour poverty contrasts in Yucatan",
-    "summary_en": "Increase at an annual and reduced quarterly rate"
+    "summary_en": "Increase at an annual and reduced quarterly rate",
+    "resumen": "La pobreza laboral en Yucatán se mueve en dos direcciones a la vez: sube en la comparación anual, pero baja frente al trimestre anterior. El contraste revela un mercado de trabajo que no termina de estabilizarse."
   },
   {
     "title": "Cupón Hoteles.com en Diciembre 2026",
@@ -107,7 +116,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 04:02",
     "image": "https://www.eluniversal.com.mx/resizer/v2/TU6M5XTZKZCUXJ6OCJZFHD2BQE.jpg?auth=708f02a53d3a2470a8fc480bff83fd636c822c1f6388da4163cec1aaf9c5fa09&smart=true&width=500",
     "title_en": "Hoteles.com quota at December 2026",
-    "summary_en": "Hoteles.com discount code in December: up to 54% at Los Cabos and Mexico City, 50% at Cancún and Acapulco and partner price."
+    "summary_en": "Hoteles.com discount code in December: up to 54% at Los Cabos and Mexico City, 50% at Cancún and Acapulco and partner price.",
+    "resumen": "El código de Hoteles.com para diciembre promete hasta 54% en Los Cabos y Ciudad de México, 50% en Cancún y Acapulco, además del precio de socio. Si tienes un viaje en puerta, vale la pena comparar antes de reservar."
   },
   {
     "title": "Senado, Morena y gobiernos dan 297 mdp a red de firmas de “empresarios” que no sabían que lo son; “si tengo tantas empresas, ¿por qué estoy tan jodida?”, reclaman",
@@ -118,7 +128,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 04:00",
     "image": "https://www.eluniversal.com.mx/resizer/v2/NQTKOGQ5OZEZ7JCPP5FHO2WPCQ.jpg?auth=733bd51d579f12c1724ca829ce3bb8364b0381951bbfafd1a7940552b6607881&smart=true&width=500",
     "title_en": "Senate, Brunette and governments give 297 mdp to network of \"entrepreneurs\" that did not know they are, \"if I have so many companies, why have I been so fucked up?\" they demand",
-    "summary_en": "The data of at least five people have been used to set up companies under his name and have been awarded million public contracts"
+    "summary_en": "The data of at least five people have been used to set up companies under his name and have been awarded million public contracts",
+    "resumen": "Los datos de al menos cinco personas fueron usados para crear empresas a su nombre sin que lo supieran, y esas firmas recibieron contratos públicos millonarios del Senado, Morena y gobiernos estatales por 297 millones de pesos. “Si tengo tantas empresas, ¿por qué estoy tan jodida?”, reclama una de las afectadas."
   },
   {
     "title": "Morenita taurina",
@@ -129,7 +140,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 04:00",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ZBqZXnpoOdkawiDy0Z54DfS9fw0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XCUIR2CDUNB27II6QRHLI2IPNQ.jpg",
     "title_en": "Brunette taurin",
-    "summary_en": "Toros run in Mexico for the Day of the Virgin of Guadalupe: meet the tidal celebrations scheduled in different squares throughout the country."
+    "summary_en": "Toros run in Mexico for the Day of the Virgin of Guadalupe: meet the tidal celebrations scheduled in different squares throughout the country.",
+    "resumen": "Por el Día de la Virgen de Guadalupe, varias plazas del país programaron corridas y festejos taurinos. Aquí el repaso de la actividad taurina de la temporada guadalupana."
   },
   {
     "title": "Deel México: Precios y Cómo Contratar sin Entidad en Diciembre 2026",
@@ -140,7 +152,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 03:56",
     "image": "https://www.eluniversal.com.mx/resizer/v2/FNVB4ZJDIVAAZNKAZHCE7JR4NI.png?auth=f957529c0f906162c46d9e691d49505a306252f699bbeb8e15d64609b71e1e5e&smart=true&width=500",
     "title_en": "Deel Mexico: Prices and how to hire without an entity in December 2026",
-    "summary_en": "Deel plans: Employer of Record from US $599 a month, contractors from US $49 and payroll from Mexico without opening a local company."
+    "summary_en": "Deel plans: Employer of Record from US $599 a month, contractors from US $49 and payroll from Mexico without opening a local company.",
+    "resumen": "Contratar en México sin abrir una empresa local es posible con Deel: su plan Employer of Record arranca en 599 dólares al mes, los contratistas desde 49 y la nómina mexicana viene incluida. Una opción para empresas extranjeras que quieren operar aquí sin entidad propia."
   },
   {
     "title": "Sismo de 4.0 de magnitud se registra en Oaxaca",
@@ -151,7 +164,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 03:01",
     "image": "https://www.infobae.com/resizer/v2/6FEUQO4LGRFYZGNBS7TRSM5SO4.jpg?auth=82f20c7f1645192d8e68a4f378b497ba3e1ec2f028a523ef9a6256964013ce3e&smart=true&width=1920&height=1080",
     "title_en": "The magnitude of an earthquake of 4.0 is recorded in Oaxaca",
-    "summary_en": "The tremor occurred at 02: 35, at a distance of 80 km from Puerto Escondido and had a depth of 10.0 km"
+    "summary_en": "The tremor occurred at 02: 35, at a distance of 80 km from Puerto Escondido and had a depth of 10.0 km",
+    "resumen": "Un temblor de magnitud 4.0 se registró en Oaxaca a las 02:35 horas, a 80 kilómetros de Puerto Escondido y con una profundidad de 10 kilómetros. El movimiento se sintió en la madrugada de este lunes."
   },
   {
     "title": "Celebra Morena el incremento: “es un acto de justicia social”",
@@ -162,7 +176,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:46",
     "image": "",
     "title_en": "Brunette Celebrates The Increase: \"It's an Act of Social Justice\"",
-    "summary_en": "The national leadership of Morena and Senators of that party yesterday welcomed an increase to the minimum wage, considering his recovery as an act of social justice. Instead, the opposition stated that the increase should be accompanied by measures to control inflation."
+    "summary_en": "The national leadership of Morena and Senators of that party yesterday welcomed an increase to the minimum wage, considering his recovery as an act of social justice. Instead, the opposition stated that the increase should be accompanied by measures to control inflation.",
+    "resumen": "La dirigencia de Morena y sus senadores celebraron el aumento al salario mínimo como un acto de justicia social y la recuperación del poder adquisitivo de los trabajadores. Para el partido, el incremento es una de las victorias de su proyecto."
   },
   {
     "title": "Impugna oposición ante TEPJF acuerdo del INE sobre pluris",
@@ -173,7 +188,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:46",
     "image": "",
     "title_en": "Impand opposition to TEPJF INE's agreement about pluris",
-    "summary_en": "The four opposition parties - National Action (NAP), Institutional Revolutionary (PRI), We and Citizens Movement (MC) - challenges - each by itself - the agreement adopted a week ago by the National Electoral Institute (INE) about the formula for defining proportional representation deputies, also known as plurinomines."
+    "summary_en": "The four opposition parties - National Action (NAP), Institutional Revolutionary (PRI), We and Citizens Movement (MC) - challenges - each by itself - the agreement adopted a week ago by the National Electoral Institute (INE) about the formula for defining proportional representation deputies, also known as plurinomines.",
+    "resumen": "Los cuatro partidos de oposición —PAN, PRI, Somos y Movimiento Ciudadano— impugnaron por separado ante el Tribunal Electoral el acuerdo del INE sobre las diputaciones plurinominales. La pelea por la sobrerrepresentación llega así a la última instancia."
   },
   {
     "title": "Luis Hernández Navarro: SNTE, chango viejo no aprende maromas nuevas",
@@ -184,7 +200,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:46",
     "image": "",
     "title_en": "Luis Hernández Navarro: SNTE, old chango doesn't learn new dandrugs",
-    "summary_en": "Old Mango doesn't learn new dandrugs. The gangs that illegally controls SNTE, headed by Senator Alfonso Cepeda, have just made one of his own. One more. On Monday, December 7, she gave a pitcher at Section 9, bringing together the basic education teachers of Mexico City."
+    "summary_en": "Old Mango doesn't learn new dandrugs. The gangs that illegally controls SNTE, headed by Senator Alfonso Cepeda, have just made one of his own. One more. On Monday, December 7, she gave a pitcher at Section 9, bringing together the basic education teachers of Mexico City.",
+    "resumen": "El SNTE vuelve a estar en el centro de la polémica: la columna acusa al grupo que controla ilegalmente al sindicato, encabezado por el senador Alfonso Cepeda, de hacer una de las suyas. “Chango viejo no aprende maromas nuevas”, resume el autor."
   },
   {
     "title": "Llama México a reconocer al Estado de Palestina y garantizar que viva en paz",
@@ -195,7 +212,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:46",
     "image": "",
     "title_en": "Mexico calls for recognition of the State of Palestine and for peace to be guaranteed",
-    "summary_en": "During an event at the headquarters of the Secretariat for Foreign Affairs (HRE), the Government of Mexico yesterday called for recognition by the State of Palestine and to ensure that its people can \"live in peace,\" while the representation of the United Nations (UN) in the country called for respect for the right of Palestinians to self-determination."
+    "summary_en": "During an event at the headquarters of the Secretariat for Foreign Affairs (HRE), the Government of Mexico yesterday called for recognition by the State of Palestine and to ensure that its people can \"live in peace,\" while the representation of the United Nations (UN) in the country called for respect for the right of Palestinians to self-determination.",
+    "resumen": "En un acto en la Secretaría de Relaciones Exteriores, el gobierno de México llamó a reconocer al Estado de Palestina y a garantizar que pueda vivir en paz. La postura mexicana vuelve a ponerse sobre la mesa en el escenario internacional."
   },
   {
     "title": "Creció debilidad de la confianza del consumidor en noviembre",
@@ -206,7 +224,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:46",
     "image": "",
     "title_en": "Weak consumer confidence grew in November",
-    "summary_en": "Consumer confidence deteriorated significantly in November and reached its lower level in four years, affected by the discouragement of the country's economy, revealed data from the National Institute of Statistics and Geography (Inegi)."
+    "summary_en": "Consumer confidence deteriorated significantly in November and reached its lower level in four years, affected by the discouragement of the country's economy, revealed data from the National Institute of Statistics and Geography (Inegi).",
+    "resumen": "La confianza del consumidor se deterioró de forma significativa en noviembre y llegó a su menor nivel en cuatro años, arrastrada por el desánimo de los hogares. El dato enfría las expectativas sobre el consumo de fin de año."
   },
   {
     "title": "Enrique Galván Ochoa: Dinero",
@@ -230,7 +249,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:46",
     "image": "",
     "title_en": "Asks Kanak to approve development plan this year and it's a \"cheat\": neighbours",
-    "summary_en": "The National Chamber of Commerce, Services and Tourism (Canac) of Mexico City supported the general development plan (GFDP) that capital requires for the next 20 years and called for local Congress to approve the document before the end of December, but neighborhood organisations expressed their opposition to the..."
+    "summary_en": "The National Chamber of Commerce, Services and Tourism (Canac) of Mexico City supported the general development plan (GFDP) that capital requires for the next 20 years and called for local Congress to approve the document before the end of December, but neighborhood organisations expressed their opposition to the...",
+    "resumen": "La Canaco de la Ciudad de México respaldó que el Plan General de Desarrollo se apruebe este año, pero vecinos lo califican de “mordaza”. El plan que ordenará el crecimiento de la capital divide opiniones."
   },
   {
     "title": "Trovadores cubanos darán concierto hoy en auditorio de la disidencia magisterial",
@@ -241,7 +261,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:46",
     "image": "",
     "title_en": "Cuban Troopers To Give Concert Today at the Auditorium of Magisterial Dissent",
-    "summary_en": "As part of his tour A garden without doors in Mexico, Trovators Nelson Valdés and Fidel Díaz as well as the sudden poet Marcos David Fernández, known as El Kikiri de Cisneros, all of them of Cuban nationality, will today be presenting at the headquarters of the National Coordination of Educational Workers (CNTE) in the capital of the country."
+    "summary_en": "As part of his tour A garden without doors in Mexico, Trovators Nelson Valdés and Fidel Díaz as well as the sudden poet Marcos David Fernández, known as El Kikiri de Cisneros, all of them of Cuban nationality, will today be presenting at the headquarters of the National Coordination of Educational Workers (CNTE) in the capital of the country.",
+    "resumen": "Los trovadores cubanos Nelson Valdés y Fidel Díaz, junto con el poeta repentista Marcos David Fernández, llegan a México con su gira “Un jardín sin puertas”. Hoy darán concierto en el auditorio de la disidencia mexicana."
   },
   {
     "title": "México gana terreno como destino de inversiones extranjeras: OCDE",
@@ -252,7 +273,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:46",
     "image": "",
     "title_en": "Mexico earns ground as a destination for foreign investment: OECD",
-    "summary_en": "In an increasingly \"fragmented\" political and commercial world, Mexico has gained ground as a country capable of attracting foreign investment, particularly with the reconfiguration of global supply chains and interest in sectors that are currently strategic for the global economy, such as semiconductors, electrical vehicles, and..."
+    "summary_en": "In an increasingly \"fragmented\" political and commercial world, Mexico has gained ground as a country capable of attracting foreign investment, particularly with the reconfiguration of global supply chains and interest in sectors that are currently strategic for the global economy, such as semiconductors, electrical vehicles, and...",
+    "resumen": "En un mundo cada vez más fragmentado en lo político y lo comercial, México gana terreno como destino de inversión extranjera, según la OCDE. El país se perfila como un refugio confiable para el capital internacional."
   },
   {
     "title": "En Chiapas exigen a la Corte resolver histórica disputa agraria con Oaxaca",
@@ -263,7 +285,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:46",
     "image": "",
     "title_en": "In Chiapas they demand that the Court resolve historic agrarian dispute with Oaxaca",
-    "summary_en": "San Cristóbal de Las Casas, Ches., Fominador de los 15 ejidos del nortidtivo del municipio de Cintalapa, Chiapas, en la regiono de Los Chimalapas, que desde el español tenan una \"retén comunidad\" para detener que extras entran a su territorio \"por atos de seguridad,\" necestieron a la Supreme Court de Justicia de la Nación (SCJN), que resolves el..."
+    "summary_en": "San Cristóbal de Las Casas, Ches., Fominador de los 15 ejidos del nortidtivo del municipio de Cintalapa, Chiapas, en la regiono de Los Chimalapas, que desde el español tenan una \"retén comunidad\" para detener que extras entran a su territorio \"por atos de seguridad,\" necestieron a la Supreme Court de Justicia de la Nación (SCJN), que resolves el...",
+    "resumen": "Pobladores de 15 ejidos del noroeste de Cintalapa, Chiapas, en la región de Los Chimalapas, exigen a la Suprema Corte resolver una histórica disputa agraria con Oaxaca. Llevan años esperando una decisión que defina sus tierras."
   },
   {
     "title": "Avalan “doble IVA” a mercancía de maquila que no sale del país",
@@ -274,7 +297,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:46",
     "image": "",
     "title_en": "They put \"double VAT\" on maquila goods that do not leave the country",
-    "summary_en": "The Supreme Court of Justice of the Nation (SCJN) yesterday validated the so-called \"double VAT\" in operations of virtual return of goods, by setting as an obligatory criterion that Mexican maquiladoras have to pay the tax for the final importation of goods and retain that for the acquisition of foreign manufacturers without..."
+    "summary_en": "The Supreme Court of Justice of the Nation (SCJN) yesterday validated the so-called \"double VAT\" in operations of virtual return of goods, by setting as an obligatory criterion that Mexican maquiladoras have to pay the tax for the final importation of goods and retain that for the acquisition of foreign manufacturers without...",
+    "resumen": "La Suprema Corte validó el llamado “doble IVA” en operaciones de retorno virtual de mercancías de maquila que no salen del país. La decisión fija un criterio que impacta directamente a la industria maquiladora."
   },
   {
     "title": "Prevén destinar 6 mil 279 millones de pesos al Sistema de Cuidados en 2027",
@@ -285,7 +309,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:46",
     "image": "",
     "title_en": "6 billion pesos to care system by 2027",
-    "summary_en": "The Government of Mexico City plans to assign 6 billion pesos to the public care system by 2027, with 69 actions aimed at care for girls and children, older adults, persons with disabilities and people living on the street and at recognizing the work of those performing unpaid care."
+    "summary_en": "The Government of Mexico City plans to assign 6 billion pesos to the public care system by 2027, with 69 actions aimed at care for girls and children, older adults, persons with disabilities and people living on the street and at recognizing the work of those performing unpaid care.",
+    "resumen": "El Gobierno de la Ciudad de México proyecta destinar 6 mil 279 millones de pesos al Sistema Público de Cuidados para 2027, mediante 69 acciones orientadas a quienes cuidan y a quienes necesitan cuidados. Es una de las apuestas sociales más grandes del próximo presupuesto."
   },
   {
     "title": "Ford llama a revisión a 3 mil camionetas; fallan frenos",
@@ -296,7 +321,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:46",
     "image": "",
     "title_en": "Ford calls 3 thousand trucks to check and brake",
-    "summary_en": "The FFY and Ford Motor Company yesterday issued a call to review for 5 thousand 17 vehicles from Ford and Lincoln brands, with potential challenges related to brakes, moulds, software and exchange lever."
+    "summary_en": "The FFY and Ford Motor Company yesterday issued a call to review for 5 thousand 17 vehicles from Ford and Lincoln brands, with potential challenges related to brakes, moulds, software and exchange lever.",
+    "resumen": "La Profeco y Ford llamaron a revisión a más de 5 mil vehículos por fallas en los frenos. Si tienes uno de los modelos afectados, revisa si te toca llevarlo al taller."
   },
   {
     "title": "Julio Hernández López: Astillero",
@@ -307,7 +333,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:46",
     "image": "",
     "title_en": "Julio Hernández López: Shipyard",
-    "summary_en": "One-two: the \"Mexican tidal\" has shown that they are the same but with a lower amount: PRI, PAN, the PRD's waste, mixed with former electoral counselors and nostalgic entrepreneurs, and the old carousel's lettering."
+    "summary_en": "One-two: the \"Mexican tidal\" has shown that they are the same but with a lower amount: PRI, PAN, the PRD's waste, mixed with former electoral counselors and nostalgic entrepreneurs, and the old carousel's lettering.",
+    "resumen": "La “marea mexicana” demostró que son los mismos, pero con menor cuantía: PRI, PAN, los residuos del PRD y ex consejeros se mezclan en el mismo bloque, dice la columna. Un repaso con ironía a la oposición que se reorganiza."
   },
   {
     "title": "Concede juez a Inés Gómez Mont amparo provisional contra su extradición",
@@ -318,7 +345,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:46",
     "image": "",
     "title_en": "He grants a judge to Inés Gómez Mont for his extradition",
-    "summary_en": "A federal judge admitted Inés Gómez Mont's amparo and granted him an interim suspension from his extradition from Spain. Nevertheless, this precautionary measure does not prevent him from being arrested if he arrives at Mexican territory, where he faces crimes that warrant informal pretrial detention."
+    "summary_en": "A federal judge admitted Inés Gómez Mont's amparo and granted him an interim suspension from his extradition from Spain. Nevertheless, this precautionary measure does not prevent him from being arrested if he arrives at Mexican territory, where he faces crimes that warrant informal pretrial detention.",
+    "resumen": "Un juez federal admitió a trámite el amparo de Inés Gómez Mont y le concedió una suspensión provisional contra su proceso de extradición desde España. La conductora gana tiempo mientras se resuelve su situación legal."
   },
   {
     "title": "Comienza Alstom a fabricar trenes de pasajeros en Hidalgo",
@@ -329,7 +357,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:46",
     "image": "",
     "title_en": "Alstom starts manufacturing passenger trains at Hidalgo",
-    "summary_en": "Alstom began manufacturing the passenger trains of the railway program run by the Mexican government to strengthen the central and north connectivity of the country."
+    "summary_en": "Alstom began manufacturing the passenger trains of the railway program run by the Mexican government to strengthen the central and north connectivity of the country.",
+    "resumen": "Alstom comenzó a fabricar en Hidalgo los trenes de pasajeros del programa ferroviario impulsado por el gobierno de México. La planta hidalguense se convierte en pieza clave para la conectividad del centro del país."
   },
   {
     "title": "Aseguran siete avionetas tipo Cessna en Culiacán, al parecer de grupos criminales",
@@ -340,7 +369,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:46",
     "image": "",
     "title_en": "They secure seven Cessna-type aircraft in Culiacan, apparently from criminal groups",
-    "summary_en": "Seven cessna-type aircraft, allegedly owned by organized crime, were insured by the MSC in Culiacan, Sinaloa, the federal security office reported this Monday."
+    "summary_en": "Seven cessna-type aircraft, allegedly owned by organized crime, were insured by the MSC in Culiacan, Sinaloa, the federal security office reported this Monday.",
+    "resumen": "La Secretaría de Marina aseguró siete avionetas tipo Cessna en Culiacán, presuntamente propiedad del crimen organizado. El decomiso golpea la logística aérea de los grupos delictivos en Sinaloa."
   },
   {
     "title": "En crecimiento, México tiene mucho que presumir: Morena",
@@ -351,7 +381,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:46",
     "image": "",
     "title_en": "Growing up, Mexico has a lot to boast about: Brunette",
-    "summary_en": "The participation of President Claudia Sheinbaum at the G-20 summit will take place in a context where Mexico \"has a great deal to boast\" about growth and investment, stated Brunette at the House of Deputies."
+    "summary_en": "The participation of President Claudia Sheinbaum at the G-20 summit will take place in a context where Mexico \"has a great deal to boast\" about growth and investment, stated Brunette at the House of Deputies.",
+    "resumen": "La participación de la presidenta Claudia Sheinbaum en la cumbre del G-20 llega en un momento en el que México “tiene mucho que presumir” en crecimiento, según Morena. El partido enmarca el viaje como una vitrina de sus logros."
   },
   {
     "title": "Aumenta el consumo de bolsas de nicotina oral entre adolescentes",
@@ -362,7 +393,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:46",
     "image": "",
     "title_en": "Increased consumption of oral nicotine bags among adolescents",
-    "summary_en": "A survey conducted in 2025 to 12,000 785 adolescents from 12 to 17 years old in Mexico, Argentina, Guatemala and Peru had shown that the prevalence of consumption of oral nicotine bags in that sector of the population was low, as 6% had once been tested and 2.4% had been tested in the previous 30 days. The figure for Mexico was 5.9% and 2.2%..."
+    "summary_en": "A survey conducted in 2025 to 12,000 785 adolescents from 12 to 17 years old in Mexico, Argentina, Guatemala and Peru had shown that the prevalence of consumption of oral nicotine bags in that sector of the population was low, as 6% had once been tested and 2.4% had been tested in the previous 30 days. The figure for Mexico was 5.9% and 2.2%...",
+    "resumen": "Un sondeo de 2025 a 12 mil 785 adolescentes de 12 a 17 años en México, Argentina, Guatemala y Perú detectó que crece el consumo de bolsas de nicotina oral entre los jóvenes. La nueva forma de nicotina se cuela entre los menores de edad."
   },
   {
     "title": "Obituario: Margarita Villajuana y Santos",
@@ -1359,7 +1391,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 07:42",
     "image": "https://www.eluniversal.com.mx/resizer/v2/SGBMCQBR4ZHDLL3G3F22K22EN4.jpg?auth=204ff75c653cccb01fe00c297194bf4288a8ac850a6c15c7457e0767adb98af8&smart=true&width=500",
     "title_en": "Xcaret discount code in December 2026",
-    "summary_en": "Xcaret quotas: up to 23% for Mexicans, 32% for Xoximilco, 3x2, ferry with 10% and 24 MSI with Paypal."
+    "summary_en": "Xcaret quotas: up to 23% for Mexicans, 32% for Xoximilco, 3x2, ferry with 10% and 24 MSI with Paypal.",
+    "resumen": "El código de Xcaret para diciembre trae paquetes 3x2 y hasta 30% en parques de la Riviera Maya. Si planeas una escapada a Cancún o Playa del Carmen, aquí están las ofertas vigentes."
   },
   {
     "title": "SpaceX acelera su carrera hacia Marte, pero sus cohetes dejan una huella ambiental en las costas de México",
