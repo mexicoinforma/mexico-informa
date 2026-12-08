@@ -21,7 +21,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 14:36",
     "image": "https://www.infobae.com/resizer/v2/OMZMJTRQKRFPRPLTSPWA6HJ3MA.png?auth=249b59ecd09c63e7a0ead937a19ce9c6915cf6a3319539ecfb5d40d8eb0439c1&smart=true&width=2752&height=1536",
     "title_en": "Deputies uphold new rules against charging hidden charges in electronic commerce",
-    "summary_en": "The reform was unanimously supported with 444 votes in favour at San Lazaro and turned to the Senate of the Republic for the appropriate debate"
+    "summary_en": "The reform was unanimously supported with 444 votes in favour at San Lazaro and turned to the Senate of the Republic for the appropriate debate",
+    "resumen": "Los diputados avalaron nuevas reglas contra el cobro de cargos ocultos en comercio electrónico: la reforma fue aprobada por unanimidad con 444 votos a favor en San Lázaro y se turnó al Senado para el debate correspondiente."
   },
   {
     "title": "La DEA celebra condena de Genaro García Luna y promete desmantelar todas las redes criminales",
@@ -32,7 +33,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 14:36",
     "image": "https://www.infobae.com/resizer/v2/WRJE53C6HNABFLBAL2HT4PA5QU.jpg?auth=200bbfbfdc0e558175edbfccf5477f4e7fbaf56f5cdb1809143d4908b2b15fd1&smart=true&width=1920&height=1080",
     "title_en": "DEA celebrates conviction of Genaro García Luna and promises to dismantle all criminal networks",
-    "summary_en": "The U.S. body noted that the 38-year term remains valid for the former Mexican secretary"
+    "summary_en": "The U.S. body noted that the 38-year term remains valid for the former Mexican secretary",
+    "resumen": "La DEA celebró la condena de Genaro García Luna y prometió desmantelar todas las redes criminales: el organismo estadounidense señaló que la pena de 38 años continúa vigente para el exsecretario mexicano."
   },
   {
     "title": "IMSS reporta récord de empleo formal en México con 23.25 millones de puestos de trabajo",
@@ -43,7 +45,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 14:36",
     "image": "",
     "title_en": "IMSS report civil employment record in Mexico with 23.25 million jobs",
-    "summary_en": "MÉXICO.- In November Mexico reached a historic high of 23.25 million jobs, after the creation of 158.564 jobs, more than triple that in the same month of 2025, the Mexican Social Security Institute (IMSS) reported this Tuesday. Employment creation in November represented a monthly increase of [...]"
+    "summary_en": "MÉXICO.- In November Mexico reached a historic high of 23.25 million jobs, after the creation of 158.564 jobs, more than triple that in the same month of 2025, the Mexican Social Security Institute (IMSS) reported this Tuesday. Employment creation in November represented a monthly increase of [...]",
+    "resumen": "El IMSS reportó un récord de empleo formal en México con 23.25 millones de puestos de trabajo: en noviembre se alcanzó un máximo histórico tras la creación de 158,564 puestos, más del triple que en el mismo mes de 2025."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy martes 8 de diciembre",
@@ -67,7 +70,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 14:32",
     "image": "https://www.eluniversal.com.mx/resizer/v2/JAPSHJFJMZBXJJHIXEMVCGUXCM.jpg?auth=e48bc6d105b125ad3cb28a721099829d95a990036e4390f74cf8cff85c2f88a5&smart=true&width=500",
     "title_en": "Aeromexic and Delta add 3 new routes to the U.S. by 2027 and seek to strengthen their presence",
-    "summary_en": "Vice President of Sales Mexico of Aeromexica emphasized that for the Mexican airline means to continue generating opportunities for tourism and businesses"
+    "summary_en": "Vice President of Sales Mexico of Aeromexica emphasized that for the Mexican airline means to continue generating opportunities for tourism and businesses",
+    "resumen": "Aeroméxico y Delta agregan tres nuevas rutas hacia Estados Unidos en 2027 para fortalecer su presencia: la aerolínea mexicana destacó que significa seguir generando oportunidades para el turismo y los negocios."
   },
   {
     "title": "Descongelan cuentas de trabajadores del Estado de Veracruz, confirma Rocío Nahle",
@@ -78,7 +82,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 14:31",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/RlqYAFuHI7XXhVN3f7j_ZFa2sM0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/5D34ZNADSFHENPMLJU6KNSNRIE.jpg",
     "title_en": "Unfrozen accounts of workers from the State of Veracruz, confirms Rocío Nahle",
-    "summary_en": "Nahle said that throughout the week the accounts of all working people from the state of Veracruz will be unlocked."
+    "summary_en": "Nahle said that throughout the week the accounts of all working people from the state of Veracruz will be unlocked.",
+    "resumen": "Descongelan las cuentas de trabajadores del Estado de Veracruz, confirmó Rocío Nahle: durante la semana serán desbloqueadas las cuentas de todas las personas trabajadoras del estado."
   },
   {
     "title": "El ayuntamiento de San Luis Potosí retira luces de Navidad en la Plaza de Armas para evitar daños a los árboles",
@@ -89,7 +94,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 14:30",
     "image": "",
     "title_en": "The town hall of San Luis Potosí withdraws Christmas lights at Plaza de Armas to avoid damage to the trees",
-    "summary_en": "The town council of San Luis Potosí ordered the retirement of the decorative lights installed on trees from Plaza de Armas, in the historic centre of a city. That's why, according to local means, it was found that the installations were attached to the logs with metal screws and clamps. According to town president Enrique Galindo,"
+    "summary_en": "The town council of San Luis Potosí ordered the retirement of the decorative lights installed on trees from Plaza de Armas, in the historic centre of a city. That's why, according to local means, it was found that the installations were attached to the logs with metal screws and clamps. According to town president Enrique Galindo,",
+    "resumen": "El ayuntamiento de San Luis Potosí retiró las luces de Navidad en la Plaza de Armas para evitar daños a los árboles: ordenó el retiro de las luces decorativas instaladas en árboles del centro histórico, luego de que se detectara un problema con las instalaciones."
   },
   {
     "title": "Aseguran 15 armas largas y más de 3 mil cartuchos en operativo en Nuevo León",
@@ -100,7 +106,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 14:28",
     "image": "",
     "title_en": "They secure 15 long weapons and more than 3 thousand ammunition in operation at Nuevo León",
-    "summary_en": "MEXICO.- A total of 15 long arms and more than 3 thousand shells have been confiscated by federal and state authorities after a three-day operation at Villa Mitas colony in Monterrey, Nuevo León. The Federal Security Cabinet reported that authorities also secured 72 chargers, eight Silencers, three tactical vests and eight cell phones...."
+    "summary_en": "MEXICO.- A total of 15 long arms and more than 3 thousand shells have been confiscated by federal and state authorities after a three-day operation at Villa Mitas colony in Monterrey, Nuevo León. The Federal Security Cabinet reported that authorities also secured 72 chargers, eight Silencers, three tactical vests and eight cell phones....",
+    "resumen": "Aseguraron 15 armas largas y más de 3 mil cartuchos en un operativo en Nuevo León: autoridades federales y estatales decomisaron el arsenal tras un operativo de tres días en la colonia Villa Mitras, en Monterrey."
   },
   {
     "title": "¿Miércoles de Doble Hoy No Circula? Calidad del aire está ‘puerca’ en Benito Juárez y Coyoacán",
@@ -137,7 +144,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 14:21",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/uZvnwHk-vwZTCj_0ScEnKu1ZAqY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/UMK543YXORHJLJTRF4SJSKJUPY.jpeg",
     "title_en": "Flama a la cilaría: Military to get advice to improve Maya, Aifa and Mexican train",
-    "summary_en": "The National Tourism Business Council (CNET) will assist the army with the commercial operation of the Maya Train, Mexican Aviation, AIFA, hotels and other tourism projects under defence control."
+    "summary_en": "The National Tourism Business Council (CNET) will assist the army with the commercial operation of the Maya Train, Mexican Aviation, AIFA, hotels and other tourism projects under defence control.",
+    "resumen": "Defensa 'llama a la caballería': el Ejército recibirá asesoramiento para mejorar el Tren Maya, el AIFA y Mexicana. El Consejo Nacional Empresarial Turístico asesorará al Ejército en la operación comercial de estos proyectos turísticos bajo control de la Defensa."
   },
   {
     "title": "Atacan a elementos de la Guardia Nacional en San Miguel Totolapan, Guerrero: Fiscalía investiga",
@@ -148,7 +156,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 14:19",
     "image": "https://www.infobae.com/resizer/v2/7CUXSKWXHZH4ZHWMIGKL2GYIJQ.jpg?auth=000ff1d4db9d48cae3255f717e6b37847771fa6aa2c2fb3879cd1371d11d2280&smart=true&width=3000&height=1996",
     "title_en": "National Guard elements are attacked in San Miguel Totolapan, Guerrero: Prosecutor's Office",
-    "summary_en": "The State Unit mobilized officers from the Public Prosecutor's Office, the Military Investigation Police and personnel from the General Coordination of Medical Services to conduct proceedings at the site"
+    "summary_en": "The State Unit mobilized officers from the Public Prosecutor's Office, the Military Investigation Police and personnel from the General Coordination of Medical Services to conduct proceedings at the site",
+    "resumen": "Atacaron a elementos de la Guardia Nacional en San Miguel Totolapan, Guerrero, y la Fiscalía investiga: la dependencia estatal movilizó a agentes del Ministerio Público, Policía Investigadora Ministerial y personal de Servicios Periciales para realizar las diligencias en el sitio."
   },
   {
     "title": "HBO Max sube de precio en México: esto costarán sus planes justo con el estreno de la serie de Harry Potter",
@@ -159,7 +168,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 14:17",
     "image": "",
     "title_en": "HBO Max's prices are rising in Mexico: this will cost his plans right with the release of Harry Potter's series",
-    "summary_en": "We couldn't end 2026 without another price rise in streaming services. It's currently up to HBO Max, who notify his subscribers of an adjustment in his prices for all his plans in Mexico. The increase will start in January 2027 with its subscribers, just a few weeks before the first season of Harry Potter and the rock..."
+    "summary_en": "We couldn't end 2026 without another price rise in streaming services. It's currently up to HBO Max, who notify his subscribers of an adjustment in his prices for all his plans in Mexico. The increase will start in January 2027 with its subscribers, just a few weeks before the first season of Harry Potter and the rock...",
+    "resumen": "HBO Max sube de precio en México: esto costarán sus planes justo con el estreno de la serie de Harry Potter. La plataforma notificó a sus suscriptores un ajuste en las tarifas de todos sus planes en México."
   },
   {
     "title": "Deuda global bate récords, llega a 372 billones de dólares: IIF; en México pasó de representar 48.2% a 50.4% del tamaño de la economía",
@@ -169,7 +179,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 14:15",
     "image": "https://www.eluniversal.com.mx/resizer/v2/WWFYECSODRGRBLDC3ZPOHMGIJE.jpg?auth=4862cc3da2fbe254708b071d10a132582681d7e2d96f6f402020913f9144bb6e&smart=true&width=500",
-    "title_en": "Overall debt bates accounts, amounting to 372 billion dollars: IIF, from 48.2% to 50.4% of the size of the economy in Mexico"
+    "title_en": "Overall debt bates accounts, amounting to 372 billion dollars: IIF, from 48.2% to 50.4% of the size of the economy in Mexico",
+    "resumen": "La deuda global bate récords y llega a 372 billones de dólares, según el IIF: en México pasó de representar 48.2% a 50.4% del tamaño de la economía."
   },
   {
     "title": "Festival Luces de Invierno 2026: lista y fechas de los artistas que darán conciertos gratis en el Zócalo Capitalino",
@@ -180,7 +191,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 14:08",
     "image": "https://www.infobae.com/resizer/v2/H7NM5CMVYRF5ZLM3TMMCACSWFI.jpg?auth=3ea45767eb13188d74071f9ea7202d3256d331986cb26e2aa51070c137778e34&smart=true&width=1280&height=854",
     "title_en": "Winter lights 2026: list and dates of artists who will give free concerts at the Captain's Zócalo",
-    "summary_en": "From December 13th to January 6th, Zócalo will bring together 70 artists and groups from Mexico and other countries with concerts, pastors, chores and free Christmas décor"
+    "summary_en": "From December 13th to January 6th, Zócalo will bring together 70 artists and groups from Mexico and other countries with concerts, pastors, chores and free Christmas décor",
+    "resumen": "Festival Luces de Invierno 2026: lista y fechas de los artistas que darán conciertos gratis en el Zócalo. Del 13 de diciembre al 6 de enero, el Zócalo reunirá 70 artistas y agrupaciones de México y otros países, con conciertos, pastorelas, coros y decoración navideña de entrada libre."
   },
   {
     "title": "México adopta declaración para proteger a civiles en conflictos armados: qué compromisos asumió",
@@ -191,7 +203,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 14:06",
     "image": "https://www.infobae.com/resizer/v2/U2NU6CQFRRFWLHTPXXLTILNERM.jpg?auth=7f2a1549b2c31e924bc1693d85a9a1b78326788d3c7eda73d56f64b9cee793d4&smart=true&width=1920&height=1080",
     "title_en": "Mexico adopts declaration to protect civilians in armed conflict: what commitments it made",
-    "summary_en": "The high-level meeting put attacks on hospitals, hurdles to humanitarian aid and impunity for violations at the table"
+    "summary_en": "The high-level meeting put attacks on hospitals, hurdles to humanitarian aid and impunity for violations at the table",
+    "resumen": "México adoptó una declaración para proteger a civiles en conflictos armados: la reunión de alto nivel puso sobre la mesa los ataques contra hospitales, los obstáculos al ingreso de ayuda humanitaria y la impunidad ante violaciones."
   },
   {
     "title": "Movimiento Ciudadano registra a dos candidatos para buscar la Alcaldía de Monterrey en las elecciones de 2027",
@@ -202,7 +215,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 14:04",
     "image": "https://www.infobae.com/resizer/v2/6SLOWNRTTBFEXPJADPOPX224X4.jpg?auth=a0a0fdf907cd896045bacd56a45407f2f0b175e5f9db045bd9bbc4b61353c584&smart=true&width=1920&height=1080",
     "title_en": "Civil Movement Registered Two Candidates To Search Monterrey Mayor's Office at 2027 Elections",
-    "summary_en": "Dante Delgado reported that both candidates will be able to start their precampaigns on December 13, without calling to vote and keeping respect among contenders"
+    "summary_en": "Dante Delgado reported that both candidates will be able to start their precampaigns on December 13, without calling to vote and keeping respect among contenders",
+    "resumen": "Movimiento Ciudadano registró a dos candidatos para buscar la Alcaldía de Monterrey en las elecciones de 2027: Dante Delgado informó que ambos podrán iniciar sus precampañas el 13 de diciembre, sin hacer llamados al voto y manteniendo el respeto entre contendientes."
   },
   {
     "title": "Ante falta del INAI, Sheinbaum duda sobre quién resuelve consultas ciudadanas y pide que ministros transparenten gastos con dinero público",
@@ -225,7 +239,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 14:02",
     "image": "https://www.eluniversal.com.mx/resizer/v2/PIMNR5MXCRHVTH6H5JFQ4H7Q7E.jpg?auth=8b0c8c6af8393e5a49d0638fcc06a8e558f46c84e74837bb7f4b09046f65fcbc&smart=true&width=500",
-    "title_en": "Mexican Energy Council asks for more guarantees to IP in energy to lower prices of petrol and electricity prices and to seek more investment"
+    "title_en": "Mexican Energy Council asks for more guarantees to IP in energy to lower prices of petrol and electricity prices and to seek more investment",
+    "resumen": "El Consejo Mexicano de Energía pide más garantías a la iniciativa privada en energía para bajar los precios de las gasolinas y las tarifas eléctricas, y busca más inversión."
   },
   {
     "title": "Si recibes una llamada de tu banco, cuidado: los estafadores pueden “clonar” hasta su número oficial",
@@ -236,7 +251,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 14:02",
     "image": "",
     "title_en": "If you get a call from your bench, care: scammers can clone up their official number",
-    "summary_en": "December is one of the most awaited months by Mexican workers. With the payment of the aguinaldo, many people use them to clear their debts, make their Christmas purchases, save or invest that extra money. Nevertheless, criminals are also using the increased money flow during this season to step up their attempts at..."
+    "summary_en": "December is one of the most awaited months by Mexican workers. With the payment of the aguinaldo, many people use them to clear their debts, make their Christmas purchases, save or invest that extra money. Nevertheless, criminals are also using the increased money flow during this season to step up their attempts at...",
+    "resumen": "Si recibes una llamada de tu banco, cuidado: los estafadores pueden 'clonar' hasta su número oficial. En diciembre, con el pago del aguinaldo, muchas personas aprovechan para liquidar deudas, hacer compras navideñas, ahorrar o invertir ese dinero extra."
   },
   {
     "title": "Desmantelan centro de almacenamiento ilegal de combustible en Cuautepec, Hidalgo; aseguran más de 7 mil litros",
@@ -247,7 +263,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 14:01",
     "image": "https://www.eluniversal.com.mx/resizer/v2/Z7C5HZNIZRB73IGUGUHAXYTKXM.jpg?auth=e4baafeff0a3266ca0a75c51f16a08c21f61e46d12b2037f55c6d55982953944&smart=true&width=500",
     "title_en": "Unmantle illegal fuel storage centre at Cuautepec, Hidalgo and secure more than 7,000 litres",
-    "summary_en": "During the proceedings at the building 223 containers were found and the hydrocarbon was distributed"
+    "summary_en": "During the proceedings at the building 223 containers were found and the hydrocarbon was distributed",
+    "resumen": "Desmantelaron un centro de almacenamiento ilegal de combustible en Cuautepec, Hidalgo, y aseguraron más de 7 mil litros: durante las diligencias se localizaron 223 contenedores en los que estaba distribuido el hidrocarburo."
   },
   {
     "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy martes 8 de diciembre: Sheinbaum entrega patrullas en Mazatlán para frenar guerra de Mayos y Chapos en Sinaloa",
@@ -271,7 +288,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 14:00",
     "image": "https://www.eluniversal.com.mx/resizer/v2/CVYBNBVJVZCDFDHTGSRAZGLWEU.jpg?auth=1ab6bdf6b06df638d0a92aca61108cde759290ab90ea29a085aac628e0eaf984&smart=true&width=500",
     "title_en": "Neighbors challenge CDMX's General Development Plan and demand to protect green areas and public space",
-    "summary_en": "Collectivos alerted about potential affections to green areas, public space and housing"
+    "summary_en": "Collectivos alerted about potential affections to green areas, public space and housing",
+    "resumen": "Vecinos cuestionan el Plan General de Desarrollo de la CDMX y piden proteger las áreas verdes y el espacio público: colectivos alertaron sobre posibles afectaciones a las áreas verdes, el espacio público y la vivienda."
   },
   {
     "title": "Motociclista se vuelve viral por llevar un árbol de Navidad en la espalda en CDMX: esto dice el reglamento",
@@ -282,7 +300,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 14:00",
     "image": "https://www.infobae.com/resizer/v2/RUHJUKLMOVFEXPNJB22XVI5ZKU.jpg?auth=d3b3a55478a3582c67111d6f1e01f6488155f4866b670bce1e07f0f502f209c8&smart=true&width=1920&height=1080",
     "title_en": "Motorcyclist gets viral with a Christmas tree on his back at CDMX: this says regulations",
-    "summary_en": "The man was helped to hold his huge pine to his body, but his transport could represent a traffic violation"
+    "summary_en": "The man was helped to hold his huge pine to his body, but his transport could represent a traffic violation",
+    "resumen": "Un motociclista se vuelve viral por llevar un árbol de Navidad en la espalda en la CDMX: el hombre recibió ayuda para sujetar el enorme pino a su cuerpo, pero la manera en que lo transportó podría representar una infracción de tránsito."
   },
   {
     "title": "La CNDH urge desde Jordania proteger el agua y frenar la criminalización de defensores ambientales en México",
@@ -293,7 +312,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:59",
     "image": "https://www.infobae.com/resizer/v2/TIH4WRKA4ZHKFPTPCNR4GSDL54.JPG?auth=0b873dc2b0cc51f81f15e768cb88a1d0c6ec70619673b4326accaa533b415f71&smart=true&width=4000&height=2250",
     "title_en": "The CNDH challenges from Jordan to protect water and stop the criminalization of environmental defenders in Mexico",
-    "summary_en": "The agency supported the Jordan Declaration following a lack of consensus at COP31 and required monitoring of private companies and IA industries for disproportionate water consumption"
+    "summary_en": "The agency supported the Jordan Declaration following a lack of consensus at COP31 and required monitoring of private companies and IA industries for disproportionate water consumption",
+    "resumen": "La CNDH urgió desde Jordania proteger el agua y frenar la criminalización de defensores ambientales en México: el organismo respaldó la Declaración de Jordania tras la falta de consensos en la COP31 y exigió supervisar a empresas privadas e industrias de IA por el consumo desmedido de agua."
   },
   {
     "title": "Robos menores a 6 mil pesos no quedarán impunes, afirma Brugada; atención en juzgados cívicos será opcional",
@@ -304,7 +324,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:57",
     "image": "https://www.eluniversal.com.mx/resizer/v2/YX6U4MMVTRGHLNV3HX4MJA2VMU.jpg?auth=275ed6c6ec10a17d058b22c9c09022e2e35738c724d5562c7fdf26256ba32e02&smart=true&width=500",
     "title_en": "Robbery under 6 thousand pesos will be free, Brugada says. Civil court care will be optional.",
-    "summary_en": "The incumbent of the Prosecutor's Office, Bertha Mayor Lujan agreed that the crime of robbery remains under the Penal Code regardless of the amount"
+    "summary_en": "The incumbent of the Prosecutor's Office, Bertha Mayor Lujan agreed that the crime of robbery remains under the Penal Code regardless of the amount",
+    "resumen": "Los robos menores a 6 mil pesos no quedarán impunes, afirmó Brugada, y la atención en juzgados cívicos será opcional: la titular de la Fiscalía, Bertha Alcalde Luján, coincidió en que el delito de robo sigue tipificado en el Código Penal sin importar el monto."
   },
   {
     "title": "Secretaría de Seguridad de Sinaloa habilita línea de WhatsApp para atender casos de emergencia",
@@ -315,7 +336,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:53",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/EvOyyabKaix2tEzcuvBLZLX8DfI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/AS6I5J3YYBEJRI2YVOJKDHKSWQ.png",
     "title_en": "Sinaloa Security Secretariat enabling WhatsApp line to meet emergency challenges",
-    "summary_en": "The Public Security Secretariat authorized a WhatsApp line to address public emergencies."
+    "summary_en": "The Public Security Secretariat authorized a WhatsApp line to address public emergencies.",
+    "resumen": "La Secretaría de Seguridad de Sinaloa habilitó una línea de WhatsApp para atender casos de emergencia reportados por los ciudadanos."
   },
   {
     "title": "Sheinbaum entrega patrullas en Mazatlán para frenar guerra de Mayos y Chapos en Sinaloa",
@@ -326,7 +348,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:53",
     "image": "https://www.infobae.com/resizer/v2/RTYOIPCI7ZGRTHCKU22FR6CL6Y.jpg?auth=895c169c3466fa76a383ecb15c438b08ec045a7167f53d6cbb7ce467ce5ff14a&smart=true&width=1255&height=695",
     "title_en": "Sheinbaum conduct patrols at Mazatlan to stop Mayos and Chapos's war at Sinaloa",
-    "summary_en": "Sheinbaum introduced herself to Mazatlan this Tuesday, accompanied by the Secretary of Government, the Governor of Sinaloa, the incumbent of SSPC, Navy and Defence"
+    "summary_en": "Sheinbaum introduced herself to Mazatlan this Tuesday, accompanied by the Secretary of Government, the Governor of Sinaloa, the incumbent of SSPC, Navy and Defence",
+    "resumen": "Sheinbaum entregó patrullas en Mazatlán para frenar la guerra de Mayos y Chapos en Sinaloa: se presentó este martes acompañada de la secretaria de Gobernación, la Gobernadora de Sinaloa y los titulares de la SSPC, la Marina y la Defensa."
   },
   {
     "title": "Michelle Núñez, alcaldesa de Valle de Bravo, pedía reclutar mujeres para fiestas de narcos: se mantiene en prisión preventiva",
@@ -337,7 +360,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:53",
     "image": "https://www.infobae.com/resizer/v2/J76FX3WWRBFXJMAUSZ7O42GGX4.jpg?auth=febdb788b547e6202f14c44d258967b3aabaeaba12f0ba99b0ae24ae38d2e323&smart=true&width=1920&height=1080",
     "title_en": "Michelle Núñez, mayor of Valle de Bravo, requested to recruit women for drug parties: she remains in pretrial detention",
-    "summary_en": "A witness also told her to demand up to 100,000 pesos a month to let bar sell several drugs"
+    "summary_en": "A witness also told her to demand up to 100,000 pesos a month to let bar sell several drugs",
+    "resumen": "Michelle Núñez, alcaldesa de Valle de Bravo, pedía reclutar mujeres para fiestas de narcos y se mantiene en prisión: una testigo también la señaló de exigir hasta 100 mil pesos mensuales para dejar vender a bares diversos estupefacientes."
   },
   {
     "title": "Aumento al salario mínimo pone en riesgo empleos, señala experto; pequeños negocios, los más afectados",
@@ -348,7 +372,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:51",
     "image": "https://www.eluniversal.com.mx/resizer/v2/QXEH2EAFNZC2LNR6BAW4DK2FVI.jpg?auth=cd60553e997edb65730528b08830f4332e00c1d558a97948cdae053894ba6dfb&smart=true&width=500",
     "title_en": "Increase to minimum wage puts jobs at risk, says expert, small businesses, those most affected",
-    "summary_en": "Specialist Gerardo Leyva said that small businesses have less resources to reorganize their operations or invest in technologies"
+    "summary_en": "Specialist Gerardo Leyva said that small businesses have less resources to reorganize their operations or invest in technologies",
+    "resumen": "El aumento al salario mínimo pone en riesgo empleos, señaló un experto: los pequeños negocios, los más afectados, tienen menos recursos para reorganizar sus operaciones o invertir en tecnología, dijo el especialista Gerardo Leyva."
   },
   {
     "title": "Andrés Gudiño, el jugador del Cruz Azul que puede pasar a la historia del club de ganar su tercer título de liga",
@@ -359,7 +384,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:51",
     "image": "https://www.infobae.com/resizer/v2/O7IG7WSHHNHV3MQKPYZVNC2QPM.jpg?auth=47df1f7aaa04762737fe11c603b3a8a6e14b2716fd962080da93e9365cd864d0&smart=true&width=1920&height=1080",
     "title_en": "Andrés Gudiño, the Blue Cross player who can get to the club's story of winning his third league title",
-    "summary_en": "The guardboard was already part of the champion boards at Guardian 2021 and Closure 2026"
+    "summary_en": "The guardboard was already part of the champion boards at Guardian 2021 and Closure 2026",
+    "resumen": "Andrés Gudiño, el jugador del Cruz Azul que puede pasar a la historia del club si gana su tercer título de liga: el guardameta ya formó parte de los planteles campeones en el Guardianes 2021 y el Clausura 2026."
   },
   {
     "title": "Diputados avalan reforma anti cobros sorpresa en compras digitales; pasa al Senado",
@@ -370,7 +396,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:49",
     "image": "https://www.eluniversal.com.mx/resizer/v2/C7U5XVWOQRG5LFLPFYRUA5X5FU.jpg?auth=a7cafdbfe1aac915d7d7ffd8f240a2def63e0d3dce1c633efa3a58be0e3fb7bd&smart=true&width=500",
     "title_en": "Deputies uphold anti-collection reform surprising in digital purchases and passes to Senate",
-    "summary_en": "The minute aims to eradicate the practice at which the platforms propose a low initial price and will add up additional charges"
+    "summary_en": "The minute aims to eradicate the practice at which the platforms propose a low initial price and will add up additional charges",
+    "resumen": "Los diputados avalaron la reforma anti cobros sorpresa en compras digitales y pasa al Senado: la minuta busca erradicar la práctica en la que las plataformas anuncian un precio inicial bajo y van sumando cargos adicionales."
   },
   {
     "title": "México plantea llevar su mapa de riesgo climático a municipios de América Latina; países piden financiamiento ambiental",
@@ -381,7 +408,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:49",
     "image": "https://www.infobae.com/resizer/v2/6ZT5IWLNNVFXHHYR2RC4IGGXCY.JPG?auth=dd2c6f91f3f79771b7c24ffcf8c2bfb141c7d547e2ee2b606818fd01111040d4&smart=true&width=800&height=533",
     "title_en": "Mexico challenges bringing its climate risk map to Latin American municipalities and countries demand environmental financing",
-    "summary_en": "Alicia Bárcena invited congressmen from the continent to exchange experiences about ADAPTAMX 1.0, a tool that detects critical zones for heat, drought and flooding"
+    "summary_en": "Alicia Bárcena invited congressmen from the continent to exchange experiences about ADAPTAMX 1.0, a tool that detects critical zones for heat, drought and flooding",
+    "resumen": "México plantea llevar su mapa de riesgo climático a municipios de América Latina, mientras los países piden financiamiento ambiental: Alicia Bárcena invitó a congresistas del continente a intercambiar experiencias sobre ADAPTAMX 1.0, herramienta que detecta zonas críticas por calor, sequía e inundaciones."
   },
   {
     "title": "Protección civil emite alerta por bajas temperaturas en CDMX del 10 al 12 de diciembre; prevén hasta 1 grado en zonas serranas",
@@ -392,7 +420,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:47",
     "image": "https://www.eluniversal.com.mx/resizer/v2/XD7R75M4KVFHJMXHQIW5SC2C7I.jpg?auth=9c7d5090f4bdcc068b1d859687dd0982a351feef397071389582582711f70f8d&smart=true&width=500",
     "title_en": "Civil protection issues low temperature alert at CDMX from 10 to 12 December, with up to 1 degree expected in Serbian zones",
-    "summary_en": "He also recommends that care be taken during the celebrations and his pilgrimage to the Virgin of Guadalupe"
+    "summary_en": "He also recommends that care be taken during the celebrations and his pilgrimage to the Virgin of Guadalupe",
+    "resumen": "Protección Civil emitió una alerta por bajas temperaturas en la CDMX del 10 al 12 de diciembre, con hasta 1 grado en zonas serranas, y recomienda tomar precauciones durante las celebraciones decembrinas y la peregrinación a la Virgen de Guadalupe."
   },
   {
     "title": "EU asesta golpe a cárteles de Sinaloa y Jalisco Nueva Generación; incauta precursores de metanfetamina por un valor de 500 mdd",
@@ -402,7 +431,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 13:47",
     "image": "https://www.eluniversal.com.mx/resizer/v2/HR7SZMQDKJG6BKDKM6INLMMX2A.jpg?auth=0eb6fba2fa6d4f9413aa89ed262fad61b438b29a2c24142ab3c44f9f4c6c24a5&smart=true&width=500",
-    "title_en": "EU attacks Sinaloa and Jalisco New Generation cartels and seizes 500 mdd methamphetamine precursors"
+    "title_en": "EU attacks Sinaloa and Jalisco New Generation cartels and seizes 500 mdd methamphetamine precursors",
+    "resumen": "Estados Unidos asestó un golpe a los cárteles de Sinaloa y Jalisco Nueva Generación e incautó precursores de metanfetamina por un valor de 500 millones de dólares."
   },
   {
     "title": "Avanza en Michoacán segundo anillo periférico de Morelia con inversión estatal y sin deuda pública",
@@ -413,7 +443,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:47",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b185ea76edaf.jpeg",
     "title_en": "Progress in Michoacan's second peripheral ring with state investment and public debt free",
-    "summary_en": "Morelia, Michoacan, 8 December 2026.- With an investment of a billion pesos of state resources and without resorting to public debt, Michoacan's Governor, Alfredo Ramirez Bedolla, inaugurated the La Estancia-Tacícuaro stretch of the second peripheral ring of Morelia, a 21.4 km highway-type Viality that connects the exits to..."
+    "summary_en": "Morelia, Michoacan, 8 December 2026.- With an investment of a billion pesos of state resources and without resorting to public debt, Michoacan's Governor, Alfredo Ramirez Bedolla, inaugurated the La Estancia-Tacícuaro stretch of the second peripheral ring of Morelia, a 21.4 km highway-type Viality that connects the exits to...",
+    "resumen": "Avanza en Michoacán el segundo anillo periférico de Morelia, con inversión estatal y sin deuda pública: con una inversión de mil 274 millones de pesos de recursos estatales, el gobernador Alfredo Ramírez Bedolla inauguró un tramo de la obra."
   },
   {
     "title": "Morelos invierte 37 millones de pesos en 5 autobuses eléctricos",
@@ -424,7 +455,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:45",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b185e23e4a16.png",
     "title_en": "Morelos invests 37 million pesos in 5 electrical buses",
-    "summary_en": "The acquisition was financed with Fidecomp's resources and the state government expects Congress to approve the 2027 economic package this Friday."
+    "summary_en": "The acquisition was financed with Fidecomp's resources and the state government expects Congress to approve the 2027 economic package this Friday.",
+    "resumen": "Morelos invirtió 37 millones de pesos en 5 autobuses eléctricos, con recursos del Fidecomp, y el gobierno estatal prevé que el Congreso apruebe el Paquete Económico 2027 este viernes."
   },
   {
     "title": "Precio del dólar hoy martes 8 de diciembre en México: peso mexicano pierde terreno",
@@ -435,7 +467,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:43",
     "image": "https://www.infobae.com/resizer/v2/SQSSSDIHJZDIJACWGINR55L44M.jpg?auth=6cb326f141ae7cb4cedba577e432fc7d5cf3b2ef8b1551de054fee18edf4620d&smart=true&width=1920&height=1080",
     "title_en": "Dollar price today Tuesday 8 December in Mexico: Mexican peso lose ground",
-    "summary_en": "The national currency accumulates a monthly depreciation of 6.72% while investors tighten their positions and increased demand for lower-risk assets"
+    "summary_en": "The national currency accumulates a monthly depreciation of 6.72% while investors tighten their positions and increased demand for lower-risk assets",
+    "resumen": "Precio del dólar hoy martes 8 de diciembre en México: el peso mexicano pierde terreno y acumula una depreciación mensual de 6.72%, mientras los inversionistas ajustan sus posiciones y aumenta la demanda de activos considerados de menor riesgo."
   },
   {
     "title": "CURP Biómetrica: para qué sirve y cómo tramitarla antes de que termine el 2026",
@@ -446,7 +479,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:42",
     "image": "https://www.infobae.com/resizer/v2/G6AMWAA23ZHWXO6NWMEG7CSE3Q.png?auth=8068bb578ad8dcf927ed654509c1f26b2880f2819868e2c3712c26633934368c&smart=true&width=1536&height=1024",
     "title_en": "A biometric cuRP: for what and how to conduct it before 2026",
-    "summary_en": "The biometric cuRP has already been deployed to Mexico: the procedure is free and voluntary and aims to strengthen the identification with prints, photo, iris and digital signature"
+    "summary_en": "The biometric cuRP has already been deployed to Mexico: the procedure is free and voluntary and aims to strengthen the identification with prints, photo, iris and digital signature",
+    "resumen": "CURP Biométrica: para qué sirve y cómo tramitarla antes de que termine el 2026. El trámite es gratuito, voluntario y busca reforzar la identificación con huellas, fotografía, iris y firma digital."
   },
   {
     "title": "Lucero anuncia que cantará las Mañanitas a la Virgen de Guadalupe este 11 de diciembre",
@@ -457,7 +491,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:41",
     "image": "https://www.infobae.com/resizer/v2/GIRQEQ6EJBAZBHMTON6T6BNQMA.jpg?auth=69dc0b9c6f78a2cd1d97954ecad9aaca4a08d48f1cf71155fc218fb4c24b6e02&smart=true&width=1200&height=676",
     "title_en": "Lucero announces that she will be singing the Mañanitas to the Virgin of Guadalupe this December 11",
-    "summary_en": "The singer will again participate in one of the most iconic broadcast of Mexican television and recalled that she has been dedicated to this tradition for more than four decades."
+    "summary_en": "The singer will again participate in one of the most iconic broadcast of Mexican television and recalled that she has been dedicated to this tradition for more than four decades.",
+    "resumen": "Lucero anunció que cantará las Mañanitas a la Virgen de Guadalupe este 11 de diciembre: la cantante volverá a participar en una de las transmisiones más emblemáticas de la televisión mexicana y recordó que lleva más de cuatro décadas dedicada a esta tradición."
   },
   {
     "title": "Claudia Sheinbaum respalda contratación de médicos cubanos para hospitales rurales",
@@ -468,7 +503,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:40",
     "image": "",
     "title_en": "Claudia Sheinbaum supports recruitment of Cuban doctors to rural hospitals",
-    "summary_en": "MÉXICO.- The president of Mexico, Claudia Sheinbaum, defended this Tuesday the participation of Cuban doctors in the public health system as a result of their specialized care in remote communities. \"They also help us, we have to say, the Cuban doctors, who have their support, their contract, for those places where there are no doctors..."
+    "summary_en": "MÉXICO.- The president of Mexico, Claudia Sheinbaum, defended this Tuesday the participation of Cuban doctors in the public health system as a result of their specialized care in remote communities. \"They also help us, we have to say, the Cuban doctors, who have their support, their contract, for those places where there are no doctors...",
+    "resumen": "Claudia Sheinbaum respaldó la contratación de médicos cubanos para hospitales rurales: la presidenta defendió este martes la participación de médicos cubanos en el sistema público de salud, por la atención especializada que brindan en comunidades remotas."
   },
   {
     "title": "Botarga conquista las redes en México por “farmear aura” al estilo de Cristiano Ronaldo",
@@ -479,7 +515,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:39",
     "image": "https://www.infobae.com/resizer/v2/LO5FQUYTMBFEVK5USQ7FVJRX64.jpg?auth=efb2d7727769deb7915ca6e42dc9565f0f8dde0b5466aef1f9d6c3db76b34981&smart=true&width=1920&height=1080",
     "title_en": "Botarga conquers networks in Mexico by \"farmear aura\" as Christian Ronaldo",
-    "summary_en": "Far from traditional salutations, the cheerleader behind the iconic character chose a challenging attitude and internet gestures that have already accumulated million reproductions"
+    "summary_en": "Far from traditional salutations, the cheerleader behind the iconic character chose a challenging attitude and internet gestures that have already accumulated million reproductions",
+    "resumen": "Una botarga conquista las redes en México por 'farmear aura' al estilo de Cristiano Ronaldo: lejos de los saludos tradicionales, el animador detrás del icónico personaje apostó por una actitud desafiante y gestos de internet que ya acumulan millones de reproducciones."
   },
   {
     "title": "Turista canadiense sobrevive al ataque de un cocodrilo en Cozumel y hace inesperada petición: “¡No hay que matarlos!”",
@@ -490,7 +527,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:39",
     "image": "https://www.infobae.com/resizer/v2/RH2OBPRULNGWTDHUS3W5O7RAX4.jpg?auth=fd3d85cf268b221722f971b8b48f628c3d4c0cfce866acbde455c6bec3c47801&smart=true&width=1920&height=1080",
     "title_en": "A Canadian tourist survives an attack by a crocodile at Cozumel and makes an unexpected demand: \"No have to kill them!\"",
-    "summary_en": "After suffering a bite that caused him to lose two fingers, the tourist asked to respect the reptiles and learn how to live with them"
+    "summary_en": "After suffering a bite that caused him to lose two fingers, the tourist asked to respect the reptiles and learn how to live with them",
+    "resumen": "Un turista canadiense sobrevivió al ataque de un cocodrilo en Cozumel y hace una inesperada petición: '¡No hay que matarlos!'. Después de sufrir una mordedura que le provocó la pérdida de dos dedos, el turista pidió respetar a los reptiles y aprender a convivir con ellos."
   },
   {
     "title": "México necesita duplicar diagnostico de VIH para frenar contagios, alertan expertos de la UNAM; acusan discriminación",
@@ -501,7 +539,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:35",
     "image": "https://www.eluniversal.com.mx/resizer/v2/SI4HYYSGAZDH7KDKUMXA6WQ4AQ.jpg?auth=8c86d8e63ccab9f9305ebf082cf849551993e188c0809d0a394956445609c425&smart=true&width=500",
     "title_en": "Mexico needs to double HIV diagnostics to stop contagion, UNAM experts alert and discriminate",
-    "summary_en": "The specialists also noted the difficulties with access to health care in the country"
+    "summary_en": "The specialists also noted the difficulties with access to health care in the country",
+    "resumen": "México necesita duplicar el diagnóstico de VIH para frenar los contagios, alertaron expertos de la UNAM: los especialistas también señalaron la dificultad para acceder a los servicios de salud en el país."
   },
   {
     "title": "Amazon México está rematando la cámara de seguridad ideal para tu casa: Blink Outdoor 4",
@@ -512,7 +551,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:30",
     "image": "",
     "title_en": "Amazon Mexico Is Rekilling The Ideal Security Camera For Your Home: Blink Outdoor 4",
-    "summary_en": "If you need extra surveillance at your home, you should consider this Amazon proposal. It's a Blink Outdoor 4 security camera that offers video with full HD, infrared and even with bidirectional audio. It's ideal to place it outside and even supports Alexa. You can find her at Amazon Mexico with 76% discount that leave her..."
+    "summary_en": "If you need extra surveillance at your home, you should consider this Amazon proposal. It's a Blink Outdoor 4 security camera that offers video with full HD, infrared and even with bidirectional audio. It's ideal to place it outside and even supports Alexa. You can find her at Amazon Mexico with 76% discount that leave her...",
+    "resumen": "Amazon México está rematando la cámara de seguridad ideal para tu casa: la Blink Outdoor 4, que ofrece video en Full HD, infrarrojo y audio bidireccional."
   },
   {
     "title": "Activan alerta amarilla por frío en seis alcaldías de CDMX; prevén hasta 4 grados para la mañana del miércoles",
@@ -523,7 +563,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:28",
     "image": "https://www.eluniversal.com.mx/resizer/v2/VDGHBWPIYRGRDCZ6NCA4BXP7T4.jpg?auth=ebaf48a32b37b6e89c6fbbbca22e9590d3796a931df5317321449ed9535ea90c&smart=true&width=500",
     "title_en": "They activate yellow cold alert at 6 CDMX mayors and they anticipate up to 4 degrees by Wednesday morning",
-    "summary_en": "Civil Protection issues recommendations against frost"
+    "summary_en": "Civil Protection issues recommendations against frost",
+    "resumen": "Activaron la alerta amarilla por frío en seis alcaldías de la CDMX, con hasta 4 grados para la mañana del miércoles: Protección Civil emite recomendaciones contra las heladas."
   },
   {
     "title": "INE nombra a Alejandro Andrade Jaimes como encargado del Registro Federal de Electores; esta es su trayectoria",
@@ -534,7 +575,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:28",
     "image": "https://www.eluniversal.com.mx/resizer/v2/TY2MNJ7UDFDO7FERDE7W556KDY.jpg?auth=947cfe5988b2da92bd04167d4805a1b5e312b5ff0da82fe12097f337f840c274&smart=true&width=500",
     "title_en": "INN appoints Alejandro Andrade Jaimes as head of the Federal Electoral Registry and this is his path",
-    "summary_en": "The staff member has a 24-year track record within the Institute"
+    "summary_en": "The staff member has a 24-year track record within the Institute",
+    "resumen": "El INE nombró a Alejandro Andrade Jaimes como encargado del Registro Federal de Electores: el funcionario cuenta con 24 años de trayectoria dentro del Instituto."
   },
   {
     "title": "‘El gustito’ a la espera: IMSS e ISSSTE incorporarán más de 2 mil sillones reclinables en urgencias",
@@ -545,7 +587,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:28",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/eXOtMmFbgI4Gj_nXTTmPsiIozmM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/RVIW5UA4PVBBHJUMLP7LAEJRRI.jpg",
     "title_en": "\"The Gustito 'at hold: IMSS and ISSSTE will have more than 2,000 reclines put up for emergency care",
-    "summary_en": "The IMSS and ISSSTE hospitals will have rectifiable seating for patients undergoing observation and short stay."
+    "summary_en": "The IMSS and ISSSTE hospitals will have rectifiable seating for patients undergoing observation and short stay.",
+    "resumen": "'El gustito' a la espera: el IMSS y el ISSSTE incorporarán más de 2 mil sillones reclinables en urgencias para pacientes en observación y corta estancia."
   },
   {
     "title": "Aseguran 15 armas largas y más de 3 mil cartuchos en operativo de 3 días Monterrey; movilización provoca cierre de avenidas",
@@ -556,7 +599,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:25",
     "image": "https://www.eluniversal.com.mx/resizer/v2/YQFPWYGGWBE7XLSJ7A3UVVTDHE.jpg?auth=b06493f485b60c10b134aabe6846537da0f128eb0a392099e734ea8fe2d2c172&smart=true&width=500",
     "title_en": "They secure 15 long arms and more than 3 thousand rounds of 3-day Monterrey operation. Mobilization leads to a closure of avenues",
-    "summary_en": "72 loaders, eight Silencers, three tactical vests and eight cell phones were also confiscated"
+    "summary_en": "72 loaders, eight Silencers, three tactical vests and eight cell phones were also confiscated",
+    "resumen": "Aseguraron 15 armas largas y más de 3 mil cartuchos en un operativo de 3 días en Monterrey, con una movilización que provocó el cierre de avenidas: también fueron confiscados 72 cargadores, ocho silenciadores, tres chalecos tácticos y ocho teléfonos celulares."
   },
   {
     "title": "Cielo oscuro y ciudades paralizadas: qué es la “tormenta negra” y por qué hay una alerta en México",
@@ -567,7 +611,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:23",
     "image": "https://www.infobae.com/resizer/v2/ZMWCWRTXMBGCZNCI7DQNPTPW6I.png?auth=d9d66bea350cd9257511a938a128e430712ea5746da130f96c468038d7b04066&smart=true&width=2752&height=1536",
     "title_en": "Dark sky and paralyzed cities: what's the \"black storm\" and why there's an alert in Mexico",
-    "summary_en": "The cold front 11 and a low-pressure channel will give rise to rainfall that could raise the level of rivers and lead to dashes in the south-east"
+    "summary_en": "The cold front 11 and a low-pressure channel will give rise to rainfall that could raise the level of rivers and lead to dashes in the south-east",
+    "resumen": "Cielo oscuro y ciudades paralizadas: qué es la 'tormenta negra' y por qué hay una alerta en México. El frente frío 11 y un canal de baja presión propiciarán precipitaciones que podrían elevar el nivel de los ríos y provocar deslaves en el sureste."
   },
   {
     "title": "Detienen y vinculan a proceso a mujer por extorsionar a trabajadoras sexuales en alcaldía Cuauhtémoc; fingía pertenecer a La Unión Tepito",
@@ -578,7 +623,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:21",
     "image": "https://www.eluniversal.com.mx/resizer/v2/2RZJMSACUFAZ3I5RUJYUWIBVFM.jpg?auth=2826232d1fb15f01215332de13c66eb38d08a8d9bc59fa8c6e5c311a4b6d9a52&smart=true&width=500",
     "title_en": "Women are arrested and linked to prosecution for extortion of sex workers at Cuauhtémoc mayor's office and purport to belong to La Unión Tebito",
-    "summary_en": "The CDMX Public Prosecutor's Office reported that Adriana \"N\" allegedly required daily and weekly quotas, extraordinary payments and tandas to five sex workers, whom she threatened and assaulted if they refused to give up the money"
+    "summary_en": "The CDMX Public Prosecutor's Office reported that Adriana \"N\" allegedly required daily and weekly quotas, extraordinary payments and tandas to five sex workers, whom she threatened and assaulted if they refused to give up the money",
+    "resumen": "Detuvieron y vincularon a proceso a una mujer por extorsionar a trabajadoras sexuales en la alcaldía Cuauhtémoc: la Fiscalía de la CDMX informó que Adriana 'N' presuntamente exigía cuotas diarias y semanales, pagos extraordinarios y tandas a cinco trabajadoras sexuales, a quienes amenazaba y agredía si se negaban a entregar el dinero."
   },
   {
     "title": "Sentencian a cuatro años de prisión a los detenidos durante un cateo en Chicxulub Puerto",
@@ -589,7 +635,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:21",
     "image": "",
     "title_en": "They sentenced them to four years imprisonment during a search at Chicxulub Puerto",
-    "summary_en": "MÉRIDA, Yucatan. - The Office of the Prosecutor General of the Republic (FGR) obtained a conviction against five persons arrested during a search at Chicxulub Puerto, progress police station, for health offences related to possession of drugs for commercial purposes. The sentenced, identified as Rosa \"N,\" Isala \"N,\" José \"N,\" Albert \"N\" and Luis..."
+    "summary_en": "MÉRIDA, Yucatan. - The Office of the Prosecutor General of the Republic (FGR) obtained a conviction against five persons arrested during a search at Chicxulub Puerto, progress police station, for health offences related to possession of drugs for commercial purposes. The sentenced, identified as Rosa \"N,\" Isala \"N,\" José \"N,\" Albert \"N\" and Luis...",
+    "resumen": "Sentenciaron a cuatro años de prisión a los detenidos durante un cateo en Chicxulub Puerto: la Fiscalía General de la República obtuvo sentencia condenatoria contra cinco personas detenidas durante un cateo en Chicxulub Puerto, comisaría de Progreso, por delitos contra la salud."
   },
   {
     "title": "Universidad Autónoma de Sinaloa pide apoyo a Sheinbaum para pagar nómina y aguinaldo durante su visita",
@@ -600,7 +647,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:19",
     "image": "https://www.infobae.com/resizer/v2/RJVPJPFYKVCXHPUR2BH2NQAP3E.jpg?auth=ca0f146af3718f1fee9586e5b36de2c85020ece860f87eec079d239845a48e2d&smart=true&width=1920&height=1080",
     "title_en": "Universidad Autónoma de Sinaloa requests support from Sheinbaum to pay payroll and aguinaldo during his visit",
-    "summary_en": "The UAS requested support from Claudia Sheinbaum to pay wages and benefits and the letter was published at his visit to Mazatlan with university unemployment at Sinaloa"
+    "summary_en": "The UAS requested support from Claudia Sheinbaum to pay wages and benefits and the letter was published at his visit to Mazatlan with university unemployment at Sinaloa",
+    "resumen": "La Universidad Autónoma de Sinaloa pidió apoyo a Sheinbaum para pagar nómina y aguinaldo durante su visita: la UAS pidió apoyo a Claudia Sheinbaum para pagar salarios y prestaciones, y la carta se difunde en su visita a Mazatlán, con paro universitario en Sinaloa."
   },
   {
     "title": "David Faitelson cuestiona la relevancia de los árbitros en la final de la Liga MX: “Se han transformado en protagonistas”",
@@ -611,7 +659,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:12",
     "image": "https://www.infobae.com/resizer/v2/I3T5VESLXBFCZNWFVDP6KAS3SY.jpg?auth=be487cb87df645d6028441334639fc7cbaf07f15a437baebcf745ac4854c82aa&smart=true&width=1920&height=1080",
     "title_en": "David Faielson challenges the relevance of arbitrators at the end of the MX League: \"They have become actors\"",
-    "summary_en": "TUDN's driver expressed his posture minutes before MX League announced his arbitral appointments"
+    "summary_en": "TUDN's driver expressed his posture minutes before MX League announced his arbitral appointments",
+    "resumen": "David Faitelson cuestionó la relevancia de los árbitros en la final de la Liga MX: 'Se han transformado en protagonistas'. El conductor de TUDN expresó su postura minutos antes de que la Liga MX anunciara las designaciones arbitrales."
   },
   {
     "title": "San Lázaro exige al Senado descongelar reforma para regular aseguradoras; advierte \"error político\" en posponer iniciativa",
@@ -622,7 +671,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:10",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ZS6FEMTPVRAQDEF7O6JIBUH4BM.jpg?auth=5d6cfdfe27c4944468ac34721ce06a460d0e4eecaee0dbeb5575929158b25369&smart=true&width=500",
     "title_en": "St. Lazaro challenges the Senate to defrisk reform to regulate insurers and warns \"political error\" to postpone initiative",
-    "summary_en": "Moreira, PRI coordinator, noted that this issue represents justice for those wronged by insurers"
+    "summary_en": "Moreira, PRI coordinator, noted that this issue represents justice for those wronged by insurers",
+    "resumen": "San Lázaro exigió al Senado descongelar la reforma para regular aseguradoras y advirtió un 'error político' en posponer la iniciativa: Moreira, coordinador del PRI, señaló que se trata de un tema que representa justicia para los agraviados por aseguradoras."
   },
   {
     "title": "Reforma a seguros de gastos médicos mayores en ‘suspenso’: Comisiones del Senado cancelan reunión",
@@ -633,7 +683,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:06",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/tIWbaKsOaL_A0lEdmA7g4yxh3fo=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/S3TODIY52RDGRFJCVOVAGIB7A4.jpg",
     "title_en": "Reforms to Health Expenses Reforms at 'Filling': Senate Committees Cancel Meeting",
-    "summary_en": "Legislators are currently working with amendments to the Federal Consumer Act, the Insurance and Finance Act and the Protection and Defence of the Financial Service User Act and the Health Act."
+    "summary_en": "Legislators are currently working with amendments to the Federal Consumer Act, the Insurance and Finance Act and the Protection and Defence of the Financial Service User Act and the Health Act.",
+    "resumen": "La reforma a seguros de gastos médicos mayores quedó en 'suspenso': las Comisiones del Senado cancelaron su reunión. Los legisladores trabajan en modificaciones a la Ley Federal del Consumidor, la Ley de Instituciones de Seguros y de Finanzas, la Ley de Protección y Defensa al Usuario de Servicios Financieros y la Ley de Salud."
   },
   {
     "title": "Cuatro estados lideran la captación de Inversión Extranjera Directa en México",
@@ -644,7 +695,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:06",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b170ca12e93f.png",
     "title_en": "Four states lead recruitment to FDI in Mexico",
-    "summary_en": "Baja California Sur, Nuevo León, Jalisco and Querétaro focused 52.9% of new foreign investment in Mexico during 2026."
+    "summary_en": "Baja California Sur, Nuevo León, Jalisco and Querétaro focused 52.9% of new foreign investment in Mexico during 2026.",
+    "resumen": "Cuatro estados lideran la captación de Inversión Extranjera Directa en México: Baja California Sur, Nuevo León, Jalisco y Querétaro concentraron 52.9% de las nuevas inversiones extranjeras en México durante 2026."
   },
   {
     "title": "Audi fabricará baterías para autos eléctricos y camioneta de lujo Q7 en Puebla: abrirá 300 puestos de trabajo en 2027",
@@ -655,7 +707,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 13:00",
     "image": "",
     "title_en": "Audi will manufacture batteries for electrical cars and luxury truck Q7 in Puebla: will open 300 jobs in 2027",
-    "summary_en": "Audi has a new plan for Puebla and doesn't just manufacture another car. The plant of San José Chiapa will have its own production of batteries for electrical vehicles with about 300 jobs scheduled for 2027. The news comes at a complicated time for the German car industry, so maintain production projects at..."
+    "summary_en": "Audi has a new plan for Puebla and doesn't just manufacture another car. The plant of San José Chiapa will have its own production of batteries for electrical vehicles with about 300 jobs scheduled for 2027. The news comes at a complicated time for the German car industry, so maintain production projects at...",
+    "resumen": "Audi fabricará baterías para autos eléctricos y la camioneta de lujo Q7 en Puebla, y abrirá 300 puestos de trabajo en 2027: la planta de San José Chiapa tendrá su propia fábrica de baterías para vehículos eléctricos."
   },
   {
     "title": "Farmacias Guadalajara no detalla despido de la joven que usó caja de Ferrero Rocher; chocolatera se deslinda",
