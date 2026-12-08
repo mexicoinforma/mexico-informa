@@ -1,13 +1,238 @@
 window.MEXICO_INFORMA_NEWS = [
   {
+    "title": "México protege seis redes satelitales ante las pruebas de Starlink",
+    "summary": "La Comisión Reguladora de Telecomunicaciones estableció que las operaciones experimentales de la compañía de Elon Musk no deberán limitar los derechos satelitales del Estado mexicano ni generar interferencias perjudiciales al Gran Telescopio Milimétrico.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/empresas/mexico-protege-seis-redes-satelitales-pruebas-starlink-20261208-847883.html",
+    "category": "Ciencia",
+    "date": "2026-12-08 10:58",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/09/28/6abafccd895fe.png",
+    "title_en": "Mexico protects 6 satellite networks from Starlink's tests",
+    "summary_en": "The Telecommunications Regulation Commission established that the pilot operations of the company of Elon Musk should not restrict the satellite rights of the Mexican state or generate harmful interference with the Gran Telescope Militeter."
+  },
+  {
+    "title": "¡Everybody rock your body! Backstreet Boys CONFIRMA tercera fecha en CDMX",
+    "summary": "¿Cuándo son los conciertos de Backstreet Boys en la Ciudad de México? La banda llegará a la capital durante abril del próximo año con tres fechas.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/08/backstreet-boys-agrega-tercer-concierto-en-cdmx-esta-es-la-fecha-de-preventa/",
+    "category": "Estados",
+    "date": "2026-12-08 10:55",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/6deZvHc0QjoqkbWRsXhdVtKg3rY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/SRTXCWELOBAV3G3K7VZ6UIPHH4.jpg",
+    "resumen": "¡Everybody rock your body! Backstreet Boys confirma una tercera fecha en la CDMX: la banda llegará a la capital durante abril del próximo año con tres conciertos.",
+    "title_en": "Everyone rock your body! Backstreet Boys CONFIRMA third date at CDMX",
+    "summary_en": "When are Backstreet Boys concerts in Mexico City? The band will get to the capital for April next year with three dates.",
+    "resumen_en": "Everyone rock your body! Backstreet Boys confirms a third date at the CDMX: the band will come to the capital during April next year with three concerts."
+  },
+  {
+    "title": "¿Debes pagar ISR por el dinero heredado de una afore? Esto decidió la Suprema Corte",
+    "summary": "La Suprema Corte estableció una jurisprudencia que equipara los recursos de una cuenta de afore de un trabajador fallecido como un legado, lo que tiene implicaciones fiscales positivas.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/finanzaspersonales/debes-pagar-isr-dinero-heredado-afore-esto-decidio-suprema-corte-20261208-847743.html",
+    "category": "Economía",
+    "date": "2026-12-08 10:55",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b174baf63999.jpeg",
+    "title_en": "Do you have to pay RSI for the money inherited from an hour? That's what the Supreme Court decided",
+    "summary_en": "The Supreme Court established a case law that equates the appeals of an apand account of a deceased worker as a legacy, with positive fiscal implications."
+  },
+  {
+    "title": "Viaje de Sheinbaum a EEUU por G20 depende de reunión con Trump, señala avances en acuerdo comercial",
+    "summary": "La cumbre se realizará en Miami el próximo 14 y 15 de diciembre",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/viaje-de-sheinbaum-a-eeuu-por-g20-depende-de-reunion-con-trump-senala-avances-en-acuerdo-comercial/",
+    "category": "Política",
+    "date": "2026-12-08 10:55",
+    "image": "https://www.infobae.com/resizer/v2/IXVUDDI6URBNFCPCVN2A3R45TQ.jpeg?auth=bbb5983daee9874bc8a25453bbe3060a98dd07c370e294152a65ca3bf1e3ede6&smart=true&width=2048&height=1364",
+    "resumen": "El viaje de Sheinbaum a Estados Unidos por el G20 depende de una reunión con Trump, y señala avances en el acuerdo comercial: la cumbre se realizará en Miami el próximo 14 y 15 de diciembre.",
+    "title_en": "Travel from Sheinbaum to the US by G20 depends on meeting with Trump, indicates advances in trade agreement",
+    "summary_en": "The summit will be held in Miami on December 14 and 15",
+    "resumen_en": "The journey of Sheinbaum to the U.S. by G20 depends on a meeting with Trump and indicates progress with the trade agreement: the summit will be held in Miami on December 14 and 15."
+  },
+  {
+    "title": "John Lennon: el \"lunático\" que lo esperaba frente a su casa para asesinarlo; así se conoció la noticia en México",
+    "summary": "",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/espectaculos/john-lennon-el-lunatico-que-lo-esperaba-frente-a-su-casa-para-asesinarlo-asi-se-conocio-la-noticia-en-mexico/",
+    "category": "Nación",
+    "date": "2026-12-08 10:53",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/ZMEMGNRGC5HKRF2DFLBYTWW5YI.png?auth=0924ead12998fa1919b0794dd0d8a1d1f20aace5bec0bac31afc9777ec5d0f9d&smart=true&width=500",
+    "title_en": "John Lennon: The \"lunatic\" who was expecting him in front of his house to kill him. That's how news was known in Mexico"
+  },
+  {
+    "title": "CAMe mantiene fase 1 de contingencia ambiental y Doble Hoy No Circula en el Valle de México",
+    "summary": "La Comisión Ambiental de la Megalópolis (CAMe) decidió mantener este martes la fase 1 de contingencia ambiental por ozono y el Doble Hoy No Circula, ante la persistencia de contaminantes en el ambiente de la Zona Metropolitana del Valle de México (ZMVM).",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/came-mantiene-fase-1-contingencia-ambiental-doble-hoy-circula-valle-mexico-20261208-847882.html",
+    "category": "Economía",
+    "date": "2026-12-08 10:53",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/03/12/69b35712c2e83.png",
+    "title_en": "Caime keeps phase 1 of environmental contingency and Double Today No Circulates in the Valle de México",
+    "summary_en": "The Megalópolis Environmental Commission (Caime) decided to maintain phase 1 of environmental contingency by ozone and the Double Today No Circula, with persistent pollutants in the environment of the Metropolitan Zone of Mexico's Valle (ZMVM)."
+  },
+  {
+    "title": "Ante falta del INAI, Sheinbaum duda sobre quién resuelve consultas ciudadanas y pide que ministros transparenten gastos con dinero público",
+    "summary": "La mandataria no pudo responder cuando fue cuestionada sobre qué institución garantiza la transparencia a la ciudadanía y pidió que la secretaria de Anticorrupción y Buen Gobierno, Raquel Buenrostro, lo aclare",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/ante-falta-del-inai-sheinbaum-duda-sobre-quien-resuelve-consultas-ciudadanas-y-pide-que-ministros-transparenten-gastos-con-dinero-publico/",
+    "category": "Política",
+    "date": "2026-12-08 10:52",
+    "image": "https://www.infobae.com/resizer/v2/3WLAODWU5BCALDLANSHEEUM5BE.png?auth=3a2fd74078b4afdbd81c424941446ea130e399c4414d59a09888ccc2da010734&smart=true&width=1920&height=1080",
+    "resumen": "Ante la falta del INAI, Sheinbaum dudó sobre quién resuelve las consultas ciudadanas y pidió que los ministros transparenten sus gastos con dinero público: la mandataria no pudo responder qué institución garantiza la transparencia y pidió que la secretaria de Anticorrupción y Buen Gobierno, Raquel Buenrostro, lo aclare.",
+    "title_en": "In the absence of INAI, Sheinbaum challenges who resolves citizen consultations and calls for ministers to translate spending with public money",
+    "summary_en": "The mandataria was unable to answer when she was questioned about what institution guarantees transparency to the public and requested that the secretary of anti-corruption and good governance, Raquel Buencara, explain",
+    "resumen_en": "In the absence of INAI, Sheinbaum hesitated about who resolves citizen consultations and requested ministers to translate their expenses with public money: the mandataria was unable to answer what institution guarantees transparency and requested that the secretary of anti-corruption and good governance, Raquel Buencara, explain that."
+  },
+  {
+    "title": "No hay prueba que trabajadores se vayan a la informalidad tras aumento al salario mínimo: Sheinbaum; rechaza alza de inflación",
+    "summary": "La Presidenta recordó que en el periodo neoliberal aumentaron las desigualdades y no el salario mínimo",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/no-hay-prueba-que-trabajadores-se-vayan-a-la-informalidad-tras-aumento-al-salario-minimo-sheinbaum-rechaza-alza-de-inflacion/",
+    "category": "Economía",
+    "date": "2026-12-08 10:50",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/4HQREXBYYVHQNOA2NPLYL2HVAM.jpg?auth=fa976890bd726046c2dfbe98013fc56e857291875caa362804778a06bbc467f5&smart=true&width=500",
+    "title_en": "No proof that workers are going to information after an increase to the minimum wage: Sheinbaum and rejects an increase in inflation",
+    "summary_en": "The President recalled that, during the neoliberal period, inequalities increased rather than the minimum wage"
+  },
+  {
+    "title": "México enfrenta desigualdad en la prevención del VIH pese a los avances médicos; especialistas piden agilizar los diagnósticos",
+    "summary": "El estigma y la discriminación hacia las poblaciones de la diversidad sexual y de género pueden obstaculizar el diagnóstico y la prevención",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/mexico-enfrenta-desigualdad-en-la-prevencion-del-vih-pese-a-los-avances-medicos-especialistas-piden-agilizar-los-diagnosticos/",
+    "category": "Salud",
+    "date": "2026-12-08 10:50",
+    "image": "https://www.infobae.com/resizer/v2/NKUE5XQO3VG4JACIGNEXDH2KQA.png?auth=3aa8a36152e45460de9b433b32577f585c3cabf745b1f43d9e449e1880789204&smart=true&width=2752&height=1536",
+    "title_en": "Mexico faces unequal HIV prevention despite medical advances and specialists demand to expedite diagnoses",
+    "summary_en": "Stigma and discrimination against peoples of sexual and gender diversity can hamper diagnosis and prevention"
+  },
+  {
+    "title": "Sheinbaum arremete contra gobiernos de oposición por bajo aumento del salario mínimo: “México llegó a estar debajo de Haití”",
+    "summary": "La mandataria defendió el aumento al salario mínimo 2027, comparó los sexenios previos y aseguró que no hay pruebas de inflación ni de más informalidad",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/sheinbaum-arremete-contra-gobiernos-de-oposicion-por-bajo-aumento-del-salario-minimo-mexico-llego-a-estar-debajo-de-haiti/",
+    "category": "Economía",
+    "date": "2026-12-08 10:49",
+    "image": "https://www.infobae.com/resizer/v2/DAGJI2YAGZHDBORX6VB4XMQCDY.jpg?auth=0ba3655d0e40c552bf96f3ba534ea0b1b7f2cd38aaf4286331b37ba663c12b25&smart=true&width=1920&height=1080",
+    "resumen": "Sheinbaum arremetió contra los gobiernos de oposición por el bajo aumento del salario mínimo: 'México llegó a estar debajo de Haití'. La mandataria defendió el aumento al salario mínimo 2027, comparó los sexenios previos y aseguró que no hay pruebas de inflación ni de más informalidad.",
+    "title_en": "Sheinbaum attacks opposition governments for low minimum wage increases: \"Mexico became under Haiti\"",
+    "summary_en": "The mandataria defended an increase to the minimum wage 2027, compared previous sexenians and stated that there's no evidence of inflation or more information",
+    "resumen_en": "Sheinbaum pitted opposition governments with low minimum wage increases: 'Mexico became under Haiti'. The mandataria defended an increase to the minimum wage 2027, compared previous sexenics and stated that there was no evidence of inflation or more information."
+  },
+  {
+    "title": "FGR abre nuevo proceso penal contra el exgobernador de Guerrero, Ángel Aguirre, por trata de personas",
+    "summary": "MÉXICO.- Este martes la Fiscalía General de la República (FGR) de México informó sobre la apertura de un nuevo proceso penal contra el exgobernador de Guerrero, Ángel Aguirre Rivero, por su posible participación en el delito de trata de personas en la modalidad de explotación laboral. Esta investigación es independiente del caso de los 43 […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/12/08/fgr-abre-nuevo-proceso-penal-contra-el-exgobernador-angel-aguirre-por-trata-de-personas.html",
+    "category": "Seguridad",
+    "date": "2026-12-08 10:49",
+    "image": "",
+    "title_en": "FGR opens new criminal proceedings against former Guerrero Governor Angel Aguirre for human trafficking",
+    "summary_en": "MEXICO.- On Tuesday the Public Prosecutor's Office of Mexico (FGR) reported about the opening of a new criminal procedure against the former Governor of Guerrero, Ángel Aguirre Rivero, for his potential participation in the crime of human trafficking in the form of labour exploitation. That investigation was independent of the 43 [...]"
+  },
+  {
     "title": "Aparecen narcomantas en Sinaloa para Sheinbaum y el Gabinete de Seguridad previo a su visita: acusan protección a Los Cabrera Sarabia",
     "summary": "La presidenta visitará Mazatlán para encabezar la entrega de patrullas y vehículos blindados a la Policía Municipal y del Estado",
     "source": "Infobae México",
     "url": "https://www.infobae.com/mexico/2026/12/08/aparecen-narcomantas-en-sinaloa-para-sheinbaum-y-el-gabinete-de-seguridad-previo-a-su-visita-acusan-proteccion-a-los-cabrera-sarabia/",
     "category": "Estados",
-    "date": "2026-12-08 10:34",
+    "date": "2026-12-08 10:48",
     "image": "https://www.infobae.com/resizer/v2/NWABCMWNDBAGDN5C65PGF4SJRQ.jpg?auth=16316693316bd1a4e8517ea79396ca1c0102b3f6e3b175f1391048e6bddd478a&smart=true&width=1920&height=1080",
-    "resumen": "Aparecen narcomantas en Sinaloa para Sheinbaum y el Gabinete de Seguridad previo a su visita, en las que acusan protección a los Cabrera Sarabia: la presidenta visitará Mazatlán para encabezar la entrega de patrullas y vehículos blindados a la Policía Municipal y del Estado."
+    "resumen": "Aparecen narcomantas en Sinaloa para Sheinbaum y el Gabinete de Seguridad previo a su visita, en las que acusan protección a los Cabrera Sarabia: la presidenta visitará Mazatlán para encabezar la entrega de patrullas y vehículos blindados a la Policía Municipal y del Estado.",
+    "title_en": "Narcomantas appear at Sinaloa for Sheinbaum and the Security Cabinet prior to his visit: they accuse protection of Los Cabrera Sarabia",
+    "summary_en": "The president will visit Mazatlan to lead the surrender of patrols and armoured vehicles to the Municipal and State police",
+    "resumen_en": "Narcomantas appear at Sinaloa for Sheinbaum and the Security Cabinet prior to his visit and they have been accused of protecting the Sarabia Cabrera: the president will visit Mazatlan to lead the conduct of patrols and armoured vehicles to the Municipal and State police."
+  },
+  {
+    "title": "Inés Gómez Mont evita la extradición a México tras conseguir un amparo",
+    "summary": "CIUDAD DE MÉXICO.— Inés Gómez Mont ha vuelto a acaparar la atención del públicos y los medios de comunicación, pues se ha informado que un juez federal admitió a trámite el amparo promovido por la exconductora de TV y, le concedió una suspensión provisional contra su extradición de España a México. Sin embargo, se subrayó que […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/espectaculos/2026/12/08/ines-gomez-mont-evita-la-extradicion-a-mexico-tras-conseguir-un-amparo.html",
+    "category": "Estados",
+    "date": "2026-12-08 10:48",
+    "image": "",
+    "title_en": "Inés Gómez Mont prevents extradition to Mexico after obtaining an amparo",
+    "summary_en": "MÉXICO CIUDAD. - Inés Gómez Mont has once again taken care of public and mass media, as it has been reported that a federal judge admitted to the procedure the amparo promoted by the former TV conductor and granted him a provisional suspension against his extradition from Spain to Mexico. Nevertheless, it was emphasized that [...]"
+  },
+  {
+    "title": "Depreciación le ‘respira en la nuca’ al peso: Tipo de cambio, cerca de brincar a las 20 unidades",
+    "summary": "El dólar se vende por arriba de los 20 pesos en ventanillas bancarias, mientras que los analistas de la Encuesta Citi empeoran sus pronósticos para el tipo de cambio en 2026 y 2027.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/mercados/2026/12/08/peso-dolar-tipo-de-cambio-precio-hoy-8-de-diciembre-de-2026/",
+    "category": "Economía",
+    "date": "2026-12-08 10:43",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ugFnjeySoD_Fnkkt3DzuaYQ5SyM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/QJYONFCSFJE7XCACLC37ISQCMQ.png",
+    "title_en": "Depreciation of \"breathing at the back of his head 'to his weight: Type of exchange, close to bouncing at 20 units",
+    "summary_en": "The dollar is sold up to 20 pesos at bank windows while analysts from the Citi Survey worse their forecasts for the exchange rate in 2026 and 2027."
+  },
+  {
+    "title": "CAMe mantienen contingencia ambiental en CDMX y Edomex: el Doble Hoy NO Circula continúa",
+    "summary": "Las autoridades prevén mala calidad del aire en el Valle de México, recomiendan ajustar los horarios de actividades al aire libre para reducir la exposición durante la tarde",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/contingencia-ambiental-en-cdmx-y-edomex-este-8-de-diciembre-que-autos-descansan-por-la-fase-1/",
+    "category": "Estados",
+    "date": "2026-12-08 10:43",
+    "image": "https://www.infobae.com/resizer/v2/7GK6JZQXGJHIFEYACB2U5OALKE.jpg?auth=803c086e523d7206273230c6faf624621e4b7d8eab97f3a4ae13491a8ab9a02f&smart=true&width=1920&height=1280",
+    "resumen": "La CAMe mantiene la contingencia ambiental en la CDMX y el Edomex: el Doble Hoy No Circula continúa, y las autoridades prevén mala calidad del aire en el Valle de México y recomiendan ajustar los horarios de actividades al aire libre para reducir la exposición durante la tarde.",
+    "title_en": "Caime maintain environmental contingency at CDMX and Edomex: The Double Today does NOT Circulate continues",
+    "summary_en": "The authorities anticipate bad air quality in the Valle de México, recommend timings of outdoor activity to reduce exposure during the afternoon",
+    "resumen_en": "The Caime keeps the environmental contingency at CDMX and Edomex: The Double Today No Circula continues, and authorities anticipate bad air quality in the Valle de México and recommend adjusting the schedule of outdoor activities to reduce exposure during the afternoon."
+  },
+  {
+    "title": "¿Cómo usan las startups mexicanas la IA?",
+    "summary": "¿Qué trabajo vale la pena automatizar cuando estás construyendo una empresa? En este episodio de Futuro 2050, Rodrigo Riquelme conversa con emprendedores mexicanos sobre cómo incorporan la inteligencia artificial a sus negocios y qué necesitan comprobar antes de invertir más. Nowports ya empezó a automatizar parte del trabajo de cotizar envíos. Aquacalli…",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/podcasts/startups-mexicanas-ia-20261208-847881.html",
+    "category": "Tecnología",
+    "date": "2026-12-08 10:42",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/11/05/690baabe2eee9.png",
+    "title_en": "How do Mexican startups use IA?",
+    "summary_en": "What work's worth automating while you're building a company? In this episode of Future 2050, Rodrigo Riquelme converts with Mexican entrepreneurs about how they integrate artificial intelligence into their businesses and what they need to check before investing more. Nowports has already begun to automate some of the work of quote shipments. Aquacalli..."
+  },
+  {
+    "title": "Médicos cubanos han resuelto operatividad de muchos hospitales, afirma Sheinbaum: Gobierno promete mejor atención médica en febrero",
+    "summary": "La presidenta destacó que los médicos cubanos están contratados y laboran en zonas apartadas",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/medicos-cubanos-han-resuelto-operatividad-de-muchos-hospitales-afirma-sheinbaum-gobierno-promete-mejor-atencion-medica-en-febrero/",
+    "category": "Salud",
+    "date": "2026-12-08 10:41",
+    "image": "https://www.infobae.com/resizer/v2/2DJLQ6HAOVH2TNSM4M36N4RCKU.jpg?auth=b322bb051f7ac794687cb0e7eaaa9e060f6417ee75817f9a84713448e8b1977e&smart=true&width=1920&height=1080",
+    "resumen": "Los médicos cubanos han resuelto la operatividad de muchos hospitales, afirmó Sheinbaum: la presidenta destacó que los médicos cubanos están contratados y laboran en zonas apartadas, y el Gobierno promete mejor atención médica en febrero.",
+    "title_en": "Cuban doctors have solved operativeness of many hospitals, says Sheinbaum: Government Promises better care in February",
+    "summary_en": "The president emphasized that Cuban doctors are hired and work in remote areas",
+    "resumen_en": "The Cuban doctors have solved the operation of many hospitals, Sheinbaum stated: the president emphasized that Cuban doctors are hired and work in remote areas and the Government promises better care in February."
+  },
+  {
+    "title": "Frente frío 11 provoca cierre de carretera en el norte de Chiapas; lluvias provocan reblandecimientos y hundimientos",
+    "summary": "También se registra el desbordamiento del río Pichucalco y anegaciones en los accesos a Pichucalco, municipio vecino de Teapa, Tabasco",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/frente-frio-11-provoca-cierre-de-carretera-en-el-norte-de-chiapas-lluvias-provocan-reblandecimientos-y-hundimientos/",
+    "category": "Estados",
+    "date": "2026-12-08 10:37",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/J4GBCWSB2VFVJIZD2CPZBLSYU4.jpeg?auth=179575d31dad8b35d1eabcb4d96ad6967a562c3d3fa1b900178cd0bdf52eb3c3&smart=true&width=500",
+    "title_en": "A cold front 11 leads to a closure of the road in the north of Chiapas and rain leads to whiteness and sink",
+    "summary_en": "The pichucalco river and negations are also registered at the entrance to pichucalco, a town near Teapa, Tabasco"
+  },
+  {
+    "title": "“Estamos tres”: Sheinbaum desestima reconocimiento como una de las mujeres más poderosas del mundo",
+    "summary": "La mandataria mexicana aparece por primera vez en el listado anual de la publicación estadounidense, que pondera dinero, presencia en medios y ámbitos de influencia de cien participantes alrededor del mundo",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/estamos-tres-sheinbaum-desestima-reconocimiento-como-una-de-las-mujeres-mas-poderosas-del-mundo/",
+    "category": "Nación",
+    "date": "2026-12-08 10:37",
+    "image": "https://www.infobae.com/resizer/v2/R3JPZVXLFBGWNC5IQVTM3IWP3U.jpg?auth=23badf4f7e1cf834e4561c8a189b07f6b818e3ac3ca74e4cef57f5db88e8f0af&smart=true&width=1920&height=1080",
+    "title_en": "\"We are three\": Sheinbaum rejects recognition as one of the most powerful women in the world",
+    "summary_en": "The Mexican mandataria first appears in the annual list of the American publication, that puts money, presence in means and fields of influence of hundreds of participants around the world"
+  },
+  {
+    "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy martes 8 de diciembre: transportistas cierran Av. Insurgentes y Eje 2 Norte",
+    "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-martes-8-de-diciembre/",
+    "category": "Nación",
+    "date": "2026-12-08 10:35",
+    "image": "https://www.infobae.com/resizer/v2/NF5EGGTJEVGSNM6T7MUSUHQTH4.JPG?auth=307a5853040d097df43dc8886f040b4a04619296d3c4538f85effbea68c3bf6e&smart=true&width=6500&height=4335",
+    "resumen": "Si vives en el Valle de México sabes que salir de casa es una apuesta diaria: un bloqueo, un accidente o una manifestación pueden convertir un trayecto de veinte minutos en una odisea de dos horas. Por eso la cobertura en vivo de este martes 8 de diciembre es casi un servicio de primera necesidad: minuto a minuto, con lo que está pasando en las calles, las avenidas y el transporte público, para que puedas decidir por dónde irte antes de quedar atrapado en el tráfico.\n\nLa Ciudad de México y su zona conurbada son un organismo vivo y enorme, con millones de personas moviéndose al mismo tiempo. Marchas, plantones, obras, choques y fallas en el Metro o el Metrobús forman parte del paisaje cotidiano, y cada uno de esos eventos tiene consecuencias reales: gente que llega tarde al trabajo, citas que se cancelan, mercancías que no llegan, ambulancias que buscan rutas alternas. Seguir la información en tiempo real no es curiosidad, es la diferencia entre llegar o no llegar.\n\nEsta cobertura reúne en un solo lugar lo que está ocurriendo en la capital y sus alrededores: bloqueos, accidentes y manifestaciones reportados conforme suceden, con las alternativas viales que van surgiendo y el estado del transporte público. Es el tipo de información que se consulta con el café en la mano y el celular en la otra, antes de abrir la puerta y enfrentar la ciudad.\n\nLa movilidad es, al final, uno de los grandes temas pendientes de la metrópoli: cómo se mueve tanta gente en tan poco espacio, cómo conviven el derecho a manifestarse y el derecho a transitar, y cómo la tecnología, con reportes en vivo y mapas actualizados, ayuda a que cada quien arme su ruta. Este martes, aquí tienes la ciudad contada al momento, para que el tráfico no te tome por sorpresa.\nY no todo es caos: también hay lecciones en cómo la ciudad se adapta. Las aplicaciones de tráfico, los reportes ciudadanos en redes sociales y las alertas del propio gobierno se han vuelto parte del kit de supervivencia del capitalino, que ya sabe que debe revisar antes de salir y tener siempre un plan B. La capital es una de las metrópolis más congestionadas del mundo, y cada bloqueo o accidente pone a prueba no solo las vialidades, sino la paciencia y la creatividad de millones de personas que encuentran atajos, comparten auto o cambian su horario para seguir con su vida. Al final, moverse por el Valle de México es un arte que se aprende a diario, y la información en vivo es la mejor aliada para no perder la batalla contra el tráfico.",
+    "title_en": "_",
+    "summary_en": "Keep up with real-time information about occurring in the Valle de México",
+    "resumen_en": "If you live in the Valle de México you know that getting out of the house is a daily bet: an embargo, an accident or an event can turn a journey of 20 minutes into a two hour odyssey. That's why the live cover of Tuesday, December 8, is about a service of first need: minute by minute, with what's going on in the streets, avenues and public transport, so you can decide where to leave before getting caught up in traffic.\n\nMexico City and its conurban area are an enormous and living organism with millions of people moving at the same time. March, seedlings, works, clashes and malfunctions at Metro or Metrobus are part of the daily landscape and each of these events have real consequences: people who are late at work, dating them up, goods that aren't coming, ambulances that seek alternative routes. Following information in real time isn't curious, it's the difference between getting and missing.\n\nThat cover brings together at one place what's occurring in and around the capital: blockages, accidents and events reported as they do, with the emerging road alternatives and public transport status. It's the kind of information that's been consulted with coffee in his hand and his cell phone in his other, before opening the door and facing the town.\n\nMobility is, at the end, one of the great outstanding issues of the metropolis: how so many people move in so little space, how they coexist their right to manifest and their right to move, and how technologies with live reports and up-to-date maps help each person get his or her way. This Tuesday, here's the town told at once, so traffic doesn't take you by surprise.\nAnd not all of them are chaos: there are also lessons about how the city adapts. The traffic applications, citizen reports on social networks and government's own alerts have become part of the capital's survival kit, which you already know you have to review before you leave and have a plan B. The capital is one of the most congested metropolis in the world, and every blockade or accident puts to the test not only the challenges but the patience and creativity of millions of people who find shortcuts, share their car or change their schedule to continue their lives. At the end, to move through the Valle de México is an art that we learn every day, and live information is the best ally to avoid losing the battle with traffic."
   },
   {
     "title": "Sheinbaum niega que maquiladoras tendrán que pagar doble IVA: ‘Se malinterpretó’",
@@ -19,17 +244,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/_6BSRvjWe6bFQPVKWeuFv1ZKJdY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/FKZ52GE4IVCO5LYBY6BDWDIGZI.png",
     "resumen": "Cada mañana, antes de que la ciudad termine de despertar, Palacio Nacional se convierte en el centro de la conversación pública del país. La conferencia matutina de la presidenta Claudia Sheinbaum, la mañanera, es el espacio donde el gobierno fija la agenda del día, responde preguntas de la prensa y anuncia decisiones que después se discuten en oficinas, redes sociales y sobremesas de todo México. La edición de este martes 8 de diciembre sigue esa misma lógica: un repaso en vivo de los temas que la mandataria pone sobre la mesa, con las preguntas de los reporteros y las respuestas que van marcando el pulso de la jornada. Para millones de personas, lo que se dice en ese salón es la primera noticia del día y el punto de partida de los debates que ocuparán las horas siguientes.\n\nSeguir la mañanera en vivo se ha vuelto un hábito para quienes quieren enterarse de primera mano de lo que ocurre en el gobierno federal. Ahí se han anunciado programas sociales, se han explicado reformas, se han dado cifras de seguridad y economía, y también se han respondido críticas de la oposición y de los medios. No es solo una rueda de prensa: es el principal canal de comunicación directa entre la Presidencia y la ciudadanía, y por eso cada frase, cada dato y cada anuncio se analiza al momento. La transmisión en directo permite ver el tono, el contexto y los matices que luego se pierden en los resúmenes, y permite distinguir entre lo que el gobierno anuncia y lo que los reporteros logran preguntar.\n\nLa cita de hoy llega en un momento cargado de temas. El país discute el aumento al salario mínimo, los acuerdos de seguridad con Estados Unidos, la situación del campo y el ganado, y los preparativos de fin de año, entre muchos otros asuntos que forman parte de la agenda nacional. En ese contexto, lo que se diga desde el salón de Palacio Nacional puede anticipar decisiones o aclarar posiciones del gobierno frente a los debates de la semana. Por eso conviene estar atento no solo a los anuncios, sino también a las preguntas que hacen los periodistas, porque muchas veces revelan las preocupaciones que están en la calle y que no aparecen en los comunicados oficiales.\n\nPara quienes no pueden ver la transmisión completa, el seguimiento minuto a minuto es la mejor manera de no perderse nada. Ahí quedan registrados los temas tratados, las frases más relevantes y los anuncios concretos, en el orden en que ocurrieron, para que cada persona pueda consultar lo que le interesa sin tener que ver las dos horas completas. La mañanera de este martes es, como cada día, una ventana abierta al gobierno en tiempo real: un espacio para informarse, para contrastar y para formarse una opinión propia sobre lo que se decide en el país, con la información de primera mano y sin intermediarios.",
     "title_en": "Claudia Sheinbaum's' morning 'conference today, 8 December: Follow her here live",
-    "summary_en": "These were the themes of Sheinbaum's morning this Tuesday, December 8."
-  },
-  {
-    "title": "¡Everybody rock your body! Backstreet Boys CONFIRMA tercera fecha en CDMX",
-    "summary": "¿Cuándo son los conciertos de Backstreet Boys en la Ciudad de México? La banda llegará a la capital durante abril del próximo año con tres fechas.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/08/backstreet-boys-agrega-tercer-concierto-en-cdmx-esta-es-la-fecha-de-preventa/",
-    "category": "Estados",
-    "date": "2026-12-08 10:32",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/bVAj2m7XfUyAO04h-wy9ByX1l-8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/4BWFDT3KNVGLNKL3SZCAFJSRGQ.jpg",
-    "resumen": "¡Everybody rock your body! Backstreet Boys confirma una tercera fecha en la CDMX: la banda llegará a la capital durante abril del próximo año con tres conciertos."
+    "summary_en": "These were the themes of Sheinbaum's morning this Tuesday, December 8.",
+    "resumen_en": "Each morning, before the town ends awaking, National Palace became the centre of public conversation with the country. The morning conference of President Claudia Sheinbaum, the morning, is the place where the government sets the agenda for the day, answers questions from the press and announces decisions that are later discussed at office and social networks and across Mexico. The issue of Tuesday 8 December follows that same logic: a live review of the issues that the Mandataria puts on the table with the questions of the journalists and the answers that are marking the pulse of the day. For millions of people, what's been said in that living room is the first news of the day and the starting point for the discussions that will be held next few hours.\n\nFollowing the morning live has become a habit for those who wish to get first-hand information about what's happening in the federal government. Social programs have been announced, reforms have been explained, security and economic figures have been given and opposition and media challenges have been responded to. It's not just a press conference: it's the main channel of direct communication between the Presidency and the public, and so every sentence, every data and every announcement is analysed at the moment. The live broadcast allows you to see the tone, context and nuances that are later lost in the abstracts and allows you to distinguish between what the government announces and what journalists get to ask.\n\nToday's date arrives at a time filled with themes. The country challenges an increase to the minimum wage, security agreements with the United States, the rural and livestock situation and year-end preparations, among many other matters that are part of the national agenda. In that context, what we say from the National Palace Hall can anticipate decisions or clear up government positions with respect to the discussions of the week. That's why we have to care about them and about them. That's why we have to pay attention to them. That's why we have to pay attention to them.\n\nFor those who cannot see complete transmission, minute to minute monitoring is the best way to avoid missing anything. That's how they have been and how they have been and how they have been and how they have been and how they have been and how they have been. The morning of this Tuesday is, as every day, an open window to the government in real time: a space to information, to contrast and to form an opinion of its own about what is decided in the country with first-hand information and without intermediaries."
   },
   {
     "title": "De “tuvimos sexo” a “puso en riesgo mi vida”: la traición de Sean Penn a Kate del Castillo en su encuentro con El Chapo Guzmán",
@@ -39,7 +255,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-08 10:31",
     "image": "https://www.infobae.com/resizer/v2/FKAEAKSSM5CNHH33OJCWFCGB6Y.png?auth=65828c8bdce47357d54c959f50532cd5dd70df034ee34a1065e1bcfe22525060&smart=true&width=2752&height=1536",
-    "resumen": "De 'tuvimos sexo' a 'puso en riesgo mi vida': la traición de Sean Penn a Kate del Castillo en su encuentro con el Chapo Guzmán. Recientemente un Tribunal Colegiado confirmó el amparo de la actriz y su empresa como víctimas dentro de una investigación federal derivada de su encuentro de 2015 con el narcotraficante del Cártel de Sinaloa."
+    "resumen": "De 'tuvimos sexo' a 'puso en riesgo mi vida': la traición de Sean Penn a Kate del Castillo en su encuentro con el Chapo Guzmán. Recientemente un Tribunal Colegiado confirmó el amparo de la actriz y su empresa como víctimas dentro de una investigación federal derivada de su encuentro de 2015 con el narcotraficante del Cártel de Sinaloa.",
+    "title_en": "From \"we had sex\" to \"put my life at risk\": Sean Penn's betrayal of Kate from the castle at his meeting with El Chapo Guzmán",
+    "summary_en": "Recently a Collegiate Court confirmed the amparo of the actress and her company as victims as a federal investigation as a result of his 2015 meeting with the drug dealer at the Sinaloa Cartel",
+    "resumen_en": "From 'we had sex' to 'put my life at risk': Sean Penn's betrayal of Kate from the Castle at his meeting with Chapo Guzmán. A Collegiate Court recently confirmed the amparo of the actress and her company as victims of a federal investigation as a result of his 2015 meeting with the drug dealer at the Sinaloa Cartel."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy martes 8 de diciembre: lluvias intensas, evento de Norte y heladas en gran parte del país",
@@ -55,16 +274,6 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "On Tuesday, December 8, Mexico dawned in two for the climate: while the south-east prepares for heavy rain, the north and centre face frosts and the Pacific and Gulf coasts feel strong winds. He's responsible for the number 11 front system, that will maintain intense rain conditions in South-South Mexico, as well as strong winds for the North event at the Gulf of Tehuantipec and low temperatures with frost in the north and centre of the country. It's one of those days that the prognosis completely changes with the place where it dawns.\n\nAccording to the National Meteorological Service's prognosis, high-end rain, from 75 to 150 mm, is expected in South Veracruz, Eastern Oaxaca, Northeast Chiapas and West Tabasco. There will also be heavy rain on the coast of Quintana Roo while hot spots are projected at Baja California Sur, Sinaloa, Durango, Chihuahua, Campeche and Yucatan. In Coahuila, Nuevo León and Puebla, we have been planning an isolated rain. That is to say, water is mainly focused in the south-east, but practically no region remains at all apart from moisture on Tuesday.\n\nThe wind will be another feature of the day. The North event will provoke pits from 60 to 80 km an hour at the Isthma and Gulf of Tehuantipec, in Oaxaca and Chiapas. At Veracruz and Tabasco, pits of 50 to 70 km an hour are expected, but they will tend to decline throughout the day. Also, a range of 50 to 70 km an hour have been scheduled at the Gulf of California, Baja California, Baja California Sur, Chihuahua and Durango. In Sonora, Sinaloa, Zacatecas, Coahuila, San Luis Potosí, Aguascalientes, Jalisco, Puebla, Campeche and Yucatan, the pits could reach 30 to 50 km an hour. At the coast, an area of about 2 to 3 metres high is anticipated in the west of the Baja California peninsula and the Gulf of Tehuantipec. At the southern coasts of Veracruz and Tabasco, the waves will be from 1.5 to 2.5 metres with a gradual decline throughout the day. Whoever lives near the sea or has to cross the isthmus should take precautions.\n\nThe cold, for its part, will come with force at dawn. The temperatures could fall up to 10 to 5 degrees under zero with frost in the Serbian areas of Baja California, Sonora, Chihuahua and Durango. The Coahuila and Nuevo León saws are estimated to be at least 5 to 0 degrees under zero. We also anticipate temperatures of 0 to 5 degrees and potential frosts in mountainous regions of Baja California Sur, Sinaloa, Zacatecas, Tamaulipas, San Luis Potosí, Michoacan, Guanajuato, Hidalgo, Estados de México, Tlaxcala, Puebla and Veracruz. It's the kind of dawn that mountain roads become dangerous and how well to get better care ceases to be a recommendation to become a necessity. By contrast, the hot atmosphere will persist in the west, south and coasts of the country. They are estimated as high as 35 to 40 degrees in South Sinaloa, Nayarit, Jalisco, Colima, Michoacan, Guerrero, Oaxaca and Chiapas. At Morelos, south-west of Puebla, Tabasco, Campeche, Yucatan and Quintana Roo, the maximum temperatures could be between 30 and 35 degrees. The same country that dawns under zero in the saw will end the afternoon with beach heat in the Pacific: a Tuesday with extreme, with intense rain in the south-east, strong wind in both gulves and a thermometer that will cross about fifty degrees difference between one region and another."
   },
   {
-    "title": "Viaje de Sheinbaum a EEUU por G20 depende de reunión con Trump, señala avances en acuerdo comercial",
-    "summary": "La cumbre se realizará en Miami el próximo 14 y 15 de diciembre",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/viaje-de-sheinbaum-a-eeuu-por-g20-depende-de-reunion-con-trump-senala-avances-en-acuerdo-comercial/",
-    "category": "Política",
-    "date": "2026-12-08 10:30",
-    "image": "https://www.infobae.com/resizer/v2/IXVUDDI6URBNFCPCVN2A3R45TQ.jpeg?auth=bbb5983daee9874bc8a25453bbe3060a98dd07c370e294152a65ca3bf1e3ede6&smart=true&width=2048&height=1364",
-    "resumen": "El viaje de Sheinbaum a Estados Unidos por el G20 depende de una reunión con Trump, y señala avances en el acuerdo comercial: la cumbre se realizará en Miami el próximo 14 y 15 de diciembre."
-  },
-  {
     "title": "Amazon tiene a precio de remate la pantalla compacta perfecta para tu cuarto: LG Smart TV 2026 de 32 pulgadas",
     "summary": "Si te hace falta una televisión en tu cuarto, entonces deberías echarle un vistazo a esta pantalla LG Smart TV AI modelo 2026 que tiene un tamaño de 32 pulgadas perfecto para cualquier espacio y hasta se pueden ver canales de TV gratis sin necesidad de una antena. La encuentras en Amazon México por solo 2,499 pesos , aunque si quieres una de mayor tamaño…",
     "source": "Xataka México",
@@ -72,17 +281,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 10:30",
     "image": "",
-    "resumen": "Amazon tiene a precio de remate la pantalla compacta perfecta para tu cuarto: la LG Smart TV AI modelo 2026 de 32 pulgadas, con un tamaño perfecto para cualquier espacio."
-  },
-  {
-    "title": "CAMe mantienen contingencia ambiental en CDMX y Edomex: el Doble Hoy NO Circula continúa",
-    "summary": "Las autoridades prevén mala calidad del aire en el Valle de México, recomiendan ajustar los horarios de actividades al aire libre para reducir la exposición durante la tarde",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/contingencia-ambiental-en-cdmx-y-edomex-este-8-de-diciembre-que-autos-descansan-por-la-fase-1/",
-    "category": "Estados",
-    "date": "2026-12-08 10:29",
-    "image": "https://www.infobae.com/resizer/v2/PKKRL2GSMJG7BN6N4ZB2NA5QCE.png?auth=05b8b9fbaaf29f1d0197d5f6139297291fa500672152737efd356c026134adf0&smart=true&width=1280&height=853",
-    "resumen": "La CAMe mantiene la contingencia ambiental en la CDMX y el Edomex: el Doble Hoy No Circula continúa, y las autoridades prevén mala calidad del aire en el Valle de México y recomiendan ajustar los horarios de actividades al aire libre para reducir la exposición durante la tarde."
+    "resumen": "Amazon tiene a precio de remate la pantalla compacta perfecta para tu cuarto: la LG Smart TV AI modelo 2026 de 32 pulgadas, con un tamaño perfecto para cualquier espacio.",
+    "title_en": "Amazon has at a price to remove the compact screen perfect for your room: LG Smart TV 2026 32-inch",
+    "summary_en": "If you have to have a TV in your room, then you should have a look at this 2026 model LG Smart TV AI screen that's 32 cm perfect for any space and can even watch free TV channels without an antenna. You find her at Amazon Mexico for only 2.499 pesos, though if you want a bigger...",
+    "resumen_en": "Amazon has at a price to remove the compact screen perfect for your room: The LG Smart TV AI model 2026 32-inch with a perfect size for any space."
   },
   {
     "title": "Sheinbaum reacciona a inclusión en lista de 100 mujeres más poderosas del mundo; es un reconocimiento a todas, expresa",
@@ -92,7 +294,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-08 10:28",
     "image": "https://www.eluniversal.com.mx/resizer/v2/XDWFNNK4SZDJNN5IHZPHCVSCSY.jpg?auth=426e65ed290f465465161261ee85e0982783e0dde759930c2e7e7e0b0bb9db6d&smart=true&width=500",
-    "resumen": "Sheinbaum reaccionó a su inclusión en la lista de 100 mujeres más poderosas del mundo: 'Es un reconocimiento a las mujeres, a todas', sostuvo la titular del Ejecutivo desde Palacio Nacional."
+    "resumen": "Sheinbaum reaccionó a su inclusión en la lista de 100 mujeres más poderosas del mundo: 'Es un reconocimiento a las mujeres, a todas', sostuvo la titular del Ejecutivo desde Palacio Nacional.",
+    "title_en": "Sheinbaum Reacts to A List of 100 Most Powerful Women in the World: It's A Recognition To All, Expresso",
+    "summary_en": "\"It's a recognition to women, to all,\" said the incumbent from National Palace",
+    "resumen_en": "Sheinbaum responded to his list of 100 most powerful women in the world: 'It's an recognition of women, all of them', the incumbent of the Executive held from National Palace."
   },
   {
     "title": "‘Hay nepotismo en eso’: Sheinbaum ‘reprueba’ que Mariana Rodríguez busque gubernatura de Nuevo León",
@@ -102,7 +307,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 10:28",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/WJ5yH8f3ZkcMxdy-pd9cxq6KFPY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/7LVK6Z2Y7NF3PBGLTRMLFYB2SY.png",
-    "resumen": "'Hay nepotismo en eso': Sheinbaum 'reprobó' que Mariana Rodríguez busque la gubernatura de Nuevo León y señaló que no está de acuerdo con que un familiar suceda a otro en un cargo público."
+    "resumen": "'Hay nepotismo en eso': Sheinbaum 'reprobó' que Mariana Rodríguez busque la gubernatura de Nuevo León y señaló que no está de acuerdo con que un familiar suceda a otro en un cargo público.",
+    "title_en": "'There's nepotism about that ': Sheinbaum' reproves' that Mariana Rodriguez looks for Nuevo León governorate ature",
+    "summary_en": "Sheinbaum questioned Mariana Rodriguez's aspirations to govern Nuevo León and noted that she does not agree with a relative passing another person into public office.",
+    "resumen_en": "'There's nepotism about that ': Sheinbaum' refused 'that Mariana Rodriguez looks for Nuevo León's governorate and says she doesn't agree with a relative passing another person into public office."
   },
   {
     "title": "¿Contaminación extenderá el Doble Hoy No Circula? Mala calidad del aire se expande en CDMX y Edomex",
@@ -114,17 +322,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/s1P3SC9tIKgneUyvv4_RoNtrPk8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/WDE75FKAYJE7JP3JG6JCANEYGM.jpeg",
     "resumen": "Este martes 8 de diciembre aplica el Doble Hoy No Circula en la Ciudad de México y el Estado de México, una medida que restringe la circulación de más vehículos de lo habitual y que obliga a miles de automovilistas a dejar el coche en casa o buscar otra forma de moverse. La duda que flota en el aire, nunca mejor dicho, es si la contaminación extenderá la restricción hasta el miércoles. La respuesta está en la calidad del aire, que se monitorea en vivo, hora por hora, en las estaciones de la zona metropolitana.\n\nEl Doble Hoy No Circula se activa cuando la Comisión Ambiental de la Megalópolis (CAMe) declara contingencia ambiental, generalmente por niveles altos de ozono o de partículas suspendidas. En esos días, la restricción se endurece: además de los vehículos que no circulan por el programa habitual, se suman otros según su holograma y el engomado, lo que deja fuera de circulación a una parte importante del parque vehicular. Es una medida impopular, porque complica la vida de quienes dependen del auto, pero su objetivo es claro: bajar las emisiones y evitar que la calidad del aire llegue a niveles dañinos para la salud.\n\nLa calidad del aire en el Valle de México es un problema estructural. La ciudad está rodeada de montañas que atrapan los contaminantes, millones de vehículos circulan cada día y la temporada de calor y de inversión térmica empeora las cosas. El ozono, que se forma con el sol y los gases de los escapes, irrita las vías respiratorias y afecta sobre todo a niños, adultos mayores y personas con enfermedades respiratorias. Por eso el monitoreo en vivo es tan importante: permite saber en qué zonas el aire está peor y tomar precauciones, como evitar el ejercicio al aire libre en las horas de mayor contaminación.\n\nPara este martes, la recomendación es consultar el reporte oficial antes de salir, verificar si el auto puede circular y, si no, planear el traslado en transporte público. El Metro, el Metrobús, el Trolebús y las rutas de autobús son la alternativa para quienes hoy no pueden usar el coche. Y más allá del día de hoy, la pregunta de fondo sigue siendo la misma: cómo respirar mejor en una de las ciudades más grandes del mundo. La respuesta pasa por menos autos, más transporte limpio y una planeación urbana que ponga el aire que respiramos en el centro de las decisiones.",
     "title_en": "The pollution will extend the Double Today doesn't run this week? EN VIVO air quality at CDMX and Edomex",
-    "summary_en": "The Double Today No Circula applies for this Tuesday at CDMX and Edomex. Know how air quality goes or if the restriction goes up to Wednesday."
-  },
-  {
-    "title": "Ante falta del INAI, Sheinbaum duda sobre quién resuelve consultas ciudadanas y pide que ministros transparenten gastos con dinero público",
-    "summary": "La mandataria no pudo responder cuando fue cuestionada sobre qué institución garantiza la transparencia a la ciudadanía y pidió que la secretaria de Anticorrupción y Buen Gobierno, Raquel Buenrostro, lo aclare",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/ante-falta-del-inai-sheinbaum-duda-sobre-quien-resuelve-consultas-ciudadanas-y-pide-que-ministros-transparenten-gastos-con-dinero-publico/",
-    "category": "Política",
-    "date": "2026-12-08 10:27",
-    "image": "https://www.infobae.com/resizer/v2/3WLAODWU5BCALDLANSHEEUM5BE.png?auth=3a2fd74078b4afdbd81c424941446ea130e399c4414d59a09888ccc2da010734&smart=true&width=1920&height=1080",
-    "resumen": "Ante la falta del INAI, Sheinbaum dudó sobre quién resuelve las consultas ciudadanas y pidió que los ministros transparenten sus gastos con dinero público: la mandataria no pudo responder qué institución garantiza la transparencia y pidió que la secretaria de Anticorrupción y Buen Gobierno, Raquel Buenrostro, lo aclare."
+    "summary_en": "The Double Today No Circula applies for this Tuesday at CDMX and Edomex. Know how air quality goes or if the restriction goes up to Wednesday.",
+    "resumen_en": "On Tuesday, December 8, the Double Today No Circulates in Mexico City and the State of Mexico, a measure that restricts the movement of more vehicles than usual and that forces thousands of motorists to leave their car at home or to seek another way to move. The doubt that it floats in the air, never better said, is whether pollution will extend the restriction till Wednesday. The response lies in air quality, which is monitored live hour after hour at stations in the metropolitan area.\n\nThe Double Today No Circulates will be activated when the Megalpolis Environmental Commission (MEC) declares an environmental contingency, usually by high ozone or suspended particulate levels. The restrictions are tightened up at that time: in addition to vehicles that do not run through the usual program, other vehicles are added according to their hologram and fattening, leaving an important part of the car park out of circulation. It's an unpopular measure, because it complicates the lives of those who depend on the car, but its goal is clear: to reduce emissions and prevent air quality from reaching bad health levels.\n\nAir quality in the Valle de México is a structural problem. The town is surrounded by mountains that catch pollutants, million vehicles run every day and the heat and thermal investment season worse things. The ozone, formed with the sun and exhaust gases, irritates the airways and especially affects children, older people and people with respiratory illnesses. That's why live monitoring's so important: it allows us to figure out where the air's worse and to take precautions, as to avoid outdoor exercise at high pollution times.\n\nFor this Tuesday, the recommendation is to check the official report before leaving, check if the car can move and otherwise plan for public transport. The Metro, Metrobus, Trolebus and bus routes are an alternative to those currently unable to use their car. And beyond today's day, the bottom line question remains the same: how best to breathe in one of the world's largest cities. The answer goes through fewer cars, more clean transport and an urban planning that puts the air we breathe at the centre of decisions."
   },
   {
     "title": "\"No estamos de acuerdo en que un gobernante deje a su esposa\"; Sheinbaum rechaza registro de Mariana Rodríguez en Nuevo León",
@@ -134,7 +333,21 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 10:26",
     "image": "https://www.eluniversal.com.mx/resizer/v2/UPNJXHPFFZG2THDFRLEKWNI4W4.jpg?auth=e0562f922ed96f333a1ce04cf987fb8c633a291092dc6eebf8ef56bb34940305&smart=true&width=500",
-    "resumen": "'No estamos de acuerdo en que un gobernante deje a su esposa': Sheinbaum rechazó el registro de Mariana Rodríguez en Nuevo León y dijo estar en desacuerdo con que familiares directos sean sucesores de las personas en el poder."
+    "resumen": "'No estamos de acuerdo en que un gobernante deje a su esposa': Sheinbaum rechazó el registro de Mariana Rodríguez en Nuevo León y dijo estar en desacuerdo con que familiares directos sean sucesores de las personas en el poder.",
+    "title_en": "\"We do not agree that a ruler will leave his wife\"; Sheinbaum rejects registration of Mariana Rodriguez at Nuevo León",
+    "summary_en": "The President expressed disagreement with the fact that family members were their successors to those in power.",
+    "resumen_en": "'We do not agree that a ruler will leave his wife ': Sheinbaum rejected Mariana Rodriguez's registration at Nuevo León and expressed his disagreement with his family members being his successor to the people in power."
+  },
+  {
+    "title": "Oye Cracks | Inversión industrial en México: ¿dónde están las oportunidades?",
+    "summary": "¿Qué oportunidades y retos enfrenta el mercado inmobiliario industrial en México? En este episodio de Oye.Cracks, Maribel Gaytán, de Cushman & Wakefield, analiza el impacto del nearshoring, las tendencias de inversión y los factores que definirán la competitividad industrial del país. ¡No te lo pierdas!",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/podcasts/oye-cracks-inversion-industrial-mexico-oportunidades-20261208-847879.html",
+    "category": "Economía",
+    "date": "2026-12-08 10:26",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b182f8b8d1a2.png",
+    "title_en": "Hey Crack.124 Industrial Investment in Mexico: where are the opportunities?",
+    "summary_en": "What opportunities and challenges are faced with the industrial housing market in Mexico? In this episode of Oy.Cracks, Maribel Gaytan, from Cushman & Wakefield, analyzes the impact of the challenges, investment trends and factors that will define the country's industrial competitiveness. Don't miss it!"
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy martes 8 de diciembre?",
@@ -144,19 +357,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-08 10:23",
     "image": "https://www.infobae.com/resizer/v2/2BSZYRSYWFBKNBKTBH54JPT3N4.jpg?auth=c0f15a73736ec7b11ac24e30616df1863d3a72c6eaaab73b350e21e66fb34343&smart=true&width=1920&height=1080",
+    "resumen": "¿Qué está pasando en el Metro y Metrobús hoy martes 8 de diciembre? Información y actualización del servicio de transporte público en la capital, en vivo minuto a minuto.",
     "title_en": "What's going on at Metro and Metrobus today, Tuesday, December 8?",
     "summary_en": "Information and update of public transport service in the capital this Tuesday live minute by minute",
-    "resumen": "¿Qué está pasando en el Metro y Metrobús hoy martes 8 de diciembre? Información y actualización del servicio de transporte público en la capital, en vivo minuto a minuto."
-  },
-  {
-    "title": "Sheinbaum arremete contra gobiernos de oposición por bajo aumento del salario mínimo: “México llegó a estar debajo de Haití”",
-    "summary": "La mandataria defendió el aumento al salario mínimo 2027, comparó los sexenios previos y aseguró que no hay pruebas de inflación ni de más informalidad",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/sheinbaum-arremete-contra-gobiernos-de-oposicion-por-bajo-aumento-del-salario-minimo-mexico-llego-a-estar-debajo-de-haiti/",
-    "category": "Economía",
-    "date": "2026-12-08 10:21",
-    "image": "https://www.infobae.com/resizer/v2/DAGJI2YAGZHDBORX6VB4XMQCDY.jpg?auth=0ba3655d0e40c552bf96f3ba534ea0b1b7f2cd38aaf4286331b37ba663c12b25&smart=true&width=1920&height=1080",
-    "resumen": "Sheinbaum arremetió contra los gobiernos de oposición por el bajo aumento del salario mínimo: 'México llegó a estar debajo de Haití'. La mandataria defendió el aumento al salario mínimo 2027, comparó los sexenios previos y aseguró que no hay pruebas de inflación ni de más informalidad."
+    "resumen_en": "What's going on at Metro and Metrobus today, Tuesday, December 8? Information and update of public transport service in the capital, live minute to minute."
   },
   {
     "title": "Continúa Fase 1 de contingencia ambiental en CDMX y Edomex; mantienen restricciones por mala calidad del aire",
@@ -166,7 +370,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Salud",
     "date": "2026-12-08 10:20",
     "image": "https://www.eluniversal.com.mx/resizer/v2/7WBZMDSDM5CPFJ24YKJCXMDPEU.jpeg?auth=74b84ad2cc6d81d3e37737c7d24ca0d7870f1bd70e5f5aa39dc9a1f9ee63b501&smart=true&width=500",
-    "resumen": "Continúa la Fase 1 de contingencia ambiental en la CDMX y el Edomex, con restricciones por la mala calidad del aire, para disminuir la exposición de la población al aire contaminado y el riesgo de afectación a su salud."
+    "resumen": "Continúa la Fase 1 de contingencia ambiental en la CDMX y el Edomex, con restricciones por la mala calidad del aire, para disminuir la exposición de la población al aire contaminado y el riesgo de afectación a su salud.",
+    "title_en": "Continue phase 1 of environmental contingency at CDMX and Edomex and maintain bad air quality restrictions",
+    "summary_en": "To reduce public exposure to contaminated air and the risk of affecting its health",
+    "resumen_en": "The Environmental Contingency phase 1 at CDMX and Edomex continues with restrictions with bad air quality to reduce the population's exposure to contaminated air and the risk of affecting its health."
   },
   {
     "title": "Doble Hoy No Circula este martes",
@@ -176,18 +383,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 10:17",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b182d0cda510.webp",
+    "resumen": "Doble Hoy No Circula este martes: las autoridades locales y federales continuarán con el monitoreo de las condiciones meteorológicas en la Zona Metropolitana del Valle de México y emitirán un reporte actualizado a las 10:00 horas del martes 8 de diciembre.",
     "summary_en": "Local and federal authorities will continue monitoring the weather conditions in Mexico's Valle Metropolitan Zone and will issue an updated report at 10 a.m. on Tuesday, 8 December.",
-    "resumen": "Doble Hoy No Circula este martes: las autoridades locales y federales continuarán con el monitoreo de las condiciones meteorológicas en la Zona Metropolitana del Valle de México y emitirán un reporte actualizado a las 10:00 horas del martes 8 de diciembre."
-  },
-  {
-    "title": "Médicos cubanos han resuelto operatividad de muchos hospitales, afirma Sheinbaum: Gobierno promete mejor atención médica en febrero",
-    "summary": "La presidenta destacó que los médicos cubanos están contratados y laboran en zonas apartadas",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/medicos-cubanos-han-resuelto-operatividad-de-muchos-hospitales-afirma-sheinbaum-gobierno-promete-mejor-atencion-medica-en-febrero/",
-    "category": "Salud",
-    "date": "2026-12-08 10:14",
-    "image": "https://www.infobae.com/resizer/v2/2DJLQ6HAOVH2TNSM4M36N4RCKU.jpg?auth=b322bb051f7ac794687cb0e7eaaa9e060f6417ee75817f9a84713448e8b1977e&smart=true&width=1920&height=1080",
-    "resumen": "Los médicos cubanos han resuelto la operatividad de muchos hospitales, afirmó Sheinbaum: la presidenta destacó que los médicos cubanos están contratados y laboran en zonas apartadas, y el Gobierno promete mejor atención médica en febrero."
+    "title_en": "Double Today No Circulates this Tuesday",
+    "resumen_en": "Double Today No Circulates this Tuesday: local and federal authorities will continue monitoring the weather conditions in Mexico's Valle Metropolitan Zone and will issue an updated report at 10: 00 p.m. on Tuesday, December 8."
   },
   {
     "title": "Gran jurado de EEUU acusa formalmente a dos líderes de Cárteles Unidos: enfrentan cadena perpetua",
@@ -197,7 +396,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 10:11",
     "image": "https://www.infobae.com/resizer/v2/N42NYRQUP5F5NMTK5RH277BP7Y.jpg?auth=b3953a180ee0d72d3bce5b37998c7ce39dda37d449b088f2cb6321a2d397e82c&smart=true&width=1920&height=1080",
-    "resumen": "Un gran jurado de Estados Unidos acusó formalmente a dos líderes de Cárteles Unidos, que enfrentan cadena perpetua: Alfonso Fernández Magallón, alias La Quiringua, detenido en Michoacán desde agosto pasado, y Alejandro Aliquín Valencia Ochoa fueron acusados de encabezar durante más de una década una red de trasiego de cocaína y metanfetamina."
+    "resumen": "Un gran jurado de Estados Unidos acusó formalmente a dos líderes de Cárteles Unidos, que enfrentan cadena perpetua: Alfonso Fernández Magallón, alias La Quiringua, detenido en Michoacán desde agosto pasado, y Alejandro Aliquín Valencia Ochoa fueron acusados de encabezar durante más de una década una red de trasiego de cocaína y metanfetamina.",
+    "title_en": "U.S. Grand Jury formally accuses two U.S. U.S. cartel leaders: face life imprisonment",
+    "summary_en": "Alfonso Fernández Magallón, alias La quiringa, arrested at Michoacan since August and Alejandro Aliquín Valencia Ochoa were accused of leading a network of cocaine and methamphetamine to U.S. territory for more than a decade",
+    "resumen_en": "A large U.S. jury formally accused two U.S. cartel leaders, who face life imprisonment: Alfonso Fernández Magallón, alias La Quiringa, arrested at Michoacan since August, and Alejandro Aliquín Valencia Ochoa were accused of leading a network of cocaine and methamphetamine for more than a decade."
   },
   {
     "title": "Sheinbaum: corresponde a FGR determinar si investiga huachicol previo a mi gobierno; pide que haya pruebas",
@@ -207,7 +409,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-08 10:10",
     "image": "https://www.eluniversal.com.mx/resizer/v2/RQ5NV2BP7ZE6JDNBZ3BFBZ2F7E.jpg?auth=309d58b6ce26a573dcf81d6cc830950e186f5bd6b974e7af4911f001a8001fd1&smart=true&width=500",
-    "resumen": "Sheinbaum: corresponde a la FGR determinar si investiga el huachicol previo a su gobierno y pide que haya pruebas. La Presidenta aseguró que tampoco hay alguna 'orientación' por parte de su gobierno para no investigar el delito."
+    "resumen": "Sheinbaum: corresponde a la FGR determinar si investiga el huachicol previo a su gobierno y pide que haya pruebas. La Presidenta aseguró que tampoco hay alguna 'orientación' por parte de su gobierno para no investigar el delito.",
+    "title_en": "Sheinbaum: FGR's place to determine whether to conduct an earlier investigation and to demand evidence",
+    "summary_en": "The President stated that there are also no \"guidelines\" from his government to avoid investigating crime.",
+    "resumen_en": "Sheinbaum: It's up to the FGR to determine whether to conduct an investigation of his mantle and demand evidence. The President stated that there's also no \"direction\" from her government to avoid investigating the crime."
   },
   {
     "title": "FGR puede investigar delitos previos por huachicol fiscal y Segalmex: Sheinbaum niega ‘contrariedad’ en indagar pasado del INE",
@@ -217,7 +422,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-08 10:10",
     "image": "https://www.infobae.com/resizer/v2/BDUSDCSCGZGSJMY3JYNBA3RGDI.png?auth=b969318b3b9965fdb38889a8ce5775d7f6d47ad09207429a1272be053fc400ba&smart=true&width=1004&height=727",
-    "resumen": "La FGR puede investigar delitos previos por huachicol fiscal y Segalmex: Sheinbaum aseguró que la Fiscalía puede indagar el huachicol fiscal de administraciones anteriores si encuentra pruebas de delitos, y negó que exista una contradicción con su postura sobre las investigaciones."
+    "resumen": "La FGR puede investigar delitos previos por huachicol fiscal y Segalmex: Sheinbaum aseguró que la Fiscalía puede indagar el huachicol fiscal de administraciones anteriores si encuentra pruebas de delitos, y negó que exista una contradicción con su postura sobre las investigaciones.",
+    "title_en": "FGR can investigate previous crimes for fiscal and Segalmex huachicol: Sheinbaum denies' contrarity 'to investigate INE's past",
+    "summary_en": "The President stated that the Prosecutor's Office can conduct an investigation into the fiscal huachicole of previous administrations if she finds evidence of crime and rejected that there was a contradiction with his position about his investigations at the electoral body.",
+    "resumen_en": "The FGR can investigate previous crime for fiscal and Segalmex: Sheinbaum stated that the Prosecutor's Office can investigate the fiscal crime of previous administrations if it finds evidence of crime and denied that there was a contradiction with its conduct of investigations."
   },
   {
     "title": "Vacaciones terminan en tragedia: turista de Torreón muere en playa de Mazatlán",
@@ -227,7 +435,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 10:10",
     "image": "",
-    "resumen": "Vacaciones terminan en tragedia: un turista de Torreón murió en una playa de Mazatlán. Bruno, de 36 años y originario de Torreón, Coahuila, murió ahogado en Mazatlán, Sinaloa, durante la tarde del domingo 6 de diciembre."
+    "resumen": "Vacaciones terminan en tragedia: un turista de Torreón murió en una playa de Mazatlán. Bruno, de 36 años y originario de Torreón, Coahuila, murió ahogado en Mazatlán, Sinaloa, durante la tarde del domingo 6 de diciembre.",
+    "title_en": "Holidays end in tragedy: TorReon tourist dies at Mazatlan beach",
+    "summary_en": "MEXICO.- A 36-year-old tourist, identified as Bruno and originally from Torreón, Coahuila, died drowned at Mazatlan, Sinaloa, on the afternoon of Sunday 6 December. The rescue found his body at a rocky area of Sábalo beach 2. Last Sunday afternoon, the Aquatic Salvation Squadron received a report from [...]",
+    "resumen_en": "Holidays end in tragedy: a tourist from Torreón died at a beach in Mazatlan. Bruno, 36 and originally from Torreón, Coahuila, was drowned at Mazatlan, Sinaloa, on the afternoon of Sunday 6 December."
   },
   {
     "title": "Messi habla sobre los clubes de la Liga MX: “Son equipos grandes”",
@@ -237,7 +448,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-08 10:05",
     "image": "https://www.infobae.com/resizer/v2/DT3OWYONSVFMVNYTW5QTKYUU54.jpg?auth=dd82cdcc82be907b29902ece4a9bf04c00454c7bf58b03c20c682fe6b8b9de6f&smart=true&width=1920&height=1080",
-    "resumen": "Messi habla sobre los clubes de la Liga MX: 'Son equipos grandes'. El astro argentino consideró que los clubes de la Liga MX tienen jerarquía."
+    "resumen": "Messi habla sobre los clubes de la Liga MX: 'Son equipos grandes'. El astro argentino consideró que los clubes de la Liga MX tienen jerarquía.",
+    "title_en": "Messi talks about MX League clubs: \"They're big teams\"",
+    "summary_en": "The Argentinian figure felt that MX League clubs have hierarchy",
+    "resumen_en": "Messi talks about MX League clubs: 'They're big teams'. Argentina's figure found that MX League clubs have a hierarchy."
   },
   {
     "title": "Joven jardinero es atropellado por un camión de carga en el Fracc. Ciudad Caucel de Mérida",
@@ -247,7 +461,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 10:04",
     "image": "",
-    "resumen": "Un joven jardinero fue atropellado por un camión de carga en el Fracc. Ciudad Caucel de Mérida: el trabajador de jardinería resultó con lesiones de gravedad la mañana de este martes, mientras realizaba labores de mantenimiento en el fraccionamiento."
+    "resumen": "Un joven jardinero fue atropellado por un camión de carga en el Fracc. Ciudad Caucel de Mérida: el trabajador de jardinería resultó con lesiones de gravedad la mañana de este martes, mientras realizaba labores de mantenimiento en el fraccionamiento.",
+    "title_en": "Young gardener's run over by a cargo truck at fracc. Ciudad Caucel de Mérida",
+    "summary_en": "MÉRIDA, Yucatan. A garden worker resulted with serious injuries this Tuesday morning after being run over by a cargo truck while performing maintenance at the Ciudad Caucel fractionation, Mérida. According to information, 22-year-old young man was performing gardening jobs at [...]",
+    "resumen_en": "A young gardener was run over by a cargo truck at Fracc. Ciudad Caucel de Mérida: The garden worker resulted with serious injuries this Tuesday morning while performing maintenance at fractionation."
   },
   {
     "title": "Sector financiero en México apuesta por la transición climática",
@@ -257,7 +474,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-08 10:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b17541d7c9dc.jpeg",
-    "resumen": "El sector financiero en México apuesta por la transición climática: bancos, afores y casas de bolsa acuerdan impulsar inversiones sostenibles y medir sus impactos."
+    "resumen": "El sector financiero en México apuesta por la transición climática: bancos, afores y casas de bolsa acuerdan impulsar inversiones sostenibles y medir sus impactos.",
+    "title_en": "Mexico's financial sector challenges climate transition",
+    "summary_en": "In Mexico, banks, interested parties and stockmarkets agree to boost sustainable investment and measure its impact",
+    "resumen_en": "The financial sector in Mexico aims at climate transition: banks, care and stockmarkets agree to boost sustainable investment and measure its impact."
   },
   {
     "title": "Avanza plan de 120 días para mejorar IMSS e ISSSTE tras protestas: Gobierno explica ley para consolidar IMSS-Bienestar",
@@ -267,7 +487,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Salud",
     "date": "2026-12-08 09:58",
     "image": "https://www.infobae.com/resizer/v2/5FQQWTT3NZEYPKSEXWUDLMETCY.jpg?auth=f6340b020c0ea98277eee10a821653e3e9ce1765408bbbcd39f277e185cb4202&smart=true&width=1920&height=1080",
-    "resumen": "Avanza el plan de 120 días para mejorar el IMSS e ISSSTE tras las protestas: los principales titulares de Salud detallaron los avances en contratación, infraestructura, equipo y digitalización, mientras el Senado analiza una reforma para garantizar atención gratuita y cero rechazos."
+    "resumen": "Avanza el plan de 120 días para mejorar el IMSS e ISSSTE tras las protestas: los principales titulares de Salud detallaron los avances en contratación, infraestructura, equipo y digitalización, mientras el Senado analiza una reforma para garantizar atención gratuita y cero rechazos.",
+    "title_en": "120-day plan to improve IMSS and ISSSTE after protests advanced: Government explain law to consolidate IMSS-Welfare",
+    "summary_en": "The main health care providers detailed advances in recruitment, infrastructure, equipment and digitalization while the Senate analyzes a reform to guarantee free care and zero Rejections",
+    "resumen_en": "He advanced his 120-day plan to improve the IMSS and ISSSTE after protests: his leading health officials detailed progress with recruitment, infrastructure, equipment and digitalization while the Senate analysed a reform to guarantee free and zero care."
   },
   {
     "title": "EN VIVO | La Mañanera de la presidenta Claudia Sheinbaum hoy martes 8 de diciembre: la mandataria critica viajes en primera clase del magistrado Felipe de la Mata",
@@ -290,7 +513,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 09:54",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/11/24/6743fee9b9b63.jpeg",
-    "resumen": "Index evalúa el impacto de la decisión de la SCJN sobre la doble medida recaudatoria a maquiladoras: el Consejo Nacional de la Industria Maquiladora y Manufacturera de Exportación informó que ha sido impulsor de la creación de la regla de operaciones virtuales y evaluará el impacto de la aprobación de la Suprema Corte."
+    "resumen": "Index evalúa el impacto de la decisión de la SCJN sobre la doble medida recaudatoria a maquiladoras: el Consejo Nacional de la Industria Maquiladora y Manufacturera de Exportación informó que ha sido impulsor de la creación de la regla de operaciones virtuales y evaluará el impacto de la aprobación de la Suprema Corte.",
+    "title_en": "Index assesses the impact of SCJN's decision on double collection measures for maquiladoras",
+    "summary_en": "The National Board of the Maquiladora and Manufacturing Exporting Industry reported that it has been an impetus for the creation of the virtual operations rule and will evaluate the impact of the Supreme Court's approval with respect to the SAT's proposal for dual collection.",
+    "resumen_en": "Index evaluates the impact of SCJN's decision on double collection measures for maquiladoras: The National Council of Maquilador and Manufacturing Exportation Industry reported that it has been an impetus for creating the virtual operations rule and will evaluate the impact of Supreme Court approval."
   },
   {
     "title": "Habrá siete manifestaciones en CDMX; conoce horarios y puntos de concentración",
@@ -300,7 +526,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 09:53",
     "image": "https://www.eluniversal.com.mx/resizer/v2/M2E4AL46DJFLFOL3KLB3P3ZNNU.jpeg?auth=bfcf701307ec5b526878fc2fb2b1038dc84d01717eef25ec16e05349f79e9596&smart=true&width=500",
-    "resumen": "Habrá siete manifestaciones en la CDMX: conoce horarios y puntos de concentración. Los manifestantes exigen respeto a sus derechos."
+    "resumen": "Habrá siete manifestaciones en la CDMX: conoce horarios y puntos de concentración. Los manifestantes exigen respeto a sus derechos.",
+    "title_en": "There will be seven events at CDMX and they know about time and concentration points.",
+    "summary_en": "The protesters demand respect for their rights",
+    "resumen_en": "There will be seven events at the CDMX: she knows about time and concentration points. The protesters demand respect for their rights."
   },
   {
     "title": "Sheinbaum pide a ministros de la Corte transparentar gastos de viajes oficiales; reitera llamado a la austeridad republicana",
@@ -310,7 +539,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-08 09:53",
     "image": "https://www.eluniversal.com.mx/resizer/v2/RICPDJIKLRCSLOOY3VCO5GDTMQ.jpg?auth=47d3bfd3acbc1f4480e400a8c6dac5200eefef908c35e3eea600e20326e212d7&smart=true&width=500",
-    "resumen": "Sheinbaum pidió a los ministros de la Corte transparentar los gastos de viajes oficiales y reiteró el llamado a la austeridad republicana: la Presidenta expresó que el recurso público no debe utilizarse para privilegios."
+    "resumen": "Sheinbaum pidió a los ministros de la Corte transparentar los gastos de viajes oficiales y reiteró el llamado a la austeridad republicana: la Presidenta expresó que el recurso público no debe utilizarse para privilegios.",
+    "title_en": "Sheinbaum asks Court ministers to explain official travel costs and reiterates call for Republican austerity",
+    "summary_en": "The President expressed that public remedy should not be used for privileges",
+    "resumen_en": "Sheinbaum requested the ministers of the Court to make official travel costs transparent and reiterated his call for Republican austerity: the President stated that public remedy should not be used for privileges."
   },
   {
     "title": "¿La flor de nochebuena se puede comer? Lo que debes saber antes de llevarla a la cocina",
@@ -320,7 +552,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 09:53",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/23/694af076e26c9.jpeg",
-    "resumen": "¿La flor de nochebuena se puede comer? Aunque su toxicidad es menor de lo que popularmente se cree, la flor de nochebuena no está recomendada para el consumo humano, e investigadores mexicanos han estudiado su potencial alimentario."
+    "resumen": "¿La flor de nochebuena se puede comer? Aunque su toxicidad es menor de lo que popularmente se cree, la flor de nochebuena no está recomendada para el consumo humano, e investigadores mexicanos han estudiado su potencial alimentario.",
+    "title_en": "Can Christmas flower be eaten? What you have to know before you get her into the kitchen",
+    "summary_en": "Although its toxicity is lower than widely believed, Christmas flower is not recommended for human consumption. Mexican researchers have studied their food potential.",
+    "resumen_en": "Can Christmas flower be eaten? Although its toxicity is lower than widely believed, the Christmas good flower isn't recommended for human consumption and Mexican researchers have studied its food potential."
   },
   {
     "title": "Defensa de los Farías pide a Sheinbaum intervenir para que Ojeda comparezca por huachicol fiscal; será en calidad de testigo, dice",
@@ -330,7 +565,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Ciencia",
     "date": "2026-12-08 09:52",
     "image": "https://www.eluniversal.com.mx/resizer/v2/IJWDFQBKQRDSZFQTULPKREEA2I.jpg?auth=44538ca5cff493074c660af26c8658de753f2303f21fb5188cf50ae03f91169b&smart=true&width=500",
-    "resumen": "La defensa de los Farías pide a Sheinbaum intervenir para que Ojeda comparezca por huachicol fiscal, en calidad de testigo: el abogado de los hermanos Farías alista un oficio dirigido a la Presidenta para que el exsecretario de Marina comparezca en relación a la investigación."
+    "resumen": "La defensa de los Farías pide a Sheinbaum intervenir para que Ojeda comparezca por huachicol fiscal, en calidad de testigo: el abogado de los hermanos Farías alista un oficio dirigido a la Presidenta para que el exsecretario de Marina comparezca en relación a la investigación.",
+    "title_en": "Faria's defense asks Sheinbaum to intervene so that Ojeda will appear for fiscal huachicol.",
+    "summary_en": "The Faria Realist brothers' lawyer an office addressed to the President for the former Marina secretary to appear in relation to the investigation",
+    "resumen_en": "The Faria's defence asks Sheinbaum to intervene so that Ojeda will appear as a fiscal and as a witness: the Faria brothers' lawyer an office addressed to the President for the former Marina's secretary to appear in relation to the investigation."
   },
   {
     "title": "Mon Laferte, Kenia Os y Yuridia: las mujeres más escuchadas en Spotify México en 2026",
@@ -340,7 +578,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-08 09:51",
     "image": "https://www.infobae.com/resizer/v2/HXI66UB66ZBIDIZ4EFWJTS7VIE.png?auth=c4f31adccd58af71351af41f028c7985b8e27948e3068fd340e8e68838ac8d53&smart=true&width=1536&height=1024",
-    "resumen": "Mon Laferte, Kenia Os y Yuridia: las mujeres más escuchadas en Spotify México en 2026. El Wrapped de Spotify coloca a Mon Laferte al frente del ranking nacional, mientras Kenia Os y Yuridia consolidan su presencia en los escenarios más grandes de México."
+    "resumen": "Mon Laferte, Kenia Os y Yuridia: las mujeres más escuchadas en Spotify México en 2026. El Wrapped de Spotify coloca a Mon Laferte al frente del ranking nacional, mientras Kenia Os y Yuridia consolidan su presencia en los escenarios más grandes de México.",
+    "title_en": "Mon Laferte, Kenya Os and Yuridia: The Most Heard Women at Spotify Mexico in 2026",
+    "summary_en": "The Wrapped of Spotify puts Mon Laferte at the forefront of national ranking while Kenya Os and Yuridia consolidate his presence at Mexico's largest scenarios.",
+    "resumen_en": "Mon Laferte, Kenya Os and Yuridia: The most widely heard women at Spotify Mexico in 2026. The Wrapped of Spotify puts Mon Laferte at the forefront of national ranking while Kenya Os and Yuridia consolidate his presence at Mexico's largest scenarios."
   },
   {
     "title": "Alexandria Ocasio-Cortez se baja de la ‘carrera’ por la Casa Blanca; buscará el Senado en 2028",
@@ -350,7 +591,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-08 09:49",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/wR6WHibyflqAMT2-x6yYYQYZpqU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/N2IGO7NXSRDGXJF7PGETVPAAQE.jpg",
-    "resumen": "Alexandria Ocasio-Cortez se baja de la 'carrera' por la Casa Blanca y buscará el Senado en 2028: la demócrata anunció este martes que presentará su candidatura al Senado por el estado de Nueva York en 2028 tras varios días de especulaciones."
+    "resumen": "Alexandria Ocasio-Cortez se baja de la 'carrera' por la Casa Blanca y buscará el Senado en 2028: la demócrata anunció este martes que presentará su candidatura al Senado por el estado de Nueva York en 2028 tras varios días de especulaciones.",
+    "title_en": "Alexandria ocasio- Cortez gets out of his \"race\" with the White House and will seek the Senate in 2028",
+    "summary_en": "Democrat Alexandria Ocasio-Cortez announced Tuesday that she will propose to the Senate for the state of New York in 2028 after several days of speculation.",
+    "resumen_en": "Alexandria Ocasio-Cortez gets out of his \"race\" by the White House and looks for the Senate in 2028: The Democrat announced Tuesday that she will propose to the Senate for the state of New York in 2028 after several days of speculation."
   },
   {
     "title": "Graciela Domínguez pide cambiar la narrativa de seguridad en Sinaloa; promete aumento del 25% al salario de los policías en 2027",
@@ -360,20 +604,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Tecnología",
     "date": "2026-12-08 09:48",
     "image": "https://www.eluniversal.com.mx/resizer/v2/FMIJFC3OUFFGFMECMETLUMW25Q.jpg?auth=f7345a2b7e0447fa294ddc605effd2e6392c0f0738b0cf18aafb16c598713195&smart=true&width=500",
-    "resumen": "Graciela Domínguez pide cambiar la narrativa de seguridad en Sinaloa y promete un aumento del 25% al salario de los policías en 2027: la mandataria estatal interina citó que con el plan Sinaloa de Pacificación y Bienestar se consolidaría el equipamiento y la tecnología en materia de seguridad."
-  },
-  {
-    "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy martes 8 de diciembre: transportistas cierran Av. Insurgentes y Eje 2 Norte",
-    "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-martes-8-de-diciembre/",
-    "category": "Nación",
-    "date": "2026-12-08 09:45",
-    "image": "https://www.infobae.com/resizer/v2/NF5EGGTJEVGSNM6T7MUSUHQTH4.JPG?auth=307a5853040d097df43dc8886f040b4a04619296d3c4538f85effbea68c3bf6e&smart=true&width=6500&height=4335",
-    "resumen": "Si vives en el Valle de México sabes que salir de casa es una apuesta diaria: un bloqueo, un accidente o una manifestación pueden convertir un trayecto de veinte minutos en una odisea de dos horas. Por eso la cobertura en vivo de este martes 8 de diciembre es casi un servicio de primera necesidad: minuto a minuto, con lo que está pasando en las calles, las avenidas y el transporte público, para que puedas decidir por dónde irte antes de quedar atrapado en el tráfico.\n\nLa Ciudad de México y su zona conurbada son un organismo vivo y enorme, con millones de personas moviéndose al mismo tiempo. Marchas, plantones, obras, choques y fallas en el Metro o el Metrobús forman parte del paisaje cotidiano, y cada uno de esos eventos tiene consecuencias reales: gente que llega tarde al trabajo, citas que se cancelan, mercancías que no llegan, ambulancias que buscan rutas alternas. Seguir la información en tiempo real no es curiosidad, es la diferencia entre llegar o no llegar.\n\nEsta cobertura reúne en un solo lugar lo que está ocurriendo en la capital y sus alrededores: bloqueos, accidentes y manifestaciones reportados conforme suceden, con las alternativas viales que van surgiendo y el estado del transporte público. Es el tipo de información que se consulta con el café en la mano y el celular en la otra, antes de abrir la puerta y enfrentar la ciudad.\n\nLa movilidad es, al final, uno de los grandes temas pendientes de la metrópoli: cómo se mueve tanta gente en tan poco espacio, cómo conviven el derecho a manifestarse y el derecho a transitar, y cómo la tecnología, con reportes en vivo y mapas actualizados, ayuda a que cada quien arme su ruta. Este martes, aquí tienes la ciudad contada al momento, para que el tráfico no te tome por sorpresa.\nY no todo es caos: también hay lecciones en cómo la ciudad se adapta. Las aplicaciones de tráfico, los reportes ciudadanos en redes sociales y las alertas del propio gobierno se han vuelto parte del kit de supervivencia del capitalino, que ya sabe que debe revisar antes de salir y tener siempre un plan B. La capital es una de las metrópolis más congestionadas del mundo, y cada bloqueo o accidente pone a prueba no solo las vialidades, sino la paciencia y la creatividad de millones de personas que encuentran atajos, comparten auto o cambian su horario para seguir con su vida. Al final, moverse por el Valle de México es un arte que se aprende a diario, y la información en vivo es la mejor aliada para no perder la batalla contra el tráfico.",
-    "title_en": "_",
-    "summary_en": "Keep up with real-time information about occurring in the Valle de México",
-    "resumen_en": "If you live in the Valle de México you know that getting out of the house is a daily bet: an embargo, an accident or an event can turn a journey of 20 minutes into a two hour odyssey. That's why the live cover of Tuesday, December 8, is about a service of first need: minute by minute, with what's going on in the streets, avenues and public transport, so you can decide where to leave before getting caught up in traffic.\n\nMexico City and its conurban area are an enormous and living organism with millions of people moving at the same time. March, seedlings, works, clashes and malfunctions at Metro or Metrobus are part of the daily landscape and each of these events have real consequences: people who are late at work, dating them up, goods that aren't coming, ambulances that seek alternative routes. Following information in real time isn't curious, it's the difference between getting and missing.\n\nThat cover brings together at one place what's occurring in and around the capital: blockages, accidents and events reported as they do, with the emerging road alternatives and public transport status. It's the kind of information that's been consulted with coffee in his hand and his cell phone in his other, before opening the door and facing the town.\n\nMobility is, at the end, one of the great outstanding issues of the metropolis: how so many people move in so little space, how they coexist their right to manifest and their right to move, and how technologies with live reports and up-to-date maps help each person get his or her way. This Tuesday, here's the town told at once, so traffic doesn't take you by surprise.\nAnd not all of them are chaos: there are also lessons about how the city adapts. The traffic applications, citizen reports on social networks and government's own alerts have become part of the capital's survival kit, which you already know you have to review before you leave and have a plan B. The capital is one of the most congested metropolis in the world, and every blockade or accident puts to the test not only the challenges but the patience and creativity of millions of people who find shortcuts, share their car or change their schedule to continue their lives. At the end, to move through the Valle de México is an art that we learn every day, and live information is the best ally to avoid losing the battle with traffic."
+    "resumen": "Graciela Domínguez pide cambiar la narrativa de seguridad en Sinaloa y promete un aumento del 25% al salario de los policías en 2027: la mandataria estatal interina citó que con el plan Sinaloa de Pacificación y Bienestar se consolidaría el equipamiento y la tecnología en materia de seguridad.",
+    "title_en": "Graciela Domínguez asks to change the security narrative in Sinaloa and promise 25% increase to police salary by 2027",
+    "summary_en": "The interstate mandataria mentioned that with the Sinaloa Plan of Pacification and Welfare will consolidate equipment and technologies with respect to security",
+    "resumen_en": "Graciela Domínguez calls for a change of the security narrative at Sinaloa and promises an increase of 25% to police salary in 2027: the interminer state mandataria mentioned that with the Sinaloa plan of pacification and well-being will consolidate security equipment and technologies."
   },
   {
     "title": "Exhiben a presunta trabajadora de CFE por rociar gas pimienta a un cachorro en Torreón: la dueña la confrontó",
@@ -383,7 +617,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-08 09:44",
     "image": "https://www.infobae.com/resizer/v2/WJ3VFUGQ7NEWPKY3V6PPIBCNXE.jpg?auth=40c100060ff77c12ecb55d293b8cb5e63eac1d68a4b0f67396e88c53a97d1690&smart=true&width=1920&height=1080",
-    "resumen": "Exhiben a una presunta trabajadora de la CFE por rociar gas pimienta a un cachorro en Torreón: la propietaria del perro cuestionó a la trabajadora por utilizar el aerosol contra su mascota, mientras la discusión quedó registrada en una grabación viral."
+    "resumen": "Exhiben a una presunta trabajadora de la CFE por rociar gas pimienta a un cachorro en Torreón: la propietaria del perro cuestionó a la trabajadora por utilizar el aerosol contra su mascota, mientras la discusión quedó registrada en una grabación viral.",
+    "title_en": "The purported CFE worker was exposed to spray pepper from a cub in Torreón: she met with her",
+    "summary_en": "The dog's owner questioned the worker about using spray against her mascot while the discussion was registered with a viral record",
+    "resumen_en": "They demand an alleged CFE worker to spray pepper at a cub in Torreon: the dog's owner questioned the worker's use of the spray against her mascot while the discussion was recorded on a viral record."
   },
   {
     "title": "DEA documentó una red del Cártel de Sinaloa en Kansas que distribuía fentanilo y metanfetamina: su líder recibió 19 años de prisión",
@@ -393,7 +630,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-08 09:44",
     "image": "https://www.infobae.com/resizer/v2/VA7Q4U6FCFHKVFCXUMTO3YHCEE.png?auth=909f18edf9d7cdf25f6f1cd1d05a5f0b6df6cea9c5a44aaa836c125ff17cafb1&smart=true&width=2752&height=1536",
-    "resumen": "La DEA documentó una red del Cártel de Sinaloa en Kansas que distribuía fentanilo y metanfetamina: su líder, Euriel Talavera, fue condenado a 19 años de prisión, y otros 14 acusados se declararon culpables de delitos relacionados con el tráfico de drogas, armas y lavado de dinero."
+    "resumen": "La DEA documentó una red del Cártel de Sinaloa en Kansas que distribuía fentanilo y metanfetamina: su líder, Euriel Talavera, fue condenado a 19 años de prisión, y otros 14 acusados se declararon culpables de delitos relacionados con el tráfico de drogas, armas y lavado de dinero.",
+    "title_en": "DEA documented a Sinaloa cartel network in Kansas that distributed fentanyl and methamphetamine: its leader received 19 years of imprisonment",
+    "summary_en": "Euriel Talavera, identified as head of the organization, was sentenced to 19 years imprisonment and another 14 accused found guilty of crime related to drug, arms and money laundering",
+    "resumen_en": "The DEA documented a network of the Sinaloa Cartel in Kansas that distributed fentanyl and methamphetamine: its leader, Euriel Talavera, was sentenced to 19 years imprisonment and another 14 accused found guilty of crime related to drug, arms and money-laundering."
   },
   {
     "title": "Bolsa mexicana avanza tras racha de tres caídas; Grupo Carso lidera las ganancias",
@@ -403,7 +643,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 09:42",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2026/07/06/6a4c6cfaa3f86.r_d.1389-926-0.jpeg",
-    "resumen": "La Bolsa mexicana avanza tras una racha de tres caídas y Grupo Carso lidera las ganancias: los índices suben tras tres jornadas consecutivas con pérdidas, en un mercado en espera del último anuncio de la Reserva Federal en este año."
+    "resumen": "La Bolsa mexicana avanza tras una racha de tres caídas y Grupo Carso lidera las ganancias: los índices suben tras tres jornadas consecutivas con pérdidas, en un mercado en espera del último anuncio de la Reserva Federal en este año.",
+    "title_en": "Mexican stock market advances after three fall run and Carso Group leads his profits",
+    "summary_en": "The indices come up after a three-day run with losses, at a market pending the last. Fed announcement this year.",
+    "resumen_en": "The Mexican Stock Exchange moves forward after a streak of three falls and Grupo Carso leads the profits: the indices come up after three consecutive days with losses, in a market pending the last announcement of the Federal Reserve this year."
   },
   {
     "title": "México recuperó casi 14 mil bienes culturales en nueve años, reporta UNESCO",
@@ -413,7 +656,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-08 09:40",
     "image": "https://www.infobae.com/resizer/v2/4WQHFXTDQZBUDIZ6ZGKDITGSTE.jpg?auth=6d39d6acdbad998672e804bfcd95c52dcdde40e80668488cf17e2da671de66eb&smart=true&width=1920&height=1080",
-    "resumen": "México recuperó casi 14 mil bienes culturales en nueve años, reporta la UNESCO: el organismo internacional destacó las estrategias mexicanas para localizar piezas, gestionar su retorno y combatir el tráfico ilícito de objetos históricos y arqueológicos."
+    "resumen": "México recuperó casi 14 mil bienes culturales en nueve años, reporta la UNESCO: el organismo internacional destacó las estrategias mexicanas para localizar piezas, gestionar su retorno y combatir el tráfico ilícito de objetos históricos y arqueológicos.",
+    "title_en": "Mexico regained nearly 14,000 cultural goods in 9 years, reports UNESCO",
+    "summary_en": "The international body highlighted Mexican strategies to locate pieces, manage their return and fight illicit traffic in historic and archaeological objects",
+    "resumen_en": "Mexico regained nearly 14,000 cultural goods in nine years, reports UNESCO: the international body highlighted Mexican strategies to locate pieces, manage their return and fight illicit traffic in historic and archaeological objects."
   },
   {
     "title": "Golpe al trasiego México-EEUU: vinculan a proceso a El Pancho, presunto operador de armas y drogas detenido en Cancún",
@@ -423,7 +669,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 09:39",
     "image": "https://www.infobae.com/resizer/v2/LPZSYH2UBFHCBGAZX55J7LQ6KU.png?auth=072627b09cb4b969dfbc7b11edf440e3d3dcef91d4fdc025f2a5be909f16c47c&smart=true&width=2752&height=1536",
-    "resumen": "Golpe al trasiego México-Estados Unidos: vinculan a proceso a El Pancho, presunto operador de armas y drogas detenido en Cancún. Un juez de control dictó prisión preventiva oficiosa contra Francisco Gerardo Chapa Durán y/o Manuel González Vázquez, capturado en flagrancia durante un cateo de la FEMDO, la Marina y la SSPC en Quintana Roo."
+    "resumen": "Golpe al trasiego México-Estados Unidos: vinculan a proceso a El Pancho, presunto operador de armas y drogas detenido en Cancún. Un juez de control dictó prisión preventiva oficiosa contra Francisco Gerardo Chapa Durán y/o Manuel González Vázquez, capturado en flagrancia durante un cateo de la FEMDO, la Marina y la SSPC en Quintana Roo.",
+    "title_en": "The Mexican-U.S. traffic force has been hit with El Pancho, an alleged arms and drug operator arrested in Cancún.",
+    "summary_en": "A monitoring judge issued an informal pretrial detention against Francisco Gerardo Chapa Duran and / or Manuel González Vázquez, who had been caught in flagranzo during a survey by FEMDO, the Navy and SSPC at Quintana Roo",
+    "resumen_en": "He hit the Mexican-U.S. traffic: they link El Pancho, an alleged arms and drug operator arrested at Cancún. A monitoring judge ordered an informal pretrial detention against Francisco Gerardo Chapa Duran and / or Manuel González Vázquez, who had been caught in flagrante during a survey by FEMDO, the Navy and SSPC at Quintana Roo."
   },
   {
     "title": "Crecen atrocidades en México con agresiones en el cráneo y violencia sexual: mujeres son víctimas en 7 de cada 10 casos",
@@ -433,7 +682,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-08 09:34",
     "image": "https://www.infobae.com/resizer/v2/VFKFOU2HTNGRBE3WVFQ5ENJ5BE.jpg?auth=71906648536b4de381704b5d4dcf0d8b062b83fbd87594a11490c4b817c97885&smart=true&width=1920&height=1080",
-    "resumen": "Crecen las atrocidades en México con agresiones en el cráneo y violencia sexual: las mujeres son víctimas en 7 de cada 10 casos. Un informe de Data Cívica revela que pese a los anuncios de reducción de homicidios, la violencia se ha vuelto más machista y brutal en el país."
+    "resumen": "Crecen las atrocidades en México con agresiones en el cráneo y violencia sexual: las mujeres son víctimas en 7 de cada 10 casos. Un informe de Data Cívica revela que pese a los anuncios de reducción de homicidios, la violencia se ha vuelto más machista y brutal en el país.",
+    "title_en": "Mexico's atrocities with skull attacks and sexual violence are growing: women have been killed in 7 out of 10 cases",
+    "summary_en": "A report by Data Civil reveals that despite the announcement of homicide reduction, violence has become more masculist and brutal in the country",
+    "resumen_en": "The atrocities in Mexico have grown with attacks and sexual violence: women have been killed in 7 out of 10 cases. A report by Data Cívica reveals that despite the announcement of homicide reduction, violence has become more masculist and brutal in the country."
   },
   {
     "title": "Horarios y canales para ver EN VIVO el debut de Toluca en la Copa Intercontinental; este miércoles en Qatar",
@@ -443,7 +695,9 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-08 09:32",
     "image": "https://www.eluniversal.com.mx/resizer/v2/2KO6VZJSIVFGZK6CO26RYBNQWU.jpg?auth=5892c7aef735e56120a8d79e43ec538407503ec40da6161505cf61f0e8fbd264&smart=true&width=500",
-    "resumen": "Horarios y canales para ver en vivo el debut de Toluca en la Copa Intercontinental, este miércoles en Qatar."
+    "resumen": "Horarios y canales para ver en vivo el debut de Toluca en la Copa Intercontinental, este miércoles en Qatar.",
+    "title_en": "Hours and channels to watch EN VIVO Toluca's debut at the Intercontinental Cup, this Wednesday in Qatar",
+    "resumen_en": "Hours and channels to watch Toluca's debut live at the Intercontinental Cup, this Wednesday in Qatar."
   },
   {
     "title": "Solo 2 de cada 100 alojamientos de Airbnb en CDMX están registrados: la regulación sigue sin despegar",
@@ -453,7 +707,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 09:32",
     "image": "",
-    "resumen": "Solo 2 de cada 100 alojamientos de Airbnb en la CDMX están registrados: la regulación sigue sin despegar. El registro de alojamientos turísticos temporales sigue lejos de cubrir la oferta que busca vigilar el Gobierno: al 3 de noviembre, el padrón contabilizaba 650 inmuebles."
+    "resumen": "Solo 2 de cada 100 alojamientos de Airbnb en la CDMX están registrados: la regulación sigue sin despegar. El registro de alojamientos turísticos temporales sigue lejos de cubrir la oferta que busca vigilar el Gobierno: al 3 de noviembre, el padrón contabilizaba 650 inmuebles.",
+    "title_en": "Just 2 of every 100 Airbnb accommodation at CDMX are registered: Regulation remains outstanding",
+    "summary_en": "The registration of temporary tourist accommodation in Mexico City remains far from covering the offer sought by the Government. At 3 November, the best name was 650 of an estimated offer of more than 30,000: 2.2%, with only two out of every 100. Alejandra Frausto, Secretary of Tourism, also reported 700 registered hosts and two...",
+    "resumen_en": "Just 2 out of every 100 Airbnb accommodation at the CDMX are registered: Regulation remains unbeaked. The registration of temporary tourist accommodation remains far from covering the offer sought by the Government: as at 3 November, the headquarters had 650 properties."
   },
   {
     "title": "Papá de Christian Nodal se queda con el nombre artístico del cantante hasta 2031",
@@ -463,7 +720,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 09:32",
     "image": "",
-    "resumen": "El papá de Christian Nodal se queda con el nombre artístico del cantante hasta 2031: la disputa legal entre Christian Nodal y su padre, Jesús Jaime González Terrazas, se ha intensificado todavía más."
+    "resumen": "El papá de Christian Nodal se queda con el nombre artístico del cantante hasta 2031: la disputa legal entre Christian Nodal y su padre, Jesús Jaime González Terrazas, se ha intensificado todavía más.",
+    "title_en": "Christian Nodal's father keeps his singer's artistic name till 2031",
+    "summary_en": "- The legal dispute between Christian Nodal and his father, Jesus Jaime González Terrazas, has been increased even more, as at recent hours it became known that the singer's father will maintain 100% of his rights to his artistic name as an interpreter of \"No bad told you\" till 2031. That's how [...]",
+    "resumen_en": "Christian Nodal's father remains with his singer's artistic name up to 2031: the legal dispute between Christian Nodal and his father, Jesus Jaime González Terrazas, has been increased even more."
   },
   {
     "title": "\"Que ninguna historia de abuso quede en el silencio\"; Secretaría de las Mujeres ofrece apoyo institucional a Ximena Santaolalla",
@@ -473,7 +733,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-08 09:29",
     "image": "https://www.eluniversal.com.mx/resizer/v2/K6AZ4PK6YFAUJPWOXKEMVNPIJ4.jpg?auth=6f4d3ab63c74ceba07695efb9f14d1e164b62cc199ade0584de2f42611419baa&smart=true&width=500",
-    "resumen": "'Que ninguna historia de abuso quede en el silencio': la Secretaría de las Mujeres ofrece apoyo institucional a Ximena Santaolalla. Laura Itzel Castillo, titular de la dependencia, refrendó a la autora el compromiso de acompañarla en el ejercicio de sus derechos."
+    "resumen": "'Que ninguna historia de abuso quede en el silencio': la Secretaría de las Mujeres ofrece apoyo institucional a Ximena Santaolalla. Laura Itzel Castillo, titular de la dependencia, refrendó a la autora el compromiso de acompañarla en el ejercicio de sus derechos.",
+    "title_en": "\"No story of abuse remains silent\" and Women's Secretariat offers institutional support to Ximena Santaolalla",
+    "summary_en": "Laura Itzel Castillo, the incumbent of the Unit, confirmed her commitment to accompany her with his rights",
+    "resumen_en": "The Women's Secretariat offers institutional support to Ximena Santaolalla. Laura Itzel Castillo, the incumbent of the Unit, supported her commitment to accompany her with his rights."
   },
   {
     "title": "Claudia Sheinbaum entregará patrullas en Mazatlán, Sinaloa",
@@ -483,7 +746,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 09:26",
     "image": "",
-    "resumen": "Claudia Sheinbaum entregará patrullas en Mazatlán, Sinaloa: durante su conferencia de prensa matutina, la presidenta informó que la tarde de este martes entregará patrullas en Mazatlán como parte de la estrategia de seguridad."
+    "resumen": "Claudia Sheinbaum entregará patrullas en Mazatlán, Sinaloa: durante su conferencia de prensa matutina, la presidenta informó que la tarde de este martes entregará patrullas en Mazatlán como parte de la estrategia de seguridad.",
+    "title_en": "Claudia Sheinbaum will conduct patrols at Mazatlan, Sinaloa",
+    "summary_en": "- During his usual morning press conference, Mexico's president, Claudia Sheinbaum Pardo, reported that she will conduct patrols at Mazatlan, Sinaloa, as part of his state security strategy on Tuesday afternoon. At the National Palace, Claudia Sheinbaum commented that she's evaluating his conference with...",
+    "resumen_en": "Claudia Sheinbaum will conduct patrols at Mazatlan, Sinaloa: during her morning press conference, the president reported that she will conduct patrols at Mazatlan on Tuesday afternoon as part of his security strategy."
   },
   {
     "title": "Horario para ver las nevadas en Plaza Mítikah en CDMX",
@@ -493,7 +759,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 09:23",
     "image": "https://www.eluniversal.com.mx/resizer/v2/KPUMTOYGCJGCPPINRCE4U57BR4.png?auth=eee3f94bb7ab76cef3f3789c5f839dd228306d2bb0986e6b105b30eb4c875e28&smart=true&width=500",
-    "resumen": "Horario para ver las nevadas en Plaza Mítikah en la CDMX: ¡aprovecha esa salida en familia! Plaza Mítikah se llena de nieve con estos shows de acceso gratis."
+    "resumen": "Horario para ver las nevadas en Plaza Mítikah en la CDMX: ¡aprovecha esa salida en familia! Plaza Mítikah se llena de nieve con estos shows de acceso gratis.",
+    "title_en": "Hours to see snow at Plaza Métikah at CDMX",
+    "summary_en": "Take care of that family leave! Piazza Mtitikah filled with snow with these free access shows",
+    "resumen_en": "The time to see the snow at Plaza Mítikah at the CDMX: Take advantage of that family exit! Piazza Mítikah is filled with snow with these free access shows."
   },
   {
     "title": "Abogados de los Farías Laguna solicitarán a Sheinbaum que Rafael Ojeda comparezca por caso de huachicol fiscal",
@@ -503,7 +772,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-08 09:18",
     "image": "https://www.infobae.com/resizer/v2/DWMW2J2HMZDKXDJAZW7ZWME3UM.jpg?auth=f740ba64515d1010fed1ddace3b9993bdaa598ee9cae189ccc021d7a3ddada4f&smart=true&width=1920&height=1080",
-    "resumen": "Los abogados de los Farías Laguna solicitarán a Sheinbaum que Rafael Ojeda comparezca por el caso de huachicol fiscal: el despacho que encabeza la defensa de los sobrinos del exfuncionario acusó que la corporación y la FGR se niegan a localizarlo para que rinda su declaración."
+    "resumen": "Los abogados de los Farías Laguna solicitarán a Sheinbaum que Rafael Ojeda comparezca por el caso de huachicol fiscal: el despacho que encabeza la defensa de los sobrinos del exfuncionario acusó que la corporación y la FGR se niegan a localizarlo para que rinda su declaración.",
+    "title_en": "Faria Laguna's lawyers will request Sheinbaum to have Rafael Ojeda appear for fiscal gain",
+    "summary_en": "The office leading up the defense of his former civil servants accused that the corporation and FGR refused to track him down to give up his statement",
+    "resumen_en": "The Faria Laguna lawyers will ask Sheinbaum to have Rafael Ojeda come up with his tax dubbing case: his office leading the defense of his former official's sobernines accused that his corporation and FGR refused to place him to give up his statement."
   },
   {
     "title": "Así estará el clima hoy en la CDMX; se prevé ambiente cálido por la tarde",
@@ -513,7 +785,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-08 09:11",
     "image": "https://www.eluniversal.com.mx/resizer/v2/64PADRZOTBEVBOANFYH5CLYVBM.jpg?auth=6850dce0402a7d476d740412d245b953a5d42fd8a54d2a6cc2331816b5d2460a&smart=true&width=500",
-    "resumen": "Así estará el clima hoy en la CDMX: se prevé ambiente cálido por la tarde, con temperaturas de hasta 11 grados Celsius durante la mañana y una máxima de 24 grados por la tarde, según Protección Civil."
+    "resumen": "Así estará el clima hoy en la CDMX: se prevé ambiente cálido por la tarde, con temperaturas de hasta 11 grados Celsius durante la mañana y una máxima de 24 grados por la tarde, según Protección Civil.",
+    "title_en": "That's how the climate will be today at the CDMX and we'll have a hot atmosphere in the afternoon.",
+    "summary_en": "Civil Protection challenges temperatures up to 11 degrees Celsius in the morning and up to 24 degrees in the afternoon",
+    "resumen_en": "That's how climate will be today at CDMX: hot atmosphere at an afternoon with temperatures up to 11 degrees Celsius and a maximum of 24 degrees at an afternoon, according to Civil Protection."
   },
   {
     "title": "Peso mexicano perfila cuarta caída consecutiva frente al dólar en espera del anuncio de la Fed",
@@ -523,7 +798,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 09:09",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/25/6b0712e267e11.webp",
-    "resumen": "El peso mexicano perfila su cuarta caída consecutiva frente al dólar en espera del anuncio de la Fed: el peso cae mientras el dólar recupera terreno tras dos sesiones con retrocesos, en el comienzo de la reunión de dos días de la Reserva Federal."
+    "resumen": "El peso mexicano perfila su cuarta caída consecutiva frente al dólar en espera del anuncio de la Fed: el peso cae mientras el dólar recupera terreno tras dos sesiones con retrocesos, en el comienzo de la reunión de dos días de la Reserva Federal.",
+    "title_en": "Mexican peso prints fourth consecutive fall against the dollar pending Fed's announcement",
+    "summary_en": "The weight goes down while the dollar regains ground after two retreations sessions at the start of the two-day meeting of the Fed.",
+    "resumen_en": "The Mexican peso prints its fourth consecutive fall against the dollar while awaiting Fed's announcement: the peso falls while the dollar regains ground after two retreations, at the start of the two-day meeting of the Federal Reserve."
   },
   {
     "title": "Humo de leña, un riesgo cotidiano en las cocinas de Yucatán",
@@ -533,7 +811,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 09:09",
     "image": "",
-    "resumen": "Humo de leña, un riesgo cotidiano en las cocinas de Yucatán: al llegar la hora del almuerzo, en pocos segundos, los ojos empiezan a arder en una cocina de Pixyah, por el humo del fogón de leña."
+    "resumen": "Humo de leña, un riesgo cotidiano en las cocinas de Yucatán: al llegar la hora del almuerzo, en pocos segundos, los ojos empiezan a arder en una cocina de Pixyah, por el humo del fogón de leña.",
+    "title_en": "Fuel smoke, a daily risk at Yucatan's kitchens",
+    "summary_en": "To doctor Claudia Erendra Vázquez Torres, after a doctor at Yucatan Autonomous University, after lunch, his eyes start to light up in a few seconds. In a Pixyah kitchen, the wood stove's smoke fills up space and sticks to walls, dark for years of use. For [...]",
+    "resumen_en": "Fumo of wood, a daily risk in Yucatan's kitchens: after lunch, in a few seconds, his eyes start to burn in a Pixyah kitchen, by the smoke of the wood stove."
   },
   {
     "title": "Arranca registro de la Tarjeta Rosa para mujeres de 25 a 48 años: cómo inscribirse para recibir 6 mil pesos",
@@ -543,7 +824,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-08 09:08",
     "image": "https://www.infobae.com/resizer/v2/XHXAWYPLZ5CBBK36V5ICW3M5SU.png?auth=45bdcdbee00f3e09d0a70602e242101b51dd62f3ab25f0341827eee87c3cf4ee&smart=true&width=2752&height=1536",
-    "resumen": "Arranca el registro de la Tarjeta Rosa para mujeres de 25 a 48 años: cómo inscribirse para recibir 6 mil pesos. El trámite es en línea, gratuito y cierra el 31 de diciembre."
+    "resumen": "Arranca el registro de la Tarjeta Rosa para mujeres de 25 a 48 años: cómo inscribirse para recibir 6 mil pesos. El trámite es en línea, gratuito y cierra el 31 de diciembre.",
+    "title_en": "Reregistration of the Pink Card for 25 to 48 year old women: how to sign up for 6 thousand pesos",
+    "summary_en": "The procedure is online, free and closed on 31 December",
+    "resumen_en": "The registration of the Pink Card for women from 25 to 48 years old starts: how to sign up for 6 thousand pesos. The procedure is online, free and closed on 31 December."
   },
   {
     "title": "Salario mínimo: la vez que Peña Nieto celebró un aumento de 8 pesos y aseguró que “No era un ajuste menor”",
@@ -553,7 +837,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 09:06",
     "image": "https://www.infobae.com/resizer/v2/HF6U6SY6WNAJRCQEV2JVH7GEGY.jpg?auth=b130043c813d1d77370ed33d42df21c410be7d4a76b8013bc5df8c6a24bfafaf&smart=true&width=2350&height=1679",
-    "resumen": "Salario mínimo: la vez que Peña Nieto celebró un aumento de 8 pesos y aseguró que 'No era un ajuste menor'. La decisión de Enrique Peña Nieto elevó la remuneración de $80.04 a $88.36, con 10.4%, mientras la administración actual proyecta una recuperación real acumulada de 173% desde 2018 al descontar la inflación."
+    "resumen": "Salario mínimo: la vez que Peña Nieto celebró un aumento de 8 pesos y aseguró que 'No era un ajuste menor'. La decisión de Enrique Peña Nieto elevó la remuneración de $80.04 a $88.36, con 10.4%, mientras la administración actual proyecta una recuperación real acumulada de 173% desde 2018 al descontar la inflación.",
+    "title_en": "Minimum wage: The time Peña Nieto held an 8 pesos increase and stated that \"It was not a minor setting\"",
+    "summary_en": "Enrique Peña Nieto's decision increased his pay from $80.04 to $88.36 with 10.4% while today's administration projects an actual collection recovery of 173% since 2018 as inflation declined",
+    "resumen_en": "Minimum wage: The time Peña Nieto held an 8 pesos increase and stated that 'It was not a minor adjustment'. Enrique Peña Nieto's decision increased his pay from $80.04 to $88.36 with 10.4% while the current administration projects a real recovery of 173% since 2018 as inflation declined."
   },
   {
     "title": "Corredores logísticos del Valle de México redefinen el valor del suelo industrial",
@@ -563,7 +850,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 09:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/10/08/6705f9978bbfe.jpeg",
-    "resumen": "Los corredores logísticos del Valle de México redefinen el valor del suelo industrial: la expansión hacia el AIFA atrae inversiones, pero la disponibilidad de agua, energía, infraestructura y permisos determina la viabilidad de los terrenos para uso industrial."
+    "resumen": "Los corredores logísticos del Valle de México redefinen el valor del suelo industrial: la expansión hacia el AIFA atrae inversiones, pero la disponibilidad de agua, energía, infraestructura y permisos determina la viabilidad de los terrenos para uso industrial.",
+    "title_en": "Redefining the value of the industrial soil",
+    "summary_en": "The expansion to Aifa attracts investment but the availability of water, energy, infrastructure and permits determines the viability of the lands for industrial use",
+    "resumen_en": "The logistics corridors of the Valle de México redefine the value of the industrial soil: the expansion to AIFA attracts investments but the availability of water, energy, infrastructure and permits determines the viability of the lands for industrial use."
   },
   {
     "title": "10 cantinas de la CDMX para comer rico, brindar y despedir el año entre amigos",
@@ -573,7 +863,9 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 09:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b171a1f69471.jpeg",
-    "resumen": "10 cantinas de la CDMX para comer rico, brindar y despedir el año entre amigos: del brindis de la oficina a la última comida entre amigos, estas cantinas reúnen cocina de sazón casero, botanas para compartir y barras con historia."
+    "resumen": "10 cantinas de la CDMX para comer rico, brindar y despedir el año entre amigos: del brindis de la oficina a la última comida entre amigos, estas cantinas reúnen cocina de sazón casero, botanas para compartir y barras con historia.",
+    "title_en": "10 CDMX canteens to eat rich, toast and say goodbye to friends",
+    "summary_en": "From the office's toast to the final food with friends, these canteens from Mexico City gather homemade time cuisine, share and bars with history."
   },
   {
     "title": "Tu tele Samsung ahora puede tener Instagram: así funciona la aplicación para ver Reels y Stories",
@@ -583,7 +875,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Tecnología",
     "date": "2026-12-08 09:00",
     "image": "",
-    "resumen": "Tu tele Samsung ahora puede tener Instagram: así funciona la aplicación para ver Reels y Stories. Es oficial: Instagram for TV llega a los televisores de Samsung en México, con una aplicación para pantallas para ver contenido."
+    "resumen": "Tu tele Samsung ahora puede tener Instagram: así funciona la aplicación para ver Reels y Stories. Es oficial: Instagram for TV llega a los televisores de Samsung en México, con una aplicación para pantallas para ver contenido.",
+    "title_en": "Your Samsung TV can now have Instagram: so the application works to watch Reels and Stories",
+    "summary_en": "It's official: Instagram for TV arrives at Samsung's television stations in Mexico. One of the most popular social networks at last has its application for screens with the aim of offering a new place to see content of creators, stories, photos and new experiences. According to the company, this version will be ideal for viewing content with all...",
+    "resumen_en": "Your Samsung TV can now have Instagram: That's how the app works to watch Reels and Stories. It's official: Instagram for TV arrives at Samsung TVs in Mexico with an application for screens to watch content."
   },
   {
     "title": "Exportaciones e Inversión Extranjera consolidan el crecimiento económico de San Luis Potosí",
@@ -593,7 +888,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 08:58",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b181acd6f307.jpeg",
-    "resumen": "Las exportaciones y la inversión extranjera consolidan el crecimiento económico de San Luis Potosí: la Secretaría General de Gobierno destacó que las condiciones de seguridad, gobernabilidad y paz social han generado confianza para la llegada de nuevas inversiones y oportunidades de desarrollo."
+    "resumen": "Las exportaciones y la inversión extranjera consolidan el crecimiento económico de San Luis Potosí: la Secretaría General de Gobierno destacó que las condiciones de seguridad, gobernabilidad y paz social han generado confianza para la llegada de nuevas inversiones y oportunidades de desarrollo.",
+    "title_en": "Exports and Foreign Investment consolidate the economic growth of San Luis Potosí",
+    "summary_en": "The General Secretariat of Government emphasized that security, governance and social peace have generated confidence for new investment and development opportunities.",
+    "resumen_en": "Exports and foreign investment consolidate the economic growth of San Luis Potosí: the General Secretariat of Government emphasized that conditions of security, governance and social peace have generated confidence for new investment and development opportunities."
   },
   {
     "title": "Lionel Messi alaba el nivel de la Liga MX; \"Son equipos grandes\"",
@@ -603,7 +901,9 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-08 08:57",
     "image": "https://www.eluniversal.com.mx/resizer/v2/P4JPNQHNFZBJLFW6ONYNJD3H4A.jpg?auth=48c2f9d29f2f8e21b23d55f92beb8fe91f1d1a100d9639509b42dcc66979f3c0&smart=true&width=500",
-    "resumen": "Lionel Messi alaba el nivel de la Liga MX: 'Son equipos grandes'."
+    "resumen": "Lionel Messi alaba el nivel de la Liga MX: 'Son equipos grandes'.",
+    "title_en": "Lionel Messi praises MX League level, \"They're big teams\"",
+    "resumen_en": "Lionel Messi praises MX League level: 'They're big teams'."
   },
   {
     "title": "Changan Eado Plus HEV 2027 llega a México: un híbrido que rebasa por poco los 500,000 pesos",
@@ -613,7 +913,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 08:54",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b1819cde581a.jpeg",
-    "resumen": "El Changan Eado Plus HEV 2027 llega a México: un híbrido que rebasa por poco los 500,000 pesos. El sedán híbrido estrena facelift y llega con mucho más equipo de conectividad, confort y asistencias a la conducción."
+    "resumen": "El Changan Eado Plus HEV 2027 llega a México: un híbrido que rebasa por poco los 500,000 pesos. El sedán híbrido estrena facelift y llega con mucho más equipo de conectividad, confort y asistencias a la conducción.",
+    "title_en": "Changan Eado Plus HEV 2027 arrives in Mexico: a hybrids that barely exceed 500,000 pesos",
+    "summary_en": "The hybrid sedan premiere facelift and arrives with far more equipment of connectivity, comfort and care to conduct.",
+    "resumen_en": "The Changan Eado Plus HEV 2027 arrives in Mexico: a hybrid that barely outweighs 500,000 pesos. The hybrid sedan premiere facelift and arrives with far more equipment of connectivity, comfort and care to conduct."
   },
   {
     "title": "Maldita Vecindad celebrará su tradicional posada con dos conciertos en CDMX: fecha, lugar y dónde comprar boletos",
@@ -622,7 +925,9 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/maldita-vecindad-celebrara-su-tradicional-posada-con-dos-conciertos-en-cdmx-fecha-lugar-y-donde-comprar-boletos/",
     "category": "Estados",
     "date": "2026-12-08 08:51",
-    "image": "https://www.infobae.com/resizer/v2/I3AR5NCN45BB7M2537OJUK6JSM.jpg?auth=becb36b0a8602dbe9ed833611fbd15c0d59cfd01153bdb6be9491910d5d6ef39&smart=true&width=1280&height=816"
+    "image": "https://www.infobae.com/resizer/v2/I3AR5NCN45BB7M2537OJUK6JSM.jpg?auth=becb36b0a8602dbe9ed833611fbd15c0d59cfd01153bdb6be9491910d5d6ef39&smart=true&width=1280&height=816",
+    "title_en": "Fuckin 'Neighbourhood will hold his traditional Posada with two concerts at CDMX: date, place and place to buy tickets",
+    "summary_en": "The iconic band will open up two spaces for its fans to enjoy their great success before the end of 2026"
   },
   {
     "title": "Beca Benito Juárez 2026: quién cobra su dinero hoy 8 y mañana 9 de diciembre",
@@ -631,7 +936,9 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/beca-benito-juarez-2026-quien-cobra-su-dinero-hoy-9-y-manana-9-de-diciembre/",
     "category": "Nación",
     "date": "2026-12-08 08:43",
-    "image": "https://www.infobae.com/resizer/v2/GZYBWA2RPZGGFFQ7ITZB7XDPY4.jpg?auth=f73573755b77cfbecf25c7c8d8caefff4aa2a8deaa24991c3bc21892d60ca0fb&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/GZYBWA2RPZGGFFQ7ITZB7XDPY4.jpg?auth=f73573755b77cfbecf25c7c8d8caefff4aa2a8deaa24991c3bc21892d60ca0fb&smart=true&width=1920&height=1080",
+    "title_en": "Beast Benito Juárez 2026: who charges his money today and tomorrow 9 December",
+    "summary_en": "Payments for continuity students began last Monday"
   },
   {
     "title": "Panteón Rococó pierde batalla legal ante la SCJN a semanas de su último show: tendrá que pagar más de 11 millones",
@@ -640,7 +947,9 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/panteon-rococo-pierde-batalla-legal-ante-la-scjn-a-semanas-de-su-ultimo-show-tendra-que-pagar-mas-de-11-millones/",
     "category": "Cultura",
     "date": "2026-12-08 08:41",
-    "image": "https://www.infobae.com/resizer/v2/DAXP4HR6KRERBAKHEXOHSKCU3U.jpg?auth=22e9a3e0f3eeac387d231e9386ce73bb0510ed24e6e8a476d14152fa58efe40f&smart=true&width=2970&height=1820"
+    "image": "https://www.infobae.com/resizer/v2/DAXP4HR6KRERBAKHEXOHSKCU3U.jpg?auth=22e9a3e0f3eeac387d231e9386ce73bb0510ed24e6e8a476d14152fa58efe40f&smart=true&width=2970&height=1820",
+    "title_en": "Pantheon Rococó loses his legal battle with the SCJN a few weeks after his last show: will have to pay more than 11 million",
+    "summary_en": "The SCJN gave its final decision forcing Panteón Rococo to pay more than 11.6 million pesos to his former drummer Hirare Paniagua, weeks after the concert with which the band will close its 30-year tour"
   },
   {
     "title": "Localizan sin vida a turista que fue arrastrado por la corriente en playa de Sinaloa; rescatan a otros seis",
@@ -649,7 +958,9 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/estados/localizan-sin-vida-a-turista-que-fue-arrastrado-por-la-corriente-en-playa-de-sinaloa-rescatan-a-otros-seis/",
     "category": "Estados",
     "date": "2026-12-08 08:40",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/2JXFAUE2FNE5PDBWV2NINM2ZUI.jpg?auth=4309ab2c20b34504dedf754d44e85f810cd02f9750c2926cf656332c494393a6&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/2JXFAUE2FNE5PDBWV2NINM2ZUI.jpg?auth=4309ab2c20b34504dedf754d44e85f810cd02f9750c2926cf656332c494393a6&smart=true&width=500",
+    "title_en": "They have found homeless a tourist who was dragged by the stream at Sinaloa beach and rescued another 6",
+    "summary_en": "Bruno \"N\" was trapped in an area of rocks at sacbalos square 2"
   },
   {
     "title": "Carlos Slim fija postura sobre el alza al salario mínimo y el crecimiento económico",
@@ -658,7 +969,9 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/carlos-slim-fija-postura-sobre-el-alza-al-salario-minimo-y-el-crecimiento-economico/",
     "category": "Economía",
     "date": "2026-12-08 08:40",
-    "image": "https://www.infobae.com/resizer/v2/EHT5UPP4DRBQ5EIOASX3QXGM74.jpg?auth=4d62d6cf1b4b50be67328d1ff49b041ede25ccbf89dabff4faaf7486e7935003&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/EHT5UPP4DRBQ5EIOASX3QXGM74.jpg?auth=4d62d6cf1b4b50be67328d1ff49b041ede25ccbf89dabff4faaf7486e7935003&smart=true&width=1920&height=1080",
+    "title_en": "Carlos Slim lays his posture on rising to minimum wage and economic growth",
+    "summary_en": "Mexico's richest man met with President Cluadia Sheinbaum a few days ago and shows constant support for his government"
   },
   {
     "title": "Más inversión inmobiliaria, menos acceso a la vivienda: el problema que crece en CDMX",
@@ -667,7 +980,9 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/mas-inversion-inmobiliaria-menos-acceso-a-la-vivienda-el-problema-que-crece-en-cdmx/",
     "category": "Estados",
     "date": "2026-12-08 08:40",
-    "image": "https://www.infobae.com/resizer/v2/QFOL4V35WVERNLXZXYQ45V4CDQ.jpg?auth=f71c78d8e69702e11e29c508df5bfb9ef1aab07f8023b59bfc86b8ef6198e664&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/QFOL4V35WVERNLXZXYQ45V4CDQ.jpg?auth=f71c78d8e69702e11e29c508df5bfb9ef1aab07f8023b59bfc86b8ef6198e664&smart=true&width=1920&height=1080",
+    "title_en": "More real estate investment, less access to housing: the problem growing at CDMX",
+    "summary_en": "According to 2023 figures, for the previous two decades, the CDMX had an average of 23,000 low-income households every year as a result of housing increases."
   },
   {
     "title": "¡Que vuelva a brillar ‘El Sol’! Luis Miguel anuncia conciertos en México: Fechas, sedes, preventa y más",
@@ -681,57 +996,6 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Reshine The Sun! Luis Miguel Announces concerts in Mexico: Dates, headquarters, challenges and more",
     "summary_en": "Luis Miguel revealed clues about his Tour 2027 but finally revealed his first details of his concerts in Mexico.",
     "resumen_en": "Luis Miguel finally revealed his first details of his concerts in Mexico as part of his 2027 tour: dates, headquarters and challenges so that his fans will not stay outside of his return to the Sun."
-  },
-  {
-    "title": "Presión de Trump y reportaje del Financial Times forzaron la detención de alcaldesa de Valle de Bravo, asegura Riva Palacio",
-    "summary": "El columnista Raymundo Riva Palacio asegura que las administraciones de López Obrador y Claudia Sheinbaum toleraron la expansión de La Nueva Familia Michoacana en el Estado de México a cambio de rentabilidad electoral, hasta que la exhibición mediática en Londres obligó a actuar",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/presion-de-trump-y-reportaje-del-financial-times-forzaron-la-detencion-de-alcaldesa-de-valle-de-bravo-asegura-riva-palacio/",
-    "category": "Estados",
-    "date": "2026-12-08 08:36",
-    "image": "https://www.infobae.com/resizer/v2/GYY3O3VXHBCIVO7HU5UVFDSBI4.png?auth=97b790db23bfca55c0b35438a782751a60d9da4725aee20139c0e3218c1e3123&smart=true&width=1536&height=1024"
-  },
-  {
-    "title": "Saskia Niño de Rivera apoya a Mariana Rodríguez tras buscar la gubernatura de Nuevo León",
-    "summary": "La activista y escritora compartió un emotivo mensaje en Instagram para celebrar la decisión política de su amiga",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/saskia-nino-de-rivera-apoya-a-mariana-rodriguez-tras-buscar-la-gubernatura-de-nuevo-leon/",
-    "category": "Estados",
-    "date": "2026-12-08 08:32",
-    "image": "https://www.infobae.com/resizer/v2/YQYH4DRBDVGUTOAIXNHUAMEDE4.jpg?auth=e6e9e1d3e4bf70bb5375ff64b3f899710c89112a1846685dab65943f318fff16&smart=true&width=1920&height=1080"
-  },
-  {
-    "title": "¿Cuántas personas ya murieron por Covid-19 en Yucatán y México?",
-    "summary": "Conoce cuántas personas ya murieron por Covid-19 en Yucatán y en los demás estados de México desde el año 2020, según el Inegi y la SSA.",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/merida/2026/12/08/cuantas-personas-ya-murieron-por-covid-19-en-yucatan-y-mexico.html",
-    "category": "Estados",
-    "date": "2026-12-08 08:30",
-    "image": "",
-    "title_en": "How many people have been killed by Covid-19 in Yucatan and Mexico?",
-    "summary_en": "He knows how many people have been killed by Covid-19 in Yucatan and other states of Mexico since 2020, according to Inegi and SSA."
-  },
-  {
-    "title": "Sheinbaum alista entrega de patrullas en Sinaloa; evalúa mañanera en el C5 carretero",
-    "summary": "El C5 Carretero de la Secretaría de Seguridad fue recientemente inaugurado en CDMX",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-alista-entrega-de-patrullas-en-sinaloa-evalua-mananera-en-el-c5-carretero/",
-    "category": "Estados",
-    "date": "2026-12-08 08:24",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/6VYU6GPKQFG6JESQU3WSFAVQHU.jpg?auth=f6309db06c9402db633c2e7113fbd2b36c3365bcaffdb0b97453f348a4efc5ea&smart=true&width=500",
-    "title_en": "Sheinbaum Realist's conduct of patrols at Sinaloa and evaluating mornings at C5 Reel",
-    "summary_en": "The C5 Reel of the Security Secretariat was recently inaugurated at CDMX"
-  },
-  {
-    "title": "Vinculan a proceso a exgobernador Ángel Aguirre por trata de personas; queda preso en el Altiplano",
-    "summary": "Al exgobernador de Guerrero se le acusa de reclutar a 6 mujeres indígenas para su servicio doméstico",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/vinculan-a-proceso-a-exgobernador-angel-aguirre-por-trata-de-personas-queda-preso-en-el-altiplano/",
-    "category": "Estados",
-    "date": "2026-12-08 08:20",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/HFPSRC3VGNF3DB6KQI5ZQHRNUM.jpg?auth=83cdb997e99c2f402c99c749f86e66f9aaa2725a5fa61f1c7e59d759a9d10ba4&smart=true&width=500",
-    "title_en": "Reunited with former Governor Ángel Aguirre for human trafficking and imprisoned at the Altiplano",
-    "summary_en": "The former Governor of Guerrero was accused of recruiting 6 indigenous women for his domestic service"
   },
   {
     "title": "Incidente grave en AICM y AIFA: Aeronaves, cerca de colisionar por fallas en control de tránsito aéreo",
@@ -767,17 +1031,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "\"The First of The Economist\" concentrates the most important notes of the paper's cover with the context and analysis that mark the economic agenda of the day."
   },
   {
-    "title": "Calor y menos lluvias para la Península de Yucatán previo a la llegada del frente frío número 11",
-    "summary": "MÉRIDA, Yucatán.— El Centro Hidrometeorológico Regional “Mérida”, del Organismo de Cuenca Península de Yucatán, emite este martes, 8 de diciembre de 2026 el aviso número 342 sobre el pronóstico meteorológico, para la Península de Yucatán durante las próximas 24 horas. El potencial de tormentas disminuirá significativamente para este martes, sin…",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/yucatan/2026/12/08/calor-y-menos-lluvias-para-la-peninsula-de-yucatan-previo-a-la-llegada-del-frente-frio-numero-11.html",
-    "category": "Estados",
-    "date": "2026-12-08 07:55",
-    "image": "",
-    "title_en": "Heat and less rain for Yucatan Peninsula prior to cold front arrival number 11",
-    "summary_en": "MÉRIDA, Yucatan. - The Regional Hydrometeorological Centre \"Mérida,\" of the Yucatan Peninsula Basin Agency, issue on Tuesday, 8 December 2026 the notice number 342 about the weather prognosis for the Yucatan Peninsula for the next 24 hours. The potential for storms will decline significantly by Tuesday, without..."
-  },
-  {
     "title": "Alexandria Ocasio-Cortez afirma que se presentará como candidata al Senado de EU en 2028",
     "summary": "La congresista demócrata Alexandria Ocasio-Cortez declaró este martes que tiene la intención de presentarse como candidata al Senado de Estados Unidos en 2028, después de que el líder demócrata en la Cámara alta, Chuck Schumer, anunciara que no se presentará a la reelección.",
     "source": "El Economista",
@@ -808,66 +1061,6 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 07:25",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/i_a-PzVobSH9FfFBqiYT_E6ohmE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/X5HX6RSAYFDSHJBIQFJ55XUS5M.jpg",
     "title_en": "How to increase wages in a general and continuous manner"
-  },
-  {
-    "title": "IMPI busca impulsar la comercialización de productos regionales",
-    "summary": "El primer Festival México: Herencia y Origen reunirá a 600 productores de 29 entidades del país que cuentan con productos con denominación de origen e indicación geográfica.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/estados/impi-busca-impulsar-comercializacion-productos-regionales-20261208-847758.html",
-    "category": "Cultura",
-    "date": "2026-12-08 07:05",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2021/07/20/66e9613db2e87.jpeg",
-    "title_en": "IMPI aims to boost the marketing of regional products",
-    "summary_en": "The first Mexico Festival: Heritage and Origin will bring together 600 producers from 29 countries with products with a name and geographical indication."
-  },
-  {
-    "title": "Salario mínimo: ¿cómo pueden las mipymes absorber el aumento sin perder rentabilidad?",
-    "summary": "Para las mipymes, el reto será ajustar sus gastos y mejorar la productividad sin comprometer sus márgenes de rentabilidad.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/el-empresario/salario-minimo-2027-mipymes-absorber-aumento-perder-rentabilidad-20261208-847753.html",
-    "category": "Economía",
-    "date": "2026-12-08 07:05",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/08/31/6a9627b987a39.jpeg",
-    "summary_en": "The challenge for SMEs will be to adapt their spending and improve productivity without compromising their profitability margins."
-  },
-  {
-    "title": "Pymes necesitan créditos, incentivos y menos regulación ante el alza al salario mínimo: Canacintra",
-    "summary": "Canacintra advierte que el incremento salarial puede presionar la rentabilidad de las pymes y pide financiamiento, estímulos fiscales y medidas para fortalecer su productividad.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/el-empresario/pymes-necesitan-creditos-incentivos-regulacion-alza-salario-minimo-canacintra-20261208-847806.html",
-    "category": "Economía",
-    "date": "2026-12-08 07:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/17/6afbf69acfdb5.jpeg",
-    "resumen": "Nadie discute que los trabajadores mexicanos merecen ganar mejor. El aumento al salario mínimo, de 10.5 por ciento en la zona general y de 5 por ciento en la Zona Libre de la Frontera Norte, es una buena noticia para millones de familias. Pero detrás de ese anuncio hay una pregunta que no se puede esquivar: ¿cómo van a pagar las pequeñas y medianas empresas un sueldo más alto si ya operan al límite? Esa es la advertencia que lanza la Cámara Nacional de la Industria de Transformación, Canacintra, y suena con fuerza porque las pymes son las que sostienen la mayor parte del empleo formal en el país.\n\nLa presidenta de Canacintra, María de Lourdes Medina Ortega, lo dice sin rodeos: las pymes enfrentan una sobrerregulación que, sumada al incremento salarial, puede limitar su capacidad para mantener sus operaciones y cumplir con sus obligaciones. No es un rechazo al aumento, sino un llamado a acompañarlo con herramientas reales. La Cámara pide acceso a créditos con tasas bajas, sobre todo a través de la banca de desarrollo, para que los negocios puedan cumplir con las normas, invertir y crecer sin comprometer su rentabilidad. Pide también piso parejo frente a una carga regulatoria que asfixia a los más chicos mientras los grandes tienen margen para absorberla.\n\nEl problema tiene varias caras. La mayoría de las empresas industriales formales ya paga salarios por encima del mínimo, pero los aumentos acelerados van comprimiendo la diferencia entre los sueldos y presionan los costos laborales. Como explica Medina Ortega, reconocer a cada colaborador es indispensable, porque si no lo hace una empresa, otra le ofrecerá un salario similar. La competencia por los trabajadores es real, y sostenerla exige productividad, no solo buenas intenciones. Por eso Canacintra propone instalar mesas de trabajo en el marco del Comité Nacional de Productividad, con gobierno, empresarios, trabajadores y especialistas, para vincular la política salarial con incentivos a la productividad, la inversión, la innovación y la generación de empleo.\n\nEntre las medidas que plantea la Cámara están los estímulos fiscales para las empresas que generen nuevas plazas, los apoyos para formalizar negocios y una agenda que conecte el aumento salarial con mayor eficiencia en los procesos productivos. La idea de fondo es sencilla y poderosa: mejores salarios y más empleo formal deben avanzar de la mano. No basta con subir los ingresos si las empresas no tienen las condiciones económicas, productivas, de capacitación y de financiamiento para sostenerlos. El aumento al mínimo puede ser el inicio de una historia de justicia laboral, pero solo si las pymes, que son la columna vertebral de la economía, reciben el acompañamiento que necesitan para no romperse en el intento.",
-    "title_en": "Pymes require credit, incentives and less regulation as minimum wage increases: Canacintra",
-    "summary_en": "He warns that wage increases can put an end to SMEs and demand financing, fiscal incentives and measures to strengthen their productivity.",
-    "resumen_en": "Nobody argue that Mexican workers deserve better gain. The increase to the minimum wage of 10.5% in the general area and 5% in the Free Zone of the North border are good news for millions of families. But behind that announcement there's a question that cannot be danced: how are small and medium-sized enterprises going to pay a higher salary if they have been at their disposal? That's the warning from the National Chamber of Transformation Industry, Canacintra, and that sounds strong because SMEs are the ones that support most formal employment in the country.\n\nThe president of Canacintra, María de Lourdes Medina Ortega, says quite simply: SMEs face overregulation that, coupled with an increase in wages, can restrict their ability to maintain their operations and fulfill their obligations. It's not a rejection of an increase, but a call to accompany with real tools. The House called for low-tax credit, especially through development banks, so that businesses could meet standards, invest and grow without compromising their profitability. He also asks for an equal floor with a regulatory burden that asphyxiates the children while the big have room to absorb them.\n\nThe problem has several faces. Most formal industrial companies have already paid more than a minimum but accelerated increases have been compressing the pay difference and pressuring labour costs. As Medina Ortega explains, recognizing every collaborator is vital, because if a company doesn't do so, another will give him a similar salary. Competition for workers was real and sustained required productivity, and not just good intentions. That's why Canacintra propose to set up jobs under the National Productivity Committee with government, entrepreneurs, workers and specialists to link wage policy with incentives to productivity, investment, innovation and employment generation.\n\nThe measures put forward by the House include fiscal incentives for companies that generate new jobs, support for formalizing businesses and an agenda that links wage increases more effectively in production processes. The bottom line is simple and powerful: better wages and more formal jobs have to come up with them. It isn't enough to raise income if businesses do not have economic, production, training and financial conditions to sustain them. The minimum gain can be the start of a history of labour justice, but only if SMEs, that are the backbone of the economy, get the accompaniment they need to avoid breaking their attempt."
-  },
-  {
-    "title": "Edomex proyecta 11 obras públicas por más de 500 millones de pesos para el 2027",
-    "summary": "Estas acciones en materia de infraestructura se suman a las más de 100 obras que la dependencia ha realizado en lo que va de la administración en 78 municipios del Estado de México.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/estados/edomex-proyecta-11-obras-publicas-500-millones-pesos-20261208-847754.html",
-    "category": "Estados",
-    "date": "2026-12-08 07:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/08/18/6a84e5d7db3e0.webp",
-    "resumen": "El Estado de México no para de construir. Para cerrar el 2026, declarado el Año de las Obras en Edomex, el gobierno de la gobernadora Delfina Gómez Álvarez puso en marcha un nuevo paquete de 15 proyectos con una inversión aproximada de 410 millones de pesos, y ya tiene la mira puesta en el año que viene: para iniciar el 2027 se proyectan 11 obras públicas más, con una inversión prevista de más de 500 millones de pesos. No es un anuncio menor: es la confirmación de que la infraestructura se convirtió en una de las apuestas centrales de esta administración.\n\nEl anuncio lo hizo Carlos Maza Lara, secretario de Desarrollo Urbano e Infraestructura, durante la entrega de reconocimientos que la Cámara Mexicana de la Industria de la Construcción, delegación Estado de México, otorga a integrantes destacados del gremio. Los recursos del nuevo paquete se destinarán a la construcción y rehabilitación de unidades deportivas, centros históricos, plazas municipales, mercados y centros culturales, es decir, a los espacios donde la vida comunitaria ocurre todos los días. No se trata solo de concreto y varilla, sino de los lugares donde las familias se encuentran, los jóvenes hacen deporte, los comerciantes venden y los barrios se reconocen.\n\nEstas obras se suman a un balance que ya es considerable: más de 100 obras realizadas en lo que va de la administración, en 78 municipios de la entidad. Para un estado tan grande y tan desigual como el mexiquense, llevar infraestructura a tantos municipios significa acercar servicios y oportunidades a comunidades que durante años vieron pasar las inversiones de largo. Cada unidad deportiva rehabilitada o cada plaza renovada cambia la vida cotidiana de quienes viven alrededor.\n\nLa ceremonia también sirvió para reconocer a quienes hacen posible estas obras. El ingeniero José Ramón Ontiveros Luna recibió el premio Empresario Constructor, y la empresa Coconal fue distinguida con la Obra Mexiquense por la ampliación de la Autopista Toluca-Zitácuaro y su ramal a Valle de Bravo, una vía clave para conectar el centro del estado con uno de sus destinos turísticos más queridos. Con el 2026 cerrando fuerte y el 2027 ya proyectado, el mensaje del gobierno mexiquense es claro: la obra pública no es un gasto, es la forma de dejar huella en los municipios y de construir, literalmente, el estado que viene.\nY hay un detalle que no hay que pasar por alto: detrás de cada obra hay empleo. La construcción es uno de los sectores que más manos ocupa en el Estado de México, y cada proyecto nuevo significa albañiles, ingenieros, proveedores y comercios locales que se mueven. Por eso la Cámara Mexicana de la Industria de la Construcción tiene un papel tan relevante en estos anuncios, y por eso los reconocimientos a empresarios y empresas del gremio no son un mero acto protocolario: son el reconocimiento a quienes ejecutan, con sus cuadrillas y su maquinaria, lo que el gobierno proyecta en papel. Cuando la obra pública funciona, funciona para todos: para el municipio que estrena plaza, para el constructor que contrata gente y para el vecino que por fin tiene una unidad deportiva digna cerca de su casa.",
-    "title_en": "Edomex projects 11 public works for more than 500 million pesos by 2027",
-    "summary_en": "These actions with regard to infrastructure are added to more than 100 works that have been undertaken by the Unit as far as the administration goes in 78 municipalities of the State of Mexico.",
-    "resumen_en": "The state of Mexico keeps building. To close 2026, declared the Year of Works at Edomex, the government of Governor Delfina Gómez Alvarez put into place a new package of 15 projects with an investment of about 410 million pesos and have been put into place next year: to start 2027 more public works are planned with an intended investment of more than 500 million pesos. It's not a minor announcement: it's confirmation that the infrastructure became one of this administration's central bets.\n\nThe announcement was made by Carlos Maza Lara, Secretary of Urban Development and Infrastructure, while giving them recognition that the Mexican House of Building Industry, the State of Mexico delegation, grants to outstanding members of the guild. The resources of the new package will be dedicated to the construction and rehabilitation of sports units, historic centers, town squares, markets and cultural centers, that is, to spaces where community life occurs every day. It's not just about concrete and stick, but about place where families meet, youth do sports, traders sell and neighborhoods are recognized.\n\nThese works are added to an already considerable balance: more than 100 works performed as far as the administration goes, in 78 municipalities of the entity. For a state as large and as unequal as the Mexiquense, bringing infrastructure to so many municipalities means bringing services and opportunities to communities that have been watching long-term investments for years. Each restored sports unit or every renewed square changes the daily lives of those living around them.\n\nThe ceremony also served to recognize those who make these works possible. The engineer José Ramón Ontiveros Luna received an Enterprise Constructor Award and the company Coconal was distinguished with the Mexiquense Company with the extension of the Toluca-Zitácuaro Highway and its ramal to Valle de Bravo, a key way to connect the centre of the state with one of its most popular tourist destinations. With 2026 closing strong and 2027 already projected, the message from the Mexiquense government is clear: public work isn't an expense, it's how to leave a mark on municipalities and how to literally build the state that's coming.\nAnd there's a detail that we don't have to ignore: after every play there's jobs. Construction is one of the most powerful sectors in Mexico and each new project means masons, engineers, providers and local businesses that move. That's why the Mexican Chamber of Building Industry has an important role to play in these commercials, and that's why the recognition of businesses and companies of the guild isn't just a protocolary act: they're recognition to those who run with their gangs and machinery what the government projects on paper. When public work works, it works for all: for the town that premiere square, for the builder that contracts people and for the neighbor that finally has a decent sports unit close to his house."
-  },
-  {
-    "title": "Audi RS5 Avant 2026: la prueba de que las vagonetas pueden ser lo mejor que el mundo automotriz ofrece",
-    "summary": "Manejamos el Audi RS5 Avant, el primer RS híbrido enchufable de la marca. Tiene 639 hp, hace el 0 a 100 km/h en 3.6 segundos, ofrece un modo derrape y cuesta desde 2.3 millones de pesos. Te contamos por qué nos enamoró y cuál es su punto débil.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/autos/audi-rs5-avant-2026-prueba-hibrido-enchufable-precio-20261208-847726.html",
-    "category": "Economía",
-    "date": "2026-12-08 07:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b172fd77e3c1.jpeg",
-    "resumen": "Hay autos que se manejan y autos que se recuerdan para siempre, y el Audi RS5 Avant 2026 pertenece a la segunda categoría. Es el primer RS híbrido enchufable de la marca, una vagoneta que demuestra que la electrificación no llegó para apagar la emoción, sino para multiplicarla. Con 639 caballos de fuerza, acelera de 0 a 100 kilómetros por hora en solo 3.6 segundos y alcanza hasta 285 kilómetros por hora, cifras de superauto en una carrocería familiar que además puede recorrer hasta 84 kilómetros en modo totalmente eléctrico.\n\nBajo el cofre vive la fórmula de su poder: un motor V6 biturbo de 2.9 litros que por sí solo genera 510 caballos, apoyado por un motor eléctrico de 174 caballos conectado directamente a la transmisión. Juntos entregan 639 caballos y 608 libras-pie de torque, administrados por una caja automática Tiptronic de ocho velocidades y la icónica tracción quattro, con flecha y diferenciales tradicionales que controlan ambos ejes. La batería de 25.9 kWh es la que permite esos 84 kilómetros eléctricos, suficientes para moverse por la ciudad sin gastar una gota de gasolina. Todo esto en un auto que pesa 2,370 kilos y que, aun así, se mueve con una agilidad sorprendente.\n\nPero las cifras son solo la mitad de la historia. Quien la manejó describe una experiencia en otro nivel: una aceleración casi tan brutal como la de un auto eléctrico, una suspensión adaptativa de alto desempeño que limita el balanceo de la carrocería y se ajusta al camino en cuestión de milisegundos. En modo Comfort, aun con rines gigantes de 21 pulgadas, se puede vivir en la ciudad con un buen nivel de comodidad, más cercana a un A5 común que a un superdeportivo. Pero basta activar el modo RS Sport o el RS Individual para que todo cambie: la suspensión se vuelve tan rígida que su lugar natural es el circuito o una carretera sin baches, con una firmeza digna de un auto de carreras.\n\nLa tracción también esconde un as bajo la manga: el sistema Dynamic Torque Control dosifica el torque a cada rueda trasera en milésimas de segundo, ya sea para mantener la estabilidad y ayudar a que el auto gire en curva, o para enviar la mayor parte de la potencia a una sola rueda y habilitar un modo derrape. Es la descendiente directa del legendario RS2, la carrocería Avant que estrenó las siglas RS de la marca, y cuesta desde 2.3 millones de pesos. En una era de regulaciones ambientales cada vez más estrictas, cuando tener un deportivo como los de antes se complica, el RS5 Avant es la prueba de que las vagonetas pueden ser lo mejor que el mundo automotriz ofrece.",
-    "title_en": "Audi RS5 Avant 2026: The Test That Vagonets Can Be The Best That The Automotive World Can Do",
-    "summary_en": "We run the Audi RS5 Avant, the brand's first hybrid RS plug-in. It has 639 hp, does 0 to 100 km / h in 3.6 seconds, offers a melting mode and costs from 2.3 million pesos. We told you why she's been in love with us and what his weak spot is.",
-    "resumen_en": "There are cars that are handled and cars that are remembered forever, and the Audi RS5 Avant 2026 belongs to second category. It's the brand's first hybrids, a vagonette that shows that electrification did not come to put out the emotion but to multiply it. With 639 horsepower, it accelerates from 0 to 100 km per hour in just 3.6 seconds and up to 285 km per hour, supercar figures in a family body that can also conduct up to 84 km in fully electrical mode.\n\nUnder the box lives the formula of his power: a 2.9-liter V6 miturbo engine that itself generates 510 horses, supported by an electrical engine with 174 horses directly connected to the transmission. Together they deliver 639 horses and 608 torque-foot libraries, run by an automatic box with an eight-speed Tiptronic and iconic quattro drive with traditional arrow and differential that controls both axes. The 259 kWh battery allows these 84 km of power to move around town without spending a drop of gasoline. All this in a car that weighs 2,370 kilos and still moves with surprising agility.\n\nBut the figures are only half the story. Those who handled it describe an experience at another level: an acceleration about as brutal as that of an electrical car, an adaptive high performance suspension that limits the balance of the body and conforms to the path at issue with milliseconds. In Comfort mode, even with 21-inch giant rines, you can live in town with a good level of comfort, closer to an A5 common to a super sports. But it's enough to activate the RS Sport or the RS Individual mode for everything to change: the suspension becomes so rigidly that its natural place is the circuit or a motionless road with a firmness worthy of a race car.\n\nThe traction also hides an ace under his sleeve: the Dynamic Torque Control system denotes the Torque to each back wheel at a quarter of a second, either to maintain stability and to help his car turn into a curve, or to send most of his power to a single wheel and to enable a melting mode. It's the direct descendant of the legendary RS2, the Avant body that released the brand's RS and costs from 2.3 million pesos. In an age of increasingly strict environmental regulations, when having a sports as before gets complicated, RS5 Avant attests that vagonets can be the best that the automotive world offers."
   },
   {
     "title": "Los negocios ya no podrán rechazar tu tarjeta AMEX: México cambia las reglas para las terminales bancarias",
@@ -918,7 +1111,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/bZ6YKtk05kx7uRm9Dr2Zbilb0Yg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/CEE5PXBT65FFFJ7QJRFVJQ465Q.jpg",
     "resumen": "A principios de octubre, miles de hogares de la capital de Jalisco abrieron la llave y se encontraron con algo que ningún vecino debería vivir: de sus tuberías salía agua de caño. El agua que debía servir para cocinar, bañarse o lavar llegó contaminada, con olor y aspecto que dejaban claro que algo grave había pasado en la red. De ahí vinieron los tandeos, los cortes programados y la vida organizada alrededor de tambos y cubetas, una escena que en Guadalajara se ha repetido demasiadas veces como para seguirla tratando como un accidente aislado. La columna de Salvador Camarena pone el dedo en esa herida y la convierte en una pregunta que la ciudad no puede seguir posponiendo.\n\nEl problema del agua en Guadalajara no es nuevo. La zona metropolitana arrastra años de dificultades de abasto, con un sistema que depende en buena medida del lago de Chapala y de fuentes que ya no alcanzan para una ciudad que no deja de crecer. A eso se suman redes viejas, fugas que se llevan una parte importante del agua antes de llegar a las casas, contaminación y una gestión que muchas veces reacciona tarde, cuando el daño ya está hecho. Cuando el agua sale sucia de la llave, el problema deja de ser técnico y se vuelve cotidiano: se enferman las familias, se cierran negocios, se gasta dinero en agua embotellada y se pierde la confianza en las instituciones que deberían garantizar un servicio básico.\n\nEl título lo dice con una imagen poderosa: de tambos a cuencos. Primero fue el tambo, el recipiente para almacenar el agua que llega a ratos; después, el cuenco, el gesto de recoger lo poco que queda. Es la historia de una ciudad que ha ido bajando sus expectativas, acostumbrándose a vivir con menos agua y de peor calidad, mientras las soluciones de fondo se anuncian y se posponen de un gobierno a otro. Los tandeos no son una medida temporal cuando se vuelven rutina: son la señal de que el sistema ya no da abasto y de que la normalidad se ha roto hace tiempo, aunque nadie quiera decirlo en voz alta.\n\nEl fondo del asunto es una pregunta que Guadalajara no puede seguir esquivando: cómo garantizar agua limpia y suficiente para millones de personas en una región donde el líquido es cada vez más escaso y la demanda no deja de crecer. La respuesta pasa por invertir en infraestructura, por cuidar las fuentes, por sanear las redes, por reducir las fugas y por una gestión transparente que rinda cuentas cuando el agua sale contaminada. Mientras eso no ocurra, los hogares seguirán guardando agua en tambos y mirando la llave con desconfianza. Y la columna quedará como recordatorio de que el agua no es un tema de ingenieros ni de presupuestos: es un tema de vida diaria, de salud y de dignidad para millones de tapatíos.",
     "title_en": "From drums to ponds",
-    "summary_en": "At the beginning of October, the home pipes of thousands of households from the capital of Jalisco were filled with water from seawater. That's where the tanges come from."
+    "summary_en": "At the beginning of October, the home pipes of thousands of households from the capital of Jalisco were filled with water from seawater. That's where the tanges come from.",
+    "resumen_en": "At the beginning of October, thousands of households from the capital of Jalisco opened up the key and found something that no neighbor should live with: from their pipes water from a pipe. The water to be used to cook, bath or wash came contaminated with smell and appearance that made clear that something serious had happened on the net. That's why the tandees, the scheduled cuts and the organized life about drums and cubets came from, a scene that at Guadalajara has been repeated too often to continue to treat them as an isolated incident. Salvador Camarena's column puts his finger on that wound and turns it into a question that the city cannot put back.\n\nThe water problem at Guadalajara isn't new. The metropolitan area drags years of supply difficulties with a system that relies to a large extent on Lake Chapala and from sources that are no longer reached for a city that keeps growing. To this are added old networks, leaks that get an important share of water before they get to the houses, pollution and a management that often reacts late, when damage is already done. When water gets dirty out of the key, the problem ceases to be technical and becomes daily: families get sick, businesses are closed, money is spent on bottled water and confidence is lost in the institutions that should guarantee basic service.\n\nThe title says this with a powerful image: from drums to ponds. First was the drum, the receptacle to store water that arrives at times and after that, the bowl, the gesture of picking up how little remains. It's the story of a town that's been lowering its expectations, getting used to living with less water and worse quality while bottom solutions are advertised and postponed from one government to another. Tandesas are not a temporary measure as they become routine: they are a sign that the system no longer supplies and that normality has been broken long ago, even if nobody wants to say it out loud.\n\nThe bottom line of the matter is a question that Guadalajara cannot continue to dodge: how to guarantee clear and sufficient water for millions of people in a region where the liquid's increasingly low and demand keeps growing. The response goes by investing in infrastructure, care for sources, seizing networks, reducing leaks and transparent management that accounts for when water gets contaminated. Until that happens, households will continue to put water up and look at the key with mistrust. And the column will be a reminder that water isn't an issue of engineers and budgets: it's an issue of daily life, health and dignity for millions of cover jobs."
   },
   {
     "title": "Lejana, nueva presidenta del INE",
@@ -930,7 +1124,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/52Gvq278xv0XwRv9bDDwSamBDmI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XZFWTBCNOFDPBKZQUBHVLQI2KQ.jpg",
     "resumen": "La renovación de la presidencia del Instituto Nacional Electoral (INE) se ha convertido en uno de los temas que más tensión genera en la vida política del país, y la columna de Confidencial lo retrata con una frase que resume el ambiente: el año que entra va a ser más complicado porque los 500 diputados van a estar en medio de una campaña política. Lo dijo Raúl Bolaños-Cacho, presidente de la Mesa Directiva, y la frase no es una ocurrencia: describe el escenario en el que se tendrá que elegir a quien presida el árbitro electoral en un año en el que la Cámara de Diputados estará inmersa en la contienda. La advertencia tiene peso porque viene de quien conoce por dentro cómo se negocian los acuerdos en San Lázaro.\n\nEl INE es una institución que está en el centro de todas las miradas cada vez que se acerca una elección. Organiza los comicios, cuenta los votos, fiscaliza a los partidos y arbitra las disputas entre las fuerzas políticas. Por eso, quién lo preside y cómo se elige importa tanto. La presidencia del Consejo General no es un cargo más: es el rostro del organismo ante los partidos, ante los medios y ante la ciudadanía, y su legitimidad depende de que el proceso de selección se perciba limpio, abierto y ajeno a las negociaciones partidistas. Cuando esa confianza se tambalea, todo el sistema electoral lo resiente.\n\nEl problema es el calendario. El próximo año los diputados federales estarán en campaña, buscando su reelección o un nuevo cargo, y eso complica cualquier negociación que requiera consensos amplios en la Cámara. La elección de la presidencia del INE exige acuerdos entre fuerzas políticas que, en plena campaña, estarán más preocupadas por ganar votos que por construir consensos institucionales. Esa es la advertencia de Bolaños-Cacho: el proceso puede enredarse justo cuando más se necesita que salga bien, y un relevo mal llevado puede dejar al árbitro electoral debilitado en el momento en que más se le necesita.\n\nLa columna deja entrever, además, una distancia: la nueva presidencia del INE se ve lejana. No solo en el tiempo, sino en el acuerdo. Mientras las fuerzas políticas no se sienten a negociar con seriedad, el relevo seguirá siendo una incógnita que alimenta la especulación y la desconfianza. Y la incógnita no es menor, porque de ella depende que el árbitro electoral llegue fortalecido, o debilitado, a los procesos electorales que vienen. En un país donde cada elección se disputa voto a voto y se litiga hasta el último recurso, tener un INE sólido no es un lujo: es una condición para que la democracia funcione y para que los resultados se acepten sin sobresaltos.",
     "title_en": "Far, new INE president",
-    "summary_en": "\"The year will be more complicated as the 500 MPs are going to be in the middle of a political campaign,\" said the President of the Board of Directors, the Oaxaquan Raúl Bolaños- Cacho."
+    "summary_en": "\"The year will be more complicated as the 500 MPs are going to be in the middle of a political campaign,\" said the President of the Board of Directors, the Oaxaquan Raúl Bolaños- Cacho.",
+    "resumen_en": "The renewal of the office of the National Electoral Institute (INE) has become one of the most stressful issues in the political life of the country and the Confidential column portrays this with a phrase that sums up the environment: the year that goes by will be more complicated as the 500 deputies are going to be amidst a political campaign. Raúl Bolaños- Cacho, president of the Board of Directors, said this and his words were not an event: he described the stage in which they would have to select those who run the electoral arbitrator in a year when the House of Deputies will be involved in the contest. The warning has weight because it comes from those who know about how the agreements are negotiated at San Lazaro.\n\nThe INE is an institution that's at the centre of all looks every time an election approaches. He organizes the elections, counts the votes, checks the parties and arbites disputes between the political forces. That's why, who presides and how his choice matters so much. The presidency of the General Council was no more an office: it was the face of the body to parties, to the means and to citizenship and its legitimacy depended on a clear, open and non-partisan selection process. When that confidence pits, the whole electoral system challenges them.\n\nThe problem is the schedule. The next year the federal deputies will be campaigning for their re-election or a new office and that complicates any negotiations that require broad consensus in the House. The election of the INE's presidency requires agreements between political forces that, as a matter of course, will be more concerned with gain votes than with building institutional consensus. That's Bolaños- Cacho's warning: the process can get tangled up just as it most needs to be good, and a bad run can leave the electoral referee weakened as soon as it's most needed.\n\nThe column also indicates a distance: the new INE presidency looks far away. Not only with time but with agreement. Until political forces feel serious about negotiations, renews will continue to be an incognite that fuels speculation and mistrust. And the incognite isn't minor, because it's up to them that the electoral referee will get more or less to the electoral processes that come. In a country where every election has been put to vote and up to its last resort, having a solid INE isn't a luxury: it's a condition for democracy to work and for the results to be accepted without an upturn."
   },
   {
     "title": "IA para los que ya están dentro",
@@ -940,9 +1135,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Tecnología",
     "date": "2026-12-08 06:00",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/g6yentTdabGvkjdp5O2ERQAC3lY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/7LO5SPX24FC37NCPK2CSAJ2T4Y.jpeg",
+    "resumen": "IA para los que ya están dentro: ¿cómo puede la inteligencia artificial transformar la banca en México? Su potencial está en la inclusión financiera, el crédito y la educación digital.",
     "title_en": "A for those who are already inside",
     "summary_en": "How can artificial intelligence transform banking in Mexico? Its potential lies with financial inclusion, credit and digital education.",
-    "resumen": "IA para los que ya están dentro: ¿cómo puede la inteligencia artificial transformar la banca en México? Su potencial está en la inclusión financiera, el crédito y la educación digital."
+    "resumen_en": "IA for those who are already inside: how can artificial intelligence transform banking in Mexico? Its potential lies with financial inclusion, credit and digital education."
   },
   {
     "title": "Sheinbaum despliega casi tres veces más militares que Calderón en 2011",
@@ -952,9 +1148,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-08 05:51",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/U45Wp9KNepwXosp_PcHUMbUfdTw=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/CZ4AKB6WCVFTPI6DDNABRR7YKE.jpg",
+    "resumen": "Sheinbaum despliega casi tres veces más militares que Calderón en 2011: en la actualidad, el gobierno mantiene efectivos en las 32 entidades del país.",
     "title_en": "Sheinbaum deployed nearly three times more military than Calderon in 2011",
     "summary_en": "The Government currently keeps its troops at 32 locations throughout the country.",
-    "resumen": "Sheinbaum despliega casi tres veces más militares que Calderón en 2011: en la actualidad, el gobierno mantiene efectivos en las 32 entidades del país."
+    "resumen_en": "Sheinbaum deployed nearly three times more military than Calderon in 2011: currently, the government keeps its troops at 32."
   },
   {
     "title": "Valle de Bravo, un estudio de caso",
@@ -964,9 +1161,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 05:32",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/wqI9jD30Z1wWNThlRburJM_U8D8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/EE5AJCCTWNB37BJZIHWTVHK4PM.jpg",
+    "resumen": "Valle de Bravo, un estudio de caso: desde el principio comenzaron las presiones a Sheinbaum para que procesara a políticos vinculados con el crimen organizado, dos de los cuales participaron activamente en el control del Estado de México.",
     "title_en": "Valle de Bravo, a case study",
     "summary_en": "From the start, pressures have been put on Sheinbaum to prosecute politicians linked with organized crime. Two of them participated actively in the monitoring of the State of Mexico, Senator López Hernández and Duarte, Secretary General of Government at the entity.",
-    "resumen": "Valle de Bravo, un estudio de caso: desde el principio comenzaron las presiones a Sheinbaum para que procesara a políticos vinculados con el crimen organizado, dos de los cuales participaron activamente en el control del Estado de México."
+    "resumen_en": "Valle de Bravo, a case study: from the start pressures have been put on Sheinbaum to prosecute politicians connected with organized crime, two of whom have been actively involved in monitoring the State of Mexico."
   },
   {
     "title": "Reforma a seguros médicos: el ajuste fino que definirá el Senado",
@@ -976,9 +1174,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Salud",
     "date": "2026-12-08 05:30",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/42y2RvQuuBLrXjr-mTlv_nE8yAk=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/VQZMUL5SAZGPFKVT3ZVS5JENUU.jpg",
+    "resumen": "Reforma a seguros médicos: el ajuste fino que definirá el Senado. La reforma a los seguros de gastos médicos mayores busca regular aseguradoras y hospitales privados, pero deja pendientes cambios clave en el sector salud.",
     "title_en": "Reforms to Health Insurance: The Finer Adjustment to be Defined by the Senate",
     "summary_en": "The reform to wholesale health care insurance aims at regular insurance and private hospital care but leaves key changes outstanding in the health sector.",
-    "resumen": "Reforma a seguros médicos: el ajuste fino que definirá el Senado. La reforma a los seguros de gastos médicos mayores busca regular aseguradoras y hospitales privados, pero deja pendientes cambios clave en el sector salud."
+    "resumen_en": "Health insurance reform: The fine tuning to be defined by the Senate. The reform to wholesale health care insurance aims at regular insurance and private hospital care but leaves key changes outstanding in the health sector."
   },
   {
     "title": "Lo que no dicen en público los empresarios",
@@ -988,9 +1187,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 05:27",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/LbZuGeTVR2immHWU8smbNtaf3z0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ZO3MSLOWCFA2TEUBHJ27DIRIPU.jpg",
+    "resumen": "Lo que no dicen en público los empresarios: las inversiones de empresas internacionales siguen llegando y anunciándose, ya que el potencial de México se ve a mediano y largo plazo.",
     "title_en": "What entrepreneurs don't say public",
     "summary_en": "It is true that international enterprise investments continue to come and be announced as Mexico's potential looks both medium and long term but for Mexican entrepreneurs, the picture remains high with uncertainty.",
-    "resumen": "Lo que no dicen en público los empresarios: las inversiones de empresas internacionales siguen llegando y anunciándose, ya que el potencial de México se ve a mediano y largo plazo."
+    "resumen_en": "What entrepreneurs do not say in public: international enterprise investments continue to come and be announced, as Mexico's potential looks medium and long term."
   },
   {
     "title": "Carlos Slim respalda aumento al salario mínimo: ‘Está en un nivel más razonable y adecuado’",
@@ -1000,9 +1200,36 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 05:20",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/gON4h29MGDrzPdq-3-gi8rMN1Is=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/G645QMHHJFADDCH4BTLDQBJKJM.jpg",
+    "resumen": "Carlos Slim respalda el aumento al salario mínimo: 'Está en un nivel más razonable y adecuado'. El aumento anunciado por Sheinbaum entrará en vigor el 1 de enero de 2027.",
     "title_en": "Carlos Slim supports an increase to the minimum wage: 'He's at a more reasonable and appropriate level'",
     "summary_en": "The increase announced by Sheinbaum will come into force on 1 January 2027.",
-    "resumen": "Carlos Slim respalda el aumento al salario mínimo: 'Está en un nivel más razonable y adecuado'. El aumento anunciado por Sheinbaum entrará en vigor el 1 de enero de 2027."
+    "resumen_en": "Carlos Slim supports an increase to the minimum wage: 'He's at a more reasonable and appropriate level'. The increase announced by Sheinbaum will come into force on 1 January 2027."
+  },
+  {
+    "title": "El salario mínimo en México plantea otro costo para las empresas al ajustar sus tabuladores",
+    "summary": "Las empresas deben presupuestar ajustes para quienes ya ganan por encima del mínimo si quieren conservar la diferencia de pago por experiencia, especialización y responsabilidad.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/carrera/2026/12/08/salario-minimo-ajuste-otros-sueldos",
+    "category": "Economía",
+    "date": "2026-12-08 05:05",
+    "image": "https://cdn-3.expansion.mx/dims4/default/20ec488/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fda%2Fba%2F832108b34464a50069af442dbd6b%2Fsalario-minimo-ajuste-sueldos-mexico.jpg",
+    "resumen": "El aumento al salario mínimo no solo mueve el piso salarial: también obliga a las empresas a repensar toda su escala de sueldos, porque quienes ya ganan por encima del mínimo esperan conservar la diferencia que reconoce su experiencia, su especialización y su responsabilidad.",
+    "title_en": "The minimum wage in Mexico puts another cost to businesses by adjusting their tipboards",
+    "summary_en": "Companies have to budget adjustments for those who have already earned above the minimum if they wish to preserve the difference of payment by experience, specialization and liability.",
+    "resumen_en": "The increase to minimum wage does not only move the wage floor: it also forces companies to rethink their whole salary scale, because those who have already earned above the minimum hope to preserve the difference that their experience, skills and responsibility recognizes."
+  },
+  {
+    "title": "El relevo de Jonathan Heath pone a prueba el equilibrio en Banxico ante perfiles de Hacienda",
+    "summary": "Un cuarto integrante en la Junta de Gobierno proveniente de la Secretaría de Hacienda inquietará más al mercado, que exige un perfil con un compromiso inquebrantable con la meta de 3% de inflación.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/12/08/relevo-jonathan-heath-prueba-banxico-frente-a-hacienda",
+    "category": "Economía",
+    "date": "2026-12-08 05:05",
+    "image": "https://cdn-3.expansion.mx/dims4/default/5bc05e4/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fa9%2F30%2F4e9635ce40dfbb886efc646f3408%2F07.12.26.JonatanHeath.MediaPrincipal%20%281%29.jpg",
+    "resumen": "La salida de Jonathan Heath de la Junta de Gobierno de Banxico abre un debate clave: si su relevo llega desde Hacienda, el mercado pedirá un perfil con un compromiso inquebrantable con la meta de 3 por ciento de inflación para no poner en duda la autonomía del banco central.",
+    "title_en": "Jonathan Heath's Replay Test Banxico's Balance To Fairy Profiles",
+    "summary_en": "A fourth member of the Board of Government from the Finance Secretariat will be more concerned about the market, with an unwavering commitment to the 3% inflation target.",
+    "resumen_en": "Jonathan Heath's departure from the Banxico Board of Government opens up a key debate: if his relief arrives from the Treasury, the market will demand a profile with an unwavering commitment with the 3 percent inflation target to avoid questioning the autonomy of the central bank."
   },
   {
     "title": "La vejez de las mexicanas, entre enfermedades y discapacidad",
@@ -1291,19 +1518,6 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "A survey from 2025 to 12,000 785 adolescents aged 12 to 17 in Mexico, Argentina, Guatemala and Peru found that the consumption of oral nicotine bags among youth increased. The new form of nicotine intersects with minors."
   },
   {
-    "title": "Alza al salario mínimo beneficiará a 7.4 millones de trabajadores en 2027",
-    "summary": "Ven analistas riesgos de presión en los precios, y un impacto en el empleo formal debido al incremento al salario mínimo.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/economia/2026/12/08/alza-al-salario-minimo-beneficiara-a-74-millones-de-trabajadores-en-2027/",
-    "category": "Economía",
-    "date": "2026-12-08 02:28",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/IcVXFRyt_pTJ_UeFHKh1L5aSzDE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/76HZGJTPKBAIBH27H3XIRK4JWY.jpg",
-    "resumen": "A partir del 1 de enero de 2027, el salario mínimo en México subirá 10.5 por ciento, y ese ajuste llegará directo al bolsillo de 7.4 millones de trabajadores, según anunció el secretario del Trabajo, Marath Bolaños. El mínimo general pasará de 315.04 a 348.12 pesos diarios, mientras que en la Zona Libre de la Frontera Norte el incremento será de 5 por ciento, de 440.87 a 462.91 pesos. Con el nuevo monto, el ingreso mínimo mensual en la zona general llegará a 10 mil 588.65 pesos, superando por primera vez los 10 mil pesos, y en la frontera norte alcanzará 14 mil 80.18 pesos. El aumento también se aplicará a los salarios mínimos profesionales, para proteger a quienes desempeñan distintos oficios y actividades.\n\nLa cifra de 7.4 millones de personas beneficiadas no es casual. Luis Felipe Munguía, presidente de la Comisión Nacional de los Salarios Mínimos, explicó que la estimación considera a todos los trabajadores que tenían un sueldo de entre 315.04 y 348.12 pesos diarios. La razón es que a un trabajador que gana el salario mínimo se le suman las prestaciones mínimas de ley, por lo que su salario base de cotización ante el IMSS resulta superior a los 348.12 pesos. Es decir, el aumento alcanza no solo a quienes cobran exactamente el mínimo, sino a una franja amplia de trabajadores cuyos ingresos estaban justo por debajo del nuevo piso.\n\nBolaños destacó que con este incremento se alcanzará una recuperación acumulada de 173 por ciento del salario mínimo. Recordó que durante décadas, particularmente en el periodo neoliberal, el salario perdió poder adquisitivo bajo el argumento de que los aumentos provocarían inflación, desempleo y otros desequilibrios. Como referencia, señaló que el máximo histórico del salario mínimo se registró en 1976 y que, a pesos de hoy, equivaldría a 422.78 pesos diarios. Con el nuevo monto de 462.91 pesos, la frontera norte ya supera ese referente histórico, un dato que el gobierno presenta como una señal de que el rezago de décadas empieza a quedar atrás.\n\nPero el anuncio también abrió un debate entre los analistas, que ven riesgos en el camino. Aunque el ajuste de 10.5 por ciento es el más bajo desde 2018, los economistas advirtieron que podría presionar la inflación, impactar en la generación del empleo formal e incentivar la informalidad. Gabriela Siller, directora de análisis de Banco Base, expuso que desde 2018 a la fecha el salario mínimo general ha subido 293 por ciento, mientras que en la Zona Libre de la Frontera Norte ha subido 423 por ciento. Para ella, el aumento es positivo para los trabajadores, pero sube los costos laborales, desincentiva la creación de empleo formal y dificulta que la inflación regrese a su objetivo de 3 por ciento.\n\nWillebaldo Gómez Zuppa, investigador de la Liga Educativa Sindical Internacional, subrayó que uno de los principales riesgos será la presión sobre las micro y pequeñas empresas, sobre todo las que dependen intensivamente de la mano de obra, tienen dificultades para tecnificarse y carecen de acceso al crédito. Ante el aumento de sus costos laborales, algunas empresas podrían reducir sus plantillas, trasladar trabajadores a la informalidad o enfrentar dificultades para mantener los empleos formales, alertó. Otro peligro, añadió, es que las grandes empresas con mayor capacidad tecnológica opten por acelerar procesos de automatización para reducir sus costos laborales, lo que podría desplazar trabajadores y disminuir el empleo formal. Eso sí, descartó que el incremento vaya a detonar una espiral inflacionaria, aunque anticipó presiones inmediatas sobre la estructura de costos de las empresas.\n\nHay además un matiz importante que conviene no pasar por alto: el aumento de 10.5 por ciento no significa que todos los trabajadores recibirán un incremento similar en sus remuneraciones. Manuel Andrade, director para México de Buk, indicó que la Ley Federal del Trabajo no obliga a las empresas a trasladar ese porcentaje a quienes perciben ingresos superiores al nuevo piso salarial, por lo que los ajustes dependerán de las políticas de compensación, los contratos y las evaluaciones de desempeño. Sin embargo, el incremento puede reducir la distancia entre los sueldos de trabajadores que ocupan puestos con distintos niveles de experiencia y responsabilidad, lo que se conoce como compresión salarial.\n\nGómez Zuppa fue más allá y planteó que el modelo de incrementos elevados al salario mínimo parece haber agotado su ciclo, luego de la recuperación del rezago histórico, y que será necesario definir una nueva política salarial. Advirtió también que los aumentos al mínimo han reducido los márgenes de negociación colectiva, al acercar los ingresos de los trabajadores de distintos niveles salariales. El aumento de 2027, entonces, llega con una buena noticia clara para millones de familias y con preguntas abiertas sobre empleo, precios e informalidad que se irán respondiendo en los próximos meses.",
-    "title_en": "The minimum wage will be up to 7.4 million workers by 2027",
-    "summary_en": "They see analytics with price pressures and an impact on formal employment as a result of an increase to the minimum wage.",
-    "resumen_en": "From January 1, 2027, Mexico's minimum wage will rise 10.5 percent and this will come directly into the pocket of 7.4 million workers, as stated by Labour Secretary Marath Bolaños. The general minimum will be 315.04 to 348.12 pesos a day, while in the Free Zone of the North border the increase will be 5%, from 440.87 to 462.91 pesos. With the new amount, the minimum monthly income in the general area will reach 10,000 588.65 pesos, with an initial figure above 10,000 pesos, and at the north border will reach 14,000 80.18 pesos. The increase will also apply to minimum occupational wages, to protect those performing different jobs and activities.\n\nThe figure of 7.4 million people benefitted was not casual. Luis Felipe Munguía, president of the National Commission of Minimum Wages, explained that the estimate considers all workers with a salary of between 315.04 and 348.12 pesos daily. The reason for this is that a worker who earned the minimum wage was added with his or her minimum benefits and his or her basic contribution salary to the IMSS was more than 348.12 pesos. That is to say, the increase reached not only those who paid exactly the minimum but a broad range of workers whose income was just under the new floor.\n\nBolaños emphasized that with this increase an accumulated recovery of 173 percent of the minimum wage will be achieved. He recalled that for decades, particularly in the neoliberal period, wages lost purchasing power on the ground that increases would lead to inflation, unemployment and other imbalances. He noted as a reference that the historic minimum wage was high in 1976 and that at today's pesos would be 422.78 pesos a day. With a new figure of 462.91 pesos, the North border already outweighs that historic reference, a figure that the government presents as a sign that the decade lag begins to fall back.\n\nBut the announcement also opened a debate among analysts, who see risks along the way. Although the 10.5 percent adjustment has been the lowest since 2018, economists have been warning that it could put an end to inflation, have an impact on formal employment generation and stimulate informality. Gabriela Siller, director of analysis at Bank Base, stated that from 2018 to date the general minimum wage has been up 293 percent while in the Free Zone of the North border it has been up 423 percent. To her, the increase was good for workers but increased labour costs, discouraged formal job creation and made it difficult for inflation to return to its 3 percent target.\n\nReg. Willebaldo Gómez Zuppa, researcher at the International Union Educational League, emphasized that one of the main risks will be to put pressure on small and micro enterprises, especially those that depend heavily on labour, have difficulties with their skills and have no access to credit. Following an increase in their labour costs, some companies could reduce their jobs, move workers to informality or face challenges with maintaining formal jobs, she noted. Another danger, she added, was that large companies with more technological capabilities chose to accelerate automation processes to reduce their labour costs, which could shift workers and reduce formal employment. That's right, she ruled out that the increase will trigger an inflationary spiral, but she anticipated immediate pressures on the company's cost structure.\n\nThere was also an important nuance that should be overlooked: an increase of 10.5 per cent did not mean that all workers would have a similar increase in their pay. Mr. Manuel Andrade, Director of Mexico at Buk, stated that the Federal Labour Act did not require companies to move this percentage to those with an income above the new wage floor and that the adjustments will depend on compensation policies, contracts and performance evaluations. The increase may, however, reduce the distance between the salaries of jobs with different levels of experience and responsibility, known as wage compression.\n\nGómez Zuppa went beyond and stated that the model of high increases to the minimum wage appears to have run out of his cycle after the recovery of his historic backwardness and that a new wage policy will have to be established. He also noted that increases to a minimum have reduced collective bargaining margins by bringing the income of workers at different pay levels closer. The 2027 increase, then, comes with clear news for millions of families and with open questions about employment, prices and information that will be responded to in the coming months."
-  },
-  {
     "title": "El Chavo del 8 prepara su regreso con dos series y una película: así crecerá el universo de Chespirito",
     "summary": "La vecindad más famosa de la televisión mexicana volverá a la animación con una nueva serie de El Chavo del 8 . El proyecto recuperará a personajes como Don Ramón, Quico y Doña Florinda, pero también tendrá una incorporación importante: La Chilindrina estará de vuelta en esta adaptación. La producción fue presentada por Roberto Gómez Fernández durante el…",
     "source": "Xataka México",
@@ -1388,7 +1602,9 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.xataka.com.mx/home/tu-proxima-tele-lg-podria-fabricarla-empresa-china-esto-que-se-sabe-reorganizacion-lg",
     "category": "Tecnología",
     "date": "2026-12-07 17:00",
-    "image": ""
+    "image": "",
+    "title_en": "Your next LG TV could be built by a Chinese company: That's what's known about Reorganisation of LG",
+    "summary_en": "Updating (December 8, 2026): LG contacted Xataka Mexico to give his official stance with respect to reports, denying that there are grounds for negotiations with third party manufacturers. LG would be reorganizing his television business: his middleand low ranges would be made by BOE, a Chinese company, according to the medium..."
   },
   {
     "title": "La competencia que prometía la reforma energética se enfría y Pemex recupera terreno frente a BP, Shell y Repsol",
@@ -1417,12 +1633,12 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "The minimum wage tabulator 2027 is already known: jobs such as carpentry, tile gluing or petrol office will get less than 400 pesos a day, as updated by the Conasami."
   },
   {
-    "title": "Walmart quería competir con los bancos en México, pero su Cuenta Cashi tiene los días contados",
+    "title": "Cashi era el as bajo la manga de Walmart para competir con los bancos en México, pero su cuenta digital no llegará a 2027",
     "summary": "Walmart quería aprovechar sus miles de tiendas en México para convertirse en una alternativa a los bancos . La cadena de supermercados no solo buscaba que los mexicanos hicieran sus compras en sus tiendas, sino que también pudieran guardar su dinero, realizar transferencias y retirar efectivo sin necesidad de acudir a una sucursal bancaria. Sin embargo, a…",
     "source": "Xataka México",
     "url": "https://www.xataka.com.mx/banca-digital/walmart-queria-competir-bancos-mexico-su-cuenta-cashi-tiene-dias-contados",
     "category": "Tecnología",
-    "date": "2026-12-07 16:02",
+    "date": "2026-12-07 16:00",
     "image": "",
     "resumen": "Walmart quería competir con los bancos en México con su Cuenta Cashi, aprovechando sus miles de tiendas para convertirse en una alternativa bancaria, pero la cuenta tiene los días contados.",
     "title_en": "Walmart wanted to compete with the banks in Mexico, but his Cashi account has his few days",
@@ -1584,6 +1800,159 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "The Mexican Miguel García González won the Apple prize for the best app of the year for Vision Pro with his immersive museum, which gathers more than 200 works of art and historic artifacts in 3D."
   },
   {
+    "title": "Presión de Trump y reportaje del Financial Times forzaron la detención de alcaldesa de Valle de Bravo, asegura Riva Palacio",
+    "summary": "El columnista Raymundo Riva Palacio asegura que las administraciones de López Obrador y Claudia Sheinbaum toleraron la expansión de La Nueva Familia Michoacana en el Estado de México a cambio de rentabilidad electoral, hasta que la exhibición mediática en Londres obligó a actuar",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/presion-de-trump-y-reportaje-del-financial-times-forzaron-la-detencion-de-alcaldesa-de-valle-de-bravo-asegura-riva-palacio/",
+    "category": "Estados",
+    "date": "2026-12-08 08:36",
+    "image": "https://www.infobae.com/resizer/v2/GYY3O3VXHBCIVO7HU5UVFDSBI4.png?auth=97b790db23bfca55c0b35438a782751a60d9da4725aee20139c0e3218c1e3123&smart=true&width=1536&height=1024",
+    "title_en": "Trump Pressure and Financial Times report forced the detention of Mayor of Valle de Bravo, Riva Palacio says",
+    "summary_en": "The columnist Raymundo Riva Palacio claims that the administrations of López Obrador and Claudia Sheinbaum tolerated the expansion of La Nueva Familia Michoacana in the state of Mexico in exchange for electoral profitability, until the media display in London forced them to play"
+  },
+  {
+    "title": "Saskia Niño de Rivera apoya a Mariana Rodríguez tras buscar la gubernatura de Nuevo León",
+    "summary": "La activista y escritora compartió un emotivo mensaje en Instagram para celebrar la decisión política de su amiga",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/08/saskia-nino-de-rivera-apoya-a-mariana-rodriguez-tras-buscar-la-gubernatura-de-nuevo-leon/",
+    "category": "Estados",
+    "date": "2026-12-08 08:32",
+    "image": "https://www.infobae.com/resizer/v2/YQYH4DRBDVGUTOAIXNHUAMEDE4.jpg?auth=e6e9e1d3e4bf70bb5375ff64b3f899710c89112a1846685dab65943f318fff16&smart=true&width=1920&height=1080",
+    "title_en": "Saskia Niño de Rivera supports Mariana Rodriguez after searching for Nuevo León's governorate",
+    "summary_en": "Activist and writer shared an emotional message at Instagram to celebrate her friend's political decision"
+  },
+  {
+    "title": "¿Cuántas personas ya murieron por Covid-19 en Yucatán y México?",
+    "summary": "Conoce cuántas personas ya murieron por Covid-19 en Yucatán y en los demás estados de México desde el año 2020, según el Inegi y la SSA.",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/merida/2026/12/08/cuantas-personas-ya-murieron-por-covid-19-en-yucatan-y-mexico.html",
+    "category": "Estados",
+    "date": "2026-12-08 08:30",
+    "image": "",
+    "title_en": "How many people have been killed by Covid-19 in Yucatan and Mexico?",
+    "summary_en": "He knows how many people have been killed by Covid-19 in Yucatan and other states of Mexico since 2020, according to Inegi and SSA."
+  },
+  {
+    "title": "Sheinbaum alista entrega de patrullas en Sinaloa; evalúa mañanera en el C5 carretero",
+    "summary": "El C5 Carretero de la Secretaría de Seguridad fue recientemente inaugurado en CDMX",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-alista-entrega-de-patrullas-en-sinaloa-evalua-mananera-en-el-c5-carretero/",
+    "category": "Estados",
+    "date": "2026-12-08 08:24",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/6VYU6GPKQFG6JESQU3WSFAVQHU.jpg?auth=f6309db06c9402db633c2e7113fbd2b36c3365bcaffdb0b97453f348a4efc5ea&smart=true&width=500",
+    "title_en": "Sheinbaum Realist's conduct of patrols at Sinaloa and evaluating mornings at C5 Reel",
+    "summary_en": "The C5 Reel of the Security Secretariat was recently inaugurated at CDMX"
+  },
+  {
+    "title": "Vinculan a proceso a exgobernador Ángel Aguirre por trata de personas; queda preso en el Altiplano",
+    "summary": "Al exgobernador de Guerrero se le acusa de reclutar a 6 mujeres indígenas para su servicio doméstico",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/vinculan-a-proceso-a-exgobernador-angel-aguirre-por-trata-de-personas-queda-preso-en-el-altiplano/",
+    "category": "Estados",
+    "date": "2026-12-08 08:20",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/HFPSRC3VGNF3DB6KQI5ZQHRNUM.jpg?auth=83cdb997e99c2f402c99c749f86e66f9aaa2725a5fa61f1c7e59d759a9d10ba4&smart=true&width=500",
+    "title_en": "Reunited with former Governor Ángel Aguirre for human trafficking and imprisoned at the Altiplano",
+    "summary_en": "The former Governor of Guerrero was accused of recruiting 6 indigenous women for his domestic service"
+  },
+  {
+    "title": "Calor y menos lluvias para la Península de Yucatán previo a la llegada del frente frío número 11",
+    "summary": "MÉRIDA, Yucatán.— El Centro Hidrometeorológico Regional “Mérida”, del Organismo de Cuenca Península de Yucatán, emite este martes, 8 de diciembre de 2026 el aviso número 342 sobre el pronóstico meteorológico, para la Península de Yucatán durante las próximas 24 horas. El potencial de tormentas disminuirá significativamente para este martes, sin…",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/yucatan/2026/12/08/calor-y-menos-lluvias-para-la-peninsula-de-yucatan-previo-a-la-llegada-del-frente-frio-numero-11.html",
+    "category": "Estados",
+    "date": "2026-12-08 07:55",
+    "image": "",
+    "title_en": "Heat and less rain for Yucatan Peninsula prior to cold front arrival number 11",
+    "summary_en": "MÉRIDA, Yucatan. - The Regional Hydrometeorological Centre \"Mérida,\" of the Yucatan Peninsula Basin Agency, issue on Tuesday, 8 December 2026 the notice number 342 about the weather prognosis for the Yucatan Peninsula for the next 24 hours. The potential for storms will decline significantly by Tuesday, without..."
+  },
+  {
+    "title": "IMPI busca impulsar la comercialización de productos regionales",
+    "summary": "El primer Festival México: Herencia y Origen reunirá a 600 productores de 29 entidades del país que cuentan con productos con denominación de origen e indicación geográfica.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/estados/impi-busca-impulsar-comercializacion-productos-regionales-20261208-847758.html",
+    "category": "Cultura",
+    "date": "2026-12-08 07:05",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2021/07/20/66e9613db2e87.jpeg",
+    "title_en": "IMPI aims to boost the marketing of regional products",
+    "summary_en": "The first Mexico Festival: Heritage and Origin will bring together 600 producers from 29 countries with products with a name and geographical indication."
+  },
+  {
+    "title": "Salario mínimo: ¿cómo pueden las mipymes absorber el aumento sin perder rentabilidad?",
+    "summary": "Para las mipymes, el reto será ajustar sus gastos y mejorar la productividad sin comprometer sus márgenes de rentabilidad.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/el-empresario/salario-minimo-2027-mipymes-absorber-aumento-perder-rentabilidad-20261208-847753.html",
+    "category": "Economía",
+    "date": "2026-12-08 07:05",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/08/31/6a9627b987a39.jpeg",
+    "summary_en": "The challenge for SMEs will be to adapt their spending and improve productivity without compromising their profitability margins.",
+    "title_en": "Minimum wage: how can SMEs absorb the increase without losing profitability?"
+  },
+  {
+    "title": "Pymes necesitan créditos, incentivos y menos regulación ante el alza al salario mínimo: Canacintra",
+    "summary": "Canacintra advierte que el incremento salarial puede presionar la rentabilidad de las pymes y pide financiamiento, estímulos fiscales y medidas para fortalecer su productividad.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/el-empresario/pymes-necesitan-creditos-incentivos-regulacion-alza-salario-minimo-canacintra-20261208-847806.html",
+    "category": "Economía",
+    "date": "2026-12-08 07:00",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/17/6afbf69acfdb5.jpeg",
+    "resumen": "Nadie discute que los trabajadores mexicanos merecen ganar mejor. El aumento al salario mínimo, de 10.5 por ciento en la zona general y de 5 por ciento en la Zona Libre de la Frontera Norte, es una buena noticia para millones de familias. Pero detrás de ese anuncio hay una pregunta que no se puede esquivar: ¿cómo van a pagar las pequeñas y medianas empresas un sueldo más alto si ya operan al límite? Esa es la advertencia que lanza la Cámara Nacional de la Industria de Transformación, Canacintra, y suena con fuerza porque las pymes son las que sostienen la mayor parte del empleo formal en el país.\n\nLa presidenta de Canacintra, María de Lourdes Medina Ortega, lo dice sin rodeos: las pymes enfrentan una sobrerregulación que, sumada al incremento salarial, puede limitar su capacidad para mantener sus operaciones y cumplir con sus obligaciones. No es un rechazo al aumento, sino un llamado a acompañarlo con herramientas reales. La Cámara pide acceso a créditos con tasas bajas, sobre todo a través de la banca de desarrollo, para que los negocios puedan cumplir con las normas, invertir y crecer sin comprometer su rentabilidad. Pide también piso parejo frente a una carga regulatoria que asfixia a los más chicos mientras los grandes tienen margen para absorberla.\n\nEl problema tiene varias caras. La mayoría de las empresas industriales formales ya paga salarios por encima del mínimo, pero los aumentos acelerados van comprimiendo la diferencia entre los sueldos y presionan los costos laborales. Como explica Medina Ortega, reconocer a cada colaborador es indispensable, porque si no lo hace una empresa, otra le ofrecerá un salario similar. La competencia por los trabajadores es real, y sostenerla exige productividad, no solo buenas intenciones. Por eso Canacintra propone instalar mesas de trabajo en el marco del Comité Nacional de Productividad, con gobierno, empresarios, trabajadores y especialistas, para vincular la política salarial con incentivos a la productividad, la inversión, la innovación y la generación de empleo.\n\nEntre las medidas que plantea la Cámara están los estímulos fiscales para las empresas que generen nuevas plazas, los apoyos para formalizar negocios y una agenda que conecte el aumento salarial con mayor eficiencia en los procesos productivos. La idea de fondo es sencilla y poderosa: mejores salarios y más empleo formal deben avanzar de la mano. No basta con subir los ingresos si las empresas no tienen las condiciones económicas, productivas, de capacitación y de financiamiento para sostenerlos. El aumento al mínimo puede ser el inicio de una historia de justicia laboral, pero solo si las pymes, que son la columna vertebral de la economía, reciben el acompañamiento que necesitan para no romperse en el intento.",
+    "title_en": "Pymes require credit, incentives and less regulation as minimum wage increases: Canacintra",
+    "summary_en": "He warns that wage increases can put an end to SMEs and demand financing, fiscal incentives and measures to strengthen their productivity.",
+    "resumen_en": "Nobody argue that Mexican workers deserve better gain. The increase to the minimum wage of 10.5% in the general area and 5% in the Free Zone of the North border are good news for millions of families. But behind that announcement there's a question that cannot be danced: how are small and medium-sized enterprises going to pay a higher salary if they have been at their disposal? That's the warning from the National Chamber of Transformation Industry, Canacintra, and that sounds strong because SMEs are the ones that support most formal employment in the country.\n\nThe president of Canacintra, María de Lourdes Medina Ortega, says quite simply: SMEs face overregulation that, coupled with an increase in wages, can restrict their ability to maintain their operations and fulfill their obligations. It's not a rejection of an increase, but a call to accompany with real tools. The House called for low-tax credit, especially through development banks, so that businesses could meet standards, invest and grow without compromising their profitability. He also asks for an equal floor with a regulatory burden that asphyxiates the children while the big have room to absorb them.\n\nThe problem has several faces. Most formal industrial companies have already paid more than a minimum but accelerated increases have been compressing the pay difference and pressuring labour costs. As Medina Ortega explains, recognizing every collaborator is vital, because if a company doesn't do so, another will give him a similar salary. Competition for workers was real and sustained required productivity, and not just good intentions. That's why Canacintra propose to set up jobs under the National Productivity Committee with government, entrepreneurs, workers and specialists to link wage policy with incentives to productivity, investment, innovation and employment generation.\n\nThe measures put forward by the House include fiscal incentives for companies that generate new jobs, support for formalizing businesses and an agenda that links wage increases more effectively in production processes. The bottom line is simple and powerful: better wages and more formal jobs have to come up with them. It isn't enough to raise income if businesses do not have economic, production, training and financial conditions to sustain them. The minimum gain can be the start of a history of labour justice, but only if SMEs, that are the backbone of the economy, get the accompaniment they need to avoid breaking their attempt."
+  },
+  {
+    "title": "Edomex proyecta 11 obras públicas por más de 500 millones de pesos para el 2027",
+    "summary": "Estas acciones en materia de infraestructura se suman a las más de 100 obras que la dependencia ha realizado en lo que va de la administración en 78 municipios del Estado de México.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/estados/edomex-proyecta-11-obras-publicas-500-millones-pesos-20261208-847754.html",
+    "category": "Estados",
+    "date": "2026-12-08 07:00",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/08/18/6a84e5d7db3e0.webp",
+    "resumen": "El Estado de México no para de construir. Para cerrar el 2026, declarado el Año de las Obras en Edomex, el gobierno de la gobernadora Delfina Gómez Álvarez puso en marcha un nuevo paquete de 15 proyectos con una inversión aproximada de 410 millones de pesos, y ya tiene la mira puesta en el año que viene: para iniciar el 2027 se proyectan 11 obras públicas más, con una inversión prevista de más de 500 millones de pesos. No es un anuncio menor: es la confirmación de que la infraestructura se convirtió en una de las apuestas centrales de esta administración.\n\nEl anuncio lo hizo Carlos Maza Lara, secretario de Desarrollo Urbano e Infraestructura, durante la entrega de reconocimientos que la Cámara Mexicana de la Industria de la Construcción, delegación Estado de México, otorga a integrantes destacados del gremio. Los recursos del nuevo paquete se destinarán a la construcción y rehabilitación de unidades deportivas, centros históricos, plazas municipales, mercados y centros culturales, es decir, a los espacios donde la vida comunitaria ocurre todos los días. No se trata solo de concreto y varilla, sino de los lugares donde las familias se encuentran, los jóvenes hacen deporte, los comerciantes venden y los barrios se reconocen.\n\nEstas obras se suman a un balance que ya es considerable: más de 100 obras realizadas en lo que va de la administración, en 78 municipios de la entidad. Para un estado tan grande y tan desigual como el mexiquense, llevar infraestructura a tantos municipios significa acercar servicios y oportunidades a comunidades que durante años vieron pasar las inversiones de largo. Cada unidad deportiva rehabilitada o cada plaza renovada cambia la vida cotidiana de quienes viven alrededor.\n\nLa ceremonia también sirvió para reconocer a quienes hacen posible estas obras. El ingeniero José Ramón Ontiveros Luna recibió el premio Empresario Constructor, y la empresa Coconal fue distinguida con la Obra Mexiquense por la ampliación de la Autopista Toluca-Zitácuaro y su ramal a Valle de Bravo, una vía clave para conectar el centro del estado con uno de sus destinos turísticos más queridos. Con el 2026 cerrando fuerte y el 2027 ya proyectado, el mensaje del gobierno mexiquense es claro: la obra pública no es un gasto, es la forma de dejar huella en los municipios y de construir, literalmente, el estado que viene.\nY hay un detalle que no hay que pasar por alto: detrás de cada obra hay empleo. La construcción es uno de los sectores que más manos ocupa en el Estado de México, y cada proyecto nuevo significa albañiles, ingenieros, proveedores y comercios locales que se mueven. Por eso la Cámara Mexicana de la Industria de la Construcción tiene un papel tan relevante en estos anuncios, y por eso los reconocimientos a empresarios y empresas del gremio no son un mero acto protocolario: son el reconocimiento a quienes ejecutan, con sus cuadrillas y su maquinaria, lo que el gobierno proyecta en papel. Cuando la obra pública funciona, funciona para todos: para el municipio que estrena plaza, para el constructor que contrata gente y para el vecino que por fin tiene una unidad deportiva digna cerca de su casa.",
+    "title_en": "Edomex projects 11 public works for more than 500 million pesos by 2027",
+    "summary_en": "These actions with regard to infrastructure are added to more than 100 works that have been undertaken by the Unit as far as the administration goes in 78 municipalities of the State of Mexico.",
+    "resumen_en": "The state of Mexico keeps building. To close 2026, declared the Year of Works at Edomex, the government of Governor Delfina Gómez Alvarez put into place a new package of 15 projects with an investment of about 410 million pesos and have been put into place next year: to start 2027 more public works are planned with an intended investment of more than 500 million pesos. It's not a minor announcement: it's confirmation that the infrastructure became one of this administration's central bets.\n\nThe announcement was made by Carlos Maza Lara, Secretary of Urban Development and Infrastructure, while giving them recognition that the Mexican House of Building Industry, the State of Mexico delegation, grants to outstanding members of the guild. The resources of the new package will be dedicated to the construction and rehabilitation of sports units, historic centers, town squares, markets and cultural centers, that is, to spaces where community life occurs every day. It's not just about concrete and stick, but about place where families meet, youth do sports, traders sell and neighborhoods are recognized.\n\nThese works are added to an already considerable balance: more than 100 works performed as far as the administration goes, in 78 municipalities of the entity. For a state as large and as unequal as the Mexiquense, bringing infrastructure to so many municipalities means bringing services and opportunities to communities that have been watching long-term investments for years. Each restored sports unit or every renewed square changes the daily lives of those living around them.\n\nThe ceremony also served to recognize those who make these works possible. The engineer José Ramón Ontiveros Luna received an Enterprise Constructor Award and the company Coconal was distinguished with the Mexiquense Company with the extension of the Toluca-Zitácuaro Highway and its ramal to Valle de Bravo, a key way to connect the centre of the state with one of its most popular tourist destinations. With 2026 closing strong and 2027 already projected, the message from the Mexiquense government is clear: public work isn't an expense, it's how to leave a mark on municipalities and how to literally build the state that's coming.\nAnd there's a detail that we don't have to ignore: after every play there's jobs. Construction is one of the most powerful sectors in Mexico and each new project means masons, engineers, providers and local businesses that move. That's why the Mexican Chamber of Building Industry has an important role to play in these commercials, and that's why the recognition of businesses and companies of the guild isn't just a protocolary act: they're recognition to those who run with their gangs and machinery what the government projects on paper. When public work works, it works for all: for the town that premiere square, for the builder that contracts people and for the neighbor that finally has a decent sports unit close to his house."
+  },
+  {
+    "title": "Audi RS5 Avant 2026: la prueba de que las vagonetas pueden ser lo mejor que el mundo automotriz ofrece",
+    "summary": "Manejamos el Audi RS5 Avant, el primer RS híbrido enchufable de la marca. Tiene 639 hp, hace el 0 a 100 km/h en 3.6 segundos, ofrece un modo derrape y cuesta desde 2.3 millones de pesos. Te contamos por qué nos enamoró y cuál es su punto débil.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/autos/audi-rs5-avant-2026-prueba-hibrido-enchufable-precio-20261208-847726.html",
+    "category": "Economía",
+    "date": "2026-12-08 07:00",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b172fd77e3c1.jpeg",
+    "resumen": "Hay autos que se manejan y autos que se recuerdan para siempre, y el Audi RS5 Avant 2026 pertenece a la segunda categoría. Es el primer RS híbrido enchufable de la marca, una vagoneta que demuestra que la electrificación no llegó para apagar la emoción, sino para multiplicarla. Con 639 caballos de fuerza, acelera de 0 a 100 kilómetros por hora en solo 3.6 segundos y alcanza hasta 285 kilómetros por hora, cifras de superauto en una carrocería familiar que además puede recorrer hasta 84 kilómetros en modo totalmente eléctrico.\n\nBajo el cofre vive la fórmula de su poder: un motor V6 biturbo de 2.9 litros que por sí solo genera 510 caballos, apoyado por un motor eléctrico de 174 caballos conectado directamente a la transmisión. Juntos entregan 639 caballos y 608 libras-pie de torque, administrados por una caja automática Tiptronic de ocho velocidades y la icónica tracción quattro, con flecha y diferenciales tradicionales que controlan ambos ejes. La batería de 25.9 kWh es la que permite esos 84 kilómetros eléctricos, suficientes para moverse por la ciudad sin gastar una gota de gasolina. Todo esto en un auto que pesa 2,370 kilos y que, aun así, se mueve con una agilidad sorprendente.\n\nPero las cifras son solo la mitad de la historia. Quien la manejó describe una experiencia en otro nivel: una aceleración casi tan brutal como la de un auto eléctrico, una suspensión adaptativa de alto desempeño que limita el balanceo de la carrocería y se ajusta al camino en cuestión de milisegundos. En modo Comfort, aun con rines gigantes de 21 pulgadas, se puede vivir en la ciudad con un buen nivel de comodidad, más cercana a un A5 común que a un superdeportivo. Pero basta activar el modo RS Sport o el RS Individual para que todo cambie: la suspensión se vuelve tan rígida que su lugar natural es el circuito o una carretera sin baches, con una firmeza digna de un auto de carreras.\n\nLa tracción también esconde un as bajo la manga: el sistema Dynamic Torque Control dosifica el torque a cada rueda trasera en milésimas de segundo, ya sea para mantener la estabilidad y ayudar a que el auto gire en curva, o para enviar la mayor parte de la potencia a una sola rueda y habilitar un modo derrape. Es la descendiente directa del legendario RS2, la carrocería Avant que estrenó las siglas RS de la marca, y cuesta desde 2.3 millones de pesos. En una era de regulaciones ambientales cada vez más estrictas, cuando tener un deportivo como los de antes se complica, el RS5 Avant es la prueba de que las vagonetas pueden ser lo mejor que el mundo automotriz ofrece.",
+    "title_en": "Audi RS5 Avant 2026: The Test That Vagonets Can Be The Best That The Automotive World Can Do",
+    "summary_en": "We run the Audi RS5 Avant, the brand's first hybrid RS plug-in. It has 639 hp, does 0 to 100 km / h in 3.6 seconds, offers a melting mode and costs from 2.3 million pesos. We told you why she's been in love with us and what his weak spot is.",
+    "resumen_en": "There are cars that are handled and cars that are remembered forever, and the Audi RS5 Avant 2026 belongs to second category. It's the brand's first hybrids, a vagonette that shows that electrification did not come to put out the emotion but to multiply it. With 639 horsepower, it accelerates from 0 to 100 km per hour in just 3.6 seconds and up to 285 km per hour, supercar figures in a family body that can also conduct up to 84 km in fully electrical mode.\n\nUnder the box lives the formula of his power: a 2.9-liter V6 miturbo engine that itself generates 510 horses, supported by an electrical engine with 174 horses directly connected to the transmission. Together they deliver 639 horses and 608 torque-foot libraries, run by an automatic box with an eight-speed Tiptronic and iconic quattro drive with traditional arrow and differential that controls both axes. The 259 kWh battery allows these 84 km of power to move around town without spending a drop of gasoline. All this in a car that weighs 2,370 kilos and still moves with surprising agility.\n\nBut the figures are only half the story. Those who handled it describe an experience at another level: an acceleration about as brutal as that of an electrical car, an adaptive high performance suspension that limits the balance of the body and conforms to the path at issue with milliseconds. In Comfort mode, even with 21-inch giant rines, you can live in town with a good level of comfort, closer to an A5 common to a super sports. But it's enough to activate the RS Sport or the RS Individual mode for everything to change: the suspension becomes so rigidly that its natural place is the circuit or a motionless road with a firmness worthy of a race car.\n\nThe traction also hides an ace under his sleeve: the Dynamic Torque Control system denotes the Torque to each back wheel at a quarter of a second, either to maintain stability and to help his car turn into a curve, or to send most of his power to a single wheel and to enable a melting mode. It's the direct descendant of the legendary RS2, the Avant body that released the brand's RS and costs from 2.3 million pesos. In an age of increasingly strict environmental regulations, when having a sports as before gets complicated, RS5 Avant attests that vagonets can be the best that the automotive world offers."
+  },
+  {
+    "title": "Alza al salario mínimo beneficiará a 7.4 millones de trabajadores en 2027",
+    "summary": "Ven analistas riesgos de presión en los precios, y un impacto en el empleo formal debido al incremento al salario mínimo.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/economia/2026/12/08/alza-al-salario-minimo-beneficiara-a-74-millones-de-trabajadores-en-2027/",
+    "category": "Economía",
+    "date": "2026-12-08 02:28",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/IcVXFRyt_pTJ_UeFHKh1L5aSzDE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/76HZGJTPKBAIBH27H3XIRK4JWY.jpg",
+    "resumen": "A partir del 1 de enero de 2027, el salario mínimo en México subirá 10.5 por ciento, y ese ajuste llegará directo al bolsillo de 7.4 millones de trabajadores, según anunció el secretario del Trabajo, Marath Bolaños. El mínimo general pasará de 315.04 a 348.12 pesos diarios, mientras que en la Zona Libre de la Frontera Norte el incremento será de 5 por ciento, de 440.87 a 462.91 pesos. Con el nuevo monto, el ingreso mínimo mensual en la zona general llegará a 10 mil 588.65 pesos, superando por primera vez los 10 mil pesos, y en la frontera norte alcanzará 14 mil 80.18 pesos. El aumento también se aplicará a los salarios mínimos profesionales, para proteger a quienes desempeñan distintos oficios y actividades.\n\nLa cifra de 7.4 millones de personas beneficiadas no es casual. Luis Felipe Munguía, presidente de la Comisión Nacional de los Salarios Mínimos, explicó que la estimación considera a todos los trabajadores que tenían un sueldo de entre 315.04 y 348.12 pesos diarios. La razón es que a un trabajador que gana el salario mínimo se le suman las prestaciones mínimas de ley, por lo que su salario base de cotización ante el IMSS resulta superior a los 348.12 pesos. Es decir, el aumento alcanza no solo a quienes cobran exactamente el mínimo, sino a una franja amplia de trabajadores cuyos ingresos estaban justo por debajo del nuevo piso.\n\nBolaños destacó que con este incremento se alcanzará una recuperación acumulada de 173 por ciento del salario mínimo. Recordó que durante décadas, particularmente en el periodo neoliberal, el salario perdió poder adquisitivo bajo el argumento de que los aumentos provocarían inflación, desempleo y otros desequilibrios. Como referencia, señaló que el máximo histórico del salario mínimo se registró en 1976 y que, a pesos de hoy, equivaldría a 422.78 pesos diarios. Con el nuevo monto de 462.91 pesos, la frontera norte ya supera ese referente histórico, un dato que el gobierno presenta como una señal de que el rezago de décadas empieza a quedar atrás.\n\nPero el anuncio también abrió un debate entre los analistas, que ven riesgos en el camino. Aunque el ajuste de 10.5 por ciento es el más bajo desde 2018, los economistas advirtieron que podría presionar la inflación, impactar en la generación del empleo formal e incentivar la informalidad. Gabriela Siller, directora de análisis de Banco Base, expuso que desde 2018 a la fecha el salario mínimo general ha subido 293 por ciento, mientras que en la Zona Libre de la Frontera Norte ha subido 423 por ciento. Para ella, el aumento es positivo para los trabajadores, pero sube los costos laborales, desincentiva la creación de empleo formal y dificulta que la inflación regrese a su objetivo de 3 por ciento.\n\nWillebaldo Gómez Zuppa, investigador de la Liga Educativa Sindical Internacional, subrayó que uno de los principales riesgos será la presión sobre las micro y pequeñas empresas, sobre todo las que dependen intensivamente de la mano de obra, tienen dificultades para tecnificarse y carecen de acceso al crédito. Ante el aumento de sus costos laborales, algunas empresas podrían reducir sus plantillas, trasladar trabajadores a la informalidad o enfrentar dificultades para mantener los empleos formales, alertó. Otro peligro, añadió, es que las grandes empresas con mayor capacidad tecnológica opten por acelerar procesos de automatización para reducir sus costos laborales, lo que podría desplazar trabajadores y disminuir el empleo formal. Eso sí, descartó que el incremento vaya a detonar una espiral inflacionaria, aunque anticipó presiones inmediatas sobre la estructura de costos de las empresas.\n\nHay además un matiz importante que conviene no pasar por alto: el aumento de 10.5 por ciento no significa que todos los trabajadores recibirán un incremento similar en sus remuneraciones. Manuel Andrade, director para México de Buk, indicó que la Ley Federal del Trabajo no obliga a las empresas a trasladar ese porcentaje a quienes perciben ingresos superiores al nuevo piso salarial, por lo que los ajustes dependerán de las políticas de compensación, los contratos y las evaluaciones de desempeño. Sin embargo, el incremento puede reducir la distancia entre los sueldos de trabajadores que ocupan puestos con distintos niveles de experiencia y responsabilidad, lo que se conoce como compresión salarial.\n\nGómez Zuppa fue más allá y planteó que el modelo de incrementos elevados al salario mínimo parece haber agotado su ciclo, luego de la recuperación del rezago histórico, y que será necesario definir una nueva política salarial. Advirtió también que los aumentos al mínimo han reducido los márgenes de negociación colectiva, al acercar los ingresos de los trabajadores de distintos niveles salariales. El aumento de 2027, entonces, llega con una buena noticia clara para millones de familias y con preguntas abiertas sobre empleo, precios e informalidad que se irán respondiendo en los próximos meses.",
+    "title_en": "The minimum wage will be up to 7.4 million workers by 2027",
+    "summary_en": "They see analytics with price pressures and an impact on formal employment as a result of an increase to the minimum wage.",
+    "resumen_en": "From January 1, 2027, Mexico's minimum wage will rise 10.5 percent and this will come directly into the pocket of 7.4 million workers, as stated by Labour Secretary Marath Bolaños. The general minimum will be 315.04 to 348.12 pesos a day, while in the Free Zone of the North border the increase will be 5%, from 440.87 to 462.91 pesos. With the new amount, the minimum monthly income in the general area will reach 10,000 588.65 pesos, with an initial figure above 10,000 pesos, and at the north border will reach 14,000 80.18 pesos. The increase will also apply to minimum occupational wages, to protect those performing different jobs and activities.\n\nThe figure of 7.4 million people benefitted was not casual. Luis Felipe Munguía, president of the National Commission of Minimum Wages, explained that the estimate considers all workers with a salary of between 315.04 and 348.12 pesos daily. The reason for this is that a worker who earned the minimum wage was added with his or her minimum benefits and his or her basic contribution salary to the IMSS was more than 348.12 pesos. That is to say, the increase reached not only those who paid exactly the minimum but a broad range of workers whose income was just under the new floor.\n\nBolaños emphasized that with this increase an accumulated recovery of 173 percent of the minimum wage will be achieved. He recalled that for decades, particularly in the neoliberal period, wages lost purchasing power on the ground that increases would lead to inflation, unemployment and other imbalances. He noted as a reference that the historic minimum wage was high in 1976 and that at today's pesos would be 422.78 pesos a day. With a new figure of 462.91 pesos, the North border already outweighs that historic reference, a figure that the government presents as a sign that the decade lag begins to fall back.\n\nBut the announcement also opened a debate among analysts, who see risks along the way. Although the 10.5 percent adjustment has been the lowest since 2018, economists have been warning that it could put an end to inflation, have an impact on formal employment generation and stimulate informality. Gabriela Siller, director of analysis at Bank Base, stated that from 2018 to date the general minimum wage has been up 293 percent while in the Free Zone of the North border it has been up 423 percent. To her, the increase was good for workers but increased labour costs, discouraged formal job creation and made it difficult for inflation to return to its 3 percent target.\n\nReg. Willebaldo Gómez Zuppa, researcher at the International Union Educational League, emphasized that one of the main risks will be to put pressure on small and micro enterprises, especially those that depend heavily on labour, have difficulties with their skills and have no access to credit. Following an increase in their labour costs, some companies could reduce their jobs, move workers to informality or face challenges with maintaining formal jobs, she noted. Another danger, she added, was that large companies with more technological capabilities chose to accelerate automation processes to reduce their labour costs, which could shift workers and reduce formal employment. That's right, she ruled out that the increase will trigger an inflationary spiral, but she anticipated immediate pressures on the company's cost structure.\n\nThere was also an important nuance that should be overlooked: an increase of 10.5 per cent did not mean that all workers would have a similar increase in their pay. Mr. Manuel Andrade, Director of Mexico at Buk, stated that the Federal Labour Act did not require companies to move this percentage to those with an income above the new wage floor and that the adjustments will depend on compensation policies, contracts and performance evaluations. The increase may, however, reduce the distance between the salaries of jobs with different levels of experience and responsibility, known as wage compression.\n\nGómez Zuppa went beyond and stated that the model of high increases to the minimum wage appears to have run out of his cycle after the recovery of his historic backwardness and that a new wage policy will have to be established. He also noted that increases to a minimum have reduced collective bargaining margins by bringing the income of workers at different pay levels closer. The 2027 increase, then, comes with clear news for millions of families and with open questions about employment, prices and information that will be responded to in the coming months."
+  },
+  {
+    "title": "Walmart quería competir con los bancos en México, pero su Cuenta Cashi tiene los días contados",
+    "summary": "Walmart quería aprovechar sus miles de tiendas en México para convertirse en una alternativa a los bancos . La cadena de supermercados no solo buscaba que los mexicanos hicieran sus compras en sus tiendas, sino que también pudieran guardar su dinero, realizar transferencias y retirar efectivo sin necesidad de acudir a una sucursal bancaria. Sin embargo, a…",
+    "source": "Xataka México",
+    "url": "https://www.xataka.com.mx/banca-digital/walmart-queria-competir-bancos-mexico-su-cuenta-cashi-tiene-dias-contados",
+    "category": "Tecnología",
+    "date": "2026-12-07 16:02",
+    "image": "",
+    "resumen": "Walmart quería competir con los bancos en México con su Cuenta Cashi, aprovechando sus miles de tiendas para convertirse en una alternativa bancaria, pero la cuenta tiene los días contados.",
+    "title_en": "Walmart wanted to compete with the banks in Mexico, but his Cashi account has his few days",
+    "summary_en": "Walmart wanted to use his thousands of stores in Mexico to become an alternative to banks. The supermarket chain was not only trying to get Mexicans to do their purchases at their stores but they could also save their money, make transfers and withdraw cash without going to a banking branch. Nevertheless, a...",
+    "resumen_en": "Walmart wanted to compete with the banks in Mexico with his Cashi account, using his thousands of stores to become a banking alternative, but his account has his numbered days."
+  },
+  {
     "title": "El boom de las pizzas y hamburguesas en México acelera las compras de queso a EU",
     "summary": "El USDA prevé que México importe 290,000 toneladas de queso en 2027, 16% más que en 2026. EU ya aporta nueve de cada 10 toneladas importadas.",
     "source": "Expansión",
@@ -1658,7 +2027,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/zC-Kb82iixd2zN54tLsV5Of5pjM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/NKPTC6X4GFAPHFNPOS6ZEYTEGY.jpg",
     "title_en": "Claudia Sheinbaum's' morning 'conference today, 8 December: Follow her here live",
     "summary_en": "These were the themes of Sheinbaum's morning this Tuesday, December 8.",
-    "resumen": "Cada mañana, antes de que la ciudad termine de despertar, Palacio Nacional se convierte en el centro de la conversación pública del país. La conferencia matutina de la presidenta Claudia Sheinbaum, la mañanera, es el espacio donde el gobierno fija la agenda del día, responde preguntas de la prensa y anuncia decisiones que después se discuten en oficinas, redes sociales y sobremesas de todo México. La edición de este martes 8 de diciembre sigue esa misma lógica: un repaso en vivo de los temas que la mandataria pone sobre la mesa, con las preguntas de los reporteros y las respuestas que van marcando el pulso de la jornada. Para millones de personas, lo que se dice en ese salón es la primera noticia del día y el punto de partida de los debates que ocuparán las horas siguientes.\n\nSeguir la mañanera en vivo se ha vuelto un hábito para quienes quieren enterarse de primera mano de lo que ocurre en el gobierno federal. Ahí se han anunciado programas sociales, se han explicado reformas, se han dado cifras de seguridad y economía, y también se han respondido críticas de la oposición y de los medios. No es solo una rueda de prensa: es el principal canal de comunicación directa entre la Presidencia y la ciudadanía, y por eso cada frase, cada dato y cada anuncio se analiza al momento. La transmisión en directo permite ver el tono, el contexto y los matices que luego se pierden en los resúmenes, y permite distinguir entre lo que el gobierno anuncia y lo que los reporteros logran preguntar.\n\nLa cita de hoy llega en un momento cargado de temas. El país discute el aumento al salario mínimo, los acuerdos de seguridad con Estados Unidos, la situación del campo y el ganado, y los preparativos de fin de año, entre muchos otros asuntos que forman parte de la agenda nacional. En ese contexto, lo que se diga desde el salón de Palacio Nacional puede anticipar decisiones o aclarar posiciones del gobierno frente a los debates de la semana. Por eso conviene estar atento no solo a los anuncios, sino también a las preguntas que hacen los periodistas, porque muchas veces revelan las preocupaciones que están en la calle y que no aparecen en los comunicados oficiales.\n\nPara quienes no pueden ver la transmisión completa, el seguimiento minuto a minuto es la mejor manera de no perderse nada. Ahí quedan registrados los temas tratados, las frases más relevantes y los anuncios concretos, en el orden en que ocurrieron, para que cada persona pueda consultar lo que le interesa sin tener que ver las dos horas completas. La mañanera de este martes es, como cada día, una ventana abierta al gobierno en tiempo real: un espacio para informarse, para contrastar y para formarse una opinión propia sobre lo que se decide en el país, con la información de primera mano y sin intermediarios."
+    "resumen": "Cada mañana, antes de que la ciudad termine de despertar, Palacio Nacional se convierte en el centro de la conversación pública del país. La conferencia matutina de la presidenta Claudia Sheinbaum, la mañanera, es el espacio donde el gobierno fija la agenda del día, responde preguntas de la prensa y anuncia decisiones que después se discuten en oficinas, redes sociales y sobremesas de todo México. La edición de este martes 8 de diciembre sigue esa misma lógica: un repaso en vivo de los temas que la mandataria pone sobre la mesa, con las preguntas de los reporteros y las respuestas que van marcando el pulso de la jornada. Para millones de personas, lo que se dice en ese salón es la primera noticia del día y el punto de partida de los debates que ocuparán las horas siguientes.\n\nSeguir la mañanera en vivo se ha vuelto un hábito para quienes quieren enterarse de primera mano de lo que ocurre en el gobierno federal. Ahí se han anunciado programas sociales, se han explicado reformas, se han dado cifras de seguridad y economía, y también se han respondido críticas de la oposición y de los medios. No es solo una rueda de prensa: es el principal canal de comunicación directa entre la Presidencia y la ciudadanía, y por eso cada frase, cada dato y cada anuncio se analiza al momento. La transmisión en directo permite ver el tono, el contexto y los matices que luego se pierden en los resúmenes, y permite distinguir entre lo que el gobierno anuncia y lo que los reporteros logran preguntar.\n\nLa cita de hoy llega en un momento cargado de temas. El país discute el aumento al salario mínimo, los acuerdos de seguridad con Estados Unidos, la situación del campo y el ganado, y los preparativos de fin de año, entre muchos otros asuntos que forman parte de la agenda nacional. En ese contexto, lo que se diga desde el salón de Palacio Nacional puede anticipar decisiones o aclarar posiciones del gobierno frente a los debates de la semana. Por eso conviene estar atento no solo a los anuncios, sino también a las preguntas que hacen los periodistas, porque muchas veces revelan las preocupaciones que están en la calle y que no aparecen en los comunicados oficiales.\n\nPara quienes no pueden ver la transmisión completa, el seguimiento minuto a minuto es la mejor manera de no perderse nada. Ahí quedan registrados los temas tratados, las frases más relevantes y los anuncios concretos, en el orden en que ocurrieron, para que cada persona pueda consultar lo que le interesa sin tener que ver las dos horas completas. La mañanera de este martes es, como cada día, una ventana abierta al gobierno en tiempo real: un espacio para informarse, para contrastar y para formarse una opinión propia sobre lo que se decide en el país, con la información de primera mano y sin intermediarios.",
+    "resumen_en": "Each morning, before the town ends awaking, National Palace became the centre of public conversation with the country. The morning conference of President Claudia Sheinbaum, the morning, is the place where the government sets the agenda for the day, answers questions from the press and announces decisions that are later discussed at office and social networks and across Mexico. The issue of Tuesday 8 December follows that same logic: a live review of the issues that the Mandataria puts on the table with the questions of the journalists and the answers that are marking the pulse of the day. For millions of people, what's been said in that living room is the first news of the day and the starting point for the discussions that will be held next few hours.\n\nFollowing the morning live has become a habit for those who wish to get first-hand information about what's happening in the federal government. Social programs have been announced, reforms have been explained, security and economic figures have been given and opposition and media challenges have been responded to. It's not just a press conference: it's the main channel of direct communication between the Presidency and the public, and so every sentence, every data and every announcement is analysed at the moment. The live broadcast allows you to see the tone, context and nuances that are later lost in the abstracts and allows you to distinguish between what the government announces and what journalists get to ask.\n\nToday's date arrives at a time filled with themes. The country challenges an increase to the minimum wage, security agreements with the United States, the rural and livestock situation and year-end preparations, among many other matters that are part of the national agenda. In that context, what we say from the National Palace Hall can anticipate decisions or clear up government positions with respect to the discussions of the week. That's why we have to care about them and about them. That's why we have to pay attention to them. That's why we have to pay attention to them.\n\nFor those who cannot see complete transmission, minute to minute monitoring is the best way to avoid missing anything. That's how they have been and how they have been and how they have been and how they have been and how they have been and how they have been. The morning of this Tuesday is, as every day, an open window to the government in real time: a space to information, to contrast and to form an opinion of its own about what is decided in the country with first-hand information and without intermediaries."
   },
   {
     "title": "México suspende las envíos de ganado en Agua Prieta tras detectar lesiones bucales en un ternero",
@@ -1670,7 +2040,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/27/6a67ee48a578b.webp",
     "title_en": "Mexico suspend cattle shipments at Agua Prieta after detecting mouth injuries at a calves",
     "summary_en": "The Sader indicated that samples had been sent to a high-safety lab in Mexico City to rule out exotic animal diseases and that the results were expected earlier this Tuesday morning.",
-    "resumen": "La ganadería de la frontera norte vive en alerta permanente, y una lesión en la boca de un ternero bastó para detener los envíos de ganado en Agua Prieta, Sonora. La Secretaría de Agricultura y Desarrollo Rural (Sader) ordenó suspender los embarques como medida preventiva tras detectar lesiones bucales en el animal, y envió muestras a un laboratorio de alta seguridad en la Ciudad de México para descartar enfermedades animales exóticas. Los resultados se esperaban ya para este martes por la mañana, en un caso que mantiene en vilo a productores, exportadores y autoridades sanitarias de ambos lados de la frontera, y que muestra lo delicado que es el equilibrio sanitario del comercio ganadero.\n\nLa decisión no es un trámite menor. Agua Prieta es uno de los puntos clave del comercio ganadero entre México y Estados Unidos, y cada día de suspensión representa pérdidas para los productores sonorenses que dependen de la exportación de becerros en pie, una actividad que sostiene a miles de familias en el norte del país. Pero en sanidad animal, la prudencia manda: ante la sospecha de una enfermedad exótica, el protocolo exige frenar los movimientos, aislar el caso y confirmar o descartar con análisis de laboratorio antes de seguir adelante. Es el precio de mantener abierto el mercado más importante para el ganado mexicano, y una muestra de que el sistema de vigilancia está atento.\n\nMéxico ha construido durante décadas un estatus sanitario que le permite exportar ganado vivo a Estados Unidos, uno de sus principales clientes. Ese estatus se cuida con vigilancia constante en los corrales, en las aduanas y en los laboratorios, porque un solo brote confirmado puede cerrar fronteras durante meses y costar millones de dólares a toda la cadena productiva. Por eso la detección oportuna de las lesiones y la rapidez con la que se enviaron las muestras hablan de un sistema que, al menos en este caso, funcionó como debe: detectar, contener y analizar antes de que el problema crezca, en lugar de esperar a que sea demasiado tarde.\n\nAhora la atención está puesta en los resultados del laboratorio. Si se descartan enfermedades exóticas, los envíos podrán reanudarse y el episodio quedará como un susto más en la frontera, de esos que recuerdan por qué existen los protocolos. Si el resultado fuera distinto, las autoridades tendrían que activar medidas más amplias de contención y rastreo, con consecuencias para toda la región. Mientras tanto, los ganaderos de Sonora esperan una respuesta que no solo define los embarques de esta semana, sino la confianza de un mercado que se gana con sanidad, vigilancia y rapidez, y que se puede perder con un solo descuido."
+    "resumen": "La ganadería de la frontera norte vive en alerta permanente, y una lesión en la boca de un ternero bastó para detener los envíos de ganado en Agua Prieta, Sonora. La Secretaría de Agricultura y Desarrollo Rural (Sader) ordenó suspender los embarques como medida preventiva tras detectar lesiones bucales en el animal, y envió muestras a un laboratorio de alta seguridad en la Ciudad de México para descartar enfermedades animales exóticas. Los resultados se esperaban ya para este martes por la mañana, en un caso que mantiene en vilo a productores, exportadores y autoridades sanitarias de ambos lados de la frontera, y que muestra lo delicado que es el equilibrio sanitario del comercio ganadero.\n\nLa decisión no es un trámite menor. Agua Prieta es uno de los puntos clave del comercio ganadero entre México y Estados Unidos, y cada día de suspensión representa pérdidas para los productores sonorenses que dependen de la exportación de becerros en pie, una actividad que sostiene a miles de familias en el norte del país. Pero en sanidad animal, la prudencia manda: ante la sospecha de una enfermedad exótica, el protocolo exige frenar los movimientos, aislar el caso y confirmar o descartar con análisis de laboratorio antes de seguir adelante. Es el precio de mantener abierto el mercado más importante para el ganado mexicano, y una muestra de que el sistema de vigilancia está atento.\n\nMéxico ha construido durante décadas un estatus sanitario que le permite exportar ganado vivo a Estados Unidos, uno de sus principales clientes. Ese estatus se cuida con vigilancia constante en los corrales, en las aduanas y en los laboratorios, porque un solo brote confirmado puede cerrar fronteras durante meses y costar millones de dólares a toda la cadena productiva. Por eso la detección oportuna de las lesiones y la rapidez con la que se enviaron las muestras hablan de un sistema que, al menos en este caso, funcionó como debe: detectar, contener y analizar antes de que el problema crezca, en lugar de esperar a que sea demasiado tarde.\n\nAhora la atención está puesta en los resultados del laboratorio. Si se descartan enfermedades exóticas, los envíos podrán reanudarse y el episodio quedará como un susto más en la frontera, de esos que recuerdan por qué existen los protocolos. Si el resultado fuera distinto, las autoridades tendrían que activar medidas más amplias de contención y rastreo, con consecuencias para toda la región. Mientras tanto, los ganaderos de Sonora esperan una respuesta que no solo define los embarques de esta semana, sino la confianza de un mercado que se gana con sanidad, vigilancia y rapidez, y que se puede perder con un solo descuido.",
+    "resumen_en": "The cattle market at the north border lives at a permanent alert and an injury to a calves's mouth was sufficient to stop cattle shipments at Agua Prieta, Sonora. The Ministry of Agriculture and Rural Development (Sader) ordered that shipments be suspended as a preventive measure after detection of oral injuries to the animal and sent samples to a high-safety laboratory in Mexico City to rule out exotic animal diseases. The results were currently expected by Tuesday morning, in a case that keeps producers, exporters and health authorities on both sides of the border and shows how delicate the health balance of livestock trade is.\n\nThe decision isn't a minor procedure. Agua Prieta is one of the key points of cattle trade between Mexico and the United States and every day of suspension represents losses for Soroan producers dependent on the export of foot calves, an activity that holds thousands of families in the north. But in animal health, prudence commands: with the suspicion of an exotic disease, the protocol requires to stop movements, isolate the case and confirm or rule out with laboratory analysis before going forward. That's the price of keeping the most important market open for Mexican cattle, and a sign that the surveillance system's listening.\n\nMexico has built for decades a health status that allows it to export live cattle to the U.S., one of its leading customers. That status was monitored with constant monitoring at the Corridors, Customs and Laboratoriums, because a single confirmed outbreak could close boundaries for months and cost million dollars to the whole production chain. That's why the timely detection of injuries and how quickly the samples were sent talk about a system that at least worked as should: to detect, contain and analyse before the problem grows, rather than to wait for it to be too late.\n\nNow care's put into the lab's results. If exotic diseases are ruled out, shipments can be resumed and the episode remains as another scare at the border, from those that remember why protocols exist. If the result was different, the authorities would have to activate more comprehensive containment and tracing measures with regional implications. Meanwhile, Sonora's farmers are expecting an answer that doesn't only define this week's shipments, but the confidence of a market that's earned with care, monitoring and speed and that can be lost with a single negligence."
   },
   {
     "title": "Andrea Pereira no piensa en el retiro y quiere extender su carrera en México; valora su aventura fuera de España",
@@ -1682,7 +2053,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.eluniversal.com.mx/resizer/v2/3E5PH2DNWJGJRM2C33JF55ZDJM.jpg?auth=01ba79d1dd8b87fee39a518328bcef29f1ff23e1905b0c7cc04bbf3209d79aac&smart=true&width=500",
     "title_en": "Andrea Pereira doesn't think about retirement and wants to extend his career in Mexico and appreciates his adventure outside of Spain",
     "summary_en": "Despite her 33 years old, the Catalan still doesn't think about retirement, because she keeps alive the desire to reap achievements, as with \"all the teams\" she's been playing with",
-    "resumen": "A los 33 años, cuando muchos ya empiezan a hablar de retiro, Andrea Pereira tiene otros planes: seguir jugando, seguir compitiendo y extender su carrera en México. La futbolista catalana, una de las jugadoras españolas con más recorrido en el futbol internacional, asegura que todavía no piensa en colgar los botines, porque mantiene vivo el deseo de cosechar logros, como en todos los equipos en los que ha jugado. Su aventura fuera de España, lejos de ser un epílogo, se ha convertido en un nuevo capítulo que quiere seguir escribiendo, con la misma ambición con la que empezó su carrera.\n\nLa historia de Pereira es la de una generación de futbolistas que abrió camino cuando el futbol femenil apenas empezaba a ser tomado en serio. Formada en una época en la que las jugadoras tenían que pelear por cada espacio, por cada contrato y por cada minuto de televisión, la catalana llegó a ser una de las defensas más respetadas de su país. Su decisión de probar suerte en México habla de la madurez de una jugadora que ya no necesita demostrar nada, pero que sigue buscando retos: una liga distinta, un país distinto y una forma distinta de vivir el futbol, lejos de la comodidad de lo conocido.\n\nMéxico se ha convertido en un destino cada vez más atractivo para las futbolistas extranjeras. La Liga MX Femenil, que nació en 2017, ha crecido en nivel, en afición y en visibilidad, y hoy recibe jugadoras de toda América Latina y de Europa que encuentran aquí competencia seria, estadios llenos y un futbol que no deja de crecer. Para una jugadora como Pereira, con experiencia en ligas de élite, la liga mexicana ofrece algo que no se encuentra en todas partes: partidos exigentes, una afición entregada y la posibilidad de seguir sumando títulos a una carrera ya de por sí brillante.\n\nLo que dice Pereira también habla de algo más profundo: el futbol femenil ya no es una aventura corta ni un paréntesis. Las jugadoras de hoy planean carreras largas, eligen destinos con criterio deportivo y se imaginan un futuro dentro del futbol mucho después de retirarse. A sus 33 años, la catalana no habla de despedida, sino de ambición. Quiere ganar, quiere competir y quiere seguir disfrutando del juego que la trajo desde España hasta México. Y mientras el cuerpo y las ganas respondan, no hay razón para pensar en el final, porque el futbol, cuando se juega con esa pasión, no entiende de edades ni de fechas de caducidad."
+    "resumen": "A los 33 años, cuando muchos ya empiezan a hablar de retiro, Andrea Pereira tiene otros planes: seguir jugando, seguir compitiendo y extender su carrera en México. La futbolista catalana, una de las jugadoras españolas con más recorrido en el futbol internacional, asegura que todavía no piensa en colgar los botines, porque mantiene vivo el deseo de cosechar logros, como en todos los equipos en los que ha jugado. Su aventura fuera de España, lejos de ser un epílogo, se ha convertido en un nuevo capítulo que quiere seguir escribiendo, con la misma ambición con la que empezó su carrera.\n\nLa historia de Pereira es la de una generación de futbolistas que abrió camino cuando el futbol femenil apenas empezaba a ser tomado en serio. Formada en una época en la que las jugadoras tenían que pelear por cada espacio, por cada contrato y por cada minuto de televisión, la catalana llegó a ser una de las defensas más respetadas de su país. Su decisión de probar suerte en México habla de la madurez de una jugadora que ya no necesita demostrar nada, pero que sigue buscando retos: una liga distinta, un país distinto y una forma distinta de vivir el futbol, lejos de la comodidad de lo conocido.\n\nMéxico se ha convertido en un destino cada vez más atractivo para las futbolistas extranjeras. La Liga MX Femenil, que nació en 2017, ha crecido en nivel, en afición y en visibilidad, y hoy recibe jugadoras de toda América Latina y de Europa que encuentran aquí competencia seria, estadios llenos y un futbol que no deja de crecer. Para una jugadora como Pereira, con experiencia en ligas de élite, la liga mexicana ofrece algo que no se encuentra en todas partes: partidos exigentes, una afición entregada y la posibilidad de seguir sumando títulos a una carrera ya de por sí brillante.\n\nLo que dice Pereira también habla de algo más profundo: el futbol femenil ya no es una aventura corta ni un paréntesis. Las jugadoras de hoy planean carreras largas, eligen destinos con criterio deportivo y se imaginan un futuro dentro del futbol mucho después de retirarse. A sus 33 años, la catalana no habla de despedida, sino de ambición. Quiere ganar, quiere competir y quiere seguir disfrutando del juego que la trajo desde España hasta México. Y mientras el cuerpo y las ganas respondan, no hay razón para pensar en el final, porque el futbol, cuando se juega con esa pasión, no entiende de edades ni de fechas de caducidad.",
+    "resumen_en": "At age 33, while many have been talking about retirement, Andrea Pereira has other plans: continue to play, continue to compete and extend his career in Mexico. The Catalan football player, one of the most popular Spanish football players in international football, claims that she still doesn't think about hanging up the loot, because she keeps alive his desire to achieve, as with all the teams she's been playing with. His adventure outside of Spain, far from being an epilogo, has become a new chapter he wants to continue writing with the same ambition with which his career began.\n\nThe story of Pereira was that of a generation of football players who had been paving his way as female football had barely been taken seriously. Formed at a time when the players had to fight for every space, every contract and every minute of television, the Catalan became one of their country's most respected defences. His decision to prove his luck in Mexico talks about the maturity of a player who no longer needs to prove anything but remains challenges: a different league, a different country and a different way of living football, far from the comfort of what's known.\n\nMexico has become an increasingly attractive destination for foreign football. The MX Women's League, born in 2017, has grown at a level, at a high level and at a high level and today receives players from across Latin America and from Europe who find here serious competition, full stadiums and a football that keeps growing. For a player as Pereira with an elite leagues experience, the Mexican league offers something that isn't found anywhere: challenges, a dedicated hobby and the possibility of continuing to add titles to an already brilliant race.\n\nWhat Pereira says also talks about something deeper: female football is no longer a short adventure or a parentheses. Today's players are planning long runs, choosing sports destinations and imagining a future within football long after retirement. At his age of 33, the Catalan did not speak of farewell but of ambition. He wants to gain and compete and wants to continue to enjoy the game that brought her from Spain to Mexico. And as long as the body and the gain respond, there's no reason to think about the end, because football, when you play with that passion, doesn't understand ages and expiry dates."
   },
   {
     "title": "Clima del puerto de Veracruz: probabilidad de lluvia y temperaturas del 8 de diciembre",
@@ -1694,7 +2066,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/3XMEOJE67RCBNFMBZQXQEUOZOU.png?auth=dc9ac459b76944c3a1d9e6182e2c46d3adb30e161938b86baf85989b031e3cf8&smart=true&width=1920&height=1080",
     "summary_en": "The coastal town is characterized by its moisture above 70% depending on the time of year and the weather events of the Gulf of Mexico",
     "title_en": "Climate of the port of Veracruz: probability of rain and temperatures of 8 December",
-    "resumen": "Veracruz es una ciudad que se vive con el clima en la piel. La humedad, que buena parte del año supera el 70 por ciento, se siente al salir a la calle, se pega a la ropa y acompaña cada jornada del puerto. Este martes 8 de diciembre, la pregunta de los veracruzanos es la de todos los días: ¿lloverá, hará calor o llegará el norte? La respuesta está en los fenómenos meteorológicos del Golfo de México, que en esta época del año marcan el ritmo de la vida en la costa y pueden cambiar el día en cuestión de horas.\n\nDiciembre es un mes de contrastes en Veracruz. Por un lado, el calor tropical no se va del todo: las temperaturas se mantienen templadas y la humedad sigue alta, propia de una ciudad que vive junto al mar. Por el otro, es temporada de frentes fríos, los famosos nortes, que bajan del norte del Golfo y traen vientos fuertes, descenso de temperatura y lluvias. Esos nortes pueden transformar una mañana soleada y bochornosa en una tarde de viento, lluvia y oleaje alto que obliga a cerrar el puerto a la navegación menor y a asegurar todo lo que pueda volarse en las calles.\n\nPara quienes viven en el puerto, el pronóstico no es un dato curioso, sino una herramienta de todos los días. Los pescadores consultan el estado del mar antes de salir; los comerciantes del malecón y del centro histórico miran el cielo para decidir si sacan la mercancía; las familias planean sus traslados según la lluvia y el viento. Y los turistas que llegan a disfrutar del café de La Parroquia, del malecón o de San Juan de Ulúa también dependen de esa información para aprovechar su visita sin que el clima les juegue una mala pasada.\n\nLa recomendación de siempre es consultar el pronóstico oficial y estar atento a los avisos de Protección Civil, sobre todo cuando hay alertas por vientos fuertes o lluvias intensas. Veracruz es una ciudad acostumbrada al clima cambiante: sabe que el sol y la lluvia pueden convivir en el mismo día y que el norte puede llegar sin avisar. La clave está en salir preparado, con paraguas o chamarra según lo que diga el pronóstico, y disfrutar de un puerto que, llueva o no, nunca deja de moverse ni de recibir a quien llega por mar o por tierra. Al final, el clima en Veracruz no es un obstáculo, sino parte de su carácter: una ciudad que ha aprendido a vivir entre el sol, la humedad y el viento del Golfo, y que recibe cada día con la misma energía, llueva o truene."
+    "resumen": "Veracruz es una ciudad que se vive con el clima en la piel. La humedad, que buena parte del año supera el 70 por ciento, se siente al salir a la calle, se pega a la ropa y acompaña cada jornada del puerto. Este martes 8 de diciembre, la pregunta de los veracruzanos es la de todos los días: ¿lloverá, hará calor o llegará el norte? La respuesta está en los fenómenos meteorológicos del Golfo de México, que en esta época del año marcan el ritmo de la vida en la costa y pueden cambiar el día en cuestión de horas.\n\nDiciembre es un mes de contrastes en Veracruz. Por un lado, el calor tropical no se va del todo: las temperaturas se mantienen templadas y la humedad sigue alta, propia de una ciudad que vive junto al mar. Por el otro, es temporada de frentes fríos, los famosos nortes, que bajan del norte del Golfo y traen vientos fuertes, descenso de temperatura y lluvias. Esos nortes pueden transformar una mañana soleada y bochornosa en una tarde de viento, lluvia y oleaje alto que obliga a cerrar el puerto a la navegación menor y a asegurar todo lo que pueda volarse en las calles.\n\nPara quienes viven en el puerto, el pronóstico no es un dato curioso, sino una herramienta de todos los días. Los pescadores consultan el estado del mar antes de salir; los comerciantes del malecón y del centro histórico miran el cielo para decidir si sacan la mercancía; las familias planean sus traslados según la lluvia y el viento. Y los turistas que llegan a disfrutar del café de La Parroquia, del malecón o de San Juan de Ulúa también dependen de esa información para aprovechar su visita sin que el clima les juegue una mala pasada.\n\nLa recomendación de siempre es consultar el pronóstico oficial y estar atento a los avisos de Protección Civil, sobre todo cuando hay alertas por vientos fuertes o lluvias intensas. Veracruz es una ciudad acostumbrada al clima cambiante: sabe que el sol y la lluvia pueden convivir en el mismo día y que el norte puede llegar sin avisar. La clave está en salir preparado, con paraguas o chamarra según lo que diga el pronóstico, y disfrutar de un puerto que, llueva o no, nunca deja de moverse ni de recibir a quien llega por mar o por tierra. Al final, el clima en Veracruz no es un obstáculo, sino parte de su carácter: una ciudad que ha aprendido a vivir entre el sol, la humedad y el viento del Golfo, y que recibe cada día con la misma energía, llueva o truene.",
+    "resumen_en": "Veracruz is a town that lives with climate on its skin. The moisture, a good part of the year more than 70%, sits as you get out onto the street, stick to the clothes and accompany every day of the port. On Tuesday, December 8, the question about the veracruzans is that of every day: will it rain, be hot or will the north come? The response lies in the weather events of the Gulf of Mexico, which at this time of year mark the pace of their lives at the coast and can change their day within hours.\n\nDecember's a month of contrasts at Veracruz. On the one hand, tropical heat doesn't leave at all: temperatures stay warm and moisture remains high, characteristic of a town that lives by the sea. On the other, it's cold front season, the famous nortes, that descend from the north Gulf and bring with them strong winds, low temperature and rain. Those nortes can transform a sunny and colourful morning into an afternoon of wind, rain and high waves that forces to close the port to minor navigation and secure anything that can be blown up in the streets.\n\nFor those living at the port, prognosis isn't a curious fact but an everyday tool. The fishermen consult the state of the sea before they leave and the merchants of the malecon and the historic centre look at the sky and decide whether to get their goods out and families plan their movements by rain and wind. And tourists who come to enjoy La Parroquia coffee, malecón or San Juan de Ulúa also depend on that information to get their visit without the climate playing them bad.\n\nThe usual recommendation is to check the official prognosis and be attentive to Civil Protection warnings, especially with high wind or heavy rain alerts. Veracruz is a city accustomed to the changing climate: she knows that the sun and rain can live together on the same day and that the north can come without warning. The key is to get out ready with umbrella or jacket as the prognosis says and to enjoy a port that, rain or otherwise, never ceases to move or get to whoever arrives by sea or by ground. In the end, the climate at Veracruz isn't an obstacle but a part of its character: a town that has learned to live between the sun, moisture and wind of the Gulf and that receives with the same energy, rain or thunder every day."
   },
   {
     "title": "Metrobús hoy 8 de diciembre: estado del servicio en esta última hora",
@@ -1706,7 +2079,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/N6K6WZS72BDVTG5CN3B62SOHG4.jpg?auth=a7bbd15d7c724ac4484118a8cbf0119cd53832506c8ba2e14ab6c553317e3e7b&smart=true&width=1920&height=1080",
     "summary_en": "It's the second most widely used means of mobility in Mexico City only after the Multidimensional Civil Transport System (CSC) Metro",
     "title_en": "Metrobus today 8 December: status of service at this last hour",
-    "resumen": "Cada día, millones de personas se mueven por la Ciudad de México, y el Metrobús es uno de los sistemas que sostiene ese movimiento. Es el segundo medio de movilidad más usado en la capital, solo detrás del Metro, y por sus carriles confinados circulan cada día cientos de miles de pasajeros que van al trabajo, a la escuela, al médico o a casa. Por eso, saber cómo está el servicio en esta última hora no es un dato menor: puede ser la diferencia entre llegar a tiempo o perder una cita, entre un viaje tranquilo o una hora atrapada en el tránsito, entre empezar el día bien o empezarlo con el pie izquierdo.\n\nEl Metrobús nació como una alternativa moderna al transporte de la ciudad: autobuses articulados, estaciones cerradas, pago con tarjeta y carriles exclusivos que evitan los embotellamientos. Con el paso de los años, la red se extendió por avenidas como Insurgentes, Eje 4 Sur, Eje 3 Oriente y otras vialidades clave, conectando el norte con el sur y el oriente con el poniente. Hoy es parte del paisaje cotidiano de la ciudad y de la rutina de quienes lo usan todos los días, muchas veces en combinación con el Metro, el Cablebús o las rutas de RTP, en viajes que cruzan la capital de un extremo a otro.\n\nPero como todo sistema que mueve a tanta gente, el Metrobús también tiene sus días difíciles. Un accidente en el carril confinado, una manifestación, una falla mecánica o una estación cerrada pueden alterar el servicio y obligar a miles de usuarios a buscar alternativas sobre la marcha. Por eso el reporte en tiempo real es tan importante: permite saber si hay retrasos, si alguna línea opera con normalidad o si conviene tomar otra ruta antes de salir de casa. En una ciudad donde el tiempo es oro y las distancias son largas, esa información vale tanto como el pasaje.\n\nLa recomendación para este martes es consultar el estado del servicio antes de salir y tener a la mano el saldo de la Tarjeta Integrada de Movilidad, que es la que da acceso a todo el transporte público de la capital. Y si hay contratiempos, recordar que la red de la ciudad ofrece opciones: el Metro, el Trolebús, el Cablebús y las rutas de autobús pueden sacar de un apuro cuando una línea falla. Moverse por la Ciudad de México siempre exige paciencia y un plan B, y el Metrobús, con todo y sus altibajos, sigue siendo una de las mejores apuestas para cruzarla de un lado a otro sin quedar atrapado en el tráfico."
+    "resumen": "Cada día, millones de personas se mueven por la Ciudad de México, y el Metrobús es uno de los sistemas que sostiene ese movimiento. Es el segundo medio de movilidad más usado en la capital, solo detrás del Metro, y por sus carriles confinados circulan cada día cientos de miles de pasajeros que van al trabajo, a la escuela, al médico o a casa. Por eso, saber cómo está el servicio en esta última hora no es un dato menor: puede ser la diferencia entre llegar a tiempo o perder una cita, entre un viaje tranquilo o una hora atrapada en el tránsito, entre empezar el día bien o empezarlo con el pie izquierdo.\n\nEl Metrobús nació como una alternativa moderna al transporte de la ciudad: autobuses articulados, estaciones cerradas, pago con tarjeta y carriles exclusivos que evitan los embotellamientos. Con el paso de los años, la red se extendió por avenidas como Insurgentes, Eje 4 Sur, Eje 3 Oriente y otras vialidades clave, conectando el norte con el sur y el oriente con el poniente. Hoy es parte del paisaje cotidiano de la ciudad y de la rutina de quienes lo usan todos los días, muchas veces en combinación con el Metro, el Cablebús o las rutas de RTP, en viajes que cruzan la capital de un extremo a otro.\n\nPero como todo sistema que mueve a tanta gente, el Metrobús también tiene sus días difíciles. Un accidente en el carril confinado, una manifestación, una falla mecánica o una estación cerrada pueden alterar el servicio y obligar a miles de usuarios a buscar alternativas sobre la marcha. Por eso el reporte en tiempo real es tan importante: permite saber si hay retrasos, si alguna línea opera con normalidad o si conviene tomar otra ruta antes de salir de casa. En una ciudad donde el tiempo es oro y las distancias son largas, esa información vale tanto como el pasaje.\n\nLa recomendación para este martes es consultar el estado del servicio antes de salir y tener a la mano el saldo de la Tarjeta Integrada de Movilidad, que es la que da acceso a todo el transporte público de la capital. Y si hay contratiempos, recordar que la red de la ciudad ofrece opciones: el Metro, el Trolebús, el Cablebús y las rutas de autobús pueden sacar de un apuro cuando una línea falla. Moverse por la Ciudad de México siempre exige paciencia y un plan B, y el Metrobús, con todo y sus altibajos, sigue siendo una de las mejores apuestas para cruzarla de un lado a otro sin quedar atrapado en el tráfico.",
+    "resumen_en": "Each day, millions of people move through Mexico City, and Metrobus is one of the systems that holds that movement. It's the second most widely used means of mobility in the capital, just after the Metro, and its confined lanes have hundreds of thousands of passengers travelling every day to work, to school, to a doctor or to home. That's why knowing how the service's at this last hour isn't a minor fact: it can be the difference between getting there on time or missing an appointment, between a quiet ride or an hour trapped in traffic, between starting the day well or starting with his left foot.\n\nThe Metrobus was born as a modern alternative to the transport of the city: articulated buses, closed stations, card and exclusive lanes that avoid backlogs. Over the years, the network spread through avenues such as Insurgentes, South Axis 4, South Axis 3 and other key roads, connecting the north with South and South with the west. Today it's part of the daily landscape of the town and the routine of those who use it every day, often in combination with Metro, Cablebus or RTP routes, at trips that cross capital from end to end.\n\nBut as every system that moves so many people, the Metrobus also has its difficult days. A confined track incident, demonstration, mechanical malfunction or closed station can alter service and force thousands of users to seek alternatives as they go. That's why the real-time report's so important: it allows us to know if there are delays, if some line operates normally or if we have to take another route before we leave the house. In a town with time and long distances, that information's as good as passage.\n\nThe recommendation for this Tuesday is to check the status of service before leaving and have at hand the balance of the Integrated Mobility Card, that's what gives access to all public transport of the capital. And if there are challenges, remember that the town's network offers options: the Metro, the Trolebus, the Cablebus and the bus routes can get out of a hurdle when a line fails. To move through Mexico City always requires patience and a plan B, and Metrobus, with all its ups and downs, remains one of the best bets to cross from place to place without getting caught up with traffic."
   },
   {
     "title": "México y EU firman acuerdos para rastreo de armas y fortalecimiento de la FGR",
@@ -1718,7 +2092,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b17f2de09158.jpeg",
     "title_en": "Mexico and US sign arms tracing and FGR strengthening agreements",
     "summary_en": "At the second session of the Bilateral Implementation Group, Prosecutor General Ernestina Godoy and U.S. Ambassador Ronald Johnson signed two memoranda of understanding.",
-    "resumen": "México y Estados Unidos dieron un paso más en su cooperación en materia de seguridad con la firma de dos memorandos de entendimiento dedicados al rastreo de armas y al fortalecimiento de la Fiscalía General de la República (FGR). Los acuerdos se suscribieron en el marco de la segunda sesión del Grupo de Implementación Bilateral, con la fiscal general, Ernestina Godoy, y el embajador de Estados Unidos, Ronald Johnson, como protagonistas. No es un trámite protocolario: es una de las piezas clave de la relación bilateral en seguridad, y una señal de que ambos gobiernos quieren pasar de las declaraciones a los hechos.\n\nEl rastreo de armas es uno de los temas más sensibles entre ambos países. La inmensa mayoría de las armas que usan los grupos criminales en México proviene de Estados Unidos, donde se compran legalmente y luego se trafican hacia el sur por la frontera. Cada arma asegurada en México que se logra rastrear hasta su origen cuenta una historia: dónde se compró, quién la vendió y por qué manos pasó antes de terminar en una escena del crimen. Esa información es oro para las investigaciones, porque permite desarticular redes de tráfico y llevar a los responsables ante la justicia, en lugar de quedarse solo con el último eslabón de la cadena. Los acuerdos buscan hacer ese rastreo más rápido, más preciso y más compartido entre las autoridades de los dos países.\n\nEl segundo memorando apunta al fortalecimiento de la FGR, la institución encargada de investigar y perseguir los delitos federales en México. Fortalecerla significa dotarla de mejores herramientas, capacitación y cooperación técnica para que pueda llevar casos complejos de delincuencia organizada y tráfico de armas hasta una sentencia. En un país donde la impunidad ha sido uno de los grandes pendientes, que la Fiscalía tenga más capacidades es una noticia que se mide en resultados, no en discursos: en carpetas bien integradas, en órdenes de aprehensión ejecutadas y en condenas que se sostienen.\n\nEl Grupo de Implementación Bilateral es el espacio donde ambos gobiernos aterrizan los compromisos de seguridad en acciones concretas, más allá de las cumbres y las fotos oficiales. Su segunda sesión confirma que, pese a las diferencias y las tensiones que siempre existen entre dos vecinos tan distintos, la cooperación en seguridad sigue siendo una prioridad compartida. El reto ahora será que estos memorandos no se queden en el papel: que el rastreo de armas se traduzca en menos armas en las calles y que el fortalecimiento de la FGR se note en investigaciones y condenas. Ahí, en los resultados de los próximos meses, se verá si la firma de hoy fue un gesto diplomático o un cambio de fondo."
+    "resumen": "México y Estados Unidos dieron un paso más en su cooperación en materia de seguridad con la firma de dos memorandos de entendimiento dedicados al rastreo de armas y al fortalecimiento de la Fiscalía General de la República (FGR). Los acuerdos se suscribieron en el marco de la segunda sesión del Grupo de Implementación Bilateral, con la fiscal general, Ernestina Godoy, y el embajador de Estados Unidos, Ronald Johnson, como protagonistas. No es un trámite protocolario: es una de las piezas clave de la relación bilateral en seguridad, y una señal de que ambos gobiernos quieren pasar de las declaraciones a los hechos.\n\nEl rastreo de armas es uno de los temas más sensibles entre ambos países. La inmensa mayoría de las armas que usan los grupos criminales en México proviene de Estados Unidos, donde se compran legalmente y luego se trafican hacia el sur por la frontera. Cada arma asegurada en México que se logra rastrear hasta su origen cuenta una historia: dónde se compró, quién la vendió y por qué manos pasó antes de terminar en una escena del crimen. Esa información es oro para las investigaciones, porque permite desarticular redes de tráfico y llevar a los responsables ante la justicia, en lugar de quedarse solo con el último eslabón de la cadena. Los acuerdos buscan hacer ese rastreo más rápido, más preciso y más compartido entre las autoridades de los dos países.\n\nEl segundo memorando apunta al fortalecimiento de la FGR, la institución encargada de investigar y perseguir los delitos federales en México. Fortalecerla significa dotarla de mejores herramientas, capacitación y cooperación técnica para que pueda llevar casos complejos de delincuencia organizada y tráfico de armas hasta una sentencia. En un país donde la impunidad ha sido uno de los grandes pendientes, que la Fiscalía tenga más capacidades es una noticia que se mide en resultados, no en discursos: en carpetas bien integradas, en órdenes de aprehensión ejecutadas y en condenas que se sostienen.\n\nEl Grupo de Implementación Bilateral es el espacio donde ambos gobiernos aterrizan los compromisos de seguridad en acciones concretas, más allá de las cumbres y las fotos oficiales. Su segunda sesión confirma que, pese a las diferencias y las tensiones que siempre existen entre dos vecinos tan distintos, la cooperación en seguridad sigue siendo una prioridad compartida. El reto ahora será que estos memorandos no se queden en el papel: que el rastreo de armas se traduzca en menos armas en las calles y que el fortalecimiento de la FGR se note en investigaciones y condenas. Ahí, en los resultados de los próximos meses, se verá si la firma de hoy fue un gesto diplomático o un cambio de fondo.",
+    "resumen_en": "Mexico and the United States have been an additional step in their security cooperation with the signing of two memoranda of understanding dedicated to arms tracing and strengthening of the Office of the Prosecutor-General of the Republic (FGR). The agreements were signed as part of the second session of the Bilateral Implementation Group with the public prosecutor, Ernestina Godoy, and U.S. Ambassador Ronald Johnson as leading officials. It's not a protocolary procedure: it's one of the key pieces of the bilateral security relationship and a sign that both governments want to move from statements to facts.\n\nThe tracing of arms was one of the most sensitive issues between them. The vast majority of weapons used by crime groups in Mexico come from the U.S., where they are legally bought and then trafficked south across the border. Each weapon secure in Mexico that can be traced to its origin tells a story: where it was bought, who sold it and why his hands passed before his end at a crime scene. That information was vital for research, as it allowed for dismantling traffic networks and bringing those responsible to justice, rather than being alone with the last link of the chain. The agreements seek to make that track faster, more precise and more shared between the authorities of the two countries.\n\nThe second memorandum aims at strengthening FGR, the institution charged with investigating and prosecuting federal crime in Mexico. To strengthen it means to give it better tools, training and technical cooperation so that it can conduct complex cases of organized crime and arms traffic to a conviction. In a country where impunity has been one of the most outstanding challenges, more capacity-building for the Prosecutor's Office is something that's been measured in results, not in speeches: in well-integrated folders, in enforcement orders and in sustained sentences.\n\nThe Bilateral Implementation Group is the space where both governments have been landing their security commitments on concrete actions beyond official summits and photos. The second meeting confirms that, despite the differences and tensions that always exist between these different neighbours, security cooperation remains a shared priority. The challenge now will be that these memoranda will be put at a standstill: that the tracing of arms will translate into less weapons on the streets and that the strengthening of FGR will be seen as an investigation and conviction. That's how, in the results of the next few months, we'll see if today's signature was a diplomatic gesture or a change of heart."
   },
   {
     "title": "México, el país que más bienes culturales recupera en América Latina",
@@ -1730,7 +2105,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b17f1e51a00f.jpeg",
     "title_en": "Mexico, the country that regains most cultural goods in Latin America",
     "summary_en": "Between 2015 and 2023, 13.999 cultural objects returned to the country, the highest figure in the region, most of them archaeological pieces, as reported by UNESCO. The figure currently recognized by the Mexican government, however, goes beyond 17,800 cultural objects.",
-    "resumen": "México es el país de América Latina que más bienes culturales ha recuperado, y la cifra impresiona: entre 2015 y 2023 regresaron al país 13,999 piezas, la mayoría de carácter arqueológico, de acuerdo con un estudio de la UNESCO. Pero la cifra actual que reconoce el gobierno mexicano es todavía mayor, porque ya rebasa los 17,800 bienes culturales repatriados. Detrás de cada número hay una pieza que salió del país de forma ilegal y que, tras años de gestiones, investigaciones y litigios, volvió a casa. Es una historia de patrimonio, de diplomacia y de memoria que México ha convertido en una política de Estado.\n\nEl tráfico ilícito de bienes culturales es un negocio que mueve millones en todo el mundo. Piezas prehispánicas, arte sacro, manuscritos y objetos históricos terminan en colecciones privadas, galerías y casas de subastas de Europa y Estados Unidos, lejos de las comunidades que los crearon. México ha peleado esa batalla en varios frentes: con denuncias ante la UNESCO, con acciones legales para frenar subastas, con la colaboración de aduanas extranjeras y con una diplomacia cultural que ha logrado que museos y coleccionistas devuelvan piezas que nunca debieron salir del país. Cada repatriación es una victoria pequeña contra un mercado que sigue activo.\n\nEl papel de las instituciones mexicanas ha sido clave. El Instituto Nacional de Antropología e Historia (INAH) identifica y documenta las piezas, la Secretaría de Relaciones Exteriores gestiona su regreso por la vía diplomática y la Fiscalía actúa cuando hay delitos que perseguir. A eso se suma la presión pública: en los últimos años, las subastas de arte prehispánico en el extranjero se han convertido en escándalos mediáticos, y esa visibilidad ha ayudado a frenar ventas y a recuperar piezas que de otro modo se habrían perdido para siempre en una colección privada.\n\nEl reto, sin embargo, sigue siendo enorme. Por cada pieza que regresa, muchas más siguen en vitrinas y bodegas fuera del país, y el saqueo de zonas arqueológicas no se ha detenido. La cifra de 17,800 bienes recuperados es un motivo de orgullo, pero también un recordatorio de todo lo que falta. Mientras haya demanda en el mercado internacional, habrá quien esté dispuesto a saquear y vender el patrimonio de México. La tarea pendiente es doble: seguir recuperando lo que se fue y, sobre todo, proteger mejor lo que todavía está aquí, en las zonas arqueológicas, los museos y las comunidades que lo cuidan desde hace siglos."
+    "resumen": "México es el país de América Latina que más bienes culturales ha recuperado, y la cifra impresiona: entre 2015 y 2023 regresaron al país 13,999 piezas, la mayoría de carácter arqueológico, de acuerdo con un estudio de la UNESCO. Pero la cifra actual que reconoce el gobierno mexicano es todavía mayor, porque ya rebasa los 17,800 bienes culturales repatriados. Detrás de cada número hay una pieza que salió del país de forma ilegal y que, tras años de gestiones, investigaciones y litigios, volvió a casa. Es una historia de patrimonio, de diplomacia y de memoria que México ha convertido en una política de Estado.\n\nEl tráfico ilícito de bienes culturales es un negocio que mueve millones en todo el mundo. Piezas prehispánicas, arte sacro, manuscritos y objetos históricos terminan en colecciones privadas, galerías y casas de subastas de Europa y Estados Unidos, lejos de las comunidades que los crearon. México ha peleado esa batalla en varios frentes: con denuncias ante la UNESCO, con acciones legales para frenar subastas, con la colaboración de aduanas extranjeras y con una diplomacia cultural que ha logrado que museos y coleccionistas devuelvan piezas que nunca debieron salir del país. Cada repatriación es una victoria pequeña contra un mercado que sigue activo.\n\nEl papel de las instituciones mexicanas ha sido clave. El Instituto Nacional de Antropología e Historia (INAH) identifica y documenta las piezas, la Secretaría de Relaciones Exteriores gestiona su regreso por la vía diplomática y la Fiscalía actúa cuando hay delitos que perseguir. A eso se suma la presión pública: en los últimos años, las subastas de arte prehispánico en el extranjero se han convertido en escándalos mediáticos, y esa visibilidad ha ayudado a frenar ventas y a recuperar piezas que de otro modo se habrían perdido para siempre en una colección privada.\n\nEl reto, sin embargo, sigue siendo enorme. Por cada pieza que regresa, muchas más siguen en vitrinas y bodegas fuera del país, y el saqueo de zonas arqueológicas no se ha detenido. La cifra de 17,800 bienes recuperados es un motivo de orgullo, pero también un recordatorio de todo lo que falta. Mientras haya demanda en el mercado internacional, habrá quien esté dispuesto a saquear y vender el patrimonio de México. La tarea pendiente es doble: seguir recuperando lo que se fue y, sobre todo, proteger mejor lo que todavía está aquí, en las zonas arqueológicas, los museos y las comunidades que lo cuidan desde hace siglos.",
+    "resumen_en": "Mexico was the most widely regained and an impressive figure: 13.999 pieces, most of them of an archaeological character, had been returned from 2015 to 2023, according to a UNESCO study. The figure currently recognized by the Mexican government was even higher, however, as it had been more than 17,800 cultural objects repatriated. Behind every number there's a piece that came out of the country illegally and after years of conduct, investigations and litigation, came home. It's a history of heritage, of diplomacy and memory that Mexico has become a state policy.\n\nThe illicit traffic in cultural property is a million-million-mobile business worldwide. Pre-Hispanic pieces, sacro art, manuscripts and historic objects end up in private collections, galleries and auction houses from Europe and the U.S., far from the communities that created them. Mexico had fought that battle on several fronts: with denunciations to UNESCO, with legal actions to stop auctions, with the collaboration of foreign customs and with a cultural diplomacy that had brought museums and collectors back pieces they had never had to leave the country. Each repatriation is a small victory against a market that remains active.\n\nThe role of Mexican institutions has been key. The National Institute of Anthropology and History (INAH) identifies and document the pieces, the Ministry of Foreign Affairs manages their return through diplomatic means and the Prosecutor's Office acts when there are crimes to be prosecuted. To that's what public pressure goes on: in recent years, preHispanic art auctions abroad have been transformed into media scandals and that visibility has helped stop sales and get back pieces that otherwise would have been lost forever in a private collection.\n\nThe challenge, however, remains huge. For every piece that goes back, many more have been put up with wineries and wineries outside the country and the looting of archaeological zones have been stopped. The figure of 17,800 goods recovered was a matter of pride but also a reminder of anything missing. As long as there's demand on the international market, there'll be whoever's ready to loot and sell Mexico's heritage. The challenges are twofold: to continue to get back what's been gone and, above all, to better protect what's still here, in archaeological areas, museums and communities that have been care for him for centuries."
   },
   {
     "title": "¿La contaminación extenderá el Doble Hoy No Circula esta semana? Calidad del aire EN VIVO en CDMX y Edomex",
@@ -1742,7 +2118,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/s1P3SC9tIKgneUyvv4_RoNtrPk8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/WDE75FKAYJE7JP3JG6JCANEYGM.jpeg",
     "title_en": "The pollution will extend the Double Today doesn't run this week? EN VIVO air quality at CDMX and Edomex",
     "summary_en": "The Double Today No Circula applies for this Tuesday at CDMX and Edomex. Know how air quality goes or if the restriction goes up to Wednesday.",
-    "resumen": "Este martes 8 de diciembre aplica el Doble Hoy No Circula en la Ciudad de México y el Estado de México, una medida que restringe la circulación de más vehículos de lo habitual y que obliga a miles de automovilistas a dejar el coche en casa o buscar otra forma de moverse. La duda que flota en el aire, nunca mejor dicho, es si la contaminación extenderá la restricción hasta el miércoles. La respuesta está en la calidad del aire, que se monitorea en vivo, hora por hora, en las estaciones de la zona metropolitana.\n\nEl Doble Hoy No Circula se activa cuando la Comisión Ambiental de la Megalópolis (CAMe) declara contingencia ambiental, generalmente por niveles altos de ozono o de partículas suspendidas. En esos días, la restricción se endurece: además de los vehículos que no circulan por el programa habitual, se suman otros según su holograma y el engomado, lo que deja fuera de circulación a una parte importante del parque vehicular. Es una medida impopular, porque complica la vida de quienes dependen del auto, pero su objetivo es claro: bajar las emisiones y evitar que la calidad del aire llegue a niveles dañinos para la salud.\n\nLa calidad del aire en el Valle de México es un problema estructural. La ciudad está rodeada de montañas que atrapan los contaminantes, millones de vehículos circulan cada día y la temporada de calor y de inversión térmica empeora las cosas. El ozono, que se forma con el sol y los gases de los escapes, irrita las vías respiratorias y afecta sobre todo a niños, adultos mayores y personas con enfermedades respiratorias. Por eso el monitoreo en vivo es tan importante: permite saber en qué zonas el aire está peor y tomar precauciones, como evitar el ejercicio al aire libre en las horas de mayor contaminación.\n\nPara este martes, la recomendación es consultar el reporte oficial antes de salir, verificar si el auto puede circular y, si no, planear el traslado en transporte público. El Metro, el Metrobús, el Trolebús y las rutas de autobús son la alternativa para quienes hoy no pueden usar el coche. Y más allá del día de hoy, la pregunta de fondo sigue siendo la misma: cómo respirar mejor en una de las ciudades más grandes del mundo. La respuesta pasa por menos autos, más transporte limpio y una planeación urbana que ponga el aire que respiramos en el centro de las decisiones."
+    "resumen": "Este martes 8 de diciembre aplica el Doble Hoy No Circula en la Ciudad de México y el Estado de México, una medida que restringe la circulación de más vehículos de lo habitual y que obliga a miles de automovilistas a dejar el coche en casa o buscar otra forma de moverse. La duda que flota en el aire, nunca mejor dicho, es si la contaminación extenderá la restricción hasta el miércoles. La respuesta está en la calidad del aire, que se monitorea en vivo, hora por hora, en las estaciones de la zona metropolitana.\n\nEl Doble Hoy No Circula se activa cuando la Comisión Ambiental de la Megalópolis (CAMe) declara contingencia ambiental, generalmente por niveles altos de ozono o de partículas suspendidas. En esos días, la restricción se endurece: además de los vehículos que no circulan por el programa habitual, se suman otros según su holograma y el engomado, lo que deja fuera de circulación a una parte importante del parque vehicular. Es una medida impopular, porque complica la vida de quienes dependen del auto, pero su objetivo es claro: bajar las emisiones y evitar que la calidad del aire llegue a niveles dañinos para la salud.\n\nLa calidad del aire en el Valle de México es un problema estructural. La ciudad está rodeada de montañas que atrapan los contaminantes, millones de vehículos circulan cada día y la temporada de calor y de inversión térmica empeora las cosas. El ozono, que se forma con el sol y los gases de los escapes, irrita las vías respiratorias y afecta sobre todo a niños, adultos mayores y personas con enfermedades respiratorias. Por eso el monitoreo en vivo es tan importante: permite saber en qué zonas el aire está peor y tomar precauciones, como evitar el ejercicio al aire libre en las horas de mayor contaminación.\n\nPara este martes, la recomendación es consultar el reporte oficial antes de salir, verificar si el auto puede circular y, si no, planear el traslado en transporte público. El Metro, el Metrobús, el Trolebús y las rutas de autobús son la alternativa para quienes hoy no pueden usar el coche. Y más allá del día de hoy, la pregunta de fondo sigue siendo la misma: cómo respirar mejor en una de las ciudades más grandes del mundo. La respuesta pasa por menos autos, más transporte limpio y una planeación urbana que ponga el aire que respiramos en el centro de las decisiones.",
+    "resumen_en": "On Tuesday, December 8, the Double Today No Circulates in Mexico City and the State of Mexico, a measure that restricts the movement of more vehicles than usual and that forces thousands of motorists to leave their car at home or to seek another way to move. The doubt that it floats in the air, never better said, is whether pollution will extend the restriction till Wednesday. The response lies in air quality, which is monitored live hour after hour at stations in the metropolitan area.\n\nThe Double Today No Circulates will be activated when the Megalpolis Environmental Commission (MEC) declares an environmental contingency, usually by high ozone or suspended particulate levels. The restrictions are tightened up at that time: in addition to vehicles that do not run through the usual program, other vehicles are added according to their hologram and fattening, leaving an important part of the car park out of circulation. It's an unpopular measure, because it complicates the lives of those who depend on the car, but its goal is clear: to reduce emissions and prevent air quality from reaching bad health levels.\n\nAir quality in the Valle de México is a structural problem. The town is surrounded by mountains that catch pollutants, million vehicles run every day and the heat and thermal investment season worse things. The ozone, formed with the sun and exhaust gases, irritates the airways and especially affects children, older people and people with respiratory illnesses. That's why live monitoring's so important: it allows us to figure out where the air's worse and to take precautions, as to avoid outdoor exercise at high pollution times.\n\nFor this Tuesday, the recommendation is to check the official report before leaving, check if the car can move and otherwise plan for public transport. The Metro, Metrobus, Trolebus and bus routes are an alternative to those currently unable to use their car. And beyond today's day, the bottom line question remains the same: how best to breathe in one of the world's largest cities. The answer goes through fewer cars, more clean transport and an urban planning that puts the air we breathe at the centre of decisions."
   },
   {
     "title": "Cruz Azul tiene amplio dominio sobre Chivas en Liguilla; este es el historial",
@@ -2130,213 +2507,5 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Modernizing air legislation",
     "summary_en": "The civil aviation and airport law reform initiatives that the Executive sent to Congress have been amended to update the Mexican air transport legal framework and to address comments from international agencies. Nevertheless, some of the solutions put forward warrant a careful review by their...",
     "resumen_en": "Modernizing air law: Civil Aviation and Airport Act Reform initiatives sent by the Executive to Congress have necessary modifications to update the Mexican air transport legal framework."
-  },
-  {
-    "title": "La nueva concesión de telecomunicaciones para CFE: una zancadilla a la competencia",
-    "summary": "Vaya manera de desarreglar un mercado de telecomunicaciones que ha probado ser un desafío para las distintas autoridades reguladoras que han existido en nuestro país. Me refiero en concreto a la resolución de la Comisión Reguladora de Telecomunicaciones (CRT) por la que decidió otorgar una concesión de uso comercial a la CFE “para prestar todo tipo de…",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/opinion/nueva-concesion-telecomunicaciones-cfe-zancadilla-competencia-20261208-847826.html",
-    "category": "Economía",
-    "date": "2026-12-08 00:32",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/07/21/687e9ce415993.png",
-    "resumen": "La nueva concesión de telecomunicaciones para la CFE, una zancadilla a la competencia: vaya manera de desarreglar un mercado de telecomunicaciones que ha probado ser un desafío para las distintas autoridades reguladoras del país.",
-    "title_en": "The new production of telecommunications for CFE: an opportunity for competition",
-    "summary_en": "What a way to put an end to a telecommunications market that has proven to be a challenge for the different regulatory authorities that have existed in our country. I have to say with particular reference to the resolution by the Commission for Telecommunications Regulation (CRT) by which it decided to give a commercial production concession to the CFE \"to lend all forms of...",
-    "resumen_en": "The new production of telecommunications for the CFE, a lagging block to competition: how to put an end to a telecommunications market that has been proven to be a challenge for different national regulatory authorities."
-  },
-  {
-    "title": "Salarios mínimos llegaron a su punto de inflexión: Scotiabank",
-    "summary": "Scotiabank advierte que los aumentos al salario mínimo podrían generar más efectos negativos que beneficios si continúan sin mejoras en productividad. El banco anticipa mayores costos empresariales, menor contratación formal, crecimiento de la informalidad y presiones inflacionarias.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/capital-humano/salarios-minimos-llegaron-punto-inflexion-scotiabank-20261208-847777.html",
-    "category": "Economía",
-    "date": "2026-12-08 00:05",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/23/6b04ae099a858.webp",
-    "resumen": "El aumento en el salario mínimo en México ha llegado a un punto de inflexión, en el que si sigue aumentando va a ser más negativo que positivo para empresas y trabajadores. Así lo aseguró Rodolfo Mitchell, director de Análisis Económico y Sectorial de Scotiabank México, al comentar el ajuste de 10.50 por ciento para el próximo año, anunciado este lunes por la presidenta Claudia Sheinbaum. La advertencia marca un cambio de tono en el debate: después de años en los que cada aumento se celebraba casi sin matices, una de las instituciones financieras más grandes del país sostiene que se cruzó una línea y que, a partir de aquí, los costos empiezan a pesar más que los beneficios.\n\nEl argumento central es el costo. El aumento en los costos laborales, y en particular del salario mínimo de las empresas privadas, empiezan a ser lo suficientemente altos como para que deje de ser rentable tener una empresa abierta o continuar por el lado formal. El efecto positivo que pudieran tener estos ajustes, añadió Mitchell, ya está afectando más que beneficiando a la gente que busca emplearse en el sector formal. No es una advertencia abstracta: según el directivo, las cifras del Instituto Mexicano del Seguro Social ya muestran el fenómeno. Llevan cinco o seis meses con salidas de empresas en el sector formal, mientras que el sector informal sigue bastante fuerte. Es decir, la formalidad pierde terreno justo cuando el salario mínimo alcanza sus niveles más altos en décadas. Hay, además, un efecto que el banco considera especialmente preocupante: está creciendo la brecha entre los empleados con pocas habilidades y los que ya tienen una licenciatura. Y eso desincentiva a que la gente se siga preparando. Cuando el piso salarial sube sin que la productividad lo acompañe, estudiar deja de rendir como antes: la diferencia entre un puesto que exige título y uno que no lo exige se achica, y con ella se achica el incentivo para invertir años en formación.\n\nEn este punto, Mitchell hizo ver algo que han señalado ya organismos internacionales y el propio sector empresarial, en el sentido de que no se está viendo un incremento en productividad que justifique ese aumento en el salario mínimo. Sin más producción por trabajador, el aumento se convierte en un costo puro que alguien tiene que absorber. Para el directivo, se llegó a un punto en el cual entre más se aumente el salario mínimo más gente se va a salir del sector formal. Se va a dejar de contratar formalmente. Las empresas van a empezar a contratar de manera informal porque la estructura de costos ya no da para seguir pagando este aumento en los salarios, aseveró. La lógica es directa: si una empresa no puede sostener el costo, no desaparece el trabajo, sino que se mueve a donde no hay registro, ni prestaciones, ni seguridad social. El resultado sería el opuesto al que se buscaba con la política salarial: trabajadores con un salario mínimo más alto en el papel, pero con menos protección en la práctica.\n\nEl otro riesgo que señaló Mitchell es la inflación. El ajuste en los salarios mínimos podría tener un efecto inflacionario el próximo año, pues al no poder obtener un mayor ingreso por la prestación de servicios o la venta de bienes, a través de una mejora en la productividad de sus trabajadores que vaya en línea con los ajustes, las empresas optarían por incrementar los precios de los bienes o servicios que ofrecen. Si las empresas no están saliendo adelante con un aumento de 10 por ciento en la estructura de costos, o cierran o aumentan precios de sus productos. En este sentido, recordó que en Scotiabank esperan para el cierre de 2026 que la inflación se ubique en alrededor de 4 por ciento y 4.05 por ciento para 2027, prácticamente sin cambio. La advertencia, en resumen, es que el aumento de 2027 no es gratis: lo pagarán las empresas que cierren, los trabajadores que se vayan a la informalidad o los consumidores que vean subir los precios.",
-    "title_en": "Minimum wages reached its turning point: Scotiabank",
-    "summary_en": "Stitiabank warns that increases to the minimum wage could have more negative impact than benefits if they continue without improvements in productivity. The Bank anticipates higher corporate costs, lower formal recruitment, increased information and inflationary pressures.",
-    "resumen_en": "The increase in the minimum wage in Mexico has reached a turning point, at which if it continues to rise it will be more negative than positive for businesses and workers. That's how Rodolfo Mitchell, director of economic and sectorial analysis at Scotiabank Mexico, stated by commenting on the 10.50 percent adjustment for next year, announced this Monday by President Claudia Sheinbaum. The warning signifies a shift of tone in the debate: after years of an increase that was almost without nuances, one of the largest financial institutions in the country holds that a line was crossed and that, from here onwards, costs start to weigh more than benefits.\n\nThe central argument is the cost. The rise in labour costs, and particularly the minimum wage of private enterprises, begins to be high enough to stop being profitable with an open company or to continue on the formal side. The positive effect these adjustments could have, Mitchell added, is already affecting more than benefiting people seeking employment in the formal sector. That's not an abstract warning: According to his manager, the figures from the Mexican Social Security Institute have already shown the phenomenon. They have been with formal jobs for about five or six months while the informal sector remains quite strong. That is, formality loses ground just as the minimum wage reaches its highest level in decades. There is also an effect that the Bank considers particularly worrying: the divide between low skills and those with a degree is growing. And that's discouraging people from getting ready. When the wage floor goes up with no productivity with it, studying ceases to give up as before: the difference between a place that requires title and a place that doesn't require it goes down and with it goes down the incentive to invest years in training.\n\nAt this point, Mitchell noted something that have been noted by international agencies and by the corporate sector itself, that an increase in productivity that justifies this increase in minimum wage is currently being seen. Without more production per worker, the increase becomes a pure cost that someone has to absorb. For the manager, we reached a point where the more the minimum wage increases more people will get out of the formal sector. He's gonna stop hiring formally. The companies are going to start hiring on an informal basis because the cost structure no longer provides to continue to pay this increase in wages, she stated. The logic is direct: if a company cannot sustain the cost, work does not go away but moves to where there are no registration, benefits and social security. The result would be the opposite of that sought with wage policy: workers with a higher minimum wage and paper but with less protection in practice.\n\nThe other risk Mitchell pointed out was inflation. The adjustment to minimum wages could have an inflationary effect next year, as as they have been unable to gain an increased income from the provision of services or the sale of goods through an improved productivity of their workers that goes in line with the adjustments, companies would choose to increase prices for the goods or services they offer. If companies aren't going through with a 10% increase in the cost structure, or they close or increase prices of their products. In this regard, she recalled that at Scotiabank they have been waiting for an end to 2026 for inflation to be around 4% and 4.05% by 2027, practically unchanged. The warning, in short, is that the 2027 increase isn't free: will be paid by companies that close, by workers who go to information or by consumers who see prices rise."
-  },
-  {
-    "title": "Salario mínimo 2027: Coparmex pide que quienes ganen menos de 42,000 pesos al mes no paguen impuestos sobre sueldo",
-    "summary": "La confederación patronal respaldó el incremento del 10.5% para 2027, aunque exige al gobierno modificar las tasas del ISR para que los salarios lleguen íntegros a millones de trabajadores formales",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/salario-minimo-2027-coparmex-pide-que-quienes-ganen-menos-de-42000-pesos-al-mes-no-paguen-impuestos-sobre-sueldo/",
-    "category": "Economía",
-    "date": "2026-12-07 23:54",
-    "image": "https://www.infobae.com/resizer/v2/3FUKRJ2NGBHIJBLXIJT5F2SXJI.jpg?auth=4093bf31f07a210d22eb00dfd2429598e063e25a744d9312f014ac5c50dc4b34&smart=true&width=1920&height=1080",
-    "resumen": "La Confederación Patronal de la República Mexicana respaldó este lunes el aumento de 10.5 por ciento al salario mínimo para 2027, pero advirtió que el incremento no llegará completo al bolsillo de los trabajadores si el gobierno no corrige el cobro de impuestos. La postura del organismo patronal tiene dos caras: celebra el alza como un avance para el poder adquisitivo, pero señala un problema que, según su presidente, Juan José Sierra Álvarez, se agrava con cada aumento: conforme sube el salario mínimo, cada vez más trabajadores de bajos ingresos empiezan a pagar Impuesto Sobre la Renta, lo que reduce el beneficio real del aumento. La propuesta que puso sobre la mesa es directa: exentar del pago de ese impuesto a quienes ganen hasta cuatro veces el salario mínimo, es decir, a todas las personas que perciban menos de 42,000 pesos al mes.\n\nA partir del 1 de enero de 2027, el salario mínimo general pasará de 315.04 a 348.12 pesos diarios, un incremento de 10.5 por ciento aprobado por la Comisión Nacional de los Salarios Mínimos. En términos mensuales, eso equivale a 10,588 pesos al mes. El aumento se construye con dos componentes: un Monto Independiente de Recuperación de 11.83 pesos diarios, más una fijación de 6.5 por ciento ligada a la inflación. En su comunicado, el organismo patronal valoró que se mantenga este mecanismo porque fortalece el poder adquisitivo sin convertir la totalidad del aumento en referencia para el resto de los salarios y las negociaciones colectivas. El incremento no es igual en todo el país. En la Zona Libre de la Frontera Norte el salario mínimo subirá solo 5 por ciento, de 440.87 a 462.91 pesos diarios. La organización explicó que esa región recibe un trato diferenciado porque ya alcanzó la meta de que el salario mínimo permita adquirir 2.5 canastas básicas alimentarias y no alimentarias, un objetivo que el organismo dice compartir para el resto del país.\n\nEl problema que señala el organismo patronal es el siguiente: quienes ganan exactamente un salario mínimo no pagan Impuesto Sobre la Renta, según lo establece el artículo 96 de la Ley del Impuesto Sobre la Renta. Sin embargo, quienes ganan más, aunque sea poco más, pueden comenzar a pagar este impuesto dependiendo de su nivel de ingresos y los beneficios fiscales que les apliquen. Dicho de otra forma: una persona que recibe un aumento y cruza ciertos umbrales de ingreso puede terminar con menos dinero disponible del que esperaba, porque una parte del alza se va al fisco. Este efecto se amplifica cuando los trabajadores hacen horas extras: según explicó Sierra Álvarez, algunos empleados prefieren no trabajar tiempo adicional precisamente porque el ingreso extra dispara su carga fiscal. Es una paradoja que el organismo quiere corregir: el aumento pensado para mejorar la vida de los trabajadores termina, en algunos casos, castigando a quienes más horas trabajan.\n\nAnte esa situación, Sierra Álvarez planteó dos medidas concretas ante la presidenta Claudia Sheinbaum. La primera es exentar del Impuesto Sobre la Renta a todos los trabajadores que perciban hasta tres o cuatro salarios mínimos. En la práctica, eso protegería del impuesto a quienes ganen menos de 42,000 pesos mensuales, una cifra que cubre a millones de trabajadores del sector formal. La segunda medida es recuperar la deducibilidad de las prestaciones laborales: hoy las empresas pagan beneficios como vales de despensa, fondo de ahorro o seguros médicos, pero no pueden descontarlos completamente de sus impuestos. El organismo argumenta que esto encarece el costo de dar prestaciones y desincentiva a las empresas a ofrecerlas. Para analizar ambas propuestas con datos duros, Sierra Álvarez propuso crear una Comisión Consultiva dentro de la propia Comisión Nacional de los Salarios Mínimos, con participación de empresarios y sindicatos. Reconoció que las medidas tendrán un costo para las finanzas públicas en el corto plazo, pero sostuvo que incentivarán el empleo y la inversión a mediano plazo. El organismo patronal estima que el aumento al salario mínimo beneficiará directamente a 7.4 millones de trabajadores registrados ante el Instituto Mexicano del Seguro Social, cerca del 31 por ciento de todos los trabajadores asegurados en el país, con cifras a octubre de 2026. La organización sostiene que ese universo de trabajadores es precisamente el que más necesita que el incremento llegue íntegro. La discusión, en el fondo, ya no es si el salario debe subir, sino cuánto de ese aumento se queda realmente en el bolsillo de quien lo gana. Si la propuesta prospera, millones de trabajadores verían protegido su ingreso de un impuesto que hoy se come parte del aumento; si no, el alza de 2027 seguirá llegando recortada a los hogares que más la necesitan.",
-    "title_en": "Minimum Wage 2027: Coparmex asks that those who gain less than 42,000 pesos a month do not pay salary taxes",
-    "summary_en": "The employer's confederation supported an increase of 10.5% by 2027, but requires the government to change the RSI's fees so that wages reach hundreds of million formal workers",
-    "resumen_en": "The Civil Confederation of the Mexican Republic supported this Monday's 10.5 percent increase to the minimum wage by 2027 but warned that the increase will not come fully into the jobs's pocket if the government does not correct tax collection. The posture of the employer's body has two faces: it celebrates the rise as an advance for purchasing power, but it points to a problem that, according to its president, Juan José Sierra Alvarez, gets worse with every increase: as the minimum wage increases, more and more low-income workers start to pay Income Tax, reducing the actual benefits of the increase. The proposal she put on the table was direct: to exempt those who earned up to four times the minimum wage from that tax, that is to say, all those who earned less than 42,000 pesos a month.\n\nFrom 1 January 2027, the general minimum wage will be increased from 315.04 to 348.12 pesos a day, an increase of 10.5 percent approved by the National Commission for Minimum Wage. That's about 10588 pesos a month. The increase is built with two components: an independent recovery amount of 11.83 pesos a day and an inflation-related 6.5 percent. In its statement, the employer's body expressed its appreciation for maintaining this mechanism as it strengthens purchasing power without turning the whole increase into reference for other wages and collective negotiations. The increase isn't the same throughout the country. In the Free Zone of the North border the minimum wage will rise only 5% from 440.87 to 462.91 pesos a day. The organization explained that that region was treated differently as it had already reached the goal that the minimum wage would allow to acquire 2.5 basic food and non-food baskets, an goal that the agency stated to share for the rest of the country.\n\nThe problem referred to by the employer's office is as follows: those who earn exactly a minimum wage do not pay Income Tax as established by Section 96 of the Income Tax Act. Nevertheless, those who gain more but little more can start to pay this tax depending on their level of income and their tax benefits. To put it another way: a person who receives an increase and crosses some income thresholds can end up with less money available than I expected, because some of the rise goes to the public prosecutor's office. That effect was amplified as workers did overtime: as Sierra Alvarez explained, some employees preferred to avoid working additional time precisely because extra income tipped their tax burden. It's a paradox that the body wants to correct: an increase thought to improve the lives of workers ends up, in some cases, punishing those who work most hours.\n\nSierra Álvarez referred two concrete measures to President Claudia Sheinbaum. The first is to exempt all workers with up to three or four minimum wages from income tax. In practice, this would protect those who gain less than 42,000 pesos a month from tax, a figure that includes millions of workers from the formal sector. The second step is to recover the deductibility of employment benefits: today companies pay benefits such as pantry vouchers, saving fund or health insurance, but they cannot fully discount them from their taxes. The body argues that this increases the cost of providing benefits and discourages companies from offering them. To analyse both proposals with hard data, Sierra Álvarez propose to set up an Advisory Commission within the National Commission for Minimum Wage with the participation of entrepreneurs and trade unions. He recognised that measures will have a cost to public finances in the short term but argued that they will stimulate employment and investment in the medium term. The employer's office estimates that an increase to the minimum wage will directly benefit 7.4 million workers registered with the Mexican Social Security Institute, about 31 percent of all insured workers in the country, with figures as at October 2026. The organization holds that this universe of workers is precisely the one that most needs an increase to come complete. The discussion, at its core, is no longer whether the salary should rise but how much of that increase really remains in the pocket of whoever wins it. If the proposal succeeds, millions of workers will be protected from an income tax that currently gets some of the increase. Otherwise, the 2027 rise will continue to get cut to households that most require it."
-  },
-  {
-    "title": "Línea 3 del Metro CDMX: ¿Recortarán el horario de servicio por las obras en 2027?",
-    "summary": "Los trabajos comenzarán en 2027 y se realizarán por las noches para evitar cierres de estaciones; sin embargo, el Metro podría dejar de operar más temprano.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/cdmx/2026/12/07/linea-3-del-metro-cdmx-recortaran-el-horario-de-servicio-por-las-obras-en-2027/",
-    "category": "Estados",
-    "date": "2026-12-07 23:41",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Un8mTJcwSnwB7qYLDhdo6CfFlnc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OQSHI276GBCATPGYF5QGF5DHN4.jpg",
-    "resumen": "Línea 3 del Metro CDMX: ¿recortarán el horario de servicio por las obras en 2027? Los trabajos comenzarán en 2027 y se realizarán por las noches para evitar cierres de estaciones, aunque el Metro podría dejar de operar más temprano.",
-    "title_en": "CDMX Metro line 3: Do they cut their service schedule by 2027?",
-    "summary_en": "The jobs will start in 2027 and will be performed at nights to avoid station closures, but the Metro could stop operating earlier.",
-    "resumen_en": "CDMX Metro line 3: will they cut their service schedule by 2027? The jobs will start in 2027 and will be performed at nights to avoid station closures, but the Metro could stop operating earlier."
-  },
-  {
-    "title": "Bronco en La México 2027: fecha, precios y todo sobre el “Inquebrantable Tour”",
-    "summary": "Lupe Esparza descarta el retiro y asegura que prepara a nuevas generaciones dentro de la agrupación para continuar el legado musical que inició hace 34 años",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/bronco-en-la-mexico-2027-fecha-precios-y-todo-sobre-el-inquebrantable-tour/",
-    "category": "Cultura",
-    "date": "2026-12-07 23:14",
-    "image": "https://www.infobae.com/resizer/v2/HLCL24G555COHLB3PJTQZH6AXE.jpg?auth=dc65f4529668564112db7c449951b5e809befbfc822dbc155f461d39499023d8&smart=true&width=1920&height=1080",
-    "resumen": "Bronco en La México 2027: fecha, precios y todo sobre el 'Inquebrantable Tour'. Lupe Esparza descarta el retiro y asegura que prepara a nuevas generaciones dentro de la agrupación para continuar el legado musical que inició hace 34 años.",
-    "title_en": "Bronco in Mexico 2027: date, prices and all about \"Unbreakable Tour\"",
-    "summary_en": "Lupe Esparza discard retirement and claims to prepare new generations within the grouping to continue the musical legacy that began 34 years ago",
-    "resumen_en": "Bronco in Mexico 2027: date, prices and all about the \"Unbreakable Tour.\" Lupe Esparza discard retirement and claims that she prepares new generations within the grouping to continue his musical legacy that she began 34 years ago."
-  },
-  {
-    "title": "Asesinan a Justo Guzmán, agente municipal en Oaxaca que denunció corrupción en Santiago Juxtlahuaca",
-    "summary": "Justo Guzmán declaró que habían irregularidades y presunta corrupción en el municipio de Santiago juxtlahuaca. Tres días después fue asesinado.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/estados/2026/12/07/asesinan-a-justo-guzman-agente-municipal-en-oaxaca-que-denuncio-corrupcion-en-santiago-juxtlahuaca/",
-    "category": "Estados",
-    "date": "2026-12-07 23:09",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/B0dpvIPVPRg7c83gzAzxDYPI5DA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/IARFZ7ROUVH5ZMHEDZLYW2KWEM.jpeg",
-    "resumen": "Asesinan a Justo Guzmán, agente municipal en Oaxaca que denunció corrupción en Santiago Juxtlahuaca: el agente declaró que había irregularidades y presunta corrupción en el municipio, y tres días después fue asesinado.",
-    "title_en": "Justo Guzmán, Oaxaca Municipal Officer Reported Corruption at Santiago Juxtlahuaca killed",
-    "summary_en": "Justo Guzmán stated that there were irregularities and alleged corruption in the municipality of Santiago juxtlahuaca. He was killed three days later.",
-    "resumen_en": "Justo Guzmán, a Oaxaca municipal agent who reported corruption in Santiago Juxtlahuaca, was killed: his agent stated that there were irregularities and alleged corruption in his town and three days later he was killed."
-  },
-  {
-    "title": "ONU exige a México buscar a Carlos Emilio Galván e investigar a agentes del Estado: da plazo hasta enero",
-    "summary": "El Comité contra la Desaparición Forzada urgió investigar irregularidades en las primeras diligencias por el caso del joven duranguense, visto por última vez hace más de un año en un bar de Mazatlán",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/onu-exige-a-mexico-buscar-a-carlos-emilio-galvan-e-investigar-a-agentes-del-estado-da-plazo-hasta-enero/",
-    "category": "Nación",
-    "date": "2026-12-07 23:01",
-    "image": "https://www.infobae.com/resizer/v2/XW7TGYUNPNBJNMOLF5HGSGHUEA.jpg?auth=021cca9f710b0ab46e1c507b703714328ef54122a09a8b18e4001a139efa49a4&smart=true&width=1920&height=1080",
-    "resumen": "La ONU exige a México buscar a Carlos Emilio Galván e investigar a agentes del Estado, con plazo hasta enero: el Comité contra la Desaparición Forzada urgió investigar irregularidades en las primeras diligencias por el caso del joven duranguense, visto por última vez hace más de un año en un bar de Mazatlán.",
-    "title_en": "UN requires Mexico to seek out Carlos Emilio Galvan and investigate agents from the state: it gives deadline till January",
-    "summary_en": "The Committee on Enforced Disappearances called for an investigation into irregularities in the first proceedings with regard to the case of the young person from Duranguense, last seen more than a year ago at a bar in Mazatlan",
-    "resumen_en": "The UN requires Mexico to seek out Carlos Emilio Galvan and to investigate agents of the state with a term up to January: the Committee against Enforced Disappearances called for an investigation into irregularities in the first proceedings with respect to his youth, last seen more than a year ago at a bar in Mazatlan."
-  },
-  {
-    "title": "Clima en Mazatlán: temperatura y probabilidad de lluvia para este martes 8 de diciembre",
-    "summary": "Debido a su ubicación geográfica, que le dan una gran variedad de climas, México es uno de los países con mayor biodiversidad y es hogar de al menos 12% de las especies del mundo",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/clima-en-mazatlan-temperatura-y-probabilidad-de-lluvia-para-este-martes-8-de-diciembre/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-07 22:32",
-    "image": "https://www.infobae.com/resizer/v2/FADTA7Y6LZEJFES2I7DQJ27BXA.png?auth=9ec8a7056214ac445d41c06308f3263741e1ca0c09363b08535b2589c4fc049d&smart=true&width=1920&height=1080",
-    "resumen": "Antes de salir este martes 8 de diciembre, checa cómo pinta el día en Mazatlán: el pronóstico trae la temperatura y la probabilidad de lluvia para que planees sin sorpresas.",
-    "title_en": "Climate in Mazatlan: temperature and rain probability for this Tuesday 8 December",
-    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
-    "resumen_en": "Before we leave this Tuesday, December 8, check how the day looks at Mazatlan: the prognosis brings the temperature and probability of rain for you to plan without surprises."
-  },
-  {
-    "title": "Previsión meteorológica del clima en Ecatepec para este martes 8 de diciembre",
-    "summary": "La temperatura más baja registrada en el territorio mexicano fue la del 27 de diciembre de 1997, cuando el termómetro disminuyó hasta los -25 grados",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/prevision-meteorologica-del-clima-en-ecatepec-para-este-martes-8-de-diciembre/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-07 22:32",
-    "image": "https://www.infobae.com/resizer/v2/FX6332MQ2FGB3PWRU2BGD6TNGA.png?auth=d39486afde159e5feac8cad4c720549ff9e7a4b49acbd607a3af99a07b7343b2&smart=true&width=1920&height=1080",
-    "resumen": "Si vives en Ecatepec, este es el pronóstico para este martes 8 de diciembre: temperatura, lluvia y todo lo que necesitas saber antes de salir de casa.",
-    "title_en": "Weather forecast of climate at Ecatepec for Tuesday, 8 December",
-    "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees",
-    "resumen_en": "If you live at Ecatepec, this is the prognosis for Tuesday, December 8: temperature, rain and anything you need to know before you leave the house."
-  },
-  {
-    "title": "Clima en Cancún: la previsión meteorológica para este 8 de diciembre",
-    "summary": "La temperatura más alta registrada en el territorio mexicano fue la del 6 de julio de 1966, cuando el termómetro subió hasta los 58.5 grados",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/clima-en-cancun-la-prevision-meteorologica-para-este-8-de-diciembre/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-07 22:31",
-    "image": "https://www.infobae.com/resizer/v2/4AL5PWA3E5DI7EPR6JF6Z3NAPI.png?auth=06fddb4478a20df16db0ad60d3fdd8dbc108d20b776716821e510833dd830488&smart=true&width=1920&height=1080",
-    "resumen": "Cancún amanece con su pronóstico listo para este 8 de diciembre: revisa la temperatura y las condiciones del día antes de armar tus planes.",
-    "title_en": "Climate at Cancún: The weather forecast for this December 8",
-    "summary_en": "The highest temperature in Mexico was that of 6 July 1966, as the thermometer increased to 58.5 degrees",
-    "resumen_en": "Cancún dawns with his prognosis ready for this 8 December: check the temperature and conditions of the day before setting up your plans."
-  },
-  {
-    "title": "Temperaturas en Culiacán Rosales: prepárate antes de salir de casa",
-    "summary": "La temperatura más baja registrada en el territorio mexicano fue la del 27 de diciembre de 1997, cuando el termómetro disminuyó hasta los -25 grados",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/temperaturas-en-culiacan-rosales-preparate-antes-de-salir-de-casa/",
-    "category": "Nación",
-    "date": "2026-12-07 22:19",
-    "image": "https://www.infobae.com/resizer/v2/LKSZU72PPFBCNCTAN3EYUOSYGY.png?auth=29194d3058a3a50b319665d1a0255e537b3615c5182dc01a963d82465b089c6b&smart=true&width=1920&height=1080",
-    "resumen": "Prepárate antes de salir en Culiacán: aquí está el pronóstico de temperaturas para este martes, con lo que se espera durante el día en la capital sinaloense.",
-    "title_en": "Temperatures at Culiacan Rosales: get ready before you leave the house",
-    "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees",
-    "resumen_en": "Be ready before you leave Culiacan: here's the temperature forecast for this Tuesday, with what's expected during the day in the Sinalean capital."
-  },
-  {
-    "title": "Clima en Acapulco de Juárez: conoce el pronóstico y prepárate antes de salir",
-    "summary": "La temperatura más baja registrada en el país fue la del 27 de diciembre de 1997, cuando el termómetro disminuyó hasta los -25 grados",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/clima-en-acapulco-de-juarez-conoce-el-pronostico-y-preparate-antes-de-salir/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-07 22:18",
-    "image": "https://www.infobae.com/resizer/v2/G7ZVMA422RFDPEEGA5U4YF3EMI.png?auth=3de95826ae9621998688bbc0c3309c929c97664b2b9e90f7ffbcf203345e65fe&smart=true&width=1920&height=1080",
-    "resumen": "Acapulco te espera con su pronóstico para este martes 8 de diciembre: conoce la temperatura y la probabilidad de lluvia antes de salir.",
-    "title_en": "Climate at Acapulco de Juárez: Know the prognosis and get ready before you leave",
-    "summary_en": "The lowest temperature in the country was that of 27 December 1997, when the thermometer decreased to -25 degrees",
-    "resumen_en": "Acapulco expects you with his prognosis for Tuesday, December 8: Know the temperature and probability of rain before leaving."
-  },
-  {
-    "title": "Mérida: el pronóstico del tiempo para este 8 de diciembre",
-    "summary": "La temperatura más baja registrada en el país fue la del 27 de diciembre de 1997, cuando el termómetro descendió hasta los -25 grados",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/merida-el-pronostico-del-tiempo-para-este-8-de-diciembre/",
-    "category": "Nación",
-    "date": "2026-12-07 22:18",
-    "image": "https://www.infobae.com/resizer/v2/Y3FNBVBOPNCKHFJZL3AKLI6QMQ.png?auth=431ffac8602fbcd8a81416d98289ddb0a10edce449d0c18c397017b1b5216c8b&smart=true&width=1920&height=1080",
-    "resumen": "Mérida ya tiene listo su pronóstico para este 8 de diciembre: revisa cómo estará el tiempo en la capital yucateca antes de salir de casa.",
-    "title_en": "Méride: weather forecast for this 8 of December",
-    "summary_en": "The lowest temperature in the country was that of 27 December 1997, as the thermometer declined to -25 degrees",
-    "resumen_en": "Merida has his prognosis ready for this December 8: check how his time will be in the capital of Yucateca before leaving the house."
-  },
-  {
-    "title": "Por encima de Taylor Swift: Claudia Sheinbaum es la cuarta mujer más poderosa del mundo",
-    "summary": "La presidenta Claudia Sheinbaum es la cuarta mujer más poderosa del mundo, solo por debajo de primeras ministras de Italia, Japón y la presidenta de la Comisión Europea.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/07/claudia-sheinbaum-es-la-cuarta-mujer-mas-poderosa-del-mundo-en-2026/",
-    "category": "Economía",
-    "date": "2026-12-07 21:02",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/uktKvKcCYOUR_Ai59KjBGF5JF9s=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/KJP4XKVX3ZBZTMDPWQ2YJFK7WI.jpeg",
-    "resumen": "Claudia Sheinbaum se colocó como la cuarta mujer más poderosa del mundo, solo por debajo de las primeras ministras de Italia y Japón y de la presidenta de la Comisión Europea, incluso por encima de Taylor Swift.",
-    "title_en": "Above Taylor Swift: Claudia Sheinbaum is the fourth most powerful woman in the world",
-    "summary_en": "President Claudia Sheinbaum is the fourth most powerful woman in the world, only under first ministers from Italy, Japan and the President of the European Commission.",
-    "resumen_en": "Claudia Sheinbaum became the fourth most powerful woman in the world, only under the first ministers of Italy and Japan and the President of the European Commission, even above Taylor Swift."
-  },
-  {
-    "title": "Calidad del aire ‘se aferra’ a la mala: Mantienen contingencia y Doble No Circula para este martes",
-    "summary": "Consulta qué autos no circulan este martes 8 de diciembre por la contingencia ambiental en CDMX y Edomex. Conoce las placas, hologramas y horarios del Doble Hoy No Circula.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/cdmx/2026/12/07/nuevo-doble-hoy-no-circula-activan-contingencia-y-estos-autos-se-quedaran-encerrados-este-martes/",
-    "category": "Estados",
-    "date": "2026-12-07 20:30",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/B6Ig_70uejVYA-EABanG5cRr9wA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/BIY5T4NM2NGO7O5VURRNF54EDQ.jpg",
-    "resumen": "Nuevo Doble Hoy No Circula: activaron la contingencia ambiental y estos autos se quedarán encerrados este martes 8 de diciembre en la CDMX y el Edomex. Consulta las placas, hologramas y horarios.",
-    "title_en": "New Double Today No Circulates: Fan contingency and these cars will be locked up this Tuesday",
-    "summary_en": "See what cars do not run this Tuesday, December 8 for an environmental contingency at CDMX and Edomex. Know the plates, holograms and schedules of the Double Today No Circulates.",
-    "resumen_en": "New Double Today No Circulates: they activated the environmental contingency and these cars will be locked up on Tuesday, December 8 at the CDMX and Edomex. Check with plates, holograms and schedules."
-  },
-  {
-    "title": "Suprema Corte entrega victoria al Gobierno de Sheinbaum sobre pago de IVA de empresas extranjeras",
-    "summary": "Las manufacturas podrían ser afectadas por el pago de IVA de empresas extranjeras.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/bloomberg/2026/12/07/suprema-corte-entrega-victoria-al-gobierno-de-sheinbaum-sobre-pago-de-iva-de-empresas-extranjeras/",
-    "category": "Economía",
-    "date": "2026-12-07 20:22",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/OibnxebXNeWS76gfWZEg5ZAPlUE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JHXOI4TVDFHIBMBP3LJQOB4DYM.jpg",
-    "resumen": "La Suprema Corte entregó una victoria al Gobierno de Sheinbaum sobre el pago de IVA de empresas extranjeras, un tema que podría afectar a las manufacturas.",
-    "title_en": "Supreme Court Rewards Realty to Sheinbaum's Government about Recovery of VAT from Foreign Companies",
-    "summary_en": "Manufacture could be affected by VAT payments from foreign companies.",
-    "resumen_en": "The Supreme Court gave a victory to the Sheinbaum Government about the payment of VAT from foreign companies, an issue that could affect manufacturing."
   }
 ];
