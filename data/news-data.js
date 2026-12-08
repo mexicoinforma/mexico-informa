@@ -8,7 +8,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:35",
     "image": "",
     "title_en": "Obituary: Margarita Villejuana and Santos",
-    "summary_en": "MÉRID.- Following a brief illness and at the age of 96, last Sunday 6, she died in this town. Born at Mérida at the heart of the marriage that formed Mr. Armando Villejuana and Mr. Mercedes Santos, she became nuptias with Francisco Prieto and Mr. Cetin (with whom she had been killed) [...]"
+    "summary_en": "MÉRID.- Following a brief illness and at the age of 96, last Sunday 6, she died in this town. Born at Mérida at the heart of the marriage that formed Mr. Armando Villejuana and Mr. Mercedes Santos, she became nuptias with Francisco Prieto and Mr. Cetin (with whom she had been killed) [...]",
+    "resumen": "Obituario: Margarita Villajuana y Santos falleció el pasado domingo 6 en Mérida, a los 96 años, después de una breve dolencia."
   },
   {
     "title": "Comercio ambulante desborda las calles del Centro Histórico; instalan puestos semifijos sobre banquetas",
@@ -19,7 +20,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:30",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ZEC64OF2FJGLXKW4QML2C2B3QI.jpg?auth=7475ecfd3a8335ec4b4e40528f914f88d22dbddca952e5ae971b12bd4386c8e0&smart=true&width=500",
     "title_en": "Travelling trade outlays the streets of the historic centre and lays semi-fixed jobs on banquetes",
-    "summary_en": "A tour by EL UNIVERSAL saw the streets around the Zócalo occupied by semi-established jobs"
+    "summary_en": "A tour by EL UNIVERSAL saw the streets around the Zócalo occupied by semi-established jobs",
+    "resumen": "El comercio ambulante desborda las calles del Centro Histórico: en un recorrido se observaron las calles aledañas al Zócalo ocupadas por puestos semifijos instalados sobre las banquetas."
   },
   {
     "title": "Alza al salario mínimo beneficiará a 7.4 millones de trabajadores en 2027",
@@ -30,7 +32,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:28",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/IcVXFRyt_pTJ_UeFHKh1L5aSzDE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/76HZGJTPKBAIBH27H3XIRK4JWY.jpg",
     "title_en": "The minimum wage will be up to 7.4 million workers by 2027",
-    "summary_en": "They see analytics with price pressures and an impact on formal employment as a result of an increase to the minimum wage."
+    "summary_en": "They see analytics with price pressures and an impact on formal employment as a result of an increase to the minimum wage.",
+    "resumen": "El alza al salario mínimo beneficiará a 7.4 millones de trabajadores en 2027, aunque los analistas ven riesgos de presión en los precios y un impacto en el empleo formal por el incremento."
   },
   {
     "title": "Ubican zonas de CDMX donde bikers invaden las vías elevadas; concesionaria detecta enlaces y horarios",
@@ -41,7 +44,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:21",
     "image": "https://www.eluniversal.com.mx/resizer/v2/FOBCZMHWKJA2BDBKX4OSM24ZIE.jpg?auth=063ca47eea75798bbd8374f807fa5169cb2462de9cca4b0dc37087a09d21fae2&smart=true&width=500",
     "title_en": "They place CDMX zones with bikers invading high roads and concessionaire detects links and schedules",
-    "summary_en": "The bikers get into Naucalli and the Gustavo Oriente to the Bicentennial Viaducto and at the North Highway they use the San Antonio link, indicates concessionaire"
+    "summary_en": "The bikers get into Naucalli and the Gustavo Oriente to the Bicentennial Viaducto and at the North Highway they use the San Antonio link, indicates concessionaire",
+    "resumen": "Ubican las zonas de la CDMX donde los bikers invaden las vías elevadas: los motociclistas ingresan por Naucalli y la Gustavo Oriente al Viaducto Bicentenario, y en la Autopista Norte usan el enlace de San Antonio, indica la concesionaria."
   },
   {
     "title": "Temblor hoy en México: noticias actividad sísmica 8 de diciembre de 2026",
@@ -52,7 +56,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:05",
     "image": "https://www.infobae.com/resizer/v2/STQDGTFSXNETTP7W7OC5CLVX7M.png?auth=b6b9a3cb36fae2363555e5cfd82e9a79ee976627aa2a90b8ec97320dcf8394ab&smart=true&width=1408&height=768",
     "title_en": "Today's earthquake in Mexico: news seismic activity 8 December 2026",
-    "summary_en": "Keep up with all updates about telepast movements throughout the country"
+    "summary_en": "Keep up with all updates about telepast movements throughout the country",
+    "resumen": "Temblor hoy en México: sigue en vivo todas las actualizaciones sobre la actividad sísmica de este 8 de diciembre de 2026 a lo largo y ancho del país."
   },
   {
     "title": "Aguacateros hacen paro en Michoacán; piden mejores precios",
@@ -63,7 +68,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:01",
     "image": "https://www.eluniversal.com.mx/resizer/v2/6DEOJHHMLBHOZNMODLUQMJCISE.jpg?auth=0e6544ca043866179460b708640e33092cf7366fb1d69a6db57b5415038ef156&smart=true&width=500",
     "title_en": "Avocatorios are unemployed at Michoacan and demand better prices",
-    "summary_en": "The production and packaging association says that the US Department of Agriculture keeps its operations normally in the sector"
+    "summary_en": "The production and packaging association says that the US Department of Agriculture keeps its operations normally in the sector",
+    "resumen": "Los aguacateros hacen paro en Michoacán y piden mejores precios: la asociación de productores y empacadores dice que el Departamento de Agricultura de Estados Unidos mantiene sus operaciones de manera normal en el sector."
   },
   {
     "title": "Desaparecidos en Guerrero: familias enfrentan obstáculos para reclamar derechos; deben esperar 3 meses por declaratoria de ausencia",
@@ -74,7 +80,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:00",
     "image": "https://www.eluniversal.com.mx/resizer/v2/D5DJC7KCSVBHHGLTU3T3HEMYFU.jpeg?auth=7e60e640efe4b91fcb34627375f62beaf11e89be73605a5685e079389de3658a&smart=true&width=500",
     "title_en": "Missing in Guerrero: families face challenges to claiming rights and have to wait 3 months for a declaration of absence",
-    "summary_en": "Following the illegal deprivation of Miguel Huerta's liberty, his family began a long bureaucratic path to get his \"alleged death\" recognised and so they could demand benefits."
+    "summary_en": "Following the illegal deprivation of Miguel Huerta's liberty, his family began a long bureaucratic path to get his \"alleged death\" recognised and so they could demand benefits.",
+    "resumen": "Desaparecidos en Guerrero: las familias enfrentan obstáculos para reclamar derechos y deben esperar 3 meses por la declaratoria de ausencia. Tras la privación ilegal de la libertad de Miguel Huerta, su familia inicia un largo camino burocrático para que se reconozca su 'presunta defunción' y poder exigir los beneficios."
   },
   {
     "title": "Luto por un exleón",
@@ -85,7 +92,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 02:00",
     "image": "",
     "title_en": "Lying for an Exion",
-    "summary_en": "The death of Florentino Duarte, whose race lasted 16 years until his retirement with Yucatan in 1990, engulfed his Mexican ball. Duarte Ahumada died on Saturday, December 5th at Hermosillo, Sonora, just two days after his age of 70. Almost half of his 250 matches have been launched in the Mexican [...]"
+    "summary_en": "The death of Florentino Duarte, whose race lasted 16 years until his retirement with Yucatan in 1990, engulfed his Mexican ball. Duarte Ahumada died on Saturday, December 5th at Hermosillo, Sonora, just two days after his age of 70. Almost half of his 250 matches have been launched in the Mexican [...]",
+    "resumen": "Luto por un exleón: el fallecimiento de Florentino Duarte, cuya carrera duró 16 años hasta su retiro en 1990 con Yucatán, enlutó a la pelota mexicana. Duarte Ahumada murió el sábado 5 de diciembre en Hermosillo, Sonora."
   },
   {
     "title": "CDMX: normalizar el caos",
@@ -96,7 +104,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 01:44",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/05/14/682565d0c4a4d.r_d.271-205-0.png",
     "title_en": "CDMX: normalizing chaos",
-    "summary_en": "The degradation of the CDMX, marked by insecurity, road chaos, poor services and bureaucracy, indicates the lack of government results and requires citizens to demand changes."
+    "summary_en": "The degradation of the CDMX, marked by insecurity, road chaos, poor services and bureaucracy, indicates the lack of government results and requires citizens to demand changes.",
+    "resumen": "CDMX: normalizar el caos. El deterioro de la capital, marcado por inseguridad, caos vial, servicios deficientes y burocracia, evidencia la falta de resultados gubernamentales y exige a los ciudadanos reclamar cambios."
   },
   {
     "title": "Cupón Rentcars en Diciembre 2026",
@@ -107,7 +116,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 01:40",
     "image": "https://www.eluniversal.com.mx/resizer/v2/3JMSSYAOHZCDLC3N26U5VMPEB4.webp?auth=a0ed511e4df3268792b3662963ec13272c774bff44aa90b94c930bf1df2bf853&smart=true&width=500",
     "title_en": "Rentcars quota at December 2026",
-    "summary_en": "Rentcars discount code: up to 40% at Cancún, CDMX and with Achilles, 10% for Visa customers, 6% for new users and 15% for the app."
+    "summary_en": "Rentcars discount code: up to 40% at Cancún, CDMX and with Achilles, 10% for Visa customers, 6% for new users and 15% for the app.",
+    "resumen": "Cupón Rentcars en diciembre de 2026: código de descuento con hasta 40% en Cancún, CDMX y con Aquiles, 10% para clientes Visa, 6% para nuevos usuarios y 15% en la app."
   },
   {
     "title": "La entidad de Hidalgo suma 139 proyectos de inversión con valor de 164 mil mdp",
@@ -118,7 +128,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 01:35",
     "image": "https://www.eluniversal.com.mx/resizer/v2/V5VTPV2SBBE57FJ4XHHUSGSPSE.jpg?auth=905a2623e0a17fb415c1420919c3de5d3f217c9912f8534f15b0adc3fcfa577e&smart=true&width=500",
     "title_en": "The entity of Hidalgo adds 139 investment projects with a value of 164 thousand mdp",
-    "summary_en": "Governor indicates that this represents the generation of 200 thousand 124 jobs"
+    "summary_en": "Governor indicates that this represents the generation of 200 thousand 124 jobs",
+    "resumen": "Hidalgo suma 139 proyectos de inversión con valor de 164 mil millones de pesos: el gobernador señala que esto representa la generación de 200 mil 124 empleos."
   },
   {
     "title": "Presidente del TEPJF avala al INE; reconoce que consejeros han actuado con solidez",
@@ -129,7 +140,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 01:32",
     "image": "https://www.eluniversal.com.mx/resizer/v2/5HAMPMJPUFD5ZE3PSEECRIKH2A.jpg?auth=39b24285094ea6d6c68e691c8e3dea7c33656c83b8df1b82d5ca5b9714aae941&smart=true&width=500",
     "title_en": "President of TEPJFand approves of the INE and recognizes that counselors have acted with strength",
-    "summary_en": "In an interview with THE UNIVERSAL, the President of the Electoral Tribunal rejects that the election will be at risk and recognizes that his high-level counselors have been strong about the \"deplorable\" events of corruption."
+    "summary_en": "In an interview with THE UNIVERSAL, the President of the Electoral Tribunal rejects that the election will be at risk and recognizes that his high-level counselors have been strong about the \"deplorable\" events of corruption.",
+    "resumen": "El presidente del TEPJF avala al INE y reconoce que los consejeros han actuado con solidez: en entrevista, rechazó que la elección esté en riesgo ante los hechos 'deplorables' de corrupción."
   },
   {
     "title": "PAN se suma a las impugnaciones por criterio en sobrerrepresentación",
@@ -140,7 +152,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 01:25",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/06/17/6a3333239c6a3.webp",
     "title_en": "NAP adds to challenges as an overrepresented criterion",
-    "summary_en": "Jorge Romero Herrera filed an appeal with TEPJF against the agreement of the General Council of the INE establishing a mechanism for the assignment of federal or plurinominal representatives as a result of the election of June 6, 2027."
+    "summary_en": "Jorge Romero Herrera filed an appeal with TEPJF against the agreement of the General Council of the INE establishing a mechanism for the assignment of federal or plurinominal representatives as a result of the election of June 6, 2027.",
+    "resumen": "El PAN se suma a las impugnaciones por el criterio de sobrerrepresentación: Jorge Romero Herrera interpuso ante el TEPJF un recurso de apelación contra el acuerdo del Consejo General del INE que establece el mecanismo para la asignación de diputaciones federales de representación proporcional."
   },
   {
     "title": "Crece la violencia no letal en México",
@@ -151,7 +164,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 01:22",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/06/03/6a20e9980db00.jpeg",
     "title_en": "Non-lethal violence grows in Mexico",
-    "summary_en": "According to Civil Data, seven out of every 10 non-lethal violence victims are women, while nine out of every 10 victims of attacks directed at the pelvic-genital region also belong to this group."
+    "summary_en": "According to Civil Data, seven out of every 10 non-lethal violence victims are women, while nine out of every 10 victims of attacks directed at the pelvic-genital region also belong to this group.",
+    "resumen": "Crece la violencia no letal en México: según Data Cívica, siete de cada 10 víctimas son mujeres, y nueve de cada 10 víctimas de ataques dirigidos a la región pélvico-genital también corresponden a este grupo."
   },
   {
     "title": "Registran a 5 aspirantes a candidatura",
@@ -162,7 +176,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 01:13",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/12/30/67731f6294783.jpeg",
     "title_en": "5 candidates are registered",
-    "summary_en": "Mariana Rodriguez Cantú, Alma Rosa Marroquín Stretilla, Félix Arratia Cruz, Héctor García García and Raúl Lozano Caballero have been applying for the Civil Movement (MC) party to the Nuevo León government."
+    "summary_en": "Mariana Rodriguez Cantú, Alma Rosa Marroquín Stretilla, Félix Arratia Cruz, Héctor García García and Raúl Lozano Caballero have been applying for the Civil Movement (MC) party to the Nuevo León government.",
+    "resumen": "Se registraron 5 aspirantes a la candidatura de Movimiento Ciudadano al gobierno de Nuevo León: Mariana Rodríguez Cantú, Alma Rosa Marroquín Escamilla, Félix Arratia Cruz, Héctor García García y Raúl Lozano Caballero."
   },
   {
     "title": "Cierran parte del Periférico en apoyo a edil",
@@ -173,7 +188,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 01:05",
     "image": "https://www.eluniversal.com.mx/resizer/v2/MFFHEMJOUVDZRKVX6UP6RFMLY4.jpg?auth=e7112b1471caeebf11d8b5886db44659ac21362749ab59fc8da09f20955cd44a&smart=true&width=500",
     "title_en": "Some of the Peripherics have been closed to support an issue",
-    "summary_en": "The protesters deployed onto two lanes of the sides, leading to Mexico City, and leave an open lanes for circulation"
+    "summary_en": "The protesters deployed onto two lanes of the sides, leading to Mexico City, and leave an open lanes for circulation",
+    "resumen": "Cierran parte del Periférico en apoyo a un edil: los manifestantes se desplegaron sobre dos carriles de las laterales, en dirección a la Ciudad de México, y dejaron un carril abierto a la circulación."
   },
   {
     "title": "Sigue actividad de USDA en Michoacán",
@@ -184,7 +200,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 01:04",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b17a7eb8308b.jpeg",
     "title_en": "Following USDA activity at Michoacan",
-    "summary_en": "The inconformities are occurring amidst a new suspension of cuts called by Productors Unidad del Aguacate de Michoacan (PUAM), that announced the stop of activities until again notice to demand fair prices."
+    "summary_en": "The inconformities are occurring amidst a new suspension of cuts called by Productors Unidad del Aguacate de Michoacan (PUAM), that announced the stop of activities until again notice to demand fair prices.",
+    "resumen": "Sigue la actividad de USDA en Michoacán: las inconformidades se producen en medio de una nueva suspensión de cortes convocada por Productores Unidos del Aguacate de Michoacán, que anunció el paro de actividades hasta nuevo aviso para exigir precios justos."
   },
   {
     "title": "Operativo Enjambre continuará, afirman",
@@ -195,7 +212,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 01:01",
     "image": "https://www.eluniversal.com.mx/resizer/v2/SCTRIZTX5FCEHGVZUXHAXLPIDY.jpg?auth=a2d59b7e78e82993f77c8671f7aec075e9c489f1bdc4e5c0f3eab309408d4582&smart=true&width=500",
     "title_en": "Operation Swarm will continue, they say",
-    "summary_en": "The Secretary of Security of the Edomex, Cristóbal Castañeda Camarillo emphasized that the arrests show that there is no impunity in the entity and that internal investigations will be followed"
+    "summary_en": "The Secretary of Security of the Edomex, Cristóbal Castañeda Camarillo emphasized that the arrests show that there is no impunity in the entity and that internal investigations will be followed",
+    "resumen": "El Operativo Enjambre continuará, afirman: el secretario de Seguridad del Edomex, Cristóbal Castañeda Camarillo, resaltó que las detenciones dan muestra de que no hay impunidad en la entidad, por lo que internamente seguirán las investigaciones."
   },
   {
     "title": "Hay que subir los salarios sin desalentar el empleo formal",
@@ -206,7 +224,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 01:01",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/05/14/6825576ea5d28.r_d.267-195-0.png",
     "title_en": "Wage should be increased without discouraging formal employment",
-    "summary_en": "To come January, today's 315.04 pesos will get 348.12, an increase of 10.5%. On the north border they will get 462.91 instead of 440.87, 5% more. The new minimum wages will be equivalent to an average monthly income of 10,589 and 14,080 pesos, respectively. Outside the border area, an increase of 10.5% will also apply to the minimum..."
+    "summary_en": "To come January, today's 315.04 pesos will get 348.12, an increase of 10.5%. On the north border they will get 462.91 instead of 440.87, 5% more. The new minimum wages will be equivalent to an average monthly income of 10,589 and 14,080 pesos, respectively. Outside the border area, an increase of 10.5% will also apply to the minimum...",
+    "resumen": "Hay que subir los salarios sin desalentar el empleo formal: en enero, quienes hoy ganan 315.04 pesos diarios recibirán 348.12, un incremento de 10.5%, y en la frontera norte recibirán 462.91 en vez de 440.87, 5% más."
   },
   {
     "title": "Las mieles del poder y los alcaldes del enjambre",
@@ -217,7 +236,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 00:53",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/05/15/6825856791c48.png",
     "title_en": "The steels of power and the mayors of swarm",
-    "summary_en": "In Mexico, when a citizen votes to choose mayor, he does so with the hope that authority will protect him from crime. What she never imagines was that with his vote, she could be facilitating his office with a public budget branch."
+    "summary_en": "In Mexico, when a citizen votes to choose mayor, he does so with the hope that authority will protect him from crime. What she never imagines was that with his vote, she could be facilitating his office with a public budget branch.",
+    "resumen": "Las mieles del poder y los alcaldes del enjambre: cuando un ciudadano vota para elegir alcalde, lo hace con la esperanza de que la autoridad lo proteja de la delincuencia, sin imaginar que con su voto podría estar facilitándole a ésta su instalación."
   },
   {
     "title": "Destacan ayudas sociales con Claudia Sheinbaum",
@@ -228,7 +248,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 00:51",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/27/6b09df1c45dcb.jpeg",
     "title_en": "Social assistance with Claudia Sheinbaum outstanding",
-    "summary_en": "A good participation at APEC advanced support for management of Sheinbaum: Mitofsky."
+    "summary_en": "A good participation at APEC advanced support for management of Sheinbaum: Mitofsky.",
+    "resumen": "Destacan las ayudas sociales con Claudia Sheinbaum: la buena participación en APEC impulsó el apoyo a su gestión, según Mitofsky."
   },
   {
     "title": "Minería metálica vive desinversión foránea luego de más de 20 años",
@@ -239,7 +260,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 00:38",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b17a2ed5cfb6.jpeg",
     "title_en": "Metal mining lives foreign divestiture after more than 20 years",
-    "summary_en": "A negative FDI flow of $261 million was reported during the first three quarters of the year, with the balance occurring despite the recent strategic mining agreement between Mexico and the US."
+    "summary_en": "A negative FDI flow of $261 million was reported during the first three quarters of the year, with the balance occurring despite the recent strategic mining agreement between Mexico and the US.",
+    "resumen": "La minería metálica vive una desinversión foránea luego de más de 20 años: durante los primeros tres trimestres del año se registró un flujo negativo de inversión extranjera directa de 261 millones de dólares, a pesar del reciente acuerdo sobre minería estratégica entre México y Estados Unidos."
   },
   {
     "title": "¿Viene reforma fiscal?",
@@ -250,7 +272,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 00:35",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/05/15/6825868672b6c.png",
     "title_en": "Is fiscal reform coming?",
-    "summary_en": "It would appear that the private initiative and Claudia Sheinbaum's government have been advanced with something quite similar to an integral fiscal reform."
+    "summary_en": "It would appear that the private initiative and Claudia Sheinbaum's government have been advanced with something quite similar to an integral fiscal reform.",
+    "resumen": "¿Viene una reforma fiscal? Parecería que la iniciativa privada y el gobierno de Claudia Sheinbaum avanzan en el bosquejo de algo muy parecido a una reforma fiscal integral."
   },
   {
     "title": "El salario mínimo de 2027 estará en el nivel de 1982",
@@ -274,7 +297,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 00:33",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/07/15/68769263883b3.png",
     "title_en": "Modernizing air legislation",
-    "summary_en": "The civil aviation and airport law reform initiatives that the Executive sent to Congress have been amended to update the Mexican air transport legal framework and to address comments from international agencies. Nevertheless, some of the solutions put forward warrant a careful review by their..."
+    "summary_en": "The civil aviation and airport law reform initiatives that the Executive sent to Congress have been amended to update the Mexican air transport legal framework and to address comments from international agencies. Nevertheless, some of the solutions put forward warrant a careful review by their...",
+    "resumen": "Modernizando la legislación aérea: las iniciativas de reforma a las leyes de Aviación Civil y de Aeropuertos que envió el Ejecutivo al Congreso contienen modificaciones necesarias para actualizar el marco jurídico del transporte aéreo mexicano."
   },
   {
     "title": "La nueva concesión de telecomunicaciones para CFE: una zancadilla a la competencia",
@@ -285,7 +309,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 00:32",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/07/21/687e9ce415993.png",
     "title_en": "The new production of telecommunications for CFE: an opportunity for competition",
-    "summary_en": "What a way to put an end to a telecommunications market that has proven to be a challenge for the different regulatory authorities that have existed in our country. I have to say with particular reference to the resolution by the Commission for Telecommunications Regulation (CRT) by which it decided to give a commercial production concession to the CFE \"to lend all forms of..."
+    "summary_en": "What a way to put an end to a telecommunications market that has proven to be a challenge for the different regulatory authorities that have existed in our country. I have to say with particular reference to the resolution by the Commission for Telecommunications Regulation (CRT) by which it decided to give a commercial production concession to the CFE \"to lend all forms of...",
+    "resumen": "La nueva concesión de telecomunicaciones para la CFE, una zancadilla a la competencia: vaya manera de desarreglar un mercado de telecomunicaciones que ha probado ser un desafío para las distintas autoridades reguladoras del país."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy martes 8 de diciembre: lluvias intensas, evento de Norte y heladas en gran parte del país",
@@ -335,7 +360,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 23:45",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/06/6a4c3990d325b.jpeg",
     "title_en": "Chihuahua and CDMX lead the Mexican economy",
-    "summary_en": "Last year, the 10 largest local economies in the country have focused 63.5% of GDP."
+    "summary_en": "Last year, the 10 largest local economies in the country have focused 63.5% of GDP.",
+    "resumen": "Chihuahua y la CDMX dirigen el ritmo de la economía mexicana: durante el año pasado, las 10 economías locales más grandes del país concentraron 63.5% del PIB."
   },
   {
     "title": "Línea 3 del Metro CDMX: ¿Recortarán el horario de servicio por las obras en 2027?",
@@ -346,7 +372,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 23:41",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Un8mTJcwSnwB7qYLDhdo6CfFlnc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OQSHI276GBCATPGYF5QGF5DHN4.jpg",
     "title_en": "CDMX Metro line 3: Do they cut their service schedule by 2027?",
-    "summary_en": "The jobs will start in 2027 and will be performed at nights to avoid station closures, but the Metro could stop operating earlier."
+    "summary_en": "The jobs will start in 2027 and will be performed at nights to avoid station closures, but the Metro could stop operating earlier.",
+    "resumen": "Línea 3 del Metro CDMX: ¿recortarán el horario de servicio por las obras en 2027? Los trabajos comenzarán en 2027 y se realizarán por las noches para evitar cierres de estaciones, aunque el Metro podría dejar de operar más temprano."
   },
   {
     "title": "Más nómina, menos formalidad y seguridad",
@@ -357,7 +384,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 23:24",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/05/14/682563b603f23.png",
     "title_en": "More payroll, less formality and security",
-    "summary_en": "How was the announcement of an increase to the minimum wage by 2027? I have good news with an indiscretion to say \"I,\" but we give them tomorrow. Thus, with a political calculation, we have to repeat our story again: the government presupposes an accomplishment that is negotiated tritially but basically paid for by..."
+    "summary_en": "How was the announcement of an increase to the minimum wage by 2027? I have good news with an indiscretion to say \"I,\" but we give them tomorrow. Thus, with a political calculation, we have to repeat our story again: the government presupposes an accomplishment that is negotiated tritially but basically paid for by...",
+    "resumen": "Más nómina, menos formalidad y seguridad: el anuncio del incremento al salario mínimo para 2027 se dio con una indiscreción presidencial el domingo, en un afán de decir 'yo les tengo una buena noticia, pero se las damos mañana'."
   },
   {
     "title": "Senado cede ante aseguradoras; hará cambios a reforma de gastos médicos",
@@ -368,7 +396,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 23:18",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b1791833bce3.jpeg",
     "title_en": "Senate cedes to insurers and will make changes to Medical Reforms",
-    "summary_en": "Ignacio Mier Velazco, President of the Senate's Political Coordination Board, advanced that amendments to the insurance reform will be made but that the essence will be maintained."
+    "summary_en": "Ignacio Mier Velazco, President of the Senate's Political Coordination Board, advanced that amendments to the insurance reform will be made but that the essence will be maintained.",
+    "resumen": "El Senado cede ante las aseguradoras y hará cambios a la reforma de gastos médicos: Ignacio Mier Velazco, presidente de la Junta de Coordinación Política del Senado, adelantó que se le realizarán modificaciones a la reforma de seguros, pero se mantendrá la esencia."
   },
   {
     "title": "Resolución de la SCJN no supone doble tributación ni nuevo impuesto: SHCP",
@@ -379,7 +408,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 23:15",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/01/6b0e70c043267.jpeg",
     "title_en": "SCJN resolution does not involve double taxation or new tax: SHCP",
-    "summary_en": "The Ministry of Finance and Public Credit (SHCP) clarified that the decision of the Supreme Court of Justice of the Nation (SCJN) with respect to foreign trade does not mean double taxation or a new tax for businesses."
+    "summary_en": "The Ministry of Finance and Public Credit (SHCP) clarified that the decision of the Supreme Court of Justice of the Nation (SCJN) with respect to foreign trade does not mean double taxation or a new tax for businesses.",
+    "resumen": "La resolución de la SCJN no supone doble tributación ni nuevo impuesto, según la SHCP: la Secretaría de Hacienda aclaró que la resolución de la Suprema Corte en materia de comercio exterior no supone una doble tributación o un nuevo impuesto."
   },
   {
     "title": "Bronco en La México 2027: fecha, precios y todo sobre el “Inquebrantable Tour”",
@@ -390,7 +420,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 23:14",
     "image": "https://www.infobae.com/resizer/v2/HLCL24G555COHLB3PJTQZH6AXE.jpg?auth=dc65f4529668564112db7c449951b5e809befbfc822dbc155f461d39499023d8&smart=true&width=1920&height=1080",
     "title_en": "Bronco in Mexico 2027: date, prices and all about \"Unbreakable Tour\"",
-    "summary_en": "Lupe Esparza discard retirement and claims to prepare new generations within the grouping to continue the musical legacy that began 34 years ago"
+    "summary_en": "Lupe Esparza discard retirement and claims to prepare new generations within the grouping to continue the musical legacy that began 34 years ago",
+    "resumen": "Bronco en La México 2027: fecha, precios y todo sobre el 'Inquebrantable Tour'. Lupe Esparza descarta el retiro y asegura que prepara a nuevas generaciones dentro de la agrupación para continuar el legado musical que inició hace 34 años."
   },
   {
     "title": "Asesinan a Justo Guzmán, agente municipal en Oaxaca que denunció corrupción en Santiago Juxtlahuaca",
@@ -401,7 +432,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 23:09",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/B0dpvIPVPRg7c83gzAzxDYPI5DA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/IARFZ7ROUVH5ZMHEDZLYW2KWEM.jpeg",
     "title_en": "Justo Guzmán, Oaxaca Municipal Officer Reported Corruption at Santiago Juxtlahuaca killed",
-    "summary_en": "Justo Guzmán stated that there were irregularities and alleged corruption in the municipality of Santiago juxtlahuaca. He was killed three days later."
+    "summary_en": "Justo Guzmán stated that there were irregularities and alleged corruption in the municipality of Santiago juxtlahuaca. He was killed three days later.",
+    "resumen": "Asesinan a Justo Guzmán, agente municipal en Oaxaca que denunció corrupción en Santiago Juxtlahuaca: el agente declaró que había irregularidades y presunta corrupción en el municipio, y tres días después fue asesinado."
   },
   {
     "title": "ONU exige a México buscar a Carlos Emilio Galván e investigar a agentes del Estado: da plazo hasta enero",
@@ -412,7 +444,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 23:01",
     "image": "https://www.infobae.com/resizer/v2/XW7TGYUNPNBJNMOLF5HGSGHUEA.jpg?auth=021cca9f710b0ab46e1c507b703714328ef54122a09a8b18e4001a139efa49a4&smart=true&width=1920&height=1080",
     "title_en": "UN requires Mexico to seek out Carlos Emilio Galvan and investigate agents from the state: it gives deadline till January",
-    "summary_en": "The Committee on Enforced Disappearances called for an investigation into irregularities in the first proceedings with regard to the case of the young person from Duranguense, last seen more than a year ago at a bar in Mazatlan"
+    "summary_en": "The Committee on Enforced Disappearances called for an investigation into irregularities in the first proceedings with regard to the case of the young person from Duranguense, last seen more than a year ago at a bar in Mazatlan",
+    "resumen": "La ONU exige a México buscar a Carlos Emilio Galván e investigar a agentes del Estado, con plazo hasta enero: el Comité contra la Desaparición Forzada urgió investigar irregularidades en las primeras diligencias por el caso del joven duranguense, visto por última vez hace más de un año en un bar de Mazatlán."
   },
   {
     "title": "Clima en Mazatlán: temperatura y probabilidad de lluvia para este martes 8 de diciembre",
