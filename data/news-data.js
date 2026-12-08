@@ -8,7 +8,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 20:38",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/09/13/6aa6ee429521c.webp",
     "title_en": "Double Today No Circulates this Tuesday: Caime keeps contingency with bad air quality at ZMVM",
-    "summary_en": "Local and federal authorities will continue monitoring the weather conditions in Mexico's Valle Metropolitan Zone and will issue an updated report at 10 a.m. on Tuesday, 8 December."
+    "summary_en": "Local and federal authorities will continue monitoring the weather conditions in Mexico's Valle Metropolitan Zone and will issue an updated report at 10 a.m. on Tuesday, 8 December.",
+    "resumen": "Doble Hoy No Circula este martes: la CAMe mantiene la contingencia ante la mala calidad del aire en la ZMVM, mientras las autoridades locales y federales continuarán con el monitoreo de las condiciones meteorológicas y emitirán un reporte actualizado a las 10:00 horas del martes 8 de diciembre."
   },
   {
     "title": "¿Qué es el cinabrio, rojo sagrado maya que envenenó cenotes en la Península de Yucatán?",
@@ -19,7 +20,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 20:35",
     "image": "",
     "title_en": "What's the cynabre, a holy maya red that poisoned cenotes at the Yucatan Peninsula?",
-    "summary_en": "In the Mayan world, the bright red was the color of blood and gods and the power of kings, and his pyramids were washed with them. No one thought that that same holy pigment became a silent poison that ended up in the water that the town depended on. Thus [...]"
+    "summary_en": "In the Mayan world, the bright red was the color of blood and gods and the power of kings, and his pyramids were washed with them. No one thought that that same holy pigment became a silent poison that ended up in the water that the town depended on. Thus [...]",
+    "resumen": "¿Qué es el cinabrio, el rojo sagrado maya que envenenó cenotes en la Península de Yucatán? En el mundo maya, el rojo brillante era el color de la sangre, de los dioses y del poder de los reyes, por eso se bañaba con él las pirámides, sin imaginar que ese mismo pigmento sagrado se convertía en un veneno silencioso."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy lunes 7 de diciembre?: retrasos en el servicio de la Línea 7 del MB",
@@ -43,7 +45,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 20:32",
     "image": "",
     "title_en": "The 8's Chavo prepares his return with two series and a film: thus will the Universe of Chespito grow",
-    "summary_en": "The most famous neighborhood of Mexican television will come back to animation with a new series by El Chavez of 8. The project will recover characters such as Don Ramón, Quico and Dona Florinda but will also have an important incorporation: La Chilindrina will be back in this adaptation. The production was presented by Roberto Gómez Fernández during his..."
+    "summary_en": "The most famous neighborhood of Mexican television will come back to animation with a new series by El Chavez of 8. The project will recover characters such as Don Ramón, Quico and Dona Florinda but will also have an important incorporation: La Chilindrina will be back in this adaptation. The production was presented by Roberto Gómez Fernández during his...",
+    "resumen": "El Chavo del 8 prepara su regreso con dos series y una película: la vecindad más famosa de la televisión mexicana volverá a la animación con una nueva serie que recuperará a personajes como Don Ramón, Quico y Doña Florinda, y así crecerá el universo de Chespirito."
   },
   {
     "title": "Morena vuelve a cerrar el paso a Rafael Marín Mollinedo y lo deja fuera de la contienda por Cancún",
@@ -54,7 +57,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 20:31",
     "image": "https://www.infobae.com/resizer/v2/W3YZTSSXONAY3AUAPSICEMY3XM.png?auth=d1f3d1325dffd24dda6a476113a1c4847e48bd97481a377ad65802c1fcc0b101&smart=true&width=1920&height=1080",
     "title_en": "Brunette once again closed his way to Rafael Marín Mollinedo and put him out of the contest for Cancún",
-    "summary_en": "The former Customs Director also did not get the town's co-ordination of Benito Juárez after losing his internal contest with Morena's state leadership at Quintana Roo"
+    "summary_en": "The former Customs Director also did not get the town's co-ordination of Benito Juárez after losing his internal contest with Morena's state leadership at Quintana Roo",
+    "resumen": "Morena volvió a cerrarle el paso a Rafael Marín Mollinedo y lo dejó fuera de la contienda por Cancún: el exdirector de Aduanas tampoco consiguió la coordinación municipal de Benito Juárez, luego de perder la contienda interna por la dirigencia estatal de Morena en Quintana Roo."
   },
   {
     "title": "Calidad del aire ‘se aferra’ a la mala: Mantienen contingencia y Doble No Circula para este martes",
@@ -78,7 +82,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 20:29",
     "image": "https://www.infobae.com/resizer/v2/GJ4OKULU3FFZHOITIZFGF6673A.png?auth=4488fb3d3815e3567d6517ae13904e8504ba88073fe91622962e346fbb140ef8&smart=true&width=2752&height=1536",
     "title_en": "allegorical carriages, lights and monumental tree: this will be the Christmas parade in the municipality of Edomex",
-    "summary_en": "The Civil Plaza of Atlacomulco will be the final point of an afternoon dedicated to the celebrations of December"
+    "summary_en": "The Civil Plaza of Atlacomulco will be the final point of an afternoon dedicated to the celebrations of December",
+    "resumen": "Carros alegóricos, luces y árbol monumental: así será el desfile navideño en un municipio del Edomex, con la Plaza Cívica de Atlacomulco como punto final de una tarde dedicada a las celebraciones de diciembre."
   },
   {
     "title": "Pumas Femenil agota boletos para semifinales ante América en el Olímpico Universitario",
@@ -89,7 +94,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 20:26",
     "image": "https://www.infobae.com/resizer/v2/YVZFX5TV5BEALGR2CON5UX6POQ.jpg?auth=cb4309e55c8338a924f1132f11c7217a917db316698a3f4abb618591e7fdf1f3&smart=true&width=1920&height=1080",
     "title_en": "Women's Couples Expand Tickets for Semifinals to America at University Olympic",
-    "summary_en": "The university girls have achieved a historic classification of the semifinals and will seek to defeat the eagles in the capital's classic"
+    "summary_en": "The university girls have achieved a historic classification of the semifinals and will seek to defeat the eagles in the capital's classic",
+    "resumen": "Pumas Femenil agotó los boletos para las semifinales ante el América en el Olímpico Universitario: las universitarias lograron una clasificación histórica y buscarán derrotar a las águilas en el clásico capitalino."
   },
   {
     "title": "Suprema Corte entrega victoria al Gobierno de Sheinbaum sobre pago de IVA de empresas extranjeras",
@@ -100,7 +106,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 20:22",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/OibnxebXNeWS76gfWZEg5ZAPlUE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JHXOI4TVDFHIBMBP3LJQOB4DYM.jpg",
     "title_en": "Supreme Court Rewards Realty to Sheinbaum's Government about Recovery of VAT from Foreign Companies",
-    "summary_en": "Manufacture could be affected by VAT payments from foreign companies."
+    "summary_en": "Manufacture could be affected by VAT payments from foreign companies.",
+    "resumen": "La Suprema Corte entregó una victoria al Gobierno de Sheinbaum sobre el pago de IVA de empresas extranjeras, un tema que podría afectar a las manufacturas."
   },
   {
     "title": "El 41% de trabajadores poblanos recibirá aguinaldo",
@@ -111,7 +118,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 20:20",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/09/07/6a9e57b7e093f.jpeg",
     "title_en": "41% of population workers will get an Iainaldo",
-    "summary_en": "On average each worker will get 4,000 pesos, of which 20% will be dedicated to payment of debts, credit cards and loans of all kinds."
+    "summary_en": "On average each worker will get 4,000 pesos, of which 20% will be dedicated to payment of debts, credit cards and loans of all kinds.",
+    "resumen": "El 41% de los trabajadores poblanos recibirá aguinaldo: en promedio cada trabajador recibirá 4,000 pesos, de los cuales el 20% lo destinarían al pago de deudas, tarjetas de crédito y préstamos."
   },
   {
     "title": "Se mantiene la Fase 1 de Contingencia Ambiental en CDMX: martes aplica doble Hoy No Circula",
@@ -135,7 +143,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 20:18",
     "image": "https://www.eluniversal.com.mx/resizer/v2/SN76N43FHZFGBFUGWXEQSTUKB4.jpg?auth=22dfff37f8948dd5deec10216accde5a847ad93b56de1a8d7f00a5017393b30c&smart=true&width=500",
     "title_en": "Contingency remains this Tuesday in Valle de México and they rest with holograms 0 and 00 with completion 7 and 8",
-    "summary_en": "To this end, the authorities have been monitoring measures to reduce pollutant emissions and to protect the health of people"
+    "summary_en": "To this end, the authorities have been monitoring measures to reduce pollutant emissions and to protect the health of people",
+    "resumen": "Se mantiene la contingencia este martes en el Valle de México: las autoridades mantienen las medidas para reducir la emisión de contaminantes y proteger la salud de los habitantes."
   },
   {
     "title": "Todo lo que hay detrás del festejo del 12 de diciembre; historia, fe y cultura alrededor de la Basílica",
@@ -146,7 +155,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 20:18",
     "image": "https://www.eluniversal.com.mx/resizer/v2/LUZAZ3CBNBGR3OHA5B7A3ILTRA.jpg?auth=b508a97d790ee23d3dc48aedf7d0ef95eb338e3e4e78f8c06d81adb1328e927c&smart=true&width=500",
     "title_en": "What's after the celebration of December 12, history, faith and culture around the Basilica",
-    "summary_en": "The commemoration of the Guadalupan appearances at Mount Tepeyac brings together every year millions of devotees and articulate religious traditions, historic debates and urban dynamics in Mexico City"
+    "summary_en": "The commemoration of the Guadalupan appearances at Mount Tepeyac brings together every year millions of devotees and articulate religious traditions, historic debates and urban dynamics in Mexico City",
+    "resumen": "Todo lo que hay detrás del festejo del 12 de diciembre: la conmemoración de las apariciones guadalupanas en el cerro del Tepeyac reúne cada año a millones de devotos y articula historia, fe y cultura alrededor de la Basílica."
   },
   {
     "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy lunes 7 de diciembre: suspenden audiencia de Michelle Núñez, alcaldesa de Valle de Bravo acusada de extorsión",
@@ -170,7 +180,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 20:09",
     "image": "",
     "title_en": "Eight people found homeless in Copalillo, Guerrero and had traces of torture",
-    "summary_en": "Childcare Two findings registered in different communities of Copalillo, Guerrero, leave an eight-person balance alive. The first four bodies appeared at an early hour on a rural road while hours later they found another four victims in the community of San Miguel. According to police report, about 4: 00..."
+    "summary_en": "Childcare Two findings registered in different communities of Copalillo, Guerrero, leave an eight-person balance alive. The first four bodies appeared at an early hour on a rural road while hours later they found another four victims in the community of San Miguel. According to police report, about 4: 00...",
+    "resumen": "Ocho personas fueron halladas sin vida en Copalillo, Guerrero, con huellas de tortura: dos hallazgos en distintas comunidades dejaron ese saldo, y los primeros cuatro cuerpos aparecieron durante la madrugada en un camino rural."
   },
   {
     "title": "Sinaloa capta más de 31,900 millones de pesos por turismo en el 2026",
@@ -181,7 +192,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 20:08",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/10/24/671ae3344b1fe.png",
     "title_en": "Sinaloa gets more than 31.9 billion pesos per tourism by 2026",
-    "summary_en": "The entity received more than 5 million visitors between January and November while the port of Mazatlan focused 4.05 million tourists."
+    "summary_en": "The entity received more than 5 million visitors between January and November while the port of Mazatlan focused 4.05 million tourists.",
+    "resumen": "Sinaloa captó más de 31,900 millones de pesos por turismo en 2026: la entidad recibió más de 5 millones de visitantes entre enero y noviembre, mientras que el puerto de Mazatlán concentró 4.05 millones de turistas."
   },
   {
     "title": "Cómo preparar buñuelos: la receta fácil y rápida para preparar este típico postre mexicano",
@@ -192,7 +204,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 20:07",
     "image": "https://www.infobae.com/resizer/v2/T7EHZQ5DYVA55P5DCV3ZNWX4SE.png?auth=11ece8528a1b9050343050d58396486f3dc431108e4a4f38e9abb79c66c64d6c&smart=true&width=2752&height=1536",
     "title_en": "How to prepare fringes: an easy and quick recipe to prepare this typical Mexican dessert",
-    "summary_en": "Without a doubt this dessert is ideal for sharing with the family during this Christmas season"
+    "summary_en": "Without a doubt this dessert is ideal for sharing with the family during this Christmas season",
+    "resumen": "Cómo preparar buñuelos: la receta fácil y rápida de este típico postre mexicano, ideal para compartir con la familia durante esta temporada navideña."
   },
   {
     "title": "Veracruz se mantiene como la sexta economía del país",
@@ -203,7 +216,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 20:06",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2023/02/09/66e87349e8bc1.jpeg",
     "title_en": "Veracruz remains the country's sixth economy",
-    "summary_en": "The countryside was one of the most dynamic sectors: primary activity grew 4.1%, with the entity ranked third as a national with 7.9% of agricultural GDP."
+    "summary_en": "The countryside was one of the most dynamic sectors: primary activity grew 4.1%, with the entity ranked third as a national with 7.9% of agricultural GDP.",
+    "resumen": "Veracruz se mantiene como la sexta economía del país: el campo fue uno de los sectores más dinámicos, con las actividades primarias creciendo 4.1% y ubicando a la entidad en el tercer lugar nacional con el 7.9% del PIB agropecuario."
   },
   {
     "title": "Refuerzan seguridad en Coyoacán e Iztapalapa por vacaciones decembrinas; participan Marina y Guardia Nacional",
@@ -214,7 +228,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 20:04",
     "image": "https://www.eluniversal.com.mx/resizer/v2/SIVRXLTJIJHWNHZXCMFPSVIHGQ.jpg?auth=e755a1b35cb9f806810729fff032cbf2a5ccef227d8dfc417140866c45b26775&smart=true&width=500",
     "title_en": "Security strengthening at Coyoacan and Iztapalapa for Decembrine Holiday and Marina and National Guard participation",
-    "summary_en": "The operation, headed by Mayor Giovani Gutiérrez Aguilar, will intensify the tours in colonies, neighborhoods, housing units, commercial centers and banking branches"
+    "summary_en": "The operation, headed by Mayor Giovani Gutiérrez Aguilar, will intensify the tours in colonies, neighborhoods, housing units, commercial centers and banking branches",
+    "resumen": "Refuerzan la seguridad en Coyoacán e Iztapalapa por las vacaciones decembrinas, con la participación de la Marina y la Guardia Nacional: el operativo, encabezado por el alcalde Giovani Gutiérrez Aguilar, intensificará los recorridos en colonias, barrios, unidades habitacionales, centros comerciales y sucursales bancarias."
   },
   {
     "title": "Google Pixel Watch 5: análisis, review y experiencia de uso en México",
@@ -225,7 +240,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 20:00",
     "image": "",
     "title_en": "Google Pixel Watch 5: analysis, review and use experience in Mexico",
-    "summary_en": "Google Pixel Watch 5 is the smartwatch I have tasted. It does the same as other smart watches: it shows your notifications, makes and receives calls, monitors your physical activity, sleep quality, stress and other health metrics, but the difference as expected from Google is that it integrates artificial intelligence. And no, I don't..."
+    "summary_en": "Google Pixel Watch 5 is the smartwatch I have tasted. It does the same as other smart watches: it shows your notifications, makes and receives calls, monitors your physical activity, sleep quality, stress and other health metrics, but the difference as expected from Google is that it integrates artificial intelligence. And no, I don't...",
+    "resumen": "Google Pixel Watch 5: análisis, review y experiencia de uso en México, el smartwatch que muestra tus notificaciones, hace y recibe llamadas y monitorea tu actividad física y la calidad de sueño."
   },
   {
     "title": "Ignacio Mier adelanta cambios a la reforma de seguros médicos y explica qué busca proteger el Senado",
@@ -236,7 +252,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 19:59",
     "image": "https://www.infobae.com/resizer/v2/VLC5DD4C45BL7E43EPSAWFAOJA.png?auth=b8b2ce9643dd2f00887a4f4983bd659f1743b80e9fc8a40fadf218ae123f9ede&smart=true&width=1920&height=1080",
     "title_en": "Ignacio Mier advances changes to health insurance reform and explains what his aim is to protect the Senate",
-    "summary_en": "The upper chamber will review changes related to emergency care, policy portability and Profect's powers. The aim is to maintain user protection without changing the essence of the initiative"
+    "summary_en": "The upper chamber will review changes related to emergency care, policy portability and Profect's powers. The aim is to maintain user protection without changing the essence of the initiative",
+    "resumen": "Ignacio Mier adelantó cambios a la reforma de seguros médicos y explicó qué busca proteger el Senado: la Cámara alta revisará cambios sobre la atención de urgencias, la portabilidad de pólizas y las atribuciones de Profeco, con el objetivo de mantener la protección de los usuarios sin modificar la esencia de la iniciativa."
   },
   {
     "title": "Temblor hoy 7 de diciembre en México: sismo de magnitud 4.0 en la costa de Chiapas",
@@ -260,7 +277,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 19:54",
     "image": "https://www.infobae.com/resizer/v2/RXQNZGFXJVCATBHBVD7ANHXRKU.jpg?auth=22e98d7168a3df35767fdd5815d2b0d47ddbaae73fc08aa6a41788e8290a62d5&smart=true&width=1920&height=1080",
     "title_en": "U.S. Court confirms 38 years imprisonment of Genaro García Luna",
-    "summary_en": "The federal magistrates have rejected the arguments of the former Mexican public security secretary and have put a clear end to his imprisonment."
+    "summary_en": "The federal magistrates have rejected the arguments of the former Mexican public security secretary and have put a clear end to his imprisonment.",
+    "resumen": "La Corte de Estados Unidos ratificó la condena de 38 años de prisión a Genaro García Luna: los magistrados federales desecharon los alegatos del exsecretario de Seguridad Pública mexicano y dejaron en firme su encierro."
   },
   {
     "title": "Vasanta busca crecer fuera de México con el negocio de las eSIM",
@@ -271,7 +289,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 19:52",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2024/09/26/66f61e0ee2921.r_d.947-485-0.jpeg",
     "title_en": "Vasanta wants to grow up outside Mexico with the eSIM business",
-    "summary_en": "The company originally from South-South Mexico will start its international expansion in the UK, with a market of connectivity for passengers that could generate an annual income of $8.7 billion by 2030."
+    "summary_en": "The company originally from South-South Mexico will start its international expansion in the UK, with a market of connectivity for passengers that could generate an annual income of $8.7 billion by 2030.",
+    "resumen": "Vasanta busca crecer fuera de México con el negocio de las eSIM: la empresa originaria del sureste mexicano iniciará su expansión internacional en Reino Unido, en un mercado de conectividad para viajeros que podría generar ingresos anuales por 8,700 millones de dólares hacia 2030."
   },
   {
     "title": "Amplía gobierno estatal capacidad de respuesta policial con entrega de 129 patrullas",
@@ -282,7 +301,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 19:43",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b1760a7d2d64.jpeg",
     "title_en": "Expand state government police response capacity with surrender of 129 patrols",
-    "summary_en": "\"We cannot be omyses about crime. The opposition's complicity,\" stated Governor Alejandro Armenta Mier. With an investment of more than 84 million pesos, police corporations have increased their operational capacity and co-ordinated the three government orders."
+    "summary_en": "\"We cannot be omyses about crime. The opposition's complicity,\" stated Governor Alejandro Armenta Mier. With an investment of more than 84 million pesos, police corporations have increased their operational capacity and co-ordinated the three government orders.",
+    "resumen": "El gobierno estatal amplió su capacidad de respuesta policial con la entrega de 129 patrullas, con una inversión superior a 84 millones de pesos: 'No podemos ser omisos frente a la delincuencia. Omisión es complicidad', sentenció el gobernador Alejandro Armenta Mier."
   },
   {
     "title": "Profepa clausura temporalmente 24 edificios de polémico proyecto inmobiliario en Laguna de Bacalar",
@@ -293,7 +313,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 19:42",
     "image": "",
     "title_en": "Profepta temporarily close 24 buildings of controversial real estate project at Laguna de Bacalar",
-    "summary_en": "Prophet temporarily closed 24 buildings with some inhabited departments at Karma Hotel and Mayab village that were built despite his denial of permission. The illegality of this real estate project came to light after its association with Estepania Mercado Asencio, mayor of Playa del Carmen por Morena. The Federal Prosecutor's Office of..."
+    "summary_en": "Prophet temporarily closed 24 buildings with some inhabited departments at Karma Hotel and Mayab village that were built despite his denial of permission. The illegality of this real estate project came to light after its association with Estepania Mercado Asencio, mayor of Playa del Carmen por Morena. The Federal Prosecutor's Office of...",
+    "resumen": "La Profepa clausuró temporalmente 24 edificios del polémico proyecto inmobiliario en la Laguna de Bacalar: algunos departamentos ya estaban habitados, pese a que la Semarnat les negó el permiso de construcción."
   },
   {
     "title": "Protestan militantes de Morena en Mérida por designación de Liborio Vidal",
@@ -304,7 +325,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 19:42",
     "image": "",
     "title_en": "Morena's Militors Protest at Mérida by Appointment of Liborio Vidal",
-    "summary_en": "- A group of Morena's militants and founders protested this Monday afternoon at the party's state headquarters and expressed their opposition to internal survey results to select 4T's defence co-ordinations that practically define applications for local presidencies. Under the slogan \"The militancy..."
+    "summary_en": "- A group of Morena's militants and founders protested this Monday afternoon at the party's state headquarters and expressed their opposition to internal survey results to select 4T's defence co-ordinations that practically define applications for local presidencies. Under the slogan \"The militancy...",
+    "resumen": "Protestan militantes de Morena en Mérida por la designación de Liborio Vidal: un grupo de militantes y fundadores del partido protestó frente a la sede estatal para manifestar su inconformidad con los resultados de las encuestas internas para elegir coordinadores."
   },
   {
     "title": "El Malilla hace fila en macromódulo de la CDMX para sacar la licencia de conducir permanente",
@@ -315,7 +337,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 19:34",
     "image": "https://www.infobae.com/resizer/v2/UTANUIJEPFCWFCYFL5NTZDOYG4.png?auth=dfd4ac2039da83b9c78eb825d650435214caa17a81546ed44e08d596a959556b&smart=true&width=1920&height=1080",
     "title_en": "The Mill rows up with the CDMX macromodulus to get out of the permanent driver's license",
-    "summary_en": "The singer awaited his shift at the arms hall's macromodulus to conduct his permanent license from Mexico City"
+    "summary_en": "The singer awaited his shift at the arms hall's macromodulus to conduct his permanent license from Mexico City",
+    "resumen": "El Malilla hizo fila en un macromódulo de la CDMX para sacar la licencia de conducir permanente: el cantante esperó su turno en el macromódulo de la Sala de Armas para tramitarla."
   },
   {
     "title": "Cinépolis lanza super promoción en México: su “combo lunes” podrá comprarse de lunes a viernes",
@@ -326,7 +349,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 19:30",
     "image": "",
     "title_en": "Cinépolis launches super promotion in Mexico: his \"comzo monseys\" can be bought from Monday to Friday",
-    "summary_en": "Cinépolis temporarily expanded his June's performance for the Christmas season. Instead of limiting the promotion to a single day, Club Cinépolis partners can buy it from Monday to Friday from 7 to 11 December 2026. Nevertheless, it does not mean that it can be acquired without limitation. According to a publication on his social networks, every partner can..."
+    "summary_en": "Cinépolis temporarily expanded his June's performance for the Christmas season. Instead of limiting the promotion to a single day, Club Cinépolis partners can buy it from Monday to Friday from 7 to 11 December 2026. Nevertheless, it does not mean that it can be acquired without limitation. According to a publication on his social networks, every partner can...",
+    "resumen": "Cinépolis lanzó una super promoción en México: su 'combo lunes' podrá comprarse de lunes a viernes, del 7 al 11 de diciembre, pues amplió temporalmente su vigencia por la temporada navideña para los socios de Club Cinépolis."
   },
   {
     "title": "Movilización militar tras enfrentamiento armado en Culiacán, Sinaloa",
@@ -337,7 +361,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 19:30",
     "image": "",
     "title_en": "Military Mobilization after Armed Conflict in Culiacan, Sinaloa",
-    "summary_en": "_ A military and emergency body mobilization was registered at Revolution Colony in the capital of Sinaloa after a confrontation between elements of the Army and armed people. The incident resulted in two injuries: a member of the Armed Forces and a civilian, who received medical care at different hospitals...."
+    "summary_en": "_ A military and emergency body mobilization was registered at Revolution Colony in the capital of Sinaloa after a confrontation between elements of the Army and armed people. The incident resulted in two injuries: a member of the Armed Forces and a civilian, who received medical care at different hospitals....",
+    "resumen": "Movilización militar tras un enfrentamiento armado en Culiacán, Sinaloa: una movilización militar y de cuerpos de emergencia se registró en la colonia Revolución, luego de un enfrentamiento entre elementos del Ejército y personas armadas."
   },
   {
     "title": "Kate del Castillo gana amparo para ser reconocida como víctima por caso de \"El Chapo\"; podrá acceder a investigación federal",
@@ -348,7 +373,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 19:26",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ULDZOF3DWZDB5GQKH3TZP34J2Q.jpg?auth=aecff7b177e43b0dfae779e63f7a7aa4bfd7c406672af4296c386473d02b5233&smart=true&width=500",
     "title_en": "Kate del Castillo wins amparo to be recognized as a victim by \"El Chapo\" case and will have access to federal research",
-    "summary_en": "The actress and her company, Kate del Castillo Productions are recognized as victims by Mexican authorities"
+    "summary_en": "The actress and her company, Kate del Castillo Productions are recognized as victims by Mexican authorities",
+    "resumen": "Kate del Castillo ganó el amparo para ser reconocida como víctima por el caso de 'El Chapo': la actriz y su empresa, Kate del Castillo Productions, son reconocidas como víctimas por las autoridades mexicanas y podrá acceder a la investigación federal."
   },
   {
     "title": "Especialistas mejoran proyección de crecimiento de la economía mexicana en 2026; ven peso más débil",
@@ -359,7 +385,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 19:26",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/08/6ac8329a0f6dd.png",
     "title_en": "Specialists improve production of the Mexican economy by 2026 with weaker weight",
-    "summary_en": "For this year, specialists have been planning an economic growth of gross domestic product from only 1.2% per year to 2.1%, according to the Citi Expectives Survey."
+    "summary_en": "For this year, specialists have been planning an economic growth of gross domestic product from only 1.2% per year to 2.1%, according to the Citi Expectives Survey.",
+    "resumen": "Especialistas mejoraron la proyección de crecimiento de la economía mexicana en 2026 y ven un peso más débil: prevén un crecimiento del PIB desde solo 1.2% anual hasta 2.1%, según la Encuesta Citi de Expectativas."
   },
   {
     "title": "Iglesia católica pide ayuda para localizar a la hermana Catalina Baltazar; desapareció en Jalisco",
@@ -369,7 +396,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-07 19:17",
     "image": "https://www.eluniversal.com.mx/resizer/v2/O44TERRMHBG3TGFK7ODZG4BCOM.jpg?auth=2e3d3856d791dd33bca17cb36c626760e522e74283a8ba90d7111db402fe1e10&smart=true&width=500",
-    "title_en": "Catholic Church Asks Help To Locate Sister Catherine Baltazar, Failed To Jalisco"
+    "title_en": "Catholic Church Asks Help To Locate Sister Catherine Baltazar, Failed To Jalisco",
+    "resumen": "La Iglesia católica pide ayuda para localizar a la hermana Catalina Baltazar, desaparecida en Jalisco."
   },
   {
     "title": "Checo Pérez, un nombre inmune a la falta de puntos",
@@ -380,7 +408,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 19:17",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b17595c7781d.jpeg",
     "title_en": "Czech Perez, an immune name to lack of points",
-    "summary_en": "To complete the season without adding up does not affect the sports and commercial value of the Mexican pilot, explain experts and had more than 20 sponsors while returning to Formula 1."
+    "summary_en": "To complete the season without adding up does not affect the sports and commercial value of the Mexican pilot, explain experts and had more than 20 sponsors while returning to Formula 1.",
+    "resumen": "Checo Pérez, un nombre inmune a la falta de puntos: finalizar la temporada sin sumar no afecta el valor deportivo ni comercial del piloto mexicano, explican expertos, que tuvo más de 20 patrocinadores en su regreso a Fórmula 1."
   },
   {
     "title": "Los artesanos de Jalisco llevan sus nacimientos a Roma: invitarán al Papa León XIV a visitar México",
@@ -391,7 +420,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 19:15",
     "image": "https://www.infobae.com/resizer/v2/N3WIIKPE2NANXGGYVMYLIKS63M.JPG?auth=e8f2cc68c60108c17d4eadb03f54328eac6337c1260765622b1d557cd448fd0f&smart=true&width=5000&height=3333",
     "title_en": "The artisan of Jalisco carry their births to Rome: they will invite Pope Leo XIV to visit Mexico",
-    "summary_en": "The state party propose to include the Cathedral of Guadalajara and two basilicas in a future tour of Mexico, even without confirmation from the Holy See"
+    "summary_en": "The state party propose to include the Cathedral of Guadalajara and two basilicas in a future tour of Mexico, even without confirmation from the Holy See",
+    "resumen": "Los artesanos de Jalisco llevan sus nacimientos a Roma e invitarán al Papa León XIV a visitar México: la comitiva estatal plantea incluir la Catedral de Guadalajara y dos basílicas en una futura gira por México, aún sin confirmación de la Santa Sede."
   },
   {
     "title": "Fiscalía del Edomex cumplimenta segunda orden contra Michelle Núñez; enfrenta acusación por secuestro",
@@ -402,7 +432,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 19:11",
     "image": "https://www.eluniversal.com.mx/resizer/v2/LJNMKYNSVZAWPPXW3KVBWVPJKE.png?auth=e4b2a80d2544bc617a4b1cdadde631dc00b79f1e0735114c2069218de8570e4a&smart=true&width=500",
     "title_en": "The Edomex Prosecutor's Office implements second order against Michelle Núñez and challenges prosecution for kidnapping",
-    "summary_en": "Jesús Bastida Blanquel, defense lawyer for Michelle Núñez, emphasized that so far the edil remains calm and awaiting some reports that could be useful for his defence"
+    "summary_en": "Jesús Bastida Blanquel, defense lawyer for Michelle Núñez, emphasized that so far the edil remains calm and awaiting some reports that could be useful for his defence",
+    "resumen": "La Fiscalía del Edomex cumplimentó una segunda orden contra Michelle Núñez, que enfrenta una acusación por secuestro: su abogado defensor resaltó que la edil se mantiene tranquila y en espera de algunos informes que podrían ser útiles para su defensa."
   },
   {
     "title": "CDMX estrena el Bono Rosa; ¿en qué consiste esta nueva apuesta financiera?",
@@ -413,7 +444,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 19:10",
     "image": "https://www.eluniversal.com.mx/resizer/v2/36X233FUKBBLLKAM55JDARTZIQ.png?auth=7fd0bacd3c28263df4291b9793580f1caf9edccd9651589be84cf7df794193c0&smart=true&width=500",
     "title_en": "CDMX challenges the Rosa Bonus and what's this new financial bet about?",
-    "summary_en": "According to the Secretary of Administration and Finance, this is a 10-year bonus that combines sustainable financing with fighting gender inequality gaps"
+    "summary_en": "According to the Secretary of Administration and Finance, this is a 10-year bonus that combines sustainable financing with fighting gender inequality gaps",
+    "resumen": "La CDMX estrenó el Bono Rosa: un bono a un plazo de 10 años que combina financiamiento sustentable con el combate a las brechas de desigualdad de género, según el secretario de Administración y Finanzas capitalino."
   },
   {
     "title": "Startups digitales ganan terreno en el México informal",
@@ -437,7 +469,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 19:08",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/25/6adee05365ac3.jpeg",
     "title_en": "San Luis Potosí capital will seek to maintain public investment of 1 billion pesos by 2027",
-    "summary_en": "The mayor aims to maintain fiscal incentives to attract new industries and to give continuity to the Supply Fair in the next administration."
+    "summary_en": "The mayor aims to maintain fiscal incentives to attract new industries and to give continuity to the Supply Fair in the next administration.",
+    "resumen": "San Luis Potosí capital buscará mantener una inversión pública de 1,000 millones de pesos en 2027: el alcalde plantea mantener los incentivos fiscales para atraer nuevas industrias y dar continuidad a la Feria de la Proveeduría."
   },
   {
     "title": "Selección Mexicana Femenil queda en el Bombo 3 del Mundial 2027; conoce a sus posibles rivales",
@@ -448,7 +481,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 19:04",
     "image": "https://www.eluniversal.com.mx/resizer/v2/AI7CXSQDGNDILKJSN3ICNELWLA.jpg?auth=a5fa6f041b183c5708b23da1fca1a9d9a9eb7a369f680e9713712ea7bd040a2c&smart=true&width=500",
     "title_en": "The Mexican Women's Team remains at Bomb 3 at 2027 and knows its potential challenges",
-    "summary_en": "The Tricolor is close to meeting its winners for the World Cup"
+    "summary_en": "The Tricolor is close to meeting its winners for the World Cup",
+    "resumen": "La Selección Mexicana Femenil quedó en el Bombo 3 del Mundial 2027: el Tricolor está cerca de conocer a sus contrincantes para la Copa del Mundo y aquí puedes conocer a sus posibles rivales."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy lunes 7 de diciembre: cierre parcial en Calzada de Tlalpan por presencia de manifestantes",
@@ -472,7 +506,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 19:02",
     "image": "",
     "title_en": "Pressure at Chemax by Designation of Brunette Coordinator",
-    "summary_en": "- Moments of tension were experienced yesterday Sunday in this municipality after supporters of Victoriano Uitzil expressed their opposition to Hernan Gonzalo Kinil Kanxoc's name as coordinator of Brunette. The discontent began on Saturday after the list of Brunette coordinators at Yucatan became public. A..."
+    "summary_en": "- Moments of tension were experienced yesterday Sunday in this municipality after supporters of Victoriano Uitzil expressed their opposition to Hernan Gonzalo Kinil Kanxoc's name as coordinator of Brunette. The discontent began on Saturday after the list of Brunette coordinators at Yucatan became public. A...",
+    "resumen": "Tensión en Chemax por la designación del coordinador de Morena: simpatizantes de Victoriano Uitzil manifestaron su inconformidad por la designación de Hernán Gonzalo Kinil Kanxoc como coordinador."
   },
   {
     "title": "Doble tributación del IVA eleva costos de las maquiladoras; CCE prevé afectaciones a la inversión",
@@ -483,7 +518,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:51",
     "image": "https://www.eluniversal.com.mx/resizer/v2/WFLNNF26NVDUBMZYOPUSQT327Q.jpg?auth=f5b0a06987d7cd5f2fd3d81fb12d79928ea41d329c12e973b4f9cc7dbdf2d370&smart=true&width=500",
     "title_en": "Double VAT taxation elevates costs for maquiladoras and EC expects to have an impact on investment",
-    "summary_en": "Canacintra also cautioned about the consequences of the SCJN resolution while the industry referred to fiscal burden and overregulation"
+    "summary_en": "Canacintra also cautioned about the consequences of the SCJN resolution while the industry referred to fiscal burden and overregulation",
+    "resumen": "La doble tributación del IVA eleva los costos de las maquiladoras y el CCE prevé afectaciones a la inversión: Canacintra también advirtió sobre las consecuencias de la resolución de la SCJN, mientras el sector industrial señaló la carga fiscal y la sobrerregulación."
   },
   {
     "title": "California y Texas: nuevas oportunidades para la cooperación binacional",
@@ -494,7 +530,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:48",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/06/03/683f1fdbba0b2.r_d.1000-562-0.png",
     "title_en": "California and Texas: new opportunities for binational cooperation",
-    "summary_en": "The election results of 3 November last in the U.S. could mark a turning point for the future of the bilateral relationship with Mexico."
+    "summary_en": "The election results of 3 November last in the U.S. could mark a turning point for the future of the bilateral relationship with Mexico.",
+    "resumen": "California y Texas: nuevas oportunidades para la cooperación binacional, pues los resultados electorales del pasado 3 de noviembre en Estados Unidos podrían marcar un punto de inflexión para el futuro de la relación bilateral con México."
   },
   {
     "title": "Cierre de la mezcla mexicana de petróleo de este lunes 07 de diciembre",
@@ -505,7 +542,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:46",
     "image": "https://www.infobae.com/resizer/v2/33YTBUE3OBBPVLFWGLPV32LPWE.jpg?auth=3889e84da0417e29dec70095ad833c155ddf73f4af64314531229c0aae47fc2f&smart=true&width=1920&height=1080",
     "title_en": "Closing of the Mexican oil mix of this Monday, December 07",
-    "summary_en": "Prices of Mexican oil mix are updated daily by pemex's website"
+    "summary_en": "Prices of Mexican oil mix are updated daily by pemex's website",
+    "resumen": "El cierre de la mezcla mexicana de petróleo de este lunes 7 de diciembre, con precios actualizados diariamente por la página web de Pemex."
   },
   {
     "title": "Hallan ocho hombres asesinados en Copalillo, Guerrero; las víctimas presentaban impactos de bala y huellas de tortura",
@@ -516,7 +554,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:45",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ATDMTUYEFVHKFF5XEEXEVOO4K4.jpg?auth=fe43933bd3f1de2030b4abbf5ae45b8a27c341c5ad98f9547804e7bd7cdc622c&smart=true&width=500",
     "title_en": "They found eight men killed in Copalillo, Guerrero. The victims had been hit with bullets and prints of torture.",
-    "summary_en": "At the place, according to police report, about 30 high-power high-impact rifle shells were found"
+    "summary_en": "At the place, according to police report, about 30 high-power high-impact rifle shells were found",
+    "resumen": "Hallan ocho hombres asesinados en Copalillo, Guerrero, con impactos de bala y huellas de tortura: en el lugar, según el reporte policiaco, fueron hallados unos 30 casquillos percutidos de rifles de alto poder."
   },
   {
     "title": "Indígenas tzeltales rechazan autopista Palenque-Ocosingo en Chiapas; advierten que no permitirán su construcción",
@@ -527,7 +566,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:40",
     "image": "https://www.eluniversal.com.mx/resizer/v2/GEM2STTBDZBL3A6GAGQU76UQKM.jpg?auth=f01137bb34e5a383660190b61a87ab72ba1577367e58c2bc8e93e050364ceb4f&smart=true&width=500",
     "title_en": "Tzeltales Indians Reject Palenque-Ocosingo Highway in Chiapas and Warn That They Won't Let It Building",
-    "summary_en": "The highway currently known as the Mayan Cultures Road will reduce the journey of 200 km from San Cristóbal to Palenque"
+    "summary_en": "The highway currently known as the Mayan Cultures Road will reduce the journey of 200 km from San Cristóbal to Palenque",
+    "resumen": "Indígenas tzeltales rechazan la autopista Palenque-Ocosingo en Chiapas y advierten que no permitirán su construcción: la autopista, conocida como la Ruta de las Culturas Mayas, reducirá el trayecto de 200 kilómetros entre San Cristóbal y Palenque."
   },
   {
     "title": "Boletos Cruz Azul vs Chivas; precios y dónde comprar entradas para la Final de Ida del Apertura 2026",
@@ -538,7 +578,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:40",
     "image": "https://www.eluniversal.com.mx/resizer/v2/7OTBKM7WS5E37FQH5DJFKU4VQY.jpg?auth=5a8b33ed32f9efb30a666db58c343c398278c453b1e22360d80ed5661ebdb7cf&smart=true&width=500",
     "title_en": "Blue Cross vs. Chivas tickets and prices and where to buy tickets for the Ida Final of Opening 2026",
-    "summary_en": "Know all the details about the first match between The Machine and Rojiblanca"
+    "summary_en": "Know all the details about the first match between The Machine and Rojiblanca",
+    "resumen": "Boletos Cruz Azul vs Chivas: precios y dónde comprar entradas para la Final de Ida del Apertura 2026, con todos los detalles sobre el primer partido entre La Máquina y el cuadro rojiblanco."
   },
   {
     "title": "El balance del Guadalajara en finales; así le ha ido a Chivas cada vez que disputa el título",
@@ -548,7 +589,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-07 18:37",
     "image": "https://www.eluniversal.com.mx/resizer/v2/5EIZRLJFJRGMDIBRMC4SU6RNJQ.jpg?auth=21f9e280d8a4442f386e964a85b62c2f5f009675c0c5fea7cd788735b0e2661c&smart=true&width=500",
-    "title_en": "The Guadalajara's balance at the end: so has Chivas every time his title challenges"
+    "title_en": "The Guadalajara's balance at the end: so has Chivas every time his title challenges",
+    "resumen": "El balance del Guadalajara en finales: así le ha ido a Chivas cada vez que disputa el título."
   },
   {
     "title": "Jalisco creció 1.8% y duplicó avance de economía nacional: SEDECO",
@@ -559,7 +601,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:37",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2019/03/11/66e8b152bc481.jpeg",
     "title_en": "Jalisco grew 1.8% and doubled his national economy: SEDECO",
-    "summary_en": "According to Ineg, the entity remains the fourth economy with a GDP of 1.9 billion pesos, equivalent to 7.4% of the national total."
+    "summary_en": "According to Ineg, the entity remains the fourth economy with a GDP of 1.9 billion pesos, equivalent to 7.4% of the national total.",
+    "resumen": "Jalisco creció 1.8% y duplicó el avance de la economía nacional, según SEDECO: el Inegi señala que la entidad se mantiene como la cuarta economía del país, con un PIB de 1.9 billones de pesos, equivalente a 7.4% del total nacional."
   },
   {
     "title": "Alertan por prácticas de OMA que ponen en riesgo la modernización del Aeropuerto de Monterrey",
@@ -596,7 +639,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:31",
     "image": "https://www.eluniversal.com.mx/resizer/v2/45RT6A6USVEXPBHMDORF2WLE6I.jpg?auth=6fcb2650b702ea05841aa8e4817588496a09a920c244bf5d9926eab91e8a3f26&smart=true&width=500",
     "title_en": "Maquiladoras have to pay VAT for importation and purchase of inputs.",
-    "summary_en": "The criterion derives from a contradiction of criteria and applies to virtual return operations performed under the 2012 and 2018 foreign trade rules"
+    "summary_en": "The criterion derives from a contradiction of criteria and applies to virtual return operations performed under the 2012 and 2018 foreign trade rules",
+    "resumen": "Las maquiladoras deberán pagar IVA por importación y compra de insumos: la SCJN validó ambos cobros, con un criterio que aplica a operaciones de retorno virtual realizadas bajo las reglas de comercio exterior de 2012 y 2018."
   },
   {
     "title": "Sheinbaum compara el salario mínimo de seis sexenios y contrasta los gobiernos de la transformación con los del pasado",
@@ -646,7 +690,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:28",
     "image": "https://www.eluniversal.com.mx/resizer/v2/4WFLLHRWXRHDDA7UD7Q5BPDFKY.jpg?auth=99de208a62eac6146f85dfa4ea5ba404f176ed570812e3dda7ca57a90ed5ec00&smart=true&width=500",
     "title_en": "CNDH issues recommendation to IMSS for the death of five newborns in Durango and attests to human rights violations",
-    "summary_en": "The agency attested to violations of the right to life and health and also noted that families have been affected by a lack of medical information"
+    "summary_en": "The agency attested to violations of the right to life and health and also noted that families have been affected by a lack of medical information",
+    "resumen": "La CNDH emitió una recomendación al IMSS por la muerte de cinco recién nacidos en Durango: el organismo acreditó vulneraciones al derecho a la vida y la salud, y señaló afectaciones a las familias por la falta de información médica."
   },
   {
     "title": "Ante crecimiento de Querétaro, plantean crear nuevos polos de desarrollo",
@@ -657,7 +702,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:28",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/09/24/6ab55d5d49196.png",
     "title_en": "Due to the growth of Queretaro, they propose to create new poles of development",
-    "summary_en": "At 2025, Querétaro registered 2.6 million people, increased 136.6% from 1990 and between 2020 and 2025 the population grew 10%."
+    "summary_en": "At 2025, Querétaro registered 2.6 million people, increased 136.6% from 1990 and between 2020 and 2025 the population grew 10%.",
+    "resumen": "Ante el crecimiento de Querétaro, plantean crear nuevos polos de desarrollo: al 2025, el estado registró 2.6 millones de habitantes, un aumento de 136.6% respecto a 1990, y entre 2020 y 2025 la población creció 10%."
   },
   {
     "title": "Salida de BP del mercado gasolinero fortalecería competencia a Pemex: PETROIntelligence",
@@ -668,7 +714,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:23",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/05/6ac440eb05041.jpeg",
     "title_en": "BP's output from the gas market would strengthen competition with pemex: PETROIntelligence",
-    "summary_en": "BP Mexico announced last week that it will sell its fuel business to the Mexican HR Sol, from Grupo SIMSA."
+    "summary_en": "BP Mexico announced last week that it will sell its fuel business to the Mexican HR Sol, from Grupo SIMSA.",
+    "resumen": "La salida de BP del mercado gasolinero fortalecería la competencia a Pemex, según PETROIntelligence: BP México anunció la semana pasada que venderá su negocio de combustibles a la mexicana HR Sol, de Grupo SIMSA."
   },
   {
     "title": "Gana dinero viendo videos: ¿cómo activar TikTok Bonus y qué hacer si no aparece en tu cuenta?; guía paso a paso para usuarios y requisitos",
@@ -679,7 +726,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-07 18:22",
     "image": "https://www.eluniversal.com.mx/resizer/v2/Y7YQLKT6ZFAQNNR5W3MDN2JK4A.png?auth=61019c1f37f0a461d31cd221938877919808e69fd84d3be4b882f34a30852200&smart=true&width=500",
     "title_en": "Earns money by viewing videos: how to activate TikTok Bonus and what to do if it doesn't appear in your account?; step by step guide for users and requirements",
-    "summary_en": "The short video platform has an official system of rewards in Mexico for older people"
+    "summary_en": "The short video platform has an official system of rewards in Mexico for older people",
+    "resumen": "Gana dinero viendo videos: cómo activar TikTok Bonus y qué hacer si no aparece en tu cuenta, con la guía paso a paso para usuarios y los requisitos del sistema oficial de recompensas en México para mayores de edad."
   },
   {
     "title": "Pronóstico del tipo de cambio ‘salta’ 58 centavos en Encuesta Citi: ¿En cuánto cerrará el peso en 2026?",
