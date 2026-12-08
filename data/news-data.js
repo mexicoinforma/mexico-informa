@@ -6,7 +6,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/aparecen-narcomantas-en-sinaloa-para-sheinbaum-y-el-gabinete-de-seguridad-previo-a-su-visita-acusan-proteccion-a-los-cabrera-sarabia/",
     "category": "Estados",
     "date": "2026-12-08 10:34",
-    "image": "https://www.infobae.com/resizer/v2/NWABCMWNDBAGDN5C65PGF4SJRQ.jpg?auth=16316693316bd1a4e8517ea79396ca1c0102b3f6e3b175f1391048e6bddd478a&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/NWABCMWNDBAGDN5C65PGF4SJRQ.jpg?auth=16316693316bd1a4e8517ea79396ca1c0102b3f6e3b175f1391048e6bddd478a&smart=true&width=1920&height=1080",
+    "resumen": "Aparecen narcomantas en Sinaloa para Sheinbaum y el Gabinete de Seguridad previo a su visita, en las que acusan protección a los Cabrera Sarabia: la presidenta visitará Mazatlán para encabezar la entrega de patrullas y vehículos blindados a la Policía Municipal y del Estado."
   },
   {
     "title": "Sheinbaum niega que maquiladoras tendrán que pagar doble IVA: ‘Se malinterpretó’",
@@ -27,7 +28,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/08/backstreet-boys-agrega-tercer-concierto-en-cdmx-esta-es-la-fecha-de-preventa/",
     "category": "Estados",
     "date": "2026-12-08 10:32",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/bVAj2m7XfUyAO04h-wy9ByX1l-8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/4BWFDT3KNVGLNKL3SZCAFJSRGQ.jpg"
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/bVAj2m7XfUyAO04h-wy9ByX1l-8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/4BWFDT3KNVGLNKL3SZCAFJSRGQ.jpg",
+    "resumen": "¡Everybody rock your body! Backstreet Boys confirma una tercera fecha en la CDMX: la banda llegará a la capital durante abril del próximo año con tres conciertos."
   },
   {
     "title": "De “tuvimos sexo” a “puso en riesgo mi vida”: la traición de Sean Penn a Kate del Castillo en su encuentro con El Chapo Guzmán",
@@ -36,7 +38,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/de-tuvimos-sexo-a-puso-en-riesgo-mi-vida-la-traicion-de-sean-penn-a-kate-del-castillo-en-su-encuentro-con-el-chapo-guzman/",
     "category": "Seguridad",
     "date": "2026-12-08 10:31",
-    "image": "https://www.infobae.com/resizer/v2/FKAEAKSSM5CNHH33OJCWFCGB6Y.png?auth=65828c8bdce47357d54c959f50532cd5dd70df034ee34a1065e1bcfe22525060&smart=true&width=2752&height=1536"
+    "image": "https://www.infobae.com/resizer/v2/FKAEAKSSM5CNHH33OJCWFCGB6Y.png?auth=65828c8bdce47357d54c959f50532cd5dd70df034ee34a1065e1bcfe22525060&smart=true&width=2752&height=1536",
+    "resumen": "De 'tuvimos sexo' a 'puso en riesgo mi vida': la traición de Sean Penn a Kate del Castillo en su encuentro con el Chapo Guzmán. Recientemente un Tribunal Colegiado confirmó el amparo de la actriz y su empresa como víctimas dentro de una investigación federal derivada de su encuentro de 2015 con el narcotraficante del Cártel de Sinaloa."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy martes 8 de diciembre: lluvias intensas, evento de Norte y heladas en gran parte del país",
@@ -58,7 +61,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/viaje-de-sheinbaum-a-eeuu-por-g20-depende-de-reunion-con-trump-senala-avances-en-acuerdo-comercial/",
     "category": "Política",
     "date": "2026-12-08 10:30",
-    "image": "https://www.infobae.com/resizer/v2/IXVUDDI6URBNFCPCVN2A3R45TQ.jpeg?auth=bbb5983daee9874bc8a25453bbe3060a98dd07c370e294152a65ca3bf1e3ede6&smart=true&width=2048&height=1364"
+    "image": "https://www.infobae.com/resizer/v2/IXVUDDI6URBNFCPCVN2A3R45TQ.jpeg?auth=bbb5983daee9874bc8a25453bbe3060a98dd07c370e294152a65ca3bf1e3ede6&smart=true&width=2048&height=1364",
+    "resumen": "El viaje de Sheinbaum a Estados Unidos por el G20 depende de una reunión con Trump, y señala avances en el acuerdo comercial: la cumbre se realizará en Miami el próximo 14 y 15 de diciembre."
   },
   {
     "title": "Amazon tiene a precio de remate la pantalla compacta perfecta para tu cuarto: LG Smart TV 2026 de 32 pulgadas",
@@ -67,7 +71,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.xataka.com.mx/seleccion/amazon-tiene-a-precio-remate-pantalla-compacta-perfecta-para-tu-cuarto-lg-smart-tv-2026-32-pulgadas",
     "category": "Economía",
     "date": "2026-12-08 10:30",
-    "image": ""
+    "image": "",
+    "resumen": "Amazon tiene a precio de remate la pantalla compacta perfecta para tu cuarto: la LG Smart TV AI modelo 2026 de 32 pulgadas, con un tamaño perfecto para cualquier espacio."
   },
   {
     "title": "CAMe mantienen contingencia ambiental en CDMX y Edomex: el Doble Hoy NO Circula continúa",
@@ -76,7 +81,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/contingencia-ambiental-en-cdmx-y-edomex-este-8-de-diciembre-que-autos-descansan-por-la-fase-1/",
     "category": "Estados",
     "date": "2026-12-08 10:29",
-    "image": "https://www.infobae.com/resizer/v2/PKKRL2GSMJG7BN6N4ZB2NA5QCE.png?auth=05b8b9fbaaf29f1d0197d5f6139297291fa500672152737efd356c026134adf0&smart=true&width=1280&height=853"
+    "image": "https://www.infobae.com/resizer/v2/PKKRL2GSMJG7BN6N4ZB2NA5QCE.png?auth=05b8b9fbaaf29f1d0197d5f6139297291fa500672152737efd356c026134adf0&smart=true&width=1280&height=853",
+    "resumen": "La CAMe mantiene la contingencia ambiental en la CDMX y el Edomex: el Doble Hoy No Circula continúa, y las autoridades prevén mala calidad del aire en el Valle de México y recomiendan ajustar los horarios de actividades al aire libre para reducir la exposición durante la tarde."
   },
   {
     "title": "Sheinbaum reacciona a inclusión en lista de 100 mujeres más poderosas del mundo; es un reconocimiento a todas, expresa",
@@ -85,7 +91,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-reacciona-a-inclusion-en-lista-de-100-mujeres-mas-poderosas-del-mundo-es-un-reconocimiento-a-todas-expresa/",
     "category": "Nación",
     "date": "2026-12-08 10:28",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/XDWFNNK4SZDJNN5IHZPHCVSCSY.jpg?auth=426e65ed290f465465161261ee85e0982783e0dde759930c2e7e7e0b0bb9db6d&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/XDWFNNK4SZDJNN5IHZPHCVSCSY.jpg?auth=426e65ed290f465465161261ee85e0982783e0dde759930c2e7e7e0b0bb9db6d&smart=true&width=500",
+    "resumen": "Sheinbaum reaccionó a su inclusión en la lista de 100 mujeres más poderosas del mundo: 'Es un reconocimiento a las mujeres, a todas', sostuvo la titular del Ejecutivo desde Palacio Nacional."
   },
   {
     "title": "‘Hay nepotismo en eso’: Sheinbaum ‘reprueba’ que Mariana Rodríguez busque gubernatura de Nuevo León",
@@ -94,7 +101,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.elfinanciero.com.mx/nacional/2026/12/08/hay-nepotismo-en-eso-sheinbaum-reprueba-que-mariana-rodriguez-busque-gubernatura-de-nuevo-leon/",
     "category": "Estados",
     "date": "2026-12-08 10:28",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/WJ5yH8f3ZkcMxdy-pd9cxq6KFPY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/7LVK6Z2Y7NF3PBGLTRMLFYB2SY.png"
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/WJ5yH8f3ZkcMxdy-pd9cxq6KFPY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/7LVK6Z2Y7NF3PBGLTRMLFYB2SY.png",
+    "resumen": "'Hay nepotismo en eso': Sheinbaum 'reprobó' que Mariana Rodríguez busque la gubernatura de Nuevo León y señaló que no está de acuerdo con que un familiar suceda a otro en un cargo público."
   },
   {
     "title": "¿Contaminación extenderá el Doble Hoy No Circula? Mala calidad del aire se expande en CDMX y Edomex",
@@ -115,7 +123,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/ante-falta-del-inai-sheinbaum-duda-sobre-quien-resuelve-consultas-ciudadanas-y-pide-que-ministros-transparenten-gastos-con-dinero-publico/",
     "category": "Política",
     "date": "2026-12-08 10:27",
-    "image": "https://www.infobae.com/resizer/v2/3WLAODWU5BCALDLANSHEEUM5BE.png?auth=3a2fd74078b4afdbd81c424941446ea130e399c4414d59a09888ccc2da010734&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/3WLAODWU5BCALDLANSHEEUM5BE.png?auth=3a2fd74078b4afdbd81c424941446ea130e399c4414d59a09888ccc2da010734&smart=true&width=1920&height=1080",
+    "resumen": "Ante la falta del INAI, Sheinbaum dudó sobre quién resuelve las consultas ciudadanas y pidió que los ministros transparenten sus gastos con dinero público: la mandataria no pudo responder qué institución garantiza la transparencia y pidió que la secretaria de Anticorrupción y Buen Gobierno, Raquel Buenrostro, lo aclare."
   },
   {
     "title": "\"No estamos de acuerdo en que un gobernante deje a su esposa\"; Sheinbaum rechaza registro de Mariana Rodríguez en Nuevo León",
@@ -124,7 +133,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/no-estamos-de-acuerdo-en-que-un-gobernante-deje-a-su-esposa-sheinbaum-rechaza-registro-de-mariana-rodriguez-en-nuevo-leon/",
     "category": "Estados",
     "date": "2026-12-08 10:26",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/UPNJXHPFFZG2THDFRLEKWNI4W4.jpg?auth=e0562f922ed96f333a1ce04cf987fb8c633a291092dc6eebf8ef56bb34940305&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/UPNJXHPFFZG2THDFRLEKWNI4W4.jpg?auth=e0562f922ed96f333a1ce04cf987fb8c633a291092dc6eebf8ef56bb34940305&smart=true&width=500",
+    "resumen": "'No estamos de acuerdo en que un gobernante deje a su esposa': Sheinbaum rechazó el registro de Mariana Rodríguez en Nuevo León y dijo estar en desacuerdo con que familiares directos sean sucesores de las personas en el poder."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy martes 8 de diciembre?",
@@ -145,7 +155,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/sheinbaum-arremete-contra-gobiernos-de-oposicion-por-bajo-aumento-del-salario-minimo-mexico-llego-a-estar-debajo-de-haiti/",
     "category": "Economía",
     "date": "2026-12-08 10:21",
-    "image": "https://www.infobae.com/resizer/v2/DAGJI2YAGZHDBORX6VB4XMQCDY.jpg?auth=0ba3655d0e40c552bf96f3ba534ea0b1b7f2cd38aaf4286331b37ba663c12b25&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/DAGJI2YAGZHDBORX6VB4XMQCDY.jpg?auth=0ba3655d0e40c552bf96f3ba534ea0b1b7f2cd38aaf4286331b37ba663c12b25&smart=true&width=1920&height=1080",
+    "resumen": "Sheinbaum arremetió contra los gobiernos de oposición por el bajo aumento del salario mínimo: 'México llegó a estar debajo de Haití'. La mandataria defendió el aumento al salario mínimo 2027, comparó los sexenios previos y aseguró que no hay pruebas de inflación ni de más informalidad."
   },
   {
     "title": "Continúa Fase 1 de contingencia ambiental en CDMX y Edomex; mantienen restricciones por mala calidad del aire",
@@ -154,7 +165,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/metropoli/continua-fase-1-de-contingencia-ambiental-en-cdmx-y-edomex-mantienen-restricciones-por-mala-calidad-del-aire/",
     "category": "Salud",
     "date": "2026-12-08 10:20",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/7WBZMDSDM5CPFJ24YKJCXMDPEU.jpeg?auth=74b84ad2cc6d81d3e37737c7d24ca0d7870f1bd70e5f5aa39dc9a1f9ee63b501&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/7WBZMDSDM5CPFJ24YKJCXMDPEU.jpeg?auth=74b84ad2cc6d81d3e37737c7d24ca0d7870f1bd70e5f5aa39dc9a1f9ee63b501&smart=true&width=500",
+    "resumen": "Continúa la Fase 1 de contingencia ambiental en la CDMX y el Edomex, con restricciones por la mala calidad del aire, para disminuir la exposición de la población al aire contaminado y el riesgo de afectación a su salud."
   },
   {
     "title": "Doble Hoy No Circula este martes",
@@ -164,7 +176,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-08 10:17",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b182d0cda510.webp",
-    "summary_en": "Local and federal authorities will continue monitoring the weather conditions in Mexico's Valle Metropolitan Zone and will issue an updated report at 10 a.m. on Tuesday, 8 December."
+    "summary_en": "Local and federal authorities will continue monitoring the weather conditions in Mexico's Valle Metropolitan Zone and will issue an updated report at 10 a.m. on Tuesday, 8 December.",
+    "resumen": "Doble Hoy No Circula este martes: las autoridades locales y federales continuarán con el monitoreo de las condiciones meteorológicas en la Zona Metropolitana del Valle de México y emitirán un reporte actualizado a las 10:00 horas del martes 8 de diciembre."
   },
   {
     "title": "Médicos cubanos han resuelto operatividad de muchos hospitales, afirma Sheinbaum: Gobierno promete mejor atención médica en febrero",
@@ -173,7 +186,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/medicos-cubanos-han-resuelto-operatividad-de-muchos-hospitales-afirma-sheinbaum-gobierno-promete-mejor-atencion-medica-en-febrero/",
     "category": "Salud",
     "date": "2026-12-08 10:14",
-    "image": "https://www.infobae.com/resizer/v2/2DJLQ6HAOVH2TNSM4M36N4RCKU.jpg?auth=b322bb051f7ac794687cb0e7eaaa9e060f6417ee75817f9a84713448e8b1977e&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/2DJLQ6HAOVH2TNSM4M36N4RCKU.jpg?auth=b322bb051f7ac794687cb0e7eaaa9e060f6417ee75817f9a84713448e8b1977e&smart=true&width=1920&height=1080",
+    "resumen": "Los médicos cubanos han resuelto la operatividad de muchos hospitales, afirmó Sheinbaum: la presidenta destacó que los médicos cubanos están contratados y laboran en zonas apartadas, y el Gobierno promete mejor atención médica en febrero."
   },
   {
     "title": "Gran jurado de EEUU acusa formalmente a dos líderes de Cárteles Unidos: enfrentan cadena perpetua",
@@ -182,7 +196,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/gran-jurado-de-eeuu-acusa-formalmente-a-dos-lideres-de-carteles-unidos-enfrentan-cadena-perpetua/",
     "category": "Estados",
     "date": "2026-12-08 10:11",
-    "image": "https://www.infobae.com/resizer/v2/N42NYRQUP5F5NMTK5RH277BP7Y.jpg?auth=b3953a180ee0d72d3bce5b37998c7ce39dda37d449b088f2cb6321a2d397e82c&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/N42NYRQUP5F5NMTK5RH277BP7Y.jpg?auth=b3953a180ee0d72d3bce5b37998c7ce39dda37d449b088f2cb6321a2d397e82c&smart=true&width=1920&height=1080",
+    "resumen": "Un gran jurado de Estados Unidos acusó formalmente a dos líderes de Cárteles Unidos, que enfrentan cadena perpetua: Alfonso Fernández Magallón, alias La Quiringua, detenido en Michoacán desde agosto pasado, y Alejandro Aliquín Valencia Ochoa fueron acusados de encabezar durante más de una década una red de trasiego de cocaína y metanfetamina."
   },
   {
     "title": "Sheinbaum: corresponde a FGR determinar si investiga huachicol previo a mi gobierno; pide que haya pruebas",
@@ -191,7 +206,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-corresponde-a-fgr-determinar-si-investiga-huachicol-previo-a-mi-gobierno-pide-que-haya-pruebas/",
     "category": "Política",
     "date": "2026-12-08 10:10",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/RQ5NV2BP7ZE6JDNBZ3BFBZ2F7E.jpg?auth=309d58b6ce26a573dcf81d6cc830950e186f5bd6b974e7af4911f001a8001fd1&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/RQ5NV2BP7ZE6JDNBZ3BFBZ2F7E.jpg?auth=309d58b6ce26a573dcf81d6cc830950e186f5bd6b974e7af4911f001a8001fd1&smart=true&width=500",
+    "resumen": "Sheinbaum: corresponde a la FGR determinar si investiga el huachicol previo a su gobierno y pide que haya pruebas. La Presidenta aseguró que tampoco hay alguna 'orientación' por parte de su gobierno para no investigar el delito."
   },
   {
     "title": "FGR puede investigar delitos previos por huachicol fiscal y Segalmex: Sheinbaum niega ‘contrariedad’ en indagar pasado del INE",
@@ -200,7 +216,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/fgr-puede-investigar-delitos-previos-por-huachicol-fiscal-y-segalmex-sheinbaum-niega-contrariedad-en-indagar-pasado-del-ine/",
     "category": "Seguridad",
     "date": "2026-12-08 10:10",
-    "image": "https://www.infobae.com/resizer/v2/BDUSDCSCGZGSJMY3JYNBA3RGDI.png?auth=b969318b3b9965fdb38889a8ce5775d7f6d47ad09207429a1272be053fc400ba&smart=true&width=1004&height=727"
+    "image": "https://www.infobae.com/resizer/v2/BDUSDCSCGZGSJMY3JYNBA3RGDI.png?auth=b969318b3b9965fdb38889a8ce5775d7f6d47ad09207429a1272be053fc400ba&smart=true&width=1004&height=727",
+    "resumen": "La FGR puede investigar delitos previos por huachicol fiscal y Segalmex: Sheinbaum aseguró que la Fiscalía puede indagar el huachicol fiscal de administraciones anteriores si encuentra pruebas de delitos, y negó que exista una contradicción con su postura sobre las investigaciones."
   },
   {
     "title": "Vacaciones terminan en tragedia: turista de Torreón muere en playa de Mazatlán",
@@ -209,7 +226,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/mexico/2026/12/08/vacaciones-terminan-en-tragedia-turista-de-torreon-muere-en-playa-de-mazatlan.html",
     "category": "Estados",
     "date": "2026-12-08 10:10",
-    "image": ""
+    "image": "",
+    "resumen": "Vacaciones terminan en tragedia: un turista de Torreón murió en una playa de Mazatlán. Bruno, de 36 años y originario de Torreón, Coahuila, murió ahogado en Mazatlán, Sinaloa, durante la tarde del domingo 6 de diciembre."
   },
   {
     "title": "Messi habla sobre los clubes de la Liga MX: “Son equipos grandes”",
@@ -218,7 +236,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/messi-sobre-los-clubes-de-la-liga-mx-son-equipos-grandes/",
     "category": "Deportes",
     "date": "2026-12-08 10:05",
-    "image": "https://www.infobae.com/resizer/v2/DT3OWYONSVFMVNYTW5QTKYUU54.jpg?auth=dd82cdcc82be907b29902ece4a9bf04c00454c7bf58b03c20c682fe6b8b9de6f&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/DT3OWYONSVFMVNYTW5QTKYUU54.jpg?auth=dd82cdcc82be907b29902ece4a9bf04c00454c7bf58b03c20c682fe6b8b9de6f&smart=true&width=1920&height=1080",
+    "resumen": "Messi habla sobre los clubes de la Liga MX: 'Son equipos grandes'. El astro argentino consideró que los clubes de la Liga MX tienen jerarquía."
   },
   {
     "title": "Joven jardinero es atropellado por un camión de carga en el Fracc. Ciudad Caucel de Mérida",
@@ -227,7 +246,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/merida/2026/12/08/joven-jardinero-es-atropellado-por-un-camion-de-carga-en-el-fracc-ciudad-caucel-de-merida.html",
     "category": "Estados",
     "date": "2026-12-08 10:04",
-    "image": ""
+    "image": "",
+    "resumen": "Un joven jardinero fue atropellado por un camión de carga en el Fracc. Ciudad Caucel de Mérida: el trabajador de jardinería resultó con lesiones de gravedad la mañana de este martes, mientras realizaba labores de mantenimiento en el fraccionamiento."
   },
   {
     "title": "Sector financiero en México apuesta por la transición climática",
@@ -236,7 +256,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/los-especiales/sector-financiero-mexico-apuesta-transicion-climatica-20261208-847756.html",
     "category": "Medio Ambiente",
     "date": "2026-12-08 10:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b17541d7c9dc.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b17541d7c9dc.jpeg",
+    "resumen": "El sector financiero en México apuesta por la transición climática: bancos, afores y casas de bolsa acuerdan impulsar inversiones sostenibles y medir sus impactos."
   },
   {
     "title": "Avanza plan de 120 días para mejorar IMSS e ISSSTE tras protestas: Gobierno explica ley para consolidar IMSS-Bienestar",
@@ -245,7 +266,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/avanza-plan-de-120-dias-para-mejorar-imss-e-issste-tras-protestas-gobierno-explica-ley-para-consolidar-imss-bienestar/",
     "category": "Salud",
     "date": "2026-12-08 09:58",
-    "image": "https://www.infobae.com/resizer/v2/5FQQWTT3NZEYPKSEXWUDLMETCY.jpg?auth=f6340b020c0ea98277eee10a821653e3e9ce1765408bbbcd39f277e185cb4202&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/5FQQWTT3NZEYPKSEXWUDLMETCY.jpg?auth=f6340b020c0ea98277eee10a821653e3e9ce1765408bbbcd39f277e185cb4202&smart=true&width=1920&height=1080",
+    "resumen": "Avanza el plan de 120 días para mejorar el IMSS e ISSSTE tras las protestas: los principales titulares de Salud detallaron los avances en contratación, infraestructura, equipo y digitalización, mientras el Senado analiza una reforma para garantizar atención gratuita y cero rechazos."
   },
   {
     "title": "EN VIVO | La Mañanera de la presidenta Claudia Sheinbaum hoy martes 8 de diciembre: la mandataria critica viajes en primera clase del magistrado Felipe de la Mata",
@@ -267,7 +289,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/empresas/index-evalua-impacto-decision-scjn-sobre-doble-medida-recaudatoria-maquiladoras-20261208-847877.html",
     "category": "Economía",
     "date": "2026-12-08 09:54",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/11/24/6743fee9b9b63.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/11/24/6743fee9b9b63.jpeg",
+    "resumen": "Index evalúa el impacto de la decisión de la SCJN sobre la doble medida recaudatoria a maquiladoras: el Consejo Nacional de la Industria Maquiladora y Manufacturera de Exportación informó que ha sido impulsor de la creación de la regla de operaciones virtuales y evaluará el impacto de la aprobación de la Suprema Corte."
   },
   {
     "title": "Habrá siete manifestaciones en CDMX; conoce horarios y puntos de concentración",
@@ -276,7 +299,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/metropoli/habra-siete-manifestaciones-en-cdmx-conoce-horarios-y-puntos-de-concentracion/",
     "category": "Estados",
     "date": "2026-12-08 09:53",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/M2E4AL46DJFLFOL3KLB3P3ZNNU.jpeg?auth=bfcf701307ec5b526878fc2fb2b1038dc84d01717eef25ec16e05349f79e9596&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/M2E4AL46DJFLFOL3KLB3P3ZNNU.jpeg?auth=bfcf701307ec5b526878fc2fb2b1038dc84d01717eef25ec16e05349f79e9596&smart=true&width=500",
+    "resumen": "Habrá siete manifestaciones en la CDMX: conoce horarios y puntos de concentración. Los manifestantes exigen respeto a sus derechos."
   },
   {
     "title": "Sheinbaum pide a ministros de la Corte transparentar gastos de viajes oficiales; reitera llamado a la austeridad republicana",
@@ -285,7 +309,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-reitera-llamado-a-la-austeridad-republicana-en-funcionarios-condena-uso-de-cargos-para-obtener-privilegios/",
     "category": "Política",
     "date": "2026-12-08 09:53",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/RICPDJIKLRCSLOOY3VCO5GDTMQ.jpg?auth=47d3bfd3acbc1f4480e400a8c6dac5200eefef908c35e3eea600e20326e212d7&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/RICPDJIKLRCSLOOY3VCO5GDTMQ.jpg?auth=47d3bfd3acbc1f4480e400a8c6dac5200eefef908c35e3eea600e20326e212d7&smart=true&width=500",
+    "resumen": "Sheinbaum pidió a los ministros de la Corte transparentar los gastos de viajes oficiales y reiteró el llamado a la austeridad republicana: la Presidenta expresó que el recurso público no debe utilizarse para privilegios."
   },
   {
     "title": "¿La flor de nochebuena se puede comer? Lo que debes saber antes de llevarla a la cocina",
@@ -294,7 +319,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/bistronomie/flor-nochebuena-comer-debes-llevarla-cocina-20261208-847875.html",
     "category": "Economía",
     "date": "2026-12-08 09:53",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/23/694af076e26c9.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/23/694af076e26c9.jpeg",
+    "resumen": "¿La flor de nochebuena se puede comer? Aunque su toxicidad es menor de lo que popularmente se cree, la flor de nochebuena no está recomendada para el consumo humano, e investigadores mexicanos han estudiado su potencial alimentario."
   },
   {
     "title": "Defensa de los Farías pide a Sheinbaum intervenir para que Ojeda comparezca por huachicol fiscal; será en calidad de testigo, dice",
@@ -303,7 +329,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/defensa-de-los-farias-pide-a-sheinbaum-intervenir-para-que-ojeda-comparezca-por-huachicol-fiscal-sera-en-calidad-de-testigo-dice/",
     "category": "Ciencia",
     "date": "2026-12-08 09:52",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/IJWDFQBKQRDSZFQTULPKREEA2I.jpg?auth=44538ca5cff493074c660af26c8658de753f2303f21fb5188cf50ae03f91169b&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/IJWDFQBKQRDSZFQTULPKREEA2I.jpg?auth=44538ca5cff493074c660af26c8658de753f2303f21fb5188cf50ae03f91169b&smart=true&width=500",
+    "resumen": "La defensa de los Farías pide a Sheinbaum intervenir para que Ojeda comparezca por huachicol fiscal, en calidad de testigo: el abogado de los hermanos Farías alista un oficio dirigido a la Presidenta para que el exsecretario de Marina comparezca en relación a la investigación."
   },
   {
     "title": "Mon Laferte, Kenia Os y Yuridia: las mujeres más escuchadas en Spotify México en 2026",
@@ -312,7 +339,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/mon-laferte-kenia-os-y-yuridia-las-mujeres-mas-escuchadas-en-spotify-mexico-en-2026/",
     "category": "Nación",
     "date": "2026-12-08 09:51",
-    "image": "https://www.infobae.com/resizer/v2/HXI66UB66ZBIDIZ4EFWJTS7VIE.png?auth=c4f31adccd58af71351af41f028c7985b8e27948e3068fd340e8e68838ac8d53&smart=true&width=1536&height=1024"
+    "image": "https://www.infobae.com/resizer/v2/HXI66UB66ZBIDIZ4EFWJTS7VIE.png?auth=c4f31adccd58af71351af41f028c7985b8e27948e3068fd340e8e68838ac8d53&smart=true&width=1536&height=1024",
+    "resumen": "Mon Laferte, Kenia Os y Yuridia: las mujeres más escuchadas en Spotify México en 2026. El Wrapped de Spotify coloca a Mon Laferte al frente del ranking nacional, mientras Kenia Os y Yuridia consolidan su presencia en los escenarios más grandes de México."
   },
   {
     "title": "Alexandria Ocasio-Cortez se baja de la ‘carrera’ por la Casa Blanca; buscará el Senado en 2028",
@@ -321,7 +349,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.elfinanciero.com.mx/mundo/2026/12/08/alexandria-ocasio-cortez-congresista-democrata-anuncia-su-candidatura-al-senado-de-eu-para-2028/",
     "category": "Política",
     "date": "2026-12-08 09:49",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/wR6WHibyflqAMT2-x6yYYQYZpqU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/N2IGO7NXSRDGXJF7PGETVPAAQE.jpg"
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/wR6WHibyflqAMT2-x6yYYQYZpqU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/N2IGO7NXSRDGXJF7PGETVPAAQE.jpg",
+    "resumen": "Alexandria Ocasio-Cortez se baja de la 'carrera' por la Casa Blanca y buscará el Senado en 2028: la demócrata anunció este martes que presentará su candidatura al Senado por el estado de Nueva York en 2028 tras varios días de especulaciones."
   },
   {
     "title": "Graciela Domínguez pide cambiar la narrativa de seguridad en Sinaloa; promete aumento del 25% al salario de los policías en 2027",
@@ -330,7 +359,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/estados/graciela-dominguez-pide-cambiar-la-narrativa-de-seguridad-en-sinaloa-promete-aumento-del-25-al-salario-de-los-policias-en-2027/",
     "category": "Tecnología",
     "date": "2026-12-08 09:48",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/FMIJFC3OUFFGFMECMETLUMW25Q.jpg?auth=f7345a2b7e0447fa294ddc605effd2e6392c0f0738b0cf18aafb16c598713195&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/FMIJFC3OUFFGFMECMETLUMW25Q.jpg?auth=f7345a2b7e0447fa294ddc605effd2e6392c0f0738b0cf18aafb16c598713195&smart=true&width=500",
+    "resumen": "Graciela Domínguez pide cambiar la narrativa de seguridad en Sinaloa y promete un aumento del 25% al salario de los policías en 2027: la mandataria estatal interina citó que con el plan Sinaloa de Pacificación y Bienestar se consolidaría el equipamiento y la tecnología en materia de seguridad."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy martes 8 de diciembre: transportistas cierran Av. Insurgentes y Eje 2 Norte",
@@ -352,7 +382,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/exhiben-a-presunta-trabajadora-de-cfe-por-rociar-gas-pimienta-a-un-cachorro-en-torreon-la-duena-la-confronto/",
     "category": "Nación",
     "date": "2026-12-08 09:44",
-    "image": "https://www.infobae.com/resizer/v2/WJ3VFUGQ7NEWPKY3V6PPIBCNXE.jpg?auth=40c100060ff77c12ecb55d293b8cb5e63eac1d68a4b0f67396e88c53a97d1690&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/WJ3VFUGQ7NEWPKY3V6PPIBCNXE.jpg?auth=40c100060ff77c12ecb55d293b8cb5e63eac1d68a4b0f67396e88c53a97d1690&smart=true&width=1920&height=1080",
+    "resumen": "Exhiben a una presunta trabajadora de la CFE por rociar gas pimienta a un cachorro en Torreón: la propietaria del perro cuestionó a la trabajadora por utilizar el aerosol contra su mascota, mientras la discusión quedó registrada en una grabación viral."
   },
   {
     "title": "DEA documentó una red del Cártel de Sinaloa en Kansas que distribuía fentanilo y metanfetamina: su líder recibió 19 años de prisión",
@@ -361,7 +392,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/cartel-de-sinaloa-controlaba-una-red-de-fentanilo-y-metanfetamina-en-kansas-revela-una-investigacion-de-la-dea-hay-15-sentenciados/",
     "category": "Seguridad",
     "date": "2026-12-08 09:44",
-    "image": "https://www.infobae.com/resizer/v2/VA7Q4U6FCFHKVFCXUMTO3YHCEE.png?auth=909f18edf9d7cdf25f6f1cd1d05a5f0b6df6cea9c5a44aaa836c125ff17cafb1&smart=true&width=2752&height=1536"
+    "image": "https://www.infobae.com/resizer/v2/VA7Q4U6FCFHKVFCXUMTO3YHCEE.png?auth=909f18edf9d7cdf25f6f1cd1d05a5f0b6df6cea9c5a44aaa836c125ff17cafb1&smart=true&width=2752&height=1536",
+    "resumen": "La DEA documentó una red del Cártel de Sinaloa en Kansas que distribuía fentanilo y metanfetamina: su líder, Euriel Talavera, fue condenado a 19 años de prisión, y otros 14 acusados se declararon culpables de delitos relacionados con el tráfico de drogas, armas y lavado de dinero."
   },
   {
     "title": "Bolsa mexicana avanza tras racha de tres caídas; Grupo Carso lidera las ganancias",
@@ -370,7 +402,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/mercados/bolsa-mexicana-avanza-racha-tres-caidas-grupo-carso-lidera-ganancias-20261208-847874.html",
     "category": "Economía",
     "date": "2026-12-08 09:42",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2026/07/06/6a4c6cfaa3f86.r_d.1389-926-0.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2026/07/06/6a4c6cfaa3f86.r_d.1389-926-0.jpeg",
+    "resumen": "La Bolsa mexicana avanza tras una racha de tres caídas y Grupo Carso lidera las ganancias: los índices suben tras tres jornadas consecutivas con pérdidas, en un mercado en espera del último anuncio de la Reserva Federal en este año."
   },
   {
     "title": "México recuperó casi 14 mil bienes culturales en nueve años, reporta UNESCO",
@@ -379,7 +412,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/mexico-recupero-casi-14-mil-bienes-culturales-en-nueve-anos-reporta-unesco/",
     "category": "Nación",
     "date": "2026-12-08 09:40",
-    "image": "https://www.infobae.com/resizer/v2/4WQHFXTDQZBUDIZ6ZGKDITGSTE.jpg?auth=6d39d6acdbad998672e804bfcd95c52dcdde40e80668488cf17e2da671de66eb&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/4WQHFXTDQZBUDIZ6ZGKDITGSTE.jpg?auth=6d39d6acdbad998672e804bfcd95c52dcdde40e80668488cf17e2da671de66eb&smart=true&width=1920&height=1080",
+    "resumen": "México recuperó casi 14 mil bienes culturales en nueve años, reporta la UNESCO: el organismo internacional destacó las estrategias mexicanas para localizar piezas, gestionar su retorno y combatir el tráfico ilícito de objetos históricos y arqueológicos."
   },
   {
     "title": "Golpe al trasiego México-EEUU: vinculan a proceso a El Pancho, presunto operador de armas y drogas detenido en Cancún",
@@ -388,7 +422,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/golpe-al-trasiego-mexico-eeuu-vinculan-a-proceso-a-el-pancho-presunto-operador-de-armas-y-drogas-detenido-en-cancun/",
     "category": "Estados",
     "date": "2026-12-08 09:39",
-    "image": "https://www.infobae.com/resizer/v2/LPZSYH2UBFHCBGAZX55J7LQ6KU.png?auth=072627b09cb4b969dfbc7b11edf440e3d3dcef91d4fdc025f2a5be909f16c47c&smart=true&width=2752&height=1536"
+    "image": "https://www.infobae.com/resizer/v2/LPZSYH2UBFHCBGAZX55J7LQ6KU.png?auth=072627b09cb4b969dfbc7b11edf440e3d3dcef91d4fdc025f2a5be909f16c47c&smart=true&width=2752&height=1536",
+    "resumen": "Golpe al trasiego México-Estados Unidos: vinculan a proceso a El Pancho, presunto operador de armas y drogas detenido en Cancún. Un juez de control dictó prisión preventiva oficiosa contra Francisco Gerardo Chapa Durán y/o Manuel González Vázquez, capturado en flagrancia durante un cateo de la FEMDO, la Marina y la SSPC en Quintana Roo."
   },
   {
     "title": "Crecen atrocidades en México con agresiones en el cráneo y violencia sexual: mujeres son víctimas en 7 de cada 10 casos",
@@ -397,7 +432,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/crecen-atrocidades-en-mexico-con-agresiones-en-el-craneo-y-violencia-sexual-mujeres-son-victimas-en-7-de-cada-10-casos/",
     "category": "Seguridad",
     "date": "2026-12-08 09:34",
-    "image": "https://www.infobae.com/resizer/v2/VFKFOU2HTNGRBE3WVFQ5ENJ5BE.jpg?auth=71906648536b4de381704b5d4dcf0d8b062b83fbd87594a11490c4b817c97885&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/VFKFOU2HTNGRBE3WVFQ5ENJ5BE.jpg?auth=71906648536b4de381704b5d4dcf0d8b062b83fbd87594a11490c4b817c97885&smart=true&width=1920&height=1080",
+    "resumen": "Crecen las atrocidades en México con agresiones en el cráneo y violencia sexual: las mujeres son víctimas en 7 de cada 10 casos. Un informe de Data Cívica revela que pese a los anuncios de reducción de homicidios, la violencia se ha vuelto más machista y brutal en el país."
   },
   {
     "title": "Horarios y canales para ver EN VIVO el debut de Toluca en la Copa Intercontinental; este miércoles en Qatar",
@@ -406,7 +442,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/deportes/horarios-y-canales-para-ver-en-vivo-el-debut-de-toluca-en-la-copa-intercontinental-este-miercoles-en-qatar/",
     "category": "Nación",
     "date": "2026-12-08 09:32",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/2KO6VZJSIVFGZK6CO26RYBNQWU.jpg?auth=5892c7aef735e56120a8d79e43ec538407503ec40da6161505cf61f0e8fbd264&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/2KO6VZJSIVFGZK6CO26RYBNQWU.jpg?auth=5892c7aef735e56120a8d79e43ec538407503ec40da6161505cf61f0e8fbd264&smart=true&width=500",
+    "resumen": "Horarios y canales para ver en vivo el debut de Toluca en la Copa Intercontinental, este miércoles en Qatar."
   },
   {
     "title": "Solo 2 de cada 100 alojamientos de Airbnb en CDMX están registrados: la regulación sigue sin despegar",
@@ -415,7 +452,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.xataka.com.mx/aplicaciones/solo-2-cada-100-alojamientos-airbnb-cdmx-estan-registrados-regulacion-sigue-despegar",
     "category": "Estados",
     "date": "2026-12-08 09:32",
-    "image": ""
+    "image": "",
+    "resumen": "Solo 2 de cada 100 alojamientos de Airbnb en la CDMX están registrados: la regulación sigue sin despegar. El registro de alojamientos turísticos temporales sigue lejos de cubrir la oferta que busca vigilar el Gobierno: al 3 de noviembre, el padrón contabilizaba 650 inmuebles."
   },
   {
     "title": "Papá de Christian Nodal se queda con el nombre artístico del cantante hasta 2031",
@@ -424,7 +462,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/espectaculos/farandula/2026/12/08/papa-de-christian-nodal-se-queda-con-el-nombre-artistico-del-cantante-hasta-2031.html",
     "category": "Estados",
     "date": "2026-12-08 09:32",
-    "image": ""
+    "image": "",
+    "resumen": "El papá de Christian Nodal se queda con el nombre artístico del cantante hasta 2031: la disputa legal entre Christian Nodal y su padre, Jesús Jaime González Terrazas, se ha intensificado todavía más."
   },
   {
     "title": "\"Que ninguna historia de abuso quede en el silencio\"; Secretaría de las Mujeres ofrece apoyo institucional a Ximena Santaolalla",
@@ -433,7 +472,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/que-ninguna-historia-de-abuso-quede-en-el-silencio-secretaria-de-las-mujeres-ofrece-apoyo-institucional-a-ximena-santaolalla/",
     "category": "Nación",
     "date": "2026-12-08 09:29",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/K6AZ4PK6YFAUJPWOXKEMVNPIJ4.jpg?auth=6f4d3ab63c74ceba07695efb9f14d1e164b62cc199ade0584de2f42611419baa&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/K6AZ4PK6YFAUJPWOXKEMVNPIJ4.jpg?auth=6f4d3ab63c74ceba07695efb9f14d1e164b62cc199ade0584de2f42611419baa&smart=true&width=500",
+    "resumen": "'Que ninguna historia de abuso quede en el silencio': la Secretaría de las Mujeres ofrece apoyo institucional a Ximena Santaolalla. Laura Itzel Castillo, titular de la dependencia, refrendó a la autora el compromiso de acompañarla en el ejercicio de sus derechos."
   },
   {
     "title": "Claudia Sheinbaum entregará patrullas en Mazatlán, Sinaloa",
@@ -442,7 +482,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/mexico/2026/12/08/claudia-sheinbaum-entregara-patrullas-en-mazatlan-sinaloa.html",
     "category": "Estados",
     "date": "2026-12-08 09:26",
-    "image": ""
+    "image": "",
+    "resumen": "Claudia Sheinbaum entregará patrullas en Mazatlán, Sinaloa: durante su conferencia de prensa matutina, la presidenta informó que la tarde de este martes entregará patrullas en Mazatlán como parte de la estrategia de seguridad."
   },
   {
     "title": "Horario para ver las nevadas en Plaza Mítikah en CDMX",
@@ -451,7 +492,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/destinos/horario-para-ver-las-nevadas-en-plaza-mitikah-en-cdmx/",
     "category": "Estados",
     "date": "2026-12-08 09:23",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/KPUMTOYGCJGCPPINRCE4U57BR4.png?auth=eee3f94bb7ab76cef3f3789c5f839dd228306d2bb0986e6b105b30eb4c875e28&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/KPUMTOYGCJGCPPINRCE4U57BR4.png?auth=eee3f94bb7ab76cef3f3789c5f839dd228306d2bb0986e6b105b30eb4c875e28&smart=true&width=500",
+    "resumen": "Horario para ver las nevadas en Plaza Mítikah en la CDMX: ¡aprovecha esa salida en familia! Plaza Mítikah se llena de nieve con estos shows de acceso gratis."
   },
   {
     "title": "Abogados de los Farías Laguna solicitarán a Sheinbaum que Rafael Ojeda comparezca por caso de huachicol fiscal",
@@ -460,7 +502,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/abogados-de-los-farias-laguna-solicitan-a-sheinbaum-que-rafael-ojeda-comparezca-por-caso-de-huachicol-fiscal/",
     "category": "Nación",
     "date": "2026-12-08 09:18",
-    "image": "https://www.infobae.com/resizer/v2/DWMW2J2HMZDKXDJAZW7ZWME3UM.jpg?auth=f740ba64515d1010fed1ddace3b9993bdaa598ee9cae189ccc021d7a3ddada4f&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/DWMW2J2HMZDKXDJAZW7ZWME3UM.jpg?auth=f740ba64515d1010fed1ddace3b9993bdaa598ee9cae189ccc021d7a3ddada4f&smart=true&width=1920&height=1080",
+    "resumen": "Los abogados de los Farías Laguna solicitarán a Sheinbaum que Rafael Ojeda comparezca por el caso de huachicol fiscal: el despacho que encabeza la defensa de los sobrinos del exfuncionario acusó que la corporación y la FGR se niegan a localizarlo para que rinda su declaración."
   },
   {
     "title": "Así estará el clima hoy en la CDMX; se prevé ambiente cálido por la tarde",
@@ -469,7 +512,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/metropoli/asi-estara-el-clima-hoy-en-la-cdmx-se-preve-ambiente-calido-por-la-tarde/",
     "category": "Medio Ambiente",
     "date": "2026-12-08 09:11",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/64PADRZOTBEVBOANFYH5CLYVBM.jpg?auth=6850dce0402a7d476d740412d245b953a5d42fd8a54d2a6cc2331816b5d2460a&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/64PADRZOTBEVBOANFYH5CLYVBM.jpg?auth=6850dce0402a7d476d740412d245b953a5d42fd8a54d2a6cc2331816b5d2460a&smart=true&width=500",
+    "resumen": "Así estará el clima hoy en la CDMX: se prevé ambiente cálido por la tarde, con temperaturas de hasta 11 grados Celsius durante la mañana y una máxima de 24 grados por la tarde, según Protección Civil."
   },
   {
     "title": "Peso mexicano perfila cuarta caída consecutiva frente al dólar en espera del anuncio de la Fed",
@@ -478,7 +522,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/mercados/precio-dolar-hoy-8-diciembre-2026-cuanto-cotiza-20261208-847868.html",
     "category": "Economía",
     "date": "2026-12-08 09:09",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/25/6b0712e267e11.webp"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/25/6b0712e267e11.webp",
+    "resumen": "El peso mexicano perfila su cuarta caída consecutiva frente al dólar en espera del anuncio de la Fed: el peso cae mientras el dólar recupera terreno tras dos sesiones con retrocesos, en el comienzo de la reunión de dos días de la Reserva Federal."
   },
   {
     "title": "Humo de leña, un riesgo cotidiano en las cocinas de Yucatán",
@@ -487,7 +532,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/merida/2026/12/08/humo-de-lena-un-riesgo-cotidiano-en-las-cocinas-de-yucatan.html",
     "category": "Estados",
     "date": "2026-12-08 09:09",
-    "image": ""
+    "image": "",
+    "resumen": "Humo de leña, un riesgo cotidiano en las cocinas de Yucatán: al llegar la hora del almuerzo, en pocos segundos, los ojos empiezan a arder en una cocina de Pixyah, por el humo del fogón de leña."
   },
   {
     "title": "Arranca registro de la Tarjeta Rosa para mujeres de 25 a 48 años: cómo inscribirse para recibir 6 mil pesos",
@@ -496,7 +542,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/arranca-registro-de-la-tarjeta-rosa-para-mujeres-de-25-a-48-anos-como-inscribirse-para-recibir-6-mil-pesos/",
     "category": "Nación",
     "date": "2026-12-08 09:08",
-    "image": "https://www.infobae.com/resizer/v2/XHXAWYPLZ5CBBK36V5ICW3M5SU.png?auth=45bdcdbee00f3e09d0a70602e242101b51dd62f3ab25f0341827eee87c3cf4ee&smart=true&width=2752&height=1536"
+    "image": "https://www.infobae.com/resizer/v2/XHXAWYPLZ5CBBK36V5ICW3M5SU.png?auth=45bdcdbee00f3e09d0a70602e242101b51dd62f3ab25f0341827eee87c3cf4ee&smart=true&width=2752&height=1536",
+    "resumen": "Arranca el registro de la Tarjeta Rosa para mujeres de 25 a 48 años: cómo inscribirse para recibir 6 mil pesos. El trámite es en línea, gratuito y cierra el 31 de diciembre."
   },
   {
     "title": "Salario mínimo: la vez que Peña Nieto celebró un aumento de 8 pesos y aseguró que “No era un ajuste menor”",
@@ -505,7 +552,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/08/salario-minimo-la-vez-que-pena-nieto-celebro-un-aumento-de-8-pesos-y-aseguro-que-no-era-un-ajuste-menor/",
     "category": "Economía",
     "date": "2026-12-08 09:06",
-    "image": "https://www.infobae.com/resizer/v2/HF6U6SY6WNAJRCQEV2JVH7GEGY.jpg?auth=b130043c813d1d77370ed33d42df21c410be7d4a76b8013bc5df8c6a24bfafaf&smart=true&width=2350&height=1679"
+    "image": "https://www.infobae.com/resizer/v2/HF6U6SY6WNAJRCQEV2JVH7GEGY.jpg?auth=b130043c813d1d77370ed33d42df21c410be7d4a76b8013bc5df8c6a24bfafaf&smart=true&width=2350&height=1679",
+    "resumen": "Salario mínimo: la vez que Peña Nieto celebró un aumento de 8 pesos y aseguró que 'No era un ajuste menor'. La decisión de Enrique Peña Nieto elevó la remuneración de $80.04 a $88.36, con 10.4%, mientras la administración actual proyecta una recuperación real acumulada de 173% desde 2018 al descontar la inflación."
   },
   {
     "title": "Corredores logísticos del Valle de México redefinen el valor del suelo industrial",
@@ -514,7 +562,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/econohabitat/corredores-logisticos-valle-mexico-redefinen-valor-suelo-industrial-20261208-847808.html",
     "category": "Economía",
     "date": "2026-12-08 09:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/10/08/6705f9978bbfe.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/10/08/6705f9978bbfe.jpeg",
+    "resumen": "Los corredores logísticos del Valle de México redefinen el valor del suelo industrial: la expansión hacia el AIFA atrae inversiones, pero la disponibilidad de agua, energía, infraestructura y permisos determina la viabilidad de los terrenos para uso industrial."
   },
   {
     "title": "10 cantinas de la CDMX para comer rico, brindar y despedir el año entre amigos",
@@ -523,7 +572,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/bistronomie/10-cantinas-cdmx-comer-rico-brindar-despedir-ano-amigos-20261208-847709.html",
     "category": "Estados",
     "date": "2026-12-08 09:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b171a1f69471.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b171a1f69471.jpeg",
+    "resumen": "10 cantinas de la CDMX para comer rico, brindar y despedir el año entre amigos: del brindis de la oficina a la última comida entre amigos, estas cantinas reúnen cocina de sazón casero, botanas para compartir y barras con historia."
   },
   {
     "title": "Tu tele Samsung ahora puede tener Instagram: así funciona la aplicación para ver Reels y Stories",
@@ -532,7 +582,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.xataka.com.mx/territorio-samsung-mexico/instagram-llega-a-televisores-samsung-puedes-ver-reels-pantalla-grande",
     "category": "Tecnología",
     "date": "2026-12-08 09:00",
-    "image": ""
+    "image": "",
+    "resumen": "Tu tele Samsung ahora puede tener Instagram: así funciona la aplicación para ver Reels y Stories. Es oficial: Instagram for TV llega a los televisores de Samsung en México, con una aplicación para pantallas para ver contenido."
   },
   {
     "title": "Exportaciones e Inversión Extranjera consolidan el crecimiento económico de San Luis Potosí",
@@ -541,7 +592,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/politica/exportaciones-e-inversion-extranjera-consolidan-crecimiento-economico-san-luis-potosi-20261208-847870.html",
     "category": "Estados",
     "date": "2026-12-08 08:58",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b181acd6f307.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b181acd6f307.jpeg",
+    "resumen": "Las exportaciones y la inversión extranjera consolidan el crecimiento económico de San Luis Potosí: la Secretaría General de Gobierno destacó que las condiciones de seguridad, gobernabilidad y paz social han generado confianza para la llegada de nuevas inversiones y oportunidades de desarrollo."
   },
   {
     "title": "Lionel Messi alaba el nivel de la Liga MX; \"Son equipos grandes\"",
@@ -550,7 +602,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/deportes/lionel-messi-alaba-el-nivel-de-la-liga-mx-son-equipos-grandes/",
     "category": "Deportes",
     "date": "2026-12-08 08:57",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/P4JPNQHNFZBJLFW6ONYNJD3H4A.jpg?auth=48c2f9d29f2f8e21b23d55f92beb8fe91f1d1a100d9639509b42dcc66979f3c0&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/P4JPNQHNFZBJLFW6ONYNJD3H4A.jpg?auth=48c2f9d29f2f8e21b23d55f92beb8fe91f1d1a100d9639509b42dcc66979f3c0&smart=true&width=500",
+    "resumen": "Lionel Messi alaba el nivel de la Liga MX: 'Son equipos grandes'."
   },
   {
     "title": "Changan Eado Plus HEV 2027 llega a México: un híbrido que rebasa por poco los 500,000 pesos",
@@ -559,7 +612,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/autos/changan-eado-plus-hev-2027-precio-mexico-20261208-847867.html",
     "category": "Economía",
     "date": "2026-12-08 08:54",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b1819cde581a.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b1819cde581a.jpeg",
+    "resumen": "El Changan Eado Plus HEV 2027 llega a México: un híbrido que rebasa por poco los 500,000 pesos. El sedán híbrido estrena facelift y llega con mucho más equipo de conectividad, confort y asistencias a la conducción."
   },
   {
     "title": "Maldita Vecindad celebrará su tradicional posada con dos conciertos en CDMX: fecha, lugar y dónde comprar boletos",
