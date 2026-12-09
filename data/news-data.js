@@ -8,7 +8,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:38",
     "image": "https://www.infobae.com/resizer/v2/PZIK2FHP2BE4PLEEOVGIL6PCOI.jpg?auth=732939f6e326ec25ad912e5393216dbea99eb6b311ce109b627b43037ff901e5&smart=true&width=1920&height=1080",
     "title_en": "EN VIVO) 124; Climate CDMX and rest of Mexico today Wednesday 9 December: cold front 11 hits with heavy rain and frosted",
-    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country"
+    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country",
+    "resumen": "En vivo: clima en la CDMX y el resto de México hoy miércoles 9 de diciembre, con el frente frío 11 golpeando con lluvias intensas y heladas. Consulta en tiempo real actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en el país."
   },
   {
     "title": "Volkswagen ofrece hasta 54 mil dólares para incentivar bajas voluntarias; pretende eliminar más de 7 mil puestos en Alemania",
@@ -19,7 +20,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:34",
     "image": "https://www.eluniversal.com.mx/resizer/v2/O6ECMHVLENCVVDQFWBAVXVPDSU.jpg?auth=99d7e6402038a7d129c9ef184f7028476ff5d74679adccba7ff2ccf37e884491&smart=true&width=500",
     "title_en": "Volkswagen offers up to $54 million to encourage voluntary casualties and aims at eliminating more than 7,000 jobs in Germany",
-    "summary_en": "The amount of compensation will depend on salary and seniority"
+    "summary_en": "The amount of compensation will depend on salary and seniority",
+    "resumen": "Volkswagen ofrece hasta 54 mil dólares para incentivar bajas voluntarias y pretende eliminar más de 7 mil puestos en Alemania: el importe de las indemnizaciones dependerá del salario y la antigüedad."
   },
   {
     "title": "El lugar secreto de León donde Madero llamó a la Revolución, cantó Ángela Peralta y luchó El Santo",
@@ -30,7 +32,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:33",
     "image": "https://www.infobae.com/resizer/v2/YDEOBMY4HJARNJ76LLZAHSNOWY.jpg?auth=264a5836ef401c102ab8e73ca05e5891accdc6bf39bc5ce7d6ca15742016b694&smart=true&width=900&height=600",
     "title_en": "The secret place of Lion where Madero called the revolution, Angela Peralta sang and fought The Holy",
-    "summary_en": "A closet with a wedding dress, children's drawings and old shoes today welcomes those who cross this Guanajuato estate, whose central track was stage of shows for more than two centuries"
+    "summary_en": "A closet with a wedding dress, children's drawings and old shoes today welcomes those who cross this Guanajuato estate, whose central track was stage of shows for more than two centuries",
+    "resumen": "El lugar secreto de León donde Madero llamó a la Revolución, cantó Ángela Peralta y luchó El Santo: un ropero con un vestido de novia, dibujos infantiles y viejas botas recibe hoy a quienes cruzan esta finca de Guanajuato, cuya pista central fue escenario de espectáculos durante más de dos siglos."
   },
   {
     "title": "Suprema Corte justifica ocultar información sobre viajes de ministros, argumenta riesgos en seguridad",
@@ -40,7 +43,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-09 08:32",
     "image": "https://www.infobae.com/resizer/v2/YIYK6LWXW5EOHO347Z44VM7GZY.jpg?auth=c62fc16dfbe3f9cb0bdbc07f395fe0ba710b2edaac5cbfeb5e37abccc95de760&smart=true&width=1920&height=1080",
-    "title_en": "Supreme Court justifies concealing information about ministers' travel, argues security risks"
+    "title_en": "Supreme Court justifies concealing information about ministers' travel, argues security risks",
+    "resumen": "La Suprema Corte justificó ocultar información sobre los viajes de ministros y argumentó riesgos en seguridad."
   },
   {
     "title": "EN VIVO | La Mañanera de la presidenta Claudia Sheinbaum hoy miércoles 9 de diciembre: en noviembre se registraron 42.2 homicidios al día",
@@ -51,7 +55,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:31",
     "image": "https://www.infobae.com/resizer/v2/2P3QOOIF6ZGBDNPSNFEPAA45YI.jpg?auth=94d7828240ab296add96a4890a8f27b1dd5f23d2dd9650720f150dc4e422c94b&smart=true&width=1920&height=1080",
     "title_en": "_",
-    "summary_en": "The Mexican Mandataria reports about issues of national and international relevance and answers questions from the press at his conference"
+    "summary_en": "The Mexican Mandataria reports about issues of national and international relevance and answers questions from the press at his conference",
+    "resumen": "En vivo: La Mañanera de la presidenta Claudia Sheinbaum hoy miércoles 9 de diciembre. La mandataria informa sobre temas de relevancia nacional e internacional y responde a preguntas de la prensa en su conferencia."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy miércoles 9 de diciembre",
@@ -62,7 +67,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:30",
     "image": "https://www.infobae.com/resizer/v2/MFQGLJ56TJFDJCUWKB5PUEG24E.jpg?auth=294926f8b96a468f1606901dfbd8ae473316266570877c6372c567c25437c125&smart=true&width=1920&height=1080",
     "title_en": "_",
-    "summary_en": "Keep up with real-time information about occurring in the Valle de México"
+    "summary_en": "Keep up with real-time information about occurring in the Valle de México",
+    "resumen": "En vivo: bloqueos, accidentes y manifestaciones hoy miércoles 9 de diciembre. Mantente informado en tiempo real sobre el acontecer en el Valle de México."
   },
   {
     "title": "México se prepara para una nueva era de pagos digitales: negocios enfrentarán desafíos tecnológicos en 2027",
@@ -73,7 +79,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:30",
     "image": "https://www.infobae.com/resizer/v2/OACQCFKESBET5GKLFY5E7U3ZE4.jpg?auth=a6e370819da0309eba9ec19a68b0c4372398f3409bbccaa9dba9a754c51ce2b4&smart=true&width=1920&height=1080",
     "title_en": "Mexico prepares for a new age of digital payments: businesses will face technological challenges by 2027",
-    "summary_en": "One of the factors that will accelerate this transition is the provision of the Finance Secretariat, published in the Official Journal of the Federation on 27 November 2026."
+    "summary_en": "One of the factors that will accelerate this transition is the provision of the Finance Secretariat, published in the Official Journal of the Federation on 27 November 2026.",
+    "resumen": "México se prepara para una nueva era de pagos digitales y los negocios enfrentarán desafíos tecnológicos en 2027: uno de los factores que acelerará esta transición es la disposición de la Secretaría de Hacienda, publicada en el Diario Oficial de la Federación el 27 de noviembre de 2026."
   },
   {
     "title": "¿Se arrepiente? Presidente de la FIA rompe el silencio tras comparar la seguridad de México y Brasil con la de Qatar",
@@ -84,7 +91,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:27",
     "image": "https://www.infobae.com/resizer/v2/QMZLLTNSKJCXDBYES6M2DKLHN4.JPG?auth=19bb1de9cdf5c4936c1f8ca2e63cb5fe1533cb0a811217ca76be5094afd6221f&smart=true&width=1757&height=988",
     "title_en": "Do you regret that? FIA President breaks his silence after comparing Mexico and Brazil's security with Qatar's",
-    "summary_en": "Mohammed Ben Sulayem explained his statements and responded to his comments after his conversation with George Russell and Lando Norris"
+    "summary_en": "Mohammed Ben Sulayem explained his statements and responded to his comments after his conversation with George Russell and Lando Norris",
+    "resumen": "¿Se arrepiente? El presidente de la FIA rompió el silencio tras comparar la seguridad de México y Brasil con la de Qatar: Mohammed Ben Sulayem explicó el sentido de sus declaraciones y respondió a las críticas que surgieron tras su conversación con George Russell y Lando Norris."
   },
   {
     "title": "‘Nos va a ayudar muchísimo’: Sheinbaum inaugura el nuevo C4 carretero",
@@ -95,7 +103,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:25",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/9-4qzX_X7dapZ0oAZtoIP1Txw3c=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/RKUK7DY3PNEUDFWYS7QITXJOLM.jpg",
     "title_en": "'lt's going to help us a lot ': Sheinbaum inaugurates the new C4 Reel",
-    "summary_en": "The \"Faithful Detector\" section was introduced at President Sheinbaum's morning conference."
+    "summary_en": "The \"Faithful Detector\" section was introduced at President Sheinbaum's morning conference.",
+    "resumen": "'Nos va a ayudar muchísimo': Sheinbaum inauguró el nuevo C4 carretero. Durante la conferencia matutina de la presidenta se presentó la sección 'Detector de mentiras'."
   },
   {
     "title": "CDMX tendrá mañana fría y tarde calurosa; continúa contingencia ambiental y alerta amarilla por bajas temperaturas",
@@ -106,7 +115,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:24",
     "image": "https://www.eluniversal.com.mx/resizer/v2/AH6ZEJXOCVFZXDO6LRUF32YPYU.jpeg?auth=ccf0b99b3eeccd0f99de4bb4a72f37e8ed0a7ea6fb339ee0e8b2529825103ef2&smart=true&width=500",
     "title_en": "CDMX will have cold and hot morning and will continue with an environmental contingency and yellow alert with low temperatures",
-    "summary_en": "In the next 24 hours, the maximum temperature will reach 25 ° Celsius in the afternoon"
+    "summary_en": "In the next 24 hours, the maximum temperature will reach 25 ° Celsius in the afternoon",
+    "resumen": "La CDMX tendrá mañana fría y tarde calurosa, con contingencia ambiental y alerta amarilla por bajas temperaturas: en las próximas 24 horas, la temperatura máxima alcanzará los 25° Celsius por la tarde."
   },
   {
     "title": "Se le escapa la presidencia de la Corte a Lenia Batres: Morena propone cambiar cómo se elige",
@@ -117,7 +127,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:22",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/BR4UfH1IOa_-ZfjSturx4uRwp5A=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/AX5ISYZ7XJBUXP5SIKUQQFUTGI.jpg",
     "title_en": "Lenia Batres escapes his office as President of the Court: Brunette propose to change how to choose",
-    "summary_en": "Lenia Batres could run out of his office in 2027. Brunette propose that ministers select whoever heads the SCJN."
+    "summary_en": "Lenia Batres could run out of his office in 2027. Brunette propose that ministers select whoever heads the SCJN.",
+    "resumen": "Se le escapa la presidencia de la Corte a Lenia Batres: Morena propone cambiar cómo se elige. Lenia Batres podría quedarse sin la presidencia de la Corte en 2027, y Morena propone que los ministros elijan a quien encabece la SCJN."
   },
   {
     "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 9 de diciembre: procesan a la alcaldesa de Valla de Bravo por extorsión agravada",
@@ -128,7 +139,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:21",
     "image": "https://www.infobae.com/resizer/v2/YGL3VJ7YCZBD3P7LE2TROCRHZM.jpg?auth=5b360fd8003f37e266cc447158a7a5dcd0dfc4acede223b67cc29981623f1efa&smart=true&width=1920&height=1080",
     "title_en": "EN VIVO) 124; Security, drug and crime in Mexico today 9 December: prosecution of mayor of Valla de Bravo for aggravated extortion",
-    "summary_en": "Following the most important news with Infobae Mexico about violent events"
+    "summary_en": "Following the most important news with Infobae Mexico about violent events",
+    "resumen": "En vivo: seguridad, narcotráfico y crimen en México hoy 9 de diciembre. Sigue las noticias más importantes sobre los sucesos violentos."
   },
   {
     "title": "David Benavidez afirma ser el peleador del año tras conquistar una nueva división",
@@ -139,7 +151,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:18",
     "image": "https://www.infobae.com/resizer/v2/27RWHLVSQ5GINJPANTZBX5RK3I.jpg?auth=03ca28c91f8b9ff948c0577661c21d36a67d8d7f70f42f8d606bfd64c8c40202&smart=true&width=1920&height=1080",
     "title_en": "David Benavida claims to be the fighter of the year after his new division",
-    "summary_en": "The so-called Mexican Monster closed the year with two fights and three championships obtained in his first campaign within the cruise division"
+    "summary_en": "The so-called Mexican Monster closed the year with two fights and three championships obtained in his first campaign within the cruise division",
+    "resumen": "David Benavidez afirmó ser el peleador del año tras conquistar una nueva división: el llamado Monstruo Mexicano cerró el año con dos peleas y tres campeonatos obtenidos en su primera campaña dentro de la división crucero."
   },
   {
     "title": "México, el país de América Latina con más periodistas asesinados en el último año",
@@ -150,7 +163,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:13",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/r9C_DSB3KpBbiS4pn7LRG5KrJ2c=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/USEVX76X2RHMTNCMESPD6JI3PE.jpg",
     "title_en": "Mexico, the Latin American Country with more journalists killed last year",
-    "summary_en": "Reporters Without Borders counted 35 journalists killed in 15 countries and Latin America focused 18 victims and Mexico headed the regional list."
+    "summary_en": "Reporters Without Borders counted 35 journalists killed in 15 countries and Latin America focused 18 victims and Mexico headed the regional list.",
+    "resumen": "México, el país de América Latina con más periodistas asesinados en el último año: Reporteros Sin Fronteras contabilizó 35 periodistas asesinados en 15 países; América Latina concentró 18 víctimas y México encabezó la lista regional."
   },
   {
     "title": "Continúa el Doble Hoy No Circula?, reforma seguros, fallo a maquiladoras, aeropuertos, empleo formal",
@@ -161,7 +175,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:12",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/09/6b19618dafc71.jpeg",
     "title_en": "The Double Today No Circulates continues, secure reform, maquiladoras failure, airports, formal employment",
-    "summary_en": "\"The First of The Economist\" concentrates the most important notes of the paper's cover with the context and analysis that mark the economic agenda of the day."
+    "summary_en": "\"The First of The Economist\" concentrates the most important notes of the paper's cover with the context and analysis that mark the economic agenda of the day.",
+    "resumen": "¿Continúa el Doble Hoy No Circula? Reforma de seguros, fallo a maquiladoras, aeropuertos y empleo formal: 'La Primera de El Economista' concentra las notas más relevantes de la portada del periódico, con el contexto y análisis que marcan la agenda económica del día."
   },
   {
     "title": "Operativo en Guerrero era para capturar a “El Pez” y “El Fresa”, líderes de La Nueva Familia Michoacana",
@@ -172,7 +187,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:12",
     "image": "https://www.infobae.com/resizer/v2/OEGTMXSBUJBTTGY2LNQSBADPYQ.jpg?auth=1a7c72a30d348879507d20307adb026d252e03d09f77725c31c6233d6c80725c&smart=true&width=1920&height=1080",
     "title_en": "Operating at Guerrero was to capture \"The Fish\" and \"The strawberry,\" leaders of The New Michoacana Family",
-    "summary_en": "Two operations were held last Tuesday with six members of the crime group arrested, including Franco N, and identified as a man of confidence from the Fish and El Fresa"
+    "summary_en": "Two operations were held last Tuesday with six members of the crime group arrested, including Franco N, and identified as a man of confidence from the Fish and El Fresa",
+    "resumen": "El operativo en Guerrero era para capturar a 'El Pez' y 'El Fresa', líderes de La Nueva Familia Michoacana: el pasado martes se llevaron a cabo dos operativos en los que se detuvo a seis miembros del grupo delictivo, entre ellos, Franco N, identificado como hombre de confianza del Pez y El Fresa."
   },
   {
     "title": "Tres décadas de Panteón Rococó: así pasó de una preparatoria al reconocimiento internacional",
@@ -183,7 +199,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:11",
     "image": "https://www.infobae.com/resizer/v2/2QWNSPFKINA6RLP4HIQF6FBQCE.jpg?auth=67e8b75456dca60e4c6fc584a2c35d189651a2ef8ad8cd5beb49865c4e58524a&smart=true&width=1920&height=1080",
     "title_en": "3 Decades of Panteón Rococó: Thus she moved from a high school to international recognition",
-    "summary_en": "Panteón Rococó turns 30 between a commemorative tour, a concert at the Secure GNU Stadium and the final closure of a dispute with his former drummer. The story of the band that brought the Mexican ska from UNAM's classroom to international stage"
+    "summary_en": "Panteón Rococó turns 30 between a commemorative tour, a concert at the Secure GNU Stadium and the final closure of a dispute with his former drummer. The story of the band that brought the Mexican ska from UNAM's classroom to international stage",
+    "resumen": "Tres décadas de Panteón Rococó: así pasó de una preparatoria al reconocimiento internacional. La banda cumple 30 años entre una gira conmemorativa, un concierto en el Estadio GNP Seguros y el cierre definitivo de un litigio con su exbaterista."
   },
   {
     "title": "Nochebuena mexicana enfrenta nuevos desafíos en Navidad: aumentan los costos de cultivo y cae el ritmo de ventas",
@@ -194,7 +211,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:08",
     "image": "https://www.infobae.com/resizer/v2/CUWUYBBXCNBAJOAHZGNNSPH6LA.jpg?auth=616da4944b3349ff34d6741bc13bc0fe52e7b6844b2cb87878a2aa9f4b459211&smart=true&width=1920&height=1080",
     "title_en": "Mexican Christmas Eve challenges new challenges at Christmas: growing costs and falling sales",
-    "summary_en": "During this season, capital production exceeded two million copies, representing an increase of 10.6% from 2025."
+    "summary_en": "During this season, capital production exceeded two million copies, representing an increase of 10.6% from 2025.",
+    "resumen": "La nochebuena mexicana enfrenta nuevos desafíos en Navidad: aumentan los costos de cultivo y cae el ritmo de ventas. Durante esta temporada decembrina, la producción capitalina superó los dos millones de ejemplares, lo que representa un crecimiento de 10.6% respecto a 2025."
   },
   {
     "title": "Disminuyen 51% homicidios dolosos en gobierno de Sheinbaum; hay 45 asesinatos menos cada día",
@@ -205,7 +223,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:07",
     "image": "https://www.eluniversal.com.mx/resizer/v2/Y2NPSNBUDZCRJFOLOIKQF3YW5I.jpg?auth=be7b78e7d96525a5d47a24e7798d9efce4b5d12d84537068e825fdbadfd5a0ff&smart=true&width=500",
     "title_en": "Retiring 51% of bad murders in Sheinbaum's government, 45 less murders every day",
-    "summary_en": "The President attributed this reduction to his Government's national security strategy"
+    "summary_en": "The President attributed this reduction to his Government's national security strategy",
+    "resumen": "Disminuyeron 51% los homicidios dolosos en el gobierno de Sheinbaum y hay 45 asesinatos menos cada día: la Presidenta atribuyó esta reducción a la estrategia nacional de seguridad implementada por su gobierno."
   },
   {
     "title": "Gloria Trevi recuerda a Jenni Rivera a 14 años de su muerte y le dedica emotivo mensaje: “Tu legado se mantiene más fuerte que nunca”",
@@ -216,7 +235,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:07",
     "image": "https://www.infobae.com/resizer/v2/YX77XPFOZZBR3F3JS7GRXARTOA.jpg?auth=a9d78f49af7ce23fb6cbe65f185311a4b4e1702ade99cc62b9d71152418cd88f&smart=true&width=1920&height=1080",
     "title_en": "Gloria Trevi reminds Jini Rivera 14 years after his death and devotes an emotional message to her: \"Your legacy remains stronger than ever.\"",
-    "summary_en": "The date once again awaken the nostalgia among the followers of the so-called Diva de la Banda, who keep their music and memory of a race that left a mark at the Mexican regional"
+    "summary_en": "The date once again awaken the nostalgia among the followers of the so-called Diva de la Banda, who keep their music and memory of a race that left a mark at the Mexican regional",
+    "resumen": "Gloria Trevi recordó a Jenni Rivera a 14 años de su muerte y le dedicó un emotivo mensaje: 'Tu legado se mantiene más fuerte que nunca'. La fecha volvió a despertar la nostalgia entre los seguidores de la llamada Diva de la Banda, quienes mantienen presente su música y el recuerdo de una carrera que dejó huella en el regional mexicano."
   },
   {
     "title": "¿Qué es el Comité Nacional de Productividad y qué papel tendrá en 2027?",
@@ -227,7 +247,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/07/6a4d4099924e8.webp",
     "title_en": "What's the National Productivity Committee and what's its role in 2027?",
-    "summary_en": "The National Productivity Committee will call trade union, business and academic representatives to work with the construction of the Grand National Agreement for Productivity with Welfare as part of an increase to the minimum wage."
+    "summary_en": "The National Productivity Committee will call trade union, business and academic representatives to work with the construction of the Grand National Agreement for Productivity with Welfare as part of an increase to the minimum wage.",
+    "resumen": "¿Qué es el Comité Nacional de Productividad y qué papel tendrá en 2027? El Comité convocará a representantes sindicales, empresariales y académicos para trabajar en la construcción del Gran Acuerdo Nacional por la Productividad con Bienestar."
   },
   {
     "title": "¿Por qué mi sueldo no sube si el salario mínimo aumenta?",
@@ -238,7 +259,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/01/02/6958430c36483.webp",
     "title_en": "Why doesn't my salary come up if the minimum wage goes up?",
-    "summary_en": "The 2027 minimum wage increase does not guarantee adjustments for those who gain more than the minimum and while companies are not required to increase these salaries, wage compression can open up space for better income negotiations."
+    "summary_en": "The 2027 minimum wage increase does not guarantee adjustments for those who gain more than the minimum and while companies are not required to increase these salaries, wage compression can open up space for better income negotiations.",
+    "resumen": "¿Por qué mi sueldo no sube si el salario mínimo aumenta? El aumento al salario mínimo de 2027 no garantiza ajustes para quienes ganan más del mínimo y, aunque las empresas no están obligadas a incrementar esos sueldos, la compresión salarial puede abrir espacio para negociar más."
   },
   {
     "title": "Proponen crear registro nacional de ofertas de empleo falsas y cárcel por difundirlas",
@@ -249,7 +271,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2022/05/18/66e828f39348e.jpeg",
     "title_en": "They propose to create a national register of false jobs and imprisonment for their dissemination",
-    "summary_en": "An initiative at the Chamber of Deputies propose to create a national register of fraudulent employment offers and to punish their spread with imprisonment. The project also includes fines, complaint mechanisms and warnings to protect job seekers."
+    "summary_en": "An initiative at the Chamber of Deputies propose to create a national register of fraudulent employment offers and to punish their spread with imprisonment. The project also includes fines, complaint mechanisms and warnings to protect job seekers.",
+    "resumen": "Proponen crear un registro nacional de ofertas de empleo falsas y cárcel por difundirlas: una iniciativa en la Cámara de Diputados propone crear un registro nacional de ofertas laborales fraudulentas y sancionar su difusión con prisión. El proyecto también contempla multas, mecanismos de denuncia y alertas."
   },
   {
     "title": "¡Se encarecen tomates y chiles! Inflación acelera menos de lo esperado y se ubica en 3.88% en noviembre",
@@ -260,7 +283,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:03",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/J59B4PgW3Caa_8C3P2YYv2smsKo=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/SOBS4N7CJNHHNLNB2HZLFP5U7A.jpg",
     "title_en": "They get more tomatoes and chilies! Inflation accelerates less than expected and stands at 3.88% in November",
-    "summary_en": "Mexico's annual inflation accelerated less than expected in November and thus reached 3.88% in November."
+    "summary_en": "Mexico's annual inflation accelerated less than expected in November and thus reached 3.88% in November.",
+    "resumen": "¡Se encarecen tomates y chiles! La inflación acelera menos de lo esperado y se ubica en 3.88% en noviembre: la inflación anual de México se aceleró menos de lo esperado en noviembre."
   },
   {
     "title": "Rayadas vs. Chivas Femenil EN VIVO HOY: ¿Dónde y a qué hora ver semifinal ida del Apertura 2026 de Liga MX?",
@@ -271,7 +295,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:00",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/HDGSI7BXz6mb9-l40VStghUBwqM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3CX5JTKUJFGN5AURADZNEEFV7M.jpeg",
     "title_en": "Reads vs. Women's Chivas EN VIVO HOY: Where and at what time to see the semifinal end of the 2026 MX League Opening?",
-    "summary_en": "Chivas and Rayadas are the first two teams to face at the semifinals of the 2026 Opening of the MX Women's League."
+    "summary_en": "Chivas and Rayadas are the first two teams to face at the semifinals of the 2026 Opening of the MX Women's League.",
+    "resumen": "Rayadas vs. Chivas Femenil en vivo hoy: ¿dónde y a qué hora ver la semifinal de ida del Apertura 2026 de la Liga MX Femenil? Chivas y Rayadas son los dos primeros equipos que se enfrentan en las semifinales."
   },
   {
     "title": "Brugada alista protocolo exprés; atenderán de inmediato baches y socavones en CDMX",
@@ -282,7 +307,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 07:59",
     "image": "https://www.eluniversal.com.mx/resizer/v2/DA4MW2O4ZBEPLFSBJIJSN2SJ5Y.jpeg?auth=ee9ccbd709a1434fd35197eb4c46f4a906e1cdebe4e60154fe7c101087c3051e&smart=true&width=500",
     "title_en": "Brugada alista protocolópsis pressures and will soon be attending to pits and miembones at CDMX",
-    "summary_en": "The capital's Mandataria detailed that the mechanism includes agile internal tours and reports"
+    "summary_en": "The capital's Mandataria detailed that the mechanism includes agile internal tours and reports",
+    "resumen": "Brugada alista un protocolo exprés para atender de inmediato baches y socavones en la CDMX: la Mandataria capitalina detalló que el mecanismo contempla recorridos y reportes internos ágiles."
   },
   {
     "title": "Amnistía Internacional y 70 colectivos preparan marcha para exigir el fin a guerra contra las drogas en México",
@@ -293,7 +319,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 07:56",
     "image": "https://www.infobae.com/resizer/v2/RLF66MY3SNHH7PIGAZ5LLBGROA.jpg?auth=f47964aa39046096a5cbb89573d2275f0560f854cfd393973540fdd515898f4b&smart=true&width=1920&height=1080",
     "title_en": "Amnesty International and 70 collectives prepare march to demand an end to war on drugs in Mexico",
-    "summary_en": "The mobilization called for on 11 December in front of the Estela de Luz calls for a policy of security based on human rights, justice, search and care for victims"
+    "summary_en": "The mobilization called for on 11 December in front of the Estela de Luz calls for a policy of security based on human rights, justice, search and care for victims",
+    "resumen": "Amnistía Internacional y 70 colectivos preparan una marcha para exigir el fin a la guerra contra las drogas: la movilización convocada para el 11 de diciembre frente a la Estela de Luz reclama una política de seguridad basada en derechos humanos, justicia, búsqueda y atención a víctimas."
   },
   {
     "title": "Precios al productor en México moderan su avance anual a 5.07% en noviembre",
@@ -304,7 +331,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 07:46",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/31/695581ee4d2bd.webp",
     "title_en": "Producer prices in Mexico moderate their annual advance to 5.07% in November",
-    "summary_en": "The National Producer Prices Index (INPP) was 5.07% per year and registered a monthly decline of 0.07% in November 2026, according to data from the National Institute of Statistics and Geography (Inegi)."
+    "summary_en": "The National Producer Prices Index (INPP) was 5.07% per year and registered a monthly decline of 0.07% in November 2026, according to data from the National Institute of Statistics and Geography (Inegi).",
+    "resumen": "Los precios al productor en México moderan su avance anual a 5.07% en noviembre: el Índice Nacional de Precios Productor se ubicó en 5.07% anual y registró una disminución mensual de 0.07% en noviembre del 2026, de acuerdo con datos del Inegi."
   },
   {
     "title": "Día soleado, con calor de hasta 36 grados y posibles lluvias: así estará el clima en Yucatán hoy",
@@ -315,7 +343,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 07:46",
     "image": "",
     "title_en": "Sunny day with heat up to 36 degrees and potential rain: so will the climate be at Yucatan today",
-    "summary_en": "- The National Commission for Water (Conagua) reported that, this morning, fog and fog banks are observed inside the three peninsular states. The satellite image also reveals the presence of nuBosity scattered over the eastern portion of the region as a result of the entrance of moisture from the Caribbean Sea. [...]"
+    "summary_en": "- The National Commission for Water (Conagua) reported that, this morning, fog and fog banks are observed inside the three peninsular states. The satellite image also reveals the presence of nuBosity scattered over the eastern portion of the region as a result of the entrance of moisture from the Caribbean Sea. [...]",
+    "resumen": "Día soleado, con calor de hasta 36 grados y posibles lluvias: así estará el clima en Yucatán hoy. La Conagua dio a conocer que esta mañana se observan bancos de neblina y niebla en el interior de los tres estados peninsulares."
   },
   {
     "title": "Localizan sin vida a tres jóvenes desaparecidos en San Martín de las Pirámides; investigan triple homicidio en límites de Edomex e Hidalgo",
@@ -326,7 +355,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 07:35",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ERR4CV7XGVGWHPJGTM637ARPIY.png?auth=e75b76035abaeaefdff9a0b834036ee0fc43e9e90012c3cdfa3685f6d219e9c6&smart=true&width=500",
     "title_en": "They have found three missing youth at San Martín de las Pyramids with no life and they have been investigating triple homicide at the boundaries of Edomex and Hidalgo.",
-    "summary_en": "Roy and Orlando Percastre Galindo, 22 and 19, and Gerardo Ángel Reyes García, 20, have been wounded with a firearm, as reported by authorities"
+    "summary_en": "Roy and Orlando Percastre Galindo, 22 and 19, and Gerardo Ángel Reyes García, 20, have been wounded with a firearm, as reported by authorities",
+    "resumen": "Localizaron sin vida a tres jóvenes desaparecidos en San Martín de las Pirámides e investigan un triple homicidio: Roy y Orlando Percastre Galindo, de 22 y 19 años, y Gerardo Ángel Reyes García, de 20, presentaban heridas de arma de fuego, según reportes de autoridades."
   },
   {
     "title": "Celebración guadalupana dejará derrama de 1,915 millones de pesos en la CDMX: Canaco",
@@ -337,7 +367,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 07:33",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/11/693b7c40a1586.jpeg",
     "title_en": "Guadalupan Celebration will leave 1.915 million pesos shed at the CDMX: Kanac",
-    "summary_en": "The company expects more than 13 million visitors to the Basilica of Guadalupe and an annual growth of 11.1% in the economic spill."
+    "summary_en": "The company expects more than 13 million visitors to the Basilica of Guadalupe and an annual growth of 11.1% in the economic spill.",
+    "resumen": "La celebración guadalupana dejará una derrama de 1,915 millones de pesos en la CDMX, según la Canaco: la cámara empresarial prevé la llegada de más de 13 millones de visitantes a la Basílica de Guadalupe y un crecimiento anual de 11.1% en la derrama económica."
   },
   {
     "title": "Motive llevará la IA al interior de las flotillas",
@@ -348,7 +379,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 07:31",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/3zL3BAUL7i0oIqwP_beYgUcAaPU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/6AOP573JTBDYJHTMX2RRBAL5KY.jpg",
     "title_en": "Motive will get IA inside the flotillas",
-    "summary_en": "According to a study by the company Mexico has a lower level of adoption of IA. Nevertheless, they have advanced 360 degree viewing technologies, Edge AI and artificial intelligence to anticipate risks and automate transport and logistics operations."
+    "summary_en": "According to a study by the company Mexico has a lower level of adoption of IA. Nevertheless, they have advanced 360 degree viewing technologies, Edge AI and artificial intelligence to anticipate risks and automate transport and logistics operations.",
+    "resumen": "Motive llevará la IA al interior de las flotillas: de acuerdo con un estudio de la compañía, México registra un menor nivel de adopción de IA, pero ya prepara tecnología de visualización de 360 grados, Edge AI e inteligencia artificial agéntica para anticipar riesgos."
   },
   {
     "title": "Exigen frenar Polo de Economía Circular en Puebla que traería basura industrial de otros lugares, denuncian daño ambiental",
@@ -359,7 +391,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 07:30",
     "image": "https://www.infobae.com/resizer/v2/IKD5B4ZQLVBTBLJGVCRURQ3W2Q.png?auth=b0fbca1f5d07ce110249a9a36549cdbd579e87d3ed2707d60a08907a9528565e&smart=true&width=1920&height=1080",
     "title_en": "demand to stop Circular Economics Polo in Puebla that would bring industrial garbage from other locations, report environmental damage",
-    "summary_en": "People reject that San José Chiapa receives and incires foreign industrial garbage, they accuse of violation of the Escazú Agreement and omissions by the judiciary with an area in water and health emergency"
+    "summary_en": "People reject that San José Chiapa receives and incires foreign industrial garbage, they accuse of violation of the Escazú Agreement and omissions by the judiciary with an area in water and health emergency",
+    "resumen": "Exigen frenar el Polo de Economía Circular en Puebla que traería basura industrial de otros lugares y denuncian daño ambiental: los pueblos rechazan que San José Chiapa reciba e incinere basura industrial foránea, acusan violación al Acuerdo de Escazú y omisiones del Poder Judicial ante una zona en emergencia hídrica y sanitaria."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy 09 de diciembre? Línea 1 del MB sin servicio por manifestantes",
@@ -370,7 +403,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 07:25",
     "image": "https://www.infobae.com/resizer/v2/KFK2E3ROIVGHTP35UNC7SJCTLY.jpg?auth=9961ca6c2a2526cb9d10c0b225fdf095936e5ac8d5eb7455288883bea7857d90&smart=true&width=1920&height=1080",
     "title_en": "What's going on at Metro and Metrobus today? MB line 1 without service by protesters",
-    "summary_en": "Information and update of public transport service in the capital this Wednesday live minute to minute"
+    "summary_en": "Information and update of public transport service in the capital this Wednesday live minute to minute",
+    "resumen": "¿Qué está pasando en el Metro y Metrobús hoy 9 de diciembre? La Línea 1 del Metrobús está sin servicio por una manifestación. Información y actualización del servicio de transporte público en la capital este miércoles en vivo minuto a minuto."
   },
   {
     "title": "La mañanera de Sheinbaum, 09 de diciembre, minuto a minuto",
@@ -381,7 +415,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 07:23",
     "image": "https://www.eluniversal.com.mx/resizer/v2/4HQREXBYYVHQNOA2NPLYL2HVAM.jpg?auth=fa976890bd726046c2dfbe98013fc56e857291875caa362804778a06bbc467f5&smart=true&width=500",
     "title_en": "The morning of Sheinbaum, 9 December, minute by minute",
-    "summary_en": "Following the most important of the morning conference of the President of Mexico"
+    "summary_en": "Following the most important of the morning conference of the President of Mexico",
+    "resumen": "La mañanera de Sheinbaum, 9 de diciembre, minuto a minuto: sigue lo más relevante de la conferencia matutina de la Presidenta de México."
   },
   {
     "title": "Alejandro Encinas presidirá la Comisión de Asuntos Migratorios de la OEA",
@@ -392,7 +427,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 07:15",
     "image": "https://www.infobae.com/resizer/v2/V7POUWWGQ5DNFOQGA24FW2IM5Y.jpg?auth=e2647049c82f4ef3885fe74fb6522b27ffec0cc56aec59fc0341ec7c386f3bc0&smart=true&width=1920&height=1080",
     "title_en": "Alejandro Incines to Chair OAS Commission on Migration Affairs",
-    "summary_en": "Mexico, with Ambassador Alejandro Incines, was elected by acclamation to chair CIDI's Commission for Migration Affairs at 2026-2027"
+    "summary_en": "Mexico, with Ambassador Alejandro Incines, was elected by acclamation to chair CIDI's Commission for Migration Affairs at 2026-2027",
+    "resumen": "Alejandro Encinas presidirá la Comisión de Asuntos Migratorios de la OEA: México, con el embajador Alejandro Encinas, fue electo por aclamación para presidir la Comisión de Asuntos Migratorios del CIDI-OEA en 2026-2027."
   },
   {
     "title": "“Es intrascendente quién sea el árbitro”: José Castillo lanza mensaje previo a la final de Chivas contra Cruz Azul",
@@ -403,7 +439,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 07:10",
     "image": "https://www.infobae.com/resizer/v2/M7NFT2VO7NAIHMFTZDEMZT3B5A.JPG?auth=4cd7d191594f021d6940a2a4a82834dee506d35d474f3b1b07e8da02b047aef9&smart=true&width=3467&height=2353",
     "title_en": "\"It's intranscendent who's the referee\": José Castillo puts his message before Chivas's final against the Blue Cross",
-    "summary_en": "At the time of his contest with the title of the 2026 Opening, the football player explained why the arbitral designation did not represent a concern for his dresser."
+    "summary_en": "At the time of his contest with the title of the 2026 Opening, the football player explained why the arbitral designation did not represent a concern for his dresser.",
+    "resumen": "'Es intrascendente quién sea el árbitro': José Castillo lanzó un mensaje previo a la final de Chivas contra Cruz Azul. A las puertas de disputar el título del Apertura 2026, el futbolista explicó por qué la designación arbitral no representa una preocupación para el vestidor."
   },
   {
     "title": "Alejandra Zavala acepta el rol de referente del tiro deportivo mexicano; asegura que hay mucho talento",
@@ -414,7 +451,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 07:09",
     "image": "https://www.eluniversal.com.mx/resizer/v2/PSSMLB7JFJHINDKVTKBNLITTNE.jpg?auth=440ba17453414ce3c6ec2fd7564c334f891f3ff009313fc6e35894602ff1fbea&smart=true&width=500",
     "title_en": "Alejandra Zavala accepts the role as a reference of Mexican sports shooting and claims that there's a lot of talent",
-    "summary_en": "Alejandra Zavala accepts responsibility for being Mexico's most experienced and leading shooter for youth, for whom she calls for more support"
+    "summary_en": "Alejandra Zavala accepts responsibility for being Mexico's most experienced and leading shooter for youth, for whom she calls for more support",
+    "resumen": "Alejandra Zavala aceptó el rol de referente del tiro deportivo mexicano y aseguró que hay mucho talento: acepta la responsabilidad de ser la tiradora con más experiencia de México y líder para los jóvenes, para quienes pide más apoyo."
   },
   {
     "title": "Chivas y Cruz Azul se juegan la grandeza: así cambiaría la historia de la Liga MX",
@@ -425,7 +463,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 07:03",
     "image": "https://www.eluniversal.com.mx/resizer/v2/L56VYGT5TBBY5KFXLGQIQGWAXQ.jpg?auth=d4d0037604315d9dea8e141efd38b7939a4af8eec3681a42cfa58452b931dc34&smart=true&width=500",
     "title_en": "Chivas and Blue Cross play with grandeur: so will change the history of the MX League",
-    "summary_en": "Cruz Azul and Chivas are among the best clubs at the MX League and they want to expand their pat to get close to the top"
+    "summary_en": "Cruz Azul and Chivas are among the best clubs at the MX League and they want to expand their pat to get close to the top",
+    "resumen": "Chivas y Cruz Azul se juegan la grandeza: así cambiaría la historia de la Liga MX. Cruz Azul y Chivas están entre los clubes más ganadores de la Liga MX y quieren ampliar su palmarés para acercarse a la cima."
   },
   {
     "title": "Estudiar en línea en México está creciendo: los permisos oficiales para estos programas se cuadruplicaron en cinco años",
@@ -436,7 +475,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 07:02",
     "image": "",
     "title_en": "Study online in Mexico's growing: official permits for these programs have been quadrupled in five years",
-    "summary_en": "Mexico registered 47,973 active higher education programs during the 2024-2025 cycle. Of these, 33,756 are at the professional level, with a group of university and university technicians. At the same time, the online offer of individual institutions shows an accelerated growth: 66.9% of the current registers have obtained their..."
+    "summary_en": "Mexico registered 47,973 active higher education programs during the 2024-2025 cycle. Of these, 33,756 are at the professional level, with a group of university and university technicians. At the same time, the online offer of individual institutions shows an accelerated growth: 66.9% of the current registers have obtained their...",
+    "resumen": "Estudiar en línea en México está creciendo: los permisos oficiales para estos programas se cuadruplicaron en cinco años. México registró 47,973 programas educativos activos de educación superior durante el ciclo 2024-2025, de los cuales 33,756 corresponden al nivel profesional."
   },
   {
     "title": "Creció 1.7% el PIB de Michoacán durante el 2025",
@@ -447,7 +487,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 07:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/12/6a5445992ace0.jpeg",
     "title_en": "The GDP of Michoacan grew 1.7% during 2025",
-    "summary_en": "The secondary activity saw an increase of 3.3% with an upturn of 6.5% in manufacturing."
+    "summary_en": "The secondary activity saw an increase of 3.3% with an upturn of 6.5% in manufacturing.",
+    "resumen": "Creció 1.7% el PIB de Michoacán durante el 2025: las actividades secundarias registraron un crecimiento de 3.3%, impulsadas por el repunte de 6.5% en las manufacturas."
   },
   {
     "title": "Chivas y Rayadas abren las semifinales de la Liga Femenil MX",
@@ -458,7 +499,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:59",
     "image": "https://www.eluniversal.com.mx/resizer/v2/57CK34F2ZBFPVHLH7BRRBEJAMY.jpg?auth=f7336da43f0987f12eff9a2ce8c9760d8190096b11492d2a49e6f82ab5a9a156&smart=true&width=500",
     "title_en": "Chivas and Rayadas open the semifinals of the MX Women's League",
-    "summary_en": "In the history of the Women's League, Chivas and Monterrey have been confronted 24 times with a favourable balance for La Panilla Regiomontana"
+    "summary_en": "In the history of the Women's League, Chivas and Monterrey have been confronted 24 times with a favourable balance for La Panilla Regiomontana",
+    "resumen": "Chivas y Rayadas abren las semifinales de la Liga Femenil MX: en la historia de la Liga Femenil, Chivas y Monterrey se han enfrentado en 24 ocasiones, con un balance favorable para La Pandilla regiomontana."
   },
   {
     "title": "Inflación se aceleró a 3.88% en noviembre ante presión por precios en servicios y alzas en frutas y verduras",
@@ -469,7 +511,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:54",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/07/09/686ebb8b4d8cd.jpeg",
     "title_en": "Inflation was accelerated to 3.88% in November with price pressure on services and pits in fruit and vegetables",
-    "summary_en": "Inflation to consumers in Mexico was once again accelerating last November, with persisting price pressures on services and with significant increases in fruit and vegetable production."
+    "summary_en": "Inflation to consumers in Mexico was once again accelerating last November, with persisting price pressures on services and with significant increases in fruit and vegetable production.",
+    "resumen": "La inflación se aceleró a 3.88% en noviembre ante la presión por precios en servicios y alzas en frutas y verduras: la inflación a los consumidores en México volvió a acelerarse en noviembre pasado, ante las presiones que persisten del lado de los precios en los servicios y con alzas importantes en el rubro de frutas y verduras."
   },
   {
     "title": "Carlos Adrián Morales lamenta que la Liga MX no modificará el calendario por Toluca; cree que merecía el apoyo",
@@ -480,7 +523,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:50",
     "image": "https://www.eluniversal.com.mx/resizer/v2/R2FS2AA4FNGLNFZZQBPVLZBVEA.jpg?auth=196d8bb85b8d5890854a8ed34a835b7a7a69e9c32f4d57ec5a85f1bc67256d7f&smart=true&width=500",
     "title_en": "Carlos Adrián Morales regrets that the MX League will not change the calendar for Toluca and believes that it deserved support",
-    "summary_en": "He noted that there was an opportunity to advance a date for Red devils to focus on their participation in the FIFA tournament"
+    "summary_en": "He noted that there was an opportunity to advance a date for Red devils to focus on their participation in the FIFA tournament",
+    "resumen": "Carlos Adrián Morales lamentó que la Liga MX no modificará el calendario por Toluca y cree que merecía el apoyo: señaló que sí existió la posibilidad de adelantar una fecha para que los Diablos Rojos se enfocaran en su participación en el torneo FIFA."
   },
   {
     "title": "El fabricante de cables Nexans comprará la mexicana Viakable por 4,400 millones de dólares",
@@ -491,7 +535,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:46",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2019/02/14/66e9a7e5313e0.jpeg",
     "title_en": "The Nexan cable manufacturer will buy the Mexican Viakable for $5.4 billion",
-    "summary_en": "The French cable manufacturer Nexans said this Wednesday that she will buy the Mexican Viakable from the Xignux industry group for $5.4 billion, leading to a sharp fall of his actions."
+    "summary_en": "The French cable manufacturer Nexans said this Wednesday that she will buy the Mexican Viakable from the Xignux industry group for $5.4 billion, leading to a sharp fall of his actions.",
+    "resumen": "El fabricante de cables Nexans comprará la mexicana Viakable por 4,400 millones de dólares: el fabricante francés dijo este miércoles que comprará la mexicana Viakable al grupo industrial Xignux por esa cantidad, lo que provocaba una fuerte caída de sus acciones."
   },
   {
     "title": "Carlos Adrián Morales valora etapa del Turco Mohamed en Toluca; lo pone como una leyenda escarlata",
@@ -502,7 +547,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:43",
     "image": "https://www.eluniversal.com.mx/resizer/v2/TU2GAP2ZR5B2PES5TGQVPSZDEA.jpg?auth=ddeddae7d7723e3d05fa2e32d1d63a21257fcd57af606dceeb2c72a0bc556843&smart=true&width=500",
     "title_en": "Carlos Adrian Morales values the stage of the Turkey Mohamed at Toluca and puts it as a scarlet legend",
-    "summary_en": "The devil Carlos Adrian Morales says his work will make him look"
+    "summary_en": "The devil Carlos Adrian Morales says his work will make him look",
+    "resumen": "Carlos Adrián Morales valoró la etapa del Turco Mohamed en Toluca y lo puso como una leyenda escarlata: el exdiablo dice que el trabajo del Toluca lo hará lucir."
   },
   {
     "title": "Mueve sus cartas MC",
@@ -513,7 +559,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:33",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/A2KDINUjc13I-Goayzh59-fju9g=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/443D2HJK5JH57HK7STPMQQ7C7A.jpg",
     "title_en": "Move your MC cards",
-    "summary_en": "With the guberfigure of two of the most important entities of the country, Jalisco and Nuevo León, Movement Ciudadano is setting its pieces as on a chess board to face the mid-term elections of 2027."
+    "summary_en": "With the guberfigure of two of the most important entities of the country, Jalisco and Nuevo León, Movement Ciudadano is setting its pieces as on a chess board to face the mid-term elections of 2027.",
+    "resumen": "Mueve sus cartas MC: con las gubernaturas de dos de las entidades más importantes del país, Jalisco y Nuevo León, Movimiento Ciudadano está acomodando sus piezas como en un tablero de ajedrez para enfrentar las elecciones intermedias de 2027."
   },
   {
     "title": "RSF registró 35 periodistas asesinados en 2026: México e Israel, los más peligrosos para la prensa",
@@ -524,7 +571,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:24",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/09/69383669aa3ce.webp",
     "title_en": "RSF registered 35 journalists killed in 2026: Mexico and Israel, most dangerous to the press",
-    "summary_en": "Thirty-five journalists were killed throughout the world as a result of their work throughout the year up to 1 December 2026."
+    "summary_en": "Thirty-five journalists were killed throughout the world as a result of their work throughout the year up to 1 December 2026.",
+    "resumen": "RSF registró 35 periodistas asesinados en 2026: México e Israel, los más peligrosos para la prensa. Treinta y cinco periodistas fueron asesinados en todo el mundo a causa de su trabajo durante el año transcurrido hasta el 1 de diciembre de 2026."
   },
   {
     "title": "Predicción del estado del tiempo en el puerto de Veracruz para este 9 de diciembre",
@@ -535,7 +583,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:16",
     "image": "https://www.infobae.com/resizer/v2/3XMEOJE67RCBNFMBZQXQEUOZOU.png?auth=dc9ac459b76944c3a1d9e6182e2c46d3adb30e161938b86baf85989b031e3cf8&smart=true&width=1920&height=1080",
     "title_en": "Projection of the state of time at the port of Veracruz for this 9 December",
-    "summary_en": "The coastal town is characterized by its moisture above 70% depending on the time of year and the weather events of the Gulf of Mexico"
+    "summary_en": "The coastal town is characterized by its moisture above 70% depending on the time of year and the weather events of the Gulf of Mexico",
+    "resumen": "Predicción del estado del tiempo en el puerto de Veracruz para este 9 de diciembre: la ciudad costera se caracteriza por su humedad superior al 70% dependiendo de la época del año y los fenómenos meteorológicos del golfo de México."
   },
   {
     "title": "Senado modificará la minuta de reformas en materia de seguros de gastos médicos mayores",
@@ -546,7 +595,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:08",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/09/6b19024315dfd.jpeg",
     "title_en": "Senate to amend minutes of reforms with respect to higher health care insurance",
-    "summary_en": "Following the adoption of the corresponding decree by the full class, it will be returned to the Chamber of Deputies and Ricardo Monreal Ávila announced that the changes agreed by the senators will be ratified by the federal deputies."
+    "summary_en": "Following the adoption of the corresponding decree by the full class, it will be returned to the Chamber of Deputies and Ricardo Monreal Ávila announced that the changes agreed by the senators will be ratified by the federal deputies.",
+    "resumen": "El Senado modificará la minuta de reformas en materia de seguros de gastos médicos mayores: aprobado el decreto correspondiente por el pleno cameral, será devuelto a la Cámara de Diputados, y Ricardo Monreal Ávila anunció que los cambios acordados por los senadores serán ratificados por los diputados federales."
   },
   {
     "title": "Democracia amenazada",
@@ -557,7 +607,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:05",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Eo0lpDtlgBgg6kq8nh-P1HEves0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/7ARRS5JBSRD6VBVBQDCPKBEYNI.jpg",
     "title_en": "Democracy under threat",
-    "summary_en": "Thousands of people marched in Mexico City and other cities of the country under a central slogan: the need to preserve the autonomy of the National Electoral Institute and avoid any mechanism that can result in political overrepresentation leading to the 2027 elections."
+    "summary_en": "Thousands of people marched in Mexico City and other cities of the country under a central slogan: the need to preserve the autonomy of the National Electoral Institute and avoid any mechanism that can result in political overrepresentation leading to the 2027 elections.",
+    "resumen": "Democracia amenazada: miles de personas marcharon en la Ciudad de México y en otras ciudades del país bajo una consigna central, la necesidad de preservar la autonomía del Instituto Nacional Electoral y evitar cualquier mecanismo que pueda trastocar su independencia."
   },
   {
     "title": "Salario mínimo 2027: ¿Pueden las empresas pagar más salarios sin aumentar su productividad?",
@@ -568,7 +619,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/06/6ac5a33b6aa2f.jpg",
     "title_en": "Minimum Wage 2027: Can companies pay more wages without increasing their productivity?",
-    "summary_en": "For decades, Mexico's minimum wage lost its purchasing power and became insufficient to meet the basic needs of its workers and families. To get him back was necessary. What deserves to be discussed now is the capacity of our economy to sustain wage increases in the coming years."
+    "summary_en": "For decades, Mexico's minimum wage lost its purchasing power and became insufficient to meet the basic needs of its workers and families. To get him back was necessary. What deserves to be discussed now is the capacity of our economy to sustain wage increases in the coming years.",
+    "resumen": "Salario mínimo 2027: ¿pueden las empresas pagar más salarios sin aumentar su productividad? Durante décadas, el salario mínimo en México perdió poder adquisitivo hasta resultar insuficiente para satisfacer las necesidades básicas de los trabajadores y sus familias."
   },
   {
     "title": "Diversificación de exportaciones de Canadá: el contraste con México",
@@ -579,7 +631,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/07/6ac69b0eef9d4.png",
     "title_en": "Exports Diversification from Canada: The contrast with Mexico",
-    "summary_en": "In several ways, Canada's export diversification goal contrasts with Mexico's strategy with high commercial dependence on both countries. The Canadian background converts geopolitical intentions, trade negotiations and risk management."
+    "summary_en": "In several ways, Canada's export diversification goal contrasts with Mexico's strategy with high commercial dependence on both countries. The Canadian background converts geopolitical intentions, trade negotiations and risk management.",
+    "resumen": "Diversificación de exportaciones de Canadá: el contraste con México. En varios sentidos, la meta de diversificación exportadora de Canadá contrasta con la estrategia de México ante la alta dependencia comercial de ambos respecto de Estados Unidos."
   },
   {
     "title": "Editorial: EU, generador de violencia",
@@ -590,7 +643,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "Editorial: EU, violence generator",
-    "summary_en": "From Sinaloa, where she came to ratify the federal government's commitment to pacification of the entity, President Claudia Sheinbaum Pardo noted the international dimension of violence faced by Mexico: \"The weapons that feed her do not produce them ourselves. Most drugs are intended for the U.S. market but..."
+    "summary_en": "From Sinaloa, where she came to ratify the federal government's commitment to pacification of the entity, President Claudia Sheinbaum Pardo noted the international dimension of violence faced by Mexico: \"The weapons that feed her do not produce them ourselves. Most drugs are intended for the U.S. market but...",
+    "resumen": "Editorial: EU, generador de violencia. Desde Sinaloa, a donde acudió para ratificar el compromiso del gobierno federal con la pacificación de la entidad, la presidenta Claudia Sheinbaum Pardo señaló la dimensión internacional de la violencia que enfrenta México."
   },
   {
     "title": "Aplazan a 2027 reforma en materia de violencia vicaria y adopciones",
@@ -601,7 +655,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "2027 Reforms of Vital Violence and Adoption Reforms",
-    "summary_en": "The Justice Commission of the House of Deputies withdrew the draft opinion of President Claudia Sheinbaum's initiative with regard to vicary violence, adoption and divorce, which was scheduled to be voted yesterday, to take into account comments from different sectors to the proposal."
+    "summary_en": "The Justice Commission of the House of Deputies withdrew the draft opinion of President Claudia Sheinbaum's initiative with regard to vicary violence, adoption and divorce, which was scheduled to be voted yesterday, to take into account comments from different sectors to the proposal.",
+    "resumen": "Aplazan a 2027 la reforma en materia de violencia vicaria y adopciones: la Comisión de Justicia de la Cámara de Diputados retiró el proyecto de dictamen de la iniciativa de la presidenta Claudia Sheinbaum en materia de violencia vicaria, adopciones y divorcio, que se tenía previsto votar ayer."
   },
   {
     "title": "Sheinbaum notifica al Senado que saldrá del país los días 14 y 15",
@@ -612,7 +667,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "Sheinbaum notify the Senate that he will leave the country on 14 and 15",
-    "summary_en": "The Senate was notified yesterday that President Claudia Sheinbaum will leave the country on 14 and 15 this month to attend the G-20 Leaders Summit, to be held in Miami, Florida, in the U.S.."
+    "summary_en": "The Senate was notified yesterday that President Claudia Sheinbaum will leave the country on 14 and 15 this month to attend the G-20 Leaders Summit, to be held in Miami, Florida, in the U.S..",
+    "resumen": "Sheinbaum notificó al Senado que saldrá del país los días 14 y 15: el Senado fue notificado ayer de que la presidenta se ausentará del país esos días para asistir a la Cumbre de Líderes del G-20, que se llevará a cabo en Miami, Florida, en Estados Unidos."
   },
   {
     "title": "Paralizan cosecha de aguacates en Michoacán para exigir mejor precio",
@@ -623,7 +679,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "They stop production of avocados at Michoacan to demand better prices",
-    "summary_en": "Morelia, Mich., Producer of several avocado gardens in the municipalities of Salvador Escalante, Tacábaro, Ario de Rosales, Turicato, Tingambato and Zirapaletiro have been suspended production for export and national markets with a view to demand a better price and denouncing the introduction to the entity of fruit with lower quality from..."
+    "summary_en": "Morelia, Mich., Producer of several avocado gardens in the municipalities of Salvador Escalante, Tacábaro, Ario de Rosales, Turicato, Tingambato and Zirapaletiro have been suspended production for export and national markets with a view to demand a better price and denouncing the introduction to the entity of fruit with lower quality from...",
+    "resumen": "Paralizan la cosecha de aguacates en Michoacán para exigir mejor precio: productores de varias huertas de aguacate en los municipios de Salvador Escalante, Tacámbaro, Ario de Rosales, Turicato, Tingambato y Ziracuaretiro mantienen suspendida la cosecha destinada a los mercados."
   },
   {
     "title": "Detienen en Poza Rica al ex líder de la sección 47 del sindicato petrolero",
@@ -634,7 +691,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "The former leader of Section 47 of the oil union was arrested at Poza Rica",
-    "summary_en": "Veracruz, Ver., Víctor Manuel Kidnie de la Cruz, former leader of Section 47 of the Federation of Oil Workers of the Mexican Republic (STPRM), was arrested in the town of Poza Rica, north of Veracruz, by elements of the ministerial police."
+    "summary_en": "Veracruz, Ver., Víctor Manuel Kidnie de la Cruz, former leader of Section 47 of the Federation of Oil Workers of the Mexican Republic (STPRM), was arrested in the town of Poza Rica, north of Veracruz, by elements of the ministerial police.",
+    "resumen": "Detuvieron en Poza Rica al ex líder de la sección 47 del sindicato petrolero: Víctor Manuel Kidnie de la Cruz, ex líder de la sección 47 del Sindicato de Trabajadores Petroleros de la República Mexicana, fue detenido en el municipio de Poza Rica, al norte de Veracruz."
   },
   {
     "title": "Apretón en el INE no cancela bonos para trabajadores y altos mandos",
@@ -645,7 +703,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "A shortcut at the INE does not cancel bonds for workers and high commands",
-    "summary_en": "The \"belt strap\" to be made by the National Electoral Institute (INE) by 2027 does not include the cancellation of the so-called \"electoral bonus\" that will be received by workers, including counselors and high officials. It's a support (equivalent to two months of pay) by conduct, with every hour cataloguing as an apt, and so..."
+    "summary_en": "The \"belt strap\" to be made by the National Electoral Institute (INE) by 2027 does not include the cancellation of the so-called \"electoral bonus\" that will be received by workers, including counselors and high officials. It's a support (equivalent to two months of pay) by conduct, with every hour cataloguing as an apt, and so...",
+    "resumen": "El apretón en el INE no cancela bonos para trabajadores y altos mandos: el 'apretón de cinturón' que deberá hacer el Instituto Nacional Electoral para 2027 no incluye la cancelación del llamado 'bono electoral' que recibirán trabajadores, incluidos consejeros y altos funcionarios."
   },
   {
     "title": "Mejora arancelaria, pide sector automotriz del próximo encuentro Sheinbaum-Trump",
@@ -656,7 +715,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "Tariff improvement, demand automotive sector of next meeting Sheinbauma-Trump",
-    "summary_en": "The automobile industry of Mexico hopes that during the potential meeting to be held by President Claudia Sheinbaum and his American counterpart, Donald Trump, next week at the G-20 summit in Miami, an agreement will be reached that will allow the industry to gain better commercial conditions with respect to measures applied by states..."
+    "summary_en": "The automobile industry of Mexico hopes that during the potential meeting to be held by President Claudia Sheinbaum and his American counterpart, Donald Trump, next week at the G-20 summit in Miami, an agreement will be reached that will allow the industry to gain better commercial conditions with respect to measures applied by states...",
+    "resumen": "Mejora arancelaria, pide el sector automotriz del próximo encuentro Sheinbaum-Trump: la industria automotriz de México confía en que durante la posible reunión que sostendrán la presidenta Claudia Sheinbaum y su homólogo estadounidense, Donald Trump, la próxima semana en el marco de la cumbre del G-20 en Miami."
   },
   {
     "title": "Histórico registro de 23 millones de empleos en el IMSS hasta noviembre",
