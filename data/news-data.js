@@ -8,7 +8,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:40",
     "image": "https://www.eluniversal.com.mx/resizer/v2/JPY2SXWG6ZCRHKJ3YJD7HKJXP4.jpg?auth=b9dfba535272eaad6408fbe565bc25ed3181179c423f8febb849ed5887805a14&smart=true&width=500",
     "title_en": "Instagram for TV arrives in Mexico, what and how it works",
-    "summary_en": "Instagram has just launched its new feature that allows you to see the content of the platform from television and we have told you what steps you have to take to achieve this."
+    "summary_en": "Instagram has just launched its new feature that allows you to see the content of the platform from television and we have told you what steps you have to take to achieve this.",
+    "resumen": "Instagram dio el salto de la pantalla del celular a la pantalla de la sala: su nueva función, Instagram for TV, ya llegó a México, junto con Argentina y Brasil, y permite ver el contenido de la plataforma directamente desde el televisor. La aplicación está disponible en televisores Samsung, Fire TV y Google TV, donde los usuarios pueden ver historias, reels y canales adaptados a sus intereses sin tener que sostener el teléfono. También es posible transmitir el contenido desde el celular a la televisión, para que el video que se estaba viendo en el móvil continúe en la pantalla grande.\n\nLa idea no es simplemente agrandar lo mismo que ya se ve en el teléfono, sino ordenar el contenido para que tenga sentido en la televisión. Una de las funciones principales es la organización de los Reels en canales, que agrupan los videos según los intereses de cada persona, los videos populares y las cuentas que sigue, para que descubrir algo nuevo sea tan fácil como cambiar de canal. La aplicación incorpora además una pestaña de Amigos, desde la cual se pueden consultar las publicaciones y los videos que comparten o ven las personas a las que se sigue, un espacio para ponerse al día con la actividad de los contactos sin tener que buscarla entre las distintas secciones de la plataforma.\n\nTambién se pueden explorar los perfiles de los creadores desde el televisor: sus Reels, fotografías, carruseles y algunos datos de su cuenta, como la biografía y el número de seguidores, aunque lo que se muestra depende de la configuración de privacidad de cada perfil. Y para quienes crean contenido, hay una novedad muy esperada: la compatibilidad con videos horizontales, que podrán verse en pantalla completa, además de la reproducción de Reels en formato vertical.\n\nUsarla es sencillo. Primero hay que abrir Instagram for TV en el televisor e iniciar sesión; después, desde el teléfono, se abre Instagram y, mientras se reproduce un Reel, se selecciona la opción de transmitir y se elige el televisor al que se quiere enviar el contenido. Una vez establecida la conexión, el video se reproduce en la pantalla grande, de forma automática o cambiando de video con el control remoto. La plataforma advierte que algunas funciones pueden variar dependiendo del dispositivo y de la disponibilidad durante el despliegue de la aplicación, por lo que conviene probar qué ofrece cada televisor. Para los creadores mexicanos, la llegada de esta función abre una vitrina nueva: el televisor del hogar, donde el contenido corto compite ahora con las series y las películas por la atención de la familia. El movimiento también dice algo sobre cómo ha cambiado la forma de ver videos cortos. Lo que nació para consumirse en vertical, en solitario y en ratos muertos, ahora se acomoda a la pantalla grande y a la sala compartida, donde varias personas pueden ver lo mismo al mismo tiempo y comentar en voz alta. Para las familias, es una manera distinta de descubrir creadores; para los creadores, es la oportunidad de que su trabajo se vea en el centro de la casa y no solo en el bolsillo de cada quien. Queda por ver si la experiencia se vuelve un hábito o una curiosidad de lanzamiento, pero la apuesta es clara: Instagram quiere estar donde la gente ya pasa sus noches, frente al televisor."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy 09 de diciembre? Línea 1 del MB sin servicio por manifestantes",
@@ -18,7 +19,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-09 08:39",
     "image": "https://www.infobae.com/resizer/v2/KFK2E3ROIVGHTP35UNC7SJCTLY.jpg?auth=9961ca6c2a2526cb9d10c0b225fdf095936e5ac8d5eb7455288883bea7857d90&smart=true&width=1920&height=1080",
-    "resumen": "¿Qué está pasando en el Metro y Metrobús hoy 9 de diciembre? La Línea 1 del Metrobús está sin servicio por una manifestación. Información y actualización del servicio de transporte público en la capital este miércoles en vivo minuto a minuto.",
+    "resumen": "La mañana de este miércoles se le complicó a miles de personas que se mueven por la capital: el Metro y el Metrobús amanecieron con retrasos, estaciones cerradas y marchas lentas en varias de sus líneas más concurridas. En el Metro, las líneas 3, 9 y B concentraron las quejas de los usuarios, que reportaron esperas de más de 15 minutos por estación y andenes saturados, por lo que exigieron a las autoridades enviar más unidades para atender la demanda. El sistema respondió que se trata de horas pico y de una recurrencia excesiva en varias líneas, y aseguró que se agiliza la marcha de los trenes en la Línea B después de realizar la revisión de un tren.\n\nEl Metrobús tampoco tuvo un día tranquilo. Por obstrucción en el carril confinado, la estación Moctezuma de la Línea 5 quedó temporalmente fuera de servicio en el sentido hacia Río de los Remedios, mientras que en la Línea 2 la estación Escandón dejó de operar hacia Tepalcates por trabajos de mantenimiento en el carril confinado. Las movilizaciones sociales también se hicieron sentir: la Línea 1 presentó retrasos en su servicio y la Línea 4 tuvo afectaciones que dejaron a la estación Terminal 1 sin servicio en ambos sentidos, por lo que se recomendó a los usuarios tomar previsiones y contemplar rutas alternas.\n\nEl panorama se fue armando desde temprano. Alrededor de las once de la mañana, usuarios reportaron atrasos de unos 20 minutos en la Línea B del Metro, en dirección a Buenavista. Más tarde, la marcha lenta y la alta afluencia se extendieron a las líneas 3, 7, 8, 9 y B, con esperas de 10 minutos que podían alargarse por la cantidad de viajeros en los andenes. En el Metrobús, la Línea 1 dejó sin servicio las estaciones del tramo de El Chopo a Hamburgo y operó únicamente con dos circuitos provisionales, de Indios Verdes a Buenavista y de Insurgentes a El Caminero, mientras que la estación Goma de la Línea 2 también quedó fuera de servicio hacia Tepalcates por mantenimiento.\n\nPara quien tiene que cruzar la ciudad hoy, la recomendación es salir con tiempo de sobra, revisar el estado del servicio antes de salir de casa y considerar rutas alternas, porque las afectaciones se han ido moviendo durante el día. La cobertura en vivo sigue actualizándose minuto a minuto con los reportes de los usuarios y de los propios sistemas de transporte, que son la mejor referencia para saber qué línea conviene tomar y cuál evitar. En una ciudad donde el Metro y el Metrobús son la columna vertebral de la movilidad diaria, un mal día en estas redes se siente en oficinas, escuelas y hogares: por eso vale la pena consultar las actualizaciones antes de cada traslado. La jornada también deja ver lo frágil que es el equilibrio del transporte capitalino en horas pico: basta un tren en revisión, una movilización o un carril obstruido para que los retrasos se propaguen de una línea a otra y miles de personas lleguen tarde a su destino. Las autoridades insisten en que las afectaciones se atienden conforme se presentan, pero los usuarios piden algo más de fondo: más unidades circulando y mejor información en tiempo real en las estaciones, para decidir antes de bajar al andén si conviene esperar o buscar otra ruta. Mientras tanto, la recomendación práctica sigue siendo la misma de todos los días complicados: anticiparse, tener un plan B y no confiarse de que el servicio se normalice solo.",
     "title_en": "What's going on at Metro and Metrobus today? MB line 1 without service by protesters",
     "summary_en": "Information and update of public transport service in the capital this Wednesday live minute to minute",
     "resumen_en": "What's going on at Metro and Metrobus today, 9 December? The Metrobus Line 1 is out of service by a demonstration. Information and update of public transport service in the capital this Wednesday live minute to minute."
@@ -32,7 +33,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 08:38",
     "image": "https://www.eluniversal.com.mx/resizer/v2/SWLMDNV4X5FJ7KCHZG64XPCLNI.jpg?auth=56d946d3ae36d069be55bb8bd99df8d8973b6a07aa80d1cc0fa19c04de4022b0&smart=true&width=500",
     "title_en": "Violence at Sinaloa: 4 killed and 3 wounded at Culiacan and Mazatlan and killed with an artisan explosive",
-    "summary_en": "A group of local, state and army officials have been able to stop three people"
+    "summary_en": "A group of local, state and army officials have been able to stop three people",
+    "resumen": "Culiacán y Mazatlán vivieron otra jornada de delitos de alto impacto: cuatro personas murieron, tres más resultaron heridas de bala, entre ellas una mujer de 40 años, y un inmueble fue atacado con un explosivo artesanal. Los hechos se registraron en distintos puntos de ambas ciudades y movilizaron a corporaciones municipales, estatales y federales, que lograron detener a tres personas presuntamente relacionadas con uno de los ataques.\n\nEn Culiacán, la violencia se repartió por varias colonias. Afuera de un abarrote ubicado en la calle Cruz de Gálvez, en la colonia Buenos Aires, fue hallado un hombre herido; al acudir, las autoridades militares verificaron que ya no presentaba signos vitales y que tenía golpes en todo el cuerpo. En una calle del fraccionamiento Los Ángeles fue encontrado el cuerpo de un joven con los pies y las manos atadas y con impactos de bala, sin ninguna identificación entre su ropa. En el fraccionamiento Las Glorias, un hombre fue asesinado con las manos atadas a la espalda y los responsables huyeron del lugar. Y en uno de los cruces viales del Desarrollo Urbano Tres Ríos, frente al salón de fiestas de la Sección 53 del sindicato de maestros, una mujer de 40 años fue víctima de un ataque a balazos mientras conducía un vehículo eléctrico; tuvo que ser trasladada a un hospital por las heridas que presentó.\n\nMazatlán concentró la otra parte de la jornada. En la entrada del poblado El Castillo, un hombre de 54 años fue atacado a balazos por personas desconocidas que viajaban en una motocicleta y lograron huir; el personal de auxilio que llegó al sitio determinó que la víctima ya no presentaba signos vitales. Sobre la calle Insurgentes, en el fraccionamiento Jabalíes, personas armadas que llegaron en un vehículo lanzaron un artefacto explosivo contra una vivienda: el estruendo cimbró varias casas de esa calle y alertó a los vecinos, que llamaron a las líneas de emergencia. Las autoridades que acudieron verificaron daños en la fachada del inmueble, sin reportes de personas lesionadas por la explosión del artefacto de fabricación casera. En la calle Sonora, en la colonia Colosio, dos jóvenes de 18 años fueron baleados y recibieron los primeros auxilios de paramédicos del cuerpo de Bomberos Veteranos, que los llevaron a un hospital.\n\nTras los ataques, un grupo de agentes municipales, estatales y del Ejército desplegó un operativo en ese sector de Mazatlán y logró detener a tres personas, presuntamente responsables del ataque. La jornada se suma a una crisis de violencia que se arrastra en Sinaloa desde hace meses y que mantiene en alerta a la población de sus dos ciudades más grandes, donde los enfrentamientos, los homicidios y los ataques con explosivos se han vuelto parte de la vida cotidiana y donde cada operativo de las fuerzas federales busca frenar una espiral que no termina de ceder. Lo que deja esta jornada, más allá del balance, es el retrato de una violencia que ya no distingue horarios ni lugares: una tienda de abarrotes, una calle de un fraccionamiento, el camino a un poblado o la puerta de una casa pueden convertirse en escenario de un ataque. Los vecinos, como en el caso de la explosión en Jabalíes, se han vuelto la primera alarma: fueron ellos quienes llamaron a las líneas de emergencia al escuchar el estruendo. Las autoridades no han dado a conocer los móviles de los ataques ni a qué grupos atribuyen los hechos, y las investigaciones quedarán en manos de las fiscalías, mientras las familias de las víctimas enfrentan las consecuencias de una jornada que, para Sinaloa, fue una más en una lista que no deja de crecer."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy miércoles 9 de diciembre: frente frío 11 golpea con lluvias intensas y heladas",
@@ -42,7 +44,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-09 08:38",
     "image": "https://www.infobae.com/resizer/v2/PZIK2FHP2BE4PLEEOVGIL6PCOI.jpg?auth=732939f6e326ec25ad912e5393216dbea99eb6b311ce109b627b43037ff901e5&smart=true&width=1920&height=1080",
-    "resumen": "En vivo: clima en la CDMX y el resto de México hoy miércoles 9 de diciembre, con el frente frío 11 golpeando con lluvias intensas y heladas. Consulta en tiempo real actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en el país.",
+    "resumen": "El frente frío número 11 no da tregua: permanecerá estacionario sobre el Golfo de México durante este miércoles, en interacción con un canal de baja presión que favorecerá lluvias puntuales intensas en el sur de Veracruz, el norte de Chiapas y el oeste y sur de Tabasco. El Servicio Meteorológico Nacional también pronostica precipitaciones muy fuertes en el noreste de Oaxaca y fuertes en Campeche, Yucatán y Quintana Roo, por lo que el sureste concentrará las lluvias más intensas del país. En el noroeste se esperan intervalos de chubascos en Baja California Sur, Sinaloa, Durango y Chihuahua, además de lluvias aisladas en Coahuila y Nuevo León, mientras que en el resto del territorio predominará el cielo despejado a parcialmente nublado, con baja probabilidad de lluvia.\n\nEl frío será el otro protagonista del día. La masa de aire frío asociada al sistema frontal mantendrá el ambiente frío a muy frío, con posibles heladas en zonas montañosas de la Mesa del Norte y la Mesa Central, por lo que amanecer abrigado no es una recomendación menor, sobre todo en las zonas altas del centro y el norte del país. En la capital, el pronóstico apunta a bajas temperaturas y a un nuevo evento de Norte en puerta, con todo lo que eso implica para quienes se mueven por la ciudad en las primeras horas del día.\n\nEl panorama se pondrá más intenso el jueves, cuando una nueva masa de aire frío reforzará al frente 11 y provocará un evento de Norte con rachas de 50 a 70 kilómetros por hora en las costas de Tamaulipas y el norte de Veracruz. Durante la noche, los vientos se extenderán al istmo y golfo de Tehuantepec, y también se esperan rachas de 60 a 80 kilómetros por hora en Baja California, Baja California Sur y el golfo de California, así como heladas durante la madrugada del jueves en el norte, centro y oriente de México.\n\nSi tienes planes al aire libre, conviene seguir los avisos del Servicio Meteorológico Nacional y de Protección Civil, porque las lluvias intensas pueden provocar encharcamientos y deslaves en las zonas más afectadas del sureste, y el viento fuerte complica los traslados por carretera y por mar. La cobertura en vivo sigue minuto a minuto las actualizaciones, las alertas y los reportes sobre las condiciones meteorológicas en el país, para que puedas anticiparte a lo que viene y no te agarre desprevenido ni la lluvia ni el frío. Diciembre es plena temporada de frentes fríos en México, y el número 11 es apenas uno más de los sistemas que cruzarán el país en las próximas semanas, así que conviene acostumbrarse a revisar el pronóstico antes de salir. Las recomendaciones de siempre cobran sentido en estos días: abrigarse bien, sobre todo a niños y adultos mayores; evitar cambios bruscos de temperatura; tener cuidado con los calentadores dentro de casa; y no cruzar ríos ni arroyos crecidos durante las lluvias. El frío y la lluvia seguirán siendo noticia en los próximos días, y la mejor manera de enfrentarlos es con información a tiempo y con precaución.",
     "title_en": "EN VIVO) 124; Climate CDMX and rest of Mexico today Wednesday 9 December: cold front 11 hits with heavy rain and frosted",
     "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country",
     "resumen_en": "Live: climate at the CDMX and the rest of Mexico today Wednesday 9 December with cold front 11 hitting with intense rain and frost. Consultation with real-time updates, alerts, news and reports about weather conditions in the country."
@@ -55,7 +57,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-09 08:37",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/9-4qzX_X7dapZ0oAZtoIP1Txw3c=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/RKUK7DY3PNEUDFWYS7QITXJOLM.jpg",
-    "resumen": "'Nos va a ayudar muchísimo': Sheinbaum inauguró el nuevo C4 carretero. Durante la conferencia matutina de la presidenta se presentó la sección 'Detector de mentiras'.",
+    "resumen": "La presidenta Claudia Sheinbaum inauguró el nuevo Centro de Comando y Control Carretero, conocido como C4 carretero, en la Ciudad de México, una apuesta para fortalecer la seguridad en las carreteras del país con la mira puesta en el robo de transporte de carga, uno de los delitos que más golpea a las cadenas de suministro y a quienes viven del volante. \"Nos va a ayudar muchísimo porque hay cámaras y arcos de identificación para autos\", aseguró la mandataria durante la presentación del centro en su conferencia matutina.\n\nEl nuevo centro no es una oficina más: tiene 88 estaciones de monitoreo y despacho distribuidas en dos niveles, con la instalación de 3 mil 15 cámaras de videovigilancia en 5 mil puntos, además de 120 arcos carreteros detectores de placas y acceso a miles de cámaras estatales y de autopistas privadas para atender incidentes. Con esa tecnología es posible detectar unidades robadas en tiempo real, reducir los tiempos de respuesta y proteger tanto las cadenas de suministro como el tránsito de las familias que viajan por carretera. Entre las autopistas más vigiladas están la México-Puebla-Veracruz, la México-Acapulco, la México-Querétaro y la Culiacán-Mazatlán-Durango, corredores clave para el comercio y el turismo.\n\nLa inauguración se dio en una mañanera cargada de temas de seguridad. El secretario de Seguridad, Omar García Harfuch, explicó cómo ocurrió el aseguramiento de avionetas presuntamente relacionadas con el crimen organizado en Sinaloa: fue por una denuncia recibida por la Secretaría de Marina, y las fuerzas federales aseguraron 7 avionetas tipo Cessna y una pista clandestina cerca del poblado Arroyo Hondo, al sur de Culiacán, tras reportes de un vuelo irregular y personas armadas. Las aeronaves quedaron a disposición de la Fiscalía General de la República, que realiza las investigaciones correspondientes, sin que se precisara a qué grupo delictivo pertenecen.\n\nEn la misma conferencia, la mandataria destacó una reducción de 51 por ciento en homicidios dolosos, que equivalen a 45 homicidios menos al día, de septiembre de 2024 a noviembre de 2026, y subrayó que noviembre fue el mes más bajo en homicidios de los últimos 12 años. Las entidades que encabezan el mayor número de este delito son el Estado de México, Guanajuato, Sinaloa, Baja California, Chihuahua, Guerrero y Morelos. El C4 carretero llega, en ese contexto, como una herramienta más de la estrategia de seguridad federal: vigilar las carreteras desde un solo centro, con cámaras y arcos que lean placas en tiempo real, para que el robo de carga deje de ser un riesgo cotidiano para transportistas y viajeros. La mañanera también dejó otros temas sobre la mesa. La presidenta rechazó dar más recursos al Instituto Nacional Electoral para las elecciones de 2027, al considerar que tiene lo suficiente para organizarlas, y habló de la Operación Enjambre en el Estado de México, donde se reforzará la seguridad en municipios como Valle de Bravo, Jilotzingo, Villa Guerrero y Texcatitlán; desde su inicio, en noviembre de 2024, ese operativo suma 138 servidores y exservidores públicos detenidos, además de 27 presidentes municipales en funciones y 11 expresidentes. También se abordó el reporte de un supuesto dron caído en la comunidad de El Parotal, en Guerrero, que el secretario de Seguridad dijo que debe estar bajo custodia de la fiscalía para comprobar lo ocurrido. Entre anuncios de tecnología, operativos y cifras, la inauguración del C4 carretero fue el tema con el que la presidenta quiso abrir el día: una promesa de carreteras más vigiladas y de respuestas más rápidas cuando algo salga mal en el camino.",
     "title_en": "'lt's going to help us a lot ': Sheinbaum inaugurates the new C4 Reel",
     "summary_en": "The \"Faithful Detector\" section was introduced at President Sheinbaum's morning conference.",
     "resumen_en": "'It's going to help us a great deal ': Sheinbaum inaugurated the new C4 carrier. The \"Faithful Detector\" section was introduced at the president's morning conference."
@@ -831,7 +833,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "Historical registration of 23 million jobs at IMSS up to November",
-    "summary_en": "The Mexican Social Security Institute (IMSS) had registered 23 million 246 thousand 917 jobs last November 30, the highest number since registration."
+    "summary_en": "The Mexican Social Security Institute (IMSS) had registered 23 million 246 thousand 917 jobs last November 30, the highest number since registration.",
+    "resumen": "El empleo formal tocó su máximo histórico: más de 23 millones de puestos registrados ante el IMSS al cierre de noviembre, una cifra que no se había visto antes."
   },
   {
     "title": "Sindicato Minero exige ayuda federal en disputa con empresa canadiense",
@@ -842,7 +845,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "Miner union demand federal assistance in dispute with Canadian company",
-    "summary_en": "Although the Federal Labour Court legally declared the strike at Tayoltita's mine, Durango, the National Miner Union denounced the refusal of First Majestic to negotiate and requested the federal government to intervene to resolve the conflict. He also warned that if the company holds its posture..."
+    "summary_en": "Although the Federal Labour Court legally declared the strike at Tayoltita's mine, Durango, the National Miner Union denounced the refusal of First Majestic to negotiate and requested the federal government to intervene to resolve the conflict. He also warned that if the company holds its posture...",
+    "resumen": "La huelga en la mina de Tayoltita ya fue declarada legal, pero la empresa canadiense se niega a negociar: el Sindicato Minero pide ahora la intervención del gobierno federal."
   },
   {
     "title": "México se mantiene como el principal socio comercial de EU",
@@ -853,7 +857,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "Mexico remains US's leading commercial partner",
-    "summary_en": "Mexico was the leading commercial partner of the U.S. in October 2026 with an unprecedented exchange of goods for a same month of $103 billion, representing 16.9 percent of that country's total trade, according to the U.S. Census Bureau."
+    "summary_en": "Mexico was the leading commercial partner of the U.S. in October 2026 with an unprecedented exchange of goods for a same month of $103 billion, representing 16.9 percent of that country's total trade, according to the U.S. Census Bureau.",
+    "resumen": "México se mantuvo como el principal socio comercial de Estados Unidos: en octubre el intercambio llegó a 103 mil 700 millones de dólares, un récord para ese mes."
   },
   {
     "title": "Carlos Martínez García: Francisco I. Madero, ¿calle peatonal?",
@@ -864,7 +869,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "Carlos Martínez García: Francisco I. Madero, pedestrian street?",
-    "summary_en": "In Mexico City we constantly lose spaces. We have to move to the defensive, looking everywhere as a precautionary measure to avoid being run down by cyclists, bikers and users of electrical skates."
+    "summary_en": "In Mexico City we constantly lose spaces. We have to move to the defensive, looking everywhere as a precautionary measure to avoid being run down by cyclists, bikers and users of electrical skates.",
+    "resumen": "Caminar por la capital se ha vuelto un acto de defensa propia: los peatones pierden espacio frente a ciclistas, motos y autos, y el texto se pregunta si una calle emblemática debería ser peatonal."
   },
   {
     "title": "De partidos, marcha del domingo: Sheinbaum",
@@ -875,7 +881,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "Party March of Sunday: Sheinbaum",
-    "summary_en": "The march this Sunday in defense of the INE attests to the \"freedom of expression and assembly\" in the country, President Claudia Sheinbaum Pardo said, after noting that it was announced as an partisan mobilization but \"it was a march of political parties, obviously.\""
+    "summary_en": "The march this Sunday in defense of the INE attests to the \"freedom of expression and assembly\" in the country, President Claudia Sheinbaum Pardo said, after noting that it was announced as an partisan mobilization but \"it was a march of political parties, obviously.\"",
+    "resumen": "La marcha del domingo en defensa del INE es, para la presidenta, una muestra de libertad de expresión y de reunión: destacó que se anunció como una movilización apartidista."
   },
   {
     "title": "Sheinbaum felicita al Tri femenil por pase al Mundial y a los Olímpicos",
@@ -886,7 +893,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "Sheinbaum congratulates the Women's Tri for passing to the World Cup and the Olympics",
-    "summary_en": "Mexico's President Claudia Sheinbaum congratulated the Mexican women's selection after his ticket to Brazil's 2027 World Cup and to the 2028 Los Angeles Olympic Games."
+    "summary_en": "Mexico's President Claudia Sheinbaum congratulated the Mexican women's selection after his ticket to Brazil's 2027 World Cup and to the 2028 Los Angeles Olympic Games.",
+    "resumen": "Doble boleto, doble festejo: la presidenta felicitó al Tri femenil por clasificar al Mundial de Brasil 2027 y a los Juegos Olímpicos de Los Ángeles 2028."
   },
   {
     "title": "Tribunal declara infundada la impugnación del MP a suspensión otorgada a Gilda Lozoya",
@@ -897,7 +905,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "Court declares the PM's challenge to suspend Gilda Lozoya unfounded",
-    "summary_en": "A collegiate court declared unfounded the federal government's opposition to the provisional suspension granted to Gilda Susana Lozoya Austin, who reported the leaking of confidential information, photographs and videos that federal authorities had taken during his arrest last July at the International Airport of Mexico City (SAICM)."
+    "summary_en": "A collegiate court declared unfounded the federal government's opposition to the provisional suspension granted to Gilda Susana Lozoya Austin, who reported the leaking of confidential information, photographs and videos that federal authorities had taken during his arrest last July at the International Airport of Mexico City (SAICM).",
+    "resumen": "Un tribunal colegiado le dio la razón a Gilda Lozoya: declaró infundada la impugnación del gobierno federal contra la suspensión provisional que protege su información confidencial."
   },
   {
     "title": "Autoriza el Congreso al gobierno garantía de pago para renovar la línea 3 del Metro",
@@ -908,7 +917,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "Approves Congress to government payment guarantee to renew Metro line 3",
-    "summary_en": "With the support of Civil Movement and the abstention of panists and pritists, the Congress of Mexico City, with a Morenist majority, authorized a payment guarantee of nearly 60 billion pesos for the modernization of Metro line 3."
+    "summary_en": "With the support of Civil Movement and the abstention of panists and pritists, the Congress of Mexico City, with a Morenist majority, authorized a payment guarantee of nearly 60 billion pesos for the modernization of Metro line 3.",
+    "resumen": "La modernización de la Línea 3 del Metro ya tiene respaldo financiero: el Congreso capitalino autorizó una garantía de pago de casi 60 mil millones de pesos."
   },
   {
     "title": "El gobierno apoyará a empresas alcanzadas por sentencia de impuesto",
@@ -919,7 +929,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "The government will support companies reached by tax decision",
-    "summary_en": "The federal government will review the companies reached by the decision passed by the Supreme Court of Justice of the Nation (SCJN) earlier today about VAT in maquila operations, President Claudia Sheinbaum Pardo announced yesterday and emphasized that the export industry's exemption remains intact."
+    "summary_en": "The federal government will review the companies reached by the decision passed by the Supreme Court of Justice of the Nation (SCJN) earlier today about VAT in maquila operations, President Claudia Sheinbaum Pardo announced yesterday and emphasized that the export industry's exemption remains intact.",
+    "resumen": "Tras el fallo de la Suprema Corte sobre el IVA en maquiladoras, el gobierno federal anunció que revisará y apoyará a las empresas alcanzadas por la sentencia."
   },
   {
     "title": "El peso, casi a 20 por dólar",
@@ -930,7 +941,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "The weight at about 20%",
-    "summary_en": "The Mexican peso listed yesterday at 20 pesos a dollars on the wholesale market, on the eve of today's outcome of the last monetary policy meeting of the U.S. Federal Reserve (Fed) year."
+    "summary_en": "The Mexican peso listed yesterday at 20 pesos a dollars on the wholesale market, on the eve of today's outcome of the last monetary policy meeting of the U.S. Federal Reserve (Fed) year.",
+    "resumen": "El peso cerró pegado a los 20 por dólar, a la espera de la última decisión de política monetaria del año de la Reserva Federal de Estados Unidos."
   },
   {
     "title": "Julio Hernández López: Astillero",
@@ -954,7 +966,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "Governor of Morelos refuses to have his term revoked",
-    "summary_en": "Cuernavaca, Mor., Margarita González Saravia, Morenist Governor of Morelos, ruled out to have his term revoked as his campaign of 2024 had promised and argued that there were no legal and political conditions to conduct the proceedings because of the mid-term elections of 2027 and the judicial elections of 2028."
+    "summary_en": "Cuernavaca, Mor., Margarita González Saravia, Morenist Governor of Morelos, ruled out to have his term revoked as his campaign of 2024 had promised and argued that there were no legal and political conditions to conduct the proceedings because of the mid-term elections of 2027 and the judicial elections of 2028.",
+    "resumen": "La gobernadora de Morelos descartó someterse a la revocación de mandato que prometió en campaña: argumenta que no existen condiciones jurídicas ni políticas para hacerlo."
   },
   {
     "title": "Carlos Fernández-Vega: México SA",
@@ -965,7 +978,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "Carlos Fernánezo-Vega: Mexico SA",
-    "summary_en": "A year after year, as far as the \"increases\" to the minimum wage were concerned, officials, vocators and jellies of the neoliberal regime hurried to say that increasing them to something else \"would be to stimulate inflation and to put an end to the economic path of the country,\" who, they say, was always \"on the right track.\" That was just another fallacy of..."
+    "summary_en": "A year after year, as far as the \"increases\" to the minimum wage were concerned, officials, vocators and jellies of the neoliberal regime hurried to say that increasing them to something else \"would be to stimulate inflation and to put an end to the economic path of the country,\" who, they say, was always \"on the right track.\" That was just another fallacy of...",
+    "resumen": "El texto repasa el viejo argumento de que subir el salario mínimo dispararía la inflación y lo contrasta con lo que ha ocurrido en los últimos años."
   },
   {
     "title": "Lluvias causan inundaciones y daños a carreteras en Chiapas y Tabasco",
@@ -976,7 +990,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "Floods cause flooding and damage to roads in Chiapas and Tabasco",
-    "summary_en": "The rain caused by cold front number 11 resulted in river outlays, flooding and damage to roads in municipalities of the north of Chiapas as well as in 13 locations of Teapa and Tabasco."
+    "summary_en": "The rain caused by cold front number 11 resulted in river outlays, flooding and damage to roads in municipalities of the north of Chiapas as well as in 13 locations of Teapa and Tabasco.",
+    "resumen": "El frente frío 11 dejó ríos desbordados, inundaciones y carreteras dañadas en el norte de Chiapas y en 13 localidades de Teapa, Tabasco."
   },
   {
     "title": "Pronostican bancos mayor avance del PIB del país",
@@ -987,7 +1002,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "Promises banks to better advance their GDP",
-    "summary_en": "The economic activity in Mexico advanced better than expected this year and its leading banks have been aware. BBVA, the largest bank of those who operate here, an announcement that increased its projection for gross domestic product (GDP) for this year and 2027 while Santander hopes that the economy will gain dynamism."
+    "summary_en": "The economic activity in Mexico advanced better than expected this year and its leading banks have been aware. BBVA, the largest bank of those who operate here, an announcement that increased its projection for gross domestic product (GDP) for this year and 2027 while Santander hopes that the economy will gain dynamism.",
+    "resumen": "La economía avanzó mejor de lo esperado y los bancos lo notan: BBVA elevó su pronóstico de crecimiento para el país."
   },
   {
     "title": "Con el fallo sobre el IVA, el SAT recuperará 4 mil 500 mdp de casos de 2014-18",
@@ -998,7 +1014,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "With VAT failure, SAT will recover 4 thousand 500 mdp of 2014-18 cases",
-    "summary_en": "The Tax Administration Service (SAT) expects to recover about 4 billion pesos, including discounts, once the Supreme Court of Justice of the Nation (SCJN) solved a contradiction of criteria, reported Gari Flores Hernández, general manager of Collection in the body."
+    "summary_en": "The Tax Administration Service (SAT) expects to recover about 4 billion pesos, including discounts, once the Supreme Court of Justice of the Nation (SCJN) solved a contradiction of criteria, reported Gari Flores Hernández, general manager of Collection in the body.",
+    "resumen": "El fallo de la Corte sobre el IVA le abre la puerta al SAT para recuperar unos 4 mil 500 millones de pesos de casos de 2014 a 2018."
   },
   {
     "title": "Terry Cole califica de “histórica” ratificación de la condena a García Luna",
@@ -1009,7 +1026,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "Terry Cole as \"historic\" to ratify his conviction of García Luna",
-    "summary_en": "The U.S. Anti-Drug Agency (DEA) and the Alcohol, Tobacco, Firearms and Explosives Agency (ATF) yesterday held actions against organized crime and security cooperation with Mexico."
+    "summary_en": "The U.S. Anti-Drug Agency (DEA) and the Alcohol, Tobacco, Firearms and Explosives Agency (ATF) yesterday held actions against organized crime and security cooperation with Mexico.",
+    "resumen": "Las agencias antidrogas de Estados Unidos celebraron la ratificación de la condena a García Luna, un fallo que su director calificó de histórico."
   },
   {
     "title": "Ley del IMSS-Bienestar asegura atención gratis a 55 millones y cero rechazo",
@@ -1020,7 +1038,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:02",
     "image": "",
     "title_en": "The IMSS- Welfare Act guarantees free care to 55 million and zero rejection",
-    "summary_en": "The IMSS- Welfare Public Health Services Act will protect free care for 55 million people without social security, will guarantee \"zero rejection\" of patients in the public system and will set that the budget of the body cannot be less than that of the previous year, stated yesterday its director, Alejandro Svarch Pérez."
+    "summary_en": "The IMSS- Welfare Public Health Services Act will protect free care for 55 million people without social security, will guarantee \"zero rejection\" of patients in the public system and will set that the budget of the body cannot be less than that of the previous year, stated yesterday its director, Alejandro Svarch Pérez.",
+    "resumen": "Atención gratuita para 55 millones de personas sin seguridad social y cero rechazo de pacientes: eso promete la nueva ley del IMSS-Bienestar."
   },
   {
     "title": "Saturados y contaminados: Sigue el reporte de la calidad del aire EN VIVO en CDMX y Edomex",
@@ -1031,7 +1050,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:00",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/oDYvSOUvMRUQdh4dEYuEKSH8jIE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/PTREVEQCCBDVZKCKYPQGUGCUNY.jpg",
     "title_en": "Saturates and Contaminated: Following the report of air quality IN VIVO at CDMX and Edomex",
-    "summary_en": "The Double Today No Circula remains at the CDMX this Wednesday. He knows what cars don't come out and how pollution goes."
+    "summary_en": "The Double Today No Circula remains at the CDMX this Wednesday. He knows what cars don't come out and how pollution goes.",
+    "resumen": "La contingencia sigue: el Doble Hoy No Circula se mantiene este miércoles en la capital, mientras el reporte en vivo sigue la calidad del aire minuto a minuto."
   },
   {
     "title": "Metrobús hoy 9 de diciembre: estado del servicio en esta última hora",
@@ -1042,7 +1062,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 06:00",
     "image": "https://www.infobae.com/resizer/v2/JPATSNL7JNFK3BWIRTQNLY773M.jpg?auth=91f8e4f473c7324c21186ffd313746fda80bf493549a2440cb44e504d303abac&smart=true&width=1920&height=1080",
     "title_en": "Metrobus today 9 December: status of service at this last hour",
-    "summary_en": "Inaugurated on 19 June 2005, currently transport more than 22 million users a year"
+    "summary_en": "Inaugurated on 19 June 2005, currently transport more than 22 million users a year",
+    "resumen": "El Metrobús mueve a más de 22 millones de personas al año: consulta aquí cómo va el servicio este miércoles 9 de diciembre."
   },
   {
     "title": "Alcaldes se “descomponen” en el camino",
@@ -1053,7 +1074,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 05:57",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/TipwDCwg0tYkV0cUH1xQD1FrU38=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/HT3ZYNL5RNEELCWKJ3HJROKSQM.jpg",
     "title_en": "Mayors get \"broken up\" on the way",
-    "summary_en": "The national leader of Morena, Ariadna Montiel, admitted that \"a propose candidate arrives, wins, takes office and we have to follow him up, because many come under favourable conditions and on the way they decompose.\""
+    "summary_en": "The national leader of Morena, Ariadna Montiel, admitted that \"a propose candidate arrives, wins, takes office and we have to follow him up, because many come under favourable conditions and on the way they decompose.\"",
+    "resumen": "La dirigente nacional de Morena lo admitió sin rodeos: muchos alcaldes llegan con condiciones favorables y en el camino 'se descomponen'."
   },
   {
     "title": "BlackRock ve en la adopción de la IA una oportunidad de inversión en empresas mexicanas",
@@ -1064,7 +1086,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 05:50",
     "image": "https://cdn-3.expansion.mx/dims4/default/4318a54/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F4a%2F57%2F7b57b13c4678a929ee71b608c097%2Fblackrock-inteligencia-artificial-empresas-ipc-bmv.jpeg",
     "title_en": "BlackRock sees an opportunity to invest in Mexican companies at the adoption of the IA",
-    "summary_en": "Banorte multiplied product acceptance by 10, Cemex incorporates technology into its industrial processes and Walmart challenges the automation of its distribution centers."
+    "summary_en": "Banorte multiplied product acceptance by 10, Cemex incorporates technology into its industrial processes and Walmart challenges the automation of its distribution centers.",
+    "resumen": "La inteligencia artificial ya mueve inversiones en México: Banorte multiplicó por diez la aceptación de productos y Cemex y Walmart la integran a sus operaciones."
   },
   {
     "title": "Cómo se encuentra la calidad del aire en la CDMX y Edomex",
@@ -1075,7 +1098,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 05:45",
     "image": "https://www.infobae.com/resizer/v2/7YP5552IMVHBBIX4AAQ7PX4CSA.jpg?auth=8b02676dc49dd203ee0e73cccda22533aaf7d811ea438efffbe724365eca8892&smart=true&width=1456&height=816",
     "title_en": "How to find air quality in CDMX and Edomex",
-    "summary_en": "Different types of pollutants are found in the environment, many of them are breathing them, and that's why town authorities warn about the state of oxygen in the capital and conurban area"
+    "summary_en": "Different types of pollutants are found in the environment, many of them are breathing them, and that's why town authorities warn about the state of oxygen in the capital and conurban area",
+    "resumen": "No todos los contaminantes se ven, pero todos se respiran: así está la calidad del aire en la capital y la zona conurbada."
   },
   {
     "title": "Sismo de 4.1 de magnitud se registra en Chiapas",
@@ -1086,7 +1110,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 05:31",
     "image": "https://www.infobae.com/resizer/v2/6FEUQO4LGRFYZGNBS7TRSM5SO4.jpg?auth=82f20c7f1645192d8e68a4f378b497ba3e1ec2f028a523ef9a6256964013ce3e&smart=true&width=1920&height=1080",
     "title_en": "A figure of 4.1 magnitude was found in Chiapas",
-    "summary_en": "The seismic movement occurred at 04: 57 hours, at a distance of 146 km from Cd Hidalgo and had a depth of 10.0 km"
+    "summary_en": "The seismic movement occurred at 04: 57 hours, at a distance of 146 km from Cd Hidalgo and had a depth of 10.0 km",
+    "resumen": "Un sismo de magnitud 4.1 sacudió Chiapas durante la madrugada, con epicentro a 146 kilómetros de Ciudad Hidalgo."
   },
   {
     "title": "Chiapas registra sismo de 4.0 de intensidad en Cd Hidalgo",
@@ -1097,7 +1122,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 05:31",
     "image": "https://www.infobae.com/resizer/v2/FRALXZ6MDFAQZBY4IKR3FB6TBY.jpg?auth=aaed1e58cab45d918e75e9c68d26d5d0d989f04b6e71d2cc696a2ff6195049fa&smart=true&width=1920&height=1080",
     "title_en": "Chiapas Record 4.0 Intent Seism at Cd Hidalgo",
-    "summary_en": "The tremor occurred at 04: 59 hours, at a distance of 137 km from Cd Hidalgo and had a depth of 10.0 km"
+    "summary_en": "The tremor occurred at 04: 59 hours, at a distance of 137 km from Cd Hidalgo and had a depth of 10.0 km",
+    "resumen": "Minutos después del primer temblor, Chiapas registró otro sismo de magnitud 4.0 cerca de Ciudad Hidalgo."
   },
   {
     "title": "¿Y quién habla por los asegurados?",
@@ -1108,7 +1134,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 05:25",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/X7Fee0zQ9XtiKyeh892T_Vhj47E=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/WPLKMGHJLRH6JHZSQ7OMREJCZE.jpg",
     "title_en": "And who's talking about them?",
-    "summary_en": "No one wants to go to the IMSS, to the ISSSTE, but to the IMSS- Welfare and, in states that did not join them, there's anything about them, so whoever can pay for private treatment will do so to get better care."
+    "summary_en": "No one wants to go to the IMSS, to the ISSSTE, but to the IMSS- Welfare and, in states that did not join them, there's anything about them, so whoever can pay for private treatment will do so to get better care.",
+    "resumen": "Quien puede pagar atención privada lo hace, y quien no, se queda con un sistema que nadie defiende: el texto se pregunta quién habla por los asegurados."
   },
   {
     "title": "Temblor hoy 9 de diciembre en México: se registró un sismo de magnitud 4.1 en Chiapas",
@@ -1119,7 +1146,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 05:21",
     "image": "https://www.infobae.com/resizer/v2/STQDGTFSXNETTP7W7OC5CLVX7M.png?auth=b6b9a3cb36fae2363555e5cfd82e9a79ee976627aa2a90b8ec97320dcf8394ab&smart=true&width=1408&height=768",
     "title_en": "The earthquake today 9 December in Mexico: an earthquake of magnitude 4.1 was registered in Chiapas",
-    "summary_en": "Keep up with all updates about telepast movements throughout the country"
+    "summary_en": "Keep up with all updates about telepast movements throughout the country",
+    "resumen": "Sigue en vivo las actualizaciones sobre los movimientos telúricos registrados este 9 de diciembre en todo el país."
   },
   {
     "title": "Morelos, la frontera que nadie ve",
@@ -1130,7 +1158,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 05:18",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/JS5gUqvb1wfST1LHvny54Tnbhio=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JDG6CO2CHVFQJEUYI5GXNAX4LY.jpg",
     "title_en": "Morelos, the border nobody sees",
-    "summary_en": "The violence in Morelos, a border at the centre of the country that nobody sees, has generated a climate of massive insecurity in the state."
+    "summary_en": "The violence in Morelos, a border at the centre of the country that nobody sees, has generated a climate of massive insecurity in the state.",
+    "resumen": "Morelos es una frontera en el centro del país que nadie ve, y la violencia ha instalado ahí un clima de inseguridad masiva."
   },
   {
     "title": "Precios de la gasolina hoy en Puebla: Litro de Magna, Premium y Diésel este miércoles 9 de diciembre",
@@ -1141,7 +1170,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 05:17",
     "image": "https://www.infobae.com/resizer/v2/VX5JKAU7EZD6JJMPC5XYN2OCGU.jpg?auth=739b0f8a470ca061792b04861ddebdd6a126070bcacec65f1c90b609ff4b98a6&smart=true&width=1920&height=1080",
     "title_en": "Prices of petrol today in Puebla: Litre of Magna, Premium and Diesel this Wednesday 9 December",
-    "summary_en": "The price of gasoline in Mexico can change as a result of multiple factors such as the exchange rate versus the dollar, taxes and even logistics for the move"
+    "summary_en": "The price of gasoline in Mexico can change as a result of multiple factors such as the exchange rate versus the dollar, taxes and even logistics for the move",
+    "resumen": "El litro de gasolina cambia por el tipo de cambio, los impuestos y la logística: estos son los precios de Magna, Premium y Diésel hoy en Puebla."
   },
   {
     "title": "La paradoja del mercado laboral en México",
@@ -1151,7 +1181,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-09 05:06",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/pAr8ujThUfSEgqKOFL_uX_jtlsI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ZCDQEHARX5ADVPEALAU3DMERD4.jpg",
-    "title_en": "The Labour Market Paradox in Mexico"
+    "title_en": "The Labour Market Paradox in Mexico",
+    "resumen": "El mercado laboral mexicano vive una paradoja: hay cifras que celebran y realidades que no cuadran, y el texto desmenuza por qué."
   },
   {
     "title": "Senado aprueba nueva Ley del IMSS-Bienestar para garantizar servicios médicos gratuitos",
@@ -1162,7 +1193,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 05:03",
     "image": "https://www.infobae.com/resizer/v2/DRO47K77YBFU7CSDCS2BOV5X6I.jpeg?auth=2ddb88b05753ed42db1739412655a3d8044b26165b292235d43e7f09d1fd66fc&smart=true&width=2560&height=1707",
     "title_en": "Senate approves new IMSS- Welfare Act to guarantee free medical care",
-    "summary_en": "The opposition cautioned that the reform did not guarantee sufficient resources, medicines and medical personnel to care for the population without social security"
+    "summary_en": "The opposition cautioned that the reform did not guarantee sufficient resources, medicines and medical personnel to care for the population without social security",
+    "resumen": "El Senado aprobó la nueva ley del IMSS-Bienestar para garantizar servicios médicos gratuitos, aunque la oposición advierte que faltan recursos, medicamentos y personal."
   },
   {
     "title": "México: hacia la construcción de un piso social básico",
@@ -1173,7 +1205,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 05:00",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/6LP2NLt90Ns18EI3pf7JjExaKy8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/DBJUHKZLKFGLHLLRHKZLTPKLVA.png",
     "title_en": "Mexico: To build a basic social floor",
-    "summary_en": "Mexico seeks to build a basic social floor through better wages, reduced information and universal access to social protection."
+    "summary_en": "Mexico seeks to build a basic social floor through better wages, reduced information and universal access to social protection.",
+    "resumen": "Mejores salarios, menos informalidad y protección social universal: México busca construir un piso social básico para todas las personas."
   },
   {
     "title": "En México las empresas tienen dificultades para sostener empleos ante el incremento del salario mínimo",
@@ -1184,7 +1217,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 05:00",
     "image": "",
     "title_en": "In Mexico, businesses have difficulties with jobs with an increase in minimum wage",
-    "summary_en": "with difficulties with jobs"
+    "summary_en": "with difficulties with jobs",
+    "resumen": "Sube el salario mínimo y las empresas sienten la presión: muchas tienen dificultades para sostener los empleos que ya tienen."
   },
   {
     "title": "Fotomultas en el Periférico de Mérida: abogado explica cuándo pueden anularse y cómo defenderte",
@@ -1195,7 +1229,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 04:45",
     "image": "",
     "title_en": "Fotomultas in Merida's Peripherical: A lawyer explains how they can be put out and how to defend you",
-    "summary_en": "Fotomultas can be a legitimate instrument to improve road safety at Mérida but their implementation should be accompanied by transparency, legal certainty and unrestricted respect for due process, considers law doctor Jorge Rivero Evia, president of the Yucatan Bar Association. The professional points out that you should not miss..."
+    "summary_en": "Fotomultas can be a legitimate instrument to improve road safety at Mérida but their implementation should be accompanied by transparency, legal certainty and unrestricted respect for due process, considers law doctor Jorge Rivero Evia, president of the Yucatan Bar Association. The professional points out that you should not miss...",
+    "resumen": "Las fotomultas pueden mejorar la seguridad vial, pero sin transparencia y debido proceso no se sostienen: un abogado explica cuándo se pueden anular y cómo defenderse."
   },
   {
     "title": "El salario medio ya vale solo dos mínimos",
@@ -1206,7 +1241,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 04:34",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Ivc_G18XOZqt5WWGiXpdxiU0HAw=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3ZOHD3PG5ZG55IZVZNFFJBZ5WQ.jpg",
     "title_en": "The average wage's worth only two minimum",
-    "summary_en": "The risk does not appear to be a fall in formal employment but a lower and more focused generation of older employers. The fall of December and the bounce of January will give the first clues."
+    "summary_en": "The risk does not appear to be a fall in formal employment but a lower and more focused generation of older employers. The fall of December and the bounce of January will give the first clues.",
+    "resumen": "El salario medio ya solo vale dos mínimos y el riesgo no es perder empleos, sino crear menos de los previstos y concentrados en los grandes empleadores."
   },
   {
     "title": "Pensar en México desde afuera",
@@ -1217,7 +1253,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 04:30",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/otUtOUPeUgeeSq-XB_-KBp3dl8g=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/NW6QVQ74G5HEJNRFTN4G6LR7TU.jpg",
     "title_en": "To think about Mexico from outside",
-    "summary_en": "Mexico and the world face economic challenges such as productivity, artificial intelligence, migration and population ageing."
+    "summary_en": "Mexico and the world face economic challenges such as productivity, artificial intelligence, migration and population ageing.",
+    "resumen": "Productividad, inteligencia artificial, migración y envejecimiento: México y el mundo enfrentan los mismos desafíos, vistos desde afuera."
   },
   {
     "title": "Palmeiras vs. Toluca HOY: ¿A qué hora y dónde ver el Derbi de las Américas en la Copa Intercontinental 2026?",
@@ -1228,7 +1265,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 04:00",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/f7OVYz3gTizScfrQL1wZrZ2qJjw=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/WAG7A6WWOZAFTICCPRRQKMWQRY.jpeg",
     "title_en": "Palmeiras vs. Toluca HOY: What time and where to see the Derbi of the Americas at the 2026 Intercontinental Cup?",
-    "summary_en": "Know the date, time at CDMX, stage and transmission from Toluca vs. Palmeiras por el Derbi de las Américas de la Copa Intercontinental 2026."
+    "summary_en": "Know the date, time at CDMX, stage and transmission from Toluca vs. Palmeiras por el Derbi de las Américas de la Copa Intercontinental 2026.",
+    "resumen": "Toluca se juega el Derbi de las Américas ante Palmeiras: aquí la hora en CDMX, el estadio y dónde ver el partido de la Copa Intercontinental."
   },
   {
     "title": "El salario mínimo se puede decretar, la prosperidad no",
@@ -1239,7 +1277,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 01:17",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/23/6a6274fba2320.png",
     "title_en": "The minimum wage can be decreed and prosperity cannot",
-    "summary_en": "To raise the minimum wage by decree without increasing productivity increases formal employment, strikes small businesses and promotes informality, compromising Mexico's sustainable economic growth."
+    "summary_en": "To raise the minimum wage by decree without increasing productivity increases formal employment, strikes small businesses and promotes informality, compromising Mexico's sustainable economic growth.",
+    "resumen": "Elevar el salario mínimo por decreto sin más productividad encarece el empleo formal, golpea a las pequeñas empresas e impulsa la informalidad."
   },
   {
     "title": "INE: fe pública para tapar el crimen",
@@ -1250,7 +1289,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 01:01",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/o2hK6WxezHewtu5jS1ObFW1ZK2I=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/GDUBX5QQOVBJFKJLAIGQWNBOEY.jpg",
     "title_en": "INE: public faith to cover up crime",
-    "summary_en": "For months the INE held that the hard drive that was taken from the ex-worker who defended Calles was his, and that his bills and inventory were his. What do you think? He's been put back. Did they lie or give them a public good?"
+    "summary_en": "For months the INE held that the hard drive that was taken from the ex-worker who defended Calles was his, and that his bills and inventory were his. What do you think? He's been put back. Did they lie or give them a public good?",
+    "resumen": "Durante meses el instituto sostuvo que el disco duro era suyo, con facturas e inventario: ya se lo devolvieron a la extrabajadora y la pregunta es si mintieron o regalaron un bien público."
   },
   {
     "title": "Todos vuelan… pero lejos: ¿Cuáles aerolíneas dejarán de viajar al aeropuerto de Tulum?",
@@ -1261,7 +1301,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 00:54",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/obs8mn392VHlg3qcf1iNXUYjdDE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/X73I4KH5S5B5JIXINSH3MY6UM4.jpg",
     "title_en": "They all fly but far: What airlines will stop travelling to Tulum airport?",
-    "summary_en": "National and international airlines have been added to Tulum airport's exodus with market conditions in the area."
+    "summary_en": "National and international airlines have been added to Tulum airport's exodus with market conditions in the area.",
+    "resumen": "Aerolíneas nacionales e internacionales se suman al éxodo del aeropuerto de Tulum ante las condiciones del mercado en la zona."
   },
   {
     "title": "Volkswagen Golf se divide entre México, Alemania y China: Puebla hará el de gasolina; Wolfsburg, el eléctrico con arquitectura de XPeng",
@@ -1272,7 +1313,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 20:32",
     "image": "",
     "title_en": "Volkswagen Golf Diverts Between Mexico, Germany and China: Puebla will do that of gasoline and Wolfsburg, the electrical with architecture of XPeng",
-    "summary_en": "Volkswagen found a quite unique way to keep Golf alive: to share his future with three countries. Mexico will manufacture the version of gasoline, Germany will care about electricity and China will put some of the technologies that will give both their lives. The ninth generation of one of the most important cars of the German brand will have two very..."
+    "summary_en": "Volkswagen found a quite unique way to keep Golf alive: to share his future with three countries. Mexico will manufacture the version of gasoline, Germany will care about electricity and China will put some of the technologies that will give both their lives. The ninth generation of one of the most important cars of the German brand will have two very...",
+    "resumen": "El Golf se reparte entre tres países para seguir vivo: Puebla fabricará la versión de gasolina, Alemania la eléctrica y China pondrá parte de la tecnología."
   },
   {
     "title": "La creación de empleo formal sube 22% y Banamex prevé mayor expansión en 2027",
@@ -1283,7 +1325,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 19:38",
     "image": "https://cdn-3.expansion.mx/dims4/default/5b132be/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F87%2F6a%2F1d0339af4dccb2cf69d04beb453c%2Fempleo-formal-mexico-imss-noviembre-2026.jpeg",
     "title_en": "The creation of formal employment increases 22% and Banamex expects more expansion by 2027",
-    "summary_en": "Mexico added 729,841 IMSS affiliated jobs in 11 months. November explained 84% of the advantage relative to the same period of the previous year."
+    "summary_en": "Mexico added 729,841 IMSS affiliated jobs in 11 months. November explained 84% of the advantage relative to the same period of the previous year.",
+    "resumen": "México sumó casi 730 mil puestos afiliados al IMSS en once meses y la creación de empleo formal sube 22%: Banamex prevé todavía más expansión en 2027."
   },
   {
     "title": "Mientras Ferrero Rocher es señalado en redes, Huevo San Juan encontró una oportunidad de oro",
@@ -1294,7 +1337,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 19:32",
     "image": "",
     "title_en": "While Ferrero Rocher's been spotted in networks, Novo San Juan found a golden opportunity",
-    "summary_en": "The reputiational crisis of some is the perfect advertising of others. And if they don't tell Ferrero Rocher and Farmacias Guadalajara, they have been silent about a media storm after a worker's retirement from Nuevo León. Meanwhile, Novo San Juan found an opportunity at that chaos to connect with his audience...."
+    "summary_en": "The reputiational crisis of some is the perfect advertising of others. And if they don't tell Ferrero Rocher and Farmacias Guadalajara, they have been silent about a media storm after a worker's retirement from Nuevo León. Meanwhile, Novo San Juan found an opportunity at that chaos to connect with his audience....",
+    "resumen": "La crisis reputacional de unos es la publicidad perfecta de otros: mientras Ferrero Rocher enfrenta una tormenta mediática, Huevo San Juan encontró una oportunidad de oro."
   },
   {
     "title": "Amazon México tiene la mejor tablet para niños y hoy está con precio de remate: ideal para los regalos de Navidad 2026",
@@ -1305,7 +1349,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 19:30",
     "image": "",
     "title_en": "Amazon Mexico has best children's tablet and today with pounding price: ideal for Christmas 2026 gifts",
-    "summary_en": "Just as we have previously shown you Pokémon's children's watches to give away, now's time to think about those little children at home who wish to have a tablet for Christmas. Fortunately, Amazon Mexico also thinks about it, and for this reason we will next discuss with you some about the Amazon Kids Tablet 8 and Amazon Kids Tablet 11 that you can already..."
+    "summary_en": "Just as we have previously shown you Pokémon's children's watches to give away, now's time to think about those little children at home who wish to have a tablet for Christmas. Fortunately, Amazon Mexico also thinks about it, and for this reason we will next discuss with you some about the Amazon Kids Tablet 8 and Amazon Kids Tablet 11 that you can already...",
+    "resumen": "Si falta el regalo de Navidad para los pequeños del hogar, esta tableta para niños está hoy con precio de remate en Amazon México."
   },
   {
     "title": "Chevrolet Sail, el Aveo chino que llega a Brasil pero que será de manufactura local para México",
@@ -1316,7 +1361,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 19:07",
     "image": "https://cdn-3.expansion.mx/dims4/default/90f7f45/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fca%2Fa8%2F5557bf4247d9a3652e412480c309%2Fchevrolet-sail-aveo-manufactura-local-mexico.jpeg",
     "title_en": "Chevrolet Sail, the Chinese Aveo that arrives in Brazil but will be local manufacturing for Mexico",
-    "summary_en": "General Motors will manufacture the Chevrolet Aveo, the second best-selling car in Mexico, while Brazil will import the same model from China under the name of Sail."
+    "summary_en": "General Motors will manufacture the Chevrolet Aveo, the second best-selling car in Mexico, while Brazil will import the same model from China under the name of Sail.",
+    "resumen": "El segundo auto más vendido del país se fabricará en México: General Motors producirá aquí el Aveo, mientras Brasil lo importará desde China bajo el nombre de Sail."
   },
   {
     "title": "Carlos Slim pone una condición para que los salarios sigan subiendo en México: más inversión",
@@ -1327,7 +1373,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 18:02",
     "image": "",
     "title_en": "Carlos Slim puts a condition for wages to continue to rise in Mexico: more investment",
-    "summary_en": "The minimum wage in Mexico will continue to rise by 2027 but maintaining that trend also requires more investment by businesses. That was the stance of Carlos Slim, who felt that his country needed to attract capital to strengthen its economic activity and sustain salary recovery. During a conversation with the EFE and retaken by..."
+    "summary_en": "The minimum wage in Mexico will continue to rise by 2027 but maintaining that trend also requires more investment by businesses. That was the stance of Carlos Slim, who felt that his country needed to attract capital to strengthen its economic activity and sustain salary recovery. During a conversation with the EFE and retaken by...",
+    "resumen": "El salario mínimo seguirá subiendo en 2027, pero para sostenerlo hace falta más inversión: esa es la condición que pone Carlos Slim."
   },
   {
     "title": "En enero aumentará la Pensión Mínima Garantizada de Ley 73 del IMSS tras incremento al salario mínimo: así quedaría",
@@ -1338,7 +1385,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:30",
     "image": "",
     "title_en": "The guaranteed minimum pension of Act 73 of the IMSS will be increased after an increase to the minimum wage in January.",
-    "summary_en": "Recently, President Claudia Sheinbaum announced that Mexico's minimum wage will rise 10.5% by 2027. That means that an employee will gain from 9 45 1.20 to 10 58 8.65 pesos a month across most countries while at the north border from 13.409.80 pesos to 14.080.18 pesos. The adjustment will also raise the Intirit's pension floor..."
+    "summary_en": "Recently, President Claudia Sheinbaum announced that Mexico's minimum wage will rise 10.5% by 2027. That means that an employee will gain from 9 45 1.20 to 10 58 8.65 pesos a month across most countries while at the north border from 13.409.80 pesos to 14.080.18 pesos. The adjustment will also raise the Intirit's pension floor...",
+    "resumen": "En enero sube la Pensión Mínima Garantizada de la Ley 73: con el aumento de 10.5% al salario mínimo en 2027, un trabajador pasaría de ganar 9,451.20 a 10,588.65 pesos al mes."
   },
   {
     "title": "Empresas pagarán más de 4,500 millones de IVA al SAT, luego de resolución de la Corte",
@@ -1349,7 +1397,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:26",
     "image": "https://cdn-3.expansion.mx/dims4/default/8cf1d47/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F53%2Fc1%2F4fcec84d4bf89c950a98965156e5%2F2-sat-300523-ahp-15.jpeg",
     "title_en": "Companies such as Samsung will pay more than 4.5 billion VAT to SAT after Court decision",
-    "summary_en": "The companies that have been supported will have to prepare the portfolio to pay credit to the public prosecutor once each court resolves each case. Debtors shall have the programme with fines and surcharges at 100%."
+    "summary_en": "The companies that have been supported will have to prepare the portfolio to pay credit to the public prosecutor once each court resolves each case. Debtors shall have the programme with fines and surcharges at 100%.",
+    "resumen": "Las empresas amparadas tendrán que preparar la cartera: tras la resolución de la Corte deberán pagar créditos fiscales al SAT, aunque podrán acogerse al programa que condona multas y recargos al 100%."
   },
   {
     "title": "Empresas en México no encuentran especialistas en IA y algunas ya contratan profesionales con menos experiencia",
@@ -1360,7 +1409,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:02",
     "image": "",
     "title_en": "Companies in Mexico do not find IA specialists and some already hire less experienced professionals",
-    "summary_en": "Artificial intelligence's changing the rules to get jobs. While some companies are beginning to put an end to their recruitment plans with the opportunity to automate some tasks, more and more jobs have been put into Mexico applying for information about this technology. Nevertheless, companies are also facing a new..."
+    "summary_en": "Artificial intelligence's changing the rules to get jobs. While some companies are beginning to put an end to their recruitment plans with the opportunity to automate some tasks, more and more jobs have been put into Mexico applying for information about this technology. Nevertheless, companies are also facing a new...",
+    "resumen": "La inteligencia artificial cambia las reglas para conseguir trabajo: las empresas no encuentran especialistas y algunas ya contratan profesionales con menos experiencia."
   },
   {
     "title": "Azcárraga recibirá la final de Cruz Azul y Chivas en el Banorte, pero en 2027 comenzará a pagar la deuda por remodelarlo",
@@ -1371,7 +1421,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:41",
     "image": "https://cdn-3.expansion.mx/dims4/default/faca6cb/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fec%2Fa6%2Fbfab7411469c809ef192a8aeb7bd%2Fcuantos-millones-debe-la-empresa-de-emilio-azcarraga-ollamani-a-banorte-por-el-nuevo-estadio-azteca.jpeg",
     "title_en": "Azcarraga will get the final of Cruz Azul and Chivas at the Banorte, but by 2027 will start to pay the debt for its remodeling",
-    "summary_en": "The refurbishment of the old Azteca Stadio became one of the most important financial commitments for the company that manages the property."
+    "summary_en": "The refurbishment of the old Azteca Stadio became one of the most important financial commitments for the company that manages the property.",
+    "resumen": "El remodelado estadio Banorte recibirá la final entre Cruz Azul y Chivas, pero en 2027 empezará a pagarse la deuda de su remodelación."
   },
   {
     "title": "La pensión mínima garantizada del IMSS bajo la Ley 73 queda así tras aumento del salario mínimo en 2027",
@@ -1382,7 +1433,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:40",
     "image": "https://cdn-3.expansion.mx/dims4/default/2d9796a/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fa4%2Fdf%2Fecbb295f43d4a61bbe8658a6cec1%2Faumento-de-pension-imss-salario-minimo-2027.jpg",
     "title_en": "The minimum pension guaranteed by the IMSS under Act 73 remains so after an increase of the minimum wage by 2027",
-    "summary_en": "Not all pensioners will get the same increase in the amount they have been deposited with them monthly by 2027 through the IMSS Pension."
+    "summary_en": "Not all pensioners will get the same increase in the amount they have been deposited with them monthly by 2027 through the IMSS Pension.",
+    "resumen": "No todos los pensionados recibirán el mismo aumento en 2027: así queda la pensión mínima garantizada del IMSS bajo la Ley 73 tras el alza al salario mínimo."
   },
   {
     "title": "EU vuelve a batir su récord de compras de bienes a México en octubre con 67,044 mdd",
@@ -1627,7 +1679,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 04:30",
     "image": "",
     "title_en": "Mexico Cooperates \"When He Wants\": The U.S. Announces Extent Confiscation of Precursors",
-    "summary_en": "U.S. Announces Extensive Confiscation of Precursors"
+    "summary_en": "U.S. Announces Extensive Confiscation of Precursors",
+    "resumen": "Estados Unidos anunció un enorme decomiso de precursores químicos y dejó un mensaje incómodo: México coopera 'cuando quiere'."
   },
   {
     "title": "Suben 280% acuerdos reparatorios de la Fiscalía de CDMX",
@@ -1638,7 +1691,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 01:11",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/09/6b18fbd18ff00.jpeg",
     "title_en": "280% Reparations from the CDMX Prosecutor's Office",
-    "summary_en": "Reforms have been made to the institution to expedite processes."
+    "summary_en": "Reforms have been made to the institution to expedite processes.",
+    "resumen": "Los acuerdos reparatorios de la Fiscalía capitalina subieron 280%: la institución modificó sus procesos internos para agilizarlos."
   },
   {
     "title": "Suprema Corte avala difusión periodística sobre seguridad",
@@ -1649,7 +1703,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-09 01:06",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/09/6b18fb863aae1.jpeg",
     "title_en": "Supreme Court challenges news about security",
-    "summary_en": "The SCJN supported the fact that journalists can disseminate information about national security but confirmed that officials with information from the industry should be silent for any reason and refrain from disseminating them."
+    "summary_en": "The SCJN supported the fact that journalists can disseminate information about national security but confirmed that officials with information from the industry should be silent for any reason and refrain from disseminating them.",
+    "resumen": "La Suprema Corte avaló que los periodistas puedan difundir información sobre seguridad nacional, aunque confirmó que los funcionarios del ramo deben guardar silencio."
   },
   {
     "title": "Empresas como Samsung pagarán más de 4,500 millones de IVA al SAT, luego de resolución de la Corte",
@@ -1660,7 +1715,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:26",
     "image": "https://cdn-3.expansion.mx/dims4/default/8cf1d47/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F53%2Fc1%2F4fcec84d4bf89c950a98965156e5%2F2-sat-300523-ahp-15.jpeg",
     "title_en": "Companies such as Samsung will pay more than 4.5 billion VAT to SAT after Court decision",
-    "summary_en": "The companies that have been supported will have to prepare the portfolio to pay credit to the public prosecutor once each court resolves each case. Debtors shall have the programme with fines and surcharges at 100%."
+    "summary_en": "The companies that have been supported will have to prepare the portfolio to pay credit to the public prosecutor once each court resolves each case. Debtors shall have the programme with fines and surcharges at 100%.",
+    "resumen": "Empresas como Samsung tendrán que pagar más de 4 mil 500 millones de pesos de IVA al SAT tras la resolución de la Corte, con la opción de condonar multas y recargos."
   },
   {
     "title": "Cupón Expedia en Diciembre 2026",
@@ -1788,7 +1844,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 18:27",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/zRoZYOrykSxOoCnqwnEuikL8fio=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/CE3H356E5VH3XKQQHXRU55UISY.jpg",
     "title_en": "EU seizes 468 tons of chemical precursors sent from China to the CJNG and Sinaloa Cartel",
-    "summary_en": "Operation Hydra allowed 468 tons of chemicals to be seized to manufacture methamphetamine. The EU estimates its value at $500 million."
+    "summary_en": "Operation Hydra allowed 468 tons of chemicals to be seized to manufacture methamphetamine. The EU estimates its value at $500 million.",
+    "resumen": "La Operación Hydra incautó 468 toneladas de precursores químicos enviados desde China al Cártel de Sinaloa y al CJNG, un cargamento valuado en unos 500 millones de dólares."
   },
   {
     "title": "‘Bienvenido, welcome’: ¿A qué ciudades de EU volará Aeroméxico desde CDMX a partir de enero?",
@@ -1799,7 +1856,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 18:26",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/qWOSqxo7SE6ig0_8evXg69ZI8ZA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/EKUOHCKQWRF6JIHGGMSEXHHD24.jpg",
     "title_en": "'Welcome, welcome ': What US cities will Aeromexic fly from CDMX from January?",
-    "summary_en": "Aeromexic's partnership with Delta Air Lines will reach 30 U.S. destinations."
+    "summary_en": "Aeromexic's partnership with Delta Air Lines will reach 30 U.S. destinations.",
+    "resumen": "A partir de enero, Aeroméxico volará desde la capital a más ciudades de Estados Unidos: su alianza con Delta alcanzará 30 destinos en ese país."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy martes 8 de diciembre: liberan Insurgentes Sur tras retiro de manifestantes",
@@ -1823,7 +1881,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 18:25",
     "image": "https://www.infobae.com/resizer/v2/XT5XUXJVINCUHAKQQLNEMEDZRE.png?auth=286d8af67616f91838c13ed7b3b253a2f3ae6997a85c97fe10293aa580a69ad8&smart=true&width=2752&height=1536",
     "title_en": "Cutzamala system close year about 100% of its capacity: Conagua expects supply up to 2028",
-    "summary_en": "It registered a storage level of 97.11% with 763.021 million cubic metres of water available for the Valle de México"
+    "summary_en": "It registered a storage level of 97.11% with 763.021 million cubic metres of water available for the Valle de México",
+    "resumen": "El Sistema Cutzamala cierra el año casi al 100% de su capacidad, con más de 763 millones de metros cúbicos: Conagua prevé abasto garantizado hasta 2028."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy martes 8 de diciembre:",
@@ -1873,7 +1932,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 18:21",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/27/6b0a377f1be6b.webp",
     "title_en": "How to raise productivity in Mexico? challenges to boost the economy",
-    "summary_en": "The National Labour Productivity Committee will seek to boost investment, infrastructure, technology and training to raise productivity and sustain minimum wage increases without affecting formal employment."
+    "summary_en": "The National Labour Productivity Committee will seek to boost investment, infrastructure, technology and training to raise productivity and sustain minimum wage increases without affecting formal employment.",
+    "resumen": "Subir la productividad es la clave para sostener los aumentos al salario mínimo sin afectar el empleo: el comité nacional buscará impulsarla con inversión, tecnología y capacitación."
   },
   {
     "title": "Ensalada de nopales con queso panela: un almuerzo sencillo que aporta fibra, calcio y vitamina C",
@@ -1884,7 +1944,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 18:21",
     "image": "https://www.infobae.com/resizer/v2/XSTTD2S4ANEITBLLFSI3543BNY.png?auth=708bb0cc219a687a59490562eb94630d68bd595628cc0e4dedd12975f3e134c3&smart=true&width=2752&height=1536",
     "title_en": "Nopal salted with panel cheese: a simple lunch that brings fiber, calcium and vitamin C",
-    "summary_en": "Fresh, light and full of Mexican flavour, the panela cheese nopal salad is an easy alternative to prepare a nutritious lunch at home"
+    "summary_en": "Fresh, light and full of Mexican flavour, the panela cheese nopal salad is an easy alternative to prepare a nutritious lunch at home",
+    "resumen": "Fresca, ligera y con sabor mexicano: la ensalada de nopales con queso panela es un almuerzo sencillo que aporta fibra, calcio y vitamina C."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy martes 8 de diciembre? Reportan accidentes en Línea 1 del STC por conglomeración de personas",
@@ -1908,7 +1969,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 18:12",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ANA3Q63LYZHSLKXYQHQMK2BBIA.jpg?auth=b9d630966096ed3b1772f7f1a5dcb0bd651d1bb2646a7bcb9c4d838f61532ae9&smart=true&width=500",
     "title_en": "Senate approves reform that expands IMSS-Welfare's powers and challenges and challenges with its decision to the Executive",
-    "summary_en": "The new system aims to guarantee free care, medicines and inputs to people without social security"
+    "summary_en": "The new system aims to guarantee free care, medicines and inputs to people without social security",
+    "resumen": "El Senado aprobó la reforma que amplía las atribuciones del IMSS-Bienestar para garantizar atención médica, medicamentos e insumos gratuitos a quienes no tienen seguridad social."
   },
   {
     "title": "BBVA revisa al alza perspectivas de crecimiento de la economía mexicana para 2026 y 2027",
@@ -1919,7 +1981,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 18:12",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/02/10/66e971e930458.jpeg",
     "title_en": "BBVA looks up to its prospects for growing the Mexican economy by 2026 and 2027",
-    "summary_en": "In the Mexico Situation report, BBVA Mexico moved its gross domestic product (GDP) growth outlook from 1.4% to 1.9% by 2026 with an upward bias."
+    "summary_en": "In the Mexico Situation report, BBVA Mexico moved its gross domestic product (GDP) growth outlook from 1.4% to 1.9% by 2026 with an upward bias.",
+    "resumen": "BBVA mejoró su pronóstico para la economía mexicana: ahora espera un crecimiento de 1.9% en 2026, con sesgo al alza."
   },
   {
     "title": "¡Sigue la contingencia! ¿Qué autos no circulan ?",
@@ -1930,7 +1993,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 18:12",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b189cbb95ee6.webp",
     "title_en": "Following the contingency! What cars don't run?",
-    "summary_en": "The Megalópolis Environmental Commission detailed that this environmental condition is because throughout this Tuesday, the Valle de México has been held under the effect of a stationary anti-cyclonic circulation, involving low and medium troposphere levels."
+    "summary_en": "The Megalópolis Environmental Commission detailed that this environmental condition is because throughout this Tuesday, the Valle de México has been held under the effect of a stationary anti-cyclonic circulation, involving low and medium troposphere levels.",
+    "resumen": "Sigue la contingencia ambiental en el Valle de México: consulta qué autos no circulan este miércoles."
   },
   {
     "title": "¿Habrá “norte” el Día de la Virgen de Guadalupe? Viene el frente frío 11 a Yucatán",
@@ -1941,7 +2005,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 18:11",
     "image": "",
     "title_en": "Will there be \"north\" Our Lady's Day of Guadalupe? The cold front 11 to Yucatan",
-    "summary_en": "MÉRID.- The cold front number 11, called \"Spite\" by Yucatan Meteorology, will enter the Yucateca peninsula during the afternoon and evening of tomorrow Thursday, December 10, with rain, \"north\" event, high waves and a fall in temperatures. According to the meteorologist Juan Antonio Palma Solís, coordinator of Metied Mexico, the [...]"
+    "summary_en": "MÉRID.- The cold front number 11, called \"Spite\" by Yucatan Meteorology, will enter the Yucateca peninsula during the afternoon and evening of tomorrow Thursday, December 10, with rain, \"north\" event, high waves and a fall in temperatures. According to the meteorologist Juan Antonio Palma Solís, coordinator of Metied Mexico, the [...]",
+    "resumen": "El frente frío 11, bautizado 'Espita', llegará a la península yucateca la tarde y noche del jueves, con lluvias, evento de 'norte' y oleaje elevado: ¿alcanzará al Día de la Virgen?"
   },
   {
     "title": "Empleo formal en México registra nuevo máximo histórico; aumentan puestos permanentes: STPS",
@@ -1952,7 +2017,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 18:10",
     "image": "https://www.eluniversal.com.mx/resizer/v2/7RTBZ2VFEVDL3EE7MYWBWQM4KE.jpg?auth=453d7199e282ceec7f2b440d1b7544c81c6b527aed371afada24569bfdf8b0da&smart=true&width=500",
     "title_en": "Formal employment in Mexico has a new historic high and jobs have been increased: STPS",
-    "summary_en": "The Social Security and Labour Secretariat reported that more than 23 million workers have been affiliated with social insurance throughout the year"
+    "summary_en": "The Social Security and Labour Secretariat reported that more than 23 million workers have been affiliated with social insurance throughout the year",
+    "resumen": "El empleo formal registró un nuevo máximo histórico: más de 23 millones de trabajadores afiliados al seguro social en lo que va del año, con más puestos permanentes."
   },
   {
     "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy martes 8 de diciembre: Sheinbaum entrega patrullas en Mazatlán para frenar guerra de Mayos y Chapos en Sinaloa",
@@ -1976,7 +2042,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 18:09",
     "image": "",
     "title_en": "Aeromexic will open 3 new direct routes from Mexico to the US in 2027",
-    "summary_en": "MÉXICO.- Traveling from Mexico City to three U.S. destinations will be more direct from January 2027. Aeromexic and Delta Air Lines announced new air connections with Orange County, California, Fort Lauderdale, Florida and Portland, Oregon, as part of their strategy to expand connectivity between [...]"
+    "summary_en": "MÉXICO.- Traveling from Mexico City to three U.S. destinations will be more direct from January 2027. Aeromexic and Delta Air Lines announced new air connections with Orange County, California, Fort Lauderdale, Florida and Portland, Oregon, as part of their strategy to expand connectivity between [...]",
+    "resumen": "Viajar a Estados Unidos será más directo a partir de enero de 2027: Aeroméxico abrirá tres rutas nuevas desde la capital, entre ellas a Orange County, California."
   },
   {
     "title": "Capturan en Sonora a mujer dominicana buscada por Estados Unidos: es acusada de tráfico de fentanilo",
@@ -1987,7 +2054,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 18:08",
     "image": "https://www.infobae.com/resizer/v2/WNDRDHT7BNBINBYHZYLMIH2GVE.jpg?auth=ddb38b4849085073accff7f86a165d2eba23631093f342c128735a5cf9762019&smart=true&width=1920&height=1080",
     "title_en": "Dominican woman wanted by Estados Unidos captured at Sonora: accused of fentanyl traffic",
-    "summary_en": "Military officers have been at the Ignacio Zaragoza al Liza 'N' alley, signaled by a Massachusetts court because of the fentanyl traffic"
+    "summary_en": "Military officers have been at the Ignacio Zaragoza al Liza 'N' alley, signaled by a Massachusetts court because of the fentanyl traffic",
+    "resumen": "En Sonora capturaron a una mujer dominicana buscada por Estados Unidos: una corte de Massachusetts la señala por tráfico de fentanilo."
   },
   {
     "title": "CNDH acredita fallas por muerte de cinco bebés en IMSS Durango",
@@ -1998,7 +2066,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 18:03",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/uPETrFFTeF9JFBa5SGIkwPsZmr4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/23GE7CZVAZFNPK7YRYYWJJFIOY.jpeg",
     "title_en": "CNDH attests to death of five babies at IMSS Durango",
-    "summary_en": "The CNDH documented health care malfunctions at the IMSS General Hospital Durango where five newborn babies died."
+    "summary_en": "The CNDH documented health care malfunctions at the IMSS General Hospital Durango where five newborn babies died.",
+    "resumen": "La CNDH documentó fallas en la atención médica del Hospital General del IMSS en Durango, donde murieron cinco bebés recién nacidos."
   },
   {
     "title": "ONU exige hallar a Carlos Emilio, desaparecido en bar de funcionario de Rocha Moya",
@@ -2009,7 +2078,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:59",
     "image": "",
     "title_en": "UN demand to find Carlos Emilio, missing at Rocha Moya's public official's bar",
-    "summary_en": "Following a request from Brenda Valenzuela, the mother, the UN demand that the Mexican government expedite the location of Carlos Emilio Galvan Valenzuela, who disappeared on October 5, 2025 at Mazatlan, at Ricardo Velarde Cárdenas's bar as Secretary of Economics at Rubén Rocha Moya, former Governor of Sinaloa. Through [...]"
+    "summary_en": "Following a request from Brenda Valenzuela, the mother, the UN demand that the Mexican government expedite the location of Carlos Emilio Galvan Valenzuela, who disappeared on October 5, 2025 at Mazatlan, at Ricardo Velarde Cárdenas's bar as Secretary of Economics at Rubén Rocha Moya, former Governor of Sinaloa. Through [...]",
+    "resumen": "Tras la petición de su madre, la ONU exigió al gobierno mexicano acelerar la búsqueda de Carlos Emilio, desaparecido en octubre de 2025 en un bar de Mazatlán vinculado a un funcionario."
   },
   {
     "title": "Máynez responsabiliza a Sheinbaum por campaña que lo vincula con la alcaldesa de Valle de Bravo",
@@ -2020,7 +2090,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:52",
     "image": "https://www.infobae.com/resizer/v2/EOAJ3UH325DX3FERNLKQMHHRJM.png?auth=0284c792237facd6e4e7c658a8df2620d1abe21c64b1541d0a346d1277e3e654&smart=true&width=2752&height=1536",
     "title_en": "Máynez holds Sheinbaum accountable for his campaign with the mayor of Valle de Bravo",
-    "summary_en": "Citizens Movement Leader claims that this strategy is coordinated with PRI"
+    "summary_en": "Citizens Movement Leader claims that this strategy is coordinated with PRI",
+    "resumen": "El líder de Movimiento Ciudadano responsabiliza a la presidenta de una campaña que lo vincula con la alcaldesa de Valle de Bravo y afirma que se coordina con el PRI."
   },
   {
     "title": "Morena impulsa reforma para eliminar presidencia rotatoria de la Suprema Corte; sucesión de Lenia Batres estaría en riesgo",
@@ -2031,7 +2102,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:48",
     "image": "https://www.eluniversal.com.mx/resizer/v2/XSERXSOVNRBWPOE67XBTOXLB3E.jpg?auth=5b9547b124dd7fb5285b380356faa27ea34aeafe4221d35e536b22bb42e850d9&smart=true&width=500",
     "title_en": "Brunette challenges reform to remove rotating Supreme Court president and his succession to Lenia Batres would be at risk",
-    "summary_en": "Olga Sánchez Cordero and Alfonso Ramírez Cuéllar propose to harmonize articles 94 and 97 of the Political Constitution of the United Mexican States"
+    "summary_en": "Olga Sánchez Cordero and Alfonso Ramírez Cuéllar propose to harmonize articles 94 and 97 of the Political Constitution of the United Mexican States",
+    "resumen": "Morena impulsa una reforma para eliminar la presidencia rotatoria de la Suprema Corte: la sucesión de Lenia Batres estaría en riesgo."
   },
   {
     "title": "Reforma Fiscal 2027 impactará a empresas de bajo margen en Jalisco: Cámara de Comercio",
@@ -2042,7 +2114,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:41",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2021/08/06/66e8ce5898f41.jpeg",
     "title_en": "Reforms fiscal 2027 will impact low-margin companies in Jalisco: Chamber of Commerce",
-    "summary_en": "The businesses that depend on selling large volumes and operate with profit margins of between 2 and 3% will face an increased tax burden, lower liquidity and difficulties with maintaining their profitability."
+    "summary_en": "The businesses that depend on selling large volumes and operate with profit margins of between 2 and 3% will face an increased tax burden, lower liquidity and difficulties with maintaining their profitability.",
+    "resumen": "La reforma fiscal de 2027 pegará a las empresas de bajo margen en Jalisco: con utilidades de apenas 2 o 3%, enfrentarán más carga tributaria y menos liquidez."
   },
   {
     "title": "FGR entrega al INDEP más de 16.6 millones de pesos asegurados en la CDMX",
@@ -2053,7 +2126,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:38",
     "image": "https://www.infobae.com/resizer/v2/CI4NOATZGRFTFNCL4LTE5DVVGI.jpg?auth=db16a304fbcd18a143475d82526cd05cabcb9b034b5bf6a4923141b0e553bf3b&smart=true&width=1920&height=1281",
     "title_en": "FGR gives INDEP more than 16.6 million pesos guaranteed at CDMX",
-    "summary_en": "The Unit transferred the amount to strengthen its custody while the legal disposal of remedies was resolved"
+    "summary_en": "The Unit transferred the amount to strengthen its custody while the legal disposal of remedies was resolved",
+    "resumen": "La FGR entregó al INDEP más de 16.6 millones de pesos asegurados en la Ciudad de México para reforzar su custodia mientras se resuelve su destino legal."
   },
   {
     "title": "Morena, aliados y oposición se unen en San Lázaro para presionar al Senado por la aprobación de la reforma a seguros de gastos médicos mayores",
@@ -2064,7 +2138,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:37",
     "image": "https://www.infobae.com/resizer/v2/GM2FB6AZERHIJONLAT5EIAAOWQ.jpeg?auth=8a3e18b63622c335fb9107c0a3b2f443c00a5ecc98717096e4d4aa9a5bf95288&smart=true&width=1474&height=909",
     "title_en": "Brunette, Allies and opposition join in San Lazaro to put pressure on the Senate for approval of the reform to higher health care insurance",
-    "summary_en": "AMIS's arguments could lead to a postponement of the reform debate to February 2027"
+    "summary_en": "AMIS's arguments could lead to a postponement of the reform debate to February 2027",
+    "resumen": "Morena, aliados y oposición se unieron para presionar al Senado por la reforma a los seguros de gastos médicos mayores, aunque el debate podría aplazarse hasta febrero de 2027."
   },
   {
     "title": "Chivas vs. Cruz Azul: Final de Liga MX Apertura 2026 se transmitiría por primera vez solo en streaming",
@@ -2075,7 +2150,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:35",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/03/02/66e9a00a19079.png",
     "title_en": "Chivas vs. Blue Cross: MX League Final Opening 2026 will first be broadcast only at streaming",
-    "summary_en": "Amazon has been entitled to Chivas parties since 2024."
+    "summary_en": "Amazon has been entitled to Chivas parties since 2024.",
+    "resumen": "La final entre Chivas y Cruz Azul podría verse por primera vez solo en streaming: Amazon tiene los derechos de los partidos del Rebaño desde 2024."
   },
   {
     "title": "¿Cómo obtener la licencia permanente en CDMX sin cita?; conoce los requisitos, costos y dónde tramitarla",
@@ -2086,7 +2162,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:34",
     "image": "https://www.eluniversal.com.mx/resizer/v2/TNI2TNIUEFDSZNZ7TEHTBR5DWU.jpeg?auth=0c3bb34e0452ad68143a7a3ad42a0a6f703115a630ead4c7c592eca9e63ebbc5&smart=true&width=500",
     "title_en": "How to get a permanent CDMX license without an appointment?",
-    "summary_en": "We tell you how to step up the process to get your permanent driver's license"
+    "summary_en": "We tell you how to step up the process to get your permanent driver's license",
+    "resumen": "Tramitar la licencia permanente en la capital sin cita es posible: estos son los requisitos, los costos y dónde hacer el trámite."
   },
   {
     "title": "Nueve barcos partieron de Asia cargados de químicos para el Cártel de Sinaloa y el CJNG: EEUU revela detalles del decomiso de 500 millones de dólares",
@@ -2097,7 +2174,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:32",
     "image": "https://www.infobae.com/resizer/v2/NNUBMUVFEBFFRH2CLPCO4GGZDQ.jpg?auth=c1e942a7c50b039d2f07acee5f8a6a062c722670051893858e5da28db3102ee3&smart=true&width=1920&height=1080",
     "title_en": "Nine ships have been from Asia loaded with chemicals for the Sinaloa Cartel and the CJNG: US reveals details of the $500 million confiscation",
-    "summary_en": "A joint operation intercepted ships loaded with precursors to synthesize methamphetamine intended for Mexican clandestine laboratories"
+    "summary_en": "A joint operation intercepted ships loaded with precursors to synthesize methamphetamine intended for Mexican clandestine laboratories",
+    "resumen": "Nueve barcos partieron de Asia cargados de químicos para los cárteles de Sinaloa y Jalisco: el operativo conjunto interceptó los precursores valuados en 500 millones de dólares."
   },
   {
     "title": "Del T-MEC al salario mínimo: los temas clave para los negocios en México en 2026",
@@ -2108,7 +2186,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:31",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b1892cd0a117.png",
     "title_en": "From T-MEC to minimum wage: key issues for businesses in Mexico in 2026",
-    "summary_en": "The trade relationship with the US, new investment opportunities, changes in corporate strategies and adjustments in consumption trends marked Mexico's business agenda during 2026. In this episode of Reg 458 we have an account of five issues relevant to the business sector throughout the year. We checked the process of..."
+    "summary_en": "The trade relationship with the US, new investment opportunities, changes in corporate strategies and adjustments in consumption trends marked Mexico's business agenda during 2026. In this episode of Reg 458 we have an account of five issues relevant to the business sector throughout the year. We checked the process of...",
+    "resumen": "La relación comercial con Estados Unidos, el salario mínimo y los cambios en el consumo marcaron la agenda de los negocios en México durante 2026."
   },
   {
     "title": "FGR transfiere 16.6 millones de pesos al Indep; recursos fueron asegurados en 234 investigaciones",
@@ -2119,7 +2198,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:24",
     "image": "https://www.eluniversal.com.mx/resizer/v2/MEY2ZIS7VNB7JI54YRW3NAQP7Y.jpg?auth=e6da64f03ea52c4ca162bc8b6098d2c87f533ae49f750dcfc999ae420a8a4e15&smart=true&width=500",
     "title_en": "FGR transfers 16.6 million pesos to Indep and resources have been secured in 234 research",
-    "summary_en": "The prosecution detailed that this action strengthens monitoring, custody and traceability of insured money"
+    "summary_en": "The prosecution detailed that this action strengthens monitoring, custody and traceability of insured money",
+    "resumen": "La fiscalía transfirió 16.6 millones de pesos al Indep: el dinero fue asegurado en 234 investigaciones y ahora queda bajo control y trazabilidad reforzados."
   },
   {
     "title": "Aseguran más de 7 mil litros de combustible ilegal y desmantelan centro de almacenamiento en Hidalgo",
@@ -2130,7 +2210,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:24",
     "image": "",
     "title_en": "They secure more than 7,000 litres of illegal fuel and dismantle storage centre at Hidalgo",
-    "summary_en": "PACHUC.- A property allegedly used to illegally store fuel was exposed during an operation at Cuautepec, Hidalgo. At the place, authorities found 223 containers with a total of 7 thousand 332 litres of hydrocarbon and equipment for their handling and transport. It should be noted that the Unit reported that as a party..."
+    "summary_en": "PACHUC.- A property allegedly used to illegally store fuel was exposed during an operation at Cuautepec, Hidalgo. At the place, authorities found 223 containers with a total of 7 thousand 332 litres of hydrocarbon and equipment for their handling and transport. It should be noted that the Unit reported that as a party...",
+    "resumen": "Más de 7 mil litros de combustible ilegal y un centro de almacenamiento desmantelado en Hidalgo: el operativo en Cuautepec localizó 223 contenedores."
   },
   {
     "title": "Julián LeBarón se registra como aspirante al gobierno de Chihuahua con el partido Somos",
@@ -2141,7 +2222,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:20",
     "image": "https://www.infobae.com/resizer/v2/3MVDXF2H4NBGFAG72Z3IT5UDVE.jpg?auth=ff700f7270bd4668bad03a4583e94b6a6f7644095c7dbf777c4d5b1881632ee9&smart=true&width=1920&height=1080",
     "title_en": "Julián LeBarón registered as an aspirant to the Chihuahua government with the Unes party",
-    "summary_en": "The activist has also materialized his political aspirations with opposition leading to the 2027 elections"
+    "summary_en": "The activist has also materialized his political aspirations with opposition leading to the 2027 elections",
+    "resumen": "El activista Julián LeBarón se registró como aspirante al gobierno de Chihuahua con el partido Somos, rumbo a las elecciones de 2027."
   },
   {
     "title": "CDMX reforzará vigilancia al comercio ambulante en diciembre; buscan evitar excesos durante romerías",
@@ -2152,7 +2234,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:15",
     "image": "https://www.eluniversal.com.mx/resizer/v2/QUNFLNCIRJH6FH67NU3W7LYZUI.jpg?auth=9df8d11aa404e599d764da83803eb3b0b0d73b9952e2598cf587a2a3d1bc39d0&smart=true&width=500",
     "title_en": "CDMX will strengthen monitoring of street trade in December and seek to avoid excesses during romanies",
-    "summary_en": "The Secretary of Government detailed that a number of traffic traders have been traditionally authorized to be put in place in December and have been recovered."
+    "summary_en": "The Secretary of Government detailed that a number of traffic traders have been traditionally authorized to be put in place in December and have been recovered.",
+    "resumen": "La capital reforzará la vigilancia al comercio ambulante en diciembre para evitar excesos durante las romerías, aunque se autorizará un número determinado de comerciantes."
   },
   {
     "title": "Álvaro Obregón declara Bosque Las Águilas Área de Valor Ambiental; zona quedará protegida de construcciones",
@@ -2163,7 +2246,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:10",
     "image": "https://www.eluniversal.com.mx/resizer/v2/D6S66WYCRZCG3F66G6AEXDUUZA.jpg?auth=283e212492c180b8570c075039b9e0c99f92d0abb84bc8c2a1055abae7d1d555&smart=true&width=500",
     "title_en": "Alvaro Obregón declares Bosque Las Águilas Environmental Value Area and will be protected from construction",
-    "summary_en": "The Decree incorporates an environmental conservation regime into the Japan Park and the Las Ávilas Ecological Park"
+    "summary_en": "The Decree incorporates an environmental conservation regime into the Japan Park and the Las Ávilas Ecological Park",
+    "resumen": "El Bosque Las Águilas quedó protegido de las construcciones: la alcaldía Álvaro Obregón lo declaró Área de Valor Ambiental junto con el Parque Japón y el Parque Ecológico."
   },
   {
     "title": "Avanza remodelación de la Línea 3 del Metro CDMX: Congreso garantiza presupuesto",
@@ -2187,7 +2271,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:07",
     "image": "https://www.infobae.com/resizer/v2/2WCFKBTUIVA2TBGYI6LMMWVUGY.jpg?auth=01ea50bc89eba8864e22899298430b02514930997f2d81161d1a057605cde32d&smart=true&width=1080&height=810",
     "title_en": "Imelda Tuñón's lawyer reveals why they moved Maribel Guardia's husband as his grandson's midget",
-    "summary_en": "Antonio Lozano Gracia, an attorney for Imelda Tuñón, reported that Marco Chacón missed avalanos and more than 18 accountability reports for three years at Morelos"
+    "summary_en": "Antonio Lozano Gracia, an attorney for Imelda Tuñón, reported that Marco Chacón missed avalanos and more than 18 accountability reports for three years at Morelos",
+    "resumen": "El abogado de Imelda Tuñón reveló por qué removieron al esposo de Maribel Guardia como albacea de su nieto: omitió avalúos y más de 18 informes de rendición de cuentas en tres años."
   },
   {
     "title": "Región centro de México mejora sus expectativas de empleo para el primer trimestre de 2027",
@@ -2198,7 +2283,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:02",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/04/6aebdc5b8d863.webp",
     "title_en": "Central Mexico region improves employment expectations for first quarter 2027",
-    "summary_en": "The director of manpower for Latin America, Beatriz Robles, explained that at the centre of Mexico's territory there is a positive employment trend, driven by public investment and with the impetus of the construction industry."
+    "summary_en": "The director of manpower for Latin America, Beatriz Robles, explained that at the centre of Mexico's territory there is a positive employment trend, driven by public investment and with the impetus of the construction industry.",
+    "resumen": "La región centro del país mejora sus expectativas de empleo para el primer trimestre de 2027, impulsada por la inversión pública."
   },
   {
     "title": "Cuánto cuesta visitar la villa iluminada de Atlixco desde CDMX y las principales actividades que debes realizar",
@@ -2209,7 +2295,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:02",
     "image": "https://www.infobae.com/resizer/v2/JH6T3LWJPVHGVIZAPFMEZZ3KR4.png?auth=2b55b65a3b3f55a1509694f24d37a278874a4ef1fced8b1140196df6cfd58a8e&smart=true&width=2752&height=1536",
     "title_en": "How much it costs to visit Atlixco's light villa from CDMX and the main activities you have to conduct",
-    "summary_en": "The Illuminated Villa transformed the Historical Center of this Magic People into a nighttime tour where the glow is guaranteed"
+    "summary_en": "The Illuminated Villa transformed the Historical Center of this Magic People into a nighttime tour where the glow is guaranteed",
+    "resumen": "La Villa Iluminada transforma el Centro Histórico de Atlixco en un recorrido nocturno lleno de brillo: cuánto cuesta ir desde la capital y qué hacer ahí."
   },
   {
     "title": "Claudia Sheinbaum vincula crisis de violencia en Sinaloa con injerencia extranjera",
@@ -2220,7 +2307,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 17:00",
     "image": "",
     "title_en": "Claudia Sheinbaum links violence crisis in Sinaloa with foreign interference",
-    "summary_en": "MEXICO.- On Tuesday, Mexico's president, Claudia Sheinbaum, linked the violence crisis at Sinaloa with foreign security interference and reiterated his opposition to any intervention on Mexican territory, a few days after his meeting with his American counterpart, Donald Trump, at the G20 summit in Miami, [...]"
+    "summary_en": "MEXICO.- On Tuesday, Mexico's president, Claudia Sheinbaum, linked the violence crisis at Sinaloa with foreign security interference and reiterated his opposition to any intervention on Mexican territory, a few days after his meeting with his American counterpart, Donald Trump, at the G20 summit in Miami, [...]",
+    "resumen": "La presidenta vinculó la crisis de violencia en Sinaloa con la injerencia extranjera en seguridad y reiteró su rechazo a cualquier intervención en territorio nacional."
   },
   {
     "title": "CONASAMI revisará 61 salarios profesionales",
@@ -2231,7 +2319,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:57",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b188b124f2b1.webp",
     "title_en": "CONSAI will review 61 occupational wages",
-    "summary_en": "Conasami plans to revise the list of minimum occupational wages by 2027 to upgrade protected jobs, integrate new activities and eliminate outdated jobs."
+    "summary_en": "Conasami plans to revise the list of minimum occupational wages by 2027 to upgrade protected jobs, integrate new activities and eliminate outdated jobs.",
+    "resumen": "La Conasami revisará en 2027 los 61 salarios mínimos profesionales para actualizar los oficios protegidos, sumar nuevas actividades y eliminar las obsoletas."
   },
   {
     "title": "Wall Street repunta y Nasdaq avanza 0.84%, tras caída por caso Nvidia y dudas sobre la IA",
@@ -2242,7 +2331,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:55",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/lCIv2XRTiR6uxgBX39MmjfokKqw=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/D46KR42VJBG47DZ2A75DGSS54E.png",
     "title_en": "Wall Street challenges and Nasdaq advances 0.84% after fall by case Nvidia and doubts about IA",
-    "summary_en": "In Mexico, BMV declined 0.14 percent at the close of this Tuesday while airport companies had losses."
+    "summary_en": "In Mexico, BMV declined 0.14 percent at the close of this Tuesday while airport companies had losses.",
+    "resumen": "Wall Street repuntó y el Nasdaq avanzó 0.84% tras la caída por el caso Nvidia, mientras la Bolsa mexicana bajó 0.14% y las aeroportuarias tuvieron pérdidas."
   },
   {
     "title": "Por unanimidad, diputados aprueban declarar 2027 como año de Gertrudis Bocanegra; turnan al Senado",
@@ -2253,7 +2343,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:53",
     "image": "https://www.eluniversal.com.mx/resizer/v2/XOC3Q426GNDHBFA5QJVW6XCQ5Q.png?auth=5f58efb744b5ba7b985b4abdc648c8469ac1bf0492e5badb242e25d5eea6f7b8&smart=true&width=500",
     "title_en": "Unanimously, MEPs approve to declare 2027 as the year of Gertrudis Bocanegra and turn to the Senate",
-    "summary_en": "According to the draft Decree, we seek to demand the political, strategic and intelligence role of women in independence"
+    "summary_en": "According to the draft Decree, we seek to demand the political, strategic and intelligence role of women in independence",
+    "resumen": "Por unanimidad, los diputados aprobaron declarar 2027 como el año de Gertrudis Bocanegra para reivindicar el papel político y estratégico de las mujeres en la Independencia."
   },
   {
     "title": "Tenoch Huerta visita el mural que le dedicaron en Chiapas; homenajea su papel como Namor en Marvel",
@@ -2263,7 +2354,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-08 16:49",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ZYR6UM4A4VASXIPDB2XQ2HNRCE.jpg?auth=01e1109b11a83a4a2545278105e57f9e26bdbaa33b1d32ef66b5d0c8f4bce198&smart=true&width=500",
-    "title_en": "Tenoch Huerta visits his Mural dedicated to him in Chiapas and honors his role as Namor at Marvel"
+    "title_en": "Tenoch Huerta visits his Mural dedicated to him in Chiapas and honors his role as Namor at Marvel",
+    "resumen": "Tenoch Huerta visitó en Chiapas el mural que le dedicaron y rindió homenaje a su papel como Namor en Marvel."
   },
   {
     "title": "Morena acusa a la oposición de utilizar la defensa del INE para disputar espacios en 2027",
@@ -2287,7 +2379,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-08 16:47",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b1888a503b3e.jpeg",
     "title_en": "Mexican video games seek to move from maquila to intellectual property with Connecta Challenge",
-    "summary_en": ") Although the country leads the Latin American market with 76 million players, independent studies face challenges of financing and access to international public servants and the British Council promotes the professionalization of the sector through the Connecta Challenge 2026 program."
+    "summary_en": ") Although the country leads the Latin American market with 76 million players, independent studies face challenges of financing and access to international public servants and the British Council promotes the professionalization of the sector through the Connecta Challenge 2026 program.",
+    "resumen": "México lidera el mercado latinoamericano con 76 millones de jugadores, pero sus estudios independientes buscan dar el salto de la maquila a la propiedad intelectual con el Conecta Challenge."
   },
   {
     "title": "Despojo en CDMX: confiscan un inmueble que fue arrebatado a un guardia de vigilancia por un grupo de personas en la alcaldía Cuauhtémoc",
