@@ -1,5 +1,40 @@
 window.MEXICO_INFORMA_NEWS = [
   {
+    "title": "Instagram for TV llega a México; qué es y cómo funciona",
+    "summary": "Instagram acaba de lanzar su nueva función que permite ver el contenido de la plataforma desde la televisión; te contamos los pasos que debes seguir para lograrlo",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/techbit/que-es-y-como-funciona-instagram-for-tv/",
+    "category": "Tecnología",
+    "date": "2026-12-09 08:40",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/JPY2SXWG6ZCRHKJ3YJD7HKJXP4.jpg?auth=b9dfba535272eaad6408fbe565bc25ed3181179c423f8febb849ed5887805a14&smart=true&width=500",
+    "title_en": "Instagram for TV arrives in Mexico, what and how it works",
+    "summary_en": "Instagram has just launched its new feature that allows you to see the content of the platform from television and we have told you what steps you have to take to achieve this."
+  },
+  {
+    "title": "¿Qué está pasando en el Metro y Metrobús hoy 09 de diciembre? Línea 1 del MB sin servicio por manifestantes",
+    "summary": "Información y actualización del servicio de transporte público en la capital este miércoles en vivo minuto a minuto",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/09/que-esta-pasando-en-el-metro-y-metrobus-hoy-12-de-diciembre/",
+    "category": "Nación",
+    "date": "2026-12-09 08:39",
+    "image": "https://www.infobae.com/resizer/v2/KFK2E3ROIVGHTP35UNC7SJCTLY.jpg?auth=9961ca6c2a2526cb9d10c0b225fdf095936e5ac8d5eb7455288883bea7857d90&smart=true&width=1920&height=1080",
+    "resumen": "¿Qué está pasando en el Metro y Metrobús hoy 9 de diciembre? La Línea 1 del Metrobús está sin servicio por una manifestación. Información y actualización del servicio de transporte público en la capital este miércoles en vivo minuto a minuto.",
+    "title_en": "What's going on at Metro and Metrobus today? MB line 1 without service by protesters",
+    "summary_en": "Information and update of public transport service in the capital this Wednesday live minute to minute",
+    "resumen_en": "What's going on at Metro and Metrobus today, 9 December? The Metrobus Line 1 is out of service by a demonstration. Information and update of public transport service in the capital this Wednesday live minute to minute."
+  },
+  {
+    "title": "Violencia en Sinaloa: matan a balazos a 4 y hieren a 3 en Culiacán y Mazatlán; atacan inmueble con explosivo artesanal",
+    "summary": "Un grupo de agentes municipales, estatales y del ejercito lograron detener a tres personas",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/violencia-en-sinaloa-matan-a-balazos-a-4-y-hieren-a-3-en-culiacan-y-mazatlan-atacan-inmueble-con-explosivo-artesanal/",
+    "category": "Seguridad",
+    "date": "2026-12-09 08:38",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/SWLMDNV4X5FJ7KCHZG64XPCLNI.jpg?auth=56d946d3ae36d069be55bb8bd99df8d8973b6a07aa80d1cc0fa19c04de4022b0&smart=true&width=500",
+    "title_en": "Violence at Sinaloa: 4 killed and 3 wounded at Culiacan and Mazatlan and killed with an artisan explosive",
+    "summary_en": "A group of local, state and army officials have been able to stop three people"
+  },
+  {
     "title": "EN VIVO | Clima CDMX y resto de México hoy miércoles 9 de diciembre: frente frío 11 golpea con lluvias intensas y heladas",
     "summary": "Consulta en tiempo real actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en el país",
     "source": "Infobae México",
@@ -7,9 +42,23 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-09 08:38",
     "image": "https://www.infobae.com/resizer/v2/PZIK2FHP2BE4PLEEOVGIL6PCOI.jpg?auth=732939f6e326ec25ad912e5393216dbea99eb6b311ce109b627b43037ff901e5&smart=true&width=1920&height=1080",
+    "resumen": "En vivo: clima en la CDMX y el resto de México hoy miércoles 9 de diciembre, con el frente frío 11 golpeando con lluvias intensas y heladas. Consulta en tiempo real actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en el país.",
     "title_en": "EN VIVO) 124; Climate CDMX and rest of Mexico today Wednesday 9 December: cold front 11 hits with heavy rain and frosted",
     "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country",
-    "resumen": "En vivo: clima en la CDMX y el resto de México hoy miércoles 9 de diciembre, con el frente frío 11 golpeando con lluvias intensas y heladas. Consulta en tiempo real actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en el país."
+    "resumen_en": "Live: climate at the CDMX and the rest of Mexico today Wednesday 9 December with cold front 11 hitting with intense rain and frost. Consultation with real-time updates, alerts, news and reports about weather conditions in the country."
+  },
+  {
+    "title": "‘Nos va a ayudar muchísimo’: Sheinbaum inaugura el nuevo C4 carretero",
+    "summary": "Durante la conferencia matutina de la presidenta Sheinbaum se presentó la sección 'Detector de mentiras'.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/09/claudia-sheinbaum-mananera-temas-hoy-9-de-diciembre-de-2026-en-vivo/",
+    "category": "Economía",
+    "date": "2026-12-09 08:37",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/9-4qzX_X7dapZ0oAZtoIP1Txw3c=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/RKUK7DY3PNEUDFWYS7QITXJOLM.jpg",
+    "resumen": "'Nos va a ayudar muchísimo': Sheinbaum inauguró el nuevo C4 carretero. Durante la conferencia matutina de la presidenta se presentó la sección 'Detector de mentiras'.",
+    "title_en": "'lt's going to help us a lot ': Sheinbaum inaugurates the new C4 Reel",
+    "summary_en": "The \"Faithful Detector\" section was introduced at President Sheinbaum's morning conference.",
+    "resumen_en": "'It's going to help us a great deal ': Sheinbaum inaugurated the new C4 carrier. The \"Faithful Detector\" section was introduced at the president's morning conference."
   },
   {
     "title": "Volkswagen ofrece hasta 54 mil dólares para incentivar bajas voluntarias; pretende eliminar más de 7 mil puestos en Alemania",
@@ -19,9 +68,21 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-09 08:34",
     "image": "https://www.eluniversal.com.mx/resizer/v2/O6ECMHVLENCVVDQFWBAVXVPDSU.jpg?auth=99d7e6402038a7d129c9ef184f7028476ff5d74679adccba7ff2ccf37e884491&smart=true&width=500",
+    "resumen": "Volkswagen ofrece hasta 54 mil dólares para incentivar bajas voluntarias y pretende eliminar más de 7 mil puestos en Alemania: el importe de las indemnizaciones dependerá del salario y la antigüedad.",
     "title_en": "Volkswagen offers up to $54 million to encourage voluntary casualties and aims at eliminating more than 7,000 jobs in Germany",
     "summary_en": "The amount of compensation will depend on salary and seniority",
-    "resumen": "Volkswagen ofrece hasta 54 mil dólares para incentivar bajas voluntarias y pretende eliminar más de 7 mil puestos en Alemania: el importe de las indemnizaciones dependerá del salario y la antigüedad."
+    "resumen_en": "Volkswagen offers up to $54 million to encourage voluntary casualties and aims at eliminating more than 7,000 jobs in Germany: the amount of compensation will depend on salary and seniority."
+  },
+  {
+    "title": "Sheinbaum inaugura C4 Carretero para vigilar más de 1,400 kilómetros de vías federales",
+    "summary": "La presidenta Claudia Sheinbaum inauguró el Centro de Comando y Control Carretero (C4 Carretero), una infraestructura tecnológica de la Secretaría de Seguridad y Protección Ciudadana (SSPC) que busca detectar incidentes en la red federal de carreteras y coordinar la respuesta de las autoridades.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/sheinbaum-inaugura-c4-carretero-vigilar-1-400-kilometros-vias-federales-20261209-848108.html",
+    "category": "Economía",
+    "date": "2026-12-09 08:34",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/09/6b1966f77b377.png",
+    "title_en": "Sheinbaum inaugurates C4 Reel to monitor more than 1.400 km of federal roads",
+    "summary_en": "President Claudia Sheinbaum inaugurated the Command and Road Control Center (C4 Retiro), a technological infrastructure of the Civil Security and Security Secretariat (SSPC) that aims to detect incidents in the federal road network and coordinate the authorities' response."
   },
   {
     "title": "El lugar secreto de León donde Madero llamó a la Revolución, cantó Ángela Peralta y luchó El Santo",
@@ -31,9 +92,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-09 08:33",
     "image": "https://www.infobae.com/resizer/v2/YDEOBMY4HJARNJ76LLZAHSNOWY.jpg?auth=264a5836ef401c102ab8e73ca05e5891accdc6bf39bc5ce7d6ca15742016b694&smart=true&width=900&height=600",
+    "resumen": "El lugar secreto de León donde Madero llamó a la Revolución, cantó Ángela Peralta y luchó El Santo: un ropero con un vestido de novia, dibujos infantiles y viejas botas recibe hoy a quienes cruzan esta finca de Guanajuato, cuya pista central fue escenario de espectáculos durante más de dos siglos.",
     "title_en": "The secret place of Lion where Madero called the revolution, Angela Peralta sang and fought The Holy",
     "summary_en": "A closet with a wedding dress, children's drawings and old shoes today welcomes those who cross this Guanajuato estate, whose central track was stage of shows for more than two centuries",
-    "resumen": "El lugar secreto de León donde Madero llamó a la Revolución, cantó Ángela Peralta y luchó El Santo: un ropero con un vestido de novia, dibujos infantiles y viejas botas recibe hoy a quienes cruzan esta finca de Guanajuato, cuya pista central fue escenario de espectáculos durante más de dos siglos."
+    "resumen_en": "The secret place of León where Madero called the revolution, Ángela Peralta sang and fought El Santo: a closet with a wedding dress, children's drawings and old boots today welcomes those crossing this Guanajuato estate, whose central track was stage of performances for more than two centuries."
   },
   {
     "title": "Suprema Corte justifica ocultar información sobre viajes de ministros, argumenta riesgos en seguridad",
@@ -43,8 +105,9 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-09 08:32",
     "image": "https://www.infobae.com/resizer/v2/YIYK6LWXW5EOHO347Z44VM7GZY.jpg?auth=c62fc16dfbe3f9cb0bdbc07f395fe0ba710b2edaac5cbfeb5e37abccc95de760&smart=true&width=1920&height=1080",
+    "resumen": "La Suprema Corte justificó ocultar información sobre los viajes de ministros y argumentó riesgos en seguridad.",
     "title_en": "Supreme Court justifies concealing information about ministers' travel, argues security risks",
-    "resumen": "La Suprema Corte justificó ocultar información sobre los viajes de ministros y argumentó riesgos en seguridad."
+    "resumen_en": "The Supreme Court justifiable information about ministers and argued security risks."
   },
   {
     "title": "EN VIVO | La Mañanera de la presidenta Claudia Sheinbaum hoy miércoles 9 de diciembre: en noviembre se registraron 42.2 homicidios al día",
@@ -54,9 +117,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-09 08:31",
     "image": "https://www.infobae.com/resizer/v2/2P3QOOIF6ZGBDNPSNFEPAA45YI.jpg?auth=94d7828240ab296add96a4890a8f27b1dd5f23d2dd9650720f150dc4e422c94b&smart=true&width=1920&height=1080",
+    "resumen": "En vivo: La Mañanera de la presidenta Claudia Sheinbaum hoy miércoles 9 de diciembre. La mandataria informa sobre temas de relevancia nacional e internacional y responde a preguntas de la prensa en su conferencia.",
     "title_en": "_",
     "summary_en": "The Mexican Mandataria reports about issues of national and international relevance and answers questions from the press at his conference",
-    "resumen": "En vivo: La Mañanera de la presidenta Claudia Sheinbaum hoy miércoles 9 de diciembre. La mandataria informa sobre temas de relevancia nacional e internacional y responde a preguntas de la prensa en su conferencia."
+    "resumen_en": "Live: President Claudia Sheinbaum's Mañanera today Wednesday 9 December. The mandataria reports about issues of national and international relevance and answers questions from the press at its conference."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy miércoles 9 de diciembre",
@@ -66,9 +130,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-09 08:30",
     "image": "https://www.infobae.com/resizer/v2/MFQGLJ56TJFDJCUWKB5PUEG24E.jpg?auth=294926f8b96a468f1606901dfbd8ae473316266570877c6372c567c25437c125&smart=true&width=1920&height=1080",
+    "resumen": "En vivo: bloqueos, accidentes y manifestaciones hoy miércoles 9 de diciembre. Mantente informado en tiempo real sobre el acontecer en el Valle de México.",
     "title_en": "_",
     "summary_en": "Keep up with real-time information about occurring in the Valle de México",
-    "resumen": "En vivo: bloqueos, accidentes y manifestaciones hoy miércoles 9 de diciembre. Mantente informado en tiempo real sobre el acontecer en el Valle de México."
+    "resumen_en": "Live: Barriers, accidents and events today Wednesday 9 December. Keep information in real time about occurring in the Valle de México."
   },
   {
     "title": "México se prepara para una nueva era de pagos digitales: negocios enfrentarán desafíos tecnológicos en 2027",
@@ -78,9 +143,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-09 08:30",
     "image": "https://www.infobae.com/resizer/v2/OACQCFKESBET5GKLFY5E7U3ZE4.jpg?auth=a6e370819da0309eba9ec19a68b0c4372398f3409bbccaa9dba9a754c51ce2b4&smart=true&width=1920&height=1080",
+    "resumen": "México se prepara para una nueva era de pagos digitales y los negocios enfrentarán desafíos tecnológicos en 2027: uno de los factores que acelerará esta transición es la disposición de la Secretaría de Hacienda, publicada en el Diario Oficial de la Federación el 27 de noviembre de 2026.",
     "title_en": "Mexico prepares for a new age of digital payments: businesses will face technological challenges by 2027",
     "summary_en": "One of the factors that will accelerate this transition is the provision of the Finance Secretariat, published in the Official Journal of the Federation on 27 November 2026.",
-    "resumen": "México se prepara para una nueva era de pagos digitales y los negocios enfrentarán desafíos tecnológicos en 2027: uno de los factores que acelerará esta transición es la disposición de la Secretaría de Hacienda, publicada en el Diario Oficial de la Federación el 27 de noviembre de 2026."
+    "resumen_en": "Mexico is preparing for a new age of digital payments and businesses will face technological challenges by 2027: one of the factors that will accelerate this transition is the disposal of the Finance Secretariat, published in the Federation's Official Journal of November 27, 2026."
   },
   {
     "title": "¿Se arrepiente? Presidente de la FIA rompe el silencio tras comparar la seguridad de México y Brasil con la de Qatar",
@@ -90,21 +156,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-09 08:27",
     "image": "https://www.infobae.com/resizer/v2/QMZLLTNSKJCXDBYES6M2DKLHN4.JPG?auth=19bb1de9cdf5c4936c1f8ca2e63cb5fe1533cb0a811217ca76be5094afd6221f&smart=true&width=1757&height=988",
+    "resumen": "¿Se arrepiente? El presidente de la FIA rompió el silencio tras comparar la seguridad de México y Brasil con la de Qatar: Mohammed Ben Sulayem explicó el sentido de sus declaraciones y respondió a las críticas que surgieron tras su conversación con George Russell y Lando Norris.",
     "title_en": "Do you regret that? FIA President breaks his silence after comparing Mexico and Brazil's security with Qatar's",
     "summary_en": "Mohammed Ben Sulayem explained his statements and responded to his comments after his conversation with George Russell and Lando Norris",
-    "resumen": "¿Se arrepiente? El presidente de la FIA rompió el silencio tras comparar la seguridad de México y Brasil con la de Qatar: Mohammed Ben Sulayem explicó el sentido de sus declaraciones y respondió a las críticas que surgieron tras su conversación con George Russell y Lando Norris."
-  },
-  {
-    "title": "‘Nos va a ayudar muchísimo’: Sheinbaum inaugura el nuevo C4 carretero",
-    "summary": "Durante la conferencia matutina de la presidenta Sheinbaum se presentó la sección 'Detector de mentiras'.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/09/claudia-sheinbaum-mananera-temas-hoy-9-de-diciembre-de-2026-en-vivo/",
-    "category": "Economía",
-    "date": "2026-12-09 08:25",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/9-4qzX_X7dapZ0oAZtoIP1Txw3c=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/RKUK7DY3PNEUDFWYS7QITXJOLM.jpg",
-    "title_en": "'lt's going to help us a lot ': Sheinbaum inaugurates the new C4 Reel",
-    "summary_en": "The \"Faithful Detector\" section was introduced at President Sheinbaum's morning conference.",
-    "resumen": "'Nos va a ayudar muchísimo': Sheinbaum inauguró el nuevo C4 carretero. Durante la conferencia matutina de la presidenta se presentó la sección 'Detector de mentiras'."
+    "resumen_en": "Do you regret that? The FIA president broke his silence after comparing Mexico's and Brazil's security with Qatar's: Mohammed Ben Sulayem explained his statements and responded to his challenges after his conversation with George Russell and Lando Norris."
   },
   {
     "title": "CDMX tendrá mañana fría y tarde calurosa; continúa contingencia ambiental y alerta amarilla por bajas temperaturas",
@@ -114,9 +169,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-09 08:24",
     "image": "https://www.eluniversal.com.mx/resizer/v2/AH6ZEJXOCVFZXDO6LRUF32YPYU.jpeg?auth=ccf0b99b3eeccd0f99de4bb4a72f37e8ed0a7ea6fb339ee0e8b2529825103ef2&smart=true&width=500",
+    "resumen": "La CDMX tendrá mañana fría y tarde calurosa, con contingencia ambiental y alerta amarilla por bajas temperaturas: en las próximas 24 horas, la temperatura máxima alcanzará los 25° Celsius por la tarde.",
     "title_en": "CDMX will have cold and hot morning and will continue with an environmental contingency and yellow alert with low temperatures",
     "summary_en": "In the next 24 hours, the maximum temperature will reach 25 ° Celsius in the afternoon",
-    "resumen": "La CDMX tendrá mañana fría y tarde calurosa, con contingencia ambiental y alerta amarilla por bajas temperaturas: en las próximas 24 horas, la temperatura máxima alcanzará los 25° Celsius por la tarde."
+    "resumen_en": "The CDMX will have cold and hot late tomorrow with an environmental contingency and low temperature yellow alert: in the next 24 hours, the maximum temperature will reach 25 ° Celsius in the afternoon."
   },
   {
     "title": "Se le escapa la presidencia de la Corte a Lenia Batres: Morena propone cambiar cómo se elige",
@@ -126,9 +182,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-09 08:22",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/BR4UfH1IOa_-ZfjSturx4uRwp5A=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/AX5ISYZ7XJBUXP5SIKUQQFUTGI.jpg",
+    "resumen": "Se le escapa la presidencia de la Corte a Lenia Batres: Morena propone cambiar cómo se elige. Lenia Batres podría quedarse sin la presidencia de la Corte en 2027, y Morena propone que los ministros elijan a quien encabece la SCJN.",
     "title_en": "Lenia Batres escapes his office as President of the Court: Brunette propose to change how to choose",
     "summary_en": "Lenia Batres could run out of his office in 2027. Brunette propose that ministers select whoever heads the SCJN.",
-    "resumen": "Se le escapa la presidencia de la Corte a Lenia Batres: Morena propone cambiar cómo se elige. Lenia Batres podría quedarse sin la presidencia de la Corte en 2027, y Morena propone que los ministros elijan a quien encabece la SCJN."
+    "resumen_en": "Lenia Batres, President of the Court, escapes: Brunette propose to change his choice. Lenia Batres could run out of the Court's office in 2027 and Brunette propose that ministers select whoever heads the SCJN."
   },
   {
     "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy 9 de diciembre: procesan a la alcaldesa de Valla de Bravo por extorsión agravada",
@@ -138,9 +195,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-09 08:21",
     "image": "https://www.infobae.com/resizer/v2/YGL3VJ7YCZBD3P7LE2TROCRHZM.jpg?auth=5b360fd8003f37e266cc447158a7a5dcd0dfc4acede223b67cc29981623f1efa&smart=true&width=1920&height=1080",
+    "resumen": "En vivo: seguridad, narcotráfico y crimen en México hoy 9 de diciembre. Sigue las noticias más importantes sobre los sucesos violentos.",
     "title_en": "EN VIVO) 124; Security, drug and crime in Mexico today 9 December: prosecution of mayor of Valla de Bravo for aggravated extortion",
     "summary_en": "Following the most important news with Infobae Mexico about violent events",
-    "resumen": "En vivo: seguridad, narcotráfico y crimen en México hoy 9 de diciembre. Sigue las noticias más importantes sobre los sucesos violentos."
+    "resumen_en": "Live: Security, drug and crime in Mexico today 9 December. It follows the most important news about violent events."
   },
   {
     "title": "David Benavidez afirma ser el peleador del año tras conquistar una nueva división",
@@ -150,9 +208,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-09 08:18",
     "image": "https://www.infobae.com/resizer/v2/27RWHLVSQ5GINJPANTZBX5RK3I.jpg?auth=03ca28c91f8b9ff948c0577661c21d36a67d8d7f70f42f8d606bfd64c8c40202&smart=true&width=1920&height=1080",
+    "resumen": "David Benavidez afirmó ser el peleador del año tras conquistar una nueva división: el llamado Monstruo Mexicano cerró el año con dos peleas y tres campeonatos obtenidos en su primera campaña dentro de la división crucero.",
     "title_en": "David Benavida claims to be the fighter of the year after his new division",
     "summary_en": "The so-called Mexican Monster closed the year with two fights and three championships obtained in his first campaign within the cruise division",
-    "resumen": "David Benavidez afirmó ser el peleador del año tras conquistar una nueva división: el llamado Monstruo Mexicano cerró el año con dos peleas y tres campeonatos obtenidos en su primera campaña dentro de la división crucero."
+    "resumen_en": "David Benavidor stated that he was the fighter of the year after conquering a new division: the so-called Mexican Monster closed the year with two fights and three championships obtained in his first campaign within the cruise division."
   },
   {
     "title": "México, el país de América Latina con más periodistas asesinados en el último año",
@@ -162,9 +221,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-09 08:13",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/r9C_DSB3KpBbiS4pn7LRG5KrJ2c=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/USEVX76X2RHMTNCMESPD6JI3PE.jpg",
+    "resumen": "México, el país de América Latina con más periodistas asesinados en el último año: Reporteros Sin Fronteras contabilizó 35 periodistas asesinados en 15 países; América Latina concentró 18 víctimas y México encabezó la lista regional.",
     "title_en": "Mexico, the Latin American Country with more journalists killed last year",
     "summary_en": "Reporters Without Borders counted 35 journalists killed in 15 countries and Latin America focused 18 victims and Mexico headed the regional list.",
-    "resumen": "México, el país de América Latina con más periodistas asesinados en el último año: Reporteros Sin Fronteras contabilizó 35 periodistas asesinados en 15 países; América Latina concentró 18 víctimas y México encabezó la lista regional."
+    "resumen_en": "Mexico, the Latin American country with more journalists killed last year: Reporters Without Borders reported 35 journalists killed in 15 countries and Latin America focused 18 victims and Mexico headed the regional list."
   },
   {
     "title": "Continúa el Doble Hoy No Circula?, reforma seguros, fallo a maquiladoras, aeropuertos, empleo formal",
@@ -174,9 +234,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-09 08:12",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/09/6b19618dafc71.jpeg",
+    "resumen": "¿Continúa el Doble Hoy No Circula? Reforma de seguros, fallo a maquiladoras, aeropuertos y empleo formal: 'La Primera de El Economista' concentra las notas más relevantes de la portada del periódico, con el contexto y análisis que marcan la agenda económica del día.",
     "title_en": "The Double Today No Circulates continues, secure reform, maquiladoras failure, airports, formal employment",
     "summary_en": "\"The First of The Economist\" concentrates the most important notes of the paper's cover with the context and analysis that mark the economic agenda of the day.",
-    "resumen": "¿Continúa el Doble Hoy No Circula? Reforma de seguros, fallo a maquiladoras, aeropuertos y empleo formal: 'La Primera de El Economista' concentra las notas más relevantes de la portada del periódico, con el contexto y análisis que marcan la agenda económica del día."
+    "resumen_en": "Is the Double Today Non-Circulates continuing? Reforms of insurance, maquiladoras, airports and formal employment: 'La Primer de El Economista' concentrates the most important notes from the cover of the paper with the context and analysis that mark the economic agenda of the day."
   },
   {
     "title": "Operativo en Guerrero era para capturar a “El Pez” y “El Fresa”, líderes de La Nueva Familia Michoacana",
@@ -186,9 +247,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-09 08:12",
     "image": "https://www.infobae.com/resizer/v2/OEGTMXSBUJBTTGY2LNQSBADPYQ.jpg?auth=1a7c72a30d348879507d20307adb026d252e03d09f77725c31c6233d6c80725c&smart=true&width=1920&height=1080",
+    "resumen": "El operativo en Guerrero era para capturar a 'El Pez' y 'El Fresa', líderes de La Nueva Familia Michoacana: el pasado martes se llevaron a cabo dos operativos en los que se detuvo a seis miembros del grupo delictivo, entre ellos, Franco N, identificado como hombre de confianza del Pez y El Fresa.",
     "title_en": "Operating at Guerrero was to capture \"The Fish\" and \"The strawberry,\" leaders of The New Michoacana Family",
     "summary_en": "Two operations were held last Tuesday with six members of the crime group arrested, including Franco N, and identified as a man of confidence from the Fish and El Fresa",
-    "resumen": "El operativo en Guerrero era para capturar a 'El Pez' y 'El Fresa', líderes de La Nueva Familia Michoacana: el pasado martes se llevaron a cabo dos operativos en los que se detuvo a seis miembros del grupo delictivo, entre ellos, Franco N, identificado como hombre de confianza del Pez y El Fresa."
+    "resumen_en": "The operative at Guerrero was to capture \"El Pez\" and \"El Fresa,\" leaders of La Nueva Familia Michoacana: last Tuesday, two operations were held with six members of the crime group, including Franco N, identified as a man of confidence from the Pezo and El Fresa."
   },
   {
     "title": "Tres décadas de Panteón Rococó: así pasó de una preparatoria al reconocimiento internacional",
@@ -198,9 +260,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-09 08:11",
     "image": "https://www.infobae.com/resizer/v2/2QWNSPFKINA6RLP4HIQF6FBQCE.jpg?auth=67e8b75456dca60e4c6fc584a2c35d189651a2ef8ad8cd5beb49865c4e58524a&smart=true&width=1920&height=1080",
+    "resumen": "Tres décadas de Panteón Rococó: así pasó de una preparatoria al reconocimiento internacional. La banda cumple 30 años entre una gira conmemorativa, un concierto en el Estadio GNP Seguros y el cierre definitivo de un litigio con su exbaterista.",
     "title_en": "3 Decades of Panteón Rococó: Thus she moved from a high school to international recognition",
     "summary_en": "Panteón Rococó turns 30 between a commemorative tour, a concert at the Secure GNU Stadium and the final closure of a dispute with his former drummer. The story of the band that brought the Mexican ska from UNAM's classroom to international stage",
-    "resumen": "Tres décadas de Panteón Rococó: así pasó de una preparatoria al reconocimiento internacional. La banda cumple 30 años entre una gira conmemorativa, un concierto en el Estadio GNP Seguros y el cierre definitivo de un litigio con su exbaterista."
+    "resumen_en": "Three decades of Panteón Rococó: thus she moved from a high school to international recognition. The band turns 30 between a commemorative tour, a concert at the Secure GNU Stadium and the final closure of a dispute with its exbaterist."
   },
   {
     "title": "Nochebuena mexicana enfrenta nuevos desafíos en Navidad: aumentan los costos de cultivo y cae el ritmo de ventas",
@@ -210,9 +273,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-09 08:08",
     "image": "https://www.infobae.com/resizer/v2/CUWUYBBXCNBAJOAHZGNNSPH6LA.jpg?auth=616da4944b3349ff34d6741bc13bc0fe52e7b6844b2cb87878a2aa9f4b459211&smart=true&width=1920&height=1080",
+    "resumen": "La nochebuena mexicana enfrenta nuevos desafíos en Navidad: aumentan los costos de cultivo y cae el ritmo de ventas. Durante esta temporada decembrina, la producción capitalina superó los dos millones de ejemplares, lo que representa un crecimiento de 10.6% respecto a 2025.",
     "title_en": "Mexican Christmas Eve challenges new challenges at Christmas: growing costs and falling sales",
     "summary_en": "During this season, capital production exceeded two million copies, representing an increase of 10.6% from 2025.",
-    "resumen": "La nochebuena mexicana enfrenta nuevos desafíos en Navidad: aumentan los costos de cultivo y cae el ritmo de ventas. Durante esta temporada decembrina, la producción capitalina superó los dos millones de ejemplares, lo que representa un crecimiento de 10.6% respecto a 2025."
+    "resumen_en": "The Mexican Christmas Eve challenges new challenges: growing costs and falling sales. During this season, capital production exceeded two million copies, representing an increase of 10.6% from 2025."
   },
   {
     "title": "Disminuyen 51% homicidios dolosos en gobierno de Sheinbaum; hay 45 asesinatos menos cada día",
@@ -222,9 +286,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-09 08:07",
     "image": "https://www.eluniversal.com.mx/resizer/v2/Y2NPSNBUDZCRJFOLOIKQF3YW5I.jpg?auth=be7b78e7d96525a5d47a24e7798d9efce4b5d12d84537068e825fdbadfd5a0ff&smart=true&width=500",
+    "resumen": "Disminuyeron 51% los homicidios dolosos en el gobierno de Sheinbaum y hay 45 asesinatos menos cada día: la Presidenta atribuyó esta reducción a la estrategia nacional de seguridad implementada por su gobierno.",
     "title_en": "Retiring 51% of bad murders in Sheinbaum's government, 45 less murders every day",
     "summary_en": "The President attributed this reduction to his Government's national security strategy",
-    "resumen": "Disminuyeron 51% los homicidios dolosos en el gobierno de Sheinbaum y hay 45 asesinatos menos cada día: la Presidenta atribuyó esta reducción a la estrategia nacional de seguridad implementada por su gobierno."
+    "resumen_en": "A 51% decline in bad killings in Sheinbaum's government and 45 fewer murders every day: the President attributed this reduction to his government's national security strategy."
   },
   {
     "title": "Gloria Trevi recuerda a Jenni Rivera a 14 años de su muerte y le dedica emotivo mensaje: “Tu legado se mantiene más fuerte que nunca”",
@@ -234,9 +299,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Cultura",
     "date": "2026-12-09 08:07",
     "image": "https://www.infobae.com/resizer/v2/YX77XPFOZZBR3F3JS7GRXARTOA.jpg?auth=a9d78f49af7ce23fb6cbe65f185311a4b4e1702ade99cc62b9d71152418cd88f&smart=true&width=1920&height=1080",
+    "resumen": "Gloria Trevi recordó a Jenni Rivera a 14 años de su muerte y le dedicó un emotivo mensaje: 'Tu legado se mantiene más fuerte que nunca'. La fecha volvió a despertar la nostalgia entre los seguidores de la llamada Diva de la Banda, quienes mantienen presente su música y el recuerdo de una carrera que dejó huella en el regional mexicano.",
     "title_en": "Gloria Trevi reminds Jini Rivera 14 years after his death and devotes an emotional message to her: \"Your legacy remains stronger than ever.\"",
     "summary_en": "The date once again awaken the nostalgia among the followers of the so-called Diva de la Banda, who keep their music and memory of a race that left a mark at the Mexican regional",
-    "resumen": "Gloria Trevi recordó a Jenni Rivera a 14 años de su muerte y le dedicó un emotivo mensaje: 'Tu legado se mantiene más fuerte que nunca'. La fecha volvió a despertar la nostalgia entre los seguidores de la llamada Diva de la Banda, quienes mantienen presente su música y el recuerdo de una carrera que dejó huella en el regional mexicano."
+    "resumen_en": "Gloria Trevi reminded Jenni Rivera 14 years after his death and dedicated an emotional message to her: \"Your legacy remains stronger than ever.\" The date once again awaken nostalgia among followers of the so-called Diva de la Banda, who have been keeping his music and his memory of a race that left his mark at the Mexican regional."
   },
   {
     "title": "¿Qué es el Comité Nacional de Productividad y qué papel tendrá en 2027?",
@@ -246,9 +312,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-09 08:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/07/6a4d4099924e8.webp",
+    "resumen": "¿Qué es el Comité Nacional de Productividad y qué papel tendrá en 2027? El Comité convocará a representantes sindicales, empresariales y académicos para trabajar en la construcción del Gran Acuerdo Nacional por la Productividad con Bienestar.",
     "title_en": "What's the National Productivity Committee and what's its role in 2027?",
     "summary_en": "The National Productivity Committee will call trade union, business and academic representatives to work with the construction of the Grand National Agreement for Productivity with Welfare as part of an increase to the minimum wage.",
-    "resumen": "¿Qué es el Comité Nacional de Productividad y qué papel tendrá en 2027? El Comité convocará a representantes sindicales, empresariales y académicos para trabajar en la construcción del Gran Acuerdo Nacional por la Productividad con Bienestar."
+    "resumen_en": "What's the National Productivity Committee and what's its role in 2027? The Committee will convene trade union, corporate and academic representatives to work on the construction of the Grand National Agreement for Productivity with Welfare."
   },
   {
     "title": "¿Por qué mi sueldo no sube si el salario mínimo aumenta?",
@@ -258,9 +325,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-09 08:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/01/02/6958430c36483.webp",
+    "resumen": "¿Por qué mi sueldo no sube si el salario mínimo aumenta? El aumento al salario mínimo de 2027 no garantiza ajustes para quienes ganan más del mínimo y, aunque las empresas no están obligadas a incrementar esos sueldos, la compresión salarial puede abrir espacio para negociar más.",
     "title_en": "Why doesn't my salary come up if the minimum wage goes up?",
     "summary_en": "The 2027 minimum wage increase does not guarantee adjustments for those who gain more than the minimum and while companies are not required to increase these salaries, wage compression can open up space for better income negotiations.",
-    "resumen": "¿Por qué mi sueldo no sube si el salario mínimo aumenta? El aumento al salario mínimo de 2027 no garantiza ajustes para quienes ganan más del mínimo y, aunque las empresas no están obligadas a incrementar esos sueldos, la compresión salarial puede abrir espacio para negociar más."
+    "resumen_en": "Why doesn't my salary come up if the minimum wage goes up? The 2027 minimum wage increase does not guarantee adjustments for those who gain more than the minimum and, while companies are not required to increase these salaries, wage compression can open up space for more negotiations."
   },
   {
     "title": "Proponen crear registro nacional de ofertas de empleo falsas y cárcel por difundirlas",
@@ -270,9 +338,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-09 08:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2022/05/18/66e828f39348e.jpeg",
+    "resumen": "Proponen crear un registro nacional de ofertas de empleo falsas y cárcel por difundirlas: una iniciativa en la Cámara de Diputados propone crear un registro nacional de ofertas laborales fraudulentas y sancionar su difusión con prisión. El proyecto también contempla multas, mecanismos de denuncia y alertas.",
     "title_en": "They propose to create a national register of false jobs and imprisonment for their dissemination",
     "summary_en": "An initiative at the Chamber of Deputies propose to create a national register of fraudulent employment offers and to punish their spread with imprisonment. The project also includes fines, complaint mechanisms and warnings to protect job seekers.",
-    "resumen": "Proponen crear un registro nacional de ofertas de empleo falsas y cárcel por difundirlas: una iniciativa en la Cámara de Diputados propone crear un registro nacional de ofertas laborales fraudulentas y sancionar su difusión con prisión. El proyecto también contempla multas, mecanismos de denuncia y alertas."
+    "resumen_en": "They propose to create a national register of false employment and imprisonment for their dissemination: an initiative at the House of Deputies propose to create a national register of fraudulent employment offers and to punish their spread with imprisonment. The project also includes fines, complaint mechanisms and warnings."
   },
   {
     "title": "¡Se encarecen tomates y chiles! Inflación acelera menos de lo esperado y se ubica en 3.88% en noviembre",
@@ -282,9 +351,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-09 08:03",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/J59B4PgW3Caa_8C3P2YYv2smsKo=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/SOBS4N7CJNHHNLNB2HZLFP5U7A.jpg",
+    "resumen": "¡Se encarecen tomates y chiles! La inflación acelera menos de lo esperado y se ubica en 3.88% en noviembre: la inflación anual de México se aceleró menos de lo esperado en noviembre.",
     "title_en": "They get more tomatoes and chilies! Inflation accelerates less than expected and stands at 3.88% in November",
     "summary_en": "Mexico's annual inflation accelerated less than expected in November and thus reached 3.88% in November.",
-    "resumen": "¡Se encarecen tomates y chiles! La inflación acelera menos de lo esperado y se ubica en 3.88% en noviembre: la inflación anual de México se aceleró menos de lo esperado en noviembre."
+    "resumen_en": "They get more tomatoes and chilies! Inflation accelerates less than expected and stands at 3.88% in November: Mexico's annual inflation accelerated less than expected in November."
   },
   {
     "title": "Rayadas vs. Chivas Femenil EN VIVO HOY: ¿Dónde y a qué hora ver semifinal ida del Apertura 2026 de Liga MX?",
@@ -294,9 +364,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-09 08:00",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/HDGSI7BXz6mb9-l40VStghUBwqM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3CX5JTKUJFGN5AURADZNEEFV7M.jpeg",
+    "resumen": "Rayadas vs. Chivas Femenil en vivo hoy: ¿dónde y a qué hora ver la semifinal de ida del Apertura 2026 de la Liga MX Femenil? Chivas y Rayadas son los dos primeros equipos que se enfrentan en las semifinales.",
     "title_en": "Reads vs. Women's Chivas EN VIVO HOY: Where and at what time to see the semifinal end of the 2026 MX League Opening?",
     "summary_en": "Chivas and Rayadas are the first two teams to face at the semifinals of the 2026 Opening of the MX Women's League.",
-    "resumen": "Rayadas vs. Chivas Femenil en vivo hoy: ¿dónde y a qué hora ver la semifinal de ida del Apertura 2026 de la Liga MX Femenil? Chivas y Rayadas son los dos primeros equipos que se enfrentan en las semifinales."
+    "resumen_en": "Rayadas vs. Chivas Feminil live today: where and at what time to see the 2026 opening half-final of the MX Women's League? Chivas and Rayadas are the first two teams to face in the semifinals."
   },
   {
     "title": "Brugada alista protocolo exprés; atenderán de inmediato baches y socavones en CDMX",
@@ -306,9 +377,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-09 07:59",
     "image": "https://www.eluniversal.com.mx/resizer/v2/DA4MW2O4ZBEPLFSBJIJSN2SJ5Y.jpeg?auth=ee9ccbd709a1434fd35197eb4c46f4a906e1cdebe4e60154fe7c101087c3051e&smart=true&width=500",
+    "resumen": "Brugada alista un protocolo exprés para atender de inmediato baches y socavones en la CDMX: la Mandataria capitalina detalló que el mecanismo contempla recorridos y reportes internos ágiles.",
     "title_en": "Brugada alista protocolópsis pressures and will soon be attending to pits and miembones at CDMX",
     "summary_en": "The capital's Mandataria detailed that the mechanism includes agile internal tours and reports",
-    "resumen": "Brugada alista un protocolo exprés para atender de inmediato baches y socavones en la CDMX: la Mandataria capitalina detalló que el mecanismo contempla recorridos y reportes internos ágiles."
+    "resumen_en": "Brugada empresa una protocolópto pressures para atener tiempa pachas y miembones en la CDMX: la Mandataria capitalina detailed that the mechanism includes tours and agile internal reports."
   },
   {
     "title": "Amnistía Internacional y 70 colectivos preparan marcha para exigir el fin a guerra contra las drogas en México",
@@ -318,9 +390,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-09 07:56",
     "image": "https://www.infobae.com/resizer/v2/RLF66MY3SNHH7PIGAZ5LLBGROA.jpg?auth=f47964aa39046096a5cbb89573d2275f0560f854cfd393973540fdd515898f4b&smart=true&width=1920&height=1080",
+    "resumen": "Amnistía Internacional y 70 colectivos preparan una marcha para exigir el fin a la guerra contra las drogas: la movilización convocada para el 11 de diciembre frente a la Estela de Luz reclama una política de seguridad basada en derechos humanos, justicia, búsqueda y atención a víctimas.",
     "title_en": "Amnesty International and 70 collectives prepare march to demand an end to war on drugs in Mexico",
     "summary_en": "The mobilization called for on 11 December in front of the Estela de Luz calls for a policy of security based on human rights, justice, search and care for victims",
-    "resumen": "Amnistía Internacional y 70 colectivos preparan una marcha para exigir el fin a la guerra contra las drogas: la movilización convocada para el 11 de diciembre frente a la Estela de Luz reclama una política de seguridad basada en derechos humanos, justicia, búsqueda y atención a víctimas."
+    "resumen_en": "Amnesty International and 70 collectiffs are preparing a march to demand an end to the war on drugs: the mobilization called for 11 December against the Stela de Luz calls for a policy of human rights, justice, search and care."
   },
   {
     "title": "Precios al productor en México moderan su avance anual a 5.07% en noviembre",
@@ -330,9 +403,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-09 07:46",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/31/695581ee4d2bd.webp",
+    "resumen": "Los precios al productor en México moderan su avance anual a 5.07% en noviembre: el Índice Nacional de Precios Productor se ubicó en 5.07% anual y registró una disminución mensual de 0.07% en noviembre del 2026, de acuerdo con datos del Inegi.",
     "title_en": "Producer prices in Mexico moderate their annual advance to 5.07% in November",
     "summary_en": "The National Producer Prices Index (INPP) was 5.07% per year and registered a monthly decline of 0.07% in November 2026, according to data from the National Institute of Statistics and Geography (Inegi).",
-    "resumen": "Los precios al productor en México moderan su avance anual a 5.07% en noviembre: el Índice Nacional de Precios Productor se ubicó en 5.07% anual y registró una disminución mensual de 0.07% en noviembre del 2026, de acuerdo con datos del Inegi."
+    "resumen_en": "Producer prices in Mexico moderate their annual advance to 5.07% in November: the National Index of Producer Prices was 5.07% per year and reported a monthly decline of 0.07% in November 2026, according to data from Inegi."
   },
   {
     "title": "Día soleado, con calor de hasta 36 grados y posibles lluvias: así estará el clima en Yucatán hoy",
@@ -342,9 +416,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-09 07:46",
     "image": "",
+    "resumen": "Día soleado, con calor de hasta 36 grados y posibles lluvias: así estará el clima en Yucatán hoy. La Conagua dio a conocer que esta mañana se observan bancos de neblina y niebla en el interior de los tres estados peninsulares.",
     "title_en": "Sunny day with heat up to 36 degrees and potential rain: so will the climate be at Yucatan today",
     "summary_en": "- The National Commission for Water (Conagua) reported that, this morning, fog and fog banks are observed inside the three peninsular states. The satellite image also reveals the presence of nuBosity scattered over the eastern portion of the region as a result of the entrance of moisture from the Caribbean Sea. [...]",
-    "resumen": "Día soleado, con calor de hasta 36 grados y posibles lluvias: así estará el clima en Yucatán hoy. La Conagua dio a conocer que esta mañana se observan bancos de neblina y niebla en el interior de los tres estados peninsulares."
+    "resumen_en": "Sunny day with heat up to 36 degrees and potential rain: so will the climate in Yucatan today. The Conagua reported that this morning there are fog and fog banks inside the three peninsular states."
   },
   {
     "title": "Localizan sin vida a tres jóvenes desaparecidos en San Martín de las Pirámides; investigan triple homicidio en límites de Edomex e Hidalgo",
@@ -354,9 +429,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-09 07:35",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ERR4CV7XGVGWHPJGTM637ARPIY.png?auth=e75b76035abaeaefdff9a0b834036ee0fc43e9e90012c3cdfa3685f6d219e9c6&smart=true&width=500",
+    "resumen": "Localizaron sin vida a tres jóvenes desaparecidos en San Martín de las Pirámides e investigan un triple homicidio: Roy y Orlando Percastre Galindo, de 22 y 19 años, y Gerardo Ángel Reyes García, de 20, presentaban heridas de arma de fuego, según reportes de autoridades.",
     "title_en": "They have found three missing youth at San Martín de las Pyramids with no life and they have been investigating triple homicide at the boundaries of Edomex and Hidalgo.",
     "summary_en": "Roy and Orlando Percastre Galindo, 22 and 19, and Gerardo Ángel Reyes García, 20, have been wounded with a firearm, as reported by authorities",
-    "resumen": "Localizaron sin vida a tres jóvenes desaparecidos en San Martín de las Pirámides e investigan un triple homicidio: Roy y Orlando Percastre Galindo, de 22 y 19 años, y Gerardo Ángel Reyes García, de 20, presentaban heridas de arma de fuego, según reportes de autoridades."
+    "resumen_en": "They found three missing youth at San Martín de las Pirámides and investigated a triple homicide: Roy and Orlando Percastre Galindo, aged 22 and 19, and Gerardo Ángel Reyes García, aged 20, had been wounded with a gun, as reported by authorities."
   },
   {
     "title": "Celebración guadalupana dejará derrama de 1,915 millones de pesos en la CDMX: Canaco",
@@ -366,9 +442,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-09 07:33",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/11/693b7c40a1586.jpeg",
+    "resumen": "La celebración guadalupana dejará una derrama de 1,915 millones de pesos en la CDMX, según la Canaco: la cámara empresarial prevé la llegada de más de 13 millones de visitantes a la Basílica de Guadalupe y un crecimiento anual de 11.1% en la derrama económica.",
     "title_en": "Guadalupan Celebration will leave 1.915 million pesos shed at the CDMX: Kanac",
     "summary_en": "The company expects more than 13 million visitors to the Basilica of Guadalupe and an annual growth of 11.1% in the economic spill.",
-    "resumen": "La celebración guadalupana dejará una derrama de 1,915 millones de pesos en la CDMX, según la Canaco: la cámara empresarial prevé la llegada de más de 13 millones de visitantes a la Basílica de Guadalupe y un crecimiento anual de 11.1% en la derrama económica."
+    "resumen_en": "The Guadalupana celebration will leave a spill of 1.915 million pesos at the CDMX, according to the Kanak: the business house expects more than 13 million visitors to the Basilica of Guadalupe and an annual growth of 11.1% in the economic spill."
   },
   {
     "title": "Motive llevará la IA al interior de las flotillas",
@@ -378,9 +455,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Tecnología",
     "date": "2026-12-09 07:31",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/3zL3BAUL7i0oIqwP_beYgUcAaPU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/6AOP573JTBDYJHTMX2RRBAL5KY.jpg",
+    "resumen": "Motive llevará la IA al interior de las flotillas: de acuerdo con un estudio de la compañía, México registra un menor nivel de adopción de IA, pero ya prepara tecnología de visualización de 360 grados, Edge AI e inteligencia artificial agéntica para anticipar riesgos.",
     "title_en": "Motive will get IA inside the flotillas",
     "summary_en": "According to a study by the company Mexico has a lower level of adoption of IA. Nevertheless, they have advanced 360 degree viewing technologies, Edge AI and artificial intelligence to anticipate risks and automate transport and logistics operations.",
-    "resumen": "Motive llevará la IA al interior de las flotillas: de acuerdo con un estudio de la compañía, México registra un menor nivel de adopción de IA, pero ya prepara tecnología de visualización de 360 grados, Edge AI e inteligencia artificial agéntica para anticipar riesgos."
+    "resumen_en": "Motive will get IA inside the flotillas: According to a study by the company, Mexico has a lower level of adoption of IA but already prepares 360 degree visualization technologies, Edge AI and artificial agent intelligence to anticipate risks."
   },
   {
     "title": "Exigen frenar Polo de Economía Circular en Puebla que traería basura industrial de otros lugares, denuncian daño ambiental",
@@ -390,21 +468,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Salud",
     "date": "2026-12-09 07:30",
     "image": "https://www.infobae.com/resizer/v2/IKD5B4ZQLVBTBLJGVCRURQ3W2Q.png?auth=b0fbca1f5d07ce110249a9a36549cdbd579e87d3ed2707d60a08907a9528565e&smart=true&width=1920&height=1080",
+    "resumen": "Exigen frenar el Polo de Economía Circular en Puebla que traería basura industrial de otros lugares y denuncian daño ambiental: los pueblos rechazan que San José Chiapa reciba e incinere basura industrial foránea, acusan violación al Acuerdo de Escazú y omisiones del Poder Judicial ante una zona en emergencia hídrica y sanitaria.",
     "title_en": "demand to stop Circular Economics Polo in Puebla that would bring industrial garbage from other locations, report environmental damage",
     "summary_en": "People reject that San José Chiapa receives and incires foreign industrial garbage, they accuse of violation of the Escazú Agreement and omissions by the judiciary with an area in water and health emergency",
-    "resumen": "Exigen frenar el Polo de Economía Circular en Puebla que traería basura industrial de otros lugares y denuncian daño ambiental: los pueblos rechazan que San José Chiapa reciba e incinere basura industrial foránea, acusan violación al Acuerdo de Escazú y omisiones del Poder Judicial ante una zona en emergencia hídrica y sanitaria."
-  },
-  {
-    "title": "¿Qué está pasando en el Metro y Metrobús hoy 09 de diciembre? Línea 1 del MB sin servicio por manifestantes",
-    "summary": "Información y actualización del servicio de transporte público en la capital este miércoles en vivo minuto a minuto",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/09/que-esta-pasando-en-el-metro-y-metrobus-hoy-12-de-diciembre/",
-    "category": "Nación",
-    "date": "2026-12-09 07:25",
-    "image": "https://www.infobae.com/resizer/v2/KFK2E3ROIVGHTP35UNC7SJCTLY.jpg?auth=9961ca6c2a2526cb9d10c0b225fdf095936e5ac8d5eb7455288883bea7857d90&smart=true&width=1920&height=1080",
-    "title_en": "What's going on at Metro and Metrobus today? MB line 1 without service by protesters",
-    "summary_en": "Information and update of public transport service in the capital this Wednesday live minute to minute",
-    "resumen": "¿Qué está pasando en el Metro y Metrobús hoy 9 de diciembre? La Línea 1 del Metrobús está sin servicio por una manifestación. Información y actualización del servicio de transporte público en la capital este miércoles en vivo minuto a minuto."
+    "resumen_en": "They demand to stop the Circular Economics Pole in Puebla that would bring industrial garbage from other locations and report environmental damage: peoples reject that San José Chiapa receives and incires alien industrial garbage, they accuse of violation of the Escazú Agreement and omissions by the judiciary to an area in water and health emergency."
   },
   {
     "title": "La mañanera de Sheinbaum, 09 de diciembre, minuto a minuto",
@@ -414,9 +481,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-09 07:23",
     "image": "https://www.eluniversal.com.mx/resizer/v2/4HQREXBYYVHQNOA2NPLYL2HVAM.jpg?auth=fa976890bd726046c2dfbe98013fc56e857291875caa362804778a06bbc467f5&smart=true&width=500",
+    "resumen": "La mañanera de Sheinbaum, 9 de diciembre, minuto a minuto: sigue lo más relevante de la conferencia matutina de la Presidenta de México.",
     "title_en": "The morning of Sheinbaum, 9 December, minute by minute",
     "summary_en": "Following the most important of the morning conference of the President of Mexico",
-    "resumen": "La mañanera de Sheinbaum, 9 de diciembre, minuto a minuto: sigue lo más relevante de la conferencia matutina de la Presidenta de México."
+    "resumen_en": "The morning of Sheinbaum, 9 December, minute by minute: remains the most important of the morning conference of the President of Mexico."
   },
   {
     "title": "Alejandro Encinas presidirá la Comisión de Asuntos Migratorios de la OEA",
@@ -426,9 +494,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-09 07:15",
     "image": "https://www.infobae.com/resizer/v2/V7POUWWGQ5DNFOQGA24FW2IM5Y.jpg?auth=e2647049c82f4ef3885fe74fb6522b27ffec0cc56aec59fc0341ec7c386f3bc0&smart=true&width=1920&height=1080",
+    "resumen": "Alejandro Encinas presidirá la Comisión de Asuntos Migratorios de la OEA: México, con el embajador Alejandro Encinas, fue electo por aclamación para presidir la Comisión de Asuntos Migratorios del CIDI-OEA en 2026-2027.",
     "title_en": "Alejandro Incines to Chair OAS Commission on Migration Affairs",
     "summary_en": "Mexico, with Ambassador Alejandro Incines, was elected by acclamation to chair CIDI's Commission for Migration Affairs at 2026-2027",
-    "resumen": "Alejandro Encinas presidirá la Comisión de Asuntos Migratorios de la OEA: México, con el embajador Alejandro Encinas, fue electo por aclamación para presidir la Comisión de Asuntos Migratorios del CIDI-OEA en 2026-2027."
+    "resumen_en": "Alejandro Incinas will chair the OAS Commission on Migration Affairs: Mexico, with Ambassador Alejandro Incines, was elected by acclamation to chair the CIDI Commission on Migration Affairs in 2026-2027."
   },
   {
     "title": "“Es intrascendente quién sea el árbitro”: José Castillo lanza mensaje previo a la final de Chivas contra Cruz Azul",
@@ -438,9 +507,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-09 07:10",
     "image": "https://www.infobae.com/resizer/v2/M7NFT2VO7NAIHMFTZDEMZT3B5A.JPG?auth=4cd7d191594f021d6940a2a4a82834dee506d35d474f3b1b07e8da02b047aef9&smart=true&width=3467&height=2353",
+    "resumen": "'Es intrascendente quién sea el árbitro': José Castillo lanzó un mensaje previo a la final de Chivas contra Cruz Azul. A las puertas de disputar el título del Apertura 2026, el futbolista explicó por qué la designación arbitral no representa una preocupación para el vestidor.",
     "title_en": "\"It's intranscendent who's the referee\": José Castillo puts his message before Chivas's final against the Blue Cross",
     "summary_en": "At the time of his contest with the title of the 2026 Opening, the football player explained why the arbitral designation did not represent a concern for his dresser.",
-    "resumen": "'Es intrascendente quién sea el árbitro': José Castillo lanzó un mensaje previo a la final de Chivas contra Cruz Azul. A las puertas de disputar el título del Apertura 2026, el futbolista explicó por qué la designación arbitral no representa una preocupación para el vestidor."
+    "resumen_en": "'It's intranscendent who's the referee ': José Castillo put out a message before Chivas's final against the Blue Cross. At the time of his contest with the title of the 2026 Opening, his football player explained why his arbitral designation did not represent a concern for his dresser."
   },
   {
     "title": "Alejandra Zavala acepta el rol de referente del tiro deportivo mexicano; asegura que hay mucho talento",
@@ -450,9 +520,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-09 07:09",
     "image": "https://www.eluniversal.com.mx/resizer/v2/PSSMLB7JFJHINDKVTKBNLITTNE.jpg?auth=440ba17453414ce3c6ec2fd7564c334f891f3ff009313fc6e35894602ff1fbea&smart=true&width=500",
+    "resumen": "Alejandra Zavala aceptó el rol de referente del tiro deportivo mexicano y aseguró que hay mucho talento: acepta la responsabilidad de ser la tiradora con más experiencia de México y líder para los jóvenes, para quienes pide más apoyo.",
     "title_en": "Alejandra Zavala accepts the role as a reference of Mexican sports shooting and claims that there's a lot of talent",
     "summary_en": "Alejandra Zavala accepts responsibility for being Mexico's most experienced and leading shooter for youth, for whom she calls for more support",
-    "resumen": "Alejandra Zavala aceptó el rol de referente del tiro deportivo mexicano y aseguró que hay mucho talento: acepta la responsabilidad de ser la tiradora con más experiencia de México y líder para los jóvenes, para quienes pide más apoyo."
+    "resumen_en": "Alejandra Zavala accepted the role as a reference for Mexican sports shooting and stated that there's a lot of talent: she accepts the responsibility to be Mexico's most experienced shooter and leader for youth, for whom she wants more support."
   },
   {
     "title": "Chivas y Cruz Azul se juegan la grandeza: así cambiaría la historia de la Liga MX",
@@ -462,9 +533,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-09 07:03",
     "image": "https://www.eluniversal.com.mx/resizer/v2/L56VYGT5TBBY5KFXLGQIQGWAXQ.jpg?auth=d4d0037604315d9dea8e141efd38b7939a4af8eec3681a42cfa58452b931dc34&smart=true&width=500",
+    "resumen": "Chivas y Cruz Azul se juegan la grandeza: así cambiaría la historia de la Liga MX. Cruz Azul y Chivas están entre los clubes más ganadores de la Liga MX y quieren ampliar su palmarés para acercarse a la cima.",
     "title_en": "Chivas and Blue Cross play with grandeur: so will change the history of the MX League",
     "summary_en": "Cruz Azul and Chivas are among the best clubs at the MX League and they want to expand their pat to get close to the top",
-    "resumen": "Chivas y Cruz Azul se juegan la grandeza: así cambiaría la historia de la Liga MX. Cruz Azul y Chivas están entre los clubes más ganadores de la Liga MX y quieren ampliar su palmarés para acercarse a la cima."
+    "resumen_en": "Chivas and Cruz Azul play with grandeur and this will change the MX League's history. Cruz Azul and Chivas are among the most outstanding clubs of the MX League and they want to expand their pat to get close to the top."
   },
   {
     "title": "Estudiar en línea en México está creciendo: los permisos oficiales para estos programas se cuadruplicaron en cinco años",
@@ -474,9 +546,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Tecnología",
     "date": "2026-12-09 07:02",
     "image": "",
+    "resumen": "Estudiar en línea en México está creciendo: los permisos oficiales para estos programas se cuadruplicaron en cinco años. México registró 47,973 programas educativos activos de educación superior durante el ciclo 2024-2025, de los cuales 33,756 corresponden al nivel profesional.",
     "title_en": "Study online in Mexico's growing: official permits for these programs have been quadrupled in five years",
     "summary_en": "Mexico registered 47,973 active higher education programs during the 2024-2025 cycle. Of these, 33,756 are at the professional level, with a group of university and university technicians. At the same time, the online offer of individual institutions shows an accelerated growth: 66.9% of the current registers have obtained their...",
-    "resumen": "Estudiar en línea en México está creciendo: los permisos oficiales para estos programas se cuadruplicaron en cinco años. México registró 47,973 programas educativos activos de educación superior durante el ciclo 2024-2025, de los cuales 33,756 corresponden al nivel profesional."
+    "resumen_en": "Study online in Mexico is growing: official permits for these programs have been quadrupled in five years. Mexico registered 47,973 active higher education programs during the 2024-2025 cycle, 33,756 of them at the professional level."
   },
   {
     "title": "Creció 1.7% el PIB de Michoacán durante el 2025",
@@ -486,9 +559,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-09 07:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/12/6a5445992ace0.jpeg",
+    "resumen": "Creció 1.7% el PIB de Michoacán durante el 2025: las actividades secundarias registraron un crecimiento de 3.3%, impulsadas por el repunte de 6.5% en las manufacturas.",
     "title_en": "The GDP of Michoacan grew 1.7% during 2025",
     "summary_en": "The secondary activity saw an increase of 3.3% with an upturn of 6.5% in manufacturing.",
-    "resumen": "Creció 1.7% el PIB de Michoacán durante el 2025: las actividades secundarias registraron un crecimiento de 3.3%, impulsadas por el repunte de 6.5% en las manufacturas."
+    "resumen_en": "Michoacan's GDP grew 1.7% during 2025: secondary activity increased by 3.3% and with an upturn of 6.5% in manufacturing."
   },
   {
     "title": "Chivas y Rayadas abren las semifinales de la Liga Femenil MX",
@@ -498,9 +572,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-09 06:59",
     "image": "https://www.eluniversal.com.mx/resizer/v2/57CK34F2ZBFPVHLH7BRRBEJAMY.jpg?auth=f7336da43f0987f12eff9a2ce8c9760d8190096b11492d2a49e6f82ab5a9a156&smart=true&width=500",
+    "resumen": "Chivas y Rayadas abren las semifinales de la Liga Femenil MX: en la historia de la Liga Femenil, Chivas y Monterrey se han enfrentado en 24 ocasiones, con un balance favorable para La Pandilla regiomontana.",
     "title_en": "Chivas and Rayadas open the semifinals of the MX Women's League",
     "summary_en": "In the history of the Women's League, Chivas and Monterrey have been confronted 24 times with a favourable balance for La Panilla Regiomontana",
-    "resumen": "Chivas y Rayadas abren las semifinales de la Liga Femenil MX: en la historia de la Liga Femenil, Chivas y Monterrey se han enfrentado en 24 ocasiones, con un balance favorable para La Pandilla regiomontana."
+    "resumen_en": "Chivas and Rayadas open the semifinals of the MX Women's League: in the history of the Women's League, Chivas and Monterrey have been faced 24 times, with a favorable balance for La Panilla Regiomontana."
   },
   {
     "title": "Inflación se aceleró a 3.88% en noviembre ante presión por precios en servicios y alzas en frutas y verduras",
@@ -510,9 +585,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-09 06:54",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/07/09/686ebb8b4d8cd.jpeg",
+    "resumen": "La inflación se aceleró a 3.88% en noviembre ante la presión por precios en servicios y alzas en frutas y verduras: la inflación a los consumidores en México volvió a acelerarse en noviembre pasado, ante las presiones que persisten del lado de los precios en los servicios y con alzas importantes en el rubro de frutas y verduras.",
     "title_en": "Inflation was accelerated to 3.88% in November with price pressure on services and pits in fruit and vegetables",
     "summary_en": "Inflation to consumers in Mexico was once again accelerating last November, with persisting price pressures on services and with significant increases in fruit and vegetable production.",
-    "resumen": "La inflación se aceleró a 3.88% en noviembre ante la presión por precios en servicios y alzas en frutas y verduras: la inflación a los consumidores en México volvió a acelerarse en noviembre pasado, ante las presiones que persisten del lado de los precios en los servicios y con alzas importantes en el rubro de frutas y verduras."
+    "resumen_en": "Inflation had been accelerating to 3.88% in November with price pressures on services and high prices on fruit and vegetables: consumer inflation in Mexico had been accelerating again last November, with continuing price pressures on services and high prices on fruit and vegetable products."
   },
   {
     "title": "Carlos Adrián Morales lamenta que la Liga MX no modificará el calendario por Toluca; cree que merecía el apoyo",
@@ -522,9 +598,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-09 06:50",
     "image": "https://www.eluniversal.com.mx/resizer/v2/R2FS2AA4FNGLNFZZQBPVLZBVEA.jpg?auth=196d8bb85b8d5890854a8ed34a835b7a7a69e9c32f4d57ec5a85f1bc67256d7f&smart=true&width=500",
+    "resumen": "Carlos Adrián Morales lamentó que la Liga MX no modificará el calendario por Toluca y cree que merecía el apoyo: señaló que sí existió la posibilidad de adelantar una fecha para que los Diablos Rojos se enfocaran en su participación en el torneo FIFA.",
     "title_en": "Carlos Adrián Morales regrets that the MX League will not change the calendar for Toluca and believes that it deserved support",
     "summary_en": "He noted that there was an opportunity to advance a date for Red devils to focus on their participation in the FIFA tournament",
-    "resumen": "Carlos Adrián Morales lamentó que la Liga MX no modificará el calendario por Toluca y cree que merecía el apoyo: señaló que sí existió la posibilidad de adelantar una fecha para que los Diablos Rojos se enfocaran en su participación en el torneo FIFA."
+    "resumen_en": "Carlos Adrian Morales expressed his regret that the MX League will not change the schedule for Toluca and believes that it deserved support: she noted that there was an opportunity to advance a date so that the Red devils focused on their participation in the FIFA tournament."
   },
   {
     "title": "El fabricante de cables Nexans comprará la mexicana Viakable por 4,400 millones de dólares",
@@ -534,9 +611,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-09 06:46",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2019/02/14/66e9a7e5313e0.jpeg",
+    "resumen": "El fabricante de cables Nexans comprará la mexicana Viakable por 4,400 millones de dólares: el fabricante francés dijo este miércoles que comprará la mexicana Viakable al grupo industrial Xignux por esa cantidad, lo que provocaba una fuerte caída de sus acciones.",
     "title_en": "The Nexan cable manufacturer will buy the Mexican Viakable for $5.4 billion",
     "summary_en": "The French cable manufacturer Nexans said this Wednesday that she will buy the Mexican Viakable from the Xignux industry group for $5.4 billion, leading to a sharp fall of his actions.",
-    "resumen": "El fabricante de cables Nexans comprará la mexicana Viakable por 4,400 millones de dólares: el fabricante francés dijo este miércoles que comprará la mexicana Viakable al grupo industrial Xignux por esa cantidad, lo que provocaba una fuerte caída de sus acciones."
+    "resumen_en": "The Nexan cable manufacturer will buy the Mexican Viakable for 4 billion dollars: the French manufacturer said this Wednesday that they will buy the Mexican Viakable to the Xignux industry group for that quantity, leading to a sharp fall in their share."
   },
   {
     "title": "Carlos Adrián Morales valora etapa del Turco Mohamed en Toluca; lo pone como una leyenda escarlata",
@@ -546,9 +624,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-09 06:43",
     "image": "https://www.eluniversal.com.mx/resizer/v2/TU2GAP2ZR5B2PES5TGQVPSZDEA.jpg?auth=ddeddae7d7723e3d05fa2e32d1d63a21257fcd57af606dceeb2c72a0bc556843&smart=true&width=500",
+    "resumen": "Carlos Adrián Morales valoró la etapa del Turco Mohamed en Toluca y lo puso como una leyenda escarlata: el exdiablo dice que el trabajo del Toluca lo hará lucir.",
     "title_en": "Carlos Adrian Morales values the stage of the Turkey Mohamed at Toluca and puts it as a scarlet legend",
     "summary_en": "The devil Carlos Adrian Morales says his work will make him look",
-    "resumen": "Carlos Adrián Morales valoró la etapa del Turco Mohamed en Toluca y lo puso como una leyenda escarlata: el exdiablo dice que el trabajo del Toluca lo hará lucir."
+    "resumen_en": "Carlos Adrian Morales valued the stage of Turkey Mohamed at Toluca and put it as a scarlet legend: the devil says that his work will make him look."
   },
   {
     "title": "Mueve sus cartas MC",
@@ -558,9 +637,21 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-09 06:33",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/A2KDINUjc13I-Goayzh59-fju9g=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/443D2HJK5JH57HK7STPMQQ7C7A.jpg",
+    "resumen": "Mueve sus cartas MC: con las gubernaturas de dos de las entidades más importantes del país, Jalisco y Nuevo León, Movimiento Ciudadano está acomodando sus piezas como en un tablero de ajedrez para enfrentar las elecciones intermedias de 2027.",
     "title_en": "Move your MC cards",
     "summary_en": "With the guberfigure of two of the most important entities of the country, Jalisco and Nuevo León, Movement Ciudadano is setting its pieces as on a chess board to face the mid-term elections of 2027.",
-    "resumen": "Mueve sus cartas MC: con las gubernaturas de dos de las entidades más importantes del país, Jalisco y Nuevo León, Movimiento Ciudadano está acomodando sus piezas como en un tablero de ajedrez para enfrentar las elecciones intermedias de 2027."
+    "resumen_en": "He moves his MC cards: with the guberfigure of two of the most important entities of the country, Jalisco and Nuevo León, Civil Movement is currently setting up his pieces as a chess board to face the mid-term elections of 2027."
+  },
+  {
+    "title": "El jitomate sube 41% y empuja la inflación a 3.88% en noviembre",
+    "summary": "El kilo llega a 80 pesos en algunas tiendas de autoservicio. El jitomate aportó un tercio de la inflación mensual, que quedó ligeramente por debajo de lo previsto.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/12/09/jitomate-sube-41-y-empuja-inflacion-3-88-enoviembre",
+    "category": "Economía",
+    "date": "2026-12-09 06:33",
+    "image": "https://cdn-3.expansion.mx/dims4/default/0db7af6/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fed%2F6f%2F9663607e4fcba00cc6f763b9a695%2Fprecio-jitomate-inflacion-noviembre-2026.jpg",
+    "title_en": "Jitomate goes up 41% and pushes inflation to 3.88% in November",
+    "summary_en": "The kilo gets to 80 pesos at some self-service stores. Jitomate brought about a third of monthly inflation, slightly lower than expected."
   },
   {
     "title": "RSF registró 35 periodistas asesinados en 2026: México e Israel, los más peligrosos para la prensa",
@@ -570,9 +661,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-09 06:24",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/09/69383669aa3ce.webp",
+    "resumen": "RSF registró 35 periodistas asesinados en 2026: México e Israel, los más peligrosos para la prensa. Treinta y cinco periodistas fueron asesinados en todo el mundo a causa de su trabajo durante el año transcurrido hasta el 1 de diciembre de 2026.",
     "title_en": "RSF registered 35 journalists killed in 2026: Mexico and Israel, most dangerous to the press",
     "summary_en": "Thirty-five journalists were killed throughout the world as a result of their work throughout the year up to 1 December 2026.",
-    "resumen": "RSF registró 35 periodistas asesinados en 2026: México e Israel, los más peligrosos para la prensa. Treinta y cinco periodistas fueron asesinados en todo el mundo a causa de su trabajo durante el año transcurrido hasta el 1 de diciembre de 2026."
+    "resumen_en": "RSF registered 35 journalists killed in 2026: Mexico and Israel, the most dangerous to the press. Thirty-five journalists were killed throughout the world as a result of their work throughout the year up to 1 December 2026."
   },
   {
     "title": "Predicción del estado del tiempo en el puerto de Veracruz para este 9 de diciembre",
@@ -582,9 +674,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-09 06:16",
     "image": "https://www.infobae.com/resizer/v2/3XMEOJE67RCBNFMBZQXQEUOZOU.png?auth=dc9ac459b76944c3a1d9e6182e2c46d3adb30e161938b86baf85989b031e3cf8&smart=true&width=1920&height=1080",
+    "resumen": "Predicción del estado del tiempo en el puerto de Veracruz para este 9 de diciembre: la ciudad costera se caracteriza por su humedad superior al 70% dependiendo de la época del año y los fenómenos meteorológicos del golfo de México.",
     "title_en": "Projection of the state of time at the port of Veracruz for this 9 December",
     "summary_en": "The coastal town is characterized by its moisture above 70% depending on the time of year and the weather events of the Gulf of Mexico",
-    "resumen": "Predicción del estado del tiempo en el puerto de Veracruz para este 9 de diciembre: la ciudad costera se caracteriza por su humedad superior al 70% dependiendo de la época del año y los fenómenos meteorológicos del golfo de México."
+    "resumen_en": "Projection of the state of time at the port of Veracruz for this 9 December: The coastal town is characterized by its moisture more than 70% depending on the time of year and the weather events of the Gulf of Mexico."
   },
   {
     "title": "Senado modificará la minuta de reformas en materia de seguros de gastos médicos mayores",
@@ -594,9 +687,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Salud",
     "date": "2026-12-09 06:08",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/09/6b19024315dfd.jpeg",
+    "resumen": "El Senado modificará la minuta de reformas en materia de seguros de gastos médicos mayores: aprobado el decreto correspondiente por el pleno cameral, será devuelto a la Cámara de Diputados, y Ricardo Monreal Ávila anunció que los cambios acordados por los senadores serán ratificados por los diputados federales.",
     "title_en": "Senate to amend minutes of reforms with respect to higher health care insurance",
     "summary_en": "Following the adoption of the corresponding decree by the full class, it will be returned to the Chamber of Deputies and Ricardo Monreal Ávila announced that the changes agreed by the senators will be ratified by the federal deputies.",
-    "resumen": "El Senado modificará la minuta de reformas en materia de seguros de gastos médicos mayores: aprobado el decreto correspondiente por el pleno cameral, será devuelto a la Cámara de Diputados, y Ricardo Monreal Ávila anunció que los cambios acordados por los senadores serán ratificados por los diputados federales."
+    "resumen_en": "The Senate will amend the minute of reforms with respect to major health care insurance: passed the corresponding decree by the full class, will be returned to the House of Deputies, and Ricardo Monreal Ávila announced that the changes agreed by the senators will be ratified by the federal deputies."
   },
   {
     "title": "Democracia amenazada",
@@ -606,9 +700,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-09 06:05",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Eo0lpDtlgBgg6kq8nh-P1HEves0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/7ARRS5JBSRD6VBVBQDCPKBEYNI.jpg",
+    "resumen": "Democracia amenazada: miles de personas marcharon en la Ciudad de México y en otras ciudades del país bajo una consigna central, la necesidad de preservar la autonomía del Instituto Nacional Electoral y evitar cualquier mecanismo que pueda trastocar su independencia.",
     "title_en": "Democracy under threat",
     "summary_en": "Thousands of people marched in Mexico City and other cities of the country under a central slogan: the need to preserve the autonomy of the National Electoral Institute and avoid any mechanism that can result in political overrepresentation leading to the 2027 elections.",
-    "resumen": "Democracia amenazada: miles de personas marcharon en la Ciudad de México y en otras ciudades del país bajo una consigna central, la necesidad de preservar la autonomía del Instituto Nacional Electoral y evitar cualquier mecanismo que pueda trastocar su independencia."
+    "resumen_en": "Reported democracy: thousands of people marched in Mexico City and other cities throughout the country under a central slogan, the need to preserve the autonomy of the National Electoral Institute and avoid any mechanism that could disrupt its independence."
   },
   {
     "title": "Salario mínimo 2027: ¿Pueden las empresas pagar más salarios sin aumentar su productividad?",
@@ -618,9 +713,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-09 06:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/06/6ac5a33b6aa2f.jpg",
+    "resumen": "Salario mínimo 2027: ¿pueden las empresas pagar más salarios sin aumentar su productividad? Durante décadas, el salario mínimo en México perdió poder adquisitivo hasta resultar insuficiente para satisfacer las necesidades básicas de los trabajadores y sus familias.",
     "title_en": "Minimum Wage 2027: Can companies pay more wages without increasing their productivity?",
     "summary_en": "For decades, Mexico's minimum wage lost its purchasing power and became insufficient to meet the basic needs of its workers and families. To get him back was necessary. What deserves to be discussed now is the capacity of our economy to sustain wage increases in the coming years.",
-    "resumen": "Salario mínimo 2027: ¿pueden las empresas pagar más salarios sin aumentar su productividad? Durante décadas, el salario mínimo en México perdió poder adquisitivo hasta resultar insuficiente para satisfacer las necesidades básicas de los trabajadores y sus familias."
+    "resumen_en": "Minimum Wage 2027: Can companies pay more wages without increasing their productivity? For decades, Mexico's minimum wage lost its purchasing power and became insufficient to meet the basic needs of its workers and families."
   },
   {
     "title": "Diversificación de exportaciones de Canadá: el contraste con México",
@@ -630,9 +726,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-09 06:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/07/6ac69b0eef9d4.png",
+    "resumen": "Diversificación de exportaciones de Canadá: el contraste con México. En varios sentidos, la meta de diversificación exportadora de Canadá contrasta con la estrategia de México ante la alta dependencia comercial de ambos respecto de Estados Unidos.",
     "title_en": "Exports Diversification from Canada: The contrast with Mexico",
     "summary_en": "In several ways, Canada's export diversification goal contrasts with Mexico's strategy with high commercial dependence on both countries. The Canadian background converts geopolitical intentions, trade negotiations and risk management.",
-    "resumen": "Diversificación de exportaciones de Canadá: el contraste con México. En varios sentidos, la meta de diversificación exportadora de Canadá contrasta con la estrategia de México ante la alta dependencia comercial de ambos respecto de Estados Unidos."
+    "resumen_en": "Diversification of Canada's exports: the contrast with Mexico. In several ways, Canada's export diversification goal contrasts with Mexico's strategy with high commercial dependence on both countries."
   },
   {
     "title": "Editorial: EU, generador de violencia",
@@ -642,9 +739,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-09 06:02",
     "image": "",
+    "resumen": "Editorial: EU, generador de violencia. Desde Sinaloa, a donde acudió para ratificar el compromiso del gobierno federal con la pacificación de la entidad, la presidenta Claudia Sheinbaum Pardo señaló la dimensión internacional de la violencia que enfrenta México.",
     "title_en": "Editorial: EU, violence generator",
     "summary_en": "From Sinaloa, where she came to ratify the federal government's commitment to pacification of the entity, President Claudia Sheinbaum Pardo noted the international dimension of violence faced by Mexico: \"The weapons that feed her do not produce them ourselves. Most drugs are intended for the U.S. market but...",
-    "resumen": "Editorial: EU, generador de violencia. Desde Sinaloa, a donde acudió para ratificar el compromiso del gobierno federal con la pacificación de la entidad, la presidenta Claudia Sheinbaum Pardo señaló la dimensión internacional de la violencia que enfrenta México."
+    "resumen_en": "Editorial: US, violence generator. From Sinaloa, where she came to ratify the federal government's commitment to pacification of the entity, President Claudia Sheinbaum Pardo noted the international dimension of violence faced by Mexico."
   },
   {
     "title": "Aplazan a 2027 reforma en materia de violencia vicaria y adopciones",
@@ -654,9 +752,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-09 06:02",
     "image": "",
+    "resumen": "Aplazan a 2027 la reforma en materia de violencia vicaria y adopciones: la Comisión de Justicia de la Cámara de Diputados retiró el proyecto de dictamen de la iniciativa de la presidenta Claudia Sheinbaum en materia de violencia vicaria, adopciones y divorcio, que se tenía previsto votar ayer.",
     "title_en": "2027 Reforms of Vital Violence and Adoption Reforms",
     "summary_en": "The Justice Commission of the House of Deputies withdrew the draft opinion of President Claudia Sheinbaum's initiative with regard to vicary violence, adoption and divorce, which was scheduled to be voted yesterday, to take into account comments from different sectors to the proposal.",
-    "resumen": "Aplazan a 2027 la reforma en materia de violencia vicaria y adopciones: la Comisión de Justicia de la Cámara de Diputados retiró el proyecto de dictamen de la iniciativa de la presidenta Claudia Sheinbaum en materia de violencia vicaria, adopciones y divorcio, que se tenía previsto votar ayer."
+    "resumen_en": "Reforms with regard to violence and adoption have been put to an end to 2027: the Justice Commission of the House of Deputies withdrew the draft opinion from President Claudia Sheinbaum's initiative with regard to violence, adoption and divorce, which was scheduled to vote yesterday."
   },
   {
     "title": "Sheinbaum notifica al Senado que saldrá del país los días 14 y 15",
@@ -666,9 +765,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-09 06:02",
     "image": "",
+    "resumen": "Sheinbaum notificó al Senado que saldrá del país los días 14 y 15: el Senado fue notificado ayer de que la presidenta se ausentará del país esos días para asistir a la Cumbre de Líderes del G-20, que se llevará a cabo en Miami, Florida, en Estados Unidos.",
     "title_en": "Sheinbaum notify the Senate that he will leave the country on 14 and 15",
     "summary_en": "The Senate was notified yesterday that President Claudia Sheinbaum will leave the country on 14 and 15 this month to attend the G-20 Leaders Summit, to be held in Miami, Florida, in the U.S..",
-    "resumen": "Sheinbaum notificó al Senado que saldrá del país los días 14 y 15: el Senado fue notificado ayer de que la presidenta se ausentará del país esos días para asistir a la Cumbre de Líderes del G-20, que se llevará a cabo en Miami, Florida, en Estados Unidos."
+    "resumen_en": "Sheinbaum told the Senate that she will leave the country on 14 and 15: yesterday the Senate was notified that the president will leave the country those days to attend the G-20 Leaders Summit, to be held in Miami, Florida, in the U.S.."
   },
   {
     "title": "Paralizan cosecha de aguacates en Michoacán para exigir mejor precio",
@@ -678,9 +778,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-09 06:02",
     "image": "",
+    "resumen": "Paralizan la cosecha de aguacates en Michoacán para exigir mejor precio: productores de varias huertas de aguacate en los municipios de Salvador Escalante, Tacámbaro, Ario de Rosales, Turicato, Tingambato y Ziracuaretiro mantienen suspendida la cosecha destinada a los mercados.",
     "title_en": "They stop production of avocados at Michoacan to demand better prices",
     "summary_en": "Morelia, Mich., Producer of several avocado gardens in the municipalities of Salvador Escalante, Tacábaro, Ario de Rosales, Turicato, Tingambato and Zirapaletiro have been suspended production for export and national markets with a view to demand a better price and denouncing the introduction to the entity of fruit with lower quality from...",
-    "resumen": "Paralizan la cosecha de aguacates en Michoacán para exigir mejor precio: productores de varias huertas de aguacate en los municipios de Salvador Escalante, Tacámbaro, Ario de Rosales, Turicato, Tingambato y Ziracuaretiro mantienen suspendida la cosecha destinada a los mercados."
+    "resumen_en": "They stop the production of avocado in Michoacan to demand better prices: producers of several avocado gardens in the municipalities of Salvador Escalante, Tacambaro, Ario de Rosales, Turicato, Tingambato and Zirapaletiro have suspended production intended for markets."
   },
   {
     "title": "Detienen en Poza Rica al ex líder de la sección 47 del sindicato petrolero",
@@ -690,9 +791,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-09 06:02",
     "image": "",
+    "resumen": "Detuvieron en Poza Rica al ex líder de la sección 47 del sindicato petrolero: Víctor Manuel Kidnie de la Cruz, ex líder de la sección 47 del Sindicato de Trabajadores Petroleros de la República Mexicana, fue detenido en el municipio de Poza Rica, al norte de Veracruz.",
     "title_en": "The former leader of Section 47 of the oil union was arrested at Poza Rica",
     "summary_en": "Veracruz, Ver., Víctor Manuel Kidnie de la Cruz, former leader of Section 47 of the Federation of Oil Workers of the Mexican Republic (STPRM), was arrested in the town of Poza Rica, north of Veracruz, by elements of the ministerial police.",
-    "resumen": "Detuvieron en Poza Rica al ex líder de la sección 47 del sindicato petrolero: Víctor Manuel Kidnie de la Cruz, ex líder de la sección 47 del Sindicato de Trabajadores Petroleros de la República Mexicana, fue detenido en el municipio de Poza Rica, al norte de Veracruz."
+    "resumen_en": "The former leader of Section 47 of the oil union was arrested in Poza Rica: Víctor Manuel Kidnie de la Cruz, a former leader of Section 47 of the Federation of Oil Workers of the Mexican Republic, was arrested in the municipality of Poza Rica, north of Veracruz."
   },
   {
     "title": "Apretón en el INE no cancela bonos para trabajadores y altos mandos",
@@ -702,9 +804,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-09 06:02",
     "image": "",
+    "resumen": "El apretón en el INE no cancela bonos para trabajadores y altos mandos: el 'apretón de cinturón' que deberá hacer el Instituto Nacional Electoral para 2027 no incluye la cancelación del llamado 'bono electoral' que recibirán trabajadores, incluidos consejeros y altos funcionarios.",
     "title_en": "A shortcut at the INE does not cancel bonds for workers and high commands",
     "summary_en": "The \"belt strap\" to be made by the National Electoral Institute (INE) by 2027 does not include the cancellation of the so-called \"electoral bonus\" that will be received by workers, including counselors and high officials. It's a support (equivalent to two months of pay) by conduct, with every hour cataloguing as an apt, and so...",
-    "resumen": "El apretón en el INE no cancela bonos para trabajadores y altos mandos: el 'apretón de cinturón' que deberá hacer el Instituto Nacional Electoral para 2027 no incluye la cancelación del llamado 'bono electoral' que recibirán trabajadores, incluidos consejeros y altos funcionarios."
+    "resumen_en": "The grip at the INE does not cancel bonds for workers and high commands: the 'belt grip' that the National Electoral Institute will have to do by 2027 does not include the cancellation of the so-called 'electoral bonus' that will get workers, including counselors and high officials."
   },
   {
     "title": "Mejora arancelaria, pide sector automotriz del próximo encuentro Sheinbaum-Trump",
@@ -714,9 +817,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-09 06:02",
     "image": "",
+    "resumen": "Mejora arancelaria, pide el sector automotriz del próximo encuentro Sheinbaum-Trump: la industria automotriz de México confía en que durante la posible reunión que sostendrán la presidenta Claudia Sheinbaum y su homólogo estadounidense, Donald Trump, la próxima semana en el marco de la cumbre del G-20 en Miami.",
     "title_en": "Tariff improvement, demand automotive sector of next meeting Sheinbauma-Trump",
     "summary_en": "The automobile industry of Mexico hopes that during the potential meeting to be held by President Claudia Sheinbaum and his American counterpart, Donald Trump, next week at the G-20 summit in Miami, an agreement will be reached that will allow the industry to gain better commercial conditions with respect to measures applied by states...",
-    "resumen": "Mejora arancelaria, pide el sector automotriz del próximo encuentro Sheinbaum-Trump: la industria automotriz de México confía en que durante la posible reunión que sostendrán la presidenta Claudia Sheinbaum y su homólogo estadounidense, Donald Trump, la próxima semana en el marco de la cumbre del G-20 en Miami."
+    "resumen_en": "Tariff improvement, calls for the car sector of the next meeting Sheinbauma-Trump: Mexico's car industry expects that during the potential meeting to be held by President Claudia Sheinbaum and his American counterpart, Donald Trump, next week at the G- 20 summit in Miami."
   },
   {
     "title": "Histórico registro de 23 millones de empleos en el IMSS hasta noviembre",
@@ -952,6 +1056,17 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "The national leader of Morena, Ariadna Montiel, admitted that \"a propose candidate arrives, wins, takes office and we have to follow him up, because many come under favourable conditions and on the way they decompose.\""
   },
   {
+    "title": "BlackRock ve en la adopción de la IA una oportunidad de inversión en empresas mexicanas",
+    "summary": "Banorte multiplicó por 10 la aceptación de productos, Cemex incorpora la tecnología a sus procesos industriales y Walmart apuesta por la automatización de sus centros de distribución.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/mercados/2026/12/09/empresas-mexicanas-comienzan-beneficios-financieros-ia",
+    "category": "Tecnología",
+    "date": "2026-12-09 05:50",
+    "image": "https://cdn-3.expansion.mx/dims4/default/4318a54/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F4a%2F57%2F7b57b13c4678a929ee71b608c097%2Fblackrock-inteligencia-artificial-empresas-ipc-bmv.jpeg",
+    "title_en": "BlackRock sees an opportunity to invest in Mexican companies at the adoption of the IA",
+    "summary_en": "Banorte multiplied product acceptance by 10, Cemex incorporates technology into its industrial processes and Walmart challenges the automation of its distribution centers."
+  },
+  {
     "title": "Cómo se encuentra la calidad del aire en la CDMX y Edomex",
     "summary": "Distintos tipos de contaminantes se encuentran en el ambiente, muchos de ellos los respiramos, es por eso que las autoridades de la ciudad advierten sobre el estado del oxígeno en la capital del país y la zona conurbada",
     "source": "Infobae México",
@@ -1105,17 +1220,6 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "Mexico and the world face economic challenges such as productivity, artificial intelligence, migration and population ageing."
   },
   {
-    "title": "México coopera “cuando quiere”: EE.UU. anuncia enorme decomiso de precursores",
-    "summary": "EE.UU. anuncia enorme decomiso de precursores",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/mexico/2026/12/09/mexico-coopera-cuando-quiere-ee-uu-anuncia-enorme-decomiso-de-precursores.html",
-    "category": "Estados",
-    "date": "2026-12-09 04:30",
-    "image": "",
-    "title_en": "Mexico Cooperates \"When He Wants\": The U.S. Announces Extent Confiscation of Precursors",
-    "summary_en": "U.S. Announces Extensive Confiscation of Precursors"
-  },
-  {
     "title": "Palmeiras vs. Toluca HOY: ¿A qué hora y dónde ver el Derbi de las Américas en la Copa Intercontinental 2026?",
     "summary": "Conoce la fecha, hora en CDMX, estadio y transmisión de Toluca vs. Palmeiras por el Derbi de las Américas de la Copa Intercontinental 2026.",
     "source": "El Financiero",
@@ -1136,28 +1240,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/23/6a6274fba2320.png",
     "title_en": "The minimum wage can be decreed and prosperity cannot",
     "summary_en": "To raise the minimum wage by decree without increasing productivity increases formal employment, strikes small businesses and promotes informality, compromising Mexico's sustainable economic growth."
-  },
-  {
-    "title": "Suben 280% acuerdos reparatorios de la Fiscalía de CDMX",
-    "summary": "Se han realizado modificaciones al interior de la institución para agilizar procesos.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/politica/suben-280-acuerdos-reparatorios-fiscalia-cdmx-20261209-848078.html",
-    "category": "Seguridad",
-    "date": "2026-12-09 01:11",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/09/6b18fbd18ff00.jpeg",
-    "title_en": "280% Reparations from the CDMX Prosecutor's Office",
-    "summary_en": "Reforms have been made to the institution to expedite processes."
-  },
-  {
-    "title": "Suprema Corte avala difusión periodística sobre seguridad",
-    "summary": "La SCJN avaló que periodistas puedan difundir información sobre seguridad nacional, aunque confirmó que los funcionarios que tengan datos en el ramo deben guardar silencio por cualquier motivo y abstenerse de difundirlos.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/politica/suprema-corte-avala-difusion-periodistica-sobre-seguridad-20261209-848076.html",
-    "category": "Economía",
-    "date": "2026-12-09 01:06",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/09/6b18fb863aae1.jpeg",
-    "title_en": "Supreme Court challenges news about security",
-    "summary_en": "The SCJN supported the fact that journalists can disseminate information about national security but confirmed that officials with information from the industry should be silent for any reason and refrain from disseminating them."
   },
   {
     "title": "INE: fe pública para tapar el crimen",
@@ -1193,6 +1275,17 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "Volkswagen found a quite unique way to keep Golf alive: to share his future with three countries. Mexico will manufacture the version of gasoline, Germany will care about electricity and China will put some of the technologies that will give both their lives. The ninth generation of one of the most important cars of the German brand will have two very..."
   },
   {
+    "title": "La creación de empleo formal sube 22% y Banamex prevé mayor expansión en 2027",
+    "summary": "México sumó 729,841 puestos afiliados al IMSS en once meses. Noviembre explicó 84% de la ventaja frente al mismo periodo del año previo.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/12/08/creacion-empleo-formal-imss-22-banamex-preve-expansion-2027",
+    "category": "Economía",
+    "date": "2026-12-08 19:38",
+    "image": "https://cdn-3.expansion.mx/dims4/default/5b132be/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F87%2F6a%2F1d0339af4dccb2cf69d04beb453c%2Fempleo-formal-mexico-imss-noviembre-2026.jpeg",
+    "title_en": "The creation of formal employment increases 22% and Banamex expects more expansion by 2027",
+    "summary_en": "Mexico added 729,841 IMSS affiliated jobs in 11 months. November explained 84% of the advantage relative to the same period of the previous year."
+  },
+  {
     "title": "Mientras Ferrero Rocher es señalado en redes, Huevo San Juan encontró una oportunidad de oro",
     "summary": "La crisis reputacional de unos es la publicidad perfecta de otros . Y si no que se lo digan a Ferrero Rocher y Farmacias Guadalajara, que en los últimos días han enfrentado en silencio una tormenta mediática debido al despido de una trabajadora en Nuevo León. Mientras tanto, Huevo San Juan encontró en ese caos una oportunidad para conectar con su audiencia.…",
     "source": "Xataka México",
@@ -1213,6 +1306,17 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "title_en": "Amazon Mexico has best children's tablet and today with pounding price: ideal for Christmas 2026 gifts",
     "summary_en": "Just as we have previously shown you Pokémon's children's watches to give away, now's time to think about those little children at home who wish to have a tablet for Christmas. Fortunately, Amazon Mexico also thinks about it, and for this reason we will next discuss with you some about the Amazon Kids Tablet 8 and Amazon Kids Tablet 11 that you can already..."
+  },
+  {
+    "title": "Chevrolet Sail, el Aveo chino que llega a Brasil pero que será de manufactura local para México",
+    "summary": "General Motors fabricará en México el Chevrolet Aveo, el segundo auto más vendido del país, mientras que Brasil importará desde China el mismo modelo bajo el nombre de Sail.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/empresas/2026/12/08/chevrolet-sail-aveo-manufactura-local-mexico",
+    "category": "Economía",
+    "date": "2026-12-08 19:07",
+    "image": "https://cdn-3.expansion.mx/dims4/default/90f7f45/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fca%2Fa8%2F5557bf4247d9a3652e412480c309%2Fchevrolet-sail-aveo-manufactura-local-mexico.jpeg",
+    "title_en": "Chevrolet Sail, the Chinese Aveo that arrives in Brazil but will be local manufacturing for Mexico",
+    "summary_en": "General Motors will manufacture the Chevrolet Aveo, the second best-selling car in Mexico, while Brazil will import the same model from China under the name of Sail."
   },
   {
     "title": "Carlos Slim pone una condición para que los salarios sigan subiendo en México: más inversión",
@@ -1237,7 +1341,7 @@ window.MEXICO_INFORMA_NEWS = [
     "summary_en": "Recently, President Claudia Sheinbaum announced that Mexico's minimum wage will rise 10.5% by 2027. That means that an employee will gain from 9 45 1.20 to 10 58 8.65 pesos a month across most countries while at the north border from 13.409.80 pesos to 14.080.18 pesos. The adjustment will also raise the Intirit's pension floor..."
   },
   {
-    "title": "Empresas como Samsung pagarán más de 4,500 millones de IVA al SAT, luego de resolución de la Corte",
+    "title": "Empresas pagarán más de 4,500 millones de IVA al SAT, luego de resolución de la Corte",
     "summary": "Las empresas que se ampararon tendrán que ir preparando la cartera para pagar créditos al fisco, una vez que cada tribunal resuelva cada caso. Los deudores gozarán del programa que condona multas y recargos al 100%.",
     "source": "Expansión",
     "url": "https://expansion.mx/economia/2026/12/08/empresas-immex-oea-resolucion-corte-iva-samsung-credito",
@@ -1450,19 +1554,6 @@ window.MEXICO_INFORMA_NEWS = [
     "resumen_en": "Jonathan Heath's departure from the Banxico Board of Government opens up a key debate: if his relief arrives from the Treasury, the market will demand a profile with an unwavering commitment with the 3 percent inflation target to avoid questioning the autonomy of the central bank."
   },
   {
-    "title": "Cupón Expedia en Diciembre 2026",
-    "summary": "Descuento Expedia en diciembre: hasta 50% en resorts y hoteles pet friendly, 40% en villas y Guadalajara y 10% extra con código.",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/descubre-y-compra/cupon-expedia-y-descuentos-hasta-40-en-hoteles-paquetes-de-fin-de-semana/",
-    "category": "Nación",
-    "date": "2026-12-08 04:30",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/RRK2R75L2JDZPJW74A7NBWEOHU.jpg?auth=bcde5b7ac17f184ad99dabd97239bebe5c74529ca120e7b32f8ac33cb6738ac2&smart=true&width=500",
-    "resumen": "Diciembre es temporada alta para planear escapadas y Expedia lo sabe: la plataforma concentra en un solo lugar hoteles, paquetes y vuelos con descuentos que se pueden combinar en tres capas, la oferta de temporada, un código promocional y el programa de lealtad One Key, que acumula crédito para futuras reservas. La promesa de este mes es generosa: hasta 50% en resorts y hoteles que aceptan mascotas, 40% en villas y en Guadalajara, y un 10% extra al aplicar un código. La clave está en el orden: primero se elige el destino y las fechas, luego se revisa qué promoción aplica y al final se suma el código en el checkout, porque no todos los descuentos se acumulan con todos los hoteles.\n\nEl código que más conviene conocer es UNIVERSAL10BEX, que da 10% extra en destinos seleccionados como Cancún, Ciudad de México, Guadalajara, Playa del Carmen, Querétaro, Aguascalientes y Manzanillo, además de París y Nueva York, y que se mantiene vigente hasta enero de 2027. Para los socios de One Key, el programa gratuito de Expedia, hay precios exclusivos y crédito acumulable: cada reserva en Expedia, Hotels.com o Vrbo suma OneKeyCash que después se descuenta de otro viaje. En destinos nacionales de playa, Cancún llega hasta 15% en hoteles seleccionados, con el 10% del código encima; Mérida alcanza hasta 40%, el porcentaje más alto del catálogo nacional; y en la Ciudad de México hay habitaciones desde 990 pesos por noche para socios. Diciembre es además un mes en el que conviene comparar entre varias fechas, porque mover la salida un día puede cambiar el precio más que cualquier cupón, y las escapadas de fin de semana suelen concentrar las mejores ofertas de hotel y paquete.\n\nEl paquete que combina hotel y vuelo merece atención aparte, porque puede ahorrar hasta 20% adicional frente a comprar cada cosa por separado, y el código se puede apilar sobre el precio del paquete. En Cancún, donde esa combinación es muy frecuente, la diferencia se nota en el total. Para viajes internacionales, la recomendación cambia: reservar con anticipación mueve más la aguja que cualquier código, y la venta anticipada deja desde 20% de ahorro en Europa o Estados Unidos. Quien ya tiene el viaje definido puede reservar ahora con el código y acumular crédito para la siguiente escapada, de modo que un viaje termina pagando parte del otro.\n\nAntes de pagar conviene verificar tres cosas: que el destino y las fechas participen en la promoción, que la reserva cumpla el monto mínimo y que el código aplique al tipo de reserva elegida, porque algunos solo funcionan en hospedaje en pesos y no en paquetes. Con Banorte y BBVA hay hasta 18 meses sin intereses en reservas seleccionadas. Y si el plan incluye experiencias, la misma lógica aplica a otras páginas de descuentos: Hoteles.com con noche gratis cada diez reservas, Booking con su programa Genius y Xcaret con paquetes 3x2 en la Riviera Maya. El mejor descuento no es un solo código, es la combinación correcta de oferta, código y crédito acumulado.",
-    "title_en": "Expedia cupon in December 2026",
-    "summary_en": "Expedia discount in December: up to 50% at resort and pet friendly hotels, 40% at villas and Guadalajara and 10% with code.",
-    "resumen_en": "December is high season to plan escapes and Expedia knows this: the platform concentrates at one place hotels, packages and flights with discounts that can be combined into three layers, the season offer, a promotional code and the One Key loyalty program, that accumulates credit for future reservations. The promise of this month is generous: up to 50% in resorts and hotels that accept pets, 40% in villas and in Guadalajara, and an extra 10% while applying a code. The key's in order: first we select the destination and dates, then we review what promotion applying and finally we add the code to the check out, because not all discounts accumulate with all hotels.\n\nThe code best known is UNIVERSAL10BEX, which gives an extra 10% to select destinations such as Cancún, Mexico City, Guadalajara, Playa del Carmen, Querétaro, Aguascalientes and Manzanillo, as well as Paris and New York and remains valid until January 2027. For One Key partners, the free Expedia program, there are exclusive prices and cumulative credit: every reservation at Expedia, Hotels.com or Vrbo adds OneKeyCash that later gets rid of another ride. At national beach destinations, Cancún reached up to 15% at select hotels with 10% of the code above and Merida reached as high as 40% of the national catalogue and there were rooms from 990 pesos a night for partners in Mexico City. December is also a months in which to compare between several dates, because to move out a day can change the price more than any coupon, and weekend escapes usually concentrate best hotel and package offers.\n\nThe package that combines hotel and flight deserves separate attention, because it can save up to 20% additional versus buying anything separately, and the code can be stacked about the package price. At Cancún, where that combination was very common, the difference was noted in the total. For international travel, the recommendation changes: booking with advance moves the needle more than any code, and advanced sales leave from 20% saving in Europe or the US. Those who have an established journey can now book with code and accumulate credit for the next escape, so that one journey ends up with some of the other.\n\nBefore you pay you have to check three things: that the destination and dates are involved in the promotion, that the reservation will be at least and that the code will apply to the type of reservation chosen, because some only work in pesos and not in packages. With Banorte and BBVA there are up to 18 months with no interest in select reserves. And if the plan includes experiences, the same logic applies to other discount pages: Hoteles.com with free night every ten reservations, Booking with its Genius and Xcare program with 3x2 packages at Riviera Maya. The best discount isn't a single code, it's the right combination of offer, code and credit accumulated."
-  },
-  {
     "title": "“Tienes un pago pendiente de tu renta”, el nuevo fraude que llega por mensaje SMS en CDMX",
     "summary": "Los delincuentes utilizan supuestos adeudos de mantenimiento, sanciones y multas para presionar a los inquilinos a realizar transferencias o ingresar a páginas fraudulentas.",
     "source": "Expansión",
@@ -1526,6 +1617,63 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Minimum Wage Tab 2027: Know best and worse paid jobs, according to Conasami",
     "summary_en": "Carpentry, tile gluing, or petrol clearance are among the activities that will get a wage less than 400 pesos a day, according to the update of the minimum wage for next year.",
     "resumen_en": "The minimum wage tabulator 2027 is already known: jobs such as carpentry, tile gluing or petrol office will get less than 400 pesos a day, as updated by the Conasami."
+  },
+  {
+    "title": "México coopera “cuando quiere”: EE.UU. anuncia enorme decomiso de precursores",
+    "summary": "EE.UU. anuncia enorme decomiso de precursores",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/12/09/mexico-coopera-cuando-quiere-ee-uu-anuncia-enorme-decomiso-de-precursores.html",
+    "category": "Estados",
+    "date": "2026-12-09 04:30",
+    "image": "",
+    "title_en": "Mexico Cooperates \"When He Wants\": The U.S. Announces Extent Confiscation of Precursors",
+    "summary_en": "U.S. Announces Extensive Confiscation of Precursors"
+  },
+  {
+    "title": "Suben 280% acuerdos reparatorios de la Fiscalía de CDMX",
+    "summary": "Se han realizado modificaciones al interior de la institución para agilizar procesos.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/suben-280-acuerdos-reparatorios-fiscalia-cdmx-20261209-848078.html",
+    "category": "Seguridad",
+    "date": "2026-12-09 01:11",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/09/6b18fbd18ff00.jpeg",
+    "title_en": "280% Reparations from the CDMX Prosecutor's Office",
+    "summary_en": "Reforms have been made to the institution to expedite processes."
+  },
+  {
+    "title": "Suprema Corte avala difusión periodística sobre seguridad",
+    "summary": "La SCJN avaló que periodistas puedan difundir información sobre seguridad nacional, aunque confirmó que los funcionarios que tengan datos en el ramo deben guardar silencio por cualquier motivo y abstenerse de difundirlos.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/suprema-corte-avala-difusion-periodistica-sobre-seguridad-20261209-848076.html",
+    "category": "Economía",
+    "date": "2026-12-09 01:06",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/09/6b18fb863aae1.jpeg",
+    "title_en": "Supreme Court challenges news about security",
+    "summary_en": "The SCJN supported the fact that journalists can disseminate information about national security but confirmed that officials with information from the industry should be silent for any reason and refrain from disseminating them."
+  },
+  {
+    "title": "Empresas como Samsung pagarán más de 4,500 millones de IVA al SAT, luego de resolución de la Corte",
+    "summary": "Las empresas que se ampararon tendrán que ir preparando la cartera para pagar créditos al fisco, una vez que cada tribunal resuelva cada caso. Los deudores gozarán del programa que condona multas y recargos al 100%.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/12/08/empresas-immex-oea-resolucion-corte-iva-samsung-credito",
+    "category": "Economía",
+    "date": "2026-12-08 17:26",
+    "image": "https://cdn-3.expansion.mx/dims4/default/8cf1d47/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F53%2Fc1%2F4fcec84d4bf89c950a98965156e5%2F2-sat-300523-ahp-15.jpeg",
+    "title_en": "Companies such as Samsung will pay more than 4.5 billion VAT to SAT after Court decision",
+    "summary_en": "The companies that have been supported will have to prepare the portfolio to pay credit to the public prosecutor once each court resolves each case. Debtors shall have the programme with fines and surcharges at 100%."
+  },
+  {
+    "title": "Cupón Expedia en Diciembre 2026",
+    "summary": "Descuento Expedia en diciembre: hasta 50% en resorts y hoteles pet friendly, 40% en villas y Guadalajara y 10% extra con código.",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/descubre-y-compra/cupon-expedia-y-descuentos-hasta-40-en-hoteles-paquetes-de-fin-de-semana/",
+    "category": "Nación",
+    "date": "2026-12-08 04:30",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/RRK2R75L2JDZPJW74A7NBWEOHU.jpg?auth=bcde5b7ac17f184ad99dabd97239bebe5c74529ca120e7b32f8ac33cb6738ac2&smart=true&width=500",
+    "resumen": "Diciembre es temporada alta para planear escapadas y Expedia lo sabe: la plataforma concentra en un solo lugar hoteles, paquetes y vuelos con descuentos que se pueden combinar en tres capas, la oferta de temporada, un código promocional y el programa de lealtad One Key, que acumula crédito para futuras reservas. La promesa de este mes es generosa: hasta 50% en resorts y hoteles que aceptan mascotas, 40% en villas y en Guadalajara, y un 10% extra al aplicar un código. La clave está en el orden: primero se elige el destino y las fechas, luego se revisa qué promoción aplica y al final se suma el código en el checkout, porque no todos los descuentos se acumulan con todos los hoteles.\n\nEl código que más conviene conocer es UNIVERSAL10BEX, que da 10% extra en destinos seleccionados como Cancún, Ciudad de México, Guadalajara, Playa del Carmen, Querétaro, Aguascalientes y Manzanillo, además de París y Nueva York, y que se mantiene vigente hasta enero de 2027. Para los socios de One Key, el programa gratuito de Expedia, hay precios exclusivos y crédito acumulable: cada reserva en Expedia, Hotels.com o Vrbo suma OneKeyCash que después se descuenta de otro viaje. En destinos nacionales de playa, Cancún llega hasta 15% en hoteles seleccionados, con el 10% del código encima; Mérida alcanza hasta 40%, el porcentaje más alto del catálogo nacional; y en la Ciudad de México hay habitaciones desde 990 pesos por noche para socios. Diciembre es además un mes en el que conviene comparar entre varias fechas, porque mover la salida un día puede cambiar el precio más que cualquier cupón, y las escapadas de fin de semana suelen concentrar las mejores ofertas de hotel y paquete.\n\nEl paquete que combina hotel y vuelo merece atención aparte, porque puede ahorrar hasta 20% adicional frente a comprar cada cosa por separado, y el código se puede apilar sobre el precio del paquete. En Cancún, donde esa combinación es muy frecuente, la diferencia se nota en el total. Para viajes internacionales, la recomendación cambia: reservar con anticipación mueve más la aguja que cualquier código, y la venta anticipada deja desde 20% de ahorro en Europa o Estados Unidos. Quien ya tiene el viaje definido puede reservar ahora con el código y acumular crédito para la siguiente escapada, de modo que un viaje termina pagando parte del otro.\n\nAntes de pagar conviene verificar tres cosas: que el destino y las fechas participen en la promoción, que la reserva cumpla el monto mínimo y que el código aplique al tipo de reserva elegida, porque algunos solo funcionan en hospedaje en pesos y no en paquetes. Con Banorte y BBVA hay hasta 18 meses sin intereses en reservas seleccionadas. Y si el plan incluye experiencias, la misma lógica aplica a otras páginas de descuentos: Hoteles.com con noche gratis cada diez reservas, Booking con su programa Genius y Xcaret con paquetes 3x2 en la Riviera Maya. El mejor descuento no es un solo código, es la combinación correcta de oferta, código y crédito acumulado.",
+    "title_en": "Expedia cupon in December 2026",
+    "summary_en": "Expedia discount in December: up to 50% at resort and pet friendly hotels, 40% at villas and Guadalajara and 10% with code.",
+    "resumen_en": "December is high season to plan escapes and Expedia knows this: the platform concentrates at one place hotels, packages and flights with discounts that can be combined into three layers, the season offer, a promotional code and the One Key loyalty program, that accumulates credit for future reservations. The promise of this month is generous: up to 50% in resorts and hotels that accept pets, 40% in villas and in Guadalajara, and an extra 10% while applying a code. The key's in order: first we select the destination and dates, then we review what promotion applying and finally we add the code to the check out, because not all discounts accumulate with all hotels.\n\nThe code best known is UNIVERSAL10BEX, which gives an extra 10% to select destinations such as Cancún, Mexico City, Guadalajara, Playa del Carmen, Querétaro, Aguascalientes and Manzanillo, as well as Paris and New York and remains valid until January 2027. For One Key partners, the free Expedia program, there are exclusive prices and cumulative credit: every reservation at Expedia, Hotels.com or Vrbo adds OneKeyCash that later gets rid of another ride. At national beach destinations, Cancún reached up to 15% at select hotels with 10% of the code above and Merida reached as high as 40% of the national catalogue and there were rooms from 990 pesos a night for partners in Mexico City. December is also a months in which to compare between several dates, because to move out a day can change the price more than any coupon, and weekend escapes usually concentrate best hotel and package offers.\n\nThe package that combines hotel and flight deserves separate attention, because it can save up to 20% additional versus buying anything separately, and the code can be stacked about the package price. At Cancún, where that combination was very common, the difference was noted in the total. For international travel, the recommendation changes: booking with advance moves the needle more than any code, and advanced sales leave from 20% saving in Europe or the US. Those who have an established journey can now book with code and accumulate credit for the next escape, so that one journey ends up with some of the other.\n\nBefore you pay you have to check three things: that the destination and dates are involved in the promotion, that the reservation will be at least and that the code will apply to the type of reservation chosen, because some only work in pesos and not in packages. With Banorte and BBVA there are up to 18 months with no interest in select reserves. And if the plan includes experiences, the same logic applies to other discount pages: Hoteles.com with free night every ten reservations, Booking with its Genius and Xcare program with 3x2 packages at Riviera Maya. The best discount isn't a single code, it's the right combination of offer, code and credit accumulated."
   },
   {
     "title": "Ante aumento del salario mínimo en 2027, empresas elegirán entre informalidad o productividad",
@@ -2257,109 +2405,5 @@ window.MEXICO_INFORMA_NEWS = [
     "title_en": "Mexican Stock Exchange Fits for 4th consecutive day and Accumulates Loss of 1.64%",
     "summary_en": "The indexes fell for fourth consecutive session, eliminating an advance of about 1% at the opening, at a market that was enlisted for Fed's announcement.",
     "resumen_en": "The Mexican Stock Exchange closed this Tuesday with a scene that's already becoming customary: Red numbers, prudent investors and a day that began with optimism and ended in loss. Local indexes fell for the fourth consecutive session, eliminating an advance of about 1% they had achieved at the opening, at a market that was enlisted for the announcement of the Federal Reserve the following day. It was not a collapse but a sign that investors have a fragile mood and that any news about the outside will have to clear up the day's profits.\n\nThe main index of the Mexican Stock Exchange, the S & P / BMV IPC, which brings together the most negotiated local actions, yielded 0.14 percent to 70 thousand 871.57 points, while the FTSE BIVA, from the Institutional Stock Exchange, retreated 0.05 percent to a thousand 443.85 units. Inwards of the reference index, most of the values closed with losses, and among the most marked retreats emphasized GAP, with a loss of 2.70 percent to 443.89 pesos, followed by the also airport OMA, with 1.80 percent to 253.85 pesos, and the retail Walmex, with 1.75 percent less to 51.53 pesos. That two airport groups and the largest retailer of the country lead the fall says something about the moment: they are companies linked to consumption and tourism, two sensitive thermometers of the economy, and as they both recede on the same day, the market is reading more than a bad stock market day.\n\nThe negative streak already accumulates a loss of 1.64% from a close of 72 thousand 78.39 units last Wednesday, a correction that in four days has been eaten some of the good year that the market had. Because the figure that puts everything into perspective is an annual cumulative: as far as the year goes, the main local reference accumulates an advance of 10.11 percent, meaning that even with four days straight down, the Mexican Stock Exchange remains on positive ground by 2026. That's the double reading of the day: a short term correction within a year that, as a result, has been good for local investors.\n\nThe immediate context of the fall is the announcement that the U.S. Federal Reserve will make tomorrow, the event that every market in the world is expecting and that usually moves the bags before even the decision becomes known. When Fed talks about interest rates, capital moves, the dollar sets and emerging bags, as the Mexican one, feel the pull. To this we have added the care of a market that had been coming from three days in red and that today saw how an advance of about 1% in the opening evaporate before closing. For investors, the question now is whether the fourth consecutive fall is the start of a deeper correction or simply a pause before the market regains the momentum that led them to gain more than ten percent a year. The answer, as so many times, will come tomorrow, as the Fed talks and markets get back to their place."
-  },
-  {
-    "title": "Sheinbaum rechaza injerencia extranjera antes de reunirse con Trump en el G20: ‘Provoca más violencia’",
-    "summary": "La presidenta Claudia Sheinbaum señaló que el consumo de drogas en Estados Unidos y el tráfico ilegal de armas alimentan la violencia del crimen organizado en México.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/08/sheinbaum-rechaza-injerencia-extranjera-antes-de-reunirse-con-trump-en-el-g20-provoca-mas-violencia/",
-    "category": "Seguridad",
-    "date": "2026-12-08 16:31",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/iq4tUDSRd9rgM3rR1cX3q2FVu0s=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/J37AVNGRKBGGHPT7U5VWVP7SEU.png",
-    "resumen": "A unos días de sentarse frente a Donald Trump en la cumbre del G20 de Miami, la presidenta Claudia Sheinbaum eligió el escenario más duro posible para fijar su postura: Mazatlán, Sinaloa, uno de los estados más azotados por la violencia ligada al crimen organizado en México. Durante un acto de fortalecimiento de la seguridad pública, la mandataria vinculó la crisis de violencia en Sinaloa con la injerencia extranjera en materia de seguridad y reiteró su rechazo a cualquier intervención en territorio mexicano. Su frase fue directa y sin matices: la injerencia no ayuda, por el contrario, provoca más violencia, y puso como ejemplo el caso reciente de Sinaloa y lo que fue la guerra contra el narco. No era una declaración protocolaria: era el mensaje que México llevará a la mesa con Trump.\n\nSheinbaum señaló que la violencia en México tiene una dimensión internacional, derivada del consumo de drogas en Estados Unidos y del tráfico ilegal de armas procedentes de ese país que terminan en manos de las organizaciones criminales mexicanas. La mayor parte de las drogas tiene como destino el mercado estadounidense, dijo, pero son las familias mexicanas las que padecen de manera particularmente dolorosa las consecuencias de la violencia que esto genera. La presidenta insistió en que México está dispuesto a mantener la cooperación internacional en materia de seguridad bajo el principio de responsabilidad compartida, pero sin subordinación ni intromisión, y lo resumió en una frase que sonó a línea roja: en México las decisiones sobre nuestro territorio y nuestra seguridad corresponden a las instituciones del Estado mexicano. Es la doctrina que el gobierno mexicano ha repetido ante las presiones de Washington: cooperación sí, intervención no.\n\nEl trasfondo de la declaración es la crisis que vive Sinaloa desde septiembre de 2024. El pasado 21 de septiembre, Sheinbaum ya había atribuido a la injerencia extranjera la ola de violencia desatada en el estado tras la captura en Estados Unidos de Ismael El Mayo Zambada, en julio de 2024, en una operación en la que el Gobierno mexicano aseguró no haber participado. La detención del narcotraficante, sentenciado en julio pasado a cadena perpetua en Estados Unidos, desencadenó una pugna entre las facciones de Los Chapitos, encabezados por los hijos de Joaquín El Chapo Guzmán, y La Mayiza, afín a Zambada, que mantiene sumida a Sinaloa en una crisis de violencia desde entonces. En este contexto, Sheinbaum informó este martes que el Gobierno mexicano mantiene desplegados en el estado a 26 mil 103 efectivos federales. En tanto, el secretario de Seguridad y Protección Ciudadana, Omar García Harfuch, detalló que hoy se entregaron 147 vehículos a las corporaciones policiales de Sinaloa y anunció avances en el centro federal de monitoreo carretero que contará con 240 puntos de vigilancia para reforzar la seguridad en el corredor que conecta Culiacán y Mazatlán con el vecino estado de Durango.\n\nSheinbaum advirtió además que no es permisible la intromisión de las organizaciones criminales en la vida política del país: no debe permitirse tampoco que ningún grupo criminal pueda decidir quién gobierne en un municipio o en un estado o imponer su voluntad sobre las comunidades o sustituir la decisión libre de la ciudadanía, aseveró desde Sinaloa, cuyo exgobernador, Rubén Rocha Moya, es señalado por Washington por vínculos con el crimen organizado. Las declaraciones se producen a tres días de cumplirse veinte años del inicio de la denominada guerra contra el narcotráfico, emprendida por el expresidente Felipe Calderón entre 2006 y 2012, cuya estrategia militarizada Sheinbaum calificó de irresponsable por las consecuencias que dejó en el país. La presidenta llega así a su encuentro con Trump con el discurso afinado: la violencia no se resuelve con intervenciones extranjeras, sino con cooperación entre iguales, con control de armas y drogas del otro lado de la frontera, y con el Estado mexicano recuperando el territorio palmo a palmo. Queda por ver si en Miami esa postura encuentra eco o choca con la agenda de seguridad de Washington.",
-    "title_en": "Sheinbaum rejects foreign interference before meeting with Trump at G20: 'Provocates more violence'",
-    "summary_en": "President Claudia Sheinbaum noted that drug use and illicit arms traffic fuel violence from organized crime in Mexico.",
-    "resumen_en": "Sheinbaum rejected foreign interference before meeting with Trump at G20: 'Provocates more violence'. The president noted that drug use in the U.S. and illicit arms traffic fuel violence from organized crime in Mexico."
-  },
-  {
-    "title": "AMIA ya no espera que EU elimine aranceles a autos mexicanos: ‘Hay que ser realista’",
-    "summary": "La AMIA busca que México obtenga un arancel de 15% para sus exportaciones automotrices a Estados Unidos y pueda descontar el contenido estadounidense de los vehículos.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/empresas/2026/12/08/amia-ya-no-espera-que-eu-elimine-aranceles-a-autos-mexicanos-busca-una-tasa-de-15/",
-    "category": "Economía",
-    "date": "2026-12-08 16:28",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/xq1UYi9vEImT6ATk1nzurpwKFWw=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/QBZ5AYPSCRAO5CAUBEBP72QVRQ.jpg",
-    "resumen": "La industria automotriz mexicana dejó de esperar que Estados Unidos elimine los aranceles de 25 por ciento impuestos bajo la Sección 232, y ahora apuesta por conseguir una tasa menor que le permita seguir compitiendo. Lo dijo sin rodeos Rogelio Garza, presidente de la Asociación Mexicana de la Industria Automotriz, la AMIA: \"Ahora, la verdad, siendo realista, no esperamos que la 232 se quite. No se puede. Hay que ser realista\". Es un cambio de tono importante, porque durante meses el sector confió en que las negociaciones lograrían borrar ese gravamen. Ahora la prioridad es otra: obtener un mecanismo de alivio que reduzca el golpe de las medidas comerciales estadounidenses.\n\nLa meta que se puso la AMIA es clara: que México consiga condiciones similares a las de Japón, Corea y Europa, donde se aplica una tasa de 15 por ciento, pero con un beneficio adicional, la posibilidad de descontar el contenido estadounidense de los vehículos exportados. \"Por eso repito, lo que sí es muy importante es que ahorita hay lugares que tienen el 15 por ciento. Entonces, por lo menos, por lo menos, deberíamos de tener eso. Por lo menos, con la posibilidad de descontar. Que nos dé el plus de ser parte de un acuerdo\", explicó Garza. En otras palabras, el sector ya no pide que le quiten el arancel, sino que le den el mismo trato que a sus competidores y un reconocimiento por lo que los autos mexicanos ya llevan de componentes fabricados en Estados Unidos.\n\nEl tamaño del reto explica el cambio de estrategia. Estados Unidos concentra la mayor parte de las exportaciones automotrices de México: el país envía alrededor de 2.7 millones de vehículos anuales a ese mercado, de un total de 3.4 millones que comercializa en el exterior. Con esa dependencia, un arancel de 25 por ciento no es un detalle menor, es una amenaza directa a la producción, al empleo y a la inversión. Por eso Garza insistió en que no se trata de acostumbrarse a los aranceles, sino de aprender a jugar con las reglas que hay: \"No es que nos acostumbremos a los aranceles, simplemente tenemos que acostumbrarnos o acoplarnos a lo que hay en el mercado. Y si lo que hay ahorita, o por lo menos en el corto y mediano plazo, es eso, pues bueno, hay que aprender a jugar con eso\".\n\nEl cambio de postura de la AMIA también refleja cómo se ha movido el tablero comercial en los últimos meses. Cuando Washington impuso el arancel de 25 por ciento bajo la Sección 232, la industria mexicana confió en que la negociación y la integración de las cadenas productivas de Norteamérica terminarían por revertirlo. Pero con el paso del tiempo quedó claro que ese gravamen llegó para quedarse, al menos en el corto y mediano plazo, y que la única salida realista es pelear por una tasa comparable a la de los competidores. En ese contexto, el descuento del contenido estadounidense cobra especial importancia: muchos de los vehículos que México exporta llevan componentes fabricados en Estados Unidos, y reconocerlo en el cálculo del arancel sería reconocer lo que ya ocurre en la práctica, que las economías de ambos países producen juntas y que castigar el producto final es castigar también a los proveedores del otro lado de la frontera.\n\nLa esperanza del sector está puesta en las negociaciones en curso. Garza confió en que se pueda obtener un descuento arancelario no solo para el sector automotriz, sino también para el acero y el aluminio, dos insumos clave para la industria. De concretarse, consideró que la industria podría estabilizar su producción y mejorar sus perspectivas de inversión para 2027. La industria automotriz es uno de los motores de la economía mexicana, y lo que se decida en esa mesa no solo define cuánto pagarán los autos mexicanos al cruzar la frontera, también define cuántas plantas seguirán operando, cuántos empleos se sostendrán y cuánto podrá crecer el país el próximo año.",
-    "title_en": "AMIA no longer expects EU to eliminate Mexican car tariffs and looks at a rate of 15%",
-    "summary_en": "AMIA wants Mexico to get a 15% tariff for its car exports to the U.S. and can discount the U.S. contents of vehicles.",
-    "resumen_en": "The Mexican car industry stopped expecting the U.S. to remove 25 percent tariffs under Section 232 and now challenges a lower rate that will allow them to continue to compete. Rogelio Garza, president of the Mexican Association of Automobile Industry, said this without a sign: \"Now, as a matter of fact, we do not expect that 232 will be removed. Can't. We have to be realistic.\" That's an important change of tone, as for months the industry had been confident that negotiations would be able to clear that burden. The priority now is another: to get a relief mechanism that will reduce the blow of US trade measures.\n\nThe goal put forward by AMIA is clear: that Mexico achieve conditions similar to those of Japan, Korea and Europe, with a rate of 15 percent but with an additional gain, the possibility to discount the American content of exported vehicles. \"That's why I repeat, what's really important is that currently there are places that have about 15 percent. So at least at least we should have that. At least with an opportunity to discount. To give us the plus to be a part of an agreement,\" Garza explained. In other words, the industry no longer calls for his tariff to be removed but for his treatment with his competitors and his recognition for what Mexican cars have been with from components built in the U.S..\n\nThe size of the challenge explain the change of strategy. The U.S. concentrates most of Mexico's car exports: Mexico sends about 2.7 million vehicles a year to that market, out of a total of 3.4 million vehicles that it markets abroad. With this dependence, a 25% tariff isn't a minor detail, it's a direct threat to production, jobs and investment. That's why Garza insisted that it's not about getting used to tariffs but about learning how to play with the rules that we have: \"That's not how we get used to tariffs, we simply have to get used to or get attached to what's on the market. And if what's right now, or at least in the short and medium term, that's, well, we have to learn how to play with that.\"\n\nThe change of posture of AMIA also reflect how the commercial board has been moved in recent months. When Washington imposed 25 percent under Section 232, Mexican industry was confident that negotiations and integration of North American production chains would end up reverting them. But with the passing of time it became clear that that levy came to stay at least in the short and medium term and that the only realistic way out was to fight for a rate comparable to that of the competitor. In that context, the discount of American content became particularly important: many of the vehicles that Mexico exported had been built with components built in the United States and its recognition in the calculation of the tariff would be to recognize what had already happened in practice, that the economies of both countries produced together and that punishing the final product was also to punish vendors across the border.\n\nThe industry's hope is put into the negotiations currently under way. Garza was confident that a tariff discount can be obtained not only for the automotive sector but also for steel and aluminium, two key inputs for industry. If concrete, she felt that industry could stabilise its production and improve its investment prospects by 2027. The automobile industry is one of the engines of the Mexican economy, and what's decided at that table doesn't only define how much Mexican cars will pay as they cross the border, but also how many plants will continue to operate, how many jobs will be sustained and how much the country will grow next year."
-  },
-  {
-    "title": "Sheinbaum garantiza presencia federal en Sinaloa hasta alcanzar \"la paz y la seguridad\"",
-    "summary": "\"El gobierno de México tiene la responsabilidad de acompañar a las familias, garantizar su seguridad\", indicó Sheinbaum en su visita a la ciudad de Mazatlán.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/politica/sheinbaum-garantiza-presencia-federal-sinaloa-alcanzar-paz-seguridad-20261208-847957.html",
-    "category": "Estados",
-    "date": "2026-12-08 16:28",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/08/6b18841161936.jpeg",
-    "resumen": "Mazatlán recibió este martes una visita que para muchas familias sinaloenses era mucho más que un acto oficial: la presidenta Claudia Sheinbaum llegó a la ciudad turística para decirles, de frente, que no están solos. Lo hizo en un estado que vive desde hace dos años una guerra interna entre facciones del Cártel de Sinaloa, un conflicto que solo el fin de semana pasado dejó 17 personas muertas en varios municipios y que ha cobrado más de 2,000 vidas en los últimos dos años. La mandataria entregó patrullas y equipo a la policía local y garantizó que la presencia del gobierno federal se mantendrá hasta alcanzar la paz y la seguridad, una promesa que en Sinaloa se escucha con esperanza, pero también con la prudencia de quien ha visto demasiadas promesas pasar mientras la violencia continúa.\n\nLa visita ocurre en un momento especialmente tenso. Hace apenas dos semanas, la captura de Fausto Isidro Meza, alias Chapo Isidro, uno de los 10 criminales más buscados por el FBI y líder de la banda de los Beltrán Leyva, provocó una violenta reacción del cártel: balaceras en las calles, vías bloqueadas con autos quemados y gente atrapada en medio del fuego cruzado. En Sinaloa hay desplegados 25,000 militares, y aun así la vida cotidiana sigue marcada por el miedo. La guerra que hoy se libra enfrenta a los bandos leales a los líderes históricos del cártel, Joaquín Guzmán e Ismael Zambada, ambos condenados a cadena perpetua en Estados Unidos. La mandataria aseguró que su gobierno trabaja para que las comunidades recuperen plenamente su tranquilidad y su libertad, y subrayó que el gobierno de México tiene la responsabilidad de acompañar a las familias y garantizar su seguridad.\n\nSheinbaum aprovechó la visita para fijar también su postura frente a Estados Unidos, un tema que cobra especial relevancia ante su próxima reunión con el presidente Donald Trump en el marco del G20. La captura de Zambada en 2024, que desató la guerra actual en el Cártel de Sinaloa cuando uno de los hijos del Chapo lo entregó a las autoridades estadounidenses, fue señalada por la presidenta como ejemplo de que la injerencia extranjera no ayuda, sino que provoca más violencia. Su fórmula, repetida varias veces, fue clara: coordinación y cooperación, pero nunca subordinación y tampoco intromisión. La captura de Chapo Isidro, según el reporte, fue posible gracias a inteligencia de Estados Unidos, principal destino de las drogas producidas en México, lo que muestra lo entrelazados que están ambos países en este problema.\n\nLa promesa de paz en Sinaloa no se juega solo en los discursos ni en los operativos. Se juega en las calles de Mazatlán, en los pueblos donde las familias han aprendido a vivir entre retenes y balaceras, y en la capacidad del Estado de estar presente no solo con militares, sino con servicios, con policías equipados y con instituciones que funcionen. La entrega de patrullas es un gesto en esa dirección, pero la verdadera medida del compromiso será si, dentro de unas semanas o unos meses, la vida en Sinaloa empieza a sentirse distinta. Por ahora, la presidenta dejó una frase que resume el reto: el gobierno tiene la responsabilidad de acompañar a las familias. La pregunta que queda flotando en el aire de Mazatlán es si esa compañía se sostendrá el tiempo suficiente para que la tranquilidad deje de ser una promesa y se convierta en algo cotidiano.",
-    "title_en": "Sheinbaum guarantees federal presence at Sinaloa to achieve \"peace and security\"",
-    "summary_en": "\"The Mexican government has a responsibility to accompany families and to secure them,\" Sheinbaum stated at his visit to the town of Mazatlan.",
-    "resumen_en": "Mazatlan received a visit on Tuesday that for many Sinalean families was far more than an official event: President Claudia Sheinbaum came to the tourist town to tell them that they are not alone. He did so in a state that has been living for two years an internal war between Sinaloa Cartel factions, a conflict that only last weekend killed 17 people in several municipalities and has been claiming more than 2,000 lives in the last two years. The mandataria gave patrols and equipment to local police and guaranteed that the presence of the federal government will continue to achieve peace and security, a promise that at Sinaloa is heard with hope but also with the prudence of those who have seen too many promises passing while violence continues.\n\nThe visit takes place at an especially tense time. Just two weeks ago, the capture of Fausto Isidro Meza, alias Chapo Isidro, one of the 10 most wanted criminals by the FBI and leader of the Beltran Leyva band, provoked a violent cartel reaction: shooting in the streets, roadblocks with burned cars and people trapped amidst cross fire. At Sinaloa there are 25,000 military personnel deployed and even so daily lives are still marked by fear. The war today challenges the parties loyal to the cartel's historic leaders, Joaquín Guzmán and Ismael Zambada, both sentenced to life imprisonment in the U.S.. The Mandataria stated that his government works to have communities fully regained their peace and liberty and emphasized that his Government has a responsibility to accompany families and secure them.\n\nSheinbaum used his visit to set his posture with the US as well, an issue with special relevance to his next meeting with President Donald Trump under the G20. The capture of Zambada in 2024, which unleashed the current war at the Sinaloa Cartel as one of his sons gave him up to the U.S. authorities, was noted by the president as an example that foreign interference did not help but rather provoke more violence. His formula, repeated several times, was clear: co-ordination and cooperation but never subordination and nor interference. The capture of Chapo Isidro, as reported, was made possible by intelligence from the U.S., the main destination of the drugs produced in Mexico, showing how intertwined both countries are with this problem.\n\nThe promise of peace at Sinaloa isn't just about speeches and operations. It's been played in the streets of Mazatlan, in villages where families have been trained to live between retainer and shooting and in the capacity of the State to be present with not only military but with services, with equipped police and with functioning institutions. The conduct of patrols is a gesture in that direction, but the true measure of commitment will be if, within a few weeks or months, life at Sinaloa begins to feel different. For now, the president leave a phrase that sums up the challenge: the government has a responsibility to accompany families. The question that remains floating in the air of Mazatlan is whether that company will hold up long enough for peace to stop being a promise and become something daily."
-  },
-  {
-    "title": "Beca Sor Juana Inés de la Cruz 2026: Cómo subir tus documentos para obtener el apoyo en el Edomex; sigue este paso a paso",
-    "summary": "Estudiantes de escuelas públicas del Estado de México tienen hasta este 8 de diciembre para completar su registro",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/tendencias/beca-sor-juana-ines-de-la-cruz-2026-como-subir-tus-documentos-para-obtener-el-apoyo-en-el-edomex-sigue-este-paso-a-paso/",
-    "category": "Estados",
-    "date": "2026-12-08 16:25",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/FANLUTC735FHRNZKDYTHKQJKVY.png?auth=42c5ae43a212b044a2ce6c1f5cbfacabe77b6f8a2c6ffc6cc44fd4fbc588d504&smart=true&width=500",
-    "resumen": "Para miles de estudiantes de escuelas públicas del Estado de México, este 8 de diciembre es una fecha que no se puede dejar pasar: es el último día para completar el registro de la Beca Sor Juana Inés de la Cruz 2026, un apoyo pensado para que las y los jóvenes puedan seguir estudiando sin que la falta de recursos les cierre la puerta. La convocatoria pide subir los documentos en línea, paso a paso, y la clave está en no dejarlo para el último momento, porque un archivo mal cargado, una foto borrosa o un dato incompleto pueden dejar fuera a quien sí cumple con los requisitos. En estos trámites, la diferencia entre quedarse con la beca o perderla muchas veces no está en el merecimiento, sino en la paciencia para seguir las instrucciones al pie de la letra.\n\nLas becas escolares como esta cumplen un papel que va mucho más allá del dinero: son la diferencia entre seguir en la escuela o abandonarla para trabajar, entre poder comprar los útiles y el transporte o tener que elegir entre comer y estudiar. En el Estado de México, una de las entidades con más estudiantes del país, los apoyos educativos llegan a familias que hacen verdaderos malabares para que sus hijos e hijas terminen sus estudios. Por eso el registro digital se ha vuelto la puerta de entrada a estos programas: permite llegar a más personas, pero también exige que las familias tengan acceso a internet, un teléfono o una computadora, y la habilidad de subir documentos en los formatos correctos, algo que no siempre es sencillo para todos.\n\nSi estás en pleno trámite, lo más sensato es hacerlo con calma y con todo a la mano: tener los documentos listos antes de entrar a la plataforma, revisar que cada archivo se haya cargado correctamente y guardar el comprobante o folio que se genera al final del registro. Es recomendable verificar que los datos personales coincidan exactamente con los documentos oficiales, que las imágenes sean legibles y que no se cierre la página antes de confirmar el envío. En este tipo de convocatorias, los errores más comunes son los más evitables: un archivo en un formato no aceptado, una fotografía cortada o un campo dejado en blanco. Tomarse unos minutos extra para revisar todo puede ahorrar semanas de espera y de incertidumbre.\n\nLa Beca Sor Juana Inés de la Cruz lleva el nombre de una de las figuras más grandes de las letras mexicanas, una mujer que defendió el derecho de las mujeres a estudiar en una época en la que eso se castigaba, y ese nombre no es casualidad: es un recordatorio de que estudiar es un derecho y de que ningún joven debería quedarse fuera de la escuela por falta de apoyo. Si tú o alguien de tu familia está por terminar el registro, hoy es el día. Revisa los documentos, súbelos con calma y no dejes que un trámite a medias te quite una oportunidad que puede cambiar el rumbo de un año escolar completo. La educación, como la propia Sor Juana demostró, es la puerta que nadie debería tener cerrada.",
-    "title_en": "Beast Sister Juana Ines of the Cross 2026: How to upload your documents to get support at Edomex",
-    "summary_en": "Students from public schools in Mexico have until December 8 to complete their registration",
-    "resumen_en": "Beast SorJuana Ines of the Cross 2026: how to upload your documents to get support at the Edomex. Students from public schools in Mexico have until December 8 to complete their registration."
-  },
-  {
-    "title": "Sigue el camino de Santa Claus hacia México en Santa Trucker; sorprende a los más pequeños con esta app",
-    "summary": "Esta experiencia interactiva creada por Google es ideal para contagiar el espíritu navideño entre los más pequeños de hogar, con juegos y retos",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/tendencias/sigue-el-camino-de-santa-claus-hacia-mexico-en-santa-trucker-sorprende-a-los-mas-pequenos-con-esta-app/",
-    "category": "Nación",
-    "date": "2026-12-08 16:21",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/SDTTSUH2JNGO5MQKLEVTSVPP5Y.png?auth=a231df096c42ecc542deb5061d50960eb2c43cf99def628b34597b1d35680611&smart=true&width=500",
-    "resumen": "La Navidad ya se siente en el aire y este año los más pequeños de la casa tienen una forma nueva de vivir la espera: una experiencia interactiva creada por Google que permite seguir el camino de Santa Claus hacia México, con juegos y retos pensados para contagiar el espíritu navideño en familia. Se trata de Santa Trucker, una propuesta que convierte la cuenta regresiva para la llegada de Santa en un juego, una aventura y un pretexto para que niñas y niños pasen un rato divertido mientras aprenden y se emocionan con la magia de estas fechas. En una época en la que las pantallas suelen ser motivo de discusión en casa, aquí la tecnología se pone al servicio de algo sencillo y entrañable: la ilusión de la Navidad.\n\nLa idea es simple y por eso funciona: seguir en tiempo real el recorrido de Santa Claus mientras se acerca a México, como si fuera un viaje que se puede acompañar desde el sillón de la sala. A lo largo del camino, la experiencia ofrece juegos y desafíos para los más pequeños, que pueden participar, resolver retos y sentir que forman parte de la aventura. Es el tipo de actividad que se disfruta en familia, con los niños pegados a la pantalla preguntando dónde va Santa ahora, y con los adultos contagiándose de esa emoción que solo la Navidad despierta en los niños. Para muchas familias mexicanas, estas tradiciones digitales se han sumado a las de siempre: el árbol, las posadas, las piñatas y las cartas a Santa.\n\nLo interesante de estas experiencias es que han convertido una tradición centenaria en algo que habla el idioma de las nuevas generaciones. Antes, seguir a Santa era imaginarlo en el cielo, dejarle galletas y leche, y despertar con la ilusión de que había pasado por casa. Hoy, además de eso, los niños pueden ver su ruta, jugar con él y sentir que la espera es parte de la fiesta. Google lleva años creando este tipo de experiencias navideñas interactivas, y cada diciembre se convierten en una cita para millones de familias en todo el mundo. No es solo un juego: es una forma de mantener viva la magia en una época en la que la atención de los niños compite con mil estímulos a la vez.\n\nSi tienes pequeños en casa, vale la pena sentarse con ellos a seguir el camino de Santa hacia México. No hace falta más que un teléfono, una tablet o una computadora, un poco de tiempo y ganas de jugar. La Navidad, al final, no se mide en regalos ni en luces, sino en esos momentos en los que la familia se reúne alrededor de una misma ilusión. Y si esa ilusión llega en forma de un camión, un trineo y un mapa que se mueve por el mundo, mejor todavía. Que la espera sea tan bonita como la llegada: eso es, en el fondo, lo que Santa Trucker propone, y lo que la Navidad ha propuesto siempre.",
-    "title_en": "Following the path of Santa Claus to Mexico at Santa Trucker, surprising the little ones with this app",
-    "summary_en": "This interactive experience created by Google is ideal to spread the Christmas spirit among the little ones at home with challenges and challenges",
-    "resumen_en": "Following the path of Santa Claus to Mexico at Santa Trucker and surprising the little ones with this app: this interactive experience created by Google is ideal to infect the Christmas spirit among the little ones at home with challenges and challenges."
-  },
-  {
-    "title": "Activan Alerta Amarilla por frío en CDMX; prevén temperaturas de hasta 4 grados",
-    "summary": "Se contempla que la temperatura disminuirá, principalmente, en seis alcaldías de la CDMX, mientras que habrá lluvias en el resto del país.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/politica/activan-alerta-amarilla-frio-cdmx-preven-temperaturas-4-grados-20261208-847955.html",
-    "category": "Estados",
-    "date": "2026-12-08 16:16",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/29/69529fff59710.jpeg",
-    "resumen": "Abrígate bien, porque la Ciudad de México se prepara para una de esas madrugadas en las que el frío se mete hasta los huesos. La Secretaría de Gestión Integral de Riesgos y Protección Civil activó la Alerta Amarilla por bajas temperaturas para seis alcaldías de la capital, ante el pronóstico de entre 4 y 6 grados Celsius entre las 03:00 horas de este martes y las 08:00 horas del miércoles 9 de diciembre. Las demarcaciones en alerta son Cuajimalpa, Álvaro Obregón, La Magdalena Contreras, Tlalpan, Xochimilco y Milpa Alta, las zonas más altas y frías de la ciudad, donde cada invierno las temperaturas bajan más que en el resto de la capital y donde el frío se siente con más fuerza en las primeras horas del día.\n\nProtección Civil recomendó a la población usar al menos tres capas de ropa, preferentemente de algodón y lana, y seguir una serie de indicaciones que suenan sencillas pero que pueden marcar la diferencia: usar crema para proteger e hidratar la piel, evitar exponerse a cambios bruscos de temperatura, tomar abundante agua, consumir frutas y verduras ricas en vitaminas A y C, lavarse las manos con frecuencia o usar gel antibacterial, y acudir al centro de salud más cercano en caso de sentir algún malestar. También pidió mantener una ventilación adecuada en caso de utilizar calentadores o chimeneas, una advertencia que cada año salva vidas, porque las intoxicaciones por monóxido de carbono suelen ocurrir en silencio, mientras la familia duerme. Ante cualquier emergencia, los números son el 911, el 55 5658 1111 de Locatel y el 55 5683 2222 de la Secretaría de Gestión Integral de Riesgos y Protección Civil.\n\nEl frío en la capital es solo una parte de un panorama mucho más amplio. El frente frío número 11 y su masa de aire frío asociada mantendrán condiciones de lluvia, viento y descenso de temperaturas en distintas regiones del país. El Servicio Meteorológico Nacional pronosticó lluvias puntuales intensas en zonas de Veracruz, Chiapas y Tabasco, precipitaciones muy fuertes en Oaxaca y lluvias fuertes en la península de Yucatán, además de chubascos en el noroeste y norte del país. En cuanto al viento, se prevén rachas de entre 60 y 80 kilómetros por hora en el Istmo y Golfo de Tehuantepec, y de 50 a 70 kilómetros por hora en Tabasco y el sur de Veracruz, acompañadas de oleaje y de un ambiente frío a muy frío durante las mañanas y noches, principalmente en las entidades de la Mesa del Norte y la Mesa Central, donde también podrían registrarse heladas.\n\nLa recomendación, como cada invierno, es no tomarse el frío a la ligera. Las personas mayores, los niños pequeños y quienes padecen enfermedades respiratorias son los más vulnerables cuando el termómetro cae, y un descuido puede terminar en una consulta médica o en una noche en urgencias. Si vives en alguna de las seis alcaldías en alerta, saca la cobija extra, prepara el chocolate caliente y revisa que las personas mayores de tu familia estén bien abrigadas. Y si tienes que salir muy temprano, hazlo con tiempo y con ropa suficiente: el frío de las 6 de la mañana en Tlalpan o en Milpa Alta no perdona. La ciudad seguirá bajo el efecto de este frente frío en los próximos días, así que más vale acostumbrarse a la chamarra y al gorro, porque el invierno apenas está empezando.",
-    "title_en": "They activate hot yellow alert at CDMX with temperatures up to 4 degrees",
-    "summary_en": "The temperature is expected to fall mainly by 6 mayors of the CDMX while there will be rain throughout the country.",
-    "resumen_en": "They activated the Yellow Alert for cold at the CDMX and have temperatures up to 4 degrees: the temperature will fall mainly by 6 mayors while there will be rain throughout the country."
-  },
-  {
-    "title": "Canciller Velasco llama a enfrentar cambio climático; \"es una oportunidad para construir economías resilientes y sostenibles\"",
-    "summary": "En la inauguración del 9° Encuentro de la Red Parlamentario de Cambio Climático y Sostenibilidad, destacó la política climática del gobierno de México",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/canciller-velasco-llama-a-enfrentar-cambio-climatico-es-una-oportunidad-para-construir-economias-resilientes-y-sostenibles/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-08 16:14",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/JS3DY2DJ5JCH7PDPOLG6NOQMRU.jpg?auth=dd9846829bf31a63069c743126eb2c30fb353b49e65ebd28e805e13f9e45f680&smart=true&width=500",
-    "resumen": "El cambio climático ya no es un tema lejano ni una discusión para especialistas: es una realidad que se siente en las sequías, en las inundaciones, en los huracanes más fuertes y en las olas de calor que cada año baten récords en México. Por eso llamó la atención el mensaje del canciller Velasco durante la inauguración del noveno Encuentro de la Red Parlamentaria de Cambio Climático y Sostenibilidad, donde destacó la política climática del gobierno de México y planteó que enfrentar el cambio climático es una oportunidad para construir economías resilientes y sostenibles. La frase resume una idea que cada vez gana más terreno en el mundo: cuidar el planeta no es un freno para el desarrollo, sino la única forma de que el desarrollo dure.\n\nLa Red Parlamentaria de Cambio Climático y Sostenibilidad reúne a legisladores de distintos países que trabajan en leyes y políticas para enfrentar la crisis climática, y su noveno encuentro es un espacio para compartir experiencias, comparar resultados y construir acuerdos que luego se traduzcan en legislación en cada país. En estos foros, los parlamentos tienen un papel clave, porque son los que aprueban los presupuestos, las leyes ambientales y los compromisos internacionales que después los gobiernos deben cumplir. Que México sea sede o protagonista de este tipo de encuentros refleja la importancia que el país tiene en la discusión climática regional: es una de las economías más grandes de América Latina, un país megadiverso y, al mismo tiempo, uno de los más vulnerables a los efectos del calentamiento global.\n\nMéxico enfrenta el cambio climático desde muchos frentes a la vez. En el norte, la sequía golpea a la agricultura y a las ciudades; en el sureste, las lluvias intensas y los huracanes ponen en riesgo a comunidades enteras; en las costas, el aumento del nivel del mar amenaza al turismo y a la pesca; y en las grandes ciudades, las olas de calor y la mala calidad del aire se combinan para afectar la salud de millones de personas. Frente a eso, la política climática del país busca reducir emisiones, proteger los ecosistemas y adaptar las ciudades y el campo a una realidad que ya cambió. Hablar de economías resilientes significa justamente eso: economías capaces de resistir los golpes del clima sin romperse, y de seguir creciendo sin destruir los recursos de los que dependen.\n\nEl reto, como siempre, está en pasar de las palabras a los hechos. Los encuentros parlamentarios son valiosos porque ponen el tema en la agenda y generan compromisos, pero la verdadera prueba es lo que ocurre después: si se aprueban leyes con presupuesto, si se cumplen las metas, si las comunidades más vulnerables reciben apoyo real para adaptarse. La idea de que el cambio climático es una oportunidad y no solo una amenaza tiene sentido cuando se traduce en empleos verdes, en energía limpia, en ciudades mejor planeadas y en un campo más fuerte. México tiene todo para liderar esa transformación en la región, pero necesita que la política climática no sea solo un discurso en un encuentro, sino una prioridad sostenida en el tiempo. La inauguración de este noveno encuentro es un recordatorio de que la ventana para actuar sigue abierta, pero cada año que pasa se cierra un poco más.",
-    "title_en": "Chancellor Velasco calls for climate change, \"an opportunity to build resilient and sustainable economies\"",
-    "summary_en": "At the opening of the 9th Meeting of the Parliamentary Network for Climate Change and Sustainability, she emphasized the climate policy of the Mexican government",
-    "resumen_en": "The chancellor Velasco called for climate change: 'an opportunity to build resilient and sustainable economies'. At the opening of the 9th Meeting of the Parliamentary Network of Climate Change and Sustainability, she emphasized the climate policy of the Mexican government."
-  },
-  {
-    "title": "IMSS: cuánto cuesta una consulta en sus clínicas si no eres derechohabiente",
-    "summary": "No solo los trabajadores del estado pueden acceder a este servicio",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/08/imss-cuanto-cuesta-una-consulta-en-sus-clinicas-si-no-eres-derechohabiente/",
-    "category": "Nación",
-    "date": "2026-12-08 16:13",
-    "image": "https://www.infobae.com/resizer/v2/BI5XLH5QNFBGROABCFJ2HBI6RE.JPG?auth=7b53c962f384fc9c0e269d0e8ed51760931e12669ac52e420d9400ecb5a68a92&smart=true&width=3450&height=2250",
-    "resumen": "¿Cuánto cuesta una consulta en el IMSS si no eres derechohabiente? La pregunta, que miles de personas se hacen cada año, tiene una respuesta que conviene conocer antes de necesitarla: el Instituto Mexicano del Seguro Social fija en 1,298 pesos el costo unitario de una consulta de medicina familiar para personas sin derechos vigentes durante 2026. Pero ojo, porque ese monto no convierte a las clínicas del Instituto en consultorios de pago abiertos al público: forma parte del tabulador que se utiliza para recuperar gastos en supuestos definidos por la ley. Es decir, no es que cualquiera pueda llegar a una clínica del IMSS, pagar y atenderse como en un consultorio privado. La atención ordinaria está destinada a trabajadores afiliados, pensionados y sus beneficiarios con derechos vigentes, y el tabulador sirve para calcular lo que cuesta cada servicio en casos específicos, como la atención a personas no derechohabientes, las inscripciones improcedentes y los capitales constitutivos que el Instituto reclama a patrones por incumplimientos en el aseguramiento de sus trabajadores.\n\nA partir del 1 de enero de 2027, esos costos subirán. La consulta de medicina familiar costará 1,441 pesos, un aumento de 143 pesos frente al monto vigente este diciembre de 2026, de acuerdo con el acuerdo aprobado por el Consejo Técnico del Instituto. La actualización incluye otros servicios: la atención dental tendrá un costo unitario de 1,107 pesos en 2027, mientras que una consulta de especialidad en segundo nivel llegará a 1,955 pesos y una de tercer nivel a 3,044 pesos, según el tabulador difundido en el Diario Oficial de la Federación. En urgencias, la atención de primer nivel tendrá un costo unitario de 1,216 pesos en 2027, y los casos que requieren hospitalización, cirugía o cuidados intensivos pueden generar costos mucho mayores: un día de hospitalización en segundo o tercer nivel se fija en 17,232 pesos, mientras que un día de terapia intensiva tendrá un valor de 86,768 pesos. Son cifras que muestran lo caro que puede salir atenderse sin seguridad social, y por qué el aseguramiento es mucho más que un trámite.\n\nUna persona no derechohabiente es quien no tiene vigencia ante el IMSS como trabajador asegurado, pensionado o beneficiario de una persona asegurada. También puede tratarse de alguien que dejó un empleo formal y ya agotó el periodo de conservación de derechos. Pero hay un dato que conviene conocer: quien acumuló al menos ocho semanas consecutivas de cotización antes de la baja conserva atención médica durante las ocho semanas posteriores para él y sus beneficiarios. Y en los casos de urgencias, las personas sin seguridad social pueden acudir cuando enfrentan una emergencia médica: la prioridad es valorar y estabilizar al paciente, sin que la falta de afiliación sea una razón para retrasar la atención. El Instituto puede determinar después la recuperación de los gastos generados, conforme a los servicios otorgados y a las disposiciones aplicables. La atención de urgencia, eso sí, no debe confundirse con una consulta programada para padecimientos que no comprometen de inmediato la vida o la integridad de una persona.\n\nPara quienes no tienen seguridad social, existen otras vías de acceso a la atención pública. El modelo IMSS-Bienestar ofrece atención gratuita en las entidades donde opera, y el registro permite recibir consultas, medicamentos, estudios, cirugías y otros servicios cuando sean necesarios. El registro está dirigido a bebés, niñas, niños, adultos y personas mayores sin seguridad social, y para realizarlo se requiere CURP, correo electrónico, localidad de residencia y una fotografía; el proceso toma entre 10 y 15 minutos. Otra opción es el Seguro de Salud para la Familia, una incorporación voluntaria al IMSS para quienes desean contar con servicios médicos, hospitalarios, farmacéuticos y quirúrgicos. El pago se realiza de manera anual y por cada integrante de la familia: en 2026, las cuotas van de 9,300 pesos para personas de 0 a 19 años a 22,150 pesos para quienes tienen 80 años o más. Este mecanismo contempla enfermedades preexistentes, exclusiones y periodos de espera para algunos padecimientos, por lo que antes de realizar el pago conviene revisar si se cumplen las condiciones de incorporación. Y las personas que trabajan por cuenta propia también pueden incorporarse mediante el esquema de Personas Trabajadoras Independientes, con una cuota que cambia según el ingreso declarado y la actividad económica. La salud no debería depender de tener o no un empleo formal, y conocer estas opciones es el primer paso para no quedarse sin atención cuando más se necesita.",
-    "title_en": "IMSS: how much an office at his clinics costs if you aren't right",
-    "summary_en": "Not only state workers have access to this service",
-    "resumen_en": "IMSS: how much an office at his clinics costs if you aren't right. Not only are state workers allowed to have access to this service."
   }
 ];
