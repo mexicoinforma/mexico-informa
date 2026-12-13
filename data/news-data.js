@@ -1,13 +1,414 @@
 window.MEXICO_INFORMA_NEWS = [
   {
-    "title": "Planes gratis en CDMX hoy domingo 13 de diciembre: pistas de hielo, villas iluminadas y posadas para toda la familia",
+    "title": "EN VIVO | Clima CDMX y resto de México hoy domingo 13 de diciembre: se espera un contraste climático por el frente frío número 12",
+    "summary": "Consulta en tiempo real actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en el país",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/en-vivo-clima-cdmx-y-resto-de-mexico-hoy-domingo-13-de-diciembre/",
+    "category": "Medio Ambiente",
+    "date": "2026-12-13 12:29",
+    "image": "https://www.infobae.com/resizer/v2/U5YTGAPO7ZCKLK5QGEFRL3LTTI.jpg?auth=3fb1247fc3c41f9b9eef5565e4a72b6cd0dfad309e0c250fa74cbfb3e4d960f5&smart=true&width=1920&height=1080",
+    "resumen": "Este domingo 13 de diciembre, el clima en México amaneció dividido en dos historias que conviene tener presentes antes de salir de casa. Por un lado, el frente frío número 12 avanzará sobre el norte y el noreste del país, acompañado de rachas fuertes de viento, posibles tolvaneras y lluvias en distintas entidades. Por el otro, en buena parte del resto del territorio se espera cielo despejado a parcialmente nublado y baja probabilidad de lluvia. Esa combinación es la que da forma al contraste climático del día: mientras unas regiones deberán cuidarse del viento y del agua, otras vivirán una jornada mucho más tranquila, aunque no por ello libre del frío propio de la temporada.\n\nEl sistema frontal no llega solo. De acuerdo con el pronóstico, interactuará con la corriente en chorro subtropical y con una vaguada en niveles medios y altos de la atmósfera, una mezcla que favorecerá vientos fuertes a muy fuertes en el norte, el noreste y el noroeste. En cuanto a la lluvia, se esperan intervalos de chubascos en Nuevo León y Tamaulipas, además de precipitaciones aisladas en Chihuahua, Durango y Sinaloa. A eso se suma el ingreso de humedad desde el océano Pacífico, el golfo de México y el mar Caribe, que también generará lluvias en el occidente, el sur, el sureste y la península de Yucatán. Es decir, aunque el frente se concentre en una zona, la humedad mantendrá actividad en varias regiones del país al mismo tiempo.\n\nPara la Ciudad de México y el Valle de México, el mensaje principal es abrigarse bien en los extremos del día. Prevalecerá un ambiente frío a muy frío durante las primeras horas y también por la noche, una condición que se extenderá a las entidades de la Mesa del Norte y la Mesa Central. Quien salga temprano, regrese tarde o pase tiempo al aire libre notará ese descenso con mayor claridad, sobre todo si el viento acompaña. En diciembre, este tipo de mañanas y noches frías suele contrastar con las horas centrales, por lo que vestirse por capas puede marcar la diferencia entre pasar el día cómodo o resentir cada cambio de temperatura al entrar y salir de lugares cerrados.\n\nLa historia del frente frío 12 no termina el domingo. Su masa de aire frío favorecerá el descenso de las temperaturas y, durante la madrugada del lunes, provocará un evento de Norte en el litoral del golfo de México, con rachas de 60 a 80 kilómetros por hora en Tamaulipas y el norte de Veracruz. Por eso, seguir las actualizaciones en tiempo real resulta especialmente útil: los avisos pueden precisar qué zonas sentirán con más fuerza el viento, dónde caerá la lluvia y cómo evolucionará el frío conforme avance el sistema. Antes de emprender un traslado largo o planear actividades al aire libre, vale la pena revisar el reporte más reciente de tu localidad y tomar precauciones sencillas, como asegurar objetos que puedan volarse, manejar con cuidado si hay tolvaneras o pavimento mojado y no subestimar el abrigo, porque el domingo se moverá entre el viento del norte, la lluvia dispersa y un frío que se hará sentir al caer la noche.",
+    "title_en": "EN VIVO ю 124; Climate CDMX and rest of Mexico today Sunday, December 13",
+    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country",
+    "resumen_en": "On Sunday, December 13th, the climate in Mexico dawned divided into two stories that should be held before leaving the house. On the one hand, cold front number 12 will advance about the north and north-east of the country with strong wind pits, potential awnings and rain in different entities. On the other, most of the rest of the territory expects clear sky to partially clouded and low rain probability. That combination gives shape to climate contrast of the day: while some regions have to care about wind and water, others will have a much quieter day, but not free from the cold of the season.\n\nThe front system doesn't come by itself. According to the prognosis, it will interplay with the subtropical jet current and with a vague at medium and high atmospheric levels, a mixture that will favor strong to very strong winds in the north, north and north-west. In terms of rain, they are expected to have chubbasks at Nuevo León and Tamaulipas, as well as isolated rainfall at Chihuahua, Durango and Sinaloa. To that added the entrance of moisture from the Pacific Ocean, the Gulf of Mexico and the Caribbean Sea, which will also generate rain in the West, South, South-South and Yucatan Peninsula. That's to say, while the front's focused on an area, moisture will have activity in several regions of the country at the same time.\n\nFor Mexico City and the Valle de México, the main message is to get good care at the end of the day. A cold to very cold environment will prevail during the first few hours and also at night, a condition that will extend to the North and Central Tables. Whoever goes out earlier, goes back late or spends time outdoors will notice that descent more clearly, especially if the wind goes with them. In December, this type of mornings and cold nights usually contrasts with the central hours, so that dressing with layers can make a difference between passing a comfortable day or resenting every temperature change as you come and leave closed locations.\n\nThe cold front 12 story doesn't end on Sunday. His cold air mass will favor a fall in temperatures and, during the morning of Monday, will provoke an event from North at the coast of the Gulf of Mexico with pits of 60 to 80 km an hour at Tamaulipas and north of Veracruz. That's why monitoring updates in real time is especially useful: warnings can specify what areas will feel more strongly about the wind, where the rain will fall and how cold will evolve as the system advances. Before undertaking a long move or planning an outdoor activity, it's worth revising your town's most recent report and taking simple precautions, such as securing objects that can be blown up, carefully handling if there are awnings or wet paving and not underestimating the coat, because Sunday will move between the north wind, scattering rain and a cold that will be felt at night."
+  },
+  {
+    "title": "Qué hacer en CDMX hoy domingo 13 de diciembre: pistas de hielo y villas navideñas gratis para toda la familia",
     "summary": "Gustavo A. Madero, Tláhuac, la Glorieta de Insurgentes, las 27 Utopías y Los Pinos tienen actividades sin costo este fin de semana",
     "source": "Infobae México",
     "url": "https://www.infobae.com/mexico/2026/12/13/planes-gratis-en-cdmx-hoy-domingo-13-de-diciembre-pistas-de-hielo-villas-iluminadas-y-posadas-para-toda-la-familia/",
     "category": "Estados",
-    "date": "2026-12-13 10:23",
+    "date": "2026-12-13 12:25",
     "image": "https://www.infobae.com/resizer/v2/4IHCICO3EZHRDPDE6NPAXOEWZQ.png?auth=da58a3be0282fbbea6dcf994829e3c3b618f161ef645e3d6b471200fa33b6297&smart=true&width=1536&height=1024",
-    "resumen": "Este domingo 13 de diciembre la Ciudad de México ofrece una cartelera gratuita de actividades navideñas para toda la familia, con pistas de hielo, villas iluminadas, posadas y espectáculos repartidos en distintas alcaldías, así que el reto no es encontrar plan, sino elegir por dónde empezar. En el norte, la alcaldía Gustavo A. Madero instaló dos pistas sin costo: la primera está en la explanada de la demarcación, en 5 de Febrero esquina con Vicente Villada, en la colonia La Villa, con sesiones de 30 minutos y préstamo de patines incluido, abierta todos los días de 13:00 a 22:00 horas y a unos minutos caminando de la estación La Villa-Basílica de la Línea 6 del Metro. La segunda es el Parque Edén Juventino Rosas, en Cuautepec, con una pista de alrededor de 910 metros cuadrados, considerada la más grande del norte de la ciudad y con personal de apoyo para quienes se suben al hielo por primera vez; abre de martes a domingo de 10:00 a 20:00 horas, con último acceso a las 19:30, cierra los lunes y se llega en el Cablebús Línea 1 desde Indios Verdes hasta Cuautepec, para caminar después unos ocho minutos.\n\nEn el sur oriente, el Bosque de Tláhuac alberga la Pista de Hielo Paz y Bienestar, que reabrió esta temporada tras trabajos de remodelación, con acceso libre y patines prestados sin costo de martes a domingo de 11:00 a 19:00 horas; la estación más cercana es Olivos, de la Línea 12, desde donde se toma transporte local hasta la entrada del bosque. En las tres sedes el requisito es sencillo: llegar con calcetines largos y pantalón largo para poder usar los patines prestados. Para quienes prefieren pasear entre luces, la Glorieta de Insurgentes, en Cuauhtémoc, mantiene su Villa Navideña hasta el 8 de enero de 2027, organizada por la Secretaría de Seguridad Ciudadana y el Sistema de Transporte Colectivo Metro, con árbol de Navidad, un nacimiento monumental y un túnel fotográfico de tres metros de altura y diez de profundidad. Dentro de la villa, la Brigada de Vigilancia Animal instaló un módulo de adopción de perros y gatos, y los módulos recreativos de la Policía Bancaria e Industrial y de la Policía Auxiliar completan la oferta, con la estación Insurgentes de la Línea 1 justo debajo de la glorieta.\n\nEl Complejo Cultural Los Pinos, en la primera sección del Bosque de Chapultepec, suma música a la jornada con dos conciertos gratuitos este domingo: a las 13:00 horas, la Orquesta Escuela Carlos Chávez presenta “Luces de diciembre” en el Salón Adolfo López Mateos, combinando obras de Rossini y Tchaikovsky con música navideña, y a las 16:00 horas la Orquesta Master Show ocupa el Helipuerto con “Los reyes del sabor”, una propuesta de jazz, Big Band y ritmos tropicales bailables bajo la dirección de Ismael Sánchez. El recinto está en Avenida Molino del Rey 252 y se llega desde Los Pinos/Constituyentes del Cablebús o desde Constituyentes, de la Línea 7 del Metro. Y si este fin de semana no alcanza, del 18 al 20 de diciembre el mismo espacio recibirá el festival Posadas en el Bosque, con pastorela, circo, cine, talleres navideños, observación astronómica y conciertos de salsa y cumbia sonidera.\n\nLa fiesta también llega a las 27 Utopías de la capital, que del 5 al 20 de diciembre forman parte del programa Luces de Invierno 2026 con paseos nevados, villas navideñas, nacimientos monumentales y arcos iluminados, todo sin costo, además de más de 60 presentaciones artísticas y culturales con pastorelas, teatro, circo, danza, ensambles corales y música. Diez sedes tienen instalaciones monumentales de piñatas, junto con concursos de piñatas y de cuentos; la red de Iztapalapa concentra 17 de los recintos participantes y los diez restantes se reparten en distintas alcaldías. Con tantas opciones el mismo día, lo práctico es ubicar la pista o la Utopía más cercana y revisar la programación específica de cada recinto antes de salir, para disfrutar el domingo en familia sin gastar y sin cruzar media ciudad."
+    "resumen": "Este domingo 13 de diciembre la Ciudad de México ofrece una cartelera gratuita de actividades navideñas para toda la familia, con pistas de hielo, villas iluminadas, posadas y espectáculos repartidos en distintas alcaldías, así que el reto no es encontrar plan, sino elegir por dónde empezar. En el norte, la alcaldía Gustavo A. Madero instaló dos pistas sin costo: la primera está en la explanada de la demarcación, en 5 de Febrero esquina con Vicente Villada, en la colonia La Villa, con sesiones de 30 minutos y préstamo de patines incluido, abierta todos los días de 13:00 a 22:00 horas y a unos minutos caminando de la estación La Villa-Basílica de la Línea 6 del Metro. La segunda es el Parque Edén Juventino Rosas, en Cuautepec, con una pista de alrededor de 910 metros cuadrados, considerada la más grande del norte de la ciudad y con personal de apoyo para quienes se suben al hielo por primera vez; abre de martes a domingo de 10:00 a 20:00 horas, con último acceso a las 19:30, cierra los lunes y se llega en el Cablebús Línea 1 desde Indios Verdes hasta Cuautepec, para caminar después unos ocho minutos.\n\nEn el sur oriente, el Bosque de Tláhuac alberga la Pista de Hielo Paz y Bienestar, que reabrió esta temporada tras trabajos de remodelación, con acceso libre y patines prestados sin costo de martes a domingo de 11:00 a 19:00 horas; la estación más cercana es Olivos, de la Línea 12, desde donde se toma transporte local hasta la entrada del bosque. En las tres sedes el requisito es sencillo: llegar con calcetines largos y pantalón largo para poder usar los patines prestados. Para quienes prefieren pasear entre luces, la Glorieta de Insurgentes, en Cuauhtémoc, mantiene su Villa Navideña hasta el 8 de enero de 2027, organizada por la Secretaría de Seguridad Ciudadana y el Sistema de Transporte Colectivo Metro, con árbol de Navidad, un nacimiento monumental y un túnel fotográfico de tres metros de altura y diez de profundidad. Dentro de la villa, la Brigada de Vigilancia Animal instaló un módulo de adopción de perros y gatos, y los módulos recreativos de la Policía Bancaria e Industrial y de la Policía Auxiliar completan la oferta, con la estación Insurgentes de la Línea 1 justo debajo de la glorieta.\n\nEl Complejo Cultural Los Pinos, en la primera sección del Bosque de Chapultepec, suma música a la jornada con dos conciertos gratuitos este domingo: a las 13:00 horas, la Orquesta Escuela Carlos Chávez presenta “Luces de diciembre” en el Salón Adolfo López Mateos, combinando obras de Rossini y Tchaikovsky con música navideña, y a las 16:00 horas la Orquesta Master Show ocupa el Helipuerto con “Los reyes del sabor”, una propuesta de jazz, Big Band y ritmos tropicales bailables bajo la dirección de Ismael Sánchez. El recinto está en Avenida Molino del Rey 252 y se llega desde Los Pinos/Constituyentes del Cablebús o desde Constituyentes, de la Línea 7 del Metro. Y si este fin de semana no alcanza, del 18 al 20 de diciembre el mismo espacio recibirá el festival Posadas en el Bosque, con pastorela, circo, cine, talleres navideños, observación astronómica y conciertos de salsa y cumbia sonidera.\n\nLa fiesta también llega a las 27 Utopías de la capital, que del 5 al 20 de diciembre forman parte del programa Luces de Invierno 2026 con paseos nevados, villas navideñas, nacimientos monumentales y arcos iluminados, todo sin costo, además de más de 60 presentaciones artísticas y culturales con pastorelas, teatro, circo, danza, ensambles corales y música. Diez sedes tienen instalaciones monumentales de piñatas, junto con concursos de piñatas y de cuentos; la red de Iztapalapa concentra 17 de los recintos participantes y los diez restantes se reparten en distintas alcaldías. Con tantas opciones el mismo día, lo práctico es ubicar la pista o la Utopía más cercana y revisar la programación específica de cada recinto antes de salir, para disfrutar el domingo en familia sin gastar y sin cruzar media ciudad.",
+    "title_en": "What to do at CDMX today Sunday 13th of December: Icebes and free Christmas villas for the whole family",
+    "summary_en": "Gustavo A. Madero, Tláhuac, Insurgent Gloriet, 27 Utopies and Los Pinos have free activity this weekend",
+    "resumen_en": "On Sunday, December 13th Mexico City offers a free billboard of Christmas activities for the whole family, with icebooks, light villas, ponds and shows distributed in different mayors, so the challenge isn't to find a plan but to choose where to start. In the north, mayors Gustavo A. Madero set up two free tracks: the first is at the fringes of the demarcation, on February 5 corner with Vicente Villada, at La Villa colony, with 30-minute sessions and an inclusive skate loan, open every day from 13: 00 to 22: 00 and a few minutes walk from La Villa- Canal 6 Metro station. The second is Eden Juventino Rosas Park, in Cuautepec, with a track of about 910 square metres, considered the largest in the north of the town and with support personnel for those who get up to the ice for the first time, and from Tuesday to Sunday from 10: 00 to 20: 00, with final access at 19: 30, close Monday and get to Section 1 from Green Indians to Cuautipec to walk after about eight minutes.\n\nIn the south-east, the Tlahuac Forest houses the Ice Track Peace and Welfare, which re-opened this season after remodeling jobs with free access and free loaned skates from Tuesday to Sunday from 11: 00 to 19: 00 p.m. The nearest station is Olivos, from Line 12, from where local transport is taken to the entrance to the forest. At the three headquarters the requirement is simple: to come with long socks and long pants so that you can use the loaned skates. For those who prefer to walk with lights, the Insurgent Gloiette, at Cuauhtémoc, keeps its Christmas Villa up to January 8, 2027, organized by the Civil Security Secretariat and the Metro Collective Transport System with Christmas tree, a monumental birth and a three-foot and ten-foot photo tunnel. Within the village, the Animal Monitoring Brigade established a dog and cat adoption module and the recreational modules of the Banking and Industrial Police and the Assistant Police complete the offer with the Insurgent station of Line 1 just under the roundabout.\n\nThe Los Pinos Cultural Complex, in the first section of the Chapultepec Forest, adds music to the day with two free concerts this Sunday: at 1: 00 p.m., the Carlos Chavez School Orchestra presents \"December lights\" at the Adolfo López Mateos Hall, combining works by Rossini and Tchaikovsky with Christmas music, and at 4: 00 p.m. the Orchestra Master Show occupies the Heliport with \"The Kings of the Taste,\" a proposal for jazz, Big Band and tropical dance rhythms under Ismael Sánchez's direction. The enclosure is at Avenida Molino del Rey 252 and can be reached from Los Pinos / Constitutives del Cablebus or from Constitutives from Line 7 Metro. And if this weekend doesn't reach, from 18 to 20 December the same space will get the Posada festival at the Forest, with pawnshop, circus, cinema, Christmas workshops, astronomical observation and salsa and tang concerts.\n\nThe party also arrives at the 27 Utopies of the capital, that from 5 to 20 December are part of the 2026 Winter lights program with snowy walks, Christmas villas, monumental births and light arcs, all at no cost, as well as more than 60 artistic and cultural performances with pastors, theater, circus, dance, coral and music. Ten headquarters have monumental pineatas and pineatas and storytelling competitions, and the Iztapalapa network concentrates 17 of the participating venues and the remaining ten are distributed in different mayors. With so many choices on the same day, the best practice is to place the nearest track or Utopia and review the specific program of each place before leaving, to enjoy Sunday with family without spending and without crossing half town."
+  },
+  {
+    "title": "Hoy No Me Puedo Levantar: cuándo termina la temporada en CDMX y qué ciudades visitará en 2027",
+    "summary": "Alan Estrada, Fernanda Castillo y Luis Gerardo Méndez encabezan el esperado regreso del musical que marcó a toda una generación y celebra dos décadas de historia",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/hoy-no-me-puedo-levantar-cuando-termina-la-temporada-en-cdmx-y-que-ciudades-visitara-en-2027/",
+    "category": "Estados",
+    "date": "2026-12-13 12:24",
+    "image": "https://www.infobae.com/resizer/v2/HKOVZV3FK5ATRCHPAITQFVFI4U.jpeg?auth=d2346129200000a58a09d2561a9f8ffaf13a4b035b6f8128adc9634025ccdb18&smart=true&width=1280&height=960",
+    "title_en": "Today I Can't Rise: When CDMX season ends and what cities will visit in 2027",
+    "summary_en": "Alan Estrada, Fernanda Castillo and Luis Gerardo Méndez lead the expected return of the musical that marked an entire generation and celebrates two decades of history"
+  },
+  {
+    "title": "Conoce el clima de este 13 de diciembre en Ciudad de México",
+    "summary": "La temperatura más baja registrada en el país fue la del 27 de diciembre de 1997, cuando el termómetro descendió hasta los -25 grados",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/conoce-el-clima-de-este-13-de-diciembre-en-ciudad-de-mexico/",
+    "category": "Medio Ambiente",
+    "date": "2026-12-13 12:19",
+    "image": "https://www.infobae.com/resizer/v2/BL6S5FU2BJHTFBPJWBWVN5GIZA.jpg?auth=1c70213a6f293763a5c82a4df439b2a0bb890829730d084c3e21326e9b1609a0&smart=true&width=1456&height=816",
+    "resumen": "Así pinta el tiempo este 13 de diciembre en la Ciudad de México: conoce el pronóstico antes de salir.",
+    "title_en": "Know about this December 13th climate in Mexico City",
+    "summary_en": "The lowest temperature in the country was that of 27 December 1997, as the thermometer declined to -25 degrees",
+    "resumen_en": "That's how she paints her time this December 13th in Mexico City: she knows the prognosis before she goes out."
+  },
+  {
+    "title": "Temblor hoy en México 13 de diciembre de 2026: se registra sismo de magnitud 4.0 en Chiapas",
+    "summary": "Sigue en vivo todas las actualizaciones sobre movimientos telúricos a lo largo y ancho del país",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/temblor-hoy-en-mexico-noticias-actividad-sismica-13-de-diciembre-de-2026/",
+    "category": "Estados",
+    "date": "2026-12-13 12:18",
+    "image": "https://www.infobae.com/resizer/v2/PS4BWDDURJCCJO36HT7B3P7BCE.png?auth=5361b99e0a7af6e968f040bc29b1fa11deb78c2dfc2a6d3190460f18779a737b&smart=true&width=1672&height=941",
+    "resumen": "La actividad sísmica de este domingo 13 de diciembre mantuvo la atención puesta en el sur del país, con registros que se fueron sumando desde la madrugada y un seguimiento en tiempo real para conocer magnitud, profundidad y zona de epicentro de cada movimiento. No se trata de un tema menor: México convive todos los días con esta realidad y, cuando aparecen varios sismos en pocas horas, la información precisa ayuda a dimensionar lo ocurrido sin caer en rumores. Por eso el monitoreo constante resulta clave, tanto para quienes sintieron algún movimiento como para quienes simplemente quieren saber qué pasó y dónde.\n\nEntre los registros de la jornada destacó un sismo de magnitud 4.4 localizado a 25 kilómetros al suroeste de Ciudad Hidalgo, Chiapas, a las 03:42 horas, con latitud 14.60, longitud -92.38 y una profundidad de 16 kilómetros. Más tarde, a las 04:34 horas, se registró otro movimiento de magnitud 4.0, ubicado a 143 kilómetros al suroeste de la misma Ciudad Hidalgo, con latitud 13.90, longitud -93.22 y una profundidad de 8 kilómetros. A esos reportes se sumó el de un sismo de magnitud 4.5 en el municipio de Matías Romero, en Oaxaca. Son cifras y ubicaciones que permiten seguir la actividad con datos concretos, en lugar de quedarse solo con la sensación de que la tierra se movió en algún punto del territorio.\n\nDetrás de estos registros hay una explicación geológica que ayuda a entender por qué el país tiembla con tanta frecuencia. México se encuentra en una zona sísmica porque bajo su territorio interactúan cinco placas tectónicas: la del Caribe, la de Norteamérica, la del Pacífico, la de Rivera y la de Cocos. Ese contacto constante coloca al país en una región de alta sismicidad, donde los movimientos forman parte de la dinámica natural del subsuelo. Comprenderlo no elimina la sorpresa de un temblor, pero sí recuerda que la preparación no debe depender de que haya ocurrido un sismo reciente: en un país así, estar listo es una tarea permanente, no una reacción de último momento.\n\nPrecisamente por eso, junto con los reportes del día, volvió a ponerse sobre la mesa un consejo práctico que muchas familias conocen pero no siempre tienen resuelto: la mochila de emergencia. Debe incluir agua embotellada y alimentos como comida enlatada, barras energéticas y frutos secos; un botiquín con gasas, vendas, curitas, antiséptico y medicamentos personales; y artículos de comunicación como linterna, pilas, radio portátil, silbato y batería externa. También conviene guardar papel higiénico, toallitas húmedas, gel antibacterial y jabón, además de identificaciones, actas importantes, copias de documentos y dinero en efectivo. Una muda de ropa, chamarra, impermeable y manta térmica completan lo básico, sin olvidar llaves, cubrebocas y, según cada hogar, artículos para bebés o alimento para mascotas. Revisarla de vez en cuando, mantenerla en un lugar accesible y acordar un punto de reunión familiar son pasos sencillos que pueden hacer una gran diferencia cuando el siguiente movimiento llegue sin avisar.",
+    "title_en": "Today's earthquake in Mexico: news seismic activity December 13, 2026",
+    "summary_en": "Keep up with all updates about telepast movements throughout the country",
+    "resumen_en": "The seismic activity of this Sunday, December 13, remained focused on the south of the country with records that have been added from dawn and a real-time monitoring to know magnitude, depth and area of epicentre of each movement. It's not a minor issue: Mexico lives with this reality every day and, with several earthquakes occurring in a few hours, information needs to help scale up what happened without falling into rumors. That's why constant monitoring is key, both to those who felt some movement and to those who simply want to know what happened and where.\n\nA magnitude 4.4 earthquake situated 25 km south-west of Ciudad Hidalgo, Chiapas, at 3: 42 hours, with latitude 14.60, length -92.38 and a depth of 16 km was among the daily's record. Later, at 04: 34 hours, another movement with magnitude 4.0 was registered, located 143 km south-west of the same town Hidalgo with latitude 13.90, length -93.22 and an 8 km depth. To these reports was added that of an earthquake of magnitude 4.5 in the municipality of Matías Romero, Oaxaca. They are figures and locations that allow monitoring activity with concrete data, rather than being alone with the feeling that the earth moved somewhere in the territory.\n\nBehind these records there's a geological explanation that helps to understand why the country's trembling so often. Mexico found itself in an seismic area because under its territory they interacted with five tectonic plates: that of the Caribbean, that of North America, that of the Pacific, that of Rivera and that of Cocos. That constant contact puts the country into a high seismic region, where movements are part of the natural dynamics of the underground. To understand this does not remove the surprise of a tremor but does remember that preparation should not depend on a recent earthquake: to be ready in such a country is a permanent task, and not a last-minute reaction.\n\nThat's precisely why, with today's reports, a useful advice was put back on the table that many families know but have been unable to solve: an emergency backpack. It should include bottled water and food such as canned food, energy bars and nuts, a kit with gauze, bandages, curfew, antiseptics and personal medicines and communication items such as flashlight, batteries, portable radio, whistle and outside drums. It's also necessary to keep toilet paper, moist wipes, antibacterial gel and soap as well as identification, important minutes, copies of documents and cash. A mute of clothing, jacket, waterproof and thermal blanket complete the basic, without forgetting keys, cover and, according to each home, items for babies or pet food. Check them from time to time, keep them at an accessible place and agree to a family meeting point are simple steps that can make a big difference when the next move arrives without warning."
+  },
+  {
+    "title": "EU señala rezago salarial y recortes a la reforma laboral en México como competencia desleal",
+    "summary": "El reporte de la autoridad comercial de EU advierte que, pese a los incrementos al salario mínimo aplicados desde 2019, persiste una brecha estructural que transfiere riqueza del sector laboral hacia productores y exportadores.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/empresas/eu-senala-rezago-salarial-recortes-reforma-laboral-mexico-competencia-desleal-20261213-848726.html",
+    "category": "Economía",
+    "date": "2026-12-13 12:16",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/05/16/66e8e96a8af47.jpeg",
+    "title_en": "EU indicates wage lag and cuts to labor reform in Mexico as unfair competition",
+    "summary_en": "The report from the commercial authority of the EU warns that, despite the increases to the minimum wage applied since 2019, a structural divide remains that transfers wealth from the labour sector to producers and exporters."
+  },
+  {
+    "title": "Estos son los artistas más escuchados hoy en el top 10 de K-pop de iTunes México",
+    "summary": "La batuta como los máximos exponentes del K-pop la tiene la agrupación BTS, que ha impuesto récords mundiales y ha revolucionado la forma en la que los fans influyen en la industria musical",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/estos-son-los-artistas-mas-escuchados-hoy-en-el-top-10-de-k-pop-de-itunes-mexico/",
+    "category": "Economía",
+    "date": "2026-12-13 12:16",
+    "image": "https://www.infobae.com/resizer/v2/UQM3LJCFW5GDBB2TB55K55TVY4.jpg?auth=7a37c119fabd1bf828f025f9e8eb7a2a9982a964f8fb8e92c039b5f25b573792&smart=true&width=1920&height=1080",
+    "title_en": "These are the best-heard artists today at the top 10 of K-pop iTunes Mexico",
+    "summary_en": "The baton as the top exponents of the K-pop have been put up by the BTS grouping, which has put in place global records and revolutionized how fans influence the music industry"
+  },
+  {
+    "title": "Pirotecnia en CDMX: autoridades piden denunciar su uso al 911 durante las fiestas decembrinas",
+    "summary": "La jefa de Gobierno, Clara Brugada, instruyó a la policía capitalina a vigilar e intervenir este tipo de detonaciones",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/pirotecnia-en-cdmx-autoridades-piden-denunciar-su-uso-al-911-durante-las-fiestas-decembrinas/",
+    "category": "Estados",
+    "date": "2026-12-13 12:16",
+    "image": "https://www.infobae.com/resizer/v2/CC5JSPBSQBEB3PJ2XFD4EWOTEY.png?auth=aa173f3a0ca0d9d037cd9bc743f98c879513f3eb75386c849068c75a29e98410&smart=true&width=2752&height=1536",
+    "title_en": "Pirotechnics at CDMX: authorities demand to report its use to 911 during Decembrines",
+    "summary_en": "The head of government, Clara Brugada, instructed the capital police to monitor and intervene with this type of detonations"
+  },
+  {
+    "title": "Alcaldesa de Malinalco: así habría buscado poner policías, obras y finanzas municipales al servicio de La Nueva Familia Michoacana",
+    "summary": "La Fiscalía del Estado de México identifica a Marlén Nieto como presunta intermediaria entre los hermanos Johnny y José Alfredo Hurtado Olascoaga, líderes del grupo criminal; la alcaldesa con licencia tiene una orden de aprehensión vigente por extorsión",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/alcaldesa-de-malinalco-asi-habria-buscado-poner-policias-obras-y-finanzas-municipales-al-servicio-de-la-nueva-familia-michoacana/",
+    "category": "Seguridad",
+    "date": "2026-12-13 12:16",
+    "image": "https://www.infobae.com/resizer/v2/AVG5Z63LAZG4JO5B5IY4XTTBLA.png?auth=f690b6301aa7f99bef86b4f4205bbf1b8129581c08e6da5b6036aaa58b86cb57&smart=true&width=1536&height=1024",
+    "title_en": "Mayor of Malinalco: Thus she would have been interested to put police, works and municipal finances at the service of La Nueva Familia Michoacana",
+    "summary_en": "The Public Prosecutor's Office of Mexico identifies Marlén Nieto as an alleged intermediary between his brothers Johnny and José Alfredo Hurtado Olascoaga, leaders of the criminal group. The mayor with a license has an order for an imprisonment warrant for extortion."
+  },
+  {
+    "title": "Chivas vs. Cruz Azul EN VIVO HOY: ¿Dónde y a qué hora ver la gran final del Apertura 2026 en Liga MX?",
+    "summary": "Consulta el horario del Chivas vs. Cruz Azul, la sede y la transmisión por streaming de la final de vuelta del Apertura 2026 de Liga MX.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/deportes/2026/12/13/chivas-vs-cruz-azul-en-vivo-quien-es-campeon-del-apertura-2026-en-la-liga-mx/",
+    "category": "Deportes",
+    "date": "2026-12-13 12:09",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/IVZY9utLyevbpS9RFGe2v0stFfI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/R6PJ3I7T5ZFCPIHQB4MDYF63LU.jpg",
+    "resumen": "¡Llegó el día de la gran final! Chivas y Cruz Azul se juegan el título del Apertura 2026 y aquí puedes consultar a qué hora arranca, dónde se juega y cómo verlo por streaming.",
+    "title_en": "Chivas vs. Blue Cross EN VIVO HOY: Where and at what time to see the great end of the 2026 Opening at MX League?",
+    "summary_en": "Check Chivas vs's schedule. Blue Cross, headquarters and streaming transmission of the final back of the 2026 MX League Opening.",
+    "resumen_en": "The big final day's here! Chivas and Cruz Azul play the title of the 2026 Opening and here you can check what time they start, where they play and how to watch them by streaming."
+  },
+  {
+    "title": "Mueren tres menores tras choque entre auto y motocicleta en la México-Cuautla; conductor huye",
+    "summary": "El percance ocurrió en la vialidad que conecta a comunidades del suroriente del Estado de México con el estado de Morelos",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/mueren-tres-menores-tras-choque-entre-auto-y-motocicleta-en-la-mexico-cuautla-conductor-huye/",
+    "category": "Estados",
+    "date": "2026-12-13 12:08",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/GA7JVTC6AJGYDOMI2B34DSSCSM.jpeg?auth=f63a51f1fa4403ed35888a79d8753804bd766330e4252f77d682e29f7c2afc6b&smart=true&width=500",
+    "title_en": "3 minor killed after car and motorcycle crash at Mexicoc.Cuautla; driver escapes",
+    "summary_en": "The percand occurred in the Viality that connects communities from South Eastern Mexico and the state of Morelos"
+  },
+  {
+    "title": "¿Vas a enviar dinero? La nueva forma de hacer transferencias bancarias desde el 14 de diciembre",
+    "summary": "Desde este lunes podrás hacer transferencias de recursos con el número de celular o a través de un QR; además, por mandato de Banxico, las aplicaciones de las entidades financieras deben facilitar el proceso de envío de fondos y uniformar los pasos.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/finanzaspersonales/vas-enviar-dinero-nueva-forma-transferencias-bancarias-14-diciembre-20261213-848592.html",
+    "category": "Economía",
+    "date": "2026-12-13 12:07",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/02/26/67bfd15e99d13.jpeg",
+    "title_en": "Are you sending money? The new way to make bank transfers from 14 December",
+    "summary_en": "From this Monday you will be able to make resource transfers with phone number or through a QR and, by terms of reference from Banxico, financial institution applications should facilitate the sending of funds and standardize the steps."
+  },
+  {
+    "title": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 13 de diciembre: FGR catea residencia de Michelle Núñez",
+    "summary": "Sigue las noticias más importantes sobre los acontecimientos violentos que ocurren en el país",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-13-de-diciembre-fgr-catea-residencia-de-michelle-nunez/",
+    "category": "Nación",
+    "date": "2026-12-13 12:03",
+    "image": "https://www.infobae.com/resizer/v2/PLSB4QAWYRGRVI63CTKMIYM66Q.png?auth=0784e2a1d8d3c7f61af5153892a9ff48b4b650b9cc609a1f0ea3daebc71762a2&smart=true&width=1587&height=885",
+    "resumen": "Sigue minuto a minuto lo más importante en seguridad, crimen y narcotráfico en México este 13 de diciembre, incluido el cateo de la FGR a la residencia de Michelle Núñez.",
+    "title_en": "EN VIVO p.124: Security, crime and drug trafficking in Mexico today December 13: FGR caters Michelle Núñez's residence",
+    "summary_en": "Following the most important news about violent events occurring in the country",
+    "resumen_en": "He's following the most important thing about security, crime and drug trafficking in Mexico this December 13th, including FGR's catching to Michelle Núñez's residence."
+  },
+  {
+    "title": "Grecia Quiroz dice estar “preparada” ante posibles ataques tras decidir sobre futuro político en Michoacán",
+    "summary": "La alcaldesa de Uruapan afirma estar lista \"mental, emocional y físicamente\" para los ataques que espera cuando defina si buscará la gubernatura en 2027",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/grecia-quiroz-dice-estar-preparada-ante-posibles-ataques-tras-decidir-sobre-futuro-politico-en-michoacan/",
+    "category": "Estados",
+    "date": "2026-12-13 12:02",
+    "image": "https://www.infobae.com/resizer/v2/XTFGEHU5BZDIZPR6GJEMKHUUDU.jpg?auth=135da000fae66aa4af9a35a1afa10e55e698d41289b9fbd32b56e6e95294af52&smart=true&width=1920&height=1080",
+    "title_en": "Greece Quiroz claims to be \"ready\" at potential attacks after deciding about the political future at Michoacan",
+    "summary_en": "The mayor of Uruapan claims to be ready \"mentally, emotionally and physically\" for the attacks she expects as she defines whether she will seek government by 2027"
+  },
+  {
+    "title": "Fuerte incendio en Tulum: fuego consume seis palapas de lujoso hotel (VÍDEOS)",
+    "summary": "Durante la noche del sábado y la madrugada de hoy domingo un fuerte incendio consumió seis palapas del lujoso hotel Papaya Playa Project, ubicado en la zona costera de Tulum, Quintana Roo. Al respecto, la Coordinación Estatal de Protección Civil de Quintana Roo (Coeproc) informó que la intervención de los cuerpos de emergencia permitió evitar […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/12/13/incendio-hotel-papaya-playa-project-tulum-seis-palapas-fuego.html",
+    "category": "Estados",
+    "date": "2026-12-13 11:58",
+    "image": "",
+    "title_en": "Heavy fire in Tulum: fire consumes six palapes of luxurious hotel (VIDOS)",
+    "summary_en": "On Saturday and today's morning a strong fire consumed 6 paddles from the luxurious Papaya Beach Project hotel, situated in the coastal area of Tulum, Quintana Roo. To this end, the Civil Protection State Coordination of Quintana Roo (Coeproc) reported that intervention by emergency agencies prevented [...]"
+  },
+  {
+    "title": "Sheinbaum y Trump no se reunirán en el G20 de Miami: Roberto Velasco descarta, por ahora, encuentro",
+    "summary": "El canciller Roberto Velasco confirmó en Miami que los mandatarios no tienen un encuentro programado por ahora y señaló que la delegación mexicana informará si hay cambios durante los próximos días",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/sheinbaum-y-trump-no-se-reuniran-en-el-g20-de-miami-roberto-velasco-descarta-por-ahora-encuentro/",
+    "category": "Política",
+    "date": "2026-12-13 11:57",
+    "image": "https://www.infobae.com/resizer/v2/OJDWTJRVTVFM3H3OCSLDF6MKKU.png?auth=489fb63d0bbaaf0c75b2afe3a52e1c8c5914792a254b202677228a0c02691b6a&smart=true&width=3360&height=1890",
+    "title_en": "Sheinbaum and Trump will have no meeting at the G20 of Miami: Roberto Velasco discard, for now, meet",
+    "summary_en": "Foreign Minister Roberto Velasco confirmed in Miami that the leaders have no meeting scheduled for now and noted that the Mexican delegation will report if there are changes in the next few days"
+  },
+  {
+    "title": "(Videos) Así es Papaya Playa Project, el hotel en Tulum que se incendió: ¿Cuánto cuesta hospedarse ahí?",
+    "summary": "Papaya Playa Project sufrió un fuerte incendio la noche del sábado y la madrugada de este domingo 13 de diciembre. Esto sabemos sobre sus amenidades y precios.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/estados/2026/12/13/videos-asi-es-papaya-playa-project-el-hotel-en-tulum-que-se-incendio-cuanto-cuesta-hospedarse-ahi/",
+    "category": "Economía",
+    "date": "2026-12-13 11:54",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/7on5ZlCmD3pvYzwfRecrXBYgdTU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/IH5CIUJDIZFQHP4NDWN3BMCOC4.jpg",
+    "title_en": "(Videos) That's how Papaya Beach Project, the hotel in Tulum that burned down: how much does it cost to stay there?",
+    "summary_en": "Papaya Beach Project suffered a strong fire on Saturday and the morning of this Sunday, December 13th. That we know about their amenities and prices."
+  },
+  {
+    "title": "Senado aprueba 80 reformas en periodo ordinario; Higinio Martínez destaca Congreso plural",
+    "summary": "El presidente del Senado expresó su reconocimiento a los legisladores de todos los grupos parlamentarios",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/senado-aprueba-80-reformas-en-periodo-ordinario-higinio-martinez-destaca-congreso-plural/",
+    "category": "Política",
+    "date": "2026-12-13 11:47",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/7D6SFQBJ7VC3NPOM2ZAR4XIFWA.jpg?auth=e70c6f3d6905da34d58c1b903b636b9e418be06fa72b1bad3a20ceaa9a1603ed&smart=true&width=500",
+    "title_en": "Senate approves 80 reforms in regular period; Higinio Martínez Highlights Plural Congress",
+    "summary_en": "Senate President expressed his appreciation to lawmakers from all parliamentary groups"
+  },
+  {
+    "title": "Un mexicano retrató el talento latino que conquistó Nueva York: el libro ‘Nuevo New York’ cumple 10 años",
+    "summary": "Gabriel Rivera-Barraza y el fotógrafo peruano Hans Neumann crearon una obra que reúne retratos y entrevistas de más de 70 figuras latinas que han dejado huella en la moda, el arte, la arquitectura y la filantropía en EEUU",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/un-mexicano-retrato-el-talento-latino-que-conquisto-nueva-york-el-libro-nuevo-new-york-cumple-10-anos/",
+    "category": "Cultura",
+    "date": "2026-12-13 11:42",
+    "image": "https://www.infobae.com/resizer/v2/Z4SV7DAV6NFZLINHHWIEQ66KCY.jpg?auth=44dfcd6f38fa3caf9be830206a3d65c227191d5f82fc0b84ff60f95a1603bee8&smart=true&width=1920&height=1080",
+    "title_en": "A Mexican portrayed the Latino talent that conquered New York: The New York Book turns 10",
+    "summary_en": "Gabriel Rivera- Barresa and Peruvian photographer Hans Neumann have created a work that brings together portraits and interviews of more than 70 Latino figures that have been put to light with fashion, art, architecture and philanthropy in the U.S."
+  },
+  {
+    "title": "Asesinan a tres mujeres en Mazatlán; suman cinco víctimas en lo que va del mes",
+    "summary": "Los ataques ocurrieron en distintos puntos del municipio",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/asesinan-a-tres-mujeres-en-mazatlan-suman-cinco-victimas-en-lo-que-va-del-mes/",
+    "category": "Estados",
+    "date": "2026-12-13 11:41",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/65B7QRKVKJCHHG4DHJ4D2ZFPOY.jpg?auth=ad2d093a04991cb34fb55347fe262c47001f73f453d8c1093a90b5e75bdd1349&smart=true&width=500",
+    "title_en": "Three women are killed in Mazatlan, and they have been killed and have been killed for about five months.",
+    "summary_en": "The attacks occurred at different points of town"
+  },
+  {
+    "title": "Aprueban comisiones del Congreso capitalino el Plan General de Desarrollo 2027-2047; oposición se ausenta",
+    "summary": "En menos de una hora, legisladores de Morena avalaron por mayoría el dictamen, que será discutido este lunes en el pleno",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/aprueban-comisiones-del-congreso-capitalino-el-plan-general-de-desarrollo-2027-2047-oposicion-se-ausenta/",
+    "category": "Política",
+    "date": "2026-12-13 11:38",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/GQNHY7M72RDP3DMKCNTGEFBOVA.jpeg?auth=94133535b611ed3111c2164e978ac5cefc69ae6b1432504ae9e9ce512914a4c5&smart=true&width=500",
+    "title_en": "The General Development Plan 2027-2047, with opposition absent, have been approved by committees from the capital Congress",
+    "summary_en": "In less than an hour's time, Rorena's lawmakers supported by a majority the report, to be discussed this Monday at the sitting."
+  },
+  {
+    "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy jueves 13 de diciembre: cerrada la circulación de Calz. de Guadalupe a la altura de Eje 4 Norte",
+    "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-jueves-13-de-diciembre/",
+    "category": "Nación",
+    "date": "2026-12-13 11:33",
+    "image": "https://www.infobae.com/resizer/v2/SMA3I44PSJGPXHZJCTAHIVCSDU.jpg?auth=0be2737ddee523e0a7a91454fa36e305aced8aefed078e27a579f133829da1f1&smart=true&width=1920&height=1080",
+    "resumen": "Salir a la calle en la Ciudad de México este 13 de diciembre exige algo más que prender el auto o bajar al andén: exige revisar el mapa antes de dar el primer paso. La jornada viene cargada de afectaciones viales en distintos puntos del Valle de México, entre bloqueos, accidentes y manifestaciones que se van reportando en tiempo real, y a eso se suma un evento que por sí solo basta para reconfigurar la circulación en una de las zonas más transitadas de la capital: la carrera ROCK & ROLL MARATHON CDMX, que arrancó con salida en el Auditorio Nacional y llegada en Campo Marte. El resultado es una mañana en la que Paseo de la Reforma y sus alrededores, normalmente el corazón vial y simbólico de la ciudad, se convierten también en pista para los corredores, mientras miles de automovilistas buscan cómo rodear el circuito sin perder demasiado tiempo.\n\nEl recorrido de la carrera ayuda a entender por qué el impacto se siente en tantos puntos a la vez. La ruta incluye Paseo de la Reforma, Calzada de Chivatito, Monte Elbruz, Calzada Mahatma Gandhi, Fernando Alencastre, Lamartine, Rubén Darío, Molino del Rey, avenida Parque Lira y avenida de los Compositores, un trazo que serpentea entre Chapultepec, Polanco y el área del Auditorio Nacional. Es, en buena medida, el mapa de una de las zonas más emblemáticas de la capital: avenidas anchas, museos, oficinas, hoteles y el bosque urbano más grande de la ciudad, todo conectado por vialidades que a diario cargan con buena parte del tránsito del poniente. Cuando esas calles se cierran o se reducen para dar paso a los participantes, el efecto se propaga como una onda: la circulación se concentra en las rutas vecinas, los tiempos de traslado se alargan y cualquier accidente o manifestación adicional, como los que se han ido reportando durante el día —incluido el cierre de la circulación en Calzada de Guadalupe a la altura de Eje 4 Norte—, termina de complicar un panorama ya de por sí apretado.\n\nFrente a ese escenario, las autoridades recomendaron rutas alternativas para quienes necesiten moverse por la zona: Circuito Interior, avenida Chapultepec, Gutenberg, Presidente Masaryk, Paseo de las Palmas y avenida Constituyentes. Son, en general, los corredores que suelen absorber el tránsito cuando Reforma se cierra por eventos deportivos, marchas o celebraciones, algo que la Ciudad de México conoce bien: la avenida más famosa del país funciona también como su escenario público por excelencia, y cada vez que se llena de corredores, ciclistas o manifestantes, el resto de la red vial tiene que reorganizarse. La recomendación práctica para hoy es la de siempre, pero con más razón: anticipar la salida, revisar los reportes viales en tiempo real antes de elegir ruta, considerar el transporte público cuando sea posible y armarse de paciencia si el destino queda justo en el perímetro de Chapultepec y Polanco.\n\nAl final, la jornada deja una estampa muy capitalina: de un lado, la energía de una carrera que convierte las avenidas en fiesta deportiva y reúne a participantes y espectadores en torno al Auditorio Nacional y Campo Marte; del otro, la rutina de una metrópoli enorme que no se detiene, con sus bloqueos, sus accidentes y sus manifestaciones marcando el ritmo del día en el Valle de México. Para quien tenga que cruzar la ciudad este 13 de diciembre, la información en vivo será su mejor aliada, porque en una urbe de este tamaño el tránsito puede cambiar en cuestión de minutos. Revisar antes de salir, elegir bien la ruta alterna y no subestimar los tiempos de traslado puede ser la diferencia entre llegar a tiempo o quedarse atrapado viendo pasar, desde el auto, a los corredores que hoy se adueñaron de Reforma.",
+    "summary_en": "Keep up with real-time information about occurring in the Valle de México",
+    "title_en": "EN VIVO) 124; Blocks, accidents and events today Thursday 13th of December: closed the movement of Calz. of Guadalupe at the height of Axis 4 North",
+    "resumen_en": "To go out onto the street in Mexico City this December 13th requires something more than just light up the car or get down onto the platform: it requires to review the map before first step. The day has been filled with road affectionations at different points in the Valle de México, between blockades, accidents and events that are reported in real time and to that an event that itself is sufficient to reconfigure traffic in one of the most moved areas of the capital: the race ROCK & ROLL MARATHON CDMX, that started with exit at the National Auditorium and arrival at Campo Marzo. The result is a morning at which Paseo de la Reforma and its environs, usually the light and symbolic heart of the city, also become a track for the corridors while thousands of motorists seek how to get around the circuit without wasting too much time.\n\nThe race's journey helps to understand why the impact is felt at so many points at once. The route includes Reformation Paseo, Chivatito's Calzada, Mount Elbruz, Mahatma Gandhi's Calzada, Fernando Alencastre, Lamartine, Rubén Darius, Mill del Rey, Lira's Park and Composer's Avenue, a feature that seizes between Chapultepec, Polanco and the National Auditorium area. To a large extent, it's a map of one of the most iconic areas of the capital: wide avenues, museums, office, hotels and the town's largest urban forest, all connected by roads that daily carry a good share of the pontiente's traffic. When these streets are closed or reduced to give way to the participants, the effect spreads as a wave: the circulation is focused on the neighbouring routes, the passing times are lengthened and any additional accidents or events, as have been reported during the day - including the closure of the traffic at Calzada de Guadalupe at the height of Eje 4 Norte - end up complicating an already tight picture.\n\nIn front of this stage, the authorities recommended alternative routes for those who need to move around the area: Inner Circuit, Chapultepec Avenue, Gutenberg, President Masaryk, Paseo de las Palmas and Constitutional Avenue. They are generally the corridors that usually absorb traffic as Reforms close by sports events, marches or celebrations, something that Mexico City knows best: Mexico's most famous avenue also works as its best public stage and every time it's filled with corridors, cyclists or protesters, the rest of the road network has to be reorganized. The practical recommendation for today is that of usual but with more reason: anticipate the exit, review the traffic reports in real time before choosing a route, consider public transport as soon as possible and be patient if the destination remains right at the perimeter of Chapultepec and Polanco.\n\nAt the end, the day leaves a very capital figure: on the one hand, the energy of a race that converts the avenues into a sports party and brings together participants and viewers around the National Auditorium and Campo Marzo and on the other, the routine of an enormous metropolis that doesn't stop with its blockades, its accidents and its manifestations marking the rhythm of the day at the Valle de México. For those who have to cross the town this December 13th, live information will be their best ally, because in an area of this size traffic can change within minutes. Check before you get out, choose the alternate path well and do not underestimate the passing times may be the difference between getting there in time or getting trapped watching them passing from the car to the corridors that today have been held by Reformation."
+  },
+  {
+    "title": "Santos Bravos en México: estos son los precios oficiales para sus conciertos en CDMX, Guadalajara y Monterrey",
+    "summary": "La agrupación prepara su gira internacional con presentaciones en tres importantes recintos mexicanos",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/santos-bravos-en-mexico-estos-son-los-precios-oficiales-para-sus-conciertos-en-cdmx-guadalajara-y-monterrey/",
+    "category": "Estados",
+    "date": "2026-12-13 11:32",
+    "image": "https://www.infobae.com/resizer/v2/6PP476KQU5BSFAZYZYY7PPSLBA.jpg?auth=a8ebc6652207ff8e56e7ee1916b8e42ecc9c0acea5829527b311953c87309f89&smart=true&width=4160&height=2340",
+    "title_en": "Santos Braves in Mexico: these are the official prices for his concerts at CDMX, Guadalajara and Monterrey",
+    "summary_en": "The group prepares its international tour with presentations at three important Mexican venues"
+  },
+  {
+    "title": "Sindicato aguacatero lleva denuncias laborales del campo mexicano a Washington rumbo a revisión del T-MEC",
+    "summary": "Durante las reuniones en la capital estadounidense, se expusieron casos concretos y se plantearon soluciones sobre las condiciones en la agroindustria mexicana.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/empresas/sindicato-aguacatero-lleva-denuncias-laborales-campo-mexicano-washington-rumbo-revision-t-mec-20261213-848722.html",
+    "category": "Economía",
+    "date": "2026-12-13 11:31",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2026/05/25/6a14fd0870663.r_d.1000-667-0.jpeg",
+    "title_en": "Iguatero union leads labor complaints from Mexican countryside to Washington to review T-MEC",
+    "summary_en": "During meetings in the U.S. capital, concrete cases and solutions were put forward about conditions in the Mexican agroindustry."
+  },
+  {
+    "title": "Empresario veracruzano denunció que Rocío Nahle amenazó con apoderarse de sus propiedades",
+    "summary": "Arturo Castagné reveló que el pleito que mantiene con la gobernadora de Veracruz ya le está costando sus bienes",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/empresario-veracruzano-denuncio-que-rocio-nahle-amenazo-con-apoderarse-de-sus-propiedades/",
+    "category": "Estados",
+    "date": "2026-12-13 11:30",
+    "image": "https://www.infobae.com/resizer/v2/HPKCTMGOBJHZXAMRGQEY2H6GPY.jpg?auth=d6330e062d5950b1a0f2a38d813e40dbf491bd1cd14cc393755d189658c7d252&smart=true&width=1920&height=1080",
+    "title_en": "A veracruzano entrepreneur reported that Rocío Nahle threatened to seize his property",
+    "summary_en": "Arturo Castagné revealed that his suit with the governor of Veracruz is already costing his property"
+  },
+  {
+    "title": "Con mariachi y al son de “Cielito Lindo”: así recibieron a Sheinbaum en Miami",
+    "summary": "La mandataria viaja rumbo a Florida, donde participará en la cumbre del 14 y 15 de diciembre; aún no hay una fecha confirmada para su reunión bilateral con Trump",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/con-mariachi-y-muestras-de-apoyo-asi-se-preparan-mexicanos-para-recibir-a-sheinbaum-en-miami/",
+    "category": "Política",
+    "date": "2026-12-13 11:15",
+    "image": "https://www.infobae.com/resizer/v2/SEZVNNN5FZERVF7TJ4WIKQLANU.jpeg?auth=7a8559cbc293244abcbff8b05b1320a7cee607afdfe5bc4761875e706e7f8115&smart=true&width=1920&height=1080",
+    "title_en": "With mariachi and al are from \"Cielito Lindo\": so they received Sheinbaum in Miami",
+    "summary_en": "The mandataria goes to Florida, where she will participate at the December 14 and 15th summit and there's still no confirmed date for her bilateral meeting with Trump"
+  },
+  {
+    "title": "Vórtice polar provoca tormentas extremas y heladas en EEUU: qué efectos podría tener en México este invierno",
+    "summary": "El pronóstico oficial advierte sobre rachas intensas en el litoral del Golfo, mientras el calentamiento del Pacífico modifica las probabilidades de lluvia estacional en Norteamérica",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/vortice-polar-provoca-tormentas-extremas-y-heladas-en-eeuu-que-efectos-podria-tener-en-mexico-este-invierno/",
+    "category": "Nación",
+    "date": "2026-12-13 11:14",
+    "image": "https://www.infobae.com/resizer/v2/CHM6XBZRVBBM7N726Q6ICS4YTI.png?auth=f58aa3f287d1aa50d407398fbe6885be753cab741fcc691526b855c9a4d9c6ee&smart=true&width=2752&height=1536",
+    "title_en": "Polar vortex leads to extreme storms and frost in the US: what effect it could have in Mexico this winter",
+    "summary_en": "The official prognosis warns about intense pits on the Gulf coast while Pacific warming modifies the chances of seasonal rain in North America"
+  },
+  {
+    "title": "De la muerte de 12 reos en una riña al matrimonio: más de veinte reclusos del penal de Mazatlán se casan en jornada de bodas masiva",
+    "summary": "En el mes de octubre se desató un enfrentamiento en el penal de “El Castillo”; las autoridades señalaron a integrantes de la facción de Los Chapitos del Cártel de Sinaloa como los responsables",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/de-la-muerte-de-12-reos-en-rina-al-matrimonio-mas-de-veinte-reclusos-del-penal-de-mazatlan-se-casan-en-jornada-de-bodas-masiva/",
+    "category": "Seguridad",
+    "date": "2026-12-13 11:12",
+    "image": "https://www.infobae.com/resizer/v2/Y6ZIVKF2ZJDPXGU33I5JWFSJGU.jpg?auth=6939c0f276ff1f2fdc0fd889af8277d027dd25e8aa9cacd8784ab0942c1451bf&smart=true&width=1920&height=1080",
+    "title_en": "From the death of 12 inmates in a fight with marriage: more than 20 inmates from the Mazatlan prison get married at mass wedding day",
+    "summary_en": "In October, a confrontation broke out at \"El Castillo\" prison and officials pointed to members of the Los Chapitos faction of the Sinaloa Cartel as those responsible."
+  },
+  {
+    "title": "Escuela de perros guía en México corre riesgo de cerrar; necesitan 5 mdp antes de 2027",
+    "summary": "La primera escuela de perros guía en México puede desaparecer si no reúne 5 millones de pesos para pagar servicios, salarios de entrenadores y necesidades de los lomitos; esta es su historia y cómo puedes ayudar.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/cdmx/2026/12/13/escuela-de-perros-guia-en-mexico-corre-riesgo-de-cerrar-necesitan-5-mdp-antes-de-2027/",
+    "category": "Economía",
+    "date": "2026-12-13 11:04",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/I6TYxhkQ1rfdsjKglHYVOiIcnaY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/FOYGIQ5K7JGSPJTWND7WMIZRQU.png",
+    "resumen": "La primera escuela de perros guía en México está en riesgo de desaparecer. Necesita reunir 5 millones de pesos antes de 2027 para servicios, salarios de entrenadores y el cuidado de los lomitos.",
+    "title_en": "School of guide dogs in Mexico risks closing and require 5 mdp by 2027",
+    "summary_en": "The first leading dog school in Mexico can disappear if it doesn't gather 5 million pesos to pay for services, coaches' wages and lomyth needs. That's his story and how you can help.",
+    "resumen_en": "The first leading dog school in Mexico is at risk of disappearing. He needs to gather 5 million pesos before 2027 for services, coaches' wages and care for loomies."
+  },
+  {
+    "title": "Ceci Flores lamenta salida de Alfonso Durazo y critica el silencio de los candidatos en Sonora sobre desaparecidos: \"¿Hasta cuándo van a ver la realidad?\"",
+    "summary": "La fundadora de Madres Buscadoras de Sonora señaló a los tres aspirantes a la gubernatura Astiazarán, Valles y Colosio por ignorar en campaña el tema de los desaparecidos, que \"duele a miles de familias sonorense\"",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/ceci-flores-lamenta-salida-de-alfonso-durazo-y-critica-el-silencio-de-los-candidatos-en-sonora-sobre-desaparecidos-hasta-cuando-van-a-ver-la-realidad/",
+    "category": "Seguridad",
+    "date": "2026-12-13 11:03",
+    "image": "https://www.infobae.com/resizer/v2/ICC4KXF6PVHUFLP6DHHPRFYRZA.jpg?auth=e4cc6b83fcb2bd6948861538a7ae4d9ec9145ebb19968a42a987af8d1c0078c3&smart=true&width=1920&height=1080",
+    "title_en": "Ceci Flores regrets to leave Alfonso Durazo and criticize the silence of the candidates at Sonora about missing: \"How long will they have to see reality?\"",
+    "summary_en": "The founder of Sonora's Mothers Seekers pointed out to the three candidates for the governorate atura Atiazaran, Valles and Colosio for ignoring in campaign the issue of the missing, that \"it hurts thousands of sonoretan families\""
+  },
+  {
+    "title": "Ofensiva contra la estructura de “El Jardinero” en el CJNG suma tres detenciones y una sanción en solo 8 días",
+    "summary": "Entre el 2 y el 10 de diciembre, Óscar Jiménez Tapia, Dioney Díaz Campos y Giovanni Castañeda Meza cayeron en Nayarit y Jalisco",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/ofensiva-contra-la-estructura-de-el-jardinero-en-el-cjng-suma-tres-detenciones-y-una-sancion-en-solo-8-dias/",
+    "category": "Estados",
+    "date": "2026-12-13 11:00",
+    "image": "https://www.infobae.com/resizer/v2/SD4FDYXRNZDPLDZNJJKP4WUW7Q.jpg?auth=c9e28e68b296513fc02d09bea6d42bfba103f08a882abb1365d4550aaa3fd965&smart=true&width=1920&height=1080",
+    "title_en": "Offensive against the \"El Jarmero\" structure at the CJNG adds up to three arrests and one sanction in only 8 days",
+    "summary_en": "Between 2 and 10 December, Óscar Jiménez Tapia, Dioney Díaz Campos and Giovanni Castañeda Meza fell to Nayarit and Jalisco"
+  },
+  {
+    "title": "Cumbre G20: Sheinbaum viaja a Miami para negociar con Trump una reducción de aranceles",
+    "summary": "CIUDAD DE MÉXICO.- La presidenta Claudia Sheinbaum viaja este domingo a Miami, Estados Unidos, para participar en la cumbre del G20, donde buscará avanzar en un posible acuerdo comercial con su homólogo estadounidense, Donald Trump, que permita reducir las tensiones arancelarias y dar certidumbre al futuro del Tratado entre México, Estados Unidos y Canadá…",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/12/13/cumbre-g20-sheinbaum-miami-con-trump-reduccion-aranceles-tmec.html",
+    "category": "Estados",
+    "date": "2026-12-13 10:58",
+    "image": "",
+    "title_en": "G20 Summit: Sheinbaum Travels to Miami to Negotiate with Trump a Tariff Reduction",
+    "summary_en": "MÉXICO.- President Claudia Sheinbaum travels this Sunday to Miami, Estados Unidos, to participate in the G20 summit, where she will seek to advance a potential trade agreement with her American counterpart, Donald Trump, that will reduce tariff tensions and give certainty to the future of the Treaty between Mexico, Estados Unidos and Canada..."
+  },
+  {
+    "title": "El Estadio Ciudad de los Deportes deja atrás el amarillo del América y recupera el azul de Cruz Azul",
+    "summary": "Las gradas del inmueble de la colonia Nochebuena ya muestran el cambio, aunque la fachada todavía conserva parte de la imagen azulcrema",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/el-estadio-ciudad-de-los-deportes-deja-atras-el-amarillo-del-america-y-recupera-el-azul-de-cruz-azul/",
+    "category": "Deportes",
+    "date": "2026-12-13 10:52",
+    "image": "https://www.infobae.com/resizer/v2/LKA45QCMOZE3LOGFVGLIM26UNE.png?auth=3b7b6a5359f7ca1d0dcbdf03984762f62077f44b6daa897312f844ce05bea269&smart=true&width=1672&height=941",
+    "title_en": "The City of Sport Stadio leaves the American yellow behind and regains Blue Cross",
+    "summary_en": "The stands of the building of the Christmas good colony have already shown the change, but the façade still retains some of the blue-cream image"
+  },
+  {
+    "title": "Entre flores, mariachis y banderas de México llega Sheinbaum a Miami; no hay reunión prevista con Trump, informa SRE",
+    "summary": "La Presidenta de México fue recibida entre abrazos, porras y presentes de connacionales mexicanos",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/entre-flores-mariachis-y-banderas-de-mexico-llega-sheinbaum-a-miami-presidenta-participara-en-la-cumbre-del-g20/",
+    "category": "Política",
+    "date": "2026-12-13 10:49",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/WHOBG3IGVBCDVM6IESWOMYN4AI.jpg?auth=c76203ea4646505365f9750ff2e06f05895db1941a86a8fd373bf71562fb04e5&smart=true&width=500",
+    "title_en": "Between flowers, mariachi and flags from Mexico arrives Sheinbaum to Miami and there's no scheduled meeting with Trump, reports SRE",
+    "summary_en": "The President of Mexico was met with pampering and pampering with Mexican connationals"
+  },
+  {
+    "title": "‘Por encima de todo, México’: Sheinbaum viaja a EU para la cumbre del G20: ¿Qué hará hoy en Miami?",
+    "summary": "La presidenta Claudia Sheinbaum se reunirá con empresarios y la comunidad mexicana en Miami este domingo. Este es su itinerario.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/mundo/2026/12/13/claudia-sheinbaum-llega-a-eu-este-domingo-que-actividades-tendra-antes-de-la-cumbre-del-g20/",
+    "category": "Economía",
+    "date": "2026-12-13 10:43",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/AD0p8Ry-t4zrXELwWhQmCc6aPWE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JDLATXU2TFFULEBKL2DKIMDZRU.jpeg",
+    "title_en": "'Above all, Mexico ': Sheinbaum travels to the US for the G20 summit: What will she do today in Miami?",
+    "summary_en": "President Claudia Sheinbaum will meet with entrepreneurs and the Mexican community in Miami this Sunday. That's his schedule."
+  },
+  {
+    "title": "​San Luis Potosí, tercer lugar nacional en reducción de pobreza laboral",
+    "summary": "",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/san-luis-potosi-tercer-lugar-nacional-reduccion-pobreza-laboral-20261213-848717.html",
+    "category": "Estados",
+    "date": "2026-12-13 10:34",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/13/6b1ec8c709d58.jpeg",
+    "title_en": "ÀSan Luis Potosí, third national place to reduce labour poverty"
   },
   {
     "title": "De las cuotas al control comercial: así convirtió La Nueva Familia Michoacana la extorsión en un negocio que alcanzó a gobiernos municipales del Edomex",
@@ -17,7 +418,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-13 10:20",
     "image": "https://www.infobae.com/resizer/v2/SWOS3NFK6FEZRNTAGG5XDRU75U.jpg?auth=34b6c115c1f639a954cbe623933a156aeffa4497cddd80e5db684ff006494e54&smart=true&width=1920&height=1280",
-    "resumen": "Una tortillería abierta por investigadores sirvió para asomarse a un mecanismo que iba mucho más allá del cobro de cuotas. La Fiscalía General de Justicia del Estado de México puso en marcha ese establecimiento para conocer las condiciones que enfrentaban los comerciantes y descubrió que La Nueva Familia Michoacana no solo exigía dinero para dejarlos trabajar, sino que también imponía a quién debían comprarle los insumos: según relató una fuente cercana a las investigaciones, había que comprarles la harina a ellos y por todo cobraban, incluidos los del ayuntamiento. El hallazgo permitió dimensionar un esquema en el que la organización establecía proveedores, restringía el ingreso de mercancías, controlaba el transporte y fijaba precios, de modo que sus ingresos no dependían solo de la extorsión directa, sino también de participar en las ganancias de la venta y distribución de productos. La red alcanzó la construcción, la producción y comercialización de carne, las madererías, las minas de arena y los expendios de huevo, y en municipios del sur mexiquense los comerciantes debían recurrir a establecimientos autorizados o aceptar las condiciones impuestas para seguir abiertos, un entramado que también tocó a líderes sindicales, empresarios y funcionarios municipales.\n\nLa Fiscalía comenzó a documentar la red en noviembre de 2024, buscando establecer cómo y cuánto extorsionaba el grupo, y encontró que el mecanismo permitía ganar en varios momentos de una misma cadena comercial: un comerciante podía pagar cuota para operar, comprar a un proveedor impuesto y cubrir un costo extra por trasladar la mercancía, gastos que terminaban en el precio final para los consumidores. En Malinalco, por ejemplo, no se podía vender cemento si no se adquiría en puntos determinados, y el control de los sindicatos de transporte habría desplazado a transportistas independientes para concentrar los traslados en agrupaciones sometidas a las condiciones de la red. El 21 de julio de 2025, autoridades federales y estatales desplegaron la Operación Liberación en 14 municipios, con 2 mil 866 elementos del Ejército, la Marina, la Guardia Nacional y corporaciones federales y estatales: intervinieron 52 establecimientos presuntamente usados como fuentes de financiamiento —negocios de materiales, ferreterías, minas, ranchos, distribuidoras y expendios de alimentos—, detuvieron a ocho personas y aseguraron mercancías, animales de granja y materiales como cemento, varilla, block y productos cárnicos, en municipios como Valle de Bravo, Malinalco, Texcaltitlán, Tejupilco, Sultepec, Tenancingo, Ixtapan de la Sal y Villa Victoria.\n\nEn Valle de Bravo, las indagatorias condujeron a Eli Jiménez, propietario de una comercializadora señalada como punto de abastecimiento regional, de quien el fiscal José Luis Cervantes explicó que presuntamente obligaba a otros proveedores a comprarle exclusivamente a él; incluso se documentó el caso de un comerciante privado de la libertad para exigirle un pago inicial y un porcentaje semanal de sus ventas, al que se le indicó comunicarse a un número telefónico para adquirir materiales solo en ese negocio. El empresario es padre de Diego Eli Jiménez, entonces regidor de Valle de Bravo, parentesco que por sí mismo no acredita participación del funcionario, pero muestra hasta dónde llegaron las pesquisas. La investigación también alcanzó a la entonces alcaldesa Michelle Núñez Ponce, con testimonios sobre su presunta relación con integrantes del grupo, reuniones organizadas para sus líderes Johnny y José Alfredo Hurtado Olascoaga, “El Pez” y “El Fresa”, y el señalamiento de que habría presionado a una mujer para reclutar jóvenes para fiestas de la organización. Núñez fue detenida el 3 de diciembre de 2026 en una nueva fase de la Operación Enjambre, vinculada a proceso el 9 de diciembre por extorsión agravada y tres días después por probable secuestro exprés con fines de extorsión, y permanece en prisión preventiva. Esa operación, iniciada en noviembre de 2024 contra presuntos vínculos entre funcionarios y grupos criminales, sumó a principios de diciembre de 2026 la detención de 28 personas —diez con señalamientos por presuntos nexos, nueve con La Nueva Familia Michoacana y uno con el Cártel Nuevo Imperio— y acumulaba 88 detenidos en cuatro despliegues en 30 municipios.\n\nLos precios documentados en las investigaciones de 2025 muestran cómo ese control se trasladaba al bolsillo de la gente. En Valle de Bravo, el millar de block con precio de referencia de 9 mil pesos en Toluca se vendía hasta en 20 mil, una diferencia de 122 por ciento; el camión de arena pasaba de 2 mil 600 a 4 mil 450 pesos, la tonelada de varilla de 17 mil 937 a 23 mil 950 pesos, un alza de 33.5 por ciento, y el alambrón costaba 144 por ciento más que en Toluca. En Sultepec, el kilo de pollo llegó a 120 pesos frente a un referente de 50, un aumento de 140 por ciento, y el kilo de carne se elevaba de 170 a 250 pesos, 47 por ciento más. Así, además de las cuotas, imponer proveedores y restringir el transporte permitía pasar parte del costo de la extorsión a quienes compraban alimentos y materiales, convirtiendo una red de cobros en un control sobre la economía cotidiana de comunidades enteras."
+    "resumen": "Una tortillería abierta por investigadores sirvió para asomarse a un mecanismo que iba mucho más allá del cobro de cuotas. La Fiscalía General de Justicia del Estado de México puso en marcha ese establecimiento para conocer las condiciones que enfrentaban los comerciantes y descubrió que La Nueva Familia Michoacana no solo exigía dinero para dejarlos trabajar, sino que también imponía a quién debían comprarle los insumos: según relató una fuente cercana a las investigaciones, había que comprarles la harina a ellos y por todo cobraban, incluidos los del ayuntamiento. El hallazgo permitió dimensionar un esquema en el que la organización establecía proveedores, restringía el ingreso de mercancías, controlaba el transporte y fijaba precios, de modo que sus ingresos no dependían solo de la extorsión directa, sino también de participar en las ganancias de la venta y distribución de productos. La red alcanzó la construcción, la producción y comercialización de carne, las madererías, las minas de arena y los expendios de huevo, y en municipios del sur mexiquense los comerciantes debían recurrir a establecimientos autorizados o aceptar las condiciones impuestas para seguir abiertos, un entramado que también tocó a líderes sindicales, empresarios y funcionarios municipales.\n\nLa Fiscalía comenzó a documentar la red en noviembre de 2024, buscando establecer cómo y cuánto extorsionaba el grupo, y encontró que el mecanismo permitía ganar en varios momentos de una misma cadena comercial: un comerciante podía pagar cuota para operar, comprar a un proveedor impuesto y cubrir un costo extra por trasladar la mercancía, gastos que terminaban en el precio final para los consumidores. En Malinalco, por ejemplo, no se podía vender cemento si no se adquiría en puntos determinados, y el control de los sindicatos de transporte habría desplazado a transportistas independientes para concentrar los traslados en agrupaciones sometidas a las condiciones de la red. El 21 de julio de 2025, autoridades federales y estatales desplegaron la Operación Liberación en 14 municipios, con 2 mil 866 elementos del Ejército, la Marina, la Guardia Nacional y corporaciones federales y estatales: intervinieron 52 establecimientos presuntamente usados como fuentes de financiamiento —negocios de materiales, ferreterías, minas, ranchos, distribuidoras y expendios de alimentos—, detuvieron a ocho personas y aseguraron mercancías, animales de granja y materiales como cemento, varilla, block y productos cárnicos, en municipios como Valle de Bravo, Malinalco, Texcaltitlán, Tejupilco, Sultepec, Tenancingo, Ixtapan de la Sal y Villa Victoria.\n\nEn Valle de Bravo, las indagatorias condujeron a Eli Jiménez, propietario de una comercializadora señalada como punto de abastecimiento regional, de quien el fiscal José Luis Cervantes explicó que presuntamente obligaba a otros proveedores a comprarle exclusivamente a él; incluso se documentó el caso de un comerciante privado de la libertad para exigirle un pago inicial y un porcentaje semanal de sus ventas, al que se le indicó comunicarse a un número telefónico para adquirir materiales solo en ese negocio. El empresario es padre de Diego Eli Jiménez, entonces regidor de Valle de Bravo, parentesco que por sí mismo no acredita participación del funcionario, pero muestra hasta dónde llegaron las pesquisas. La investigación también alcanzó a la entonces alcaldesa Michelle Núñez Ponce, con testimonios sobre su presunta relación con integrantes del grupo, reuniones organizadas para sus líderes Johnny y José Alfredo Hurtado Olascoaga, “El Pez” y “El Fresa”, y el señalamiento de que habría presionado a una mujer para reclutar jóvenes para fiestas de la organización. Núñez fue detenida el 3 de diciembre de 2026 en una nueva fase de la Operación Enjambre, vinculada a proceso el 9 de diciembre por extorsión agravada y tres días después por probable secuestro exprés con fines de extorsión, y permanece en prisión preventiva. Esa operación, iniciada en noviembre de 2024 contra presuntos vínculos entre funcionarios y grupos criminales, sumó a principios de diciembre de 2026 la detención de 28 personas —diez con señalamientos por presuntos nexos, nueve con La Nueva Familia Michoacana y uno con el Cártel Nuevo Imperio— y acumulaba 88 detenidos en cuatro despliegues en 30 municipios.\n\nLos precios documentados en las investigaciones de 2025 muestran cómo ese control se trasladaba al bolsillo de la gente. En Valle de Bravo, el millar de block con precio de referencia de 9 mil pesos en Toluca se vendía hasta en 20 mil, una diferencia de 122 por ciento; el camión de arena pasaba de 2 mil 600 a 4 mil 450 pesos, la tonelada de varilla de 17 mil 937 a 23 mil 950 pesos, un alza de 33.5 por ciento, y el alambrón costaba 144 por ciento más que en Toluca. En Sultepec, el kilo de pollo llegó a 120 pesos frente a un referente de 50, un aumento de 140 por ciento, y el kilo de carne se elevaba de 170 a 250 pesos, 47 por ciento más. Así, además de las cuotas, imponer proveedores y restringir el transporte permitía pasar parte del costo de la extorsión a quienes compraban alimentos y materiales, convirtiendo una red de cobros en un control sobre la economía cotidiana de comunidades enteras.",
+    "title_en": "From quotas to commercial control: Thus became The New Michoacana Family extortion into a business that reached local governments of the Edomex",
+    "summary_en": "The organization established vendors, conditioned the transport of goods and set prices for activities such as the sale of food and construction materials and Mexiquense Prosecutor's Office investigations have also identified alleged links between this economic network and local officials",
+    "resumen_en": "A tortillaries open by researchers served to look at a mechanism that went far beyond collection of quotas. The Public Prosecutor's Office of the State of Mexico put that place into place to gain an understanding of the conditions faced by traders and found that The New Michoacana Family did not only require money to let them work but also imposed on those who had to buy inputs: as a source close to the investigations, they had to buy their flour and for anything they charged, including from the town hall. The finding made it possible to scale up a scheme in which the organization established suppliers, restricted the entry of goods, controlled transport and set prices, so that its income was dependent not only on direct extortion but also on participating in proceeds from the sale and distribution of products. The network reached the construction, production and marketing of meat, timber, sand mines and egg dumps, and in municipalities of South Mexico traders were required to resort to authorized establishments or accept conditions to remain open, a fabric that also touched union leaders, entrepreneurs and local officials.\n\nThe Prosecutor's Office began documenting the network in November 2024, seeking to figure out how and how much the group was extorting, and found that the mechanism allowed them to gain at several moments from the same commercial chain: a trader could pay a share to operate, buy from a tax supplier and cover an extra cost for transferring the goods, expenses that ended up at the final price for consumers. In Malinalco, for instance, concrete could not be sold if it was not purchased at specific points and monitoring of transport unions would have moved independent carriers to concentrate their movements into clusters under network conditions. On 21 July 2025, federal and state authorities deployed Operation Liberations in 14 municipalities, with 2,866 elements from the Army, the Navy, the National Guard and federal and state corporations: 52 establishments allegedly used as financial sources were involved - production of materials, hardware, mines, ranches, distributors and food expends - and they arrested eight people and guaranteed goods, farm animals and materials such as concrete, rod, block and meat products, in municipalities such as Valle de Bravo, Malinalco, Texcaltitlán, Tejumilco, Sultian and Tencan, and Málaga.\n\nIn Valle de Bravo, the inquiries led to Eli Jiménez, owner of a commercialist referred to as a regional supply point, from whom Prosecutor José Luis Cervantes explained that she allegedly forced other providers to buy only from him. A person deprived of his liberty was even documented to demand an initial payment and a weekly percentage of his sales, and was told to report to a phone number to buy materials only in that business. The entrepreneur is the father of Diego Eli Jiménez, then regador of Valle de Bravo, relative that by itself does not credit participation by the official but shows how far the inquiries have been reached. The research also reached the then mayor Michelle Núñez ponce with testimony about his alleged relationship with members of the group, meetings organized for his leaders Johnny and José Alfredo Hurtado Olascaga, \"El Pez\" and \"El Fresa,\" and the statement that she had pressurized a woman to recruit youth for the organization's parties. Núñez was arrested on 3 December 2026 at a new phase of Operation Enjambre, linked to proceedings on 9 December for aggravated extortion and 3 days later for probable purport kidnapping for extortion and remains in pretrial detention. That operation, launched in November 2024 against alleged links between officials and criminal groups, brought about at the beginning of December 2026 the detention of 28 persons - ten with information about alleged links, nine with The New Michoacana Family and one with the New Empire Cartel - and accumulated 88 detainees in four deployments in 30 municipalities.\n\nThe prices documented in 2025's research show how that monitoring moved into people's pockets. In Valle de Bravo, the thousand block with a reference price of 9 thousand pesos in Toluca was sold up to 20 thousand, a difference of 122 per cent. The sand truck increased from 2 thousand 600 to 4 thousand 450 pesos, a ton of rods from 17 thousand 937 to 23 thousand 950 pesos, an increase of 33.5 per cent, and the wire was 144 per cent more than at Toluca. At Sultepec, the kilo of chicken reached 120 pesos versus a reference of 50, an increase of 140 percent, and the kilo of meat increased from 170 to 250 pesos, 47 percent more. Thus, in addition to quotas, imposing vendors and restricting transport allowed those buying food and materials to spend some of the costs of extortion, turning a collection network into a monitoring of the daily economy of whole communities."
   },
   {
     "title": "Damián Alcázar comparte foto desde \"La Chingada\", la quinta del expresidente López Obrador",
@@ -27,7 +431,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Cultura",
     "date": "2026-12-13 10:16",
     "image": "https://www.eluniversal.com.mx/resizer/v2/EN6BDW4RPREPLGOYJO6NPJFO5Q.png?auth=1ffabb31ee736b7189e651c664fc64840409a29b72e64402d69b1485c17eb955&smart=true&width=500",
-    "resumen": "Una fotografía bastó para volver a poner en la conversación a uno de los lugares más comentados de la política mexicana reciente. Damián Alcázar compartió una imagen desde \"La Chingada\", la quinta del expresidente Andrés Manuel López Obrador, a donde viajó acompañado de otras personas. La publicación despertó de inmediato la curiosidad de quienes siguen tanto la trayectoria del actor como los movimientos, cada vez más discretos, del exmandatario desde que dejó el poder. Y es que no se trata de un escenario cualquiera: el nombre de la propiedad, su ubicación en Palenque, Chiapas, y la decisión de López Obrador de retirarse ahí al terminar su sexenio convirtieron ese rincón en un símbolo que aparece en la discusión pública cada vez que alguien lo visita o se deja ver cerca de él.\n\nComo contexto general, \"La Chingada\" es el sitio al que López Obrador dijo que se retiraría al concluir su presidencia, con la intención de mantenerse alejado de la vida pública y de la actividad política cotidiana. Desde entonces, su presencia en actos y medios ha sido escasa en comparación con los años en que encabezaba conferencias diarias, por lo que cualquier imagen relacionada con su entorno suele leerse con lupa. Una visita, una fotografía o un mensaje desde la quinta tienden a interpretarse como señales, aunque en sí mismos no confirmen una reunión, una conversación ni algún acuerdo. Esa distancia entre lo que muestra una imagen y lo que el público imagina es, en buena medida, lo que alimenta el interés por publicaciones como la de Alcázar.\n\nEl otro protagonista de la historia también ayuda a entender la repercusión. Damián Alcázar es uno de los actores mexicanos más reconocidos de su generación, con una carrera que abarca cine, teatro y televisión, y papeles muy recordados en películas que ya forman parte de la cultura popular del país. A lo largo de los años, además de su trabajo artístico, ha expresado opiniones sobre asuntos públicos, por lo que su figura suele moverse entre el espectáculo y el debate político. Cuando un personaje así comparte una foto desde un lugar cargado de significado, la imagen deja de ser un simple recuerdo de viaje y se convierte en materia de conversación en redes sociales, donde cada detalle se comenta y se comparte. En la era de las publicaciones instantáneas, además, las fotografías de figuras conocidas funcionan como una ventana breve hacia espacios que el público rara vez ve, y esa mezcla de cercanía y misterio suele multiplicar su alcance mucho más allá del círculo de seguidores del actor.\n\nPor ahora, lo que se sabe es sencillo y conviene no adornarlo de más: el actor estuvo en la quinta, viajó en compañía de otras personas y compartió una fotografía desde ahí. No hay en la información disponible elementos para afirmar con quiénes conversó, cuánto duró la visita o cuál fue su motivo, y cualquier versión que agregue esos datos iría más allá de lo confirmado. Aun así, la escena resume bien el momento que vive el país frente a su expresidente: retirado de la escena diaria, pero todavía capaz de concentrar la atención con solo aparecer en el fondo de una historia. Mientras \"La Chingada\" siga siendo ese lugar mitad refugio y mitad símbolo, cada visita conocida seguirá despertando la misma pregunta entre curiosos y seguidores: qué hay detrás de la foto."
+    "resumen": "Una fotografía bastó para volver a poner en la conversación a uno de los lugares más comentados de la política mexicana reciente. Damián Alcázar compartió una imagen desde \"La Chingada\", la quinta del expresidente Andrés Manuel López Obrador, a donde viajó acompañado de otras personas. La publicación despertó de inmediato la curiosidad de quienes siguen tanto la trayectoria del actor como los movimientos, cada vez más discretos, del exmandatario desde que dejó el poder. Y es que no se trata de un escenario cualquiera: el nombre de la propiedad, su ubicación en Palenque, Chiapas, y la decisión de López Obrador de retirarse ahí al terminar su sexenio convirtieron ese rincón en un símbolo que aparece en la discusión pública cada vez que alguien lo visita o se deja ver cerca de él.\n\nComo contexto general, \"La Chingada\" es el sitio al que López Obrador dijo que se retiraría al concluir su presidencia, con la intención de mantenerse alejado de la vida pública y de la actividad política cotidiana. Desde entonces, su presencia en actos y medios ha sido escasa en comparación con los años en que encabezaba conferencias diarias, por lo que cualquier imagen relacionada con su entorno suele leerse con lupa. Una visita, una fotografía o un mensaje desde la quinta tienden a interpretarse como señales, aunque en sí mismos no confirmen una reunión, una conversación ni algún acuerdo. Esa distancia entre lo que muestra una imagen y lo que el público imagina es, en buena medida, lo que alimenta el interés por publicaciones como la de Alcázar.\n\nEl otro protagonista de la historia también ayuda a entender la repercusión. Damián Alcázar es uno de los actores mexicanos más reconocidos de su generación, con una carrera que abarca cine, teatro y televisión, y papeles muy recordados en películas que ya forman parte de la cultura popular del país. A lo largo de los años, además de su trabajo artístico, ha expresado opiniones sobre asuntos públicos, por lo que su figura suele moverse entre el espectáculo y el debate político. Cuando un personaje así comparte una foto desde un lugar cargado de significado, la imagen deja de ser un simple recuerdo de viaje y se convierte en materia de conversación en redes sociales, donde cada detalle se comenta y se comparte. En la era de las publicaciones instantáneas, además, las fotografías de figuras conocidas funcionan como una ventana breve hacia espacios que el público rara vez ve, y esa mezcla de cercanía y misterio suele multiplicar su alcance mucho más allá del círculo de seguidores del actor.\n\nPor ahora, lo que se sabe es sencillo y conviene no adornarlo de más: el actor estuvo en la quinta, viajó en compañía de otras personas y compartió una fotografía desde ahí. No hay en la información disponible elementos para afirmar con quiénes conversó, cuánto duró la visita o cuál fue su motivo, y cualquier versión que agregue esos datos iría más allá de lo confirmado. Aun así, la escena resume bien el momento que vive el país frente a su expresidente: retirado de la escena diaria, pero todavía capaz de concentrar la atención con solo aparecer en el fondo de una historia. Mientras \"La Chingada\" siga siendo ese lugar mitad refugio y mitad símbolo, cada visita conocida seguirá despertando la misma pregunta entre curiosos y seguidores: qué hay detrás de la foto.",
+    "title_en": "Damian Alcázar shares photo from \"La Chingada,\" the fifth of former president López Obrador",
+    "summary_en": "The actor travelled with other people",
+    "resumen_en": "A photo was enough to put one of the most commented spots of recent Mexican politics back into conversation. Damian Alcázar shared an image from \"La Chingada,\" the fifth of former president Andrés Manuel López Obrador, where she travelled with other people. The publication immediately awoke the curiosity of those who have been following both the path of an actor and the increasingly discreet movements of the former president since his leave of power. That's just about an individual stage: his name and his location at Palenque, Chiapas and López Obrador's decision to retire at his end of his sexenium turned that corner into a symbol that appears in public discussion every time someone visits him or sees himself close to him.\n\nAs a general context, \"La Chingada\" was the place to which López Obrador stated that she would withdraw at the end of his office with the intention of keeping herself from public life and daily political activity. Since then, his presence at events and means has been low as compared with his year leading his daily lectures, so that any image related to his environment can often be read with magnifying glass. A visit, a photo or a message from the fifth tend to be interpreted as a sign, but they do not themselves confirm a meeting, a conversation or an agreement. That distance between what an image shows and what the public imagines is, to a large extent, what feeds interest in publications such as that of Alcázar.\n\nThe other feature of history also helps to understand the impact. Damian Alcázar is one of his generation's most recognized Mexican actors with a race that includes cinema, theater and television and roles that have been widely remembered in films that have been part of his popular culture. Over the years, as well as his artistic work, he has expressed his views about public affairs and his figure often moves between show and political debate. When such a character shares a photo from a place loaded with meaning, the image ceases to be a mere memory of his journey and becomes a matter of conversation in social networks, where every detail is commented and shared. In the age of instant publications, moreover, photographs of known figures function as a brief window to spaces that the public rarely sees, and that combination of closeness and mystery often multiplies its reach far beyond the circle of followers of the actor.\n\nFor now, what we know is simple and we have to do with it: the actor was in the fifth, travelled with other people and shared a photo from there. There are no information available to confirm with whom she talked, how long she had been visiting or how she had been motivated, and any version that added those information would go beyond what she had confirmed. Even so, the scene sums up well the moment the country lives with its expressor: retirement from the daily scene but still capable of focusing attention with just appearing at the bottom of a story. While \"La Chingada\" remains that place half refuge and half symbol, every known visit will continue to awaken the same question between curious and followers: what's behind the photo."
   },
   {
     "title": "México expresa solidaridad con Serbia por las explosiones en Barič y la SRE informa que no hay mexicanos afectados",
@@ -37,7 +444,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-13 10:14",
     "image": "https://www.infobae.com/resizer/v2/EDGEIRYXSVC7XJPWWTIXDOQBQE.JPG?auth=0c11f35e5515b13197bee36a46dae2607d75fe861f1e81d3456983ee1309371f&smart=true&width=5000&height=3333",
-    "resumen": "México se sumó este domingo 13 de diciembre a las muestras de solidaridad internacional hacia Serbia tras las explosiones registradas en Barič, una localidad cercana a Belgrado, y la Secretaría de Relaciones Exteriores informó que, hasta el momento, no hay reportes de personas mexicanas afectadas. En un mensaje publicado en su cuenta de X, la cancillería envió condolencias a las familias de las personas fallecidas y deseó una pronta recuperación a quienes resultaron heridos. La Embajada de México en Serbia se mantiene atenta para atender a connacionales en el teléfono +381 69 3300 780 y en un correo electrónico, mientras la dependencia no ha reportado, por ahora, mexicanos lesionados ni fallecidos. La sede diplomática se ubica en la calle Ljutice Bogdana 5, en la zona de Dedinje, en Belgrado, y la cancillería podría actualizar el balance consular si surgen reportes de connacionales en la zona.\n\nLa emergencia comenzó alrededor de las 3:30 horas locales del sábado 12 de diciembre, cuando una serie de explosiones sacudió el complejo de manufactura de defensa Prva Iskra, en Barič, al suroeste de la capital serbia y a unos 29 kilómetros de Belgrado. Las cifras oficiales fueron cambiando conforme avanzaron las horas: los reportes más recientes hablan de al menos 13 personas muertas, frente a las 11 que se mencionaron en las primeras horas, además de al menos 1,772 personas que recibieron atención médica por lesiones asociadas a la explosión y más de 112 que permanecían hospitalizadas. Son números que provienen de reportes de medios internacionales y que todavía pueden actualizarse, por lo que el saldo definitivo dependerá de lo que confirmen las autoridades serbias en las próximas horas.\n\nLa magnitud del desastre obligó a declarar el estado de emergencia en el municipio de Obrenovac, que incluye a Barič, y a ordenar la evacuación de la localidad. Hacia la noche del sábado, cerca del 95 % de sus 6,000 habitantes ya había sido desalojado, y muchos pasaron la noche en escuelas y gimnasios, mientras Serbia decretó tres días de duelo nacional a partir del 13 de diciembre. La Cruz Roja de Serbia informó que muchas de las 2,000 viviendas de las zonas cercanas sufrieron daños; a los residentes se les recomendó no consumir agua del sistema de Obrenovac y usar cubrebocas por la mala calidad del aire, y la empresa Srbijagas suspendió temporalmente el suministro de gas natural en Obrenovac y zonas aledañas como medida de precaución.\n\nLo que todavía no está claro es qué provocó las explosiones. La fiscalía serbia para el crimen organizado investiga el caso junto con la policía y el Ejército, y el ministro de Defensa interino, Bratislav Gašić, afirmó en el sitio que por ahora no se descarta la posibilidad de sabotaje, aunque sin presentar pruebas públicas al respecto; el alcalde de Obrenovac, Milos Pekovic, calificó los hechos como \"muy sospechosos\", pero ninguna de esas versiones ha sido confirmada por una investigación oficial concluida. No es el primer incidente en la instalación: en 2006 una explosión destruyó parte de la fábrica, mató a tres trabajadores e hirió a otros tres, y el complejo también resultó muy dañado durante los bombardeos de la OTAN de 1999. En el plano internacional, la presidenta de la Comisión Europea, Ursula von der Leyen, aseguró que la Unión Europea está en solidaridad y lista para brindar la ayuda que se requiera; el subsecretario de Estado de Estados Unidos, Christopher Landau, expresó condolencias, y Rumania y Bosnia y Herzegovina también manifestaron su apoyo. El mensaje mexicano llega, además, en un año simbólico: en 2026 se cumple el 80.º aniversario del establecimiento de relaciones diplomáticas entre México y Serbia, cuya embajada en Belgrado es también concurrente ante Bosnia y Herzegovina, Montenegro y Macedonia del Norte."
+    "resumen": "México se sumó este domingo 13 de diciembre a las muestras de solidaridad internacional hacia Serbia tras las explosiones registradas en Barič, una localidad cercana a Belgrado, y la Secretaría de Relaciones Exteriores informó que, hasta el momento, no hay reportes de personas mexicanas afectadas. En un mensaje publicado en su cuenta de X, la cancillería envió condolencias a las familias de las personas fallecidas y deseó una pronta recuperación a quienes resultaron heridos. La Embajada de México en Serbia se mantiene atenta para atender a connacionales en el teléfono +381 69 3300 780 y en un correo electrónico, mientras la dependencia no ha reportado, por ahora, mexicanos lesionados ni fallecidos. La sede diplomática se ubica en la calle Ljutice Bogdana 5, en la zona de Dedinje, en Belgrado, y la cancillería podría actualizar el balance consular si surgen reportes de connacionales en la zona.\n\nLa emergencia comenzó alrededor de las 3:30 horas locales del sábado 12 de diciembre, cuando una serie de explosiones sacudió el complejo de manufactura de defensa Prva Iskra, en Barič, al suroeste de la capital serbia y a unos 29 kilómetros de Belgrado. Las cifras oficiales fueron cambiando conforme avanzaron las horas: los reportes más recientes hablan de al menos 13 personas muertas, frente a las 11 que se mencionaron en las primeras horas, además de al menos 1,772 personas que recibieron atención médica por lesiones asociadas a la explosión y más de 112 que permanecían hospitalizadas. Son números que provienen de reportes de medios internacionales y que todavía pueden actualizarse, por lo que el saldo definitivo dependerá de lo que confirmen las autoridades serbias en las próximas horas.\n\nLa magnitud del desastre obligó a declarar el estado de emergencia en el municipio de Obrenovac, que incluye a Barič, y a ordenar la evacuación de la localidad. Hacia la noche del sábado, cerca del 95 % de sus 6,000 habitantes ya había sido desalojado, y muchos pasaron la noche en escuelas y gimnasios, mientras Serbia decretó tres días de duelo nacional a partir del 13 de diciembre. La Cruz Roja de Serbia informó que muchas de las 2,000 viviendas de las zonas cercanas sufrieron daños; a los residentes se les recomendó no consumir agua del sistema de Obrenovac y usar cubrebocas por la mala calidad del aire, y la empresa Srbijagas suspendió temporalmente el suministro de gas natural en Obrenovac y zonas aledañas como medida de precaución.\n\nLo que todavía no está claro es qué provocó las explosiones. La fiscalía serbia para el crimen organizado investiga el caso junto con la policía y el Ejército, y el ministro de Defensa interino, Bratislav Gašić, afirmó en el sitio que por ahora no se descarta la posibilidad de sabotaje, aunque sin presentar pruebas públicas al respecto; el alcalde de Obrenovac, Milos Pekovic, calificó los hechos como \"muy sospechosos\", pero ninguna de esas versiones ha sido confirmada por una investigación oficial concluida. No es el primer incidente en la instalación: en 2006 una explosión destruyó parte de la fábrica, mató a tres trabajadores e hirió a otros tres, y el complejo también resultó muy dañado durante los bombardeos de la OTAN de 1999. En el plano internacional, la presidenta de la Comisión Europea, Ursula von der Leyen, aseguró que la Unión Europea está en solidaridad y lista para brindar la ayuda que se requiera; el subsecretario de Estado de Estados Unidos, Christopher Landau, expresó condolencias, y Rumania y Bosnia y Herzegovina también manifestaron su apoyo. El mensaje mexicano llega, además, en un año simbólico: en 2026 se cumple el 80.º aniversario del establecimiento de relaciones diplomáticas entre México y Serbia, cuya embajada en Belgrado es también concurrente ante Bosnia y Herzegovina, Montenegro y Macedonia del Norte.",
+    "title_en": "Mexico expressed solidarity with Serbia about the explosions at Barič and the SRE reported that there are no Mexicans affected",
+    "summary_en": "The Belgrade Embassy keeps consular care on a phone and e-mail while Serbia decreed three days of national mourning and evacuated most local people",
+    "resumen_en": "Mexico added its international solidarity with Serbia after the explosions at Barič, a town close to Belgrade, and the Secretariat of Foreign Affairs reported that, so far, there are no reports of Mexican people affected. In a message published in his account of X, the chancellery sent condolences to the families of those killed and wished for an early recovery to those wounded. The Mexican Embassy in Serbia remains vigilant to care for connationals at + 381 69 3300 780 and an email, while the Unit has currently been missing from injured and killed Mexicans. The diplomatic headquarters are located at Ljutice Bogdana 5, in the Dedinje area, Belgrade, and the chancellery could update the consular balance if reports of connationals appear in the area.\n\nThe emergency began at about 3: 30 local hours on Saturday, 12 December, as a number of explosions hit the Proma Iskra defence manufacturing complex at Barič, south-west of Serbian capital and about 29 km from Belgrade. The official figures have been changing as the hours have advanced: the most recent reports have been about at least 13 people killed, as compared with 11 that have been mentioned in the first few hours, and at least 1,772 people have been given medical care for injuries associated with the explosion and more than 112 have been hospitalized. They are numbers from international media reports and can still be updated and the final balance will depend on what Serbian authorities confirm in the next few hours.\n\nThe magnitude of the disaster forced them to declare a state of emergency in the municipality of Oberenovac, which includes Barič, and to order the evacuation of the town. By Saturday night, about 95% of its 6,000 inhabitants had been evicted and many spent their nights at schools and gyms while Serbia decreed 3 days of national mourning as from December 13. The Serbian Red Cross reported that many of the 2,000 households in nearby areas have been damaged and residents have been advised to avoid using water from the Oberenovac system and to use cobbles for bad air quality and Srbijagas temporarily suspended the production of natural gas in Oberenovac and surrounding areas as a precautionary measure.\n\nWhat's still unclear is what caused the explosions. The Serbian public prosecutor's office for organized crime investigates the case with police and the army, and the interim defence minister, Bratislav Gašić, stated at the site that for now the possibility of sabotage, but without presenting public evidence about it, was referred to as \"very suspicious,\" but none of these versions have been confirmed by an official investigation completed. That's not the first incident at the facility: an explosion destroyed part of the factory in 2006, killed three workers and wounded three others, and the complex was also greatly damaged during NATO's 1999 bombings. At the international level, the President of the European Commission, Ursula von der Leyen, stated that the European Union was in solidarity and ready to give assistance as required. The Assistant Secretary of State of the United States, Christopher Landau, expressed condolences and Romania and Bosnia and Herzegovina expressed their support as well. The Mexican message also came in a symbolic year: 2026 marked the 8th anniversary of the establishment of diplomatic relations between Mexico and Serbia, whose embassy in Belgrade was also concurrent with Bosnia and Herzegovina, Montenegro and North Macedonia."
   },
   {
     "title": "Cae a 6.6% la tasa de ocupación infantil no permitida en México; STPS aprueba plan hacia 2030",
@@ -47,7 +457,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-13 10:12",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2023/09/28/66e4a58679958.png",
-    "resumen": "Hay cifras que, detrás de un porcentaje aparentemente pequeño, cuentan una historia enorme sobre la infancia en México. La tasa de ocupación infantil no permitida bajó a 6.6% en 2025, frente al 7.5% registrado en 2022, una reducción de 0.9 puntos porcentuales según los resultados de la Encuesta Nacional de Trabajo Infantil 2025, elaborada por el Instituto Nacional de Estadística y Geografía. Los datos fueron revisados durante la cuadragésima tercera sesión ordinaria de la Comisión Intersecretarial para la Prevención y Erradicación del Trabajo Infantil y la Protección de Adolescentes Trabajadores en Edad Permitida en México, el organismo coordinado por la Secretaría del Trabajo y Previsión Social que reúne a distintas instituciones para atender un problema que no se resuelve solo con inspecciones ni solo con campañas: también exige escuela, ingresos familiares, vigilancia en los centros de trabajo y una idea muy clara de qué tareas nunca deberían recaer en una niña o un niño.\n\nLa reunión se celebró el 10 de diciembre de 2026 y sirvió para presentar el balance de acciones realizadas durante el año, además de formalizar la aprobación del Plan de Trabajo 2026-2030 de la comisión. Es decir, no se trató únicamente de celebrar una mejora estadística, sino de fijar una ruta para los próximos años. El dato más incómodo del reporte sigue estando en el campo: el sector agropecuario concentra todavía la mayor proporción de ocupación no permitida en el país. Aun así, también ahí hubo un avance importante, porque esa actividad bajó de 33.0% a 27.7%, una caída de 5.3 puntos porcentuales en el periodo de referencia. La lectura es doble y conviene no perderla de vista: el problema se está reduciendo, pero su centro de gravedad continúa en un sector donde, en términos generales, el trabajo familiar, la estacionalidad de las cosechas y la distancia de las autoridades pueden hacer más difícil detectar y corregir abusos.\n\nPara fortalecer la vigilancia, la dependencia federal capacitó a 421 personas servidoras públicas en la aplicación del Protocolo de Inspección para Prevenir y Erradicar el Trabajo Infantil y Proteger el Trabajo Adolescente en Edad Permitida. En paralelo, impartió una sesión virtual de formación sobre la instalación de comisiones locales, en la que participaron 21 funcionarios provenientes de seis entidades federativas que forman parte de la Red Nacional de Comisiones Locales. Ese detalle territorial importa mucho: las decisiones nacionales solo cambian la realidad si llegan a los municipios, a las comunidades agrícolas y a los lugares donde un menor puede estar trabajando sin que nadie lo registre. También se elaboró material informativo enfocado en el cumplimiento de la norma oficial NOM-038-STPS-2024, se organizó el Diálogo Intergeneracional sobre el Derecho a la Educación en Adolescentes en Edad Permitida para Trabajar y se difundió una campaña de comunicación social en el marco del 12 de junio, Día Mundial contra el Trabajo Infantil.\n\nAl cerrar el balance anual, la autoridad laboral insistió en mantener la articulación entre instituciones para proteger a este sector de la población y refrendó su compromiso con la defensa de los derechos humanos y laborales de la niñez y la adolescencia mexicanas, impulsando el trabajo conjunto para erradicar el trabajo infantil y proteger el trabajo adolescente en edad permitida en todo el territorio nacional. La distinción es clave para entender el fondo del asunto: no se trata de negar que un adolescente pueda trabajar en condiciones permitidas y seguras, sino de impedir que la infancia quede expuesta a ocupaciones que la ley no permite y que pueden comprometer su salud, su educación y su desarrollo. El descenso a 6.6% es una buena noticia, pero también un recordatorio de que todavía queda camino; el plan hacia 2030 será juzgado, al final, no por sus documentos, sino por si esa cifra sigue bajando y por si cada vez menos niñas y niños tienen que cambiar la escuela por el trabajo."
+    "resumen": "Hay cifras que, detrás de un porcentaje aparentemente pequeño, cuentan una historia enorme sobre la infancia en México. La tasa de ocupación infantil no permitida bajó a 6.6% en 2025, frente al 7.5% registrado en 2022, una reducción de 0.9 puntos porcentuales según los resultados de la Encuesta Nacional de Trabajo Infantil 2025, elaborada por el Instituto Nacional de Estadística y Geografía. Los datos fueron revisados durante la cuadragésima tercera sesión ordinaria de la Comisión Intersecretarial para la Prevención y Erradicación del Trabajo Infantil y la Protección de Adolescentes Trabajadores en Edad Permitida en México, el organismo coordinado por la Secretaría del Trabajo y Previsión Social que reúne a distintas instituciones para atender un problema que no se resuelve solo con inspecciones ni solo con campañas: también exige escuela, ingresos familiares, vigilancia en los centros de trabajo y una idea muy clara de qué tareas nunca deberían recaer en una niña o un niño.\n\nLa reunión se celebró el 10 de diciembre de 2026 y sirvió para presentar el balance de acciones realizadas durante el año, además de formalizar la aprobación del Plan de Trabajo 2026-2030 de la comisión. Es decir, no se trató únicamente de celebrar una mejora estadística, sino de fijar una ruta para los próximos años. El dato más incómodo del reporte sigue estando en el campo: el sector agropecuario concentra todavía la mayor proporción de ocupación no permitida en el país. Aun así, también ahí hubo un avance importante, porque esa actividad bajó de 33.0% a 27.7%, una caída de 5.3 puntos porcentuales en el periodo de referencia. La lectura es doble y conviene no perderla de vista: el problema se está reduciendo, pero su centro de gravedad continúa en un sector donde, en términos generales, el trabajo familiar, la estacionalidad de las cosechas y la distancia de las autoridades pueden hacer más difícil detectar y corregir abusos.\n\nPara fortalecer la vigilancia, la dependencia federal capacitó a 421 personas servidoras públicas en la aplicación del Protocolo de Inspección para Prevenir y Erradicar el Trabajo Infantil y Proteger el Trabajo Adolescente en Edad Permitida. En paralelo, impartió una sesión virtual de formación sobre la instalación de comisiones locales, en la que participaron 21 funcionarios provenientes de seis entidades federativas que forman parte de la Red Nacional de Comisiones Locales. Ese detalle territorial importa mucho: las decisiones nacionales solo cambian la realidad si llegan a los municipios, a las comunidades agrícolas y a los lugares donde un menor puede estar trabajando sin que nadie lo registre. También se elaboró material informativo enfocado en el cumplimiento de la norma oficial NOM-038-STPS-2024, se organizó el Diálogo Intergeneracional sobre el Derecho a la Educación en Adolescentes en Edad Permitida para Trabajar y se difundió una campaña de comunicación social en el marco del 12 de junio, Día Mundial contra el Trabajo Infantil.\n\nAl cerrar el balance anual, la autoridad laboral insistió en mantener la articulación entre instituciones para proteger a este sector de la población y refrendó su compromiso con la defensa de los derechos humanos y laborales de la niñez y la adolescencia mexicanas, impulsando el trabajo conjunto para erradicar el trabajo infantil y proteger el trabajo adolescente en edad permitida en todo el territorio nacional. La distinción es clave para entender el fondo del asunto: no se trata de negar que un adolescente pueda trabajar en condiciones permitidas y seguras, sino de impedir que la infancia quede expuesta a ocupaciones que la ley no permite y que pueden comprometer su salud, su educación y su desarrollo. El descenso a 6.6% es una buena noticia, pero también un recordatorio de que todavía queda camino; el plan hacia 2030 será juzgado, al final, no por sus documentos, sino por si esa cifra sigue bajando y por si cada vez menos niñas y niños tienen que cambiar la escuela por el trabajo.",
+    "title_en": "To 6.6% fall the rate of unallowed child employment in Mexico; STPS approves plan by 2030",
+    "summary_en": "The agricultural sector still concentrates the highest proportion of jobs that are not allowed at national level.",
+    "resumen_en": "There are figures that, after an apparently small percentage, tell an enormous story about children in Mexico. The non-permitted child employment rate declined to 6.6 per cent by 2025, as compared with 7.5 per cent by 2022, a fall of 0.9 percentage points as reported by the National Survey of Child Labour 2025, prepared by the National Institute of Statistics and Geography. The data were revised at the forty-third regular session of the Intersecretariat Commission for the Prevention and Eradication of Child Labour and the Protection of Young Workers of Permitted Age in Mexico, the body coordinated by the Labour and Social Security Secretariat that brings together different institutions to address a problem that cannot be solved only with inspections and campaigns: it also requires schools, family income, monitoring at workplaces and a clear idea of what jobs should never fall into a girl or child.\n\nThe meeting was held on 10 December 2026 and gave an account of actions undertaken during the year and formalizes the Commission's 2026-2030 work plan. That is to say, we have been trying not only to conduct a statistical improvement but to set a path for the coming years. The report's most uncomfortable information remains in the field: the agricultural sector still concentrates the highest proportion of jobs that are not allowed in the country. Even so, there was an important advance, as this activity declined from 33.0% to 27.7%, a fall of 5.3 percentage points in the reference period. The reading was dual and should be clear: the problem was shrinking but its centre of gravity remained in an area where, as a matter of general terms, family work, the seasonal production and the distance of the authorities could make it more difficult to detect and remedy abuses.\n\nTo strengthen monitoring, the federal Unit trained 421 public servants in the implementation of the Inspection Protocol to Prevent and Eradicate Child Labour and To Protect Retirement Age Teenage Labour. A virtual training session on the establishment of local commissions was held at the same time with 21 officials from 6 federal entities and members of the National Network of Local Committees. That territorial detail matters a great deal: national decisions only change reality if they come to municipalities, to agricultural communities and to locations where a minor can be working without anyone's registration. Information materials focused on compliance with the official standard NAM.038-STps.2024 have been prepared and an intergenerational dialogue on the right to education for adolescents of an age allowed to work has been organized and a social communication campaign has been published as part of June 12, World Day against Child Labour.\n\nAt the end of the year's review, the labour authority insisted on maintaining an interinstitutional framework to protect this sector of the population and supported its commitment to defending the human and labour rights of Mexican children and adolescents, promoting joint work to eradicate child labour and to protect teenage work of age allowed throughout the national territory. The distinction was key to understanding the merits of the matter: it was not about denying that an adolescent could work under permitted and secure conditions but about preventing children from being exposed to jobs that the law did not allow and that could compromise their health, their education and their development. The decline to 6.6% is good news but also a reminder that we are still on our way to 2030 and will be judged, at the end, not by its documents but by if that figure keeps falling and if fewer and fewer girls and boys have to change their schools to work."
   },
   {
     "title": "Chivas vs Cruz Azul: qué necesita cada equipo para ser campeón y cuál es el criterio de desempate",
@@ -57,7 +470,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-13 10:08",
     "image": "https://www.infobae.com/resizer/v2/SK43NEB4PNG23LKJE6G4VPTIQ4.jpg?auth=024308a084386237da48bc9994595d0cc880a4a29722e13b43529598ec2eb998&smart=true&width=1920&height=1080",
-    "resumen": "La noche promete ser de esas que se quedan grabadas en la memoria de dos aficiones enormes. Chivas y Cruz Azul disputan este domingo 13 de diciembre la final de vuelta del Apertura 2026 en el Estadio Akron, en Zapopan, Jalisco, a partir de las 20:07 horas, tiempo del centro de México, con transmisión por Amazon Prime Video. No es un partido más: en noventa minutos, y quizá en algo más, se define al nuevo campeón del futbol mexicano. La Máquina llega con una ventaja ligera pero valiosísima, porque ganó la ida 2 goles a 1 el jueves pasado en el Estadio Banorte, mientras el Rebaño Sagrado se aferra a su casa, a su gente y a la sensación de que la serie todavía está viva. Un solo gol separa la fiesta cementera de una remontada rojiblanca, y esa distancia mínima convierte cada jugada, cada error y cada decisión en el banquillo en un posible punto de quiebre.\n\nLa ida dejó una historia que explica por qué nadie puede sentirse campeón todavía. Cruz Azul tomó la iniciativa desde el comienzo y buscó imponerse durante gran parte del encuentro, pero fue Guadalajara quien abrió el marcador por medio de José Castillo, que aprovechó una jugada nacida en un saque de banda, llegó al área de Gudiño y terminó con su remate. El golpe pudo haber desordenado a los celestes; en cambio, el equipo dirigido por Joel Huiqui mantuvo la presión pese a la desventaja y encontró la igualdad al minuto 55, cuando Gabriel Toro Fernández definió después de un pase filtrado de Andrés Montaño y una asistencia de Rodolfo Rotondi. La Máquina siguió generando oportunidades en busca de una diferencia mayor y, en un tiro de esquina, Nico Ibáñez anotó de chilena el gol que completó la remontada y dejó el marcador global 2-1. Fue una ventaja construida con paciencia, pero también una advertencia: Chivas ya demostró que puede pegar primero.\n\nCon ese global, las cuentas para la vuelta son claras y conviene tenerlas presentes antes del silbatazo inicial. Cruz Azul necesita empatar, con cualquier marcador, para proclamarse campeón y conseguir el bicampeonato; también le basta, por supuesto, volver a ganar. Guadalajara, en cambio, está obligado a ganar para aspirar al título, pero no cualquier victoria le entrega la copa de inmediato. El cuadro rojiblanco requiere imponerse por dos goles o más para coronarse de forma directa en el tiempo reglamentario. Si el equipo dirigido por Milito gana por un solo gol y empareja la serie, la definición pasará a los tiempos suplementarios y, si persiste la igualdad, a los penales. Aquí está el criterio que muchos aficionados preguntan en cada final: en esta instancia ya no vale la posición en la tabla, así que ningún empate global se resuelve por lo hecho en la fase regular; cualquier igualdad obliga a seguir jugando hasta encontrar un ganador en la cancha.\n\nEse escenario le pone un sabor especial al cierre del torneo. Chivas tendrá a su favor la condición de local y el antecedente de haber mostrado una mejor versión durante la Liguilla cada vez que jugó en casa, un impulso que buscará trasladar a la vuelta frente a su afición. Cruz Azul, por su parte, puede administrar la ventaja, pero sabe que encerrarse demasiado pronto sería invitar a la presión rojiblanca y que un gol tempranero en contra igualaría todo. En términos generales, las finales a doble partido suelen premiar tanto la valentía como la cabeza fría: atacar sin perder el orden, defender sin renunciar a hacer daño. Esta noche, el Akron será testigo de ese equilibrio. Si la Máquina resiste, levantará el título y firmará el bicampeonato; si el Rebaño remonta, la fiesta será local. Y si la serie termina empatada, el campeón se decidirá en el alargue o desde los once pasos, donde ya no hay ventaja que valga."
+    "resumen": "La noche promete ser de esas que se quedan grabadas en la memoria de dos aficiones enormes. Chivas y Cruz Azul disputan este domingo 13 de diciembre la final de vuelta del Apertura 2026 en el Estadio Akron, en Zapopan, Jalisco, a partir de las 20:07 horas, tiempo del centro de México, con transmisión por Amazon Prime Video. No es un partido más: en noventa minutos, y quizá en algo más, se define al nuevo campeón del futbol mexicano. La Máquina llega con una ventaja ligera pero valiosísima, porque ganó la ida 2 goles a 1 el jueves pasado en el Estadio Banorte, mientras el Rebaño Sagrado se aferra a su casa, a su gente y a la sensación de que la serie todavía está viva. Un solo gol separa la fiesta cementera de una remontada rojiblanca, y esa distancia mínima convierte cada jugada, cada error y cada decisión en el banquillo en un posible punto de quiebre.\n\nLa ida dejó una historia que explica por qué nadie puede sentirse campeón todavía. Cruz Azul tomó la iniciativa desde el comienzo y buscó imponerse durante gran parte del encuentro, pero fue Guadalajara quien abrió el marcador por medio de José Castillo, que aprovechó una jugada nacida en un saque de banda, llegó al área de Gudiño y terminó con su remate. El golpe pudo haber desordenado a los celestes; en cambio, el equipo dirigido por Joel Huiqui mantuvo la presión pese a la desventaja y encontró la igualdad al minuto 55, cuando Gabriel Toro Fernández definió después de un pase filtrado de Andrés Montaño y una asistencia de Rodolfo Rotondi. La Máquina siguió generando oportunidades en busca de una diferencia mayor y, en un tiro de esquina, Nico Ibáñez anotó de chilena el gol que completó la remontada y dejó el marcador global 2-1. Fue una ventaja construida con paciencia, pero también una advertencia: Chivas ya demostró que puede pegar primero.\n\nCon ese global, las cuentas para la vuelta son claras y conviene tenerlas presentes antes del silbatazo inicial. Cruz Azul necesita empatar, con cualquier marcador, para proclamarse campeón y conseguir el bicampeonato; también le basta, por supuesto, volver a ganar. Guadalajara, en cambio, está obligado a ganar para aspirar al título, pero no cualquier victoria le entrega la copa de inmediato. El cuadro rojiblanco requiere imponerse por dos goles o más para coronarse de forma directa en el tiempo reglamentario. Si el equipo dirigido por Milito gana por un solo gol y empareja la serie, la definición pasará a los tiempos suplementarios y, si persiste la igualdad, a los penales. Aquí está el criterio que muchos aficionados preguntan en cada final: en esta instancia ya no vale la posición en la tabla, así que ningún empate global se resuelve por lo hecho en la fase regular; cualquier igualdad obliga a seguir jugando hasta encontrar un ganador en la cancha.\n\nEse escenario le pone un sabor especial al cierre del torneo. Chivas tendrá a su favor la condición de local y el antecedente de haber mostrado una mejor versión durante la Liguilla cada vez que jugó en casa, un impulso que buscará trasladar a la vuelta frente a su afición. Cruz Azul, por su parte, puede administrar la ventaja, pero sabe que encerrarse demasiado pronto sería invitar a la presión rojiblanca y que un gol tempranero en contra igualaría todo. En términos generales, las finales a doble partido suelen premiar tanto la valentía como la cabeza fría: atacar sin perder el orden, defender sin renunciar a hacer daño. Esta noche, el Akron será testigo de ese equilibrio. Si la Máquina resiste, levantará el título y firmará el bicampeonato; si el Rebaño remonta, la fiesta será local. Y si la serie termina empatada, el campeón se decidirá en el alargue o desde los once pasos, donde ya no hay ventaja que valga.",
+    "title_en": "Chivas vs. Blue Cross: What each team needs to be champion and what's the tipping criterion",
+    "summary_en": "The Machine achieved a slight advantage at once and was put to the Holy Rebbe 2 goals at 1 at Banorte Stadium",
+    "resumen_en": "The night's promise to be one of those that's been put into the memory of two huge hobbies. Chivas and Cruz Azul have been at the end of the 2026 opening at the Akron Stadium at Zapopan, Jalisco, from 8: 07 p.m. and from Mexico's centre with a broadcast by Amazon Prime Video. It's no more party: in 90 minutes and perhaps something more, the new Mexican football champion is defined. The Machine arrives with a light but most valuable advantage, because it won the 3 goals at 1 last Thursday at Banorte Stadium while the Holy Reband clings to its house, its people and to the feeling that the series is still alive. A single goal separates the cemeterous party from a redhead, and that minimum distance converts every move, every mistake and every decision at the bench into a potential breaking point.\n\nThe once's a story that explain why nobody can feel champion yet. Cruz Azul took his initiative from the start and sought to enforce itself during much of the meeting, but it was Guadalajara that opened the score by means of José Castillo, who took advantage of a play born in a banda bin, came to the Gudiño area and ended with his outage. The blow may have been bad for the Celestial people. Instead, Joel Huiqui's leading team remained under pressure and found equality at 55 minutes after Gabriel Toro Fernández defined after a leaked pass by Andrés Montaño and Rodolfo Rotondi's assistance. The machine continued to generate opportunities for a bigger difference and, at a corner shoot, Nico Ibáñez noted from chilena the goal that completed the dating and left the global score 2-1. It was an advantage built with patience but also a warning: Chivas already shown that he can hit first.\n\nWith that global, the accounts for the return are clear and should be brought to light before the initial whistle. Cruz Azul needs to tie with any score to declare his champion and get his bicampeonate and, of course, his gain again. Guadalajara, however, is obliged to gain to aspire to the title but no victory gives him his cup at once. The Rojiblanca table requires to be imposed by two goals or more to be directly crowned at the time. If Milito's leading team wins for a single goal and intersects the series, the definition will pass to an additional time and, if equality persists, to an imprisonment. Here's the criterion that many amateurs ask at every end: in this instance no longer valid the place at the table, so no global tipple will be solved by what's been done at the regular stage. Any equality forces them to continue to play till they find a winner at the court.\n\nThat stage puts a special taste at the close of the tournament. Chivas will have to his favor as a local and an antecedent to have shown a better version during the Liguilla every time he played at home, an impetus that will seek to move back to his hobby. The Blue Cross, for its part, can manage the advantage, but she knows that interlocking up too soon would be an invitation to redhead and that an earlier goal against them would match everything. Overall, dual party endings tend to reward both courage and cold head: attack without losing order, defend without giving up damage. Tonight, the Akron will witness that balance. If the Machine resists, it will raise the title and sign the bicampeonate. If the Reast goes back, the party will be local. And if the series ends up tied up, the champion will be decided at the elongation or from the 11 steps, where there's no longer an advantage that's valid."
   },
   {
     "title": "Una nota viral dice que Bonafont, Ciel y Epura son las mejores aguas embotelladas, según Profeco. El problema es que no hay ningún estudio al respecto",
@@ -67,7 +483,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Tecnología",
     "date": "2026-12-13 10:07",
     "image": "",
-    "resumen": "Seguro te ha pasado: abres tus redes, ves una publicación que asegura que una autoridad ya analizó las marcas que compras todos los días y que tres de ellas salieron como las mejores, y por un momento sientes que por fin alguien resolvió una duda cotidiana. Eso es justamente lo que ocurre con una nota que circula desde hace algún tiempo y que afirma que la Procuraduría Federal del Consumidor, la Profeco, estudió diversas marcas de agua embotellada y encontró que Bonafont, Ciel y Epura obtuvieron los mejores resultados en pruebas microbiológicas y físico-químicas. Suena convincente, trae nombres conocidos y promete una respuesta sencilla a una pregunta que muchas familias se hacen al llenar el garrafón o elegir una botella. El problema, y es un problema importante, es que no existe ningún documento oficial que respalde esa información. Dicho de otro modo: la afirmación viaja de pantalla en pantalla, pero el estudio que supuestamente la sostiene no aparece.\n\nLa historia se vuelve más interesante cuando uno se pregunta por qué este tipo de publicaciones se comparten tan rápido. El agua no es un producto cualquiera: se bebe a diario, se ofrece a los niños, se lleva al trabajo y forma parte de decisiones de salud que a veces tomamos casi en automático. Cuando una nota promete decirnos cuál es la mejor opción, toca una preocupación real. Además, invocar a la Profeco le da un aire de autoridad, porque en general la gente asocia a esa institución con estudios comparativos y con la defensa de los consumidores frente a productos que no cumplen lo que prometen. Ese prestigio, sin embargo, también puede ser usado como atajo: basta mencionar el nombre de una dependencia conocida para que un mensaje parezca verificado, aunque nadie haya mostrado el documento, la fecha del análisis, las marcas comparadas ni la metodología empleada. Sin esos elementos, lo que queda no es una conclusión comprobable, sino una frase atractiva que se repite.\n\nAquí conviene detenerse en una distinción sencilla pero poderosa: que una nota sea viral no significa que sea verdadera, y que mencione pruebas microbiológicas y físico-químicas no significa que esas pruebas se hayan realizado en los términos que la publicación sugiere. En términos generales, un estudio serio sobre un producto de consumo debería poder rastrearse hasta su fuente: quién lo hizo, cuándo, con qué muestras, bajo qué criterios y dónde se publicaron los resultados completos. También debería permitir distinguir entre cumplir una norma, obtener una buena calificación en un rubro específico y ser declarado, sin más, el mejor entre todos. Son cosas distintas, y mezclarlas puede llevar a conclusiones exageradas. Por eso, antes de cambiar de marca o de recomendar una como ganadora absoluta, vale la pena buscar el documento original en los canales oficiales y revisar si realmente existe, si sigue vigente y si dice lo que la publicación viral asegura que dice. Si el rastro se pierde entre capturas, reenvíos y titulares sin enlace, la señal de alerta ya está ahí.\n\nLa lección de fondo va más allá del agua embotellada. Vivimos rodeados de rankings, listas de mejores y peores, y advertencias que se comparten con buena intención, pero la buena intención no sustituye a la evidencia. Esto no quiere decir que las marcas mencionadas sean buenas o malas, ni que haya que desconfiar de todo lo que se lee en internet; quiere decir, simplemente, que nadie debería dar por hecho un veredicto que la autoridad citada no ha publicado. Mientras no exista un estudio oficial que respalde esa afirmación, lo más honesto es tratarla como lo que es: una nota viral sin sustento comprobable. Y la próxima vez que una publicación prometa revelar, de una vez por todas, cuál es la mejor agua, quizá la pregunta más útil no sea qué marca ganó, sino dónde está el estudio que lo demuestra."
+    "resumen": "Seguro te ha pasado: abres tus redes, ves una publicación que asegura que una autoridad ya analizó las marcas que compras todos los días y que tres de ellas salieron como las mejores, y por un momento sientes que por fin alguien resolvió una duda cotidiana. Eso es justamente lo que ocurre con una nota que circula desde hace algún tiempo y que afirma que la Procuraduría Federal del Consumidor, la Profeco, estudió diversas marcas de agua embotellada y encontró que Bonafont, Ciel y Epura obtuvieron los mejores resultados en pruebas microbiológicas y físico-químicas. Suena convincente, trae nombres conocidos y promete una respuesta sencilla a una pregunta que muchas familias se hacen al llenar el garrafón o elegir una botella. El problema, y es un problema importante, es que no existe ningún documento oficial que respalde esa información. Dicho de otro modo: la afirmación viaja de pantalla en pantalla, pero el estudio que supuestamente la sostiene no aparece.\n\nLa historia se vuelve más interesante cuando uno se pregunta por qué este tipo de publicaciones se comparten tan rápido. El agua no es un producto cualquiera: se bebe a diario, se ofrece a los niños, se lleva al trabajo y forma parte de decisiones de salud que a veces tomamos casi en automático. Cuando una nota promete decirnos cuál es la mejor opción, toca una preocupación real. Además, invocar a la Profeco le da un aire de autoridad, porque en general la gente asocia a esa institución con estudios comparativos y con la defensa de los consumidores frente a productos que no cumplen lo que prometen. Ese prestigio, sin embargo, también puede ser usado como atajo: basta mencionar el nombre de una dependencia conocida para que un mensaje parezca verificado, aunque nadie haya mostrado el documento, la fecha del análisis, las marcas comparadas ni la metodología empleada. Sin esos elementos, lo que queda no es una conclusión comprobable, sino una frase atractiva que se repite.\n\nAquí conviene detenerse en una distinción sencilla pero poderosa: que una nota sea viral no significa que sea verdadera, y que mencione pruebas microbiológicas y físico-químicas no significa que esas pruebas se hayan realizado en los términos que la publicación sugiere. En términos generales, un estudio serio sobre un producto de consumo debería poder rastrearse hasta su fuente: quién lo hizo, cuándo, con qué muestras, bajo qué criterios y dónde se publicaron los resultados completos. También debería permitir distinguir entre cumplir una norma, obtener una buena calificación en un rubro específico y ser declarado, sin más, el mejor entre todos. Son cosas distintas, y mezclarlas puede llevar a conclusiones exageradas. Por eso, antes de cambiar de marca o de recomendar una como ganadora absoluta, vale la pena buscar el documento original en los canales oficiales y revisar si realmente existe, si sigue vigente y si dice lo que la publicación viral asegura que dice. Si el rastro se pierde entre capturas, reenvíos y titulares sin enlace, la señal de alerta ya está ahí.\n\nLa lección de fondo va más allá del agua embotellada. Vivimos rodeados de rankings, listas de mejores y peores, y advertencias que se comparten con buena intención, pero la buena intención no sustituye a la evidencia. Esto no quiere decir que las marcas mencionadas sean buenas o malas, ni que haya que desconfiar de todo lo que se lee en internet; quiere decir, simplemente, que nadie debería dar por hecho un veredicto que la autoridad citada no ha publicado. Mientras no exista un estudio oficial que respalde esa afirmación, lo más honesto es tratarla como lo que es: una nota viral sin sustento comprobable. Y la próxima vez que una publicación prometa revelar, de una vez por todas, cuál es la mejor agua, quizá la pregunta más útil no sea qué marca ganó, sino dónde está el estudio que lo demuestra.",
+    "title_en": "A viral note says that Bonafont, Cyel and Epura are best bottled waters, according to Profesus. The problem is that there are no studies about this.",
+    "summary_en": "A note that Profesus has been using networks for some time and has been an analysis of different forms of bottled water and found that Bonafont, Cyel and Epura have had better results in microbiological and physical-chemical testing. A problem, however, was that there was no official document to support that information. What does exist is a studio...",
+    "resumen_en": "I'm sure this happened to you: you open up your networks, you see a publication that says that an authority already analysed the brands you buy every day and that three of them came out as best, and for a moment you feel that at last someone solved a daily doubt. That's exactly what happened with a note that has been circulating for some time and that says that the Federal Consumer Prosecutor's Office, La Profeso, studied several brands of bottled water and found that Bonafont, ciel and Epura have been best performing in microbiological and physical-chemical testing. It sounds convincing, brings known names and promises a simple answer to a question that many families are asked by filling up the tick or choosing a bottle. The problem, and an important problem, was that there was no official document to support that information. To put it another way: the statement travels from screen to screen, but the study that supposedly holds it doesn't appear.\n\nThe story gets more interesting when you wonder why these kind of publications are shared so quickly. Water isn't anything: it's drink daily, it's offered to children, it's put to work and it's part of health decisions we sometimes make about automatic. When a note promises to tell us what's best, it's a real concern. Moreover, invoking the Prophet gives him an air of authority, as people generally associate that institution with comparative studies and with consumer defence with products that do not fulfill what they promise. That prestige, however, can also be used as a shortcut: it's enough to mention the name of a known unit so that a message looks checked, even if nobody's shown the document, date of analysis, comparative trademarks and methodology. Without these elements, what remains isn't a verifiable conclusion but an attractive and repeated phrase.\n\nHere we have to stop at a simple but powerful distinction: that a note is viral does not mean that it's true and that it mentions microbiological and physical-chemical evidence does not mean that these tests have been performed as suggested by the publication. Overall, a serious study of a consumer product should be able to track to its source: who did so, when, with what samples, under what criteria and where complete results were published. It should also allow for a distinction between compliance with a rule, good qualification at a specific level and a declaration of best among all. They are different things and mingle them can lead to exaggerated conclusions. That's why, before you change your brand or recommend an absolute winner, it's worth looking for the original document on official channels and check if it really exists, if it's still valid and if it says what the viral publication says. If the track gets lost between catches, shipments and unlinked headlines, the alert sign's already there.\n\nThe background lesson goes beyond bottled water. We live surrounded by rankings, lists of best and worse, and warnings that are shared with good intention, but good intention does not replace evidence. That does not mean that the above-mentioned trademarks are good or bad and that we have to mistrust anything that's been read online and that means simply that no one should have a verdict that the above-mentioned authority has not published. Until there's an official study to back that statement, what's most honest about it as what it's about: a viral note with no justifiable maintenance. And the next time a publication promise to reveal, once and for all, what's best water, perhaps the most useful question isn't what brand she's earned, but where's the studio that shows that."
   },
   {
     "title": "Navidad en El Palacio de Hierro: cuatro experiencias que vale la pena vivir en CDMX",
@@ -77,7 +496,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 10:01",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/13/6b1ebe076387a.jpeg",
-    "resumen": "Hay planes de diciembre que se disfrutan corriendo, entre compras, pendientes y listas interminables, y hay otros que invitan justamente a lo contrario: bajar el ritmo, mirar las luces con calma y compartir el momento con la familia o los amigos. Esa es la apuesta de El Palacio de Hierro para esta Navidad 2026 en la Ciudad de México, bajo el concepto ¡Por Fin es Navidad!, con cuatro experiencias repartidas entre sus establecimientos de Perisur, Centro y Polanco. La propuesta mezcla una villa navideña con chocolate caliente, un paseo en un pequeño tren, escaparates de fantasía, un árbol adornado con cristales y escenarios pensados para tomarse fotografías. Más que una sola visita, la idea puede leerse como un itinerario que empieza en el sur de la capital, continúa por las calles del Centro Histórico y termina en Polanco, con una personalidad distinta en cada parada y una manera diferente de despertar la ilusión de la temporada.\n\nLa primera parada lleva a Perisur, donde el Mercado de Navidad, disponible hasta el 24 de diciembre, recrea la atmósfera de una villa navideña con el aroma del chocolate caliente, puestos de regalos y luces que acompañan el recorrido. Es un plan para caminar sin prisa, descubrir detalles para regalar y degustar una copa de vino caliente, mientras los niños viven su propia aventura a bordo del Expresso Palacio, un trenecito que añade diversión a la visita. En el centro del mercado, un árbol navideño se convierte en el punto de encuentro para las fotografías familiares, ese lugar donde todos se reúnen antes de seguir paseando. La escena tiene algo de postal: sabores de temporada, niños emocionados y adultos que, por un rato, dejan de pensar en la agenda para compartir una tarde entre amigos o sorprender a los pequeños de la casa. Si la Navidad a veces se siente como una carrera, este mercado propone tratarla como un paseo.\n\nLa segunda experiencia apela a una tradición que muchos capitalinos conocen bien: caminar por el Centro Histórico y detenerse frente a las vitrinas de El Palacio de Hierro Centro. La iluminación dorada de su fachada y los escaparates de temporada ofrecen una postal que reúne arquitectura, diseño y fantasía, y el paseo tiene un atractivo intergeneracional difícil de igualar. Mientras los adultos recuperan recuerdos de su infancia frente a las vitrinas, los niños descubren los detalles de una decoración que estimula su imaginación. La recomendación es sencilla y vale la pena seguirla: dedicar algunos minutos a observar cada escaparate y levantar la mirada hacia la cúpula iluminada del edificio. En una ciudad que en diciembre se mueve a toda velocidad, ese gesto tan simple de detenerse a mirar puede convertirse en el momento más navideño del día, sin necesidad de comprar nada ni de apartar lugar.\n\nEl recorrido cierra en Polanco con dos experiencias que se complementan. Por un lado, Swarovski imprime su sello a la celebración con un árbol que combina destellos, esferas, lazos verdes y el emblemático cisne de la firma, y la visita puede redondearse con una pausa en el Café Swarovski con Nespresso. Por el otro, Christmastown, The Selfie Experience, propone cambiar el papel de espectador por el de protagonista: sus ocho escenarios temáticos, entre ellos uno inspirado en la tradicional galleta de jengibre, permiten interactuar con las ambientaciones, posar frente a la cámara y crear fotografías que difícilmente podrían reproducirse en casa. Es una alternativa para una salida con amigos, una cita en pareja o una sesión fotográfica familiar, estará disponible hasta el 24 de diciembre y su acceso es gratuito, aunque los visitantes deben escanear el código QR ubicado en el lugar, consultar los horarios y reservar un espacio, sujeto a disponibilidad. Al final, la campaña insiste en una idea que atraviesa todo el recorrido: uno de los regalos más preciados de diciembre puede ser, simplemente, el tiempo que compartimos con las personas que queremos."
+    "resumen": "Hay planes de diciembre que se disfrutan corriendo, entre compras, pendientes y listas interminables, y hay otros que invitan justamente a lo contrario: bajar el ritmo, mirar las luces con calma y compartir el momento con la familia o los amigos. Esa es la apuesta de El Palacio de Hierro para esta Navidad 2026 en la Ciudad de México, bajo el concepto ¡Por Fin es Navidad!, con cuatro experiencias repartidas entre sus establecimientos de Perisur, Centro y Polanco. La propuesta mezcla una villa navideña con chocolate caliente, un paseo en un pequeño tren, escaparates de fantasía, un árbol adornado con cristales y escenarios pensados para tomarse fotografías. Más que una sola visita, la idea puede leerse como un itinerario que empieza en el sur de la capital, continúa por las calles del Centro Histórico y termina en Polanco, con una personalidad distinta en cada parada y una manera diferente de despertar la ilusión de la temporada.\n\nLa primera parada lleva a Perisur, donde el Mercado de Navidad, disponible hasta el 24 de diciembre, recrea la atmósfera de una villa navideña con el aroma del chocolate caliente, puestos de regalos y luces que acompañan el recorrido. Es un plan para caminar sin prisa, descubrir detalles para regalar y degustar una copa de vino caliente, mientras los niños viven su propia aventura a bordo del Expresso Palacio, un trenecito que añade diversión a la visita. En el centro del mercado, un árbol navideño se convierte en el punto de encuentro para las fotografías familiares, ese lugar donde todos se reúnen antes de seguir paseando. La escena tiene algo de postal: sabores de temporada, niños emocionados y adultos que, por un rato, dejan de pensar en la agenda para compartir una tarde entre amigos o sorprender a los pequeños de la casa. Si la Navidad a veces se siente como una carrera, este mercado propone tratarla como un paseo.\n\nLa segunda experiencia apela a una tradición que muchos capitalinos conocen bien: caminar por el Centro Histórico y detenerse frente a las vitrinas de El Palacio de Hierro Centro. La iluminación dorada de su fachada y los escaparates de temporada ofrecen una postal que reúne arquitectura, diseño y fantasía, y el paseo tiene un atractivo intergeneracional difícil de igualar. Mientras los adultos recuperan recuerdos de su infancia frente a las vitrinas, los niños descubren los detalles de una decoración que estimula su imaginación. La recomendación es sencilla y vale la pena seguirla: dedicar algunos minutos a observar cada escaparate y levantar la mirada hacia la cúpula iluminada del edificio. En una ciudad que en diciembre se mueve a toda velocidad, ese gesto tan simple de detenerse a mirar puede convertirse en el momento más navideño del día, sin necesidad de comprar nada ni de apartar lugar.\n\nEl recorrido cierra en Polanco con dos experiencias que se complementan. Por un lado, Swarovski imprime su sello a la celebración con un árbol que combina destellos, esferas, lazos verdes y el emblemático cisne de la firma, y la visita puede redondearse con una pausa en el Café Swarovski con Nespresso. Por el otro, Christmastown, The Selfie Experience, propone cambiar el papel de espectador por el de protagonista: sus ocho escenarios temáticos, entre ellos uno inspirado en la tradicional galleta de jengibre, permiten interactuar con las ambientaciones, posar frente a la cámara y crear fotografías que difícilmente podrían reproducirse en casa. Es una alternativa para una salida con amigos, una cita en pareja o una sesión fotográfica familiar, estará disponible hasta el 24 de diciembre y su acceso es gratuito, aunque los visitantes deben escanear el código QR ubicado en el lugar, consultar los horarios y reservar un espacio, sujeto a disponibilidad. Al final, la campaña insiste en una idea que atraviesa todo el recorrido: uno de los regalos más preciados de diciembre puede ser, simplemente, el tiempo que compartimos con las personas que queremos.",
+    "title_en": "Christmas at The Iron Palace: 4 experiences worth living at CDMX",
+    "summary_en": "A train ride, hot chocolate, fantasy windows and photo scenarios integrate the experiences that The Iron Palace offers to enjoy Christmas with families.",
+    "resumen_en": "There are December plans that are enjoyed running, between purchases, endless earrings and lists, and there are others that invite just the opposite: slow down, look at lights calmly and share the moment with family or friends. That's The Iron Palace's bet for this Christmas 2026 in Mexico City, under the concept \"Fin es Christmas!\" with four experiences spread among its establishments in Perisur, Center and Polanco. The proposal mixes a Christmas villa with hot chocolate, a walk in a small train, fantasy windows, a tree decorated with glass and scenarios designed to take photographs. More than a single visit, the idea can be read as an itinerary that begins in the south of the capital, continues through the streets of the historic centre and ends at Polanco with a different personality at each stop and a different way to awaken the illusion of the season.\n\nThe first stop leads to Perisur, where the Christmas Market, available until 24 December, recreates the atmosphere of a Christmas villa with the smell of hot chocolate, gift jobs and lights accompanying the tour. It's a plan to walk quickly, discover details to give and taste a hot glass of wine while children have their own adventure on board the Expresso Palacio, a 3-something that adds fun to the visit. At the centre of the market, a Christmas tree becomes a meeting place for family photographs, that place where they all get together before they continue to walk. The scene has some postcard: seasonal flavors, excited children and adults who, for a while, stop thinking about the schedule to share an afternoon with friends or surprise the little ones at home. If Christmas sometimes feels as a race, this market propose to treat it as a ride.\n\nThe second experience appeals to a tradition that many capitalists know well: to walk through the historic centre and to stop at the matchboards of The Iron Palace Center. The golden light of its façade and season windows offer a postcard that gathers architecture, design and fantasy and the ride has an intergenerational appeal difficult to match. While adults regains memories of their childhood versus their mats, children discover the details of a decoration that stimulates their imagination. The recommendation is simple and worth following: dedicated a few minutes to monitoring every window and looking up at the light dome of the building. In a town that moves at full speed in December, that simple gesture to stop and watch can become the most Christmas moment of the day, with nothing to buy and place.\n\nThe tour closed at Polanco with two complementary experiences. On the one hand, Swarovski prints his seal to the celebration with a tree that combines lights, spheres, green ties and the iconic sign swan, and his visit can be rounded with a pause at the Swarovski Café with Nespresso. On the other hand, Christmas, The Selfie Experience, propose to change the role of a spectator to that of a leading character: its eight thematic scenarios, among them one inspired by the traditional ginger cookie, allow us to interplay with the environments, put up with the camera and create photographs that could hardly be performed at home. It's an alternative for an outing with friends, a date with partners or a family photo session, will be available until 24 December and its access is free, but visitors have to scour the QR code at the place, check the schedules and book a space, subject to availability. At the end, the campaign insists on an idea that goes through the whole course: one of the most precious gifts of December can be simply the time we share with the people we love."
   },
   {
     "title": "MAJA Sportswear inicia su expansión internacional en Guatemala y apunta a EU en 2027",
@@ -87,7 +509,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-13 10:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/13/6b1eae1f85e30.jpeg",
-    "resumen": "Una marca mexicana nacida de la pesca deportiva acaba de dar el paso que muchas empresas sueñan y pocas se atreven a dar tan pronto: salir del país. MAJA Sportswear, firma de ropa outdoor fundada en Sinaloa, inauguró el pasado 10 de diciembre su primera tienda internacional en Ciudad de Guatemala, y ya tiene la mira puesta en un reto todavía mayor, porque contempla ingresar al mercado de Estados Unidos en 2027. El movimiento no llega en un momento de pausa, sino en plena aceleración: la compañía prevé cerrar 2026 con 150 establecimientos en México, un crecimiento de 42.8% respecto a como empezó el año.\n\nLa llegada a Guatemala no fue una ocurrencia de último minuto. Según explicó Sebastián de Nicolás, director de Expansión de la compañía, la incursión en Centroamérica es resultado de más de dos años de investigación de mercado. Antes de abrir una puerta física, MAJA ya vendía prendas a consumidores guatemaltecos mediante su plataforma de comercio electrónico, y esa experiencia le permitió identificar una demanda que ahora busca atender cara a cara. La nueva tienda está en la plaza comercial Deka 14, tiene 280 metros cuadrados en dos plantas y reúne sus colecciones de ropa y accesorios, además de una terraza y el Café Cueva MAJA, un formato que mezcla la compra con espacios de convivencia. La operación incluye también una tienda en línea con cobertura nacional en Guatemala. Y hay una decisión de fondo: replicará su modelo de establecimientos propios, sin distribuidores ni mayoristas, para mantener el control sobre la comercialización y el servicio al cliente.\n\nEse espíritu tiene raíces concretas. La firma inició 2026 con 105 establecimientos y proyecta concluir diciembre con 150, tras sumar 45 aperturas, y la siguiente semana inaugurará una tienda al sur de la Ciudad de México. Apenas en noviembre de 2025 había alcanzado las 100 tiendas, con una sucursal en Cabo San Lucas, Baja California Sur, y presencia en los 32 estados de la República. El contraste con sus orígenes es enorme. José Ignacio de Nicolás, fundador y CEO, recordó que el negocio surgió de su afición por la pesca deportiva y de la necesidad de prendas diseñadas para esa actividad. La empresa recibió su primer embarque en febrero de 2021 y al principio pensaba vender mediante distribuidores; sin embargo, abrir un establecimiento en Galerías Mazatlán, durante la pandemia, modificó el rumbo. El catálogo también se ensanchó: de la pesca y la playa pasó al senderismo, el ciclismo y el athleisure, que combina prendas deportivas con vestimenta cotidiana.\n\nCon esa base, Estados Unidos aparece como el siguiente examen. Parte del posicionamiento de MAJA se ha construido con colaboraciones con figuras del deporte y marcas de actividades al aire libre, entre ellas colecciones con Sergio “Checo” Pérez y con Jeep. También obtuvo exposición internacional orgánica cuando el atleta jamaicano Usain Bolt compartió en redes imágenes de una jornada de pesca con prendas adquiridas en Los Cabos. A eso se suma una alianza con National Geographic, junto al actor mexicano Diego Luna, anunciada en diciembre de 2026 para promover la exploración y el contacto con la naturaleza. Para 2027, la prioridad será su primera tienda en Estados Unidos, donde competirá con compañías especializadas que cuentan con redes internacionales. Todavía no se ha informado en qué ciudad iniciará, cuánto capital destinará ni cuántas tiendas abrirá fuera de México. Por eso Guatemala importa tanto: será su primer referente operativo en el extranjero y permitirá evaluar la aceptación de las colecciones, las ventas y la capacidad de replicar su modelo en otros mercados."
+    "resumen": "Una marca mexicana nacida de la pesca deportiva acaba de dar el paso que muchas empresas sueñan y pocas se atreven a dar tan pronto: salir del país. MAJA Sportswear, firma de ropa outdoor fundada en Sinaloa, inauguró el pasado 10 de diciembre su primera tienda internacional en Ciudad de Guatemala, y ya tiene la mira puesta en un reto todavía mayor, porque contempla ingresar al mercado de Estados Unidos en 2027. El movimiento no llega en un momento de pausa, sino en plena aceleración: la compañía prevé cerrar 2026 con 150 establecimientos en México, un crecimiento de 42.8% respecto a como empezó el año.\n\nLa llegada a Guatemala no fue una ocurrencia de último minuto. Según explicó Sebastián de Nicolás, director de Expansión de la compañía, la incursión en Centroamérica es resultado de más de dos años de investigación de mercado. Antes de abrir una puerta física, MAJA ya vendía prendas a consumidores guatemaltecos mediante su plataforma de comercio electrónico, y esa experiencia le permitió identificar una demanda que ahora busca atender cara a cara. La nueva tienda está en la plaza comercial Deka 14, tiene 280 metros cuadrados en dos plantas y reúne sus colecciones de ropa y accesorios, además de una terraza y el Café Cueva MAJA, un formato que mezcla la compra con espacios de convivencia. La operación incluye también una tienda en línea con cobertura nacional en Guatemala. Y hay una decisión de fondo: replicará su modelo de establecimientos propios, sin distribuidores ni mayoristas, para mantener el control sobre la comercialización y el servicio al cliente.\n\nEse espíritu tiene raíces concretas. La firma inició 2026 con 105 establecimientos y proyecta concluir diciembre con 150, tras sumar 45 aperturas, y la siguiente semana inaugurará una tienda al sur de la Ciudad de México. Apenas en noviembre de 2025 había alcanzado las 100 tiendas, con una sucursal en Cabo San Lucas, Baja California Sur, y presencia en los 32 estados de la República. El contraste con sus orígenes es enorme. José Ignacio de Nicolás, fundador y CEO, recordó que el negocio surgió de su afición por la pesca deportiva y de la necesidad de prendas diseñadas para esa actividad. La empresa recibió su primer embarque en febrero de 2021 y al principio pensaba vender mediante distribuidores; sin embargo, abrir un establecimiento en Galerías Mazatlán, durante la pandemia, modificó el rumbo. El catálogo también se ensanchó: de la pesca y la playa pasó al senderismo, el ciclismo y el athleisure, que combina prendas deportivas con vestimenta cotidiana.\n\nCon esa base, Estados Unidos aparece como el siguiente examen. Parte del posicionamiento de MAJA se ha construido con colaboraciones con figuras del deporte y marcas de actividades al aire libre, entre ellas colecciones con Sergio “Checo” Pérez y con Jeep. También obtuvo exposición internacional orgánica cuando el atleta jamaicano Usain Bolt compartió en redes imágenes de una jornada de pesca con prendas adquiridas en Los Cabos. A eso se suma una alianza con National Geographic, junto al actor mexicano Diego Luna, anunciada en diciembre de 2026 para promover la exploración y el contacto con la naturaleza. Para 2027, la prioridad será su primera tienda en Estados Unidos, donde competirá con compañías especializadas que cuentan con redes internacionales. Todavía no se ha informado en qué ciudad iniciará, cuánto capital destinará ni cuántas tiendas abrirá fuera de México. Por eso Guatemala importa tanto: será su primer referente operativo en el extranjero y permitirá evaluar la aceptación de las colecciones, las ventas y la capacidad de replicar su modelo en otros mercados.",
+    "title_en": "MAJA Sportsweet starts its international expansion in Guatemala and points to the US in 2027",
+    "summary_en": "MAJA Sportsweet opened his first international tent in Guatemala, plans to get to the U.S. by 2027 and plans to close this year with 150 establishments on Mexican territory.",
+    "resumen_en": "A Mexican brand born from sports fishing has just been passing through as many companies dream and few dare to give as soon as they leave the country. MAJA Sportsweet, an outdoor clothing firm founded at Sinaloa, launched its first international tent in Guatemala City on 10 December and looks at an even bigger challenge as it aims to get into the U.S. market by 2027. The movement does not come at a time of pause but at full acceleration: the company plans to close 2026 with 150 establishments in Mexico, an increase of 42.8% as the year began.\n\nThe arrival in Guatemala was no last minute event. According to Sebastian de Nicolás, Director of Expansion of the company, the incursion into Central America results from more than two years of market research. Before opening a physical door, MAJA had been selling clothing to Guatemalan consumers through its electronic commerce platform and that experience had allowed her to identify a demand that she was currently looking to meet face to face. The new tent is at the Deka 14 commercial square, with 280 square metres on two floors and gathers its collection of clothing and accessories as well as a terrace and the Café Cueva MAJA, a format that mixes purchase with living spaces. The operation also includes an online tent with national coverage in Guatemala. And there's a bottom line decision: it will replicate its own model of establishments with no distributors or wholesalers to maintain control about marketing and customer service.\n\nThat spirit has concrete roots. The firm started 2026 with 105 establishments and plans to end with 150 December after 45 openings and will open a tent south of Mexico City next week. Just as soon as November 2025 she had reached 100 stores with a branch in Cabo San Lucas, Baja California Sur and a presence in 32 states of the Republic. The contrast with its origins is huge. José Ignacio de Nicolás, founder and CEO, recalled that the business came from his hobby for sports fishing and his need for clothing designed for that activity. The company received its first boarding in February 2021 and at first intended to sell through distributors, however, to open an establishment at Galerías Mazatlan, during the pandemic, modified its course. The catalogue also widened: from fishing and beach to hiking, biking and atleisure, which combines sports and daily wear.\n\nOn that basis, the U.S. appears as the next review. Some of MAJA's positioning has been built with collaborations with sports figures and outdoor activity brands, including collections with Sergio \"Czech\" Pérez and with Jeep. He also obtained an international organic exposure while the Jamaican athlete Usain Bolt shared with his networks images of a fishing day with clothing acquired at Los Cabos. To this an alliance with National Geographic, with Mexican actor Diego Luna, announced in December 2026 to promote exploration and contact with nature. By 2027, the priority will be his first tent in the U.S., where he will compete with specialized companies with international networks. What town will start, how much capital will be dedicated and how many shops will be open outside of Mexico have yet to be reported. That's why Guatemala matters so much: it will be its first operating reference abroad and will allow us to evaluate the acceptance of collections, sales and the ability to replicate its model in other markets."
   },
   {
     "title": "SSC rescata a 82 tortugas en empresa de paquetería; investigan su procedencia",
@@ -97,7 +522,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Salud",
     "date": "2026-12-13 09:57",
     "image": "https://www.eluniversal.com.mx/resizer/v2/SSQIFX25FZANTKMOHIV3EJWN54.jpg?auth=abd1c7e0b0c1f9dbc20d6c9d6779693e6f2bcd95c48eb9da68c3baa00f57d0eb&smart=true&width=500",
-    "resumen": "Ochenta y dos tortugas aparecieron donde nadie espera encontrar vida silvestre: dentro de paquetes, en una empresa de paquetería de la alcaldía Venustiano Carranza, en la Ciudad de México. Elementos de la Secretaría de Seguridad Ciudadana rescataron a los ejemplares, que fueron localizados en tres paquetes y presentaban condiciones de salud delicadas, mientras las autoridades investigan su procedencia. La escena, por sí sola, ya dice mucho: animales vivos reducidos a mercancía, encerrados en cajas pensadas para objetos, en medio del flujo cotidiano de envíos que cruza la capital todos los días. Que el hallazgo haya ocurrido en una paquetería también plantea preguntas incómodas sobre cómo se mueve el comercio ilegal de fauna, qué tan fácil resulta esconderlo entre envíos ordinarios y cuántos casos similares podrían pasar inadvertidos si nadie revisa, sospecha o da aviso a tiempo.\n\nPor ahora, lo que se sabe es limitado y conviene no rellenar los huecos con suposiciones. Se trata de 82 ejemplares, localizados en tres paquetes, en una empresa de paquetería ubicada en Venustiano Carranza, y su estado de salud era delicado al momento del rescate. La procedencia está bajo investigación, lo que significa que todavía deberá aclararse de dónde venían, hacia dónde iban y quiénes estaban detrás del envío. Esa parte es clave, porque en este tipo de casos el rescate es apenas el primer paso: sin identificar la ruta y a los responsables, el riesgo es que la misma red vuelva a intentarlo con otros animales, por otra paquetería o por otro camino. También será importante saber qué especie o especies son, si cuentan con protección especial y qué destino les espera tras recibir atención, porque no todos los animales rescatados pueden regresar de inmediato a un hábitat natural, y menos si llegaron debilitados después de un traslado inadecuado.\n\nEl contexto general ayuda a entender por qué un hallazgo así preocupa tanto. En México, como en muchos países, la captura, el transporte y la venta de vida silvestre sin autorización están regulados, y numerosas especies de tortugas enfrentan presiones por la pérdida de hábitat, la contaminación y la extracción para el comercio de mascotas o para otros usos. Las tortugas suelen parecer animales resistentes, capaces de aguantar largos periodos sin comer, pero esa imagen engaña: en un encierro sin ventilación adecuada, sin agua, con temperaturas extremas, hacinadas y sometidas al movimiento de un traslado, pueden deshidratarse, estresarse, lesionarse o enfermar en poco tiempo. Además, cuando se juntan muchos ejemplares en un espacio reducido, cualquier infección puede propagarse con rapidez. Por eso, tras un rescate así, lo habitual en general es una valoración veterinaria, hidratación y cuidados básicos, y un periodo de observación antes de decidir su destino, ya sea en un centro especializado, en un espacio de resguardo o, cuando sea viable y seguro, en su entorno natural.\n\nEste caso también deja una lección sobre la vigilancia cotidiana. Las empresas de paquetería mueven a diario enormes volúmenes de cajas y sobres, y esa normalidad puede convertirse en camuflaje para quienes trafican con animales. Detectar un envío irregular exige protocolos, capacitación del personal y canales claros para reportar sospechas, además de coordinación con autoridades ambientales y de seguridad. Para la ciudadanía, la recomendación general es no comprar fauna silvestre de origen dudoso, no asumir que una tortuga pequeña es un juguete inofensivo y reportar cualquier venta o traslado sospechoso, porque detrás de cada compra puede haber captura ilegal y sufrimiento animal. Mientras la investigación avanza, lo inmediato es que 82 tortugas que viajaban ocultas en tres paquetes ya no siguen hacia un destino desconocido. Su recuperación dependerá de la atención que reciban ahora, y esclarecer su procedencia dirá si este rescate fue un hecho aislado o la punta visible de una red más amplia que opera a plena luz, entre cajas, etiquetas y rutas de reparto."
+    "resumen": "Ochenta y dos tortugas aparecieron donde nadie espera encontrar vida silvestre: dentro de paquetes, en una empresa de paquetería de la alcaldía Venustiano Carranza, en la Ciudad de México. Elementos de la Secretaría de Seguridad Ciudadana rescataron a los ejemplares, que fueron localizados en tres paquetes y presentaban condiciones de salud delicadas, mientras las autoridades investigan su procedencia. La escena, por sí sola, ya dice mucho: animales vivos reducidos a mercancía, encerrados en cajas pensadas para objetos, en medio del flujo cotidiano de envíos que cruza la capital todos los días. Que el hallazgo haya ocurrido en una paquetería también plantea preguntas incómodas sobre cómo se mueve el comercio ilegal de fauna, qué tan fácil resulta esconderlo entre envíos ordinarios y cuántos casos similares podrían pasar inadvertidos si nadie revisa, sospecha o da aviso a tiempo.\n\nPor ahora, lo que se sabe es limitado y conviene no rellenar los huecos con suposiciones. Se trata de 82 ejemplares, localizados en tres paquetes, en una empresa de paquetería ubicada en Venustiano Carranza, y su estado de salud era delicado al momento del rescate. La procedencia está bajo investigación, lo que significa que todavía deberá aclararse de dónde venían, hacia dónde iban y quiénes estaban detrás del envío. Esa parte es clave, porque en este tipo de casos el rescate es apenas el primer paso: sin identificar la ruta y a los responsables, el riesgo es que la misma red vuelva a intentarlo con otros animales, por otra paquetería o por otro camino. También será importante saber qué especie o especies son, si cuentan con protección especial y qué destino les espera tras recibir atención, porque no todos los animales rescatados pueden regresar de inmediato a un hábitat natural, y menos si llegaron debilitados después de un traslado inadecuado.\n\nEl contexto general ayuda a entender por qué un hallazgo así preocupa tanto. En México, como en muchos países, la captura, el transporte y la venta de vida silvestre sin autorización están regulados, y numerosas especies de tortugas enfrentan presiones por la pérdida de hábitat, la contaminación y la extracción para el comercio de mascotas o para otros usos. Las tortugas suelen parecer animales resistentes, capaces de aguantar largos periodos sin comer, pero esa imagen engaña: en un encierro sin ventilación adecuada, sin agua, con temperaturas extremas, hacinadas y sometidas al movimiento de un traslado, pueden deshidratarse, estresarse, lesionarse o enfermar en poco tiempo. Además, cuando se juntan muchos ejemplares en un espacio reducido, cualquier infección puede propagarse con rapidez. Por eso, tras un rescate así, lo habitual en general es una valoración veterinaria, hidratación y cuidados básicos, y un periodo de observación antes de decidir su destino, ya sea en un centro especializado, en un espacio de resguardo o, cuando sea viable y seguro, en su entorno natural.\n\nEste caso también deja una lección sobre la vigilancia cotidiana. Las empresas de paquetería mueven a diario enormes volúmenes de cajas y sobres, y esa normalidad puede convertirse en camuflaje para quienes trafican con animales. Detectar un envío irregular exige protocolos, capacitación del personal y canales claros para reportar sospechas, además de coordinación con autoridades ambientales y de seguridad. Para la ciudadanía, la recomendación general es no comprar fauna silvestre de origen dudoso, no asumir que una tortuga pequeña es un juguete inofensivo y reportar cualquier venta o traslado sospechoso, porque detrás de cada compra puede haber captura ilegal y sufrimiento animal. Mientras la investigación avanza, lo inmediato es que 82 tortugas que viajaban ocultas en tres paquetes ya no siguen hacia un destino desconocido. Su recuperación dependerá de la atención que reciban ahora, y esclarecer su procedencia dirá si este rescate fue un hecho aislado o la punta visible de una red más amplia que opera a plena luz, entre cajas, etiquetas y rutas de reparto.",
+    "title_en": "SSC rescue 82 turtles at paqueteria company and investigate their provenance",
+    "summary_en": "The copies were found in three packages at the town hall Venustiano Carranza and had sensitive health conditions",
+    "resumen_en": "Eighty-two turtles appeared where nobody expects to find wild life: inside parcels, at a paqueteria company at the town hall Venustiano Carranza, Mexico City. The copies were rescued by elements of the Civil Security Secretariat and found in three packages and have sensitive health conditions while the authorities investigate their provenance. The scene, by itself, already says a great deal: living animals reduced to merchandise, locked up in boxes designed for objects, amidst the daily flow of shipments that crosses the capital every day. That the finding happened at a pitcheteria also raises uncomfortable questions about how illegal wildlife trade moves, how easy it's to hide between regular shipments and how many similar cases could pass unnoticed if nobody checks, suspects or gives notice in time.\n\nFor now, what we know is limited and we should not complete the gaps with assumptions. They are 82 copies, located in three packages, at a paqueteria company located at Venustiano Carranza and their state of health was delicate at the time of the rescue. Provenance is under investigation, meaning that it will still have to be clarified from where they came from, where they were going and who were after them. That's a key part, because rescue is only the first step in this type of case: without identifying the path and those responsible, the risk is that the same network will once again try with other animals, by another parcel or by another way. It will also be important to know what species or species they are, if they have special protection and what destination they have after care, because not all rescued animals can come back to a natural habitat at once, and less if they have been weakened after an inappropriate move.\n\nThe general context helps to understand why such a finding concerns so much. In Mexico, as in many countries, unauthorized wildlife capture, transport and sale are regulated and numerous turtle species face pressures from habitat loss, pollution and extraction for pet trade or other uses. Tortoises often appear to be resilient animals, capable of undergoing long periods without eating, but that image cheats: in an unventilated, water-free, with extreme temperatures, and with the movement of a move, they can be dehydrated, stressed, damaged or ill soon. Also, when many copies are assembled into a reduced space, any infection can spread quickly. That's why after a rescue as a whole, the usual thing is a veterinary valuation, hydration and basic care and an observation period before deciding its destination, whether at a specialized centre, at a care space or, where feasible and secure, at its natural environment.\n\nThe case also leaves a lesson about daily monitoring. The parcel companies move huge volumes of boxes and envelopes every day and that normality can become camouflage for those who trade with animals. Detecting an irregular shipment requires protocols, training of personnel and clear channels to report suspicions and co-ordination with environmental and security authorities. To the public, the general recommendation is to avoid buying wild fauna of dubious origin, to assume that a small turtle is an harmless toy and to report any suspicious sale or transfer, because after each purchase there may be illegal capture and animal suffering. While research goes forward, the immediate thing is that 82 turtles that were travelling hidden in three packages are no longer following an unknown destination. Your recovery will depend on how much care you get now and clarifying your provenance will say if this rescue was an isolated fact or the visible end of a wider network that operates in full light, between boxes, labels and distribution routes."
   },
   {
     "title": "Cancillería descarta mexicanos heridos tras explosión en Serbia; embajada se mantiene alerta",
@@ -107,18 +535,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-13 09:55",
     "image": "https://www.eluniversal.com.mx/resizer/v2/LVZLPMP57BCKNMBQXFVARICNXQ.jpg?auth=1bfd3c9701b4a837f931fea0149e6fde1f627fbfafefcaa21e92d87800430214&smart=true&width=500",
-    "resumen": "La noticia que llega desde Serbia es de esas que, antes que cualquier otra cosa, obligan a hacer una pregunta inmediata en México: ¿hay connacionales entre las personas afectadas? La respuesta oficial, hasta el momento, trae un respiro en medio de una jornada marcada por la tragedia. La Cancillería descartó que haya mexicanos heridos tras la explosión registrada en ese país europeo y confirmó que la embajada de México se mantiene alerta, siguiendo de cerca lo que ocurra y atenta a cualquier reporte que pudiera cambiar el panorama. No es un detalle menor: en situaciones así, la primera información suele ser fragmentaria, las cifras se mueven conforme avanzan las labores de emergencia y las autoridades locales van confirmando identidades, por lo que el seguimiento diplomático se vuelve la vía más confiable para las familias que, desde lejos, esperan saber si algún ser querido que viaja, estudia o vive fuera del país se encuentra bien.\n\nJunto con ese parte de tranquilidad para México, la Secretaría de Relaciones Exteriores expresó su solidaridad con el pueblo serbio y envió condolencias a las familias de las personas fallecidas. Es el gesto que corresponde cuando una comunidad enfrenta una pérdida repentina y violenta: reconocer el dolor ajeno, acompañar aunque sea a la distancia y dejar claro que, más allá de los comunicados, hay una relación entre países que también se mide en estos momentos. Para quienes leen la noticia desde México, el mensaje tiene dos lecturas que conviven sin contradecirse: por un lado, la certeza de que, según la información disponible, ningún mexicano resultó herido; por el otro, la conciencia de que detrás del titular hay familias serbias que hoy enfrentan una ausencia irreparable, y que la empatía no debería depender de la nacionalidad de las víctimas.\n\nQue la embajada se mantenga alerta significa, en términos generales, que la representación diplomática sigue el caso de forma activa: mantiene contacto con las autoridades locales, revisa si aparece algún reporte que involucre a ciudadanos mexicanos y está lista para brindar asistencia consular si alguien la necesita. Ese es, de fondo, el trabajo silencioso de la diplomacia consular en cualquier emergencia en el extranjero, ya sea un accidente, un desastre natural o un hecho violento: verificar, acompañar, orientar a las familias y servir de puente entre dos gobiernos cuando cada minuto cuenta. Por eso, cuando ocurre una tragedia lejos de casa, la recomendación habitual para quienes se encuentran en el país afectado es mantenerse informados por canales oficiales, seguir las indicaciones de las autoridades locales y, ante cualquier duda, acercarse a la representación de su país, que es la instancia encargada de apoyarlos.\n\nPor ahora, el dato central se mantiene firme y es el que más importa para la audiencia mexicana: no hay mexicanos heridos, de acuerdo con la Cancillería. Aun así, la propia condición de alerta de la embajada recuerda que este tipo de historias se siguen escribiendo durante horas, conforme las autoridades serbias avanzan en sus investigaciones y en la atención a las personas afectadas. Mientras tanto, queda la imagen de un país que, desde el otro lado del Atlántico, mira hacia Serbia con preocupación y con respeto, y la de una comunidad internacional que vuelve a comprobar lo frágil que puede ser la normalidad cuando una explosión irrumpe sin aviso. Seguir la información oficial, sin caer en rumores, será clave en las próximas horas tanto para confirmar que la situación de los mexicanos no cambia como para conocer, con la seriedad que merece, el alcance real de lo ocurrido."
-  },
-  {
-    "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy jueves 13 de diciembre: afectaciones en Paseo de la Reforma por carrera ROCK & ROLL",
-    "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-jueves-13-de-diciembre/",
-    "category": "Nación",
-    "date": "2026-12-13 09:55",
-    "image": "https://www.infobae.com/resizer/v2/SMA3I44PSJGPXHZJCTAHIVCSDU.jpg?auth=0be2737ddee523e0a7a91454fa36e305aced8aefed078e27a579f133829da1f1&smart=true&width=1920&height=1080",
-    "summary_en": "Keep up with real-time information about occurring in the Valle de México",
-    "resumen": "Salir a la calle en la Ciudad de México este 13 de diciembre exige algo más que prender el auto o bajar al andén: exige revisar el mapa antes de dar el primer paso. La jornada viene cargada de afectaciones viales en distintos puntos del Valle de México, entre bloqueos, accidentes y manifestaciones que se van reportando en tiempo real, y a eso se suma un evento que por sí solo basta para reconfigurar la circulación en una de las zonas más transitadas de la capital: la carrera ROCK & ROLL MARATHON CDMX, que arrancó con salida en el Auditorio Nacional y llegada en Campo Marte. El resultado es una mañana en la que Paseo de la Reforma y sus alrededores, normalmente el corazón vial y simbólico de la ciudad, se convierten también en pista para los corredores, mientras miles de automovilistas buscan cómo rodear el circuito sin perder demasiado tiempo.\n\nEl recorrido de la carrera ayuda a entender por qué el impacto se siente en tantos puntos a la vez. La ruta incluye Paseo de la Reforma, Calzada de Chivatito, Monte Elbruz, Calzada Mahatma Gandhi, Fernando Alencastre, Lamartine, Rubén Darío, Molino del Rey, avenida Parque Lira y avenida de los Compositores, un trazo que serpentea entre Chapultepec, Polanco y el área del Auditorio Nacional. Es, en buena medida, el mapa de una de las zonas más emblemáticas de la capital: avenidas anchas, museos, oficinas, hoteles y el bosque urbano más grande de la ciudad, todo conectado por vialidades que a diario cargan con buena parte del tránsito del poniente. Cuando esas calles se cierran o se reducen para dar paso a los participantes, el efecto se propaga como una onda: la circulación se concentra en las rutas vecinas, los tiempos de traslado se alargan y cualquier accidente o manifestación adicional, como los que se han ido reportando durante el día —incluido el cierre de la circulación en Calzada de Guadalupe a la altura de Eje 4 Norte—, termina de complicar un panorama ya de por sí apretado.\n\nFrente a ese escenario, las autoridades recomendaron rutas alternativas para quienes necesiten moverse por la zona: Circuito Interior, avenida Chapultepec, Gutenberg, Presidente Masaryk, Paseo de las Palmas y avenida Constituyentes. Son, en general, los corredores que suelen absorber el tránsito cuando Reforma se cierra por eventos deportivos, marchas o celebraciones, algo que la Ciudad de México conoce bien: la avenida más famosa del país funciona también como su escenario público por excelencia, y cada vez que se llena de corredores, ciclistas o manifestantes, el resto de la red vial tiene que reorganizarse. La recomendación práctica para hoy es la de siempre, pero con más razón: anticipar la salida, revisar los reportes viales en tiempo real antes de elegir ruta, considerar el transporte público cuando sea posible y armarse de paciencia si el destino queda justo en el perímetro de Chapultepec y Polanco.\n\nAl final, la jornada deja una estampa muy capitalina: de un lado, la energía de una carrera que convierte las avenidas en fiesta deportiva y reúne a participantes y espectadores en torno al Auditorio Nacional y Campo Marte; del otro, la rutina de una metrópoli enorme que no se detiene, con sus bloqueos, sus accidentes y sus manifestaciones marcando el ritmo del día en el Valle de México. Para quien tenga que cruzar la ciudad este 13 de diciembre, la información en vivo será su mejor aliada, porque en una urbe de este tamaño el tránsito puede cambiar en cuestión de minutos. Revisar antes de salir, elegir bien la ruta alterna y no subestimar los tiempos de traslado puede ser la diferencia entre llegar a tiempo o quedarse atrapado viendo pasar, desde el auto, a los corredores que hoy se adueñaron de Reforma."
+    "resumen": "La noticia que llega desde Serbia es de esas que, antes que cualquier otra cosa, obligan a hacer una pregunta inmediata en México: ¿hay connacionales entre las personas afectadas? La respuesta oficial, hasta el momento, trae un respiro en medio de una jornada marcada por la tragedia. La Cancillería descartó que haya mexicanos heridos tras la explosión registrada en ese país europeo y confirmó que la embajada de México se mantiene alerta, siguiendo de cerca lo que ocurra y atenta a cualquier reporte que pudiera cambiar el panorama. No es un detalle menor: en situaciones así, la primera información suele ser fragmentaria, las cifras se mueven conforme avanzan las labores de emergencia y las autoridades locales van confirmando identidades, por lo que el seguimiento diplomático se vuelve la vía más confiable para las familias que, desde lejos, esperan saber si algún ser querido que viaja, estudia o vive fuera del país se encuentra bien.\n\nJunto con ese parte de tranquilidad para México, la Secretaría de Relaciones Exteriores expresó su solidaridad con el pueblo serbio y envió condolencias a las familias de las personas fallecidas. Es el gesto que corresponde cuando una comunidad enfrenta una pérdida repentina y violenta: reconocer el dolor ajeno, acompañar aunque sea a la distancia y dejar claro que, más allá de los comunicados, hay una relación entre países que también se mide en estos momentos. Para quienes leen la noticia desde México, el mensaje tiene dos lecturas que conviven sin contradecirse: por un lado, la certeza de que, según la información disponible, ningún mexicano resultó herido; por el otro, la conciencia de que detrás del titular hay familias serbias que hoy enfrentan una ausencia irreparable, y que la empatía no debería depender de la nacionalidad de las víctimas.\n\nQue la embajada se mantenga alerta significa, en términos generales, que la representación diplomática sigue el caso de forma activa: mantiene contacto con las autoridades locales, revisa si aparece algún reporte que involucre a ciudadanos mexicanos y está lista para brindar asistencia consular si alguien la necesita. Ese es, de fondo, el trabajo silencioso de la diplomacia consular en cualquier emergencia en el extranjero, ya sea un accidente, un desastre natural o un hecho violento: verificar, acompañar, orientar a las familias y servir de puente entre dos gobiernos cuando cada minuto cuenta. Por eso, cuando ocurre una tragedia lejos de casa, la recomendación habitual para quienes se encuentran en el país afectado es mantenerse informados por canales oficiales, seguir las indicaciones de las autoridades locales y, ante cualquier duda, acercarse a la representación de su país, que es la instancia encargada de apoyarlos.\n\nPor ahora, el dato central se mantiene firme y es el que más importa para la audiencia mexicana: no hay mexicanos heridos, de acuerdo con la Cancillería. Aun así, la propia condición de alerta de la embajada recuerda que este tipo de historias se siguen escribiendo durante horas, conforme las autoridades serbias avanzan en sus investigaciones y en la atención a las personas afectadas. Mientras tanto, queda la imagen de un país que, desde el otro lado del Atlántico, mira hacia Serbia con preocupación y con respeto, y la de una comunidad internacional que vuelve a comprobar lo frágil que puede ser la normalidad cuando una explosión irrumpe sin aviso. Seguir la información oficial, sin caer en rumores, será clave en las próximas horas tanto para confirmar que la situación de los mexicanos no cambia como para conocer, con la seriedad que merece, el alcance real de lo ocurrido.",
+    "title_en": "Chancellery discard Mexicans wounded after explosion in Serbia and embassy remains alert",
+    "summary_en": "The SRE expressed its solidarity with the Serbian people and expressed condolences to the families of the dead",
+    "resumen_en": "The news from Serbia is about those that, first of all, require an immediate question to be asked in Mexico: are there connationals among the people affected? The official response so far brings a breath amidst a day marked by tragedy. The Chancellery ruled out that Mexicans were wounded after an explosion in that European country and confirmed that the Mexican embassy remains alert, monitoring closely what happens and monitoring any report that could change the picture. It's not a minor detail: in such situations, first information is often fragmented, figures move as emergency work advances and local authorities confirm identities, so diplomatic monitoring becomes the most reliable path for families who, from far, hope to know if some person wants to travel, study or live outside the country is well.\n\nAlong with that part of peace and quiet for Mexico, the Secretariat for Foreign Affairs expressed its solidarity with the Serbian people and sent condolences to the families of the dead. That's the gesture that goes with a community face a sudden and violent loss: to recognize the pain other people have, to accompany even at a distance and to make clear that, beyond the communications, there's a relationship between countries that are also measured at this time. For those who read the news from Mexico, the message has two intermittent readings: on the one hand, the certainty that, according to information available, no Mexican was wounded and on the other, the awareness that after the incumbent there are Serbian families currently facing an irreparable absence and that empathy should not depend on the nationality of the victims.\n\nThe fact that the embassy remains alert means, generally speaking, that diplomatic representation actively follows the case: it keeps contact with local authorities, checks if a report involving Mexican citizens appears and is ready to provide consular assistance if anyone needs it. That is, at its core, the silent work of consular diplomacy in any emergency abroad, whether an accident, a natural disaster or a violent event: to verify, accompany, guide families and serve as a bridge between two governments while every minute counts. That's why, once a tragedy takes place far from home, the usual recommendation for those living in the affected country is to keep them up to date with official channels and to follow local authorities and, after all, to come closer to their national representation, which is their body with responsibility for supporting them.\n\nFor now, the central figure remains firm and most important for the Mexican audience: there are no wounded Mexicans, according to the Chancellery. Even so, the embassy's own alert status recalls that these kinds of stories are still written for hours as Serbian authorities advance their investigations and care for affected people. Meanwhile, there remains an image of a country that, from across the Atlantic, looks at Serbia with concern and with respect and that of an international community that once again checks how fragile normality can be when an explosion goes through without warning. Following official information, without falling into rumor, will be key in the next few hours both to confirm that the situation of Mexicans doesn't change and to get to know, with the seriousness that it deserves, the actual extent of what happened."
   },
   {
     "title": "¿Suéter, paraguas o lentes de sol?; así estará el clima este domingo en la CDMX",
@@ -128,7 +548,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-13 09:46",
     "image": "https://www.eluniversal.com.mx/resizer/v2/J34WAAHHLJC5BIXSS34SH2B5GM.jpg?auth=15ae41e0d5ba11925e4d996a64806b778ed4712b10dc848c3e1a66724d1e8a17&smart=true&width=500",
-    "resumen": "¿Con qué salir este domingo en la capital? El pronóstico anticipa una máxima de 23 grados en las próximas 24 horas, así que vale la pena revisar el clima antes de decidir entre suéter, paraguas o lentes de sol."
+    "resumen": "¿Con qué salir este domingo en la capital? El pronóstico anticipa una máxima de 23 grados en las próximas 24 horas, así que vale la pena revisar el clima antes de decidir entre suéter, paraguas o lentes de sol.",
+    "title_en": "A sweater, umbrella or sunglasses?",
+    "summary_en": "In the next 24 hours, the maximum temperature will be 23 ° Celsius",
+    "resumen_en": "What about this Sunday at the capital? The prognosis anticipates a maximum of 23 degrees in the next 24 hours, so it's worth checking the climate before deciding between sweater, umbrella or sunglasses."
   },
   {
     "title": "Este es el mensaje que lleva Claudia Sheinbaum a la cumbre del G20",
@@ -138,7 +561,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 09:45",
     "image": "",
-    "resumen": "Claudia Sheinbaum ya tiene listo el mensaje que llevará a los líderes reunidos en Miami para la cumbre del G20. Lo adelantó en su mañanera rumbo a su participación en el foro del 15 y 16 de diciembre."
+    "resumen": "Claudia Sheinbaum ya tiene listo el mensaje que llevará a los líderes reunidos en Miami para la cumbre del G20. Lo adelantó en su mañanera rumbo a su participación en el foro del 15 y 16 de diciembre.",
+    "title_en": "That's Claudia Sheinbaum's message to the G20 summit.",
+    "summary_en": "MÉXICO.- President Claudia Sheinbaum Pardo shared his message with president at the G20 summit in Miami this week. Following his participation at the G20 International Forum on 15 and 16 December, the Mandataria noted at his morning conference on 10 June [...]",
+    "resumen_en": "Claudia Sheinbaum's ready to get his message to the leaders meeting in Miami for the G20 summit. He advanced his course at his morning with his participation at his June 15th and 16th Forum."
   },
   {
     "title": "El papa León XIV expresa su preocupación por los efectos de fenómenos meteorológicos en Latinoamérica y el Caribe",
@@ -148,7 +574,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 09:38",
     "image": "",
-    "resumen": "El papa León XIV encendió las alertas por los fenómenos meteorológicos que golpean a Latinoamérica y el Caribe. Pidió a la Virgen de Guadalupe que proteja a las poblaciones afectadas."
+    "resumen": "El papa León XIV encendió las alertas por los fenómenos meteorológicos que golpean a Latinoamérica y el Caribe. Pidió a la Virgen de Guadalupe que proteja a las poblaciones afectadas.",
+    "title_en": "Pope Leo XIV expressed his concern about the impact of weather events on Latin America and the Caribbean",
+    "summary_en": "VATICAN.- Pope Leo XIV expressed his concern about the impact of several weather events on several countries of Latin America and the Caribbean and called on the Virgin of Guadalupe, a patron of Mexico and Latin America, to protect the affected peoples. \"I have been following with concern how far the [...]",
+    "resumen_en": "Pope Leo XIV lit up his warnings about the weather events that hit Latin America and the Caribbean. He asked the Virgin of Guadalupe to protect the affected peoples."
   },
   {
     "title": "Qué hacer en Isla Aguada, el destino de color 'aqua splash' de pantone",
@@ -158,17 +587,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 09:27",
     "image": "https://www.eluniversal.com.mx/resizer/v2/R7QLH33IRBGYZGVXD7W3HJFV2U.png?auth=f24098d7e7d3204ece220c161ab33e80389fd6613cb69eae343fc5372577b304&smart=true&width=500",
-    "resumen": "El color del año tiene su versión natural en Campeche: Isla Aguada deslumbra con tonos 'aqua splash' que parecen salidos de una paleta de Pantone. Un destino para descubrir qué hacer entre sus paisajes."
-  },
-  {
-    "title": "Chivas vs. Cruz Azul EN VIVO HOY: ¿Dónde y a qué hora ver la gran final del Apertura 2026 en Liga MX?",
-    "summary": "Consulta el horario del Chivas vs. Cruz Azul, la sede y la transmisión por streaming de la final de vuelta del Apertura 2026 de Liga MX.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/deportes/2026/12/13/chivas-vs-cruz-azul-en-vivo-quien-es-campeon-del-apertura-2026-en-la-liga-mx/",
-    "category": "Deportes",
-    "date": "2026-12-13 09:25",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/IVZY9utLyevbpS9RFGe2v0stFfI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/R6PJ3I7T5ZFCPIHQB4MDYF63LU.jpg",
-    "resumen": "¡Llegó el día de la gran final! Chivas y Cruz Azul se juegan el título del Apertura 2026 y aquí puedes consultar a qué hora arranca, dónde se juega y cómo verlo por streaming."
+    "resumen": "El color del año tiene su versión natural en Campeche: Isla Aguada deslumbra con tonos 'aqua splash' que parecen salidos de una paleta de Pantone. Un destino para descubrir qué hacer entre sus paisajes.",
+    "title_en": "What to do at Isla Aguada, the color destination 'aqua splash' of pantone",
+    "summary_en": "From pantone pallet to Mexico's landscapes: the color of the year finds its natural version with this destination in Campeche",
+    "resumen_en": "The color of the year has its natural version in Campeche: Isla Aguada dazzles with tones' aqua splash 'that appear out of a pantone palette. A destination to figure out what to do with their landscapes."
   },
   {
     "title": "¿Cuánto dinero se lleva el campeón de la Liga MX? La bolsa económica que se disputan Chivas y Cruz Azul",
@@ -178,7 +600,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-13 09:21",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/NwDxOGW8UwYzVu36GcBx25L-pd4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/KIMLOHJ2LZEZPH62EKRN22KZ7Y.jpeg",
-    "resumen": "Además de la gloria, Chivas y Cruz Azul se disputan una jugosa bolsa económica en la final. Esto es lo que se lleva el campeón de la Liga MX, además del trofeo."
+    "resumen": "Además de la gloria, Chivas y Cruz Azul se disputan una jugosa bolsa económica en la final. Esto es lo que se lleva el campeón de la Liga MX, además del trofeo.",
+    "title_en": "How much money does MX League champion get? The economic stock market that challenges Chivas and Cruz Azul",
+    "summary_en": "Chivas and Cruz Azul contest the end of the 2026 Opening. He knows how much money his MX League champion gets, how his trophy looks and where to watch his party.",
+    "resumen_en": "Besides his glory, Chivas and Cruz Azul have been dubbed with a juicy economic stock market at the end. That's what MX League champion takes, as well as his trophy."
   },
   {
     "title": "Zapatistas, colectivos de búsqueda y sindicatos marchan este 19 de diciembre en CDMX: ruta y horario",
@@ -188,7 +613,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 09:16",
     "image": "https://www.infobae.com/resizer/v2/FENBM3EMWFHUBMFC3NEHTVXFQY.JPG?auth=9cdab1ed1f91770036a9aa16297355841fef209aef72c907f279ce92e0ca998d&smart=true&width=5500&height=3667",
-    "resumen": "Zapatistas, colectivos de búsqueda, la CNTE y organizaciones sociales saldrán a las calles de la CDMX este 19 de diciembre. La marcha arranca a las 16:00 horas y cerrará en el recinto Samir Flores Soberanes."
+    "resumen": "Zapatistas, colectivos de búsqueda, la CNTE y organizaciones sociales saldrán a las calles de la CDMX este 19 de diciembre. La marcha arranca a las 16:00 horas y cerrará en el recinto Samir Flores Soberanes.",
+    "title_en": "Zapatistas, search and trade unions march this December 19 at CDMX: path and schedule",
+    "summary_en": "The mobilization's scheduled to start at 4: 00 and end at Samiro Flores Soberanes with the participation of search groups, CNTE and social organisations",
+    "resumen_en": "Zapatistas, search collectives, CNTE and social organisations will come to the streets of CDMX this December 19. The march starts at 4: 00 p.m. and will close at Samir Flores Soberanes."
   },
   {
     "title": "Horario y canales para ver EN VIVO HOY la final de la Liga MX; Chivas y Cruz Azul definen al campeón",
@@ -198,7 +626,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-13 09:15",
     "image": "https://www.eluniversal.com.mx/resizer/v2/6WYL7QIEYNGZBAYNSQ3CCXEYIU.jpg?auth=6beb6b87478584aa1297e06f52af44f47ef3962fa1b8d28b4b250ebf5c716a1d&smart=true&width=500",
-    "resumen": "El Rebaño de Gabriel Milito y La Máquina de Joel Huiqui se miden en el estadio Akron por el campeonato del Apertura 2026. Revisa el horario y los canales para no perderte la final en vivo."
+    "resumen": "El Rebaño de Gabriel Milito y La Máquina de Joel Huiqui se miden en el estadio Akron por el campeonato del Apertura 2026. Revisa el horario y los canales para no perderte la final en vivo.",
+    "title_en": "Hours and channels to see EN VIVO HOY final of the MX League; Chivas and Blue Cross define the champion",
+    "summary_en": "The Rebel of Gabriel Milito and The Machine of Joel Huiqui face up onto the court of Akron stage for the title of the 2026 Opening",
+    "resumen_en": "The Reband of Gabriel Milito and The Joel Huiqui Machine are measured at Akron stage by the 2026 Opening championship. Check the schedule and channels so you don't miss the end live."
   },
   {
     "title": "CANACERO respalda a Sheinbaum ante presión comercial de EEUU y pide reducir aranceles al acero mexicano",
@@ -208,17 +639,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-13 09:14",
     "image": "https://www.infobae.com/resizer/v2/ZGRCRUCA65HCHCWOWPNQ4M7RWE.jpeg?auth=7e811f6284ffca9add2abc2b1ca5ccbd34a1a62d5cab5e110e4f04e53385cc7a&smart=true&width=1600&height=1066",
-    "resumen": "La industria del acero cerró filas con Sheinbaum frente a la presión comercial de Estados Unidos. La CANACERO pide bajar los aranceles al acero mexicano y frenar la triangulación y el exceso de capacidad."
-  },
-  {
-    "title": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 13 de diciembre: FGR catea residencia de Michelle Núñez",
-    "summary": "Sigue las noticias más importantes sobre los acontecimientos violentos que ocurren en el país",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-13-de-diciembre-fgr-catea-residencia-de-michelle-nunez/",
-    "category": "Nación",
-    "date": "2026-12-13 09:12",
-    "image": "https://www.infobae.com/resizer/v2/PLSB4QAWYRGRVI63CTKMIYM66Q.png?auth=0784e2a1d8d3c7f61af5153892a9ff48b4b650b9cc609a1f0ea3daebc71762a2&smart=true&width=1587&height=885",
-    "resumen": "Sigue minuto a minuto lo más importante en seguridad, crimen y narcotráfico en México este 13 de diciembre, incluido el cateo de la FGR a la residencia de Michelle Núñez."
+    "resumen": "La industria del acero cerró filas con Sheinbaum frente a la presión comercial de Estados Unidos. La CANACERO pide bajar los aranceles al acero mexicano y frenar la triangulación y el exceso de capacidad.",
+    "title_en": "CANACERO Supports Sheinbaum with US commercial pressure and asks to reduce tariffs to Mexican steel",
+    "summary_en": "The steel industry holds that integration with the US strengthens the region, challenges triangulation and overcapacity and calls for preventing new trade restrictions",
+    "resumen_en": "The steel industry closed its ranks with Sheinbaum against commercial pressure from the U.S.. CANACERO wants to lower tariffs to Mexican steel and stop triangulation and excess capacity."
   },
   {
     "title": "Capturan a tres integrantes de Los Tlacos acusados de feminicidio y extorsión en Guerrero",
@@ -228,19 +652,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-13 09:12",
     "image": "https://www.infobae.com/resizer/v2/H4BKPHD3DBB7FEZG3IKDZKBQI4.jpg?auth=b88dc94c252b87f965e2a9dd83d42533307121d2606d20a63f48b83de178bdb3&smart=true&width=1920&height=1080",
-    "resumen": "Tres integrantes de Los Tlacos cayeron en Guerrero acusados de feminicidio y extorsión. Entre ellos, 'Doña Michel' y 'Junior', señalados por el asesinato de una mujer a la que exigían el dinero de la droga que la obligaban a vender."
-  },
-  {
-    "title": "Temblor hoy en México 13 de diciembre de 2026: se registra sismo de magnitud 4.0 en Chiapas",
-    "summary": "Sigue en vivo todas las actualizaciones sobre movimientos telúricos a lo largo y ancho del país",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/temblor-hoy-en-mexico-noticias-actividad-sismica-13-de-diciembre-de-2026/",
-    "category": "Estados",
-    "date": "2026-12-13 09:01",
-    "image": "https://www.infobae.com/resizer/v2/PS4BWDDURJCCJO36HT7B3P7BCE.png?auth=5361b99e0a7af6e968f040bc29b1fa11deb78c2dfc2a6d3190460f18779a737b&smart=true&width=1672&height=941",
-    "resumen": "La actividad sísmica de este domingo 13 de diciembre mantuvo la atención puesta en el sur del país, con registros que se fueron sumando desde la madrugada y un seguimiento en tiempo real para conocer magnitud, profundidad y zona de epicentro de cada movimiento. No se trata de un tema menor: México convive todos los días con esta realidad y, cuando aparecen varios sismos en pocas horas, la información precisa ayuda a dimensionar lo ocurrido sin caer en rumores. Por eso el monitoreo constante resulta clave, tanto para quienes sintieron algún movimiento como para quienes simplemente quieren saber qué pasó y dónde.\n\nEntre los registros de la jornada destacó un sismo de magnitud 4.4 localizado a 25 kilómetros al suroeste de Ciudad Hidalgo, Chiapas, a las 03:42 horas, con latitud 14.60, longitud -92.38 y una profundidad de 16 kilómetros. Más tarde, a las 04:34 horas, se registró otro movimiento de magnitud 4.0, ubicado a 143 kilómetros al suroeste de la misma Ciudad Hidalgo, con latitud 13.90, longitud -93.22 y una profundidad de 8 kilómetros. A esos reportes se sumó el de un sismo de magnitud 4.5 en el municipio de Matías Romero, en Oaxaca. Son cifras y ubicaciones que permiten seguir la actividad con datos concretos, en lugar de quedarse solo con la sensación de que la tierra se movió en algún punto del territorio.\n\nDetrás de estos registros hay una explicación geológica que ayuda a entender por qué el país tiembla con tanta frecuencia. México se encuentra en una zona sísmica porque bajo su territorio interactúan cinco placas tectónicas: la del Caribe, la de Norteamérica, la del Pacífico, la de Rivera y la de Cocos. Ese contacto constante coloca al país en una región de alta sismicidad, donde los movimientos forman parte de la dinámica natural del subsuelo. Comprenderlo no elimina la sorpresa de un temblor, pero sí recuerda que la preparación no debe depender de que haya ocurrido un sismo reciente: en un país así, estar listo es una tarea permanente, no una reacción de último momento.\n\nPrecisamente por eso, junto con los reportes del día, volvió a ponerse sobre la mesa un consejo práctico que muchas familias conocen pero no siempre tienen resuelto: la mochila de emergencia. Debe incluir agua embotellada y alimentos como comida enlatada, barras energéticas y frutos secos; un botiquín con gasas, vendas, curitas, antiséptico y medicamentos personales; y artículos de comunicación como linterna, pilas, radio portátil, silbato y batería externa. También conviene guardar papel higiénico, toallitas húmedas, gel antibacterial y jabón, además de identificaciones, actas importantes, copias de documentos y dinero en efectivo. Una muda de ropa, chamarra, impermeable y manta térmica completan lo básico, sin olvidar llaves, cubrebocas y, según cada hogar, artículos para bebés o alimento para mascotas. Revisarla de vez en cuando, mantenerla en un lugar accesible y acordar un punto de reunión familiar son pasos sencillos que pueden hacer una gran diferencia cuando el siguiente movimiento llegue sin avisar.",
-    "title_en": "Today's earthquake in Mexico: news seismic activity December 13, 2026",
-    "summary_en": "Keep up with all updates about telepast movements throughout the country"
+    "resumen": "Tres integrantes de Los Tlacos cayeron en Guerrero acusados de feminicidio y extorsión. Entre ellos, 'Doña Michel' y 'Junior', señalados por el asesinato de una mujer a la que exigían el dinero de la droga que la obligaban a vender.",
+    "title_en": "Three members of The Tlacos are captured accused of femicide and extortion in Guerrero",
+    "summary_en": "\"Dona Michel\" and \"Junior\" are noted for the murder of a woman who was charged with the money from selling drugs that forced them to market",
+    "resumen_en": "Three members of The Tlacos fell into Guerrero accused of femicide and extortion. Among them, \"Lady Michel\" and \"Junior,\" noted for the murder of a woman they demand the money from the drugs that forced her to sell."
   },
   {
     "title": "México quiere modernizar sus escuelas, pero en 13 estados más de la mitad sigue sin internet",
@@ -250,7 +665,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Tecnología",
     "date": "2026-12-13 09:01",
     "image": "",
-    "resumen": "México quiere aulas más tecnológicas, pero la realidad va a otro ritmo: en 13 estados más de la mitad de las escuelas sigue sin internet. Oaxaca encabeza el rezago, con 83.19% de sus planteles desconectados."
+    "resumen": "México quiere aulas más tecnológicas, pero la realidad va a otro ritmo: en 13 estados más de la mitad de las escuelas sigue sin internet. Oaxaca encabeza el rezago, con 83.19% de sus planteles desconectados.",
+    "title_en": "Mexico wants to modernise its schools but more than half of them have been without the internet in 13 states",
+    "summary_en": "Mexico wants to bring more technologies to the classroom, but thousands of high schools still have no internet access. The Social Social Security and Social Security Index (IDDE) 2026 of the Social Security and Social Security Centre (CMD) indicates that more than half of primary, secondary and upper secondary schools have no connection in 13 states. Oaxaca has the largest backwardness as 83.19% of its...",
+    "resumen_en": "Mexico wants more technological classrooms, but reality goes at a different rate: in 13 states more than half of schools are still without the internet. Oaxaca heads the backstage with 83.19% of its seatboards broken down."
   },
   {
     "title": "¿Cómo funcionará la nueva Clave Única Catastral en México?",
@@ -260,7 +678,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-13 09:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2022/09/15/66e4a1a75457e.png",
-    "resumen": "Cada predio en México tendrá una identidad única: la nueva Clave Única Catastral usará un modelo nacional de 29 caracteres. Su adopción empezará en enero de 2027, con un año para migrar los registros actuales."
+    "resumen": "Cada predio en México tendrá una identidad única: la nueva Clave Única Catastral usará un modelo nacional de 29 caracteres. Su adopción empezará en enero de 2027, con un año para migrar los registros actuales.",
+    "title_en": "How will the new One Catastral Key work in Mexico?",
+    "summary_en": "The provision lays down a national model of 29 characters to identify property and real estate units, and its adoption will start in January 2027 and includes migration of existing registries for a year",
+    "resumen_en": "Each resort in Mexico will have a unique identity: the new One Catastral Key will use a national model with 29 characters. It will be adopted as soon as January 2027 with a year to migrate the current register."
   },
   {
     "title": "G20 2026: aranceles, inversiones y comercio, ¿qué está en juego para México?",
@@ -270,27 +691,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-13 09:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/11/6b1c36a584521.png",
-    "resumen": "Aranceles, inversiones y comercio: México llega a la cumbre del G20 en Miami con mucho en juego. Mientras los líderes hablan de crecimiento, energía e innovación, el país busca mejores condiciones comerciales con Estados Unidos."
-  },
-  {
-    "title": "CDMX entra en modo decembrino: de las posadas, al teatro de autor y el arte contemporáneo",
-    "summary": "¿Aún están planeando que actividades realizar los próximos días?",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/cultura/cdmx-entra-en-modo-decembrino-de-las-posadas-al-teatro-de-autor-y-el-arte-contemporaneo/",
-    "category": "Estados",
-    "date": "2026-12-13 08:58",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/HA4UZJ3DAFDUHLJAJKMUT42VZ4.png?auth=a088c98ef0b914901daff2e2655b783fa7338ba0ca1bf980458f0a69c74aa901&smart=true&width=500",
-    "resumen": "La CDMX ya huele a diciembre: posadas, teatro de autor y arte contemporáneo llenan la agenda. Si aún no tienes plan para los próximos días, estas opciones pueden salvarte."
-  },
-  {
-    "title": "Gobernador Samuel García inaugura Puente La Virgen; obra conecta varios puntos de Monterrey",
-    "summary": "La obra de 258 metros de longitud ofrecerá un cruce peatonal seguro y accesible sobre el río Santa Catarina",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/estados/gobernador-samuel-garcia-inaugura-puente-la-virgen-obra-conecta-varios-puntos-de-monterrey/",
-    "category": "Estados",
-    "date": "2026-12-13 08:56",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/IVH636XQONBIZM2IOQHLJLQSGA.jpeg?auth=0296ff204473c8bfb9e0289e1584f1800df05f39ba7cb73e9e83cc78d5fa58c2&smart=true&width=500",
-    "resumen": "Monterrey estrenó el Puente La Virgen, inaugurado por el gobernador Samuel García. La obra, de 258 metros, ofrece un cruce peatonal seguro y accesible sobre el río Santa Catarina."
+    "resumen": "Aranceles, inversiones y comercio: México llega a la cumbre del G20 en Miami con mucho en juego. Mientras los líderes hablan de crecimiento, energía e innovación, el país busca mejores condiciones comerciales con Estados Unidos.",
+    "title_en": "G20 2026: tariffs, investments and trade, what's at stake for Mexico?",
+    "summary_en": "The Miami leadership summit will focus on economic growth, energy security and technological innovation while Mexico aims to improve its commercial conditions with the US.",
+    "resumen_en": "Tariffs, Investment and Trade: Mexico arrives at the G20 summit in Miami with much at stake. While leaders talk about growth, energy and innovation, the country looks for better trade conditions with the US."
   },
   {
     "title": "Gemínidas 2026: la lluvia de estrellas que podrá verse esta noche en México",
@@ -300,7 +704,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-13 08:55",
     "image": "https://www.infobae.com/resizer/v2/QHXWG4UQWZFM3L4QJZQRUNOGRA.jpg?auth=5af583f4e300abffebc6c0bf6fe5d735e4ce235ac914ec263f4da04c2bf578af&smart=true&width=990&height=556",
-    "resumen": "Esta noche el cielo se llena de deseos: las Gemínidas alcanzan su pico de actividad entre el 13 y el 14 de diciembre y podrán verse desde México."
+    "resumen": "Esta noche el cielo se llena de deseos: las Gemínidas alcanzan su pico de actividad entre el 13 y el 14 de diciembre y podrán verse desde México.",
+    "title_en": "Geminids 2026: The rain of stars that can be seen tonight in Mexico",
+    "summary_en": "The activity beak takes place tonight from December 13th to 14th",
+    "resumen_en": "Tonight the sky will be filled with desires: Geminids reach their peak activity from December 13th to 14th and will be seen from Mexico."
   },
   {
     "title": "Sheinbaum viaja a Miami para cumbre del G20; prepara encuentro con mexicanos",
@@ -310,7 +717,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-13 08:38",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ECOSMLDMFJECTLW6GEPG35PQO4.jpg?auth=07deecdf207adb5452ceff182164e8de04e7d31129da4a5cee0ceb4f66e4c9ea&smart=true&width=500",
-    "resumen": "Sheinbaum ya viaja a Miami para la cumbre del G20, donde prepara un encuentro con mexicanos. Busca acuerdos clave con Trump, aunque todavía no se confirma una reunión bilateral."
+    "resumen": "Sheinbaum ya viaja a Miami para la cumbre del G20, donde prepara un encuentro con mexicanos. Busca acuerdos clave con Trump, aunque todavía no se confirma una reunión bilateral.",
+    "title_en": "Sheinbaum travels to Miami for G20 summit and prepares meeting with Mexicans",
+    "summary_en": "The president looks for key agreements with Trump at G20 but there's still no confirmation of a bilateral meeting",
+    "resumen_en": "Sheinbaum already travels to Miami for the G20 summit, where he prepares an encounter with Mexicans. He looks for key agreements with Trump but a bilateral meeting remains to be confirmed."
   },
   {
     "title": "Sheinbaum viaja hoy a Miami para la cumbre del G20: agenda, comitiva y lo que busca México",
@@ -320,17 +730,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-13 08:32",
     "image": "https://www.infobae.com/resizer/v2/LXCYL2CXF5GH3LKJ2XDQNN2SEE.jpg?auth=d65e0a8135b917a575d5d7d8f1299e89437e988638c62e71a994f6e6b20bdd36&smart=true&width=1920&height=1280",
-    "resumen": "Con Marcelo Ebrard y Roberto Velasco en la comitiva, Sheinbaum viaja hoy a Miami para el G20 en plena negociación arancelaria con Washington. Aún no hay fecha ni hora para su encuentro bilateral con Donald Trump."
-  },
-  {
-    "title": "Escuela de perros guía en México corre riesgo de cerrar; necesitan 5 mdp antes de 2027",
-    "summary": "La primera escuela de perros guía en México puede desaparecer si no reúne 5 millones de pesos para pagar servicios, salarios de entrenadores y necesidades de los lomitos; esta es su historia y cómo puedes ayudar.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/cdmx/2026/12/13/escuela-de-perros-guia-en-mexico-corre-riesgo-de-cerrar-necesitan-5-mdp-antes-de-2027/",
-    "category": "Economía",
-    "date": "2026-12-13 08:30",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/I6TYxhkQ1rfdsjKglHYVOiIcnaY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/FOYGIQ5K7JGSPJTWND7WMIZRQU.png",
-    "resumen": "La primera escuela de perros guía en México está en riesgo de desaparecer. Necesita reunir 5 millones de pesos antes de 2027 para servicios, salarios de entrenadores y el cuidado de los lomitos."
+    "resumen": "Con Marcelo Ebrard y Roberto Velasco en la comitiva, Sheinbaum viaja hoy a Miami para el G20 en plena negociación arancelaria con Washington. Aún no hay fecha ni hora para su encuentro bilateral con Donald Trump.",
+    "title_en": "Sheinbaum currently travels to Miami for the G20 summit: agenda, commentary and what Mexico wants",
+    "summary_en": "The mandataria travels with Marcelo Ebrard and Roberto Velasco as the tariff negotiations with Washington continue. The date and time of the bilateral meeting with Donald Trump remains unclear.",
+    "resumen_en": "With Marcelo Ebrard and Roberto Velasco at the comitiva, Sheinbaum today travels to Miami for the G20 at full tariff negotiations with Washington. There's still no date or time for his bilateral meeting with Donald Trump."
   },
   {
     "title": "Mala noche… ¡No!: Juan Gabriel, María Félix y las anécdotas del programa de Verónica Castro",
@@ -340,7 +743,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Cultura",
     "date": "2026-12-13 08:30",
     "image": "https://www.infobae.com/resizer/v2/EJHXFC3FEZBLFHGPZ2YJZPFYX4.jpg?auth=8f39f4cc1928094605e8c7bca690251aed3b573dc20e2d277b5fde3107eb7172&smart=true&width=1920&height=1080",
-    "resumen": "Juan Gabriel, María Félix y noches que hicieron historia: así conquistó en 1988 el programa de Verónica Castro, con entrevistas, música en vivo e invitados inesperados que marcaron la televisión mexicana."
+    "resumen": "Juan Gabriel, María Félix y noches que hicieron historia: así conquistó en 1988 el programa de Verónica Castro, con entrevistas, música en vivo e invitados inesperados que marcaron la televisión mexicana.",
+    "title_en": "bad night... No!: Juan Gabriel, María Félix and the anecdotes of Veronica Castro's program",
+    "summary_en": "Televisa's Night Program conquered the audience in 1988 with interviews, live music, unexpected guests and moments that made history on Mexican television",
+    "resumen_en": "Juan Gabriel, María Félix and nights that made history: this was how she conquered Veronica Castro's program in 1988 with interviews, live music and unexpected guests that marked Mexican television."
   },
   {
     "title": "Para no caer con otra Marilyn Cote: Así es la regulación de la publicidad en redes sociales para médicos",
@@ -350,77 +756,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Tecnología",
     "date": "2026-12-13 08:29",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/okG0MLM9cVQkidS66qdtcl4n-YM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JNEXGRGG4NFU7D33LFWPCVVUHQ.png",
-    "resumen": "Para que no se repita un caso como el de Marilyn Cote, los médicos que se anuncian en redes sociales deben cumplir trámites ante Cofepris. Así funciona la regulación de su publicidad."
-  },
-  {
-    "title": "Agenda cultural HOY domingo 13 de diciembre en CDMX: de Majo Aguilar a Los Panchos Sinfónico, festivales y actividades gratuitas",
-    "summary": "Música, danza, exposiciones y espectáculos especiales forman parte de la agenda cultural para disfrutar el fin de semana en la capital",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/agenda-cultural-hoy-domingo-13-de-diciembre-en-cdmx-de-majo-aguilar-a-los-panchos-sinfonico-festivales-y-actividades-gratuitas/",
-    "category": "Estados",
-    "date": "2026-12-13 08:24",
-    "image": "https://www.infobae.com/resizer/v2/NLPS6IUCRZALRGIXSHA6VVLPYU.png?auth=7317a570b8f586689ffcdb654f00045c58826c78a35742ded397be12eac218a0&smart=true&width=1536&height=1024",
-    "resumen": "De Majo Aguilar a Los Panchos Sinfónico, la CDMX tiene plan para este domingo 13 de diciembre. Música, danza, exposiciones y actividades gratuitas para cerrar el fin de semana."
-  },
-  {
-    "title": "Prevén calor, temperaturas de hasta 37°C y lluvias en Quintana Roo y Yucatán",
-    "summary": "MÉRIDA, Yucatán.— El Centro Hidrometeorológico Regional “Mérida”, del Organismo de Cuenca Península de Yucatán, informó este domingo que, en los próximos días se prevé un incremento en la probabilidad de lluvias debido a la influencia de un nuevo frente frío. Durante este día, derivado del ingreso de humedad, se prevén lluvias aisladas en el norte […]",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/yucatan/2026/12/13/preven-calor-temperaturas-de-hasta-37-c-y-lluvias-en-quintana-roo-y-yucatan.html",
-    "category": "Estados",
-    "date": "2026-12-13 08:19",
-    "image": "",
-    "resumen": "Calor de hasta 37 grados y lluvias en camino para Quintana Roo y Yucatán. Un nuevo frente frío elevará la probabilidad de precipitaciones en los próximos días, con lluvias aisladas desde hoy."
-  },
-  {
-    "title": "Este es el mensaje que lleva Sheinbaum al G20; \"de lo que vive México\", dice",
-    "summary": "El Foro Internacional G20 se llevará a cabo en Miami los días 15 y 16 de diciembre",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/este-es-el-mensaje-que-lleva-sheinbaum-al-g20-de-lo-que-vive-mexico-dice/",
-    "category": "Nación",
-    "date": "2026-12-13 08:13",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/KMO7YGALWFFWXDJPCZIA44AELA.jpg?auth=943f4b5e515da703badfb22d5e9dc1afc56d83cf1b91e4ef25d27a49cc2fdf28&smart=true&width=500",
-    "resumen": "'De lo que vive México': con esa frase, Sheinbaum resume el mensaje que llevará al Foro Internacional G20 en Miami, los días 15 y 16 de diciembre."
-  },
-  {
-    "title": "Frente Frío 12 congelará el amanecer del lunes: los 13 estados con heladas de 0 a 5 °C y rachas de viento hoy 13 de diciembre",
-    "summary": "La masa de aire frío llegará al golfo durante la madrugada del lunes y provocará un evento de Norte en Tamaulipas y el norte veracruzano",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/frente-frio-12-congelara-el-amanecer-del-lunes-los-13-estados-con-heladas-de-0-a-5-c-y-rachas-de-viento-hoy-13-de-diciembre/",
-    "category": "Estados",
-    "date": "2026-12-13 08:10",
-    "image": "https://www.infobae.com/resizer/v2/I3SSOU6LQJGN7NZBMO4ZNXNEDY.png?auth=e1d7bc22085c81489346c4c87680592fa69b9671d754a382dafe88db16ce1b06&smart=true&width=2752&height=1536",
-    "resumen": "El lunes amanecerá con heladas de 0 a 5 °C en 13 estados por el Frente Frío 12, cuya masa de aire llegará al golfo en la madrugada y dejará un evento de Norte en Tamaulipas y el norte de Veracruz."
-  },
-  {
-    "title": "‘Hoy No Me Puedo Levantar’ regresa a CDMX 20 años después: así fue su emotivo reestreno",
-    "summary": "Entre lágrimas, aplausos y recuerdos, el elenco original volvió a reunirse para celebrar dos décadas de un fenómeno que marcó al teatro musical mexicano",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/hoy-no-me-puedo-levantar-regresa-a-cdmx-20-anos-despues-asi-fue-su-emotivo-reestreno/",
-    "category": "Estados",
-    "date": "2026-12-13 08:05",
-    "image": "https://www.infobae.com/resizer/v2/CN55NIZROZF2NLOCF33A46TTI4.jpeg?auth=d158f6a1d3d2fead667f1f8e3286ca782426e83c37586f0ab93b06f5186c86e7&smart=true&width=1280&height=960",
-    "resumen": "Dos décadas después, ‘Hoy No Me Puedo Levantar’ volvió a la CDMX con su elenco original reunido entre lágrimas, aplausos y recuerdos de un fenómeno que marcó al teatro musical mexicano."
-  },
-  {
-    "title": "Agenda deportiva de hoy, 13 de diciembre: partidos y eventos en vivo, horarios y dónde ver en México",
-    "summary": "La Final del Apertura 2026 entre Chivas y Cruz Azul concentra la agenda deportiva de este domingo",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/agenda-deportiva-de-hoy-13-de-diciembre-partidos-y-eventos-en-vivo-horarios-y-donde-ver-en-mexico/",
-    "category": "Nación",
-    "date": "2026-12-13 08:04",
-    "image": "https://www.infobae.com/resizer/v2/4FEPXDJURBEUBBR5CF3YWX23JY.jpg?auth=985fc6863a150a7cfa60f283d3310db31c6ad57fa90be87ed04f3476af5c23b8&smart=true&width=1920&height=1080",
-    "resumen": "La Final del Apertura 2026 entre Chivas y Cruz Azul se roba la agenda deportiva de este domingo 13 de diciembre: aquí los partidos, horarios y dónde verlos en México."
-  },
-  {
-    "title": "7 lugares para festejar Año Nuevo en México",
-    "summary": "Recibe el 2027 en la playa, en el bosque, en la misma CDMX oen una antigua hacienda. Goza de una nochevieja diferente con tus personas favoritas",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/destinos/donde-festejar-ano-nuevo-7-opciones-en-mexico/",
-    "category": "Estados",
-    "date": "2026-12-13 08:03",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/DE73CWZN25B57OID3N5ODJKNSI.jpg?auth=2c1c8882008fbe16a5ace214535c75c42be0911274f71e703e9ff4554e5a79ca&smart=true&width=500",
-    "resumen": "¿Playa, bosque, la CDMX o una antigua hacienda? Siete lugares en México para recibir el 2027 con una nochevieja diferente junto a tus personas favoritas."
+    "resumen": "Para que no se repita un caso como el de Marilyn Cote, los médicos que se anuncian en redes sociales deben cumplir trámites ante Cofepris. Así funciona la regulación de su publicidad.",
+    "title_en": "To avoid falling with another Marilyn Cote: That's how we regulate advertising in social networks for doctors",
+    "summary_en": "Doctors and people offering health care on social networks have to carry out a number of proceedings before Coffebris.",
+    "resumen_en": "To avoid a recurrence of a case such as that of Marilyn Cote, doctors advertised on social networks have to conduct proceedings before Coffpris. That's how his advertising regulations work."
   },
   {
     "title": "Luces de Invierno 2026: cartelera de conciertos gratuitos en el Zócalo de la CDMX",
@@ -430,38 +769,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 08:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/03/01/69a510a2eaca6.jpeg",
-    "resumen": "Majo Aguilar, Ely Guerra, Raymix, La Castañeda y el Mariachi Vargas de Tecalitlán encabezan los 70 artistas de Luces de Invierno 2026, con conciertos gratuitos en el Zócalo capitalino."
-  },
-  {
-    "title": "¿Mejorará la economía en México durante el 2027? Especialistas advierten riesgos por T-MEC y sequías",
-    "summary": "Investigadores de la Universidad de Guadalajara prevén inflación a la baja y más de 60 mil nuevos empleos en el estado, en un escenario que depende de lo que ocurra con el tratado comercial en julio",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/mejorara-la-economia-en-mexico-durante-el-2027-especialistas-advierten-riesgos-por-t-mec-y-sequias/",
-    "category": "Economía",
-    "date": "2026-12-13 07:58",
-    "image": "https://www.infobae.com/resizer/v2/VPNHXO2XZNDGXBXSDA5EBEZJXI.jpg?auth=fd4094f523bb9197238f9b1b7349ae0e80486e6df29a4eee33ab1f4d68572a99&smart=true&width=1920&height=1080",
-    "resumen": "Especialistas de la Universidad de Guadalajara prevén inflación a la baja y más de 60 mil empleos nuevos en el estado en 2027, aunque advierten riesgos por el T-MEC en julio y las sequías."
-  },
-  {
-    "title": "“La mancha de sangre”: la película mexicana censurada que la UNAM rescató después de más de 50 años",
-    "summary": "Filmada en 1937 por Adolfo Best Maugard, la cinta abordó la prostitución, la vida nocturna y la sexualidad femenina en una época marcada por las restricciones morales",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/la-mancha-de-sangre-la-pelicula-mexicana-censurada-que-la-unam-rescato-despues-de-mas-de-50-anos/",
-    "category": "Cultura",
-    "date": "2026-12-13 07:45",
-    "image": "https://www.infobae.com/resizer/v2/IM2SMO26W5EHBEN6DIDHCR65II.jpg?auth=7c15cdb61bf86e11363bf1bf2e13cfabb9c81fb9d39b0be7bf396124ce5ddac0&smart=true&width=1920&height=1080",
-    "resumen": "Filmada en 1937 por Adolfo Best Maugard, ‘La mancha de sangre’ fue censurada por hablar de prostitución, vida nocturna y sexualidad femenina; la UNAM la rescató más de 50 años después."
-  },
-  {
-    "title": "Gasolina en Nuevo León: precio de la magna, premium y diésel este domingo 13 de diciembre",
-    "summary": "La Comisión Nacional de Energía es el organismo encargado de informar todos los días el costo de los carburantes en el país",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/gasolina-en-nuevo-leon-precio-de-la-magna-premium-y-diesel-este-domingo-13-de-diciembre/",
-    "category": "Estados",
-    "date": "2026-12-13 07:31",
-    "image": "https://www.infobae.com/resizer/v2/HAGRJXU5YJFRHJTUKOO3SXEUAU.jpg?auth=611deb3d672514101c91b67ee35d380161841759da01a480cf7cbcee3431172d&smart=true&width=1920&height=1080",
-    "summary_en": "The National Energy Commission (NEC) is the body charged with daily information about the cost of fuel in the country",
-    "resumen": "Consulta cuánto cuestan hoy domingo 13 de diciembre la magna, la premium y el diésel en Nuevo León, según los precios que informa a diario la Comisión Nacional de Energía."
+    "resumen": "Majo Aguilar, Ely Guerra, Raymix, La Castañeda y el Mariachi Vargas de Tecalitlán encabezan los 70 artistas de Luces de Invierno 2026, con conciertos gratuitos en el Zócalo capitalino.",
+    "title_en": "Winter lights 2026: free concert billboard at the CDMX Zocalo",
+    "summary_en": "Makho Aguilar, Ely Guerra, Raymix, La Castañeda and the Mariachi Varga de Tecalitlan are part of the 70 artists and groups that will participate in the Decembrine celebrations of the capital Zócalo. Know the dates and schedules of the main presentations.",
+    "resumen_en": "Makho Aguilar, Ely Guerra, Raymix, La Castañeda and the Mariachi Varga of Tecalitlán lead the 70 Winter lights 2026 artists with free concerts at the capital's Zócalo."
   },
   {
     "title": "Mariana Rodríguez y las elecciones de 2027 en Nuevo León: ¿qué dijo Sheinbaum sobre su posible candidatura?",
@@ -471,17 +782,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 07:22",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/10/6b1aae369bae9.png",
-    "resumen": "Ante una posible candidatura de Mariana Rodríguez en Nuevo León en 2027, Sheinbaum reiteró su rechazo a la sucesión familiar, aunque la prohibición del nepotismo electoral entra en vigor hasta 2030."
-  },
-  {
-    "title": "Navidad 2026: Profeco alerta sobre los errores que debes evitar al comprar regalos y juguetes",
-    "summary": "La acumulación de compromisos, regalos y festejos puede ocasionar que la cuesta de enero se prolongue incluso hasta abril o mayo",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/navidad-2026-profeco-alerta-sobre-los-errores-que-debes-evitar-al-comprar-regalos-y-juguetes/",
-    "category": "Nación",
-    "date": "2026-12-13 07:15",
-    "image": "https://www.infobae.com/resizer/v2/CZUDCCEUQRBG5C7A2BTZBYSDE4.png?auth=ff0173a71290f3a904f2c855b6edf33c97812c125f55faa3a51206a22d88d8fa&smart=true&width=2752&height=1536",
-    "resumen": "La Profeco alerta sobre los errores al comprar regalos y juguetes esta Navidad, porque entre compromisos y festejos la cuesta de enero puede alargarse hasta abril o mayo."
+    "resumen": "Ante una posible candidatura de Mariana Rodríguez en Nuevo León en 2027, Sheinbaum reiteró su rechazo a la sucesión familiar, aunque la prohibición del nepotismo electoral entra en vigor hasta 2030.",
+    "title_en": "Mariana Rodriguez and the 2027 elections at Nuevo León: What did Sheinbaum say about his potential candidacy?",
+    "summary_en": "The Mandataria reiterated its rejection of family succession in public office, but the ban on electoral nepotism will come into force until 2030.",
+    "resumen_en": "Following a potential candidacy by Mariana Rodriguez at Nuevo León in 2027, Sheinbaum reiterated his opposition to family succession, although the ban on electoral nepotism entered into force until 2030."
   },
   {
     "title": "Lluvia de estrellas Gemínidas 2026: cuándo, a qué hora y cómo verla desde México",
@@ -491,7 +795,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-13 07:07",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/09/24/66f29663bebf3.png",
-    "resumen": "Las Gemínidas alcanzarán su punto máximo entre el 13 y el 14 de diciembre y podrán verse a simple vista desde México si el cielo está despejado."
+    "resumen": "Las Gemínidas alcanzarán su punto máximo entre el 13 y el 14 de diciembre y podrán verse a simple vista desde México si el cielo está despejado.",
+    "title_en": "Geminide 2026 star rain: When, at what time and how to watch from Mexico",
+    "summary_en": "The Geminids will reach their highest intensity between December 13th and 14th and can be observed with a clear light under clear sky.",
+    "resumen_en": "The Geminids will reach their peak from December 13th to 14th and will be clear from Mexico if the sky's clear."
   },
   {
     "title": "Clima hoy: Frente frío 12 y heladas de hasta -10 grados en Chihuahua, Durango y Baja California",
@@ -501,17 +808,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Medio Ambiente",
     "date": "2026-12-13 07:04",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/10/6b1b4ece74e35.png",
-    "resumen": "El Frente Frío 12 dejará hoy rachas de viento de hasta 70 km/h y heladas de hasta -10 grados en Chihuahua, Durango y Baja California, además de un evento de Norte."
-  },
-  {
-    "title": "Yuri enfrenta falla de sonido en Despecho 2026 y canta a capela “Maldita Primavera” en el Estadio Alfredo Harp Helú",
-    "summary": "Una falla técnica interrumpió la música durante el concierto Despecho 2026, pero la cantante mexicana sorprendió al público al continuar la canción",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/yuri-enfrenta-falla-de-sonido-en-despecho-2026-y-canta-a-capela-maldita-primavera-en-el-estadio-alfredo-harp-helu/",
-    "category": "Deportes",
-    "date": "2026-12-13 07:03",
-    "image": "https://www.infobae.com/resizer/v2/P3OJEUPB4FEIZNYD5DTSCUMVGA.png?auth=7bc3dda0ecb58d811e092e65b0fb61e6ee6eff464dbfde52ae8556e97818bd70&smart=true&width=2752&height=1536",
-    "resumen": "Una falla de sonido interrumpió Despecho 2026 en el Estadio Alfredo Harp Helú, pero Yuri no se detuvo y cantó ‘Maldita Primavera’ a capela ante el público."
+    "resumen": "El Frente Frío 12 dejará hoy rachas de viento de hasta 70 km/h y heladas de hasta -10 grados en Chihuahua, Durango y Baja California, además de un evento de Norte.",
+    "title_en": "Climate today: Cold face 12 and frost up to -10 degrees in Chihuahua, Durango and Baja California",
+    "summary_en": "The cold front 12 will provoke wind pits up to 70 km / h this Sunday while three states will have temperatures up to -10 degrees. The SMN also anticipates an event from \"North.\"",
+    "resumen_en": "The Cold Front 12 today will leave wind pits up to 70 km / h and frost up to -10 degrees in Chihuahua, Durango and Baja California as well as an event from North."
   },
   {
     "title": "Las gasolineras ya tienen un plan con el nuevo salario mínimo: que te despaches tú solo",
@@ -521,58 +821,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Tecnología",
     "date": "2026-12-13 07:01",
     "image": "",
-    "resumen": "Ante el nuevo salario mínimo y los cambios regulatorios de 2027, las gasolineras analizan ampliar el autoservicio para que cargues combustible y pagues en la terminal del dispensario, sin que los despachadores desaparezcan del todo."
-  },
-  {
-    "title": "El puerto de Veracruz: la probabilidad de lluvia de este 13 de diciembre",
-    "summary": "La ciudad portuaria es conocida por su clima tropical y húmedo ampliamente relacionado a los fenómenos meteorológicos del golfo de México",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/el-puerto-de-veracruz-la-probabilidad-de-lluvia-de-este-13-de-diciembre/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-13 06:16",
-    "image": "https://www.infobae.com/resizer/v2/3XMEOJE67RCBNFMBZQXQEUOZOU.png?auth=dc9ac459b76944c3a1d9e6182e2c46d3adb30e161938b86baf85989b031e3cf8&smart=true&width=1920&height=1080",
-    "resumen": "Con su clima tropical y húmedo ligado a los fenómenos del golfo de México, el puerto de Veracruz revisa hoy 13 de diciembre qué probabilidad hay de lluvia."
-  },
-  {
-    "title": "Estaciones del Metrobús fuera de servicio en esta última hora de este 13 de diciembre",
-    "summary": "Este medio de transporte traslada a más de 22 millones de usuarios a lo largo de las 283 estaciones con las que cuenta que suman en total 125 kilómetros",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/estaciones-del-metrobus-fuera-de-servicio-en-esta-ultima-hora-de-este-13-de-diciembre/",
-    "category": "Nación",
-    "date": "2026-12-13 06:01",
-    "image": "https://www.infobae.com/resizer/v2/VGIKDEL6TZGMDBL7LL3XNZFNHA.jpg?auth=a494233dc7c938771af2546fc14d5aa58003b1e36718e46717c22a88071b4dc3&smart=true&width=1920&height=1080",
-    "summary_en": "That means of transport has been moved to more than 22 million users throughout the 283 stations with which they have a total of 125 km",
-    "resumen": "Revisa qué estaciones del Metrobús están fuera de servicio este 13 de diciembre, en una red de 283 estaciones y 125 kilómetros que mueve a más de 22 millones de usuarios."
-  },
-  {
-    "title": "Réplica de la Estela 18 de Uxmal: Dónde se obtuvo la piedra y qué tratamientos se le dio",
-    "summary": "De una cantera yucateca salió la piedra para la réplica de la Estela 18 de Uxmal. Conoce otros detalles del proceso de elaboración de la nueva estela de Mérida.",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/merida/2026/12/13/replica-de-la-estela-18-de-uxmal-donde-se-obtuvo-la-piedra-y-que-tratamientos-se-le-dio.html",
-    "category": "Estados",
-    "date": "2026-12-13 06:00",
-    "image": "",
-    "resumen": "La piedra para la réplica de la Estela 18 de Uxmal salió de una cantera yucateca: así fue el proceso y los tratamientos de la nueva estela de Mérida."
-  },
-  {
-    "title": "Banxico confirma que la inseguridad en México encarece los seguros: Jalisco y Guerrero encabezan los estados más afectados",
-    "summary": "En medio de las reacciones por la reforma a los seguros de gastos médico mayores, el Banco Central mostró un dato relevante",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/banxico-confirma-que-la-inseguridad-en-mexico-encarece-los-seguros-jalisco-y-guerrero-encabezan-los-estados-mas-afectados/",
-    "category": "Salud",
-    "date": "2026-12-13 05:45",
-    "image": "https://www.infobae.com/resizer/v2/OIP5JXNRL5HOVAHIIEQAJTLFCQ.jpg?auth=43f4b41ae76daf81dbc17339d467afcd079980c90c49a1c95eb1e949584709aa&smart=true&width=1920&height=1080",
-    "resumen": "Banxico confirmó que la inseguridad encarece los seguros en México, con Jalisco y Guerrero como los estados más afectados, en medio de las reacciones por la reforma a los seguros de gastos médicos mayores."
-  },
-  {
-    "title": "La calidad del aire en la CDMX y Edomex este 13 de diciembre",
-    "summary": "Todos los días y cada hora se hace un monitoreo del estado del oxígeno en la capital del país y zona conurbada del Edomex",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/la-calidad-del-aire-en-la-cdmx-y-edomex-este-13-de-diciembre/",
-    "category": "Estados",
-    "date": "2026-12-13 05:30",
-    "image": "https://www.infobae.com/resizer/v2/BVGAMQYEPVCKLLPEEWX5SBN75M.jpg?auth=d0d143d73febef611e682f675dd8ae4d297de2ee06eb7b2bacaf857538e26172&smart=true&width=1456&height=816",
-    "resumen": "Así está hoy 13 de diciembre la calidad del aire en la CDMX y el Edomex, donde el monitoreo del oxígeno se realiza todos los días, cada hora."
+    "resumen": "Ante el nuevo salario mínimo y los cambios regulatorios de 2027, las gasolineras analizan ampliar el autoservicio para que cargues combustible y pagues en la terminal del dispensario, sin que los despachadores desaparezcan del todo.",
+    "title_en": "Gas stations have a plan with the new minimum wage: that you get sent by yourself",
+    "summary_en": "Gas stations in Mexico have been expanding their autoservice as their employment costs have been increased and their changes have been regulated by 2027. The option would allow motorists to load fuel and pay at terminals installed at dispensaries. It doesn't mean that the shipyards are going to disappear, but some stations could reorganize their...",
+    "resumen_en": "Due to the new minimum wage and the regulatory changes of 2027, the petrol stations have an analysis of how to extend their service so that you can carry fuel and pay at the end of the dispensary, without them completely disappearing."
   },
   {
     "title": "Editorial: Combate a la corrupción: avances simultáneos",
@@ -582,7 +834,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "Varios anuncios marcaron la jornada contra la corrupción: la ASF pidió a la UIF bloquear las cuentas de Samuel García, gobernador de Nuevo León, y de Rubén Rocha Moya, gobernador con licencia de Sinaloa."
+    "resumen": "Varios anuncios marcaron la jornada contra la corrupción: la ASF pidió a la UIF bloquear las cuentas de Samuel García, gobernador de Nuevo León, y de Rubén Rocha Moya, gobernador con licencia de Sinaloa.",
+    "title_en": "Editorial: Fight corruption: simultaneous advances",
+    "summary_en": "Several announcements have been made yesterday and important actions have been taken to combat corruption. The Federation's Supreme Audit (ASF) requested that the Financial Intelligence Unit (FIU) block the bank accounts of Nuevo León Governor Samuel García and Sinaloa licensed Governor Rubén Rocha Moya after...",
+    "resumen_en": "Several commercials marked the anti-corruption day: the ASF requested that the UIF block the accounts of Samuel García, Governor of Nuevo León, and Rubén Rocha Moya, Governor with Sinaloa's license."
   },
   {
     "title": "Los celestes cierran filas con colorido banderazo",
@@ -592,7 +847,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "Unos 400 integrantes de La Sangre Azul armaron un colorido banderazo en La Noria para cerrar filas con Cruz Azul antes de la vuelta de la final de la Liga MX frente al Guadalajara."
+    "resumen": "Unos 400 integrantes de La Sangre Azul armaron un colorido banderazo en La Noria para cerrar filas con Cruz Azul antes de la vuelta de la final de la Liga MX frente al Guadalajara.",
+    "title_en": "Celestial close rows with colorful banderzo",
+    "summary_en": "The Blue Cross hobby closed with the equipment at La Noria's headquarters. Around 400 members of The Blue Blood, La Machina's main animation group, organized a colorful banderzo at the last training before the Mx League's final back to Guadalajara.",
+    "resumen_en": "Some 400 members of The Blue Blood built a colorful banderzo at La Noria to close rows with the Blue Cross before the MX League's final turn to Guadalajara."
   },
   {
     "title": "Vinculan también a la ex edil morenista por plagio",
@@ -602,7 +860,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "Michelle Núñez Ponce, ex alcaldesa morenista de Valle de Bravo, fue vinculada a un segundo proceso penal por presunto secuestro exprés con fines de extorsión, tras la valoración de un juez en Toluca."
+    "resumen": "Michelle Núñez Ponce, ex alcaldesa morenista de Valle de Bravo, fue vinculada a un segundo proceso penal por presunto secuestro exprés con fines de extorsión, tras la valoración de un juez en Toluca.",
+    "title_en": "They also link to the former morenist edile by plagiarism",
+    "summary_en": "Toluca, Méx., The former mayor of Valle de Bravo, Michelle Núñez ponce (Morena), was linked to his second criminal proceedings after a court court judge in Toluca felt that the evidence provided by the Public Prosecutor's Office was sufficient to presume his liability for the crime of purport kidnapping for extortion.",
+    "resumen_en": "Michelle Núñez ponce, a former Morenist mayor of Valle de Bravo, was linked to a second criminal proceedings for alleged extortion and extortion after an appraisal of a judge at Toluca."
   },
   {
     "title": "Pese a choque con la oposición, el respeto se impuso, enfatiza Higinio Martínez",
@@ -612,7 +873,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "Higinio Martínez, presidente del Senado, aseguró que pese al choque entre Morena y la oposición, el respeto se impuso y se aprobaron reformas para el bienestar de los mexicanos."
+    "resumen": "Higinio Martínez, presidente del Senado, aseguró que pese al choque entre Morena y la oposición, el respeto se impuso y se aprobaron reformas para el bienestar de los mexicanos.",
+    "title_en": "Despite a clash with opposition, respect was imposed, emphasizes Higinio Martínez",
+    "summary_en": "The President of the Senate, Higinio Martínez, held that at his first meeting, despite the confrontation between Brunette and opposition for his different political positions, respect was put and it was possible to give results by approving reforms for the well-being of Mexicans.",
+    "resumen_en": "Higinio Martínez, President of the Senate, stated that despite the clash between Morena and the opposition, respect was put and reforms were passed for the well-being of Mexicans."
   },
   {
     "title": "Familiares de desaparecidos denuncian ante EZLN carencias para su búsqueda en Veracruz",
@@ -622,7 +886,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "Colectivos de familiares de desaparecidos en Veracruz denunciaron ante representantes del EZLN, en la movilización ‘Abrazo zapatista’, las carencias que enfrentan para buscar a los suyos."
+    "resumen": "Colectivos de familiares de desaparecidos en Veracruz denunciaron ante representantes del EZLN, en la movilización ‘Abrazo zapatista’, las carencias que enfrentan para buscar a los suyos.",
+    "title_en": "families of missing persons report difficulties with EZLN for their search at Veracruz",
+    "summary_en": "Xalapa, Ver., members of families of missing persons's families in the state of Veracruz met yesterday and were heard by representatives of the Zapatista National Liberation Army as part of the mobilization called \"Zapatista Abrazo.\"",
+    "resumen_en": "Collectivos de familiares de desaparecidas en Veracruz denunciaron ante representantes del EZLN, en la mobilisation 'Abrazo despasta', las necesidades que presan para escuer a los sujeres."
   },
   {
     "title": "Feito Pipa y Estrés dominan Corales del Festival del Nuevo Cine Latinoamericano",
@@ -632,7 +899,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Cultura",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "El cine brasileño, invitado de honor del 47 Festival del Nuevo Cine Latinoamericano de La Habana, se llevó el Coral a mejor largometraje de ficción con ‘Feito Pipa’, de Allan Deberton, en una ceremonia que también reconoció a México y Cuba."
+    "resumen": "El cine brasileño, invitado de honor del 47 Festival del Nuevo Cine Latinoamericano de La Habana, se llevó el Coral a mejor largometraje de ficción con ‘Feito Pipa’, de Allan Deberton, en una ceremonia que también reconoció a México y Cuba.",
+    "title_en": "Feito pipa and Estrés dominated Corales at the New Latin American Cinema Festival",
+    "summary_en": "Brazil's cinema closed its participation as an honor guest at the 47 International Festival of the New Latin American Cinema of Havana with the main prize of the fiction competition. Feito pipa, directed by Allan Durson, won the best feature film of fiction at a ceremony that also recognized productions from Mexico, Cuba,...",
+    "resumen_en": "Brazil's cinema, an honor guest at the 47 Festival of the New Latin American Cinema of Havana, brought the Coral to best feature film with Feito Pipa, by Allan Ditton, at a ceremony that also recognized Mexico and Cuba."
   },
   {
     "title": "José Antonio Rojas Nieto: Estrategia energética: la primera",
@@ -642,7 +912,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "¿Cuánta electricidad necesitará México en 2040, en 2050 o en 2060? La respuesta dependerá, entre otros factores, de cuánto transporte, industria y vida doméstica logren funcionar con energía eléctrica."
+    "resumen": "¿Cuánta electricidad necesitará México en 2040, en 2050 o en 2060? La respuesta dependerá, entre otros factores, de cuánto transporte, industria y vida doméstica logren funcionar con energía eléctrica.",
+    "title_en": "José Antonio Rojas Nieto: Energy Strategy: The First",
+    "summary_en": "How much electricity will Mexico require by 2040? 2050? 2060? We hope that every day less to meet your requirements. It really depends, among other things, on how many trucks can ride our highways with batteries, how much industrial steam can be produced with electricity and how many households can cook or heat water with...",
+    "resumen_en": "How much electricity will Mexico require by 2040, 2050 or 2060? The response will depend, among other factors, on how much transport, industry and domestic life they manage to run with electrical power."
   },
   {
     "title": "Recupera Lago de Pátzcuaro 500 hectáreas de agua perdidas en más de 30 años",
@@ -652,7 +925,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "Tras tres años de trabajos en su ribera y dos buenos periodos de lluvias, el Lago de Pátzcuaro recuperó unas 500 hectáreas de superficie de agua que se habían perdido durante más de tres décadas."
+    "resumen": "Tras tres años de trabajos en su ribera y dos buenos periodos de lluvias, el Lago de Pátzcuaro recuperó unas 500 hectáreas de superficie de agua que se habían perdido durante más de tres décadas.",
+    "title_en": "Recovery Lake patzcuaro 500 hectares of water lost in more than 30 years",
+    "summary_en": "Morelia, Mich., The work performed at the shore of Lake patzcuaro for three years, accompanied by two good rainy periods, resulted in the recovery of about 500 hectares of surface water that had been lost in more than three decades, Michoacan environmental authorities reported.",
+    "resumen_en": "After three years of work on its shore and two good rainy periods, Lake pátzcuaro regained about 500 hectares of water area that had been lost for more than three decades."
   },
   {
     "title": "Poblanos destinan 2.3 horas de la semana para acarrear agua",
@@ -662,7 +938,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "En Puebla, acarrear y almacenar agua consume en promedio 2.3 horas de trabajo a la semana, una carga cotidiana que reflejan los datos sobre uso del tiempo retomados en un estudio de vivienda."
+    "resumen": "En Puebla, acarrear y almacenar agua consume en promedio 2.3 horas de trabajo a la semana, una carga cotidiana que reflejan los datos sobre uso del tiempo retomados en un estudio de vivienda.",
+    "title_en": "People spend 2.3 hours a week bringing water",
+    "summary_en": "In Puebla, water cartage and storage represent an average of 2.3 hours of work a week, according to the National Survey on the Use of Time 2024, recast from a study by the National Housing Commission (Conavi). According to the multidimensional poverty measure of the National Institute of Statistics and Geography (Inegi), 387 thousand 410...",
+    "resumen_en": "At Puebla, bringing and storing water consumes an average of 2.3 work hours a week, a daily load that reflect data about using time back in a housing studio."
   },
   {
     "title": "Plan General de Desarrollo, esencial para el rumbo y futuro de la CDMX",
@@ -672,7 +951,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "La capital prepara su primer Plan General de Desarrollo tras un amplio proceso de consulta ciudadana, con la mira puesta en definir el rumbo de la ciudad para los próximos 20 años."
+    "resumen": "La capital prepara su primer Plan General de Desarrollo tras un amplio proceso de consulta ciudadana, con la mira puesta en definir el rumbo de la ciudad para los próximos 20 años.",
+    "title_en": "General Development Plan, vital to the direction and future of the CDMX",
+    "summary_en": "To prepare the project of the first General Development Plan of Mexico City there was a \"process of consultation (citizen) and deliberation, the most extensive in history\" of the capital with the aim of defining the direction of its development over the next 20 years, \"stated Secretary of Welfare and Social Equality Pablo Yanes Rizo.",
+    "resumen_en": "The capital prepares its first General Development Plan after an extensive public consultation process with a view to defining the direction of the city for the next 20 years."
   },
   {
     "title": "Chivas y Cruz Azul apelan a su historia en una nueva realidad",
@@ -682,7 +964,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "Guadalajara y Cruz Azul vuelven a cruzarse con la historia a cuestas: en 1987 los rojiblancos remontaron en casa para quedarse con el campeonato, y hoy ambos apelan a ese pasado en una realidad muy distinta."
+    "resumen": "Guadalajara y Cruz Azul vuelven a cruzarse con la historia a cuestas: en 1987 los rojiblancos remontaron en casa para quedarse con el campeonato, y hoy ambos apelan a ese pasado en una realidad muy distinta.",
+    "title_en": "Chivas and Cruz Azul call his story into a new reality",
+    "summary_en": "In June 1987, Mexico still had a fresh memory of the World Cup. The old concrete stadiums - as the Azteca and Jelisco - had 38-day tournaments with every victory worth just two points. Guadalajara and Cruz Azul have defined the champion of that season in a series that the Rojiwhites have been back at home (4-2 global),...",
+    "resumen_en": "Guadalajara and Cruz Azul re-interacted with history at their expense: in 1987 the Rojiwhas came back at home and stayed with the championship and today they both appeal to that past in a very different reality."
   },
   {
     "title": "México, subcampeón varonil y femenil en flag football de la Nations Cup",
@@ -692,7 +977,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "México se quedó a un paso del título en la Nations Cup de flag football: tanto la selección femenil como la varonil cayeron ante Estados Unidos en las finales disputadas en Frisco, Texas."
+    "resumen": "México se quedó a un paso del título en la Nations Cup de flag football: tanto la selección femenil como la varonil cayeron ante Estados Unidos en las finales disputadas en Frisco, Texas.",
+    "title_en": "Mexico, male and male pounding champion at the United Nations Cup",
+    "summary_en": "The Mexican selection of female and manly flag football closed their participation at the USA Football Nations Cup with two second locations after falling to the U.S. at the final contest held at Frisco, Texas.",
+    "resumen_en": "Mexico stayed a step back from the title at the Frisco's Flag Fotball Cup: both the women's and the manly's selection fell to the U.S. at the final challenges in Frisco, Texas."
   },
   {
     "title": "Rolando Cordera Campos: Reimaginar nuestra democracia",
@@ -702,7 +990,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "Una manifestación de alcances nacionales en defensa de la democracia, realizada el pasado domingo 6 de diciembre, reaviva la reflexión sobre cómo reimaginar la democracia mexicana."
+    "resumen": "Una manifestación de alcances nacionales en defensa de la democracia, realizada el pasado domingo 6 de diciembre, reaviva la reflexión sobre cómo reimaginar la democracia mexicana.",
+    "title_en": "Rolando Cordera Campos: Reimagining our Democracy",
+    "summary_en": "A demonstration of national outreach in defence of democracy was held last Sunday, 6 December. The speaker of the march in Mexico City was José Woldenberg, who gave us a memorable speech, as his public and political performance has been throughout decades.",
+    "resumen_en": "A demonstration of national outreach in defence of democracy, held last Sunday, 6 December, challenges reflection on how to reimagine Mexican democracy."
   },
   {
     "title": "Aplazan acuerdo de aranceles",
@@ -712,7 +1003,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "Las pláticas comerciales con Canadá y México no traerían anuncios inmediatos, en medio de la ofensiva arancelaria de Donald Trump y a días de la cumbre del G-20 en Florida."
+    "resumen": "Las pláticas comerciales con Canadá y México no traerían anuncios inmediatos, en medio de la ofensiva arancelaria de Donald Trump y a días de la cumbre del G-20 en Florida.",
+    "title_en": "Postponement of tariff agreement",
+    "summary_en": "A U.S. official thought yesterday that there will be no commercials about commercial talks with Canada and Mexico, amidst President Donald Trump's tariff offensive at the Group of 20 summit in Florida next week.",
+    "resumen_en": "The commercial talks with Canada and Mexico would have no immediate announcement, amidst Donald Trump's tariff offensive and a few days after his G20 summit in Florida."
   },
   {
     "title": "La Presidenta llega hoy a la cumbre del G-20; sin confirmar, cita con Trump",
@@ -722,7 +1016,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "La presidenta Claudia Sheinbaum llega a Miami para participar en la cumbre de líderes del G-20, en medio de un fuerte operativo de seguridad y sin que esté confirmada una cita con Trump."
+    "resumen": "La presidenta Claudia Sheinbaum llega a Miami para participar en la cumbre de líderes del G-20, en medio de un fuerte operativo de seguridad y sin que esté confirmada una cita con Trump.",
+    "title_en": "The President today arrives at the G-20 summit and without confirmation she cites with Trump",
+    "summary_en": "Miami. Amidst a mega-security operation, from the airport of this town known as \"the capital of Latin America,\" by the collection of Hispanics living here - seven out of every 10 - will be held the Group of 20 Leaders Summit (G-20), at which Mexico's president, Claudia Sheinbaum Pardo, will participate, with messages about how to...",
+    "resumen_en": "President Claudia Sheinbaum arrives in Miami to participate in the G-20 leadership summit, amidst a strong security operation and without an appointment with Trump being confirmed."
   },
   {
     "title": "La ASF presenta denuncias penales contra municipios en nueve estados",
@@ -732,7 +1029,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "La Auditoría Superior de la Federación comenzó a presentar denuncias penales por contrataciones irregulares e incumplimientos en obras o entregas atribuidos a municipios de nueve estados."
+    "resumen": "La Auditoría Superior de la Federación comenzó a presentar denuncias penales por contrataciones irregulares e incumplimientos en obras o entregas atribuidos a municipios de nueve estados.",
+    "title_en": "The AFS submits criminal complaints against municipalities in nine states",
+    "summary_en": "The Federation's Higher Audit (ASF) initiated the filing of criminal complaints concerning irregular recruitment or non-compliance with works or surrender of goods or services performed by different municipalities of Guerrero, Chiapas, Guanajuato, Veracruz and the state of Mexico and takes criminal proceedings for similar situations with respect to...",
+    "resumen_en": "The Federation's Supreme Audit began filing criminal complaints about irregular recruitment and non-compliance with works or surrender attributed to municipalities in nine states."
   },
   {
     "title": "Exige ONG a Jalisco aceptar recomendación de CNDH",
@@ -742,7 +1042,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "Una organización de derechos humanos exigió a Jalisco aceptar por completo la recomendación de la CNDH por tortura, detenciones arbitrarias y uso excesivo de la fuerza contra 33 personas durante una megamarcha por agua limpia."
+    "resumen": "Una organización de derechos humanos exigió a Jalisco aceptar por completo la recomendación de la CNDH por tortura, detenciones arbitrarias y uso excesivo de la fuerza contra 33 personas durante una megamarcha por agua limpia.",
+    "title_en": "Requires NGOs to Jalisco to accept CNDH recommendation",
+    "summary_en": "The Center for Justice for Peace and Development (Cphad) required the authorities of the state of Jalisco to accept fully the recommendation issued by the National Commission for Human Rights (CNDH) concerning acts of torture against 33 persons, arbitrary detentions and excessive use of force committed at megamarcha by clean water, and...",
+    "resumen_en": "A human rights organization required Jalisco to fully accept the CNDH's recommendation for torture, arbitrary detention and excessive use of force against 33 people during a clean water mega-court."
   },
   {
     "title": "Doce años presa y sin sentencia por un crimen que no cometió",
@@ -752,7 +1055,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Seguridad",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "Mónica Yuliana Espinoza Balderas lleva 12 años presa y sin sentencia por un crimen que no cometió: fue detenida en Tehuacán por hombres de civil que la vendaron y esposaron, en un momento que ella pensó que era un secuestro."
+    "resumen": "Mónica Yuliana Espinoza Balderas lleva 12 años presa y sin sentencia por un crimen que no cometió: fue detenida en Tehuacán por hombres de civil que la vendaron y esposaron, en un momento que ella pensó que era un secuestro.",
+    "title_en": "Twelve years imprisonment and without conviction for a crime that she did not commit",
+    "summary_en": "12 years, 6 months and 10 days ago, Mónica Yuliana Espinoza Balderas came to university at Tehuacan, Puebla, and about 20 men dressed as civilians put her up and his eyes were sold and cuffed and put her into a truck. He thought this was about a kidnapping.",
+    "resumen_en": "Mónica Yuliana Espinoza Balderas has been in jail for 12 years and without conviction for a crime that she did not commit: she was arrested at Tehuacan by men of civilian who sold and handcuffed her at a time that she thought was a kidnapping."
   },
   {
     "title": "Apoyan empresas la política industrial de Sheinbaum",
@@ -762,7 +1068,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "Cámaras industriales y el sector manufacturero de exportación respaldaron a la presidenta Claudia Sheinbaum frente a los señalamientos de Estados Unidos sobre un supuesto exceso de capacidad productiva en México, apostando por el diálogo y la integración de América del Norte."
+    "resumen": "Cámaras industriales y el sector manufacturero de exportación respaldaron a la presidenta Claudia Sheinbaum frente a los señalamientos de Estados Unidos sobre un supuesto exceso de capacidad productiva en México, apostando por el diálogo y la integración de América del Norte.",
+    "title_en": "Support Sheinbaum's Industrial Policy",
+    "summary_en": "Industrial chambers and export manufacturing industry supported President Claudia Sheinbaum with U.S. statements about an alleged excess production capacity in Mexico and agreed to uphold North American integration and seek agreements through dialogue.",
+    "resumen_en": "Industrial chambers and export manufacturing industry supported President Claudia Sheinbaum in face of U.S. statements about an alleged excess production capacity in Mexico, and focused on North American dialogue and integration."
   },
   {
     "title": "Los altos costos de importación han encarecido el bacalao, aseguran comerciantes",
@@ -772,122 +1081,10 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-13 05:23",
     "image": "",
-    "resumen": "A dos semanas de la cena de Navidad, el bacalao ya cuesta entre 500 y mil pesos el kilo, un encarecimiento que los comerciantes atribuyen a los altos costos de importación."
-  },
-  {
-    "title": "Gasolina en Puebla: precio de la magna, premium y diésel este domingo 13 de diciembre",
-    "summary": "La Comisión Nacional de Energía es el organismo encargado de informar todos los días el precio de los carburantes en el país",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/gasolina-en-puebla-precio-de-la-magna-premium-y-diesel-este-domingo-13-de-diciembre/",
-    "category": "Estados",
-    "date": "2026-12-13 05:16",
-    "image": "https://www.infobae.com/resizer/v2/KHN4YFS3QBFB3KFQMORFGGCZMU.jpg?auth=5602fd43e2ee4d751a5e3de593e1adde6ce42be38f71590c08d844324e8bbdd9&smart=true&width=1920&height=1080",
-    "summary_en": "The National Commission for Energy (NEC) is the body charged with daily information about fuel prices in the country",
-    "resumen": "Si vas a cargar combustible este domingo en Puebla, revisa cuánto cuestan hoy la magna, la premium y el diésel según los precios que informa a diario la Comisión Nacional de Energía."
-  },
-  {
-    "title": "Crystal Mendivil revela que su esposo enfrenta una dura batalla contra la leucemia: “Estamos en la lucha”",
-    "summary": "La conductora de Imagen Televisión relató cómo un desmayo y una tos persistente llevaron a diagnosticar a su pareja Aarón Guerrero",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/crystal-mendivil-revela-que-su-esposo-enfrenta-una-dura-batalla-contra-la-leucemia-estamos-en-la-lucha/",
-    "category": "Estados",
-    "date": "2026-12-13 05:11",
-    "image": "https://www.infobae.com/resizer/v2/GC75VTHLDNBDRGZWL6OFRUURVY.jpg?auth=f4888b4c989b6ab5668ae951f31ee5b60beda4df2a33fcd99f6386e02e748e4d&smart=true&width=1920&height=1080",
-    "resumen": "La conductora Crystal Mendivil contó que su esposo, Aarón Guerrero, enfrenta una dura batalla contra la leucemia, un diagnóstico al que llegaron tras un desmayo y una tos persistente. “Estamos en la lucha”, compartió."
-  },
-  {
-    "title": "Hoy No Circula: qué autos descansan este domingo 13 de diciembre",
-    "summary": "El programa no opera de manera habitual en la CDMX y el Estado de México pueden circular todos los vehículos",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/hoy-no-circula-que-autos-descansan-este-domingo-13-de-diciembre/",
-    "category": "Estados",
-    "date": "2026-12-13 05:00",
-    "image": "https://www.infobae.com/resizer/v2/QD5UAFQZ75BKHGHVIUWMLHN2BM.png?auth=f1281456185d20496d5897bf0f863fc42c90d5374dc3bbd56400951a13746ed7&smart=true&width=1536&height=1024",
-    "resumen": "Este domingo el Hoy No Circula no opera de manera habitual en la CDMX y el Estado de México, por lo que pueden circular todos los vehículos."
-  },
-  {
-    "title": "Fernando Quirarte espera que Chivas repita la historia frente a Cruz Azul; “Está pasando lo mismo que hace 40 años”",
-    "summary": "El exjugador del Guadalajara compartió su deseo de que se repita la historia de aquella final",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/fernando-quirarte-espera-que-chivas-repita-la-historia-frente-a-cruz-azul-esta-pasando-lo-mismo-que-hace-40-anos/",
-    "category": "Nación",
-    "date": "2026-12-13 04:44",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/JJKNMTCHZZH4DL66IRLEL5PVDM.jpg?auth=92bc4b2afe89c96202d74a7818db8a8cf3528073e1c17d472ad4636b90df87b6&smart=true&width=500",
-    "resumen": "Fernando Quirarte espera que Chivas repita frente a Cruz Azul la historia de aquella final: “Está pasando lo mismo que hace 40 años”, asegura el exjugador del Guadalajara."
-  },
-  {
-    "title": "Se registra sismo de 4.1 de magnitud en Oaxaca",
-    "summary": "El movimiento sísmico pasó a las 23:07 horas, a una distancia de 97 km de Salina Cruz y tuvo una profundidad de 17.1 km",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/se-registra-sismo-de-41-de-magnitud/",
-    "category": "Estados",
-    "date": "2026-12-13 04:43",
-    "image": "https://www.infobae.com/resizer/v2/6FEUQO4LGRFYZGNBS7TRSM5SO4.jpg?auth=82f20c7f1645192d8e68a4f378b497ba3e1ec2f028a523ef9a6256964013ce3e&smart=true&width=1920&height=1080",
-    "resumen": "Un sismo de magnitud 4.1 se registró a las 23:07 horas a 97 kilómetros de Salina Cruz, Oaxaca, con una profundidad de 17.1 kilómetros."
-  },
-  {
-    "title": "Fernando Quirarte recuerda lo especial que fue su gol al Cruz Azul en la final del 86; “Le di gracias al cielo para mi padre”",
-    "summary": "El Sheriff recuerda ese momento con particular cariño y nostalgia",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/fernando-quirarte-recuerda-lo-especial-que-fue-su-gol-al-cruz-azul-en-la-final-del-86-le-di-gracias-al-cielo-para-mi-padre/",
-    "category": "Nación",
-    "date": "2026-12-13 04:38",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/UYOTYFKCPZHH7APAUWG6TSCR6Y.jpg?auth=494ff812967148356d0ff9e96f0c9e7fb02fdd594c1abb54927c4e621b4db3d3&smart=true&width=500",
-    "resumen": "Fernando Quirarte recuerda con cariño y nostalgia su gol al Cruz Azul en la final del 86, un momento en el que le dio gracias al cielo pensando en su padre."
-  },
-  {
-    "title": "EN VIVO | Clima CDMX y resto de México hoy domingo 13 de diciembre: se espera un contraste climático por el frente frío número 12",
-    "summary": "Consulta en tiempo real actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en el país",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/en-vivo-clima-cdmx-y-resto-de-mexico-hoy-domingo-13-de-diciembre/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-13 04:25",
-    "image": "https://www.infobae.com/resizer/v2/U5YTGAPO7ZCKLK5QGEFRL3LTTI.jpg?auth=3fb1247fc3c41f9b9eef5565e4a72b6cd0dfad309e0c250fa74cbfb3e4d960f5&smart=true&width=1920&height=1080",
-    "resumen": "Este domingo 13 de diciembre, el clima en México amaneció dividido en dos historias que conviene tener presentes antes de salir de casa. Por un lado, el frente frío número 12 avanzará sobre el norte y el noreste del país, acompañado de rachas fuertes de viento, posibles tolvaneras y lluvias en distintas entidades. Por el otro, en buena parte del resto del territorio se espera cielo despejado a parcialmente nublado y baja probabilidad de lluvia. Esa combinación es la que da forma al contraste climático del día: mientras unas regiones deberán cuidarse del viento y del agua, otras vivirán una jornada mucho más tranquila, aunque no por ello libre del frío propio de la temporada.\n\nEl sistema frontal no llega solo. De acuerdo con el pronóstico, interactuará con la corriente en chorro subtropical y con una vaguada en niveles medios y altos de la atmósfera, una mezcla que favorecerá vientos fuertes a muy fuertes en el norte, el noreste y el noroeste. En cuanto a la lluvia, se esperan intervalos de chubascos en Nuevo León y Tamaulipas, además de precipitaciones aisladas en Chihuahua, Durango y Sinaloa. A eso se suma el ingreso de humedad desde el océano Pacífico, el golfo de México y el mar Caribe, que también generará lluvias en el occidente, el sur, el sureste y la península de Yucatán. Es decir, aunque el frente se concentre en una zona, la humedad mantendrá actividad en varias regiones del país al mismo tiempo.\n\nPara la Ciudad de México y el Valle de México, el mensaje principal es abrigarse bien en los extremos del día. Prevalecerá un ambiente frío a muy frío durante las primeras horas y también por la noche, una condición que se extenderá a las entidades de la Mesa del Norte y la Mesa Central. Quien salga temprano, regrese tarde o pase tiempo al aire libre notará ese descenso con mayor claridad, sobre todo si el viento acompaña. En diciembre, este tipo de mañanas y noches frías suele contrastar con las horas centrales, por lo que vestirse por capas puede marcar la diferencia entre pasar el día cómodo o resentir cada cambio de temperatura al entrar y salir de lugares cerrados.\n\nLa historia del frente frío 12 no termina el domingo. Su masa de aire frío favorecerá el descenso de las temperaturas y, durante la madrugada del lunes, provocará un evento de Norte en el litoral del golfo de México, con rachas de 60 a 80 kilómetros por hora en Tamaulipas y el norte de Veracruz. Por eso, seguir las actualizaciones en tiempo real resulta especialmente útil: los avisos pueden precisar qué zonas sentirán con más fuerza el viento, dónde caerá la lluvia y cómo evolucionará el frío conforme avance el sistema. Antes de emprender un traslado largo o planear actividades al aire libre, vale la pena revisar el reporte más reciente de tu localidad y tomar precauciones sencillas, como asegurar objetos que puedan volarse, manejar con cuidado si hay tolvaneras o pavimento mojado y no subestimar el abrigo, porque el domingo se moverá entre el viento del norte, la lluvia dispersa y un frío que se hará sentir al caer la noche.",
-    "title_en": "EN VIVO ю 124; Climate CDMX and rest of Mexico today Sunday, December 13",
-    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country"
-  },
-  {
-    "title": "Gasolina en Jalisco: precio de la magna, premium y diésel este sábado 12 de diciembre",
-    "summary": "La Comisión Nacional de Energía es el organismo encargado de informar todos los días el costo de las gasolinas en el país",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/gasolina-en-jalisco-precio-de-la-magna-premium-y-diesel-este-sabado-12-de-diciembre/",
-    "category": "Estados",
-    "date": "2026-12-13 04:17",
-    "image": "https://www.infobae.com/resizer/v2/6NUTLUQRYVHCBJQ7HUJKEHJVOA.jpg?auth=663a3822d70c158a01430fb0aa7acc996edbf6d7a8bd451eaf579c1a42ae4da2&smart=true&width=1920&height=1080",
-    "summary_en": "The National Energy Commission (NEC) is the body charged with daily information about the cost of gasoline in the country",
-    "resumen": "Consulta cuánto costaron este sábado en Jalisco la gasolina magna, la premium y el diésel, de acuerdo con la información diaria de la Comisión Nacional de Energía."
-  },
-  {
-    "title": "Gabriel Caballero revela el secreto del Pachuca de Enrique Meza; la fórmula del 'Ojitos'",
-    "summary": "El exmundialista con México en Corea-Japón 2002 devela el misterio detrás de aquellos Tuzos dirigidos por el Ojitos",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/gabriel-caballero-revela-el-secreto-del-pachuca-de-enrique-meza-la-formula-del-ojitos/",
-    "category": "Nación",
-    "date": "2026-12-13 04:16",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/BDGHJVVYJVGRNDGNUNE2J4W6XY.jpg?auth=7acd2390b1b8b1f86750d2450bce2ff03341fa2210b606ec7e6087dac0f48925&smart=true&width=500",
-    "resumen": "Gabriel Caballero, mundialista con México en Corea-Japón 2002, revela cuál era el secreto detrás de aquel Pachuca dirigido por Enrique Meza, el ‘Ojitos’."
-  },
-  {
-    "title": "Ciudad de México: así quedó el precio de la gasolina hoy sábado 12 de diciembre",
-    "summary": "El costo de los carburantes en el país depende de varios factores, entre ellos los costos de referencia, la carga impositiva y los gastos asociados a la logística de traslado",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/ciudad-de-mexico-asi-quedo-el-precio-de-la-gasolina-hoy-sabado-12-de-diciembre/",
-    "category": "Estados",
-    "date": "2026-12-13 04:16",
-    "image": "https://www.infobae.com/resizer/v2/7FSD6LWXONAJFKYGTVPFDIFWFU.jpg?auth=7399177e06f91d15746f9ca9f6e669980d9041f1bc1e432f7817962df3a28e10&smart=true&width=1920&height=1080",
-    "summary_en": "The cost of fuel in the country depends on a number of factors, including reference costs, tax burden and costs associated with transport logistics",
-    "resumen": "Así quedaron este sábado los precios de la gasolina en la Ciudad de México, costos que dependen de factores como los precios de referencia, la carga impositiva y la logística de traslado."
-  },
-  {
-    "title": "Gabi Caballero recuerda la Sudamericana a 20 años de la hazaña; \"Un título separado del resto\", asegura",
-    "summary": "Gabriel Caballero recuerda el día que ganaron la Copa Sudamericana, en 2006 contra Colo-Colo. Es el único club mexicano que lo ha logrado",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/gabi-caballero-recuerda-la-sudamericana-a-20-anos-de-la-hazana-un-titulo-separado-del-resto-asegura/",
-    "category": "Nación",
-    "date": "2026-12-13 03:58",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/6IAK2FWTYNDEHOEKFNYNNBODTY.jpg?auth=461d2c402c7ad5c81354a14c3465697cb1fb6066af641be9d510a42ce8a06640&smart=true&width=500",
-    "resumen": "A 20 años de la hazaña, Gabriel Caballero recuerda la Copa Sudamericana ganada en 2006 contra Colo-Colo, un logro que ningún otro club mexicano ha conseguido y que él considera un título separado del resto."
+    "resumen": "A dos semanas de la cena de Navidad, el bacalao ya cuesta entre 500 y mil pesos el kilo, un encarecimiento que los comerciantes atribuyen a los altos costos de importación.",
+    "title_en": "The high import costs have increased cod, they secure traders",
+    "summary_en": "The rise in the price of cod per kilo has affected public market traders and established businesses that have been dedicated for decades to selling this and other products for decembrines parties. Just two weeks after Christmas dinner, the amount goes from 500 to a thousand pesos, and traders stated that it's because prices have been rising from...",
+    "resumen_en": "Two weeks after Christmas dinner, cod currently costs about 500 to 1,000 pesos a kilo, an increase that traders assign to high import costs."
   },
   {
     "title": "‘La guerra se terminó’: Farmacias Guadalajara indemniza a tiktoker tras polémica por exhibidor de Ferrero",
@@ -899,7 +1096,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Zu1g7x5JEtnnWTWU6EPf1GrAaIQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ET6OWGWBO5C53HC662S6Z4HUPY.png",
     "resumen": "“La guerra se terminó”: Farmacias Guadalajara indemnizó a la tiktoker Paprika y cerró el conflicto laboral que desató la polémica por un exhibidor de Ferrero Rocher.",
     "title_en": "'The war's over ': Guadalajara pharmacies compensates tiktoker after controversy by Ferrero's exhibitor",
-    "summary_en": "Guadalajara and Papika pharmacies put an end to the labor conflict after a dispute with a Ferrero Rocher exhibitor."
+    "summary_en": "Guadalajara and Papika pharmacies put an end to the labor conflict after a dispute with a Ferrero Rocher exhibitor.",
+    "resumen_en": "\"The war's over\": Guadalajara pharmacies compensated tiktoker Paprika and closed the labor conflict that unleashed the controversy by an exhibitor of Ferrero Rocher."
   },
   {
     "title": "La historia de la meta de 3% para la inflación",
@@ -911,7 +1109,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/iR9OTbzUYB75eEfIJO-vc-79cmA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/6T4AR62DOBG6BFMYPO3JRVNPLI.jpg",
     "resumen": "¿Por qué el Banco de México persigue una inflación de 3 por ciento? Esta es la historia detrás de esa meta.",
     "title_en": "The 3% target for inflation",
-    "summary_en": "What's the reason why the Bank of Mexico aims at 3% inflation as measured by the national consumer price index?"
+    "summary_en": "What's the reason why the Bank of Mexico aims at 3% inflation as measured by the national consumer price index?",
+    "resumen_en": "Why does the Bank of Mexico have 3% inflation? That's the story behind that goal."
   },
   {
     "title": "Alerta ambiental en Yucatán: Reserva de Celestún pierde 7 mil 688 metros cuadrados de manglar",
@@ -923,7 +1122,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/l4pmK2tQHa8X4mnDfEJnPNjVNtA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/Z3AXSYMXHRCGLGTUIFZ5WA36OY.png",
     "resumen": "La Profepa detectó en la Reserva de la Biosfera Ría Celestún la pérdida de 7 mil 688 metros cuadrados de manglar por actividades agropecuarias irregulares.",
     "title_en": "Environmental alert at Yucatan: Celestún Reserve lose 7 thousand 688 square metres of mangrove",
-    "summary_en": "Profepa found damage to the Ria Celestún Biosphere Reserve by irregular farming activity leading to mangrove loss."
+    "summary_en": "Profepa found damage to the Ria Celestún Biosphere Reserve by irregular farming activity leading to mangrove loss.",
+    "resumen_en": "The Proffepa found at the Reia Celestún Biosphere Reserve the loss of 7 thousand 688 square metres of mangrove by irregular agricultural activity."
   },
   {
     "title": "¡El ‘Gigante de Acero’ pesa! Rayadas derrota a Chivas y avanza a la final de la Liga MX Femenil",
@@ -935,7 +1135,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/_qQX1-KJBQghtB6DK-VAlWsgWN0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3V26SK4WVNFUXAIGKISO67C6HY.png",
     "resumen": "Chivas busca remontar la eliminatoria ante Rayadas en la semifinal de vuelta de la Liga MX Femenil. Aquí puedes consultar cuándo, a qué hora y dónde ver el partido en vivo.",
     "title_en": "The 'Steel Giant' weighs! Rivals defeat Chivas and advance to the final of the MX Women's League",
-    "summary_en": "Chivas wants to get his disposal back to Rayadas. Check when, what time and where to see the semifinal back from the MX Women's League."
+    "summary_en": "Chivas wants to get his disposal back to Rayadas. Check when, what time and where to see the semifinal back from the MX Women's League.",
+    "resumen_en": "Chivas seeks to remount the disposal to Rayadas at the semifinal back of the MX Women's League. Here you can check when, what time and where to watch the live party."
   },
   {
     "title": "Morena anuncia a sus ‘corcholatas’ para CDMX: ¿Quiénes son los virtuales candidatos a alcaldes?",
@@ -947,7 +1148,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ZadYAIjllPoke_bWAG2jdnDmmHo=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JODB4LENUFHM5GH47ETHEAFZOQ.jpg",
     "resumen": "Morena en la CDMX presentó a sus coordinadores en defensa de la transformación, los virtuales candidatos a alcaldes rumbo a las elecciones de 2027.",
     "title_en": "Brunette Announces its \"clatas\" for CDMX: Who are the virtual candidates for mayors?",
-    "summary_en": "Brunette at CDMX told his coordinators about the transformation for the 2027 elections."
+    "summary_en": "Brunette at CDMX told his coordinators about the transformation for the 2027 elections.",
+    "resumen_en": "Brunette at the CDMX presented its coordinators in defence of the transformation, the virtual candidates for mayors leading to the 2027 elections."
   },
   {
     "title": "Caso Alexa y Karla Hernández: Detienen a madre de implicado en su desaparición; es policía municipal",
@@ -959,7 +1161,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/qBGq1KXFCK1B4LfsVBP2bjLs25M=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/7F3DOWCJYRCSTLZ6N47UYNAIOI.png",
     "resumen": "La Fiscalía de Chihuahua detuvo a Ericka G. P., policía municipal y madre del principal imputado por la desaparición de Alexa y Karla Hernández Talavera, halladas sin vida en Ciudad Juárez.",
     "title_en": "Alexa and Karla Hernández case: Mother arrested as accused of his disappearance",
-    "summary_en": "The Chihuahua Prosecutor's Office arrested Ericka G. P., the mother of the main accused for the disappearance of the sisters Alexa and Karla Hernández Talavera, found homeless in Ciudad Juárez."
+    "summary_en": "The Chihuahua Prosecutor's Office arrested Ericka G. P., the mother of the main accused for the disappearance of the sisters Alexa and Karla Hernández Talavera, found homeless in Ciudad Juárez.",
+    "resumen_en": "The Chihuahua Prosecutor's Office arrested Ericka G. P., a local police and mother of the main accused for the disappearance of Alexa and Karla Hernández Talavera, found homeless at Ciudad Juárez."
   },
   {
     "title": "Sheinbaum conversa con el papa León XIV y reitera invitación",
@@ -971,7 +1174,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/12/6b1e08b510ef8.webp",
     "resumen": "Sheinbaum conversó con el papa León XIV en el marco del Día de la Virgen de Guadalupe sobre la paz, los derechos humanos y los migrantes mexicanos, y le reiteró la invitación.",
     "title_en": "Sheinbaum converts with Pope Leo XIV and reiterates his invitation",
-    "summary_en": "In the framework of the celebrations of the Day of the Virgin of Guadalupe, the Mandataria and Pontiff have been talking about peace, human rights and the contribution of Mexican migrants to both Mexico and the U.S.."
+    "summary_en": "In the framework of the celebrations of the Day of the Virgin of Guadalupe, the Mandataria and Pontiff have been talking about peace, human rights and the contribution of Mexican migrants to both Mexico and the U.S..",
+    "resumen_en": "Sheinbaum talked with Pope Leo XIV as part of the Day of the Virgin of Guadalupe about peace, human rights and Mexican migrants and reiterated his invitation."
   },
   {
     "title": "Paseo Nocturno Navideño en CDMX: fecha, horario, ruta y actividades",
@@ -983,7 +1187,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/14/693ebff3b649e.jpeg",
     "resumen": "El último Paseo Nocturno Navideño de 2026 en la CDMX tendrá 22 kilómetros de recorrido, un circuito en Chapultepec y préstamo gratuito de bicicletas.",
     "title_en": "Night Ride with CDMX: date, schedule, route and activities",
-    "summary_en": "The last Christmas Night Ride 2026 will have a 22 km tour, a special circuit at the Chapultepec Forest and free bicycle loan for those wanting to learn how to pedal."
+    "summary_en": "The last Christmas Night Ride 2026 will have a 22 km tour, a special circuit at the Chapultepec Forest and free bicycle loan for those wanting to learn how to pedal.",
+    "resumen_en": "The last Christmas Night Ride 2026 at the CDMX will have 22 km of tour, a circuit at Chapultepec and free bicycle loan."
   },
   {
     "title": "Candidaturas independientes 2027: este domingo vence el plazo para aspirantes",
@@ -995,7 +1200,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/29/6a6ae2ba77a69.jpeg",
     "resumen": "Quienes busquen una diputación federal por la vía independiente tienen hasta el 13 de diciembre para presentar su manifestación de intención ante el INE.",
     "title_en": "2027 independent candidates: this Sunday's deadline for applicants expires",
-    "summary_en": "Those who seek a federal deputy through an independent candidacy will have till December 13 to propose their intention to the INE."
+    "summary_en": "Those who seek a federal deputy through an independent candidacy will have till December 13 to propose their intention to the INE.",
+    "resumen_en": "Those who seek an independent federal office have till December 13 to propose their intention to the INE."
   },
   {
     "title": "Máynez reacciona a críticas por precandidatura de Mariana Rodríguez: ‘Morena va muy abajo en las encuestas’",
@@ -1007,7 +1213,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/R19_-1DQeiHR8VdJxlPs0i4NZN4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/SV6MRZ4PTBDMVD5JJFDBCAHANE.jpg",
     "resumen": "Jorge Álvarez Máynez salió a defender la precandidatura de Mariana Rodríguez y acusó al Gobierno federal de meterse en la elección de Nuevo León 2027. Según él, los cuestionamientos llegan porque Morena va muy abajo en las encuestas.",
     "title_en": "Máynez Reacts to Critiques for Mariana Rodriguez's Retirement: 'Morena goes far down in polls'",
-    "summary_en": "Jorge Álvarez Máynez accused the federal Government of interfering with the elections at Nuevo León 2027 after questioning about Mariana Rodriguez's precandidacy."
+    "summary_en": "Jorge Álvarez Máynez accused the federal Government of interfering with the elections at Nuevo León 2027 after questioning about Mariana Rodriguez's precandidacy.",
+    "resumen_en": "Jorge Alvarez Máynez went out to defend Mariana Rodriguez's precandidacy and accused the federal Government of getting into the New Lion 2027 election. According to him, questions come because Brunette goes far down in polls."
   },
   {
     "title": "Rumbo al G20: Lula Da Silva confirma reunión con Sheinbaum para ‘mejorar relaciones comerciales’",
@@ -1019,7 +1226,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/HjU3AioTC3lndaGwFcMX-kaxa9w=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/W5L7J7A5V5BHBAFHPW7GGSGVGY.jpg",
     "resumen": "Rumbo al G20, Lula da Silva confirmó que se reunirá con Claudia Sheinbaum para fortalecer el comercio entre Brasil y México. China es hoy el principal socio comercial de Brasil y ambos líderes ya se han encontrado en varias ocasiones.",
     "title_en": "Heading to G20: Lula Da Silva confirms meeting with Sheinbaum to 'improve commercial relations'",
-    "summary_en": "China was Brazil's leading trading partner and both leaders had met on numerous occasions."
+    "summary_en": "China was Brazil's leading trading partner and both leaders had met on numerous occasions.",
+    "resumen_en": "Runto al G20, Lula da Silva confirmed that she will meet with Claudia Sheinbaum to strengthen trade between Brazil and Mexico. China today is Brazil's leading trading partner and both leaders have been found several times."
   },
   {
     "title": "Chivas vs. Cruz Azul: ¿la final de vuelta será exclusiva de Amazon Prime Video?",
@@ -1031,7 +1239,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/12/6b1de8a842af4.webp",
     "resumen": "Cruz Azul llega con ventaja de 2-1 al Estadio Akron para la final de vuelta contra Chivas, donde se definirá al campeón del Apertura 2026. La duda que encendió la polémica es si el partido será exclusivo de Amazon Prime Video.",
     "title_en": "Chivas vs. Blue Cross: will the end back be unique to Amazon Prime Video?",
-    "summary_en": "The machine with an advantage of 2-1 to the Akron Stadium, where the champion of the 2026 Opening will be defined amidst the polemic for the rights of transmission."
+    "summary_en": "The machine with an advantage of 2-1 to the Akron Stadium, where the champion of the 2026 Opening will be defined amidst the polemic for the rights of transmission.",
+    "resumen_en": "Cruz Azul arrives with an advantage of 2-1 at Akron Stadium for the final back against Chivas, where the champion of the 2026 Opening will be defined. The doubt that the controversy ignited is whether the party will be unique to Amazon Prime Video."
   },
   {
     "title": "‘No tengo nada que esconder’: Samuel García niega que la UIF congelara sus cuentas bancarias",
@@ -1043,7 +1252,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "“No tengo nada que esconder”, dijo Samuel García al negar que la UIF le hubiera congelado las cuentas bancarias. La ASF había solicitado bloquearlas por presuntas triangulaciones de recursos públicos.",
     "title_en": "'I have nothing to hide ': Samuel García denies that the FIU frozen his bank accounts",
-    "summary_en": "The Governor of Nuevo León denied that FIU had frozen its bank accounts after FSA requested to block them for alleged triangulations of public resources."
+    "summary_en": "The Governor of Nuevo León denied that FIU had frozen its bank accounts after FSA requested to block them for alleged triangulations of public resources.",
+    "resumen_en": "\"I have nothing to hide,\" Samuel García said by denying that the FIU had frozen his bank accounts. The FSA had requested to block them for alleged triangulations of public resources."
   },
   {
     "title": "México rechaza críticas de Estados Unidos a su política industrial en plena negociación arancelaria",
@@ -1055,19 +1265,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/06/03/6a205baf30022.webp",
     "resumen": "En plena negociación arancelaria, México rechazó las críticas de Estados Unidos a su política industrial. El vecino del norte recibe el 80% de las exportaciones mexicanas, la mayoría amparadas por el T-MEC, que también incluye a Canadá.",
     "title_en": "Mexico Rejects U.S. Criticism of its Industrial Policy in Full Tariff Negotiation",
-    "summary_en": "The U.S. receives 80% of Mexican exports, most of them covered by the T-MEC free trade treaty, which also includes Canada."
-  },
-  {
-    "title": "La USTR propone medidas contra México por exceso de capacidad industrial",
-    "summary": "La USTR publicó un informe exhaustivo que detalla los actos, políticas y prácticas de México que “generan, mantienen o contribuyen al exceso de capacidad estructural y a la producción”.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/empresas/ustr-propone-medidas-mexico-exceso-capacidad-industrial-20261212-848693.html",
-    "category": "Economía",
-    "date": "2026-12-12 18:01",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/21/6a5fd65fb2d2a.webp",
-    "resumen": "La USTR publicó un informe exhaustivo sobre actos, políticas y prácticas de México que, según sostiene, generan o contribuyen al exceso de capacidad estructural y de producción. Con ese documento propone medidas contra el país.",
-    "title_en": "ICTR proposes measures against Mexico for excess industrial capacity",
-    "summary_en": "The ICTR published an exhaustive report detailing Mexico's actions, policies and practices that \"generate, maintain or contribute to structural overcapacity and production.\""
+    "summary_en": "The U.S. receives 80% of Mexican exports, most of them covered by the T-MEC free trade treaty, which also includes Canada.",
+    "resumen_en": "At full tariff negotiations, Mexico rejected U.S. criticism of its industrial policy. The North neighbor receives 80% of Mexican exports, most of them covered by T-MEC, which also includes Canada."
   },
   {
     "title": "Antonio Nelli se disculpa por sus comentarios sobre la muerte del padre de Willer Ditta: ‘Me toca aprender’",
@@ -1079,31 +1278,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/DWGqpYSmD_grBwXJREt3E2Ic5_8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OPZC55EK5JA6FJB7ZDXUAX4NDM.jpg",
     "resumen": "Antonio Nelli pidió disculpas a Willer Ditta tras la polémica por sus comentarios sobre la muerte del padre del futbolista de Cruz Azul. “Me toca aprender”, reconoció al asumir el error.",
     "title_en": "Antonio Nelli apologizes for his comments about Willer Ditta's father's death: 'I have to learn'",
-    "summary_en": "Antonio Nelli apologized to Willer Ditta after his controversy about his statements about the death of the father of Cruz Azul's football player."
-  },
-  {
-    "title": "Fe guadalupana 2026: 12 imágenes de la devoción a la Virgen de Guadalupe en México",
-    "summary": "Millones responden al llamado de la Patrona de México y Emperatriz de América y peregrinan desde cualquier confín para llegar a La Villa Guadalupana en la CDMX.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/arteseideas/fe-guadalupana-2026-12-imagenes-devocion-virgen-guadalupe-20261212-848689.html",
-    "category": "Estados",
-    "date": "2026-12-12 17:42",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/12/6b1dd755c50e1.jpeg",
-    "resumen": "Millones de fieles responden cada año al llamado de la Virgen de Guadalupe y peregrinan desde cualquier rincón para llegar a La Villa en la CDMX. Estas 12 imágenes retratan esa devoción en 2026.",
-    "title_en": "Fe Guadalupana 2026: 12 images of devotion to the Virgin of Guadalupe in Mexico",
-    "summary_en": "Millions responded to the call of the patron of Mexico and Empress of America and journeyed from every border to get to La Villa Guadalupana at the CDMX."
-  },
-  {
-    "title": "Detienen en Edomex a “Apa”, presunto jefe regional del CJNG que operaba en cinco municipios",
-    "summary": "Julio “N” fue detenido junto con otros dos presuntos integrantes del Cártel Jalisco Nueva Generación sobre la carretera México-Pachuca; las autoridades lo identifican como uno de los principales generadores de violencia en la zona oriente del Estado de México.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/estados/detienen-edomex-apa-presunto-jefe-regional-cjng-operaba-cinco-municipios-20261212-848687.html",
-    "category": "Seguridad",
-    "date": "2026-12-12 17:08",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/12/6b1dd37e9ec24.jpeg",
-    "resumen": "Julio “N”, alias “Apa”, fue detenido en la carretera México-Pachuca junto con otros dos presuntos integrantes del CJNG. Las autoridades lo señalan como jefe regional en cinco municipios y uno de los principales generadores de violencia en el oriente del Edomex.",
-    "title_en": "They stop at Edomex an \"Apa,\" an alleged regional head of the CJNG that operated in five municipalities",
-    "summary_en": "Julio \"N\" was arrested with two other alleged members of the Jalisco Nueva Generation Cartel on the Mépicico-pachuca road and was identified by authorities as one of the leading generators of violence in the eastern area of Mexico."
+    "summary_en": "Antonio Nelli apologized to Willer Ditta after his controversy about his statements about the death of the father of Cruz Azul's football player.",
+    "resumen_en": "Antonio Nelli apologized to Willer Ditta after his controversy about his comments about the death of the father of Cruz Azul's football player. \"It's my turn to learn,\" she recognized as she assumed the mistake."
   },
   {
     "title": "Fiscalía de Jalisco investiga a alcaldesa de El Salto por presunto nepotismo",
@@ -1115,7 +1291,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ylvm7GuYcEIz2W3HWok6VN2XkBM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/UNN3MX7SLJELXLLAXSSDGTCRE4.jpg",
     "resumen": "La Fiscalía de Jalisco investiga a María Elena Farías, alcaldesa de El Salto, por presunto nepotismo. Sobre ella pesan señalamientos de familiares en la nómina municipal, denuncias por amenazas y presuntas extorsiones.",
     "title_en": "Jalisco Prosecutor's Office Investigates Mayor of El Salto for Alleged Nepotism",
-    "summary_en": "Nepotism, family members at the town's payroll, denunciations about threats and alleged extortion: these are the statements against María Elena Farias, mayor of El Salto, Jalisco."
+    "summary_en": "Nepotism, family members at the town's payroll, denunciations about threats and alleged extortion: these are the statements against María Elena Farias, mayor of El Salto, Jalisco.",
+    "resumen_en": "The Prosecutor's Office of Jalisco investigates María Elena Farias, mayor of El Salto, for alleged nepotism. They have been referred to as family members on their local payroll, with claims of threats and alleged extortion."
   },
   {
     "title": "Hallan sin vida a Karla y Alexa Hernández: ¿Qué sabemos de las hermanas desaparecidas en Chihuahua?",
@@ -1127,7 +1304,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/DKLj35wlJ117ZBQkYGUqI5XI8uI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/BN5SLPZPXJE4RJ2DF55BGSWL3Y.png",
     "resumen": "Las hermanas Karla Jissel y Alexa Guadalupe Hernández Talavera fueron localizadas sin vida en un predio de Ciudad Juárez, Chihuahua. Por el caso ya hay un detenido y esto es lo que se sabe hasta ahora.",
     "title_en": "Karla and Alexa Hernandez have been killed: What do we know about missing sisters in Chihuahua?",
-    "summary_en": "The sisters Karla Jissel and Alexa Guadalupe Hernández Talavera were found with no life at a town of Ciudad Juárez, Chihuahua and an inmate."
+    "summary_en": "The sisters Karla Jissel and Alexa Guadalupe Hernández Talavera were found with no life at a town of Ciudad Juárez, Chihuahua and an inmate.",
+    "resumen_en": "The sisters Karla Jissel and Alexa Guadalupe Hernández Talavera were found lifeless at a town in Ciudad Juárez, Chihuahua. That's what we have so far."
   },
   {
     "title": "México, China y Canadá: Los frentes comerciales de Trump en la cumbre del G20",
@@ -1139,7 +1317,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/PLtshAQtb7F7t1dbWIuCO1A4W84=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/IOJ6SL54EVDQRBVFSMNZOBQKG4.jpeg",
     "resumen": "La cumbre del G20 en Miami estará marcada por las negociaciones arancelarias entre Sheinbaum y Trump y por las tensiones comerciales con México, China y Canadá. También pesan las ausencias de Putin y Zelenski.",
     "title_en": "Mexico, China and Canada: Trump's trade fronts at G20 summit",
-    "summary_en": "The G20 summit in Miami will be marked by the Sheinbaum and Trump tariff negotiations, trade tensions and Putin and Zelensky's absences."
+    "summary_en": "The G20 summit in Miami will be marked by the Sheinbaum and Trump tariff negotiations, trade tensions and Putin and Zelensky's absences.",
+    "resumen_en": "The G20 summit in Miami will be marked by tariff negotiations between Sheinbaum and Trump and trade tensions with Mexico, China and Canada. They also weigh Putin and Zelensky's absences."
   },
   {
     "title": "Alan Wake 2: la edición deluxe de uno de los mejores juegos de la generación ya tiene nuevo precio histórico en México",
@@ -1151,31 +1330,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Si te gustan el suspenso y el terror más allá de Resident Evil y Silent Hill, esta oferta te va a interesar: la edición deluxe de Alan Wake 2 para PlayStation 5 bajó a 569 pesos en Amazon México, su nuevo precio histórico.",
     "title_en": "Alan Wake 2: The deluxe edition of one of the best games of the generation already has new historic price in Mexico",
-    "summary_en": "If you are a fan of the suspense, terror or thriller games and wish to expand your landscape beyond Resident Evil and Silent Hill, the proposal we will show you will leave you more than satisfied, as Amazon Mexico now offers the deluxe edition of Alan Wake 2 for only 569 pesos. Alan Wake II Deluxe Edition - Playstation 5 Today at..."
-  },
-  {
-    "title": "¿Ganas el salario mínimo? Esto debes saber sobre el ISR y las horas extra",
-    "summary": "La legislación fiscal contempla exenciones para quienes perciben el salario mínimo, aunque algunos ingresos adicionales pueden generar el pago de impuestos.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/videos/ganas-salario-minimo-esto-debes-sobre-isr-horas-extra-20261212-848686.html",
-    "category": "Economía",
-    "date": "2026-12-12 16:18",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/12/6b1dc81bbffc5.webp",
-    "resumen": "Si ganas el salario mínimo, la legislación fiscal contempla exenciones en el ISR que conviene conocer. Ojo: algunos ingresos adicionales, como las horas extra, sí pueden generar el pago de impuestos.",
-    "title_en": "Do you gain the minimum wage? That's what you have to know about RSI and overtime.",
-    "summary_en": "Tax law includes exemptions for those with the minimum wage, but some additional income can result in tax payments."
-  },
-  {
-    "title": "Avengers Doomsday: 7 claves que debes conocer antes de su estreno en México",
-    "summary": "El regreso de Robert Downey Jr. como Doctor Doom, el encuentro de héroes de tres universos, las millonarias expectativas de taquilla y la petición de los hermanos Russo de evitar spoilers marcan la recta final rumbo al estreno de la película.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/arteseideas/avengers-doomsday-7-claves-debes-conocer-estreno-mexico-20261212-848685.html",
-    "category": "Cultura",
-    "date": "2026-12-12 15:58",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/23/6b04f03bc5b05.webp",
-    "resumen": "El regreso de Robert Downey Jr. como Doctor Doom y el encuentro de héroes de tres universos marcan la recta final rumbo al estreno de Avengers Doomsday en México. Entre expectativas millonarias de taquilla, los hermanos Russo piden evitar spoilers; estas son 7 claves antes de verla.",
-    "title_en": "Avengers Doomsday: 7 keys to know before its Mexico premiere",
-    "summary_en": "The return of Robert Downey Jr. as Dr. Doom, the meeting of heroes from three universes, the billionaire box office expectations and the demand of the Russo brothers to avoid spoilers mark the final straight to the film's premiere."
+    "summary_en": "If you are a fan of the suspense, terror or thriller games and wish to expand your landscape beyond Resident Evil and Silent Hill, the proposal we will show you will leave you more than satisfied, as Amazon Mexico now offers the deluxe edition of Alan Wake 2 for only 569 pesos. Alan Wake II Deluxe Edition - Playstation 5 Today at...",
+    "resumen_en": "If you care about suspension and terror beyond Resident Evil and Silent Hill, this offer will interest you: Alan Wake 2's deluxe edition for PlayStation 5 came down to 569 pesos at Amazon Mexico's new historic price."
   },
   {
     "title": "¿Nuevos aranceles para México? Gobierno de Trump considera medidas por exceso de producción",
@@ -1187,7 +1343,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/9igC_crOsYnu7xRjwCKEY3_0V9M=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/WX7BPD2DWNBAJOWVV4GLWWEYUE.png",
     "resumen": "El Gobierno de Trump considera nuevas medidas contra México, incluidos posibles aranceles, por un supuesto exceso de producción. Estados Unidos afirma que el país incurre en prácticas que contribuyen al exceso estructural de capacidad.",
     "title_en": "New tariffs for Mexico? Government of Trump considers measures for production excess",
-    "summary_en": "The US stated that Mexico incurs acts, policies and practices that \"contribute to structural overcapacity and production.\""
+    "summary_en": "The US stated that Mexico incurs acts, policies and practices that \"contribute to structural overcapacity and production.\"",
+    "resumen_en": "The Trump Government considers new measures against Mexico, including potential tariffs, for an alleged excess production. The United States claims that the country goes through practices that contribute to structural overcapacity."
   },
   {
     "title": "Poncho de Nigris narra cómo sobrevivió a dos balaceras en Nuevo León: ‘Le dispararon al chófer’",
@@ -1199,7 +1356,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/iEdPNZO5G-ILgyUVl7EuJ_FzqBU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XMV6DBK6AJCQBNJKPCO6Y642VY.jpg",
     "resumen": "Poncho de Nigris contó cómo sobrevivió a dos balaceras en Nuevo León y el peligro que vivió junto a su esposa Marcela Mistral. En uno de los episodios, relató, le dispararon al chófer.",
     "title_en": "A poncho from Nigris tells how he survived two bullets in Nuevo León: 'He was shot at the chauffeur'",
-    "summary_en": "poncho de Nigris reported how she survived two shooting stations in Nuevo León and how she risked with his wife Marcela Mistral."
+    "summary_en": "poncho de Nigris reported how she survived two shooting stations in Nuevo León and how she risked with his wife Marcela Mistral.",
+    "resumen_en": "poncho de Nigris told how she survived two shooting stations in Nuevo León and how she lived with his wife Marcela Mistral. In one of his episodes, he reported, his chauffeur was shot."
   },
   {
     "title": "¡Con show de Lalo España y concursos! Festival de la Gordita 2026: ¿Cuándo y dónde es?",
@@ -1211,19 +1369,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/jpjtDzvpMjQ_b3PH7IKb0Ltc5EM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/APHC5TSGOZHAPG3TSEHPBDXVLI.jpg",
     "resumen": "Hidalgo será sede del Festival de la Gordita 2026, un encuentro gastronómico que celebra uno de los antojitos más representativos de la cocina mexicana. Habrá show de Lalo España y concursos; aquí te decimos cuándo y dónde es.",
     "title_en": "A show from Lalo España and contest! 2026 Fat Fest: When and where is it?",
-    "summary_en": "Where's the 2026 Fat Fest? Hidalgo will be the headquarters of this gastronomic meeting that celebrates one of the most representative cravings of Mexican cuisine."
-  },
-  {
-    "title": "Sheinbaum conversa con el papa León XIV y reitera invitación para visitar México",
-    "summary": "En el marco de las celebraciones por el Día de la Virgen de Guadalupe, la mandataria y el pontífice dialogaron sobre la paz, los derechos humanos y la contribución de los migrantes mexicanos tanto a México como a Estados Unidos.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/politica/sheinbaum-conversa-papa-leon-xiv-reitera-invitacion-visitar-mexico-20261212-848682.html",
-    "category": "Economía",
-    "date": "2026-12-12 15:27",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/12/6b1dbc1648a78.jpeg",
-    "resumen": "En el marco del Día de la Virgen de Guadalupe, Claudia Sheinbaum conversó con el papa León XIV y le reiteró la invitación para visitar México. Hablaron de paz, derechos humanos y la contribución de los migrantes mexicanos en México y Estados Unidos.",
-    "title_en": "Sheinbaum converts with Pope Leo XIV and reiterates his invitation to visit Mexico",
-    "summary_en": "In the framework of the celebrations of the Day of the Virgin of Guadalupe, the Mandataria and Pontiff have been talking about peace, human rights and the contribution of Mexican migrants to both Mexico and the U.S.."
+    "summary_en": "Where's the 2026 Fat Fest? Hidalgo will be the headquarters of this gastronomic meeting that celebrates one of the most representative cravings of Mexican cuisine.",
+    "resumen_en": "Hidalgo will host the Fest de la Gordita 2026, a gastronomic meeting that celebrates one of the most representative and most important of Mexican cuisine. There will be a show about Lalo España and contest and we'll tell you how and where."
   },
   {
     "title": "(VIDEO) Mujer da a luz en estacionamiento de hospital en Mérida; familia denuncia que le negaron atención",
@@ -1235,7 +1382,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/kCR1in4xKYPYG5fEqKYF_o3ezNE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/EVEDSA55SBDL7LOU7RY2SKYJSU.png",
     "resumen": "Una mujer embarazada dio a luz en el estacionamiento del Hospital O’Horán, en Mérida, Yucatán. Su familia denuncia que le negaron atención médica y señala presunta negligencia.",
     "title_en": "(VIDEO) A woman gives birth in hospital parking at Mérida and a family claims that she was denied care",
-    "summary_en": "A pregnant woman gave birth at the parking lot at O'Horan Hospital in Yucatan and families report an alleged lack of care and negligence."
+    "summary_en": "A pregnant woman gave birth at the parking lot at O'Horan Hospital in Yucatan and families report an alleged lack of care and negligence.",
+    "resumen_en": "A pregnant woman gave birth at the parking lot at O'Horan Hospital, Mérida, Yucatan. His family denounces his denial of medical care and indicates alleged negligence."
   },
   {
     "title": "Inés Gómez Mont acumuló millas y millones: Viajó casi 200 veces al extranjero, según la FGR",
@@ -1247,7 +1395,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/UeRBYt7Mjc9SSe_vXDctzyNQaIY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XKIKJG72HNHHNKDGT5TW7JFFB4.jpeg",
     "resumen": "Según la investigación de la FGR, Inés Gómez Mont realizó 196 viajes internacionales y registró 7 domicilios en México, algunos de ellos falsos. El expediente contra la exconductora suma millas y millones.",
     "title_en": "Inés Gómez Mont built up miles and million: He travelled about 200 times abroad, according to FGR",
-    "summary_en": "Inés Gómez Mont made 196 international tours and registered 7 homes in Mexico, some of them false, according to FGR's investigation into the ex-TV conductor."
+    "summary_en": "Inés Gómez Mont made 196 international tours and registered 7 homes in Mexico, some of them false, according to FGR's investigation into the ex-TV conductor.",
+    "resumen_en": "According to FGR's research, Inés Gómez Mont made 196 international trips and registered 7 homes in Mexico, some of them false. The file against the exconductor adds up miles and million."
   },
   {
     "title": "Relevo en el Banxico: ¿Cuándo acaba el periodo de Jonathan Heath y cómo elegirán a su sucesor?",
@@ -1259,7 +1408,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/xV7M_QFPiHQmFTuIzyFla7785jI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/CBG6LQAOMFDKTNDPCUW523V3LI.jpeg",
     "resumen": "Jonathan Heath se despide de Banxico tras más de 40 años en el análisis económico y se acerca el relevo. Aquí te explicamos cuándo termina su periodo y cómo se elegirá a su sucesor.",
     "title_en": "Reg at the Banxics: When does Jonathan Heath's period end and how will they choose his successor?",
-    "summary_en": "Jonathan Heath says good-bye to Banxico after more than 40 years of economic analysis."
+    "summary_en": "Jonathan Heath says good-bye to Banxico after more than 40 years of economic analysis.",
+    "resumen_en": "Jonathan Heath says good-bye to Banxico after more than 40 years in economic analysis and his relief approaches. We explain here how his period ends and how his successor will be elected."
   },
   {
     "title": "México confía en frenar decisiones de EU que afecten el comercio bilateral",
@@ -1271,7 +1421,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Io51aJQn--Ft_2k8f6p4duiZIQ8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/GFV4RZMBGBD5TG4G3EV36PHPBA.jpg",
     "resumen": "México mantiene la esperanza de pactar con Estados Unidos antes de que Washington tome medidas que golpeen el intercambio comercial entre ambos países.",
     "title_en": "Mexico looks forward to curbing EU decisions that affect bilateral trade",
-    "summary_en": "Mexico looks forward to an agreement with the United States before Washington takes decisions that may affect the bilateral trade relationship."
+    "summary_en": "Mexico looks forward to an agreement with the United States before Washington takes decisions that may affect the bilateral trade relationship.",
+    "resumen_en": "Mexico remains hopeful to agree with the United States before Washington takes measures to strike trade between them."
   },
   {
     "title": "Robo de autos y autopartes en CDMX tendrá penas de hasta 19 años de cárcel y multas superiores a 105,000 pesos",
@@ -1283,19 +1434,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "En la capital, desarmar un coche robado, vender sus piezas o alterar su identificación ya no saldrá barato: la reforma aprobada castiga el robo de vehículos y autopartes con hasta 19 años de prisión y multas superiores a 105,000 pesos.",
     "title_en": "Rooting of cars and autoparts at CDMX will have up to 19 years imprisonment and fines more than 105,000 pesos",
-    "summary_en": "Unarm a stolen car, sell its pieces or alter its identification numbers will also have specific penal consequences in Mexico City. The capital Congress passed a reform that lays down sentences of up to 19 years imprisonment and fines amounting to more than 105,000 pesos for those involved in car and autoparty theft. The measure..."
-  },
-  {
-    "title": "Festejo a la Virgen de Guadalupe: León XIV habla con Sheinbaum y expresa su cercanía con México",
-    "summary": "En su conversación, el papa y la presidenta mexicana intercambiaron sobre “la situación sociopolítica del país y de la región\".",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/12/festejo-a-la-virgen-de-guadalupe-leon-xiv-habla-con-sheinbaum-y-expresa-su-cercania-con-mexico/",
-    "category": "Economía",
-    "date": "2026-12-12 13:42",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/c2mxIyonq5oEK4NdJluGT3nMzEs=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/AFTLR6RNYRFCVB7LJZKIM33XQI.jpg",
-    "resumen": "En el marco del festejo a la Virgen de Guadalupe, León XIV conversó con Sheinbaum, le expresó su cercanía con México y ambos hablaron de la situación sociopolítica del país y la región.",
-    "title_en": "Festizo a la Virgen de Guadalupe: Leo XIV speaks with Sheinbaum and expresses his closeness with Mexico",
-    "summary_en": "In his conversation, his father and his president had an exchange about \"the social and political situation of the country and the region.\""
+    "summary_en": "Unarm a stolen car, sell its pieces or alter its identification numbers will also have specific penal consequences in Mexico City. The capital Congress passed a reform that lays down sentences of up to 19 years imprisonment and fines amounting to more than 105,000 pesos for those involved in car and autoparty theft. The measure...",
+    "resumen_en": "In the capital, breaking up a stolen car, selling its parts or altering its identification will no longer be cheap: the approved reform punishes the theft of vehicles and autoparts with up to 19 years imprisonment and fines above 105,000 pesos."
   },
   {
     "title": "México rechaza los señalamientos de EU por sobrecapacidad industrial y confía en un acuerdo",
@@ -1307,43 +1447,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/6ef346b/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F19%2F55%2F77a630a3406182e341036600aaef%2Fmexico-rechaza-senalamientos-de-eu-sobre-sobrecapacidad.jpeg",
     "resumen": "México no acepta las conclusiones de Estados Unidos sobre una supuesta sobrecapacidad manufacturera y defiende sus salarios, su política industrial y la integración productiva, con la mira en un acuerdo.",
     "title_en": "Mexico Rejects U.S. Industrial Overapacity and Realizes an Agreement",
-    "summary_en": "The Economics Secretariat rejected the findings of the EU's research about manufacturing overcapacity and defended wages, industrial policy and production integration."
-  },
-  {
-    "title": "Cobro de piso y amenazas: Así habrían extorsionado funcionarios municipales en Edomex",
-    "summary": "Cobro de piso, amenazas y presuntos vínculos con La Nueva Familia Michoacana forman parte de las acusaciones contra alcaldes y funcionarios del Estado de México.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/estados/2026/12/12/cobro-de-piso-y-amenazas-asi-habrian-extorsionado-funcionarios-municipales-en-edomex/",
-    "category": "Estados",
-    "date": "2026-12-12 13:26",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/NH_GcFmB4cOH9SE-vXJ3-ixFVgU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OVT2336MXZHWPKHWMABMFYHPUQ.jpg",
-    "resumen": "Cobro de piso, amenazas y presuntos vínculos con La Nueva Familia Michoacana pesan sobre alcaldes y funcionarios municipales del Estado de México acusados de extorsión.",
-    "title_en": "Coco de tizo y amenazas: Aso habrían extorsionado officicias municipales en Edomex",
-    "summary_en": "Ground office, threats and alleged links with The New Michoacana Family are part of the charges against mayors and officials of the State of Mexico."
-  },
-  {
-    "title": "Auditoría Superior de la Federación pide a la UIF congelar cuentas de Rubén Rocha Moya y otro gobernador",
-    "summary": "La Auditoría Superior de la Federación solicitó a la Unidad de Inteligencia Financiera cuentas bancarias del gobernador con licencia de Sinaloa, Rubén Rocha Moya.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/12/auditoria-superior-de-la-federacion-pide-a-la-uif-congelar-cuentas-de-ruben-rocha-moya-y-otro-gobernador/",
-    "category": "Estados",
-    "date": "2026-12-12 13:26",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/BL4Zqe7ifxB7LhjkhBXCBIbeJp0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/HZIVWJWMR5E6LI43PPER44LUDE.jpg",
-    "resumen": "Se solicitó congelar cuentas bancarias de Rubén Rocha Moya, gobernador con licencia de Sinaloa, y de otro gobernador, en un nuevo golpe de la fiscalización federal.",
-    "title_en": "Federation's Senior Audit Requests FIU To Flow Reubén Rocha Moya and Other Governor's Accounts",
-    "summary_en": "The Federation's Supreme Audit requested from the Financial Intelligence Unit bank accounts of the Governor with a licence from Sinaloa, Rubén Rocha Moya."
-  },
-  {
-    "title": "Caso Taddei: Auditoría Superior presenta denuncias ante la FGR contra exfuncionarios del INE",
-    "summary": "La Auditoría Superior de la Federación informó que presentó denuncias penales ante la Fiscalía General de la República en contra de exfuncionarios del INE.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/12/caso-taddei-auditoria-superior-presenta-denuncias-ante-la-fgr-contra-exfuncionarios-del-ine/",
-    "category": "Seguridad",
-    "date": "2026-12-12 13:23",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/A0MZVW9T7qDWKQoMDckLwspk8v4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3RTAL47SNJCXRBSXNCYO46ASSA.jpg",
-    "resumen": "El caso Taddei escaló a lo penal: fueron presentadas denuncias ante la Fiscalía General de la República contra exfuncionarios del INE.",
-    "title_en": "Taddei case: Supreme Audit complains with FGR against former INE officials",
-    "summary_en": "The Federation's Supreme Audit reported that she filed criminal complaints with the Public Prosecutor's Office against former INE officials."
+    "summary_en": "The Economics Secretariat rejected the findings of the EU's research about manufacturing overcapacity and defended wages, industrial policy and production integration.",
+    "resumen_en": "Mexico does not accept the findings of the U.S. about an alleged manufacturing overcapacity and challenges its wages, its industrial policy and production integration with a view to an agreement."
   },
   {
     "title": "Banco Plata quiere quedarse con tu aguinaldo. Así es la promoción que promete hasta 27% de rendimiento",
@@ -1355,7 +1460,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Si tu aguinaldo ya cayó o está por caer, hay quien quiere que no lo dejes dormido en tu cuenta de nómina: una promoción promete hasta 27% de rendimiento por guardarlo.",
     "title_en": "Banco Plata wants to have your water. That's how the promotion promises up to 27% performance",
-    "summary_en": "If you have already received your avalando or are about to do so, maybe you're looking for a place to save that money to generate yields rather than put them at a standstill in your payroll account. And some digital banks in Mexico are using this season to offer more attractive interest rates. That's the case with Banco Plata, who wants to close..."
+    "summary_en": "If you have already received your avalando or are about to do so, maybe you're looking for a place to save that money to generate yields rather than put them at a standstill in your payroll account. And some digital banks in Mexico are using this season to offer more attractive interest rates. That's the case with Banco Plata, who wants to close...",
+    "resumen_en": "If your aguinald's already down or about to fall, there's some who wants you to stop him from falling asleep in your payroll account: a promotion promises up to 27% performance by saving him."
   },
   {
     "title": "Mientras en México hacen posadas para unir al barrio, en Estados Unidos hacen caroling para armonizar el invierno",
@@ -1367,7 +1473,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Diciembre suena distinto a cada lado de la frontera: en México las posadas reúnen al barrio con letanía, piñatas y aguinaldos, y en Estados Unidos el caroling llena el invierno de música.",
     "title_en": "While in Mexico they have jobs to join the neighborhood, in the U.S. they have caroling to harmonise the winter",
-    "summary_en": "When December arrives, the streets of different countries start to be filled with music and celebrations. In Mexico, you are sure to have an opportunity to have an inn: meetings with families and neighbours singing letany and representing the pilgrimage of Mary and Joseph and after that they share food, pineatas and water. In the U.S. there's a tradition that also leads to..."
+    "summary_en": "When December arrives, the streets of different countries start to be filled with music and celebrations. In Mexico, you are sure to have an opportunity to have an inn: meetings with families and neighbours singing letany and representing the pilgrimage of Mary and Joseph and after that they share food, pineatas and water. In the U.S. there's a tradition that also leads to...",
+    "resumen_en": "December sounds different from each side of the border: in Mexico, the desks bring together the neighborhood with litany, pineatas and aquinaldos and in the U.S. caroling filled with music."
   },
   {
     "title": "Jeff Bezoss se adueña de la final Chivas-Cruz Azul y pone a prueba el negocio del futbol en la era del streaming",
@@ -1379,7 +1486,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/8e98653/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F19%2F7e%2F15066ba947b2a110178388e873a5%2Ftrofeo-liga-mx-entre-chivas-y-cruz-azul.png",
     "resumen": "La final Chivas-Cruz Azul quedó en manos del streaming: la exclusividad de Prime Video deja fuera a la televisión abierta y reabre el debate sobre quién puede ver los partidos que más importan.",
     "title_en": "Jeff Bezoss holds his final Chivas- Cruz Azul and puts to the test the football business in the Streaming Age",
-    "summary_en": "The exclusivity of Prime Video puts out an open television from one of the most interesting meetings for amateurs and reopens the debate about public access to sports events in Mexico."
+    "summary_en": "The exclusivity of Prime Video puts out an open television from one of the most interesting meetings for amateurs and reopens the debate about public access to sports events in Mexico.",
+    "resumen_en": "The Chivas-Cruz Azul final was put into the hands of Streaming: Prime Video's exclusivity leaves television open and reopens the debate about who can see the most important parties."
   },
   {
     "title": "EU resuelve contra México por sobrecapacidad industrial en plena negociación arancelaria",
@@ -1391,7 +1499,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/9809bd5/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F0e%2Ff8%2Fc9eb5824462ab15694259a016f7b%2Feu-resuelve-contra-mexico-por-sobrecapacidad-industrial.jpeg",
     "resumen": "En plena negociación arancelaria, Estados Unidos resolvió contra México por sobrecapacidad industrial, apuntando a los salarios, los incentivos a las maquiladoras y las importaciones desde China.",
     "title_en": "EU resolves against Mexico for industrial overcapacity at full tariff negotiations",
-    "summary_en": "Mexican wages, incentives to maquiladoras and China's imports are among the U.S.'s arguments to note an industrial overcapacity in Mexico."
+    "summary_en": "Mexican wages, incentives to maquiladoras and China's imports are among the U.S.'s arguments to note an industrial overcapacity in Mexico.",
+    "resumen_en": "At full tariff negotiations, the U.S. ruled against Mexico for industrial overcapacity, with an aim to pay, incentives to maquiladoras and imports from China."
   },
   {
     "title": "Coahuila liberó 44 bisontes americanos para un trabajo inusual: hacer que vuelva a crecer el pasto",
@@ -1403,7 +1512,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Coahuila soltó a 44 bisontes americanos —38 hembras y 6 machos llegados de Janos, Chihuahua— con una misión poco común: ayudar a que el pasto vuelva a crecer.",
     "title_en": "Coahuila released 44 American bison for an unusual job: get the grass back growing",
-    "summary_en": "A total of 44 copies of American bison bison have returned to northern Mexico with a joint effort between different associations and government departments. They are 38 females and 6 males from the El Uno ranch at Janos, Chihuahua, who were released at the Management Unit for Conservation for Life..."
+    "summary_en": "A total of 44 copies of American bison bison have returned to northern Mexico with a joint effort between different associations and government departments. They are 38 females and 6 males from the El Uno ranch at Janos, Chihuahua, who were released at the Management Unit for Conservation for Life...",
+    "resumen_en": "Coahuila released 44 American bison - 38 females and 6 males from Janos, Chihuahua - with an unusual mission: to help the grass grow again."
   },
   {
     "title": "Continúa el debate sobre uniformes escolares neutros en bachilleratos de México",
@@ -1415,7 +1525,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Desde el 25 de noviembre, estudiantes de bachillerato pueden elegir entre falda o pantalón en 32 subsistemas del Bachillerato Nacional, y la medida sigue encendiendo el debate sobre los uniformes neutros.",
     "title_en": "The debate about neutral school uniforms at high schools in Mexico continues",
-    "summary_en": "Last November 25 came into force the provision that allows higher secondary schools to choose between wear skirt or pants as part of their uniform. The measure includes 32 national baccalaureate subsystems such as Conelep, CBTIS, CETIS and Baccilleres. The Decree forms part of the 16 Days of Activism by..."
+    "summary_en": "Last November 25 came into force the provision that allows higher secondary schools to choose between wear skirt or pants as part of their uniform. The measure includes 32 national baccalaureate subsystems such as Conelep, CBTIS, CETIS and Baccilleres. The Decree forms part of the 16 Days of Activism by...",
+    "resumen_en": "Since November 25, high school students have been allowed to choose between skirt and pants in 32 national high school subsystems and the measure continues to light up the debate about neutral uniforms."
   },
   {
     "title": "Banxico advierte de un nuevo riesgo para los bancos: que miles de IA retiren el dinero de sus clientes al mismo tiempo",
@@ -1427,7 +1538,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Imagina miles de asistentes de inteligencia artificial moviendo el dinero de sus clientes a la vez: Banxico advierte que, si pasan de comparar a ejecutar operaciones, podrían acelerar salidas de depósitos y presionar la liquidez bancaria.",
     "title_en": "Banxico warns of a new risk to banks: that thousands of IA withdraw their customers money at once",
-    "summary_en": "The money from thousands of savers could be moved at the same time by a decision that their artificial intelligence assistants (IA) consider convenient. The Bank of Mexico warns that if digital agents move from comparing products to performing operations, they can accelerate outflows and put pressure on some institutions's liquidity...."
+    "summary_en": "The money from thousands of savers could be moved at the same time by a decision that their artificial intelligence assistants (IA) consider convenient. The Bank of Mexico warns that if digital agents move from comparing products to performing operations, they can accelerate outflows and put pressure on some institutions's liquidity....",
+    "resumen_en": "Imagine thousands of artificial intelligence assistants moving their customers' money at once: Banxico warns that if they go from comparing to performing operations, they could accelerate deposits and put pressure on banking liquidity."
   },
   {
     "title": "La diferencia entre gasolina Magna y Premium no radica en su limpieza, sino en su resistencia a la predetonación: esto pasa si las combinas",
@@ -1439,7 +1551,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "",
     "resumen": "Magna y Premium no se distinguen por limpiar más, sino por resistir la predetonación, y combinarlas en el tanque no provocará daños inmediatos a tu vehículo.",
     "title_en": "The difference between Magna and Premium petrol lies not with its cleanliness but with its resistance to predetonation: this happens if the combinations",
-    "summary_en": "The price difference between Magna and Premium petrol in Mexico has led many motorists to wonder whether changing fuel or combining them into the tank could affect their vehicle's operation. The short answer is that to do so will have no immediate damage, even the president herself, Claudia Sheinbaum, recommends that..."
+    "summary_en": "The price difference between Magna and Premium petrol in Mexico has led many motorists to wonder whether changing fuel or combining them into the tank could affect their vehicle's operation. The short answer is that to do so will have no immediate damage, even the president herself, Claudia Sheinbaum, recommends that...",
+    "resumen_en": "Magna and Premium are not distinguished by cleaning more but by resisting predetonation and combining them into the tank will have no immediate damage to your vehicle."
   },
   {
     "title": "Televisa abrió el futbol mexicano de paga con Sky y 28 años después Amazon se queda con la final de Chivas vs. Cruz Azul",
@@ -1451,7 +1564,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/96f3ce0/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F0e%2Fc4%2F38eaafe94b3aa8b8796b0c998fbe%2Fchivas-cruz-azul-final-sky-amazon.jpg",
     "resumen": "Del futbol de paga que Televisa abrió con Sky a la final de Chivas vs. Cruz Azul en manos de Amazon 28 años después: los clubes monetizan sus derechos y la afición debe contratar distintas plataformas.",
     "title_en": "Televisa opened Mexican pay football with Sky and 28 years later Amazon gets the Chivas vs. final. Blue Cross",
-    "summary_en": "The clubs found new ways to monetize their rights, but amateurs now need to hire different platforms to track their teams."
+    "summary_en": "The clubs found new ways to monetize their rights, but amateurs now need to hire different platforms to track their teams.",
+    "resumen_en": "The pay football that Televisa opened with Sky at the end of Chivas vs.. Blue Cross at Amazon's hands 28 years later: clubs monetize their rights and hobby should hire different platforms."
   },
   {
     "title": "Regresa el subsidio para la gasolina Magna, pero sólo será de 0.08 pesos por litro",
@@ -1463,7 +1577,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/021f6a8/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fb6%2F1b%2Fae180c644849a66809d28f53a2d4%2Fistock-2252097250.jpg",
     "resumen": "Vuelve el subsidio a la gasolina Magna, pero apenas será de 0.08 pesos por litro: del 12 al 18 de diciembre la regular pagará una cuota IEPS de 6.62 pesos, con un estímulo de 1.16%.",
     "title_en": "The subsidy for Magna's gasoline returns but will only be 0.08 pesos per liter",
-    "summary_en": "For the week from 12 to 18 December, regular petrol will pay an IEPS share of 6.62 pesos for a fiscal stimulus of barely 1.16%."
+    "summary_en": "For the week from 12 to 18 December, regular petrol will pay an IEPS share of 6.62 pesos for a fiscal stimulus of barely 1.16%.",
+    "resumen_en": "The subsidy to Magna's gasoline will come back but will barely be 0.08 pesos per litre: from 12 to 18 December the regular will pay an IEPS share of 6.62 pesos with an stimulus of 1.16%."
   },
   {
     "title": "El IEPS de 2027 amplía la brecha fiscal entre fumadores de cigarros y habanos",
@@ -1475,7 +1590,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/3ecfa5e/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F04%2F09%2F0fdff6724a2088aa58536b56e23e%2Fieps-a-cigarros-2027-habanos.jpeg",
     "resumen": "En enero de 2027 el IEPS subirá 1.36 pesos por cajetilla de 20 cigarros, mientras el de puros quedará sin cambio, ampliando la brecha fiscal entre fumadores.",
     "title_en": "The 2027 IPS widens the fiscal divide between cigar and cigar smokers",
-    "summary_en": "In January 2027, the IPS will raise 1.36 pesos per 20 cigar box but will keep cigars unchanged. The impact for consumers will depend on how far consumers are moved."
+    "summary_en": "In January 2027, the IPS will raise 1.36 pesos per 20 cigar box but will keep cigars unchanged. The impact for consumers will depend on how far consumers are moved.",
+    "resumen_en": "In January 2027 the IPS will raise 1.36 pesos per box of 20 cigars while the cigars will be unchanged, widening the fiscal divide between smokers."
   },
   {
     "title": "Chivas vs. Cruz Azul: dónde ver la Final del Apertura 2026, a qué hora empieza y cuánto cuesta la transmisión",
@@ -1487,7 +1603,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/3b51dd8/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F62%2F44%2F9eab98344af0a85db33c79ed746d%2Fchivas-cruz-azul-final.jpg",
     "resumen": "La Final del Apertura 2026 entre Chivas y Cruz Azul no irá por televisión abierta ni por otros canales de paga, así que conviene saber dónde verla, a qué hora empieza y cuánto cuesta; la radio será una alternativa.",
     "title_en": "Chivas vs. Blue Cross: where to see the 2026 Opening End, at what time and how much transmission costs",
-    "summary_en": "The transmission will be unavailable on open television and other pay channels. The amateurs will have an alternative to listen to the match by radio."
+    "summary_en": "The transmission will be unavailable on open television and other pay channels. The amateurs will have an alternative to listen to the match by radio.",
+    "resumen_en": "The end of the 2026 Opening between Chivas and Cruz Azul will not go by open television or other pay channels, so we should know where to watch it, at what time it starts and how much it costs and radio will be an alternative."
   },
   {
     "title": "Banamex: Diferencial de tasas disparará al dólar a 20.84 pesos en 2027",
@@ -1499,7 +1616,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/97cdcba/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fc5%2F0f%2F914d79504353ae6b4e926aa3753b%2Fse-acabo-el-superpeso-el-peso-y-el-dolar-dolar-se-vende-en-20-pesos-por-unidad.jpeg",
     "resumen": "Banamex prevé que el diferencial de tasas disparará al dólar a 20.84 pesos en 2027, luego de que el alza de la Fed redujo la ventaja de México a 200 puntos base y podría bajar a 125.",
     "title_en": "Banamex: Fees will shoot at 2027 at 2084 pesos",
-    "summary_en": "The rise of Fed reduced to 200 base points the advantage of taxes in Mexico and Banamex expects to fall to 125 by 2027."
+    "summary_en": "The rise of Fed reduced to 200 base points the advantage of taxes in Mexico and Banamex expects to fall to 125 by 2027.",
+    "resumen_en": "Banamex expects that the differential of prices will shoot at the dollar at 2084 pesos in 2027 after the Fed's rise reduced Mexico's advantage to 200 base points and could fall to 125."
   },
   {
     "title": "“Nada de despedidas. Solo abrazos”: Ikea despide a Punch, el macaco que hizo viral el peluche de 299 pesos en México",
@@ -1511,7 +1629,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/6fb3c90/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F5d%2Fe9%2F3040bef84b4897e41beee7743088%2Fpunch-mono-peluche-ikea.jpg",
     "resumen": "Sin despedidas, solo abrazos. Así homenajeó Ikea en redes a Punch, el macaco que se volvió viral abrazando uno de sus peluches.",
     "title_en": "\"No good-byes. Just Hugs\": Ikea Untiens Punch, The Macac That Fitted The 299 pesos Fairy in Mexico",
-    "summary_en": "Ikea dedicated several publications to his social networks to fire Punch, the macac that became viral for hugging a stuffed person selling his Swedish company."
+    "summary_en": "Ikea dedicated several publications to his social networks to fire Punch, the macac that became viral for hugging a stuffed person selling his Swedish company.",
+    "resumen_en": "No good-byes, just pounding. That's how Ikea dedicated his networks to Punch, the macac who became viral and hugged his stuffed."
   },
   {
     "title": "Alejandro Franco, el mexicano que alista la primera fábrica de chips en territorio nacional",
@@ -1523,7 +1642,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/248a5c7/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fa6%2Fc7%2F24ce476c49ad8da161c8fb8cd134%2Falejandro-franco-ceo-qsm-semiconductores-mexico.jpg",
     "resumen": "Tras dos años convenciendo a un cliente, Alejandro Franco prepara una inversión de 35 millones de dólares para producir chips en Querétaro con QSM Semiconductores.",
     "title_en": "Alejandro Franco, the Mexican that challenges the first production of chips in national territory",
-    "summary_en": "The founder of QSM Semiconductors took two years to convince one of his clients and now prepares an investment of 35 million dollars to production chips at Querétaro."
+    "summary_en": "The founder of QSM Semiconductors took two years to convince one of his clients and now prepares an investment of 35 million dollars to production chips at Querétaro.",
+    "resumen_en": "After two years convinced a client, Alejandro Franco prepares an investment of 35 million dollars to produce chips at Querétaro with QSM Semiconductors."
   },
   {
     "title": "“Siempre he pagado en efectivo”: la resistencia a las gasolineras sin billetes y monedas",
@@ -1535,7 +1655,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/26aecfe/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F01%2Fee%2F2b48f922477b925aca8d7b9b40d0%2Fimg-0057.jpeg",
     "resumen": "Aunque el gobierno prepara el fin del efectivo en gasolineras y casetas, muchos conductores en la CDMX se resisten a pagar con tarjeta o aplicaciones.",
     "title_en": "\"I have always paid in cash\": resistance to petrol stations without bills and coins",
-    "summary_en": "While the government prepares the ground to remove cash at service stations and pits, drivers at CDMX have been reluctant to pay with card or applications."
+    "summary_en": "While the government prepares the ground to remove cash at service stations and pits, drivers at CDMX have been reluctant to pay with card or applications.",
+    "resumen_en": "Although the government prepares an end to cash at petrol stations and pits, many CDMX drivers are reluctant to pay with card or applications."
   },
   {
     "title": "Ya hay rivales para México en el Mundial Femenil 2027 y esta es la fecha en que debutará la Selección Mexicana",
@@ -1547,7 +1668,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/8034996/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F7f%2F1c%2F56a97364402b929cb889562ad58a%2Fmundial-femenino-2027-seleccion-mexicana.jpg",
     "resumen": "México ya conoce a sus rivales para el Mundial Femenil 2027: volverá a una Copa del Mundo tras 12 años, en el Grupo G ante una potencia mundial.",
     "title_en": "Rivals for Mexico are currently at the 2027 Women's World and this is the date that the Mexican Team will debut",
-    "summary_en": "The national combination will come back to a World Cup after 12 years of absence, competing at Group G with one of the world's powers."
+    "summary_en": "The national combination will come back to a World Cup after 12 years of absence, competing at Group G with one of the world's powers.",
+    "resumen_en": "Mexico already met its challenges for the 2027 Women's World Cup: it will come back to a World Cup after 12 years at Group G with a global power."
   },
   {
     "title": "Holcim México reconoció la trayectoria en la premiación de Obra del Año 2026",
@@ -1559,7 +1681,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/7735e9c/2147483647/brightness/6x0/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F2a%2F76%2Fafe5e0c7442a979157ae44d484ce%2F7i8a7786.jpg",
     "resumen": "En la premiación de Obra del Año 2026, Holcim México reconoció la trayectoria de Legorreta, firma ganadora y autora de proyectos icónicos en el país.",
     "title_en": "Holcim Mexico recognized his track record at the 2026 Work Award",
-    "summary_en": "At this issue, the winning firm was Legorreta, who throughout his history has designed several iconic projects from Mexico."
+    "summary_en": "At this issue, the winning firm was Legorreta, who throughout his history has designed several iconic projects from Mexico.",
+    "resumen_en": "At the 2026 Work Award, Holcim Mexico recognized the trajectory of Legorreta, a winning firm and author of iconic projects in the country."
   },
   {
     "title": "Broxel blinda la gobernanza de sus protocolos contra el fraude con la ISO 42001",
@@ -1571,7 +1694,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/eb7715d/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fde%2Fce%2F269136a4492990f7182dc6588b16%2Fbroxel-iso-42001.jpg",
     "resumen": "Broxel obtuvo la ISO 42001, primer estándar internacional para sistemas de gestión de inteligencia artificial, y amplía sus certificaciones en seguridad, privacidad y pagos.",
     "title_en": "Broxel challenges the governance of its anti-fraud protocols with ISO 42001",
-    "summary_en": "The Mexican company obtained the first international standard for artificial intelligence management systems. To this end, it expands its security, privacy and payment certification portfolio."
+    "summary_en": "The Mexican company obtained the first international standard for artificial intelligence management systems. To this end, it expands its security, privacy and payment certification portfolio.",
+    "resumen_en": "Broxel earned ISO 42001, the first international standard for artificial intelligence management systems, and expands his certificates on security, privacy and payments."
   },
   {
     "title": "IHG apuesta por posicionar al grupo hotelero detrás de marcas como Holiday Inn e InterContinental",
@@ -1583,7 +1707,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/5ab9cc8/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fd9%2Fa5%2F5548101c47d1a7ea2b753a99a713%2Fmichael-hoe-knudsen-ihg-3.png",
     "resumen": "Con casi 200 hoteles abiertos y más de 50 en desarrollo en México, IHG quiere que sus huéspedes reconozcan al grupo detrás de Holiday Inn e InterContinental.",
     "title_en": "IHG bets to place the hotel group behind brands as Holiday Inn and InterContinental",
-    "summary_en": "With about 200 open hotels and more than 50 developing hotels in Mexico, IHG promotes the group so that its next guest's journey remains with its brands."
+    "summary_en": "With about 200 open hotels and more than 50 developing hotels in Mexico, IHG promotes the group so that its next guest's journey remains with its brands.",
+    "resumen_en": "With about 200 open hotels and more than 50 developing hotels in Mexico, IHG wants its guests to recognize the group behind Holiday Inn and InterContinental."
   },
   {
     "title": "El peso se recupera y el petróleo cae más de 5% tras la salida de Netanyahu",
@@ -1595,7 +1720,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/c9c52f3/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fee%2F46%2F0bd5399d49b790c809e5a43a33d0%2Fpeso-mexicano-recupera.jpeg",
     "resumen": "El relevo de Netanyahu en Israel bajó el temor a una escalada con Irán: el peso se recuperó, el petróleo cayó más de 5% y la Bolsa Mexicana abrió a la baja.",
     "title_en": "The weight recovers and oil drops more than 5% after Netanyahu's exit",
-    "summary_en": "The relief in Israel reduces fear of an escalation with Iran while the Mexican Stock Exchange goes down."
+    "summary_en": "The relief in Israel reduces fear of an escalation with Iran while the Mexican Stock Exchange goes down.",
+    "resumen_en": "Netanyahu's relief in Israel reduced his fear of an escalation with Iran: his weight regained, his oil fell more than 5% and his Mexican stock market had been put down."
   },
   {
     "title": "China sextuplica su inversión en sistemas de cómputo en México",
@@ -1607,7 +1733,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/eee83f1/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F19%2Fd4%2Ff087d7904e66a2b12f47f26a738d%2Finversion-china-diseno-sistemas-computo-mexico.jpeg",
     "resumen": "La inversión china en sistemas de cómputo en México se sextuplicó y llegó a 384.5 millones de dólares a septiembre de 2026, entre software e integración de redes y equipos.",
     "title_en": "China sextualizes its investment in computer systems in Mexico",
-    "summary_en": "China's capital reached $384.5 million as at September 2026 in a business ranging from custom software to network and equipment integration."
+    "summary_en": "China's capital reached $384.5 million as at September 2026 in a business ranging from custom software to network and equipment integration.",
+    "resumen_en": "China's investment in computing systems in Mexico increased and reached $384.5 million as at September 2026, between software and integration of networks and equipment."
   },
   {
     "title": "TelevisaUnivision nombra a Juan Pablo Newman como nuevo CEO para impulsar el crecimiento de ViX",
@@ -1619,7 +1746,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/0797065/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fdf%2F55%2F52749f9345d580f7f46f1884f451%2Fwhatsapp-image-2026-12-10-at-7.46.50%20PM.jpeg",
     "resumen": "Juan Pablo Newman asumirá como CEO de TelevisaUnivision tras dos años de Daniel Alegre, con la misión de impulsar ViX en México y Estados Unidos.",
     "title_en": "Television Univision appoints Juan Pablo Newman as new CEO to boost ViX's growth",
-    "summary_en": "Newman arrives at the executive direction after Daniel Alegre's two years of management. The change takes place at a time when the company seeks to strengthen its position in the markets of Mexico and the United States."
+    "summary_en": "Newman arrives at the executive direction after Daniel Alegre's two years of management. The change takes place at a time when the company seeks to strengthen its position in the markets of Mexico and the United States.",
+    "resumen_en": "Juan Pablo Newman will assume as CEO of TelevisaUnivision after two years of Daniel Alegre with his mission to propel ViX to Mexico and the U.S.."
   },
   {
     "title": "Monex elige a la BMV para regresar a bolsa y TMSourcing apuesta por BIVA",
@@ -1631,7 +1759,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/933bc3c/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fcd%2F61%2Fb2daf772449fbddac05f9b3d2d07%2Fbmv-peso-mexicano-nvidia-wall-street.jpg",
     "resumen": "Las dos bolsas mexicanas recibirán nuevas emisoras: Monex regresará por la BMV y TMSourcing apostará por BIVA, tras un año dominado por la deuda.",
     "title_en": "Montex chooses BMV to back to bag and TMSourceng bets on BIVA",
-    "summary_en": "Mexico's two stock exchanges are preparing to receive new stations after a year with debt focused 95% of the financing obtained at BMV."
+    "summary_en": "Mexico's two stock exchanges are preparing to receive new stations after a year with debt focused 95% of the financing obtained at BMV.",
+    "resumen_en": "The two Mexican bags will get new stations: Monex will come back with BMV and TMSourceng will be betting with BIVA after a year dominated by debt."
   },
   {
     "title": "Liderazgo y creatividad: el sello del Tec en Alstom",
@@ -1643,7 +1772,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/37f361f/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F40%2F99%2Fd25c4d4c4abf92c290ccfd007806%2Fmayte-ramos-gomez-alstom-tec-de-monterrey.png",
     "resumen": "Mayte Ramos, directiva de Alstom, atribuye a su formación en el Tecnológico de Monterrey las bases de liderazgo y creatividad para enfrentar los retos empresariales.",
     "title_en": "Leadership and creativity: the seal of Tec at Alstom",
-    "summary_en": "Mayte Ramos, North LAM Managing Director of Alstom, recognized his training at Monterrey Technology as the basis to face challenges of the business world."
+    "summary_en": "Mayte Ramos, North LAM Managing Director of Alstom, recognized his training at Monterrey Technology as the basis to face challenges of the business world.",
+    "resumen_en": "Mayte Ramos, Alstom's directive, puts his training at Monterrey Technology at the heart of leadership and creativity to face corporate challenges."
   },
   {
     "title": "Cruz Azul vs. Chivas, ¿quién gana en los negocios? Así se comparan la cementera y el imperio Omnilife de los Vergara",
@@ -1655,7 +1785,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/db865c9/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F8d%2F2e%2Fe73aabd942f08eed10f32adf4201%2Fchivas-cruz-azul-final-negocios.jpg",
     "resumen": "Detrás de la final Cruz Azul-Chivas chocan dos modelos: una cooperativa cementera con miles de trabajadores y el imperio Omnilife de los Vergara.",
     "title_en": "Blue Cross vs. Chivas, who wins in business? That's how they compare the cemeteries and the omnife empire of the Vergara.",
-    "summary_en": "Behind the end are two very different business models: a co-operative with thousands of workers and a group of nutritional and personal care products."
+    "summary_en": "Behind the end are two very different business models: a co-operative with thousands of workers and a group of nutritional and personal care products.",
+    "resumen_en": "Behind the final Blue-Chivas Cross are two models: a cemeteries co-operative with thousands of workers and the omnife empire of the Vergara."
   },
   {
     "title": "Mal clima y mayor demanda de EU elevaron los precios del jitomate, explica Banxico",
@@ -1667,7 +1798,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/394216f/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F8c%2F46%2F1b45b618422989ff89d20279a987%2Falza-en-el-precio-del-jitomate-diciembre.jpeg",
     "resumen": "Banxico explica el alza del jitomate: lluvias intensas dañaron zonas productoras y bajaron el rendimiento, mientras creció la demanda de Estados Unidos.",
     "title_en": "bad climate and higher demand from the US have increased prices of tomato, says Banxico",
-    "summary_en": "According to the central bank, heavy rainfall affected some production areas in previous months, contributing to lower seedling performance."
+    "summary_en": "According to the central bank, heavy rainfall affected some production areas in previous months, contributing to lower seedling performance.",
+    "resumen_en": "Banxico explains the rise of the tomato: intense rain damaged production areas and lower performance as demand from the U.S. increased."
   },
   {
     "title": "¿Bon o Bon es mexicano? Bimbo está detrás de sus chocolates, pero su historia comienza en el extranjero",
@@ -1679,7 +1811,541 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://cdn-3.expansion.mx/dims4/default/6f24c76/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F9d%2Fde%2F0f70eb654ef0a191ed2db47de6bd%2Fbon-bon-no-es-mexicano-pero-bimbo-se-dedica-a-distribuirla.jpg",
     "resumen": "Bon o Bon no nació en México: es de Grupo Arcor, pero despegó con un convenio con Bimbo que incluyó distribución exclusiva y una planta en Toluca.",
     "title_en": "Bon or Bon's Mexican? Bimbo's after his chocolates but his story starts abroad",
-    "summary_en": "The brand belongs to Grupo Arcor, but its expansion became powerful after an agreement with Grupo Bimbo, that includes exclusive distribution and construction of a confectionery plant at Toluca."
+    "summary_en": "The brand belongs to Grupo Arcor, but its expansion became powerful after an agreement with Grupo Bimbo, that includes exclusive distribution and construction of a confectionery plant at Toluca.",
+    "resumen_en": "Bon or Bon was not born in Mexico: it's from Grupo Arcor, but with an agreement with Bimbo that includes exclusive distribution and a plant in Toluca."
+  },
+  {
+    "title": "Planes gratis en CDMX hoy domingo 13 de diciembre: pistas de hielo, villas iluminadas y posadas para toda la familia",
+    "summary": "Gustavo A. Madero, Tláhuac, la Glorieta de Insurgentes, las 27 Utopías y Los Pinos tienen actividades sin costo este fin de semana",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/planes-gratis-en-cdmx-hoy-domingo-13-de-diciembre-pistas-de-hielo-villas-iluminadas-y-posadas-para-toda-la-familia/",
+    "category": "Estados",
+    "date": "2026-12-13 10:23",
+    "image": "https://www.infobae.com/resizer/v2/4IHCICO3EZHRDPDE6NPAXOEWZQ.png?auth=da58a3be0282fbbea6dcf994829e3c3b618f161ef645e3d6b471200fa33b6297&smart=true&width=1536&height=1024",
+    "resumen": "Este domingo 13 de diciembre la Ciudad de México ofrece una cartelera gratuita de actividades navideñas para toda la familia, con pistas de hielo, villas iluminadas, posadas y espectáculos repartidos en distintas alcaldías, así que el reto no es encontrar plan, sino elegir por dónde empezar. En el norte, la alcaldía Gustavo A. Madero instaló dos pistas sin costo: la primera está en la explanada de la demarcación, en 5 de Febrero esquina con Vicente Villada, en la colonia La Villa, con sesiones de 30 minutos y préstamo de patines incluido, abierta todos los días de 13:00 a 22:00 horas y a unos minutos caminando de la estación La Villa-Basílica de la Línea 6 del Metro. La segunda es el Parque Edén Juventino Rosas, en Cuautepec, con una pista de alrededor de 910 metros cuadrados, considerada la más grande del norte de la ciudad y con personal de apoyo para quienes se suben al hielo por primera vez; abre de martes a domingo de 10:00 a 20:00 horas, con último acceso a las 19:30, cierra los lunes y se llega en el Cablebús Línea 1 desde Indios Verdes hasta Cuautepec, para caminar después unos ocho minutos.\n\nEn el sur oriente, el Bosque de Tláhuac alberga la Pista de Hielo Paz y Bienestar, que reabrió esta temporada tras trabajos de remodelación, con acceso libre y patines prestados sin costo de martes a domingo de 11:00 a 19:00 horas; la estación más cercana es Olivos, de la Línea 12, desde donde se toma transporte local hasta la entrada del bosque. En las tres sedes el requisito es sencillo: llegar con calcetines largos y pantalón largo para poder usar los patines prestados. Para quienes prefieren pasear entre luces, la Glorieta de Insurgentes, en Cuauhtémoc, mantiene su Villa Navideña hasta el 8 de enero de 2027, organizada por la Secretaría de Seguridad Ciudadana y el Sistema de Transporte Colectivo Metro, con árbol de Navidad, un nacimiento monumental y un túnel fotográfico de tres metros de altura y diez de profundidad. Dentro de la villa, la Brigada de Vigilancia Animal instaló un módulo de adopción de perros y gatos, y los módulos recreativos de la Policía Bancaria e Industrial y de la Policía Auxiliar completan la oferta, con la estación Insurgentes de la Línea 1 justo debajo de la glorieta.\n\nEl Complejo Cultural Los Pinos, en la primera sección del Bosque de Chapultepec, suma música a la jornada con dos conciertos gratuitos este domingo: a las 13:00 horas, la Orquesta Escuela Carlos Chávez presenta “Luces de diciembre” en el Salón Adolfo López Mateos, combinando obras de Rossini y Tchaikovsky con música navideña, y a las 16:00 horas la Orquesta Master Show ocupa el Helipuerto con “Los reyes del sabor”, una propuesta de jazz, Big Band y ritmos tropicales bailables bajo la dirección de Ismael Sánchez. El recinto está en Avenida Molino del Rey 252 y se llega desde Los Pinos/Constituyentes del Cablebús o desde Constituyentes, de la Línea 7 del Metro. Y si este fin de semana no alcanza, del 18 al 20 de diciembre el mismo espacio recibirá el festival Posadas en el Bosque, con pastorela, circo, cine, talleres navideños, observación astronómica y conciertos de salsa y cumbia sonidera.\n\nLa fiesta también llega a las 27 Utopías de la capital, que del 5 al 20 de diciembre forman parte del programa Luces de Invierno 2026 con paseos nevados, villas navideñas, nacimientos monumentales y arcos iluminados, todo sin costo, además de más de 60 presentaciones artísticas y culturales con pastorelas, teatro, circo, danza, ensambles corales y música. Diez sedes tienen instalaciones monumentales de piñatas, junto con concursos de piñatas y de cuentos; la red de Iztapalapa concentra 17 de los recintos participantes y los diez restantes se reparten en distintas alcaldías. Con tantas opciones el mismo día, lo práctico es ubicar la pista o la Utopía más cercana y revisar la programación específica de cada recinto antes de salir, para disfrutar el domingo en familia sin gastar y sin cruzar media ciudad.",
+    "title_en": "Free plans at CDMX today Sunday 13th of December: Icebes, lighted villas and ponds for the whole family",
+    "summary_en": "Gustavo A. Madero, Tláhuac, Insurgent Gloriet, 27 Utopies and Los Pinos have free activity this weekend",
+    "resumen_en": "On Sunday, December 13th Mexico City offers a free billboard of Christmas activities for the whole family, with icebooks, light villas, ponds and shows distributed in different mayors, so the challenge isn't to find a plan but to choose where to start. In the north, mayors Gustavo A. Madero set up two free tracks: the first is at the fringes of the demarcation, on February 5 corner with Vicente Villada, at La Villa colony, with 30-minute sessions and an inclusive skate loan, open every day from 13: 00 to 22: 00 and a few minutes walk from La Villa- Canal 6 Metro station. The second is Eden Juventino Rosas Park, in Cuautepec, with a track of about 910 square metres, considered the largest in the north of the town and with support personnel for those who get up to the ice for the first time, and from Tuesday to Sunday from 10: 00 to 20: 00, with final access at 19: 30, close Monday and get to Section 1 from Green Indians to Cuautipec to walk after about eight minutes.\n\nIn the south-east, the Tlahuac Forest houses the Ice Track Peace and Welfare, which re-opened this season after remodeling jobs with free access and free loaned skates from Tuesday to Sunday from 11: 00 to 19: 00 p.m. The nearest station is Olivos, from Line 12, from where local transport is taken to the entrance to the forest. At the three headquarters the requirement is simple: to come with long socks and long pants so that you can use the loaned skates. For those who prefer to walk with lights, the Insurgent Gloiette, at Cuauhtémoc, keeps its Christmas Villa up to January 8, 2027, organized by the Civil Security Secretariat and the Metro Collective Transport System with Christmas tree, a monumental birth and a three-foot and ten-foot photo tunnel. Within the village, the Animal Monitoring Brigade established a dog and cat adoption module and the recreational modules of the Banking and Industrial Police and the Assistant Police complete the offer with the Insurgent station of Line 1 just under the roundabout.\n\nThe Los Pinos Cultural Complex, in the first section of the Chapultepec Forest, adds music to the day with two free concerts this Sunday: at 1: 00 p.m., the Carlos Chavez School Orchestra presents \"December lights\" at the Adolfo López Mateos Hall, combining works by Rossini and Tchaikovsky with Christmas music, and at 4: 00 p.m. the Orchestra Master Show occupies the Heliport with \"The Kings of the Taste,\" a proposal for jazz, Big Band and tropical dance rhythms under Ismael Sánchez's direction. The enclosure is at Avenida Molino del Rey 252 and can be reached from Los Pinos / Constitutives del Cablebus or from Constitutives from Line 7 Metro. And if this weekend doesn't reach, from 18 to 20 December the same space will get the Posada festival at the Forest, with pawnshop, circus, cinema, Christmas workshops, astronomical observation and salsa and tang concerts.\n\nThe party also arrives at the 27 Utopies of the capital, that from 5 to 20 December are part of the 2026 Winter lights program with snowy walks, Christmas villas, monumental births and light arcs, all at no cost, as well as more than 60 artistic and cultural performances with pastors, theater, circus, dance, coral and music. Ten headquarters have monumental pineatas and pineatas and storytelling competitions, and the Iztapalapa network concentrates 17 of the participating venues and the remaining ten are distributed in different mayors. With so many choices on the same day, the best practice is to place the nearest track or Utopia and review the specific program of each place before leaving, to enjoy Sunday with family without spending and without crossing half town."
+  },
+  {
+    "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy jueves 13 de diciembre: afectaciones en Paseo de la Reforma por carrera ROCK & ROLL",
+    "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-jueves-13-de-diciembre/",
+    "category": "Nación",
+    "date": "2026-12-13 09:55",
+    "image": "https://www.infobae.com/resizer/v2/SMA3I44PSJGPXHZJCTAHIVCSDU.jpg?auth=0be2737ddee523e0a7a91454fa36e305aced8aefed078e27a579f133829da1f1&smart=true&width=1920&height=1080",
+    "summary_en": "Keep up with real-time information about occurring in the Valle de México",
+    "resumen": "Salir a la calle en la Ciudad de México este 13 de diciembre exige algo más que prender el auto o bajar al andén: exige revisar el mapa antes de dar el primer paso. La jornada viene cargada de afectaciones viales en distintos puntos del Valle de México, entre bloqueos, accidentes y manifestaciones que se van reportando en tiempo real, y a eso se suma un evento que por sí solo basta para reconfigurar la circulación en una de las zonas más transitadas de la capital: la carrera ROCK & ROLL MARATHON CDMX, que arrancó con salida en el Auditorio Nacional y llegada en Campo Marte. El resultado es una mañana en la que Paseo de la Reforma y sus alrededores, normalmente el corazón vial y simbólico de la ciudad, se convierten también en pista para los corredores, mientras miles de automovilistas buscan cómo rodear el circuito sin perder demasiado tiempo.\n\nEl recorrido de la carrera ayuda a entender por qué el impacto se siente en tantos puntos a la vez. La ruta incluye Paseo de la Reforma, Calzada de Chivatito, Monte Elbruz, Calzada Mahatma Gandhi, Fernando Alencastre, Lamartine, Rubén Darío, Molino del Rey, avenida Parque Lira y avenida de los Compositores, un trazo que serpentea entre Chapultepec, Polanco y el área del Auditorio Nacional. Es, en buena medida, el mapa de una de las zonas más emblemáticas de la capital: avenidas anchas, museos, oficinas, hoteles y el bosque urbano más grande de la ciudad, todo conectado por vialidades que a diario cargan con buena parte del tránsito del poniente. Cuando esas calles se cierran o se reducen para dar paso a los participantes, el efecto se propaga como una onda: la circulación se concentra en las rutas vecinas, los tiempos de traslado se alargan y cualquier accidente o manifestación adicional, como los que se han ido reportando durante el día —incluido el cierre de la circulación en Calzada de Guadalupe a la altura de Eje 4 Norte—, termina de complicar un panorama ya de por sí apretado.\n\nFrente a ese escenario, las autoridades recomendaron rutas alternativas para quienes necesiten moverse por la zona: Circuito Interior, avenida Chapultepec, Gutenberg, Presidente Masaryk, Paseo de las Palmas y avenida Constituyentes. Son, en general, los corredores que suelen absorber el tránsito cuando Reforma se cierra por eventos deportivos, marchas o celebraciones, algo que la Ciudad de México conoce bien: la avenida más famosa del país funciona también como su escenario público por excelencia, y cada vez que se llena de corredores, ciclistas o manifestantes, el resto de la red vial tiene que reorganizarse. La recomendación práctica para hoy es la de siempre, pero con más razón: anticipar la salida, revisar los reportes viales en tiempo real antes de elegir ruta, considerar el transporte público cuando sea posible y armarse de paciencia si el destino queda justo en el perímetro de Chapultepec y Polanco.\n\nAl final, la jornada deja una estampa muy capitalina: de un lado, la energía de una carrera que convierte las avenidas en fiesta deportiva y reúne a participantes y espectadores en torno al Auditorio Nacional y Campo Marte; del otro, la rutina de una metrópoli enorme que no se detiene, con sus bloqueos, sus accidentes y sus manifestaciones marcando el ritmo del día en el Valle de México. Para quien tenga que cruzar la ciudad este 13 de diciembre, la información en vivo será su mejor aliada, porque en una urbe de este tamaño el tránsito puede cambiar en cuestión de minutos. Revisar antes de salir, elegir bien la ruta alterna y no subestimar los tiempos de traslado puede ser la diferencia entre llegar a tiempo o quedarse atrapado viendo pasar, desde el auto, a los corredores que hoy se adueñaron de Reforma.",
+    "title_en": "EN VIVO) 124; Blocks, accidents and protests today Thursday, December 13: challenges at RoCK & RoLL Reformation Reforms",
+    "resumen_en": "To go out onto the street in Mexico City this December 13th requires something more than just light up the car or get down onto the platform: it requires to review the map before first step. The day has been filled with road affectionations at different points in the Valle de México, between blockades, accidents and events that are reported in real time and to that an event that itself is sufficient to reconfigure traffic in one of the most moved areas of the capital: the race ROCK & ROLL MARATHON CDMX, that started with exit at the National Auditorium and arrival at Campo Marzo. The result is a morning at which Paseo de la Reforma and its environs, usually the light and symbolic heart of the city, also become a track for the corridors while thousands of motorists seek how to get around the circuit without wasting too much time.\n\nThe race's journey helps to understand why the impact is felt at so many points at once. The route includes Reformation Paseo, Chivatito's Calzada, Mount Elbruz, Mahatma Gandhi's Calzada, Fernando Alencastre, Lamartine, Rubén Darius, Mill del Rey, Lira's Park and Composer's Avenue, a feature that seizes between Chapultepec, Polanco and the National Auditorium area. To a large extent, it's a map of one of the most iconic areas of the capital: wide avenues, museums, office, hotels and the town's largest urban forest, all connected by roads that daily carry a good share of the pontiente's traffic. When these streets are closed or reduced to give way to the participants, the effect spreads as a wave: the circulation is focused on the neighbouring routes, the passing times are lengthened and any additional accidents or events, as have been reported during the day - including the closure of the traffic at Calzada de Guadalupe at the height of Eje 4 Norte - end up complicating an already tight picture.\n\nIn front of this stage, the authorities recommended alternative routes for those who need to move around the area: Inner Circuit, Chapultepec Avenue, Gutenberg, President Masaryk, Paseo de las Palmas and Constitutional Avenue. They are generally the corridors that usually absorb traffic as Reforms close by sports events, marches or celebrations, something that Mexico City knows best: Mexico's most famous avenue also works as its best public stage and every time it's filled with corridors, cyclists or protesters, the rest of the road network has to be reorganized. The practical recommendation for today is that of usual but with more reason: anticipate the exit, review the traffic reports in real time before choosing a route, consider public transport as soon as possible and be patient if the destination remains right at the perimeter of Chapultepec and Polanco.\n\nAt the end, the day leaves a very capital figure: on the one hand, the energy of a race that converts the avenues into a sports party and brings together participants and viewers around the National Auditorium and Campo Marzo and on the other, the routine of an enormous metropolis that doesn't stop with its blockades, its accidents and its manifestations marking the rhythm of the day at the Valle de México. For those who have to cross the town this December 13th, live information will be their best ally, because in an area of this size traffic can change within minutes. Check before you get out, choose the alternate path well and do not underestimate the passing times may be the difference between getting there in time or getting trapped watching them passing from the car to the corridors that today have been held by Reformation."
+  },
+  {
+    "title": "CDMX entra en modo decembrino: de las posadas, al teatro de autor y el arte contemporáneo",
+    "summary": "¿Aún están planeando que actividades realizar los próximos días?",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/cultura/cdmx-entra-en-modo-decembrino-de-las-posadas-al-teatro-de-autor-y-el-arte-contemporaneo/",
+    "category": "Estados",
+    "date": "2026-12-13 08:58",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/HA4UZJ3DAFDUHLJAJKMUT42VZ4.png?auth=a088c98ef0b914901daff2e2655b783fa7338ba0ca1bf980458f0a69c74aa901&smart=true&width=500",
+    "resumen": "La CDMX ya huele a diciembre: posadas, teatro de autor y arte contemporáneo llenan la agenda. Si aún no tienes plan para los próximos días, estas opciones pueden salvarte.",
+    "title_en": "CDMX enters Decembrine mode: from the desks, to the architecture and contemporary art",
+    "summary_en": "Are they still planning what activities to conduct the next few days?",
+    "resumen_en": "The CDMX already smells about December: posadas, architecture and contemporary art fill the agenda. If you have no plan for the next few days, these options can save you."
+  },
+  {
+    "title": "Gobernador Samuel García inaugura Puente La Virgen; obra conecta varios puntos de Monterrey",
+    "summary": "La obra de 258 metros de longitud ofrecerá un cruce peatonal seguro y accesible sobre el río Santa Catarina",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/gobernador-samuel-garcia-inaugura-puente-la-virgen-obra-conecta-varios-puntos-de-monterrey/",
+    "category": "Estados",
+    "date": "2026-12-13 08:56",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/IVH636XQONBIZM2IOQHLJLQSGA.jpeg?auth=0296ff204473c8bfb9e0289e1584f1800df05f39ba7cb73e9e83cc78d5fa58c2&smart=true&width=500",
+    "resumen": "Monterrey estrenó el Puente La Virgen, inaugurado por el gobernador Samuel García. La obra, de 258 metros, ofrece un cruce peatonal seguro y accesible sobre el río Santa Catarina.",
+    "title_en": "Governor Samuel García Inaugurates Puente La Virgen and several Monterrey points",
+    "summary_en": "The 258-meter-long work will offer a secure and accessible pedestrian crossing across the Santa Catarina River",
+    "resumen_en": "Monterrey premiered the La Virgen Bridge, inaugurated by Governor Samuel García. The 258-foot work offers a secure and accessible pedestrian crossing onto the Santa Catarina River."
+  },
+  {
+    "title": "Agenda cultural HOY domingo 13 de diciembre en CDMX: de Majo Aguilar a Los Panchos Sinfónico, festivales y actividades gratuitas",
+    "summary": "Música, danza, exposiciones y espectáculos especiales forman parte de la agenda cultural para disfrutar el fin de semana en la capital",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/agenda-cultural-hoy-domingo-13-de-diciembre-en-cdmx-de-majo-aguilar-a-los-panchos-sinfonico-festivales-y-actividades-gratuitas/",
+    "category": "Estados",
+    "date": "2026-12-13 08:24",
+    "image": "https://www.infobae.com/resizer/v2/NLPS6IUCRZALRGIXSHA6VVLPYU.png?auth=7317a570b8f586689ffcdb654f00045c58826c78a35742ded397be12eac218a0&smart=true&width=1536&height=1024",
+    "resumen": "De Majo Aguilar a Los Panchos Sinfónico, la CDMX tiene plan para este domingo 13 de diciembre. Música, danza, exposiciones y actividades gratuitas para cerrar el fin de semana.",
+    "title_en": "Cultural agenda HOY Sunday 13th December at CDMX: from Majo Aguilar to Los Panchos Symphony, festivals and free activities",
+    "summary_en": "Music, dance, exhibitions and special shows are part of the cultural agenda to enjoy the weekend in the capital",
+    "resumen_en": "From Makho Aguilar to The Symphony Panchos, the CDMX has a plan for this Sunday, December 13th. Music, dance, exhibitions and free activities to close the weekend."
+  },
+  {
+    "title": "Prevén calor, temperaturas de hasta 37°C y lluvias en Quintana Roo y Yucatán",
+    "summary": "MÉRIDA, Yucatán.— El Centro Hidrometeorológico Regional “Mérida”, del Organismo de Cuenca Península de Yucatán, informó este domingo que, en los próximos días se prevé un incremento en la probabilidad de lluvias debido a la influencia de un nuevo frente frío. Durante este día, derivado del ingreso de humedad, se prevén lluvias aisladas en el norte […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/yucatan/2026/12/13/preven-calor-temperaturas-de-hasta-37-c-y-lluvias-en-quintana-roo-y-yucatan.html",
+    "category": "Estados",
+    "date": "2026-12-13 08:19",
+    "image": "",
+    "resumen": "Calor de hasta 37 grados y lluvias en camino para Quintana Roo y Yucatán. Un nuevo frente frío elevará la probabilidad de precipitaciones en los próximos días, con lluvias aisladas desde hoy.",
+    "title_en": "Prevent heat, temperatures up to 37 ° C and rain at Quintana Roo and Yucatan",
+    "summary_en": "MÉRIDA, Yucatan. - The Regional Hydrometeorological Centre \"Mérida,\" of the Yucatan Peninsula Basin Agency, reported this Sunday that, in the next few days, an increased probability of rain is expected due to the influence of a new cold front. During this day, as a result of an entrance to moisture, clear rain is expected to be found in the north [...]",
+    "resumen_en": "Warm up to 37 degrees and rain on his way to Quintana Roo and Yucatan. A new cold front will increase the likelihood of rainfall in the next few days with rain isolation from today."
+  },
+  {
+    "title": "Este es el mensaje que lleva Sheinbaum al G20; \"de lo que vive México\", dice",
+    "summary": "El Foro Internacional G20 se llevará a cabo en Miami los días 15 y 16 de diciembre",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/este-es-el-mensaje-que-lleva-sheinbaum-al-g20-de-lo-que-vive-mexico-dice/",
+    "category": "Nación",
+    "date": "2026-12-13 08:13",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/KMO7YGALWFFWXDJPCZIA44AELA.jpg?auth=943f4b5e515da703badfb22d5e9dc1afc56d83cf1b91e4ef25d27a49cc2fdf28&smart=true&width=500",
+    "resumen": "'De lo que vive México': con esa frase, Sheinbaum resume el mensaje que llevará al Foro Internacional G20 en Miami, los días 15 y 16 de diciembre.",
+    "title_en": "That's Sheinbaum's message to G20, \"from what Mexico lives,\" she says.",
+    "summary_en": "The G20 International Forum will be held in Miami on 15 and 16 December",
+    "resumen_en": "\"From what lives Mexico\": with that phrase, Sheinbaum sums up his message to the G20 International Forum in Miami on December 15th and 16th."
+  },
+  {
+    "title": "Frente Frío 12 congelará el amanecer del lunes: los 13 estados con heladas de 0 a 5 °C y rachas de viento hoy 13 de diciembre",
+    "summary": "La masa de aire frío llegará al golfo durante la madrugada del lunes y provocará un evento de Norte en Tamaulipas y el norte veracruzano",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/frente-frio-12-congelara-el-amanecer-del-lunes-los-13-estados-con-heladas-de-0-a-5-c-y-rachas-de-viento-hoy-13-de-diciembre/",
+    "category": "Estados",
+    "date": "2026-12-13 08:10",
+    "image": "https://www.infobae.com/resizer/v2/I3SSOU6LQJGN7NZBMO4ZNXNEDY.png?auth=e1d7bc22085c81489346c4c87680592fa69b9671d754a382dafe88db16ce1b06&smart=true&width=2752&height=1536",
+    "resumen": "El lunes amanecerá con heladas de 0 a 5 °C en 13 estados por el Frente Frío 12, cuya masa de aire llegará al golfo en la madrugada y dejará un evento de Norte en Tamaulipas y el norte de Veracruz.",
+    "title_en": "Cold Front 12 will freeze the dawn of Monday: the 13 states with frost from 0 to 5 ° C and wind pits today December 13",
+    "summary_en": "The cold air mass will reach the gulf at dawn Monday and will provoke an event from North at Tamaulipas and the north veracruzan",
+    "resumen_en": "On Monday it will light up with frosts from 0 to 5 ° C in 13 states by the Cold Front 12, whose mass of air will reach the gulf at dawn and leave an event from North at Tamaulipas and north of Veracruz."
+  },
+  {
+    "title": "‘Hoy No Me Puedo Levantar’ regresa a CDMX 20 años después: así fue su emotivo reestreno",
+    "summary": "Entre lágrimas, aplausos y recuerdos, el elenco original volvió a reunirse para celebrar dos décadas de un fenómeno que marcó al teatro musical mexicano",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/hoy-no-me-puedo-levantar-regresa-a-cdmx-20-anos-despues-asi-fue-su-emotivo-reestreno/",
+    "category": "Estados",
+    "date": "2026-12-13 08:05",
+    "image": "https://www.infobae.com/resizer/v2/CN55NIZROZF2NLOCF33A46TTI4.jpeg?auth=d158f6a1d3d2fead667f1f8e3286ca782426e83c37586f0ab93b06f5186c86e7&smart=true&width=1280&height=960",
+    "resumen": "Dos décadas después, ‘Hoy No Me Puedo Levantar’ volvió a la CDMX con su elenco original reunido entre lágrimas, aplausos y recuerdos de un fenómeno que marcó al teatro musical mexicano.",
+    "title_en": "'Today I Can't Rise 'goes back to CDMX 20 years later: so was his emotional re-release",
+    "summary_en": "Between tears, applause and memories, the original cast reunited to celebrate two decades of a phenomenon that marked the Mexican music theater",
+    "resumen_en": "Two decades later, 'Today I Can't Rise' returned to the CDMX with its original cast assembled with tears, applause and memories of a phenomenon that marked the Mexican music theater."
+  },
+  {
+    "title": "Agenda deportiva de hoy, 13 de diciembre: partidos y eventos en vivo, horarios y dónde ver en México",
+    "summary": "La Final del Apertura 2026 entre Chivas y Cruz Azul concentra la agenda deportiva de este domingo",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/agenda-deportiva-de-hoy-13-de-diciembre-partidos-y-eventos-en-vivo-horarios-y-donde-ver-en-mexico/",
+    "category": "Nación",
+    "date": "2026-12-13 08:04",
+    "image": "https://www.infobae.com/resizer/v2/4FEPXDJURBEUBBR5CF3YWX23JY.jpg?auth=985fc6863a150a7cfa60f283d3310db31c6ad57fa90be87ed04f3476af5c23b8&smart=true&width=1920&height=1080",
+    "resumen": "La Final del Apertura 2026 entre Chivas y Cruz Azul se roba la agenda deportiva de este domingo 13 de diciembre: aquí los partidos, horarios y dónde verlos en México.",
+    "title_en": "Today's sports agenda, December 13th: parties and live events, schedules and where to watch in Mexico",
+    "summary_en": "The Final 2026 Opening between Chivas and Cruz Azul concentrates this Sunday's sports agenda",
+    "resumen_en": "The Final 2026 Opening between Chivas and Cruz Azul steals the sports agenda of this Sunday, December 13th: here the parties, schedules and where to see them in Mexico."
+  },
+  {
+    "title": "7 lugares para festejar Año Nuevo en México",
+    "summary": "Recibe el 2027 en la playa, en el bosque, en la misma CDMX oen una antigua hacienda. Goza de una nochevieja diferente con tus personas favoritas",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/destinos/donde-festejar-ano-nuevo-7-opciones-en-mexico/",
+    "category": "Estados",
+    "date": "2026-12-13 08:03",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/DE73CWZN25B57OID3N5ODJKNSI.jpg?auth=2c1c8882008fbe16a5ace214535c75c42be0911274f71e703e9ff4554e5a79ca&smart=true&width=500",
+    "resumen": "¿Playa, bosque, la CDMX o una antigua hacienda? Siete lugares en México para recibir el 2027 con una nochevieja diferente junto a tus personas favoritas.",
+    "title_en": "7 places to celebrate New Year's Eve in Mexico",
+    "summary_en": "He gets 2027 at the beach, in the forest, at the same CDMX or an old farm. Enjoy a different Christmas with your favorite people",
+    "resumen_en": "Beach, forest, CDMX or an old farm? Seven locations in Mexico to get 2027 with a different nightfall with your favorite people."
+  },
+  {
+    "title": "¿Mejorará la economía en México durante el 2027? Especialistas advierten riesgos por T-MEC y sequías",
+    "summary": "Investigadores de la Universidad de Guadalajara prevén inflación a la baja y más de 60 mil nuevos empleos en el estado, en un escenario que depende de lo que ocurra con el tratado comercial en julio",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/mejorara-la-economia-en-mexico-durante-el-2027-especialistas-advierten-riesgos-por-t-mec-y-sequias/",
+    "category": "Economía",
+    "date": "2026-12-13 07:58",
+    "image": "https://www.infobae.com/resizer/v2/VPNHXO2XZNDGXBXSDA5EBEZJXI.jpg?auth=fd4094f523bb9197238f9b1b7349ae0e80486e6df29a4eee33ab1f4d68572a99&smart=true&width=1920&height=1080",
+    "resumen": "Especialistas de la Universidad de Guadalajara prevén inflación a la baja y más de 60 mil empleos nuevos en el estado en 2027, aunque advierten riesgos por el T-MEC en julio y las sequías.",
+    "title_en": "Will Mexico's economy improve during 2027? Specialists warn risks from T-MEC and droughts",
+    "summary_en": "Researchers at Guadalajara University anticipate low inflation and more than 60,000 new jobs in the state, at a stage that depends on what happens with the commercial treaty in July",
+    "resumen_en": "Specialists at the University of Guadalajara anticipate low inflation and more than 60,000 new jobs in the state by 2027, but they notice risks from T-MEC in July and droughts."
+  },
+  {
+    "title": "“La mancha de sangre”: la película mexicana censurada que la UNAM rescató después de más de 50 años",
+    "summary": "Filmada en 1937 por Adolfo Best Maugard, la cinta abordó la prostitución, la vida nocturna y la sexualidad femenina en una época marcada por las restricciones morales",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/la-mancha-de-sangre-la-pelicula-mexicana-censurada-que-la-unam-rescato-despues-de-mas-de-50-anos/",
+    "category": "Cultura",
+    "date": "2026-12-13 07:45",
+    "image": "https://www.infobae.com/resizer/v2/IM2SMO26W5EHBEN6DIDHCR65II.jpg?auth=7c15cdb61bf86e11363bf1bf2e13cfabb9c81fb9d39b0be7bf396124ce5ddac0&smart=true&width=1920&height=1080",
+    "resumen": "Filmada en 1937 por Adolfo Best Maugard, ‘La mancha de sangre’ fue censurada por hablar de prostitución, vida nocturna y sexualidad femenina; la UNAM la rescató más de 50 años después.",
+    "title_en": "\"The blood stain\": the Mexican film censored that UNAM rescued after more than 50 years",
+    "summary_en": "filmed in 1937 by Adolfo Best Maugard, the tape addressed prostitution, nightlife and feminine sexuality at an age marked by moral restrictions",
+    "resumen_en": "Rejected in 1937 by Adolfo Best Maugard, \"The Blood Stink\" was censored for talking about prostitution, nightlife and feminine sexuality and UNAM rescued her more than 50 years later."
+  },
+  {
+    "title": "Gasolina en Nuevo León: precio de la magna, premium y diésel este domingo 13 de diciembre",
+    "summary": "La Comisión Nacional de Energía es el organismo encargado de informar todos los días el costo de los carburantes en el país",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/gasolina-en-nuevo-leon-precio-de-la-magna-premium-y-diesel-este-domingo-13-de-diciembre/",
+    "category": "Estados",
+    "date": "2026-12-13 07:31",
+    "image": "https://www.infobae.com/resizer/v2/HAGRJXU5YJFRHJTUKOO3SXEUAU.jpg?auth=611deb3d672514101c91b67ee35d380161841759da01a480cf7cbcee3431172d&smart=true&width=1920&height=1080",
+    "summary_en": "The National Energy Commission (NEC) is the body charged with daily information about the cost of fuel in the country",
+    "resumen": "Consulta cuánto cuestan hoy domingo 13 de diciembre la magna, la premium y el diésel en Nuevo León, según los precios que informa a diario la Comisión Nacional de Energía.",
+    "title_en": "Gasoline in Nuevo León: price of magic, premium and diesel this Sunday December 13th",
+    "resumen_en": "Check how much today's magic, premium and diesel at Nuevo León costs, according to prices reported daily by the National Energy Commission."
+  },
+  {
+    "title": "Navidad 2026: Profeco alerta sobre los errores que debes evitar al comprar regalos y juguetes",
+    "summary": "La acumulación de compromisos, regalos y festejos puede ocasionar que la cuesta de enero se prolongue incluso hasta abril o mayo",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/navidad-2026-profeco-alerta-sobre-los-errores-que-debes-evitar-al-comprar-regalos-y-juguetes/",
+    "category": "Nación",
+    "date": "2026-12-13 07:15",
+    "image": "https://www.infobae.com/resizer/v2/CZUDCCEUQRBG5C7A2BTZBYSDE4.png?auth=ff0173a71290f3a904f2c855b6edf33c97812c125f55faa3a51206a22d88d8fa&smart=true&width=2752&height=1536",
+    "resumen": "La Profeco alerta sobre los errores al comprar regalos y juguetes esta Navidad, porque entre compromisos y festejos la cuesta de enero puede alargarse hasta abril o mayo.",
+    "title_en": "Christmas 2026: Propect alert about mistakes to avoid while buying gifts and toys",
+    "summary_en": "The accumulation of commitments, gifts and celebrations can lead to an extension of the January costs even to April or May",
+    "resumen_en": "The Profect warns about mistakes while buying gifts and toys this Christmas, because between engagements and celebrations the January coast can be extended to April or May."
+  },
+  {
+    "title": "Yuri enfrenta falla de sonido en Despecho 2026 y canta a capela “Maldita Primavera” en el Estadio Alfredo Harp Helú",
+    "summary": "Una falla técnica interrumpió la música durante el concierto Despecho 2026, pero la cantante mexicana sorprendió al público al continuar la canción",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/yuri-enfrenta-falla-de-sonido-en-despecho-2026-y-canta-a-capela-maldita-primavera-en-el-estadio-alfredo-harp-helu/",
+    "category": "Deportes",
+    "date": "2026-12-13 07:03",
+    "image": "https://www.infobae.com/resizer/v2/P3OJEUPB4FEIZNYD5DTSCUMVGA.png?auth=7bc3dda0ecb58d811e092e65b0fb61e6ee6eff464dbfde52ae8556e97818bd70&smart=true&width=2752&height=1536",
+    "resumen": "Una falla de sonido interrumpió Despecho 2026 en el Estadio Alfredo Harp Helú, pero Yuri no se detuvo y cantó ‘Maldita Primavera’ a capela ante el público.",
+    "title_en": "Yuri faces sound malfunction at Despecto 2026 and sings \"Fuckin 'Spring\" at Alfredo Harp Helú Stadium",
+    "summary_en": "A technical malfunction stopped the music during the June 2026 concert, but the Mexican singer surprised the public as the song continued",
+    "resumen_en": "A malfunction of sound broke despecto 2026 at Alfredo Harp Helú Stadium but Yuri did not stop and sang 'Fuckin Spring' to cover with the public."
+  },
+  {
+    "title": "El puerto de Veracruz: la probabilidad de lluvia de este 13 de diciembre",
+    "summary": "La ciudad portuaria es conocida por su clima tropical y húmedo ampliamente relacionado a los fenómenos meteorológicos del golfo de México",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/el-puerto-de-veracruz-la-probabilidad-de-lluvia-de-este-13-de-diciembre/",
+    "category": "Medio Ambiente",
+    "date": "2026-12-13 06:16",
+    "image": "https://www.infobae.com/resizer/v2/3XMEOJE67RCBNFMBZQXQEUOZOU.png?auth=dc9ac459b76944c3a1d9e6182e2c46d3adb30e161938b86baf85989b031e3cf8&smart=true&width=1920&height=1080",
+    "resumen": "Con su clima tropical y húmedo ligado a los fenómenos del golfo de México, el puerto de Veracruz revisa hoy 13 de diciembre qué probabilidad hay de lluvia.",
+    "title_en": "The port of Veracruz: the probability of rain this December 13th",
+    "summary_en": "The port town is known for its tropical and humid climate widely related to the weather events of the Gulf of Mexico",
+    "resumen_en": "With its tropical and humid climate attached to the phenomena of the Gulf of Mexico, the port of Veracruz today looks at how likely there are rain."
+  },
+  {
+    "title": "Estaciones del Metrobús fuera de servicio en esta última hora de este 13 de diciembre",
+    "summary": "Este medio de transporte traslada a más de 22 millones de usuarios a lo largo de las 283 estaciones con las que cuenta que suman en total 125 kilómetros",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/estaciones-del-metrobus-fuera-de-servicio-en-esta-ultima-hora-de-este-13-de-diciembre/",
+    "category": "Nación",
+    "date": "2026-12-13 06:01",
+    "image": "https://www.infobae.com/resizer/v2/VGIKDEL6TZGMDBL7LL3XNZFNHA.jpg?auth=a494233dc7c938771af2546fc14d5aa58003b1e36718e46717c22a88071b4dc3&smart=true&width=1920&height=1080",
+    "summary_en": "That means of transport has been moved to more than 22 million users throughout the 283 stations with which they have a total of 125 km",
+    "resumen": "Revisa qué estaciones del Metrobús están fuera de servicio este 13 de diciembre, en una red de 283 estaciones y 125 kilómetros que mueve a más de 22 millones de usuarios.",
+    "title_en": "Stations of the Metrobus out of service this final hour of December 13th",
+    "resumen_en": "Check what Metrobus stations are out of service this December 13th, at a network of 283 stations and 125 km that moves more than 22 million users."
+  },
+  {
+    "title": "Réplica de la Estela 18 de Uxmal: Dónde se obtuvo la piedra y qué tratamientos se le dio",
+    "summary": "De una cantera yucateca salió la piedra para la réplica de la Estela 18 de Uxmal. Conoce otros detalles del proceso de elaboración de la nueva estela de Mérida.",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/merida/2026/12/13/replica-de-la-estela-18-de-uxmal-donde-se-obtuvo-la-piedra-y-que-tratamientos-se-le-dio.html",
+    "category": "Estados",
+    "date": "2026-12-13 06:00",
+    "image": "",
+    "resumen": "La piedra para la réplica de la Estela 18 de Uxmal salió de una cantera yucateca: así fue el proceso y los tratamientos de la nueva estela de Mérida.",
+    "title_en": "Replica of Uxmal's Stele 18: Where the stone was obtained and what treatments were given to it",
+    "summary_en": "From a Yucateca quarry came the stone for the replica of Uxmal's 18 Stele. Know more about the production process of the new Merida stele.",
+    "resumen_en": "The stone for the replica of Uxmal's 18 Stele came from a Yucateca quarry: this was the process and treatment of the new Stele of Merida."
+  },
+  {
+    "title": "Banxico confirma que la inseguridad en México encarece los seguros: Jalisco y Guerrero encabezan los estados más afectados",
+    "summary": "En medio de las reacciones por la reforma a los seguros de gastos médico mayores, el Banco Central mostró un dato relevante",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/banxico-confirma-que-la-inseguridad-en-mexico-encarece-los-seguros-jalisco-y-guerrero-encabezan-los-estados-mas-afectados/",
+    "category": "Salud",
+    "date": "2026-12-13 05:45",
+    "image": "https://www.infobae.com/resizer/v2/OIP5JXNRL5HOVAHIIEQAJTLFCQ.jpg?auth=43f4b41ae76daf81dbc17339d467afcd079980c90c49a1c95eb1e949584709aa&smart=true&width=1920&height=1080",
+    "resumen": "Banxico confirmó que la inseguridad encarece los seguros en México, con Jalisco y Guerrero como los estados más afectados, en medio de las reacciones por la reforma a los seguros de gastos médicos mayores.",
+    "title_en": "Banxico confirms that insecurity in Mexico increases insurance: Jalisco and Guerrero lead the most affected states",
+    "summary_en": "Amidst reactions from the reform to higher health care insurance, the Central Bank had shown an important figure",
+    "resumen_en": "Banxico confirmed that insecurity increases insurance in Mexico, with Jalisco and Guerrero as the most affected states, amidst reactions from the reform to higher health care insurance."
+  },
+  {
+    "title": "La calidad del aire en la CDMX y Edomex este 13 de diciembre",
+    "summary": "Todos los días y cada hora se hace un monitoreo del estado del oxígeno en la capital del país y zona conurbada del Edomex",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/la-calidad-del-aire-en-la-cdmx-y-edomex-este-13-de-diciembre/",
+    "category": "Estados",
+    "date": "2026-12-13 05:30",
+    "image": "https://www.infobae.com/resizer/v2/BVGAMQYEPVCKLLPEEWX5SBN75M.jpg?auth=d0d143d73febef611e682f675dd8ae4d297de2ee06eb7b2bacaf857538e26172&smart=true&width=1456&height=816",
+    "resumen": "Así está hoy 13 de diciembre la calidad del aire en la CDMX y el Edomex, donde el monitoreo del oxígeno se realiza todos los días, cada hora.",
+    "title_en": "Air quality at CDMX and Edomex on December 13",
+    "summary_en": "Each day and every hour monitoring of the state of oxygen in the capital and conurban area of Edomex",
+    "resumen_en": "That's how today's 13th of December looks at air quality at CDMX and Edomex, where oxygen monitoring takes place every day, every hour."
+  },
+  {
+    "title": "Gasolina en Puebla: precio de la magna, premium y diésel este domingo 13 de diciembre",
+    "summary": "La Comisión Nacional de Energía es el organismo encargado de informar todos los días el precio de los carburantes en el país",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/gasolina-en-puebla-precio-de-la-magna-premium-y-diesel-este-domingo-13-de-diciembre/",
+    "category": "Estados",
+    "date": "2026-12-13 05:16",
+    "image": "https://www.infobae.com/resizer/v2/KHN4YFS3QBFB3KFQMORFGGCZMU.jpg?auth=5602fd43e2ee4d751a5e3de593e1adde6ce42be38f71590c08d844324e8bbdd9&smart=true&width=1920&height=1080",
+    "summary_en": "The National Commission for Energy (NEC) is the body charged with daily information about fuel prices in the country",
+    "resumen": "Si vas a cargar combustible este domingo en Puebla, revisa cuánto cuestan hoy la magna, la premium y el diésel según los precios que informa a diario la Comisión Nacional de Energía.",
+    "title_en": "Gasoline in Puebla: Magnma price, premium and diesel this Sunday 13th of December",
+    "resumen_en": "If you are charging fuel this Sunday at Puebla, check how much today's magic, premium and diesel are at prices reported daily by the National Energy Commission."
+  },
+  {
+    "title": "Crystal Mendivil revela que su esposo enfrenta una dura batalla contra la leucemia: “Estamos en la lucha”",
+    "summary": "La conductora de Imagen Televisión relató cómo un desmayo y una tos persistente llevaron a diagnosticar a su pareja Aarón Guerrero",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/crystal-mendivil-revela-que-su-esposo-enfrenta-una-dura-batalla-contra-la-leucemia-estamos-en-la-lucha/",
+    "category": "Estados",
+    "date": "2026-12-13 05:11",
+    "image": "https://www.infobae.com/resizer/v2/GC75VTHLDNBDRGZWL6OFRUURVY.jpg?auth=f4888b4c989b6ab5668ae951f31ee5b60beda4df2a33fcd99f6386e02e748e4d&smart=true&width=1920&height=1080",
+    "resumen": "La conductora Crystal Mendivil contó que su esposo, Aarón Guerrero, enfrenta una dura batalla contra la leucemia, un diagnóstico al que llegaron tras un desmayo y una tos persistente. “Estamos en la lucha”, compartió.",
+    "title_en": "Crystal Mendivil reveals that her husband faces a harsh battle with leukemia: \"We are in fight\"",
+    "summary_en": "The conduct of Image Television reported how a fainting and persistent cough led to his partner's diagnosis of Aaron Guerrero",
+    "resumen_en": "The leading woman Crystal Mendivil told us that her husband, Aaron Guerrero, faces a rough battle with leukemia, a diagnosis they came after a fainting and persistent cough. \"We're in the fight,\" she shared."
+  },
+  {
+    "title": "Hoy No Circula: qué autos descansan este domingo 13 de diciembre",
+    "summary": "El programa no opera de manera habitual en la CDMX y el Estado de México pueden circular todos los vehículos",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/hoy-no-circula-que-autos-descansan-este-domingo-13-de-diciembre/",
+    "category": "Estados",
+    "date": "2026-12-13 05:00",
+    "image": "https://www.infobae.com/resizer/v2/QD5UAFQZ75BKHGHVIUWMLHN2BM.png?auth=f1281456185d20496d5897bf0f863fc42c90d5374dc3bbd56400951a13746ed7&smart=true&width=1536&height=1024",
+    "resumen": "Este domingo el Hoy No Circula no opera de manera habitual en la CDMX y el Estado de México, por lo que pueden circular todos los vehículos.",
+    "title_en": "Today No Circula: What cars are resting this Sunday, December 13th",
+    "summary_en": "The program does not normally operate at the CDMX and the State of Mexico can conduct all vehicles",
+    "resumen_en": "Today's No Circula doesn't normally operate at the CDMX and Mexico's state, so they can conduct all vehicles."
+  },
+  {
+    "title": "Fernando Quirarte espera que Chivas repita la historia frente a Cruz Azul; “Está pasando lo mismo que hace 40 años”",
+    "summary": "El exjugador del Guadalajara compartió su deseo de que se repita la historia de aquella final",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/fernando-quirarte-espera-que-chivas-repita-la-historia-frente-a-cruz-azul-esta-pasando-lo-mismo-que-hace-40-anos/",
+    "category": "Nación",
+    "date": "2026-12-13 04:44",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/JJKNMTCHZZH4DL66IRLEL5PVDM.jpg?auth=92bc4b2afe89c96202d74a7818db8a8cf3528073e1c17d472ad4636b90df87b6&smart=true&width=500",
+    "resumen": "Fernando Quirarte espera que Chivas repita frente a Cruz Azul la historia de aquella final: “Está pasando lo mismo que hace 40 años”, asegura el exjugador del Guadalajara.",
+    "title_en": "Fernando quirarte expects Chivas to repeat his story with his face at Cruz Azul. \"The same thing's happened as about 40 years ago.\"",
+    "summary_en": "The former Guadalajara player shared his wish to have his story repeated at that end.",
+    "resumen_en": "Fernando Quirarte expects Chivas to repeat the story of that final with Cruz Azul: \"The same thing's happened as about 40 years ago,\" says the former Guadalajara player."
+  },
+  {
+    "title": "Se registra sismo de 4.1 de magnitud en Oaxaca",
+    "summary": "El movimiento sísmico pasó a las 23:07 horas, a una distancia de 97 km de Salina Cruz y tuvo una profundidad de 17.1 km",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/se-registra-sismo-de-41-de-magnitud/",
+    "category": "Estados",
+    "date": "2026-12-13 04:43",
+    "image": "https://www.infobae.com/resizer/v2/6FEUQO4LGRFYZGNBS7TRSM5SO4.jpg?auth=82f20c7f1645192d8e68a4f378b497ba3e1ec2f028a523ef9a6256964013ce3e&smart=true&width=1920&height=1080",
+    "resumen": "Un sismo de magnitud 4.1 se registró a las 23:07 horas a 97 kilómetros de Salina Cruz, Oaxaca, con una profundidad de 17.1 kilómetros.",
+    "title_en": "Issuance of 4.1 magnitude in Oaxaca",
+    "summary_en": "The seismic movement passed at 23: 07 hours, at a distance of 97 km from Salina Cruz and had a depth of 17.1 km",
+    "resumen_en": "A magnitude earthquake 4.1 was registered at 23: 07 hours at 97 km from Salina Cruz, Oaxaca, with a depth of 17.1 km."
+  },
+  {
+    "title": "Fernando Quirarte recuerda lo especial que fue su gol al Cruz Azul en la final del 86; “Le di gracias al cielo para mi padre”",
+    "summary": "El Sheriff recuerda ese momento con particular cariño y nostalgia",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/fernando-quirarte-recuerda-lo-especial-que-fue-su-gol-al-cruz-azul-en-la-final-del-86-le-di-gracias-al-cielo-para-mi-padre/",
+    "category": "Nación",
+    "date": "2026-12-13 04:38",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/UYOTYFKCPZHH7APAUWG6TSCR6Y.jpg?auth=494ff812967148356d0ff9e96f0c9e7fb02fdd594c1abb54927c4e621b4db3d3&smart=true&width=500",
+    "resumen": "Fernando Quirarte recuerda con cariño y nostalgia su gol al Cruz Azul en la final del 86, un momento en el que le dio gracias al cielo pensando en su padre.",
+    "title_en": "Fernando Quiart recalls how special his goal was to the Blue Cross at the end of '86. \"I gave thanks to heaven to my father.\"",
+    "summary_en": "The Sheriff recalls that moment with particular affection and nostalgia",
+    "resumen_en": "Fernando Quirarte looks with care and nostalgia at his goal to the Blue Cross at the end of '86, a moment at which he gave thanks to heaven and thought about his father."
+  },
+  {
+    "title": "Gasolina en Jalisco: precio de la magna, premium y diésel este sábado 12 de diciembre",
+    "summary": "La Comisión Nacional de Energía es el organismo encargado de informar todos los días el costo de las gasolinas en el país",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/gasolina-en-jalisco-precio-de-la-magna-premium-y-diesel-este-sabado-12-de-diciembre/",
+    "category": "Estados",
+    "date": "2026-12-13 04:17",
+    "image": "https://www.infobae.com/resizer/v2/6NUTLUQRYVHCBJQ7HUJKEHJVOA.jpg?auth=663a3822d70c158a01430fb0aa7acc996edbf6d7a8bd451eaf579c1a42ae4da2&smart=true&width=1920&height=1080",
+    "summary_en": "The National Energy Commission (NEC) is the body charged with daily information about the cost of gasoline in the country",
+    "resumen": "Consulta cuánto costaron este sábado en Jalisco la gasolina magna, la premium y el diésel, de acuerdo con la información diaria de la Comisión Nacional de Energía.",
+    "title_en": "Gasoline in Jalisco: price of magic, premium and diesel this Saturday 12 December",
+    "resumen_en": "Check how much they cost this Saturday at Jalisco's Manga, Premium and Diesel, according to daily information from the National Energy Commission."
+  },
+  {
+    "title": "Gabriel Caballero revela el secreto del Pachuca de Enrique Meza; la fórmula del 'Ojitos'",
+    "summary": "El exmundialista con México en Corea-Japón 2002 devela el misterio detrás de aquellos Tuzos dirigidos por el Ojitos",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/gabriel-caballero-revela-el-secreto-del-pachuca-de-enrique-meza-la-formula-del-ojitos/",
+    "category": "Nación",
+    "date": "2026-12-13 04:16",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/BDGHJVVYJVGRNDGNUNE2J4W6XY.jpg?auth=7acd2390b1b8b1f86750d2450bce2ff03341fa2210b606ec7e6087dac0f48925&smart=true&width=500",
+    "resumen": "Gabriel Caballero, mundialista con México en Corea-Japón 2002, revela cuál era el secreto detrás de aquel Pachuca dirigido por Enrique Meza, el ‘Ojitos’.",
+    "title_en": "Gabriel Caballero reveals the secret of Henry Meza's pachuca, and the formula of the 'Eyes'",
+    "summary_en": "The exglobalist with Mexico in Korea - Japan 2002 unveils the mystery behind those Tuzo led by the Eyes",
+    "resumen_en": "Gabriel Caballero, a middleist with Mexico in Korea - Japan 2002, reveals what was the secret behind that pachuca run by Enrique Meza, the \"Ojitos.\""
+  },
+  {
+    "title": "Ciudad de México: así quedó el precio de la gasolina hoy sábado 12 de diciembre",
+    "summary": "El costo de los carburantes en el país depende de varios factores, entre ellos los costos de referencia, la carga impositiva y los gastos asociados a la logística de traslado",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/13/ciudad-de-mexico-asi-quedo-el-precio-de-la-gasolina-hoy-sabado-12-de-diciembre/",
+    "category": "Estados",
+    "date": "2026-12-13 04:16",
+    "image": "https://www.infobae.com/resizer/v2/7FSD6LWXONAJFKYGTVPFDIFWFU.jpg?auth=7399177e06f91d15746f9ca9f6e669980d9041f1bc1e432f7817962df3a28e10&smart=true&width=1920&height=1080",
+    "summary_en": "The cost of fuel in the country depends on a number of factors, including reference costs, tax burden and costs associated with transport logistics",
+    "resumen": "Así quedaron este sábado los precios de la gasolina en la Ciudad de México, costos que dependen de factores como los precios de referencia, la carga impositiva y la logística de traslado.",
+    "title_en": "Mexico City: Thus remained the price of gasoline today Saturday December 12",
+    "resumen_en": "Thus remained the prices of gasoline in Mexico City this Saturday, costs that depend on factors such as reference prices, tax and logistics of transport."
+  },
+  {
+    "title": "Gabi Caballero recuerda la Sudamericana a 20 años de la hazaña; \"Un título separado del resto\", asegura",
+    "summary": "Gabriel Caballero recuerda el día que ganaron la Copa Sudamericana, en 2006 contra Colo-Colo. Es el único club mexicano que lo ha logrado",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/deportes/gabi-caballero-recuerda-la-sudamericana-a-20-anos-de-la-hazana-un-titulo-separado-del-resto-asegura/",
+    "category": "Nación",
+    "date": "2026-12-13 03:58",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/6IAK2FWTYNDEHOEKFNYNNBODTY.jpg?auth=461d2c402c7ad5c81354a14c3465697cb1fb6066af641be9d510a42ce8a06640&smart=true&width=500",
+    "resumen": "A 20 años de la hazaña, Gabriel Caballero recuerda la Copa Sudamericana ganada en 2006 contra Colo-Colo, un logro que ningún otro club mexicano ha conseguido y que él considera un título separado del resto.",
+    "title_en": "Gabi Caballero recollects South American at 20 years after his feat, \"A title separate from the rest,\" he says.",
+    "summary_en": "Gabriel Caballero recalls the day that they won the South American Cup, in 2006 against Colo-Colo. That's the only Mexican club that's ever made it.",
+    "resumen_en": "To 20 years after his feat, Gabriel Caballero recalls the South American Cup won in 2006 against Colo-Colo, an accomplishment that no other Mexican club has achieved and that he considers a separate title from the rest."
+  },
+  {
+    "title": "La USTR propone medidas contra México por exceso de capacidad industrial",
+    "summary": "La USTR publicó un informe exhaustivo que detalla los actos, políticas y prácticas de México que “generan, mantienen o contribuyen al exceso de capacidad estructural y a la producción”.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/empresas/ustr-propone-medidas-mexico-exceso-capacidad-industrial-20261212-848693.html",
+    "category": "Economía",
+    "date": "2026-12-12 18:01",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/21/6a5fd65fb2d2a.webp",
+    "resumen": "La USTR publicó un informe exhaustivo sobre actos, políticas y prácticas de México que, según sostiene, generan o contribuyen al exceso de capacidad estructural y de producción. Con ese documento propone medidas contra el país.",
+    "title_en": "ICTR proposes measures against Mexico for excess industrial capacity",
+    "summary_en": "The ICTR published an exhaustive report detailing Mexico's actions, policies and practices that \"generate, maintain or contribute to structural overcapacity and production.\"",
+    "resumen_en": "The ICTR published a comprehensive report about events, policies and practices in Mexico that, as it claims, generate or contribute to an excess of structural and production capacity. That document propose measures against the country."
+  },
+  {
+    "title": "Fe guadalupana 2026: 12 imágenes de la devoción a la Virgen de Guadalupe en México",
+    "summary": "Millones responden al llamado de la Patrona de México y Emperatriz de América y peregrinan desde cualquier confín para llegar a La Villa Guadalupana en la CDMX.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/arteseideas/fe-guadalupana-2026-12-imagenes-devocion-virgen-guadalupe-20261212-848689.html",
+    "category": "Estados",
+    "date": "2026-12-12 17:42",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/12/6b1dd755c50e1.jpeg",
+    "resumen": "Millones de fieles responden cada año al llamado de la Virgen de Guadalupe y peregrinan desde cualquier rincón para llegar a La Villa en la CDMX. Estas 12 imágenes retratan esa devoción en 2026.",
+    "title_en": "Fe Guadalupana 2026: 12 images of devotion to the Virgin of Guadalupe in Mexico",
+    "summary_en": "Millions responded to the call of the patron of Mexico and Empress of America and journeyed from every border to get to La Villa Guadalupana at the CDMX.",
+    "resumen_en": "Millions of faithful responded every year to the call of the Virgin of Guadalupe and they journeyed from every corner to get to La Villa at the CDMX. These 12 images portrayed that devotion in 2026."
+  },
+  {
+    "title": "Detienen en Edomex a “Apa”, presunto jefe regional del CJNG que operaba en cinco municipios",
+    "summary": "Julio “N” fue detenido junto con otros dos presuntos integrantes del Cártel Jalisco Nueva Generación sobre la carretera México-Pachuca; las autoridades lo identifican como uno de los principales generadores de violencia en la zona oriente del Estado de México.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/estados/detienen-edomex-apa-presunto-jefe-regional-cjng-operaba-cinco-municipios-20261212-848687.html",
+    "category": "Seguridad",
+    "date": "2026-12-12 17:08",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/12/6b1dd37e9ec24.jpeg",
+    "resumen": "Julio “N”, alias “Apa”, fue detenido en la carretera México-Pachuca junto con otros dos presuntos integrantes del CJNG. Las autoridades lo señalan como jefe regional en cinco municipios y uno de los principales generadores de violencia en el oriente del Edomex.",
+    "title_en": "They stop at Edomex an \"Apa,\" an alleged regional head of the CJNG that operated in five municipalities",
+    "summary_en": "Julio \"N\" was arrested with two other alleged members of the Jalisco Nueva Generation Cartel on the Mépicico-pachuca road and was identified by authorities as one of the leading generators of violence in the eastern area of Mexico.",
+    "resumen_en": "Julio \"N,\" alias \"Apa,\" was arrested on the Mérico-pachuca road with two other suspected members of the CJNG. The authorities report him as a regional head in five municipalities and one of the leading generators of violence in the eastern Edomex."
+  },
+  {
+    "title": "¿Ganas el salario mínimo? Esto debes saber sobre el ISR y las horas extra",
+    "summary": "La legislación fiscal contempla exenciones para quienes perciben el salario mínimo, aunque algunos ingresos adicionales pueden generar el pago de impuestos.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/videos/ganas-salario-minimo-esto-debes-sobre-isr-horas-extra-20261212-848686.html",
+    "category": "Economía",
+    "date": "2026-12-12 16:18",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/12/6b1dc81bbffc5.webp",
+    "resumen": "Si ganas el salario mínimo, la legislación fiscal contempla exenciones en el ISR que conviene conocer. Ojo: algunos ingresos adicionales, como las horas extra, sí pueden generar el pago de impuestos.",
+    "title_en": "Do you gain the minimum wage? That's what you have to know about RSI and overtime.",
+    "summary_en": "Tax law includes exemptions for those with the minimum wage, but some additional income can result in tax payments.",
+    "resumen_en": "If you gain the minimum wage, tax law provides for exemptions from the RSI to be known. Eye: some additional income, such as overtime, can generate tax payment."
+  },
+  {
+    "title": "Avengers Doomsday: 7 claves que debes conocer antes de su estreno en México",
+    "summary": "El regreso de Robert Downey Jr. como Doctor Doom, el encuentro de héroes de tres universos, las millonarias expectativas de taquilla y la petición de los hermanos Russo de evitar spoilers marcan la recta final rumbo al estreno de la película.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/arteseideas/avengers-doomsday-7-claves-debes-conocer-estreno-mexico-20261212-848685.html",
+    "category": "Cultura",
+    "date": "2026-12-12 15:58",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/23/6b04f03bc5b05.webp",
+    "resumen": "El regreso de Robert Downey Jr. como Doctor Doom y el encuentro de héroes de tres universos marcan la recta final rumbo al estreno de Avengers Doomsday en México. Entre expectativas millonarias de taquilla, los hermanos Russo piden evitar spoilers; estas son 7 claves antes de verla.",
+    "title_en": "Avengers Doomsday: 7 keys to know before its Mexico premiere",
+    "summary_en": "The return of Robert Downey Jr. as Dr. Doom, the meeting of heroes from three universes, the billionaire box office expectations and the demand of the Russo brothers to avoid spoilers mark the final straight to the film's premiere.",
+    "resumen_en": "The return of Robert Downey Jr. as Dr. Doom and the encounter of heroes from three universes mark the final straight to the opening of Avengers Doomsday in Mexico. Between million box office expectations, the Russo brothers demand to avoid spoilers, these are 7 keys before they see them."
+  },
+  {
+    "title": "Sheinbaum conversa con el papa León XIV y reitera invitación para visitar México",
+    "summary": "En el marco de las celebraciones por el Día de la Virgen de Guadalupe, la mandataria y el pontífice dialogaron sobre la paz, los derechos humanos y la contribución de los migrantes mexicanos tanto a México como a Estados Unidos.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/sheinbaum-conversa-papa-leon-xiv-reitera-invitacion-visitar-mexico-20261212-848682.html",
+    "category": "Economía",
+    "date": "2026-12-12 15:27",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/12/6b1dbc1648a78.jpeg",
+    "resumen": "En el marco del Día de la Virgen de Guadalupe, Claudia Sheinbaum conversó con el papa León XIV y le reiteró la invitación para visitar México. Hablaron de paz, derechos humanos y la contribución de los migrantes mexicanos en México y Estados Unidos.",
+    "title_en": "Sheinbaum converts with Pope Leo XIV and reiterates his invitation to visit Mexico",
+    "summary_en": "In the framework of the celebrations of the Day of the Virgin of Guadalupe, the Mandataria and Pontiff have been talking about peace, human rights and the contribution of Mexican migrants to both Mexico and the U.S..",
+    "resumen_en": "Following the Day of the Virgin of Guadalupe, Claudia Sheinbaum met with Pope Leo XIV and reiterated his invitation to visit Mexico. They talked about peace, human rights and the contribution of Mexican migrants in Mexico and the United States."
+  },
+  {
+    "title": "Festejo a la Virgen de Guadalupe: León XIV habla con Sheinbaum y expresa su cercanía con México",
+    "summary": "En su conversación, el papa y la presidenta mexicana intercambiaron sobre “la situación sociopolítica del país y de la región\".",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/12/festejo-a-la-virgen-de-guadalupe-leon-xiv-habla-con-sheinbaum-y-expresa-su-cercania-con-mexico/",
+    "category": "Economía",
+    "date": "2026-12-12 13:42",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/c2mxIyonq5oEK4NdJluGT3nMzEs=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/AFTLR6RNYRFCVB7LJZKIM33XQI.jpg",
+    "resumen": "En el marco del festejo a la Virgen de Guadalupe, León XIV conversó con Sheinbaum, le expresó su cercanía con México y ambos hablaron de la situación sociopolítica del país y la región.",
+    "title_en": "Festizo a la Virgen de Guadalupe: Leo XIV speaks with Sheinbaum and expresses his closeness with Mexico",
+    "summary_en": "In his conversation, his father and his president had an exchange about \"the social and political situation of the country and the region.\"",
+    "resumen_en": "At the celebration of the Virgin of Guadalupe, Leo XIV met with Sheinbaum and expressed his closeness with Mexico and both talked about the social and political situation of the country and the region."
+  },
+  {
+    "title": "Cobro de piso y amenazas: Así habrían extorsionado funcionarios municipales en Edomex",
+    "summary": "Cobro de piso, amenazas y presuntos vínculos con La Nueva Familia Michoacana forman parte de las acusaciones contra alcaldes y funcionarios del Estado de México.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/estados/2026/12/12/cobro-de-piso-y-amenazas-asi-habrian-extorsionado-funcionarios-municipales-en-edomex/",
+    "category": "Estados",
+    "date": "2026-12-12 13:26",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/NH_GcFmB4cOH9SE-vXJ3-ixFVgU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OVT2336MXZHWPKHWMABMFYHPUQ.jpg",
+    "resumen": "Cobro de piso, amenazas y presuntos vínculos con La Nueva Familia Michoacana pesan sobre alcaldes y funcionarios municipales del Estado de México acusados de extorsión.",
+    "title_en": "Coco de tizo y amenazas: Aso habrían extorsionado officicias municipales en Edomex",
+    "summary_en": "Ground office, threats and alleged links with The New Michoacana Family are part of the charges against mayors and officials of the State of Mexico.",
+    "resumen_en": "Ground office, threats and alleged links with The New Michoacana Family weigh on mayors and local officials of the State of Mexico accused of extortion."
+  },
+  {
+    "title": "Auditoría Superior de la Federación pide a la UIF congelar cuentas de Rubén Rocha Moya y otro gobernador",
+    "summary": "La Auditoría Superior de la Federación solicitó a la Unidad de Inteligencia Financiera cuentas bancarias del gobernador con licencia de Sinaloa, Rubén Rocha Moya.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/12/auditoria-superior-de-la-federacion-pide-a-la-uif-congelar-cuentas-de-ruben-rocha-moya-y-otro-gobernador/",
+    "category": "Estados",
+    "date": "2026-12-12 13:26",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/BL4Zqe7ifxB7LhjkhBXCBIbeJp0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/HZIVWJWMR5E6LI43PPER44LUDE.jpg",
+    "resumen": "Se solicitó congelar cuentas bancarias de Rubén Rocha Moya, gobernador con licencia de Sinaloa, y de otro gobernador, en un nuevo golpe de la fiscalización federal.",
+    "title_en": "Federation's Senior Audit Requests FIU To Flow Reubén Rocha Moya and Other Governor's Accounts",
+    "summary_en": "The Federation's Supreme Audit requested from the Financial Intelligence Unit bank accounts of the Governor with a licence from Sinaloa, Rubén Rocha Moya.",
+    "resumen_en": "A request was made to freeze the bank accounts of Reubén Rocha Moya, Governor with Sinaloa's license and another Governor, at a new blow to federal supervision."
+  },
+  {
+    "title": "Caso Taddei: Auditoría Superior presenta denuncias ante la FGR contra exfuncionarios del INE",
+    "summary": "La Auditoría Superior de la Federación informó que presentó denuncias penales ante la Fiscalía General de la República en contra de exfuncionarios del INE.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/12/caso-taddei-auditoria-superior-presenta-denuncias-ante-la-fgr-contra-exfuncionarios-del-ine/",
+    "category": "Seguridad",
+    "date": "2026-12-12 13:23",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/A0MZVW9T7qDWKQoMDckLwspk8v4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3RTAL47SNJCXRBSXNCYO46ASSA.jpg",
+    "resumen": "El caso Taddei escaló a lo penal: fueron presentadas denuncias ante la Fiscalía General de la República contra exfuncionarios del INE.",
+    "title_en": "Taddei case: Supreme Audit complains with FGR against former INE officials",
+    "summary_en": "The Federation's Supreme Audit reported that she filed criminal complaints with the Public Prosecutor's Office against former INE officials.",
+    "resumen_en": "The Taddei case escalated to the penal level: complaints were filed with the Public Prosecutor's Office against former officials of the INE."
   },
   {
     "title": "Oaxaca registra sismo de 4.5 de intensidad en Matías Romero",
@@ -1691,7 +2357,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/FRALXZ6MDFAQZBY4IKR3FB6TBY.jpg?auth=aaed1e58cab45d918e75e9c68d26d5d0d989f04b6e71d2cc696a2ff6195049fa&smart=true&width=1920&height=1080",
     "title_en": "Oaxaca Record 4.5 Intensified Seism at Matías Romero",
     "summary_en": "The National Sismological Service reported in real time all information related to this movement",
-    "resumen": "La madrugada de este domingo volvió a recordarle a Oaxaca que la tierra, en esa parte del país, rara vez duerme del todo. A la 01:47 horas, el Servicio Sismológico Nacional registró un sismo de magnitud 4.5 con referencia en Matías Romero. Según la información oficial preliminar, el epicentro se ubicó a 43 kilómetros al noreste del municipio, en las coordenadas 17.228 grados de latitud y -94.876 grados de longitud, con una profundidad de 130.5 kilómetros. Hasta el momento del reporte, las autoridades no habían informado de daños ocasionados por el temblor, aunque la recomendación era mantenerse atentos a los canales oficiales ante cualquier actualización o medida que pudiera anunciarse. El propio organismo advirtió que los datos eran preliminares, por lo que la magnitud, la localización o la profundidad podían ajustarse después, como ocurre cuando se revisa con calma la información que llega de las estaciones de monitoreo.\n\nUn sismo de esta magnitud no suele ocupar los grandes titulares durante mucho tiempo, pero tampoco debe tomarse a la ligera. México vive en un contexto tectónico en el que todos los días se reportan decenas de movimientos telúricos, la gran mayoría de baja magnitud y prácticamente imperceptibles para la población. Esa frecuencia es parte de la vida cotidiana del país y explica por qué un registro como el de Matías Romero forma parte de una actividad constante, no de un hecho aislado. También explica la insistencia de las autoridades en un punto que conviene repetir: los sismos no se pueden predecir. No existe hoy un método ni una tecnología que permita saber con anticipación cuándo ocurrirá un movimiento, dónde tendrá su epicentro o qué magnitud alcanzará, de modo que cualquier mensaje que prometa esa certeza debe tratarse como rumor.\n\nPor eso, ante un temblor, la respuesta más útil no es el pánico ni la cadena de mensajes alarmistas, sino la información verificada y los hábitos de prevención. El Centro Nacional de Prevención de Desastres recomienda no caer en noticias falsas y seguir únicamente a Protección Civil en sus niveles local, estatal y federal. Después de un movimiento conviene revisar la vivienda en busca de daños, usar el celular solo en caso de emergencia, no encender cerillos o velas hasta descartar una fuga de gas y recordar que pueden presentarse réplicas. Antes de que ocurra el siguiente, ayuda tener un plan familiar de protección civil, participar en simulacros, identificar zonas de seguridad en casa, la escuela o el trabajo, revisar instalaciones de gas y luz y preparar una mochila de emergencia. Durante el sismo, la consigna es conservar la calma, alejarse de objetos que puedan caer y de ventanas, detenerse lejos de edificios, árboles y postes si se va en automóvil, y, en la costa, apartarse de la playa, ríos o lagunas para buscar zonas altas.\n\nDetrás de esa cultura de prevención hay una memoria que México no puede borrar. El terremoto más fuerte registrado en la historia del país ocurrió el 28 de marzo de 1787, con epicentro en Oaxaca y una magnitud estimada de 8.6, capaz incluso de provocar un tsunami que avanzó seis kilómetros tierra adentro. Mucho más cerca en el tiempo están el sismo del 19 de septiembre de 1985, a las 7:19 horas, de magnitud 8.2 y epicentro en Guerrero, y el de 2017, a las 13:14 horas, con epicentro en los límites de Puebla y Morelos, que dejó 369 muertes en el centro del país. Frente a esa historia, el temblor de Matías Romero fue, por fortuna, un aviso menor. Pero cada aviso sirve para lo mismo: recordar que prepararse no es exagerar, sino la única respuesta sensata en un país donde la tierra se mueve a diario."
+    "resumen": "La madrugada de este domingo volvió a recordarle a Oaxaca que la tierra, en esa parte del país, rara vez duerme del todo. A la 01:47 horas, el Servicio Sismológico Nacional registró un sismo de magnitud 4.5 con referencia en Matías Romero. Según la información oficial preliminar, el epicentro se ubicó a 43 kilómetros al noreste del municipio, en las coordenadas 17.228 grados de latitud y -94.876 grados de longitud, con una profundidad de 130.5 kilómetros. Hasta el momento del reporte, las autoridades no habían informado de daños ocasionados por el temblor, aunque la recomendación era mantenerse atentos a los canales oficiales ante cualquier actualización o medida que pudiera anunciarse. El propio organismo advirtió que los datos eran preliminares, por lo que la magnitud, la localización o la profundidad podían ajustarse después, como ocurre cuando se revisa con calma la información que llega de las estaciones de monitoreo.\n\nUn sismo de esta magnitud no suele ocupar los grandes titulares durante mucho tiempo, pero tampoco debe tomarse a la ligera. México vive en un contexto tectónico en el que todos los días se reportan decenas de movimientos telúricos, la gran mayoría de baja magnitud y prácticamente imperceptibles para la población. Esa frecuencia es parte de la vida cotidiana del país y explica por qué un registro como el de Matías Romero forma parte de una actividad constante, no de un hecho aislado. También explica la insistencia de las autoridades en un punto que conviene repetir: los sismos no se pueden predecir. No existe hoy un método ni una tecnología que permita saber con anticipación cuándo ocurrirá un movimiento, dónde tendrá su epicentro o qué magnitud alcanzará, de modo que cualquier mensaje que prometa esa certeza debe tratarse como rumor.\n\nPor eso, ante un temblor, la respuesta más útil no es el pánico ni la cadena de mensajes alarmistas, sino la información verificada y los hábitos de prevención. El Centro Nacional de Prevención de Desastres recomienda no caer en noticias falsas y seguir únicamente a Protección Civil en sus niveles local, estatal y federal. Después de un movimiento conviene revisar la vivienda en busca de daños, usar el celular solo en caso de emergencia, no encender cerillos o velas hasta descartar una fuga de gas y recordar que pueden presentarse réplicas. Antes de que ocurra el siguiente, ayuda tener un plan familiar de protección civil, participar en simulacros, identificar zonas de seguridad en casa, la escuela o el trabajo, revisar instalaciones de gas y luz y preparar una mochila de emergencia. Durante el sismo, la consigna es conservar la calma, alejarse de objetos que puedan caer y de ventanas, detenerse lejos de edificios, árboles y postes si se va en automóvil, y, en la costa, apartarse de la playa, ríos o lagunas para buscar zonas altas.\n\nDetrás de esa cultura de prevención hay una memoria que México no puede borrar. El terremoto más fuerte registrado en la historia del país ocurrió el 28 de marzo de 1787, con epicentro en Oaxaca y una magnitud estimada de 8.6, capaz incluso de provocar un tsunami que avanzó seis kilómetros tierra adentro. Mucho más cerca en el tiempo están el sismo del 19 de septiembre de 1985, a las 7:19 horas, de magnitud 8.2 y epicentro en Guerrero, y el de 2017, a las 13:14 horas, con epicentro en los límites de Puebla y Morelos, que dejó 369 muertes en el centro del país. Frente a esa historia, el temblor de Matías Romero fue, por fortuna, un aviso menor. Pero cada aviso sirve para lo mismo: recordar que prepararse no es exagerar, sino la única respuesta sensata en un país donde la tierra se mueve a diario.",
+    "resumen_en": "The dawn of this Sunday reminded Oaxaca again that the earth, in that part of the country, rarely sleeps at all. At 1: 47 p.m., the National Sismological Service registered an earthquake of magnitude 4.5 with reference at Matías Romero. According to the preliminary official information, the epicentro was located 43 km northeast of the municipality at coordinates 17,228 degrees latitude and -94,876 degrees longitude with a depth of 130.5 km. At the time of the report, the authorities had been unaware of damage caused by the tremor, but the recommendation was to keep an eye on official channels as soon as an update or action could be announced. The body itself noted that the data were preliminary, so magnitude, location or depth could be adjusted after, as with a calm review of information from monitoring stations.\n\nA earthquake of this magnitude does not usually occupy the great headlines for a long time but should also be taken lightly. Mexico lives in a technical context where tens of telluric movements are reported every day, with a large majority of low magnitude and practically imperperceptible to the population. That frequency was part of the daily life of the country and explain why a record such as Matías Romero was part of an activity that was constant and not an isolated fact. He also explains the authorities' insistence at a point that should be repeated: earthquakes cannot be predicted. Today, there is no method or technology that will allow us to know with advance how soon a movement will occur, where its epicentre will have been or what magnitude it will achieve, so that any message that promises that certainty should be treated as a rumour.\n\nThat's why, with a quake, the most useful answer isn't panic and the chain of alarms messages, but verified information and prevention habits. The National Centre for Disaster Prevention recommends that we do not fall into false news and only follow Civil Protection at its local, state and federal levels. After a motion we should check the housing for damage, use his cell phone only in an emergency, do not light mats or candles to rule out a gas leak and remember that replicas may occur. Before the following happens, it helps have a family civil protection plan, participate in simulations, identify safety zones at home, school or work, review gas and light installations and prepare an emergency backpack. During the earthquake, the slogan is to preserve calm, to get away from objects that can fall and from windows, to stop far from buildings, trees and poles if you leave by car, and, on the coast, to leave the beach, rivers or lagoons to search for high areas.\n\nBehind that culture of prevention is a memory that Mexico cannot erase. The most powerful earthquake in the country's history occurred on March 28, 1787 with an epicentre in Oaxaca and an estimated magnitude of 8.6, capable of even provoke a tsunami that advanced 6 km inland. The earthquake of September 19, 1985, at 7: 19, with magnitude 8.2 and an epicentre in Guerrero, and that of 2017 at 3: 14 p.m., with an epicentre at the boundaries of Puebla and Morelos, that left 369 deaths in the centre of the country. To face that story, Matías Romero's tremor was, fortunately, a minor warning. But every warning serves the same thing: to remember that preparing isn't an exaggeration but the only sensible response in a country where the earth moves daily."
   },
   {
     "title": "Incendio deja en cenizas áreas de zona exclusiva de hoteles en Tulum",
@@ -1703,7 +2370,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/FDUBYUYZ7RAD3IQGRSD4CWCHY4.jpg?auth=afdc069020dca67406f4029db68828c0a6d833c5bef13dd790644eab5ea98fd2&smart=true&width=1920&height=1080",
     "title_en": "Fire puts in ashes areas of exclusive hotels in Tulum",
     "summary_en": "Preliminary reports indicate that Papaya Beach Project has been affected by fire",
-    "resumen": "La noche en la zona costera de Tulum se iluminó de la peor manera. Un incendio consumió una palapa del hotel Papaya Playa Project y obligó a movilizar a los cuerpos de emergencia hasta ese tramo exclusivo de hoteles, donde las llamas se extendieron sobre la estructura mientras los equipos de auxilio trabajaban para sofocarlas con chorros de agua y evitar que el fuego alcanzara otras áreas del complejo. Las imágenes difundidas durante el incidente mostraron la magnitud visual del siniestro: vigas de madera envueltas en llamas, humo elevándose entre las palmeras y bomberos observando una construcción que ardía en medio de la vegetación. En un destino donde buena parte de la arquitectura busca fundirse con la selva y la playa, una escena así rompe de golpe la postal de tranquilidad que buscan los visitantes.\n\nLa confirmación oficial llegó de la Coordinación Estatal de Protección Civil de Quintana Roo, que informó del incendio a través de sus plataformas digitales y precisó el dato más importante de la noche: no se registraron personas lesionadas. La dependencia también aclaró que las afectaciones correspondían a una palapa del establecimiento y que no se reportaban daños en otros hoteles de la zona. Su comunicado lo resumió con sobriedad: se registraba un incendio en una palapa del Papaya Playa Project, ubicado en la zona costera de Tulum, sin personas lesionadas. Al sitio arribaron los cuerpos de emergencia para realizar las maniobras necesarias para controlar y liquidar el fuego, una tarea que en estructuras de este tipo exige rapidez, porque los materiales naturales y la cercanía de la vegetación pueden facilitar que las llamas se propaguen si no se contienen a tiempo.\n\nLo que todavía no se sabe es, precisamente, lo que más preguntas deja. Hasta el momento del reporte, las autoridades no habían informado qué originó el fuego ni habían presentado un balance sobre la magnitud de los daños materiales en el establecimiento. Esa ausencia de datos es importante: sin una causa confirmada, cualquier explicación que circule en redes sociales es solo especulación. Corresponderá a las instancias competentes, una vez concluidas las labores de extinción, realizar las diligencias para determinar el origen del incendio. Solo entonces podrá saberse si se trató de una falla, un descuido o algún otro factor, y cuánto costará reparar o reconstruir lo perdido. Mientras tanto, el parte oficial deja un saldo claro en lo humano y abierto en lo material: nadie resultó herido, pero una parte del complejo quedó reducida a cenizas.\n\nEl Papaya Playa Project es un hotel boutique situado en el kilómetro 4.5 de la carretera Tulum-Boca Paila, conocido por sus cabañas y construcciones de estilo rústico, su club de playa y su oferta de entretenimiento. Ese estilo, tan atractivo para el turismo que busca una experiencia más natural y menos convencional, también plantea un reto permanente de seguridad: madera, palapa y vegetación cercana conviven con cocinas, instalaciones eléctricas, velas, fogatas o equipos de sonido según el tipo de espacio, y por eso los protocolos de prevención, las salidas despejadas y la respuesta rápida marcan la diferencia cuando algo sale mal. En esta ocasión, la respuesta de emergencia y el hecho de que el daño se limitara a una palapa evitaron un desenlace mayor en una zona donde los complejos están pegados unos a otros. Queda ahora la parte menos visible del trabajo: investigar, cuantificar, corregir lo que haya fallado y garantizar que la próxima noche en Tulum vuelva a iluminarse solo con la luna sobre el Caribe."
+    "resumen": "La noche en la zona costera de Tulum se iluminó de la peor manera. Un incendio consumió una palapa del hotel Papaya Playa Project y obligó a movilizar a los cuerpos de emergencia hasta ese tramo exclusivo de hoteles, donde las llamas se extendieron sobre la estructura mientras los equipos de auxilio trabajaban para sofocarlas con chorros de agua y evitar que el fuego alcanzara otras áreas del complejo. Las imágenes difundidas durante el incidente mostraron la magnitud visual del siniestro: vigas de madera envueltas en llamas, humo elevándose entre las palmeras y bomberos observando una construcción que ardía en medio de la vegetación. En un destino donde buena parte de la arquitectura busca fundirse con la selva y la playa, una escena así rompe de golpe la postal de tranquilidad que buscan los visitantes.\n\nLa confirmación oficial llegó de la Coordinación Estatal de Protección Civil de Quintana Roo, que informó del incendio a través de sus plataformas digitales y precisó el dato más importante de la noche: no se registraron personas lesionadas. La dependencia también aclaró que las afectaciones correspondían a una palapa del establecimiento y que no se reportaban daños en otros hoteles de la zona. Su comunicado lo resumió con sobriedad: se registraba un incendio en una palapa del Papaya Playa Project, ubicado en la zona costera de Tulum, sin personas lesionadas. Al sitio arribaron los cuerpos de emergencia para realizar las maniobras necesarias para controlar y liquidar el fuego, una tarea que en estructuras de este tipo exige rapidez, porque los materiales naturales y la cercanía de la vegetación pueden facilitar que las llamas se propaguen si no se contienen a tiempo.\n\nLo que todavía no se sabe es, precisamente, lo que más preguntas deja. Hasta el momento del reporte, las autoridades no habían informado qué originó el fuego ni habían presentado un balance sobre la magnitud de los daños materiales en el establecimiento. Esa ausencia de datos es importante: sin una causa confirmada, cualquier explicación que circule en redes sociales es solo especulación. Corresponderá a las instancias competentes, una vez concluidas las labores de extinción, realizar las diligencias para determinar el origen del incendio. Solo entonces podrá saberse si se trató de una falla, un descuido o algún otro factor, y cuánto costará reparar o reconstruir lo perdido. Mientras tanto, el parte oficial deja un saldo claro en lo humano y abierto en lo material: nadie resultó herido, pero una parte del complejo quedó reducida a cenizas.\n\nEl Papaya Playa Project es un hotel boutique situado en el kilómetro 4.5 de la carretera Tulum-Boca Paila, conocido por sus cabañas y construcciones de estilo rústico, su club de playa y su oferta de entretenimiento. Ese estilo, tan atractivo para el turismo que busca una experiencia más natural y menos convencional, también plantea un reto permanente de seguridad: madera, palapa y vegetación cercana conviven con cocinas, instalaciones eléctricas, velas, fogatas o equipos de sonido según el tipo de espacio, y por eso los protocolos de prevención, las salidas despejadas y la respuesta rápida marcan la diferencia cuando algo sale mal. En esta ocasión, la respuesta de emergencia y el hecho de que el daño se limitara a una palapa evitaron un desenlace mayor en una zona donde los complejos están pegados unos a otros. Queda ahora la parte menos visible del trabajo: investigar, cuantificar, corregir lo que haya fallado y garantizar que la próxima noche en Tulum vuelva a iluminarse solo con la luna sobre el Caribe.",
+    "resumen_en": "The night at the Tulum seaside area light up worse. A fire consumed a pallet at the Papaya Playa Project hotel and forced them to mobilise the emergency bodies up to that exclusive area of hotels, where the flames spread across the structure while the help teams worked to put them down with water jets and prevent fire from reaching other areas of the complex. The images spread during the incident shown the visual magnitude of the sinister: wood beams wrapped with flames, smoke rising between palm trees and fire and watching a construction that burned amidst the vegetation. At a destination where most architecture seeks to merge with the jungle and beach, a scene as well will suddenly break the peace card that visitors seek.\n\nThe official confirmation came from the Civil Protection State Coordination of Quintana Roo, which reported the fire through its digital platforms and specified the most important data of the night: no injuries were registered. The Unit also clarified that the injuries were from an establishment's palapa and that no damage was reported at other hotels in the area. His statement summed him up with sobriety: a fire was registered at a palapa of the Papaya Playa Project, located in the coastal area of Tulum, with no injuries. The emergency bodies arrived at the site to conduct the necessary maneuvers to control and clear the fire, a task that in such structures requires quickly, because natural materials and the closeness of vegetation can make it easier for flames to spread if they are not contained in time.\n\nWhat remains to be known is precisely what most questions leave. At the time of the report, the authorities had been unable to report what resulted from the fire and had been unable to report an account of the magnitude of the material damage at the establishment. That lack of data was important: without a confirmed cause, any explanation that circulated on social networks was only speculation. The competent authorities shall, after completion of the extinguishment work, conduct proceedings to determine the origin of the fire. Only then can it be known if this was a fault, a carelessness or some other factor and how much it will be necessary to repair or rebuild what was lost. Meanwhile, the official party leaves a clear human and material balance: nobody was hurt but some of the complex was reduced to ashes.\n\nThe Papaya Playa Project is a boutique hotel situated at about 4.5 km from the Tulum- Boca Paila road, known for its cottages and rustic architecture, its beach club and its entertainment offer. That style, so attractive to tourism that it looks for a more natural and less conventional experience, also challenges a permanent security challenge: wood, palapa and nearby vegetation coexist with kitchens, electrical installations, candles, fires or sound equipment depending on the type of space, and so prevention protocols, clear outlays and quick response make a difference as something goes wrong. On this occasion, an emergency response and the fact that damage was limited to a palapa prevented a bigger outcome in an area where complexes are glued to each other. The less visible part of the work remains today: to investigate, quantify, correct what has failed and to ensure that next night at Tulum will re-light itself with the moon about the Caribbean."
   },
   {
     "title": "El Cascanueces “a la mexicana”, por Lázaro Azar",
@@ -1715,7 +2383,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.eluniversal.com.mx/resizer/v2/PCM3AEGX65F2BHE2M45Q4GZNMI.jpg?auth=8cf480d01f153b99166fdaec646a53842be571f5118b453090d00a8117820a10&smart=true&width=500",
     "title_en": "El Cascanueces \"a la mexicana,\" by Lazaro ázar",
     "summary_en": "A rare Mexican version of El Cascanueces: with pineapple, mariachi and fighters, stands out at the Teatro de la Ciudad for its music and licenses but lacks technical",
-    "resumen": "Hay clásicos que sobreviven porque cada generación se atreve a moverlos de lugar, y El Cascanueces es uno de ellos. La historia navideña que el público asocia con tutús, copos de nieve, un árbol enorme y la música inconfundible de Chaikovski reaparece aquí en una versión insólita, pensada desde México y para reírse un poco de la solemnidad con la que a veces se mira el ballet. En el Teatro de la Ciudad, esta adaptación cambia el imaginario europeo por elementos que cualquier espectador mexicano reconoce al instante: una piñata, el mariachi y hasta luchadores. La gracia no está solo en el guiño visual, sino en la pregunta que plantea el montaje: qué pasa cuando un cuento de Navidad universal se cuenta con los símbolos, los sonidos y el humor de una fiesta mexicana.\n\nLa crítica de Lázaro Azar pone el acento, ante todo, en lo musical. Y no es un detalle menor, porque en El Cascanueces la partitura no acompaña la historia: la sostiene. Es la música la que marca el asombro de la noche, el paso de lo cotidiano a lo fantástico y ese clima de celebración que convierte la función en un ritual de diciembre. Cuando una versión se toma licencias, como ocurre en esta propuesta, el riesgo es que el invento se coma a la obra original; pero también existe la posibilidad contraria, que esas licencias refresquen un repertorio que el público ya conoce de memoria. Según la reseña, aquí la apuesta funciona en buena medida gracias a ese apartado sonoro, capaz de mantener vivo el encanto aun cuando la escena se aparta del canon.\n\nEsa mezcla de tradición y relajo tiene además un sentido cultural evidente. En México, diciembre no es solo arbolito y villancicos importados: también es posada, piñata que se rompe a palos, ponche, cantos en coro y reuniones que se alargan. Trasladar El Cascanueces a ese terreno acerca el ballet a públicos que quizá lo sienten lejano o demasiado formal, y le devuelve algo que el cuento original ya tenía: el espíritu de una fiesta familiar vista con ojos de niño. Los luchadores, por su parte, aportan otro guiño muy local, el de un espectáculo popular donde el bien y el mal se enfrentan con máscaras, teatralidad y exageración. Vistos así, no son un adorno gratuito, sino parte de un lenguaje escénico que el público entiende sin necesidad de explicación.\n\nNo todo, sin embargo, sale redondo. La reseña advierte fallas en lo técnico, ese terreno menos vistoso pero decisivo en cualquier montaje: cuando algo en la ejecución no acompaña, la ilusión se resiente y el espectador sale por momentos del hechizo. En una obra que depende tanto de la precisión, del ritmo y de la magia visual, esos tropiezos pesan, sobre todo si la propuesta aspira a competir con las versiones tradicionales que cada temporada llenan teatros. Aun así, el balance que deja la crítica es el de una experiencia que vale por su atrevimiento: una versión mexicana que no pide permiso para jugar con un clásico, que acierta en la música y en sus licencias más festivas, y que, pese a sus tropiezos técnicos, ofrece una manera distinta y muy nuestra de celebrar la Navidad sobre el escenario."
+    "resumen": "Hay clásicos que sobreviven porque cada generación se atreve a moverlos de lugar, y El Cascanueces es uno de ellos. La historia navideña que el público asocia con tutús, copos de nieve, un árbol enorme y la música inconfundible de Chaikovski reaparece aquí en una versión insólita, pensada desde México y para reírse un poco de la solemnidad con la que a veces se mira el ballet. En el Teatro de la Ciudad, esta adaptación cambia el imaginario europeo por elementos que cualquier espectador mexicano reconoce al instante: una piñata, el mariachi y hasta luchadores. La gracia no está solo en el guiño visual, sino en la pregunta que plantea el montaje: qué pasa cuando un cuento de Navidad universal se cuenta con los símbolos, los sonidos y el humor de una fiesta mexicana.\n\nLa crítica de Lázaro Azar pone el acento, ante todo, en lo musical. Y no es un detalle menor, porque en El Cascanueces la partitura no acompaña la historia: la sostiene. Es la música la que marca el asombro de la noche, el paso de lo cotidiano a lo fantástico y ese clima de celebración que convierte la función en un ritual de diciembre. Cuando una versión se toma licencias, como ocurre en esta propuesta, el riesgo es que el invento se coma a la obra original; pero también existe la posibilidad contraria, que esas licencias refresquen un repertorio que el público ya conoce de memoria. Según la reseña, aquí la apuesta funciona en buena medida gracias a ese apartado sonoro, capaz de mantener vivo el encanto aun cuando la escena se aparta del canon.\n\nEsa mezcla de tradición y relajo tiene además un sentido cultural evidente. En México, diciembre no es solo arbolito y villancicos importados: también es posada, piñata que se rompe a palos, ponche, cantos en coro y reuniones que se alargan. Trasladar El Cascanueces a ese terreno acerca el ballet a públicos que quizá lo sienten lejano o demasiado formal, y le devuelve algo que el cuento original ya tenía: el espíritu de una fiesta familiar vista con ojos de niño. Los luchadores, por su parte, aportan otro guiño muy local, el de un espectáculo popular donde el bien y el mal se enfrentan con máscaras, teatralidad y exageración. Vistos así, no son un adorno gratuito, sino parte de un lenguaje escénico que el público entiende sin necesidad de explicación.\n\nNo todo, sin embargo, sale redondo. La reseña advierte fallas en lo técnico, ese terreno menos vistoso pero decisivo en cualquier montaje: cuando algo en la ejecución no acompaña, la ilusión se resiente y el espectador sale por momentos del hechizo. En una obra que depende tanto de la precisión, del ritmo y de la magia visual, esos tropiezos pesan, sobre todo si la propuesta aspira a competir con las versiones tradicionales que cada temporada llenan teatros. Aun así, el balance que deja la crítica es el de una experiencia que vale por su atrevimiento: una versión mexicana que no pide permiso para jugar con un clásico, que acierta en la música y en sus licencias más festivas, y que, pese a sus tropiezos técnicos, ofrece una manera distinta y muy nuestra de celebrar la Navidad sobre el escenario.",
+    "resumen_en": "Some classics survive because every generation dares to move them from place, and The Cuckold's one of them. The Christmas story that the public associates with tutus, snowflakes, an enormous tree and the unmistakable music of Chaikovski reappears here in an unusual version, thought from Mexico and to laugh a little about the solemnity with which sometimes we look at the ballet. At the Teatro de la Ciudad, this adaptation changes the European imagination with elements that every Mexican spectator recognizes at once: a pineapple, mariachi and even fighters. Grace isn't just about the visual wink but about the question about mounting: what happens when a universal Christmas tale counts with the symbols, sounds and humor of a Mexican party.\n\nThe review of Lazaro Achar puts his emphasis first and foremost on the musical. And that's no minor detail, because at El Cascanutias the score doesn't come with the story: it holds it. It's music that signifies the astonishment of the night, the passing from daily to fantastic and that climate of celebration that turns the function into a December ritual. When a version of them takes licences, as with this proposal, the risk is that the invention will be eaten to the original work but there's also an opposite possibility that these licenses will refresh a repertoire that the public already knows by memory. According to the review, here the bet works to a great extent thanks to that sound section, capable of keeping the charm alive even as the scene moves from the canon.\n\nThat mix of tradition and relaxation also has an obvious cultural sense. In Mexico, December isn't just an imported tree and villanci: it's also an inn, pineapple that's broken to sticks, poncha, chorus songs and meetings that are lengthened. To move El Cascanutias to that ground about the ballet to public that perhaps feel far or far too formal and give back something that his original tale had already been about: the spirit of a family party with child's eyes. The fighters, for their part, bring another very local wink, that of a popular show where good and bad face masks, theatrics and exaggeration. Visas thus, they are not a free ornament but part of an esthetic language that the public understands without an explanation.\n\nNot everything, though, goes round. The review warns of technical faults, that less viscous but decisive ground at any stage: when something in the performance does not come with them, the illusion resists and the spectator goes out at times of the spell. In a work that depends both on accuracy, rhythm and visual magic, these stumbling challenges weigh, especially if the proposal aims to compete with traditional versions that each season fill theatres. Even so, the balance that remains with the review is that of an experience that's valid for its attrition: a Mexican version that doesn't ask permission to play with a classic, that's right about music and its most festive licenses and that, despite its technical challenges, offers a different and our best way to celebrate Christmas on stage."
   },
   {
     "title": "Fernando Yacamán: el Señor Verga y la noche a la deriva",
@@ -1727,7 +2396,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.eluniversal.com.mx/resizer/v2/XAM6TIM23VFPBDDFRA3CUYDGVQ.jpg?auth=1060df03381797684b39d1f197ca41a54e8d58f391dc7c8cad779d38f918daa9&smart=true&width=500",
     "title_en": "Fernando Yacaman: Lord Venga and Night Fold",
     "summary_en": "A memory text between consummated desires and sexual desks passing between the journey to a town of the Golden Triangle, in Durango, and discussions with the narrator Fernando Yacaman, whose transgressor work crosses sexual obliceness with religious symbols",
-    "resumen": "Hay escritores que se leen con la sensación de estar escuchando a alguien contar su vida de madrugada, sin pedir disculpas y sin bajar la voz. Fernando Yacamán pertenece a esa estirpe incómoda y fascinante: la de los narradores que convierten el deseo, el despecho y la memoria en materia literaria, aunque eso implique cruzar líneas que otros prefieren no tocar. El texto que lo retrata se mueve en ese territorio, entre deseos consumados y heridas sexuales que todavía duelen, y lo hace con un tono memorioso, como quien repasa una noche larga sabiendo que en ella se jugó algo más que una aventura.\n\nEl relato se desplaza entre dos escenarios que se iluminan mutuamente. Por un lado, el viaje hacia un pueblo del Triángulo Dorado, en Durango, una geografía del norte mexicano cargada de resonancias: caminos apartados, violencia latente, códigos propios y una sensación de frontera donde las reglas de la ciudad parecen aflojarse. Por el otro, las conversaciones con el propio Yacamán, que funcionan como el verdadero motor del texto. En ese ir y venir, el paisaje no es un simple fondo, sino una extensión del estado de ánimo: ir a la deriva, como sugiere el título, es también una manera de estar en el mundo, de dejarse llevar por el impulso, la nostalgia o la pura necesidad de contar.\n\nLo que vuelve singular a su obra, según esta lectura, es el cruce entre la explicitud sexual y las simbologías religiosas. Lejos de ser un contraste gratuito, esa mezcla dice mucho de una cultura donde el cuerpo y la fe han convivido siempre en tensión: la culpa y el goce, el pecado y la confesión, lo sagrado y lo profano peleando en la misma frase. Yacamán escribe desde ese choque, y por eso su transgresión no se agota en provocar; también interroga. ¿Qué se busca cuando se narra el deseo sin eufemismos? ¿Exorcizar un despecho, ajustar cuentas con el pasado, o encontrar en lo prohibido una forma torcida de redención? El texto deja esas preguntas abiertas, y en esa ambigüedad reside buena parte de su fuerza.\n\nAl final, lo que queda es el retrato de un narrador que hizo de su propia deriva una poética. Entre el viaje, la conversación y el recuerdo, la noche se convierte en el espacio donde todo se confiesa: lo que se deseó, lo que se perdió y lo que todavía quema. Para quien se acerque a su obra, la advertencia es también una invitación: aquí no hay literatura complaciente ni personajes de cartón, sino una voz que se expone entera, con su crudeza y su imaginería religiosa a cuestas. Y quizá por eso incomoda y atrapa a la vez, porque en el fondo habla de algo muy humano: la necesidad de contar la propia noche antes de que se apague del todo."
+    "resumen": "Hay escritores que se leen con la sensación de estar escuchando a alguien contar su vida de madrugada, sin pedir disculpas y sin bajar la voz. Fernando Yacamán pertenece a esa estirpe incómoda y fascinante: la de los narradores que convierten el deseo, el despecho y la memoria en materia literaria, aunque eso implique cruzar líneas que otros prefieren no tocar. El texto que lo retrata se mueve en ese territorio, entre deseos consumados y heridas sexuales que todavía duelen, y lo hace con un tono memorioso, como quien repasa una noche larga sabiendo que en ella se jugó algo más que una aventura.\n\nEl relato se desplaza entre dos escenarios que se iluminan mutuamente. Por un lado, el viaje hacia un pueblo del Triángulo Dorado, en Durango, una geografía del norte mexicano cargada de resonancias: caminos apartados, violencia latente, códigos propios y una sensación de frontera donde las reglas de la ciudad parecen aflojarse. Por el otro, las conversaciones con el propio Yacamán, que funcionan como el verdadero motor del texto. En ese ir y venir, el paisaje no es un simple fondo, sino una extensión del estado de ánimo: ir a la deriva, como sugiere el título, es también una manera de estar en el mundo, de dejarse llevar por el impulso, la nostalgia o la pura necesidad de contar.\n\nLo que vuelve singular a su obra, según esta lectura, es el cruce entre la explicitud sexual y las simbologías religiosas. Lejos de ser un contraste gratuito, esa mezcla dice mucho de una cultura donde el cuerpo y la fe han convivido siempre en tensión: la culpa y el goce, el pecado y la confesión, lo sagrado y lo profano peleando en la misma frase. Yacamán escribe desde ese choque, y por eso su transgresión no se agota en provocar; también interroga. ¿Qué se busca cuando se narra el deseo sin eufemismos? ¿Exorcizar un despecho, ajustar cuentas con el pasado, o encontrar en lo prohibido una forma torcida de redención? El texto deja esas preguntas abiertas, y en esa ambigüedad reside buena parte de su fuerza.\n\nAl final, lo que queda es el retrato de un narrador que hizo de su propia deriva una poética. Entre el viaje, la conversación y el recuerdo, la noche se convierte en el espacio donde todo se confiesa: lo que se deseó, lo que se perdió y lo que todavía quema. Para quien se acerque a su obra, la advertencia es también una invitación: aquí no hay literatura complaciente ni personajes de cartón, sino una voz que se expone entera, con su crudeza y su imaginería religiosa a cuestas. Y quizá por eso incomoda y atrapa a la vez, porque en el fondo habla de algo muy humano: la necesidad de contar la propia noche antes de que se apague del todo.",
+    "resumen_en": "Some writers have been read with the feeling of listening to someone count their lives at dawn without apologizing and without lower their voices. Fernando Yacaman belongs to that uncomfortable and fascinating tipple: that of the narrators that turn his wish, his disregard and his memory into literary matter, but that means crossing lines that other people prefer to avoid touching. The text that portrays him moves in that territory, between consumed desires and sexual injuries that still hurt, and does so with a memory tone, as if they reviewed a long night knowing that more than an adventure was put into them.\n\nThe story moves between two scenarios that light up to each other. On the one hand, the journey to a town of the Golden Triangle, in Durango, a geography of the north Mexican with resonances: remote roads, latent violence, its own code and a feel of border where the rules of the city seem to loosen up. On the other, discussions with Yacaman itself, functioning as the true engine of text. In that come and go, the landscape isn't a mere background but an extension of the mood: to drift, as the title suggests, is also a way to be in the world, to get put up with an impulse, nostalgia or a mere need to count.\n\nWhat makes his work unique, according to this reading, is the interplay between sexual and religious diversity. Far from being a free contrast, that mixture says a great deal about a culture where body and faith have been living with tension: guilt and enjoyment, sin and confession, what's holy and what's profane fighting in the same sentence. Yacaman writes from that clash, and his transgression doesn't run out of provoke and interrogate. What are you looking for with a desire without euphemisms? Exorcish an outrage, settle an account with the past, or find in the forbidden a twisted form of redemption? The text leaves these questions open and with that ambiguity lies much of its strength.\n\nIn the end, what remains is a portrait of a storyteller who made his own from his own drift a poetics. Between his journey and his conversation and his memory and his memory, his night became the place where everything was confessed: what was wished for, what was lost and what was still burned. To whoever approaches his work, his warning is also an invitation: here there are no complacent literature and cardboard characters but an entire voice with his crudeness and his religious imagination at his expense. And perhaps that's why she's uncomfortable and she's picking up at once, because she's talking about something very human at heart: the need to count her own night before she's completely out."
   },
   {
     "title": "Reseña de La torre de cristal, Un panóptico levantado a cuatro manos",
@@ -1739,7 +2409,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.eluniversal.com.mx/resizer/v2/JOO577H3K5DGVJFUDSN2NCE6GQ.jpg?auth=be18987ebe97e7b439ada809807f10e0aacbe19085634be5425b070c23232563&smart=true&width=500",
     "title_en": "Review of The Glass Tower, A Panopic with 4 Hands",
     "summary_en": "At The Glass Tower, Eduardo Antonio Parra and Carlos René Padilla abrevan from different currents of the crime novel, such as the hard boiled, to portray Mexico's corruption of the 1940s",
-    "resumen": "Hay libros que se leen como una investigación y otros que se sienten como una trampa: entras por la primera página buscando a un culpable y, cuando levantas la vista, descubres que el sospechoso era todo un país. Esa es la promesa que deja esta reseña de La torre de cristal, la novela escrita a cuatro manos por Eduardo Antonio Parra y Carlos René Padilla, dos autores que abrevan de distintas corrientes de la novela criminal, entre ellas el hard boiled, para retratar la corrupción del México de los años cuarenta. El título ya avisa el juego: una torre de cristal parece transparente, pero también es frágil, alta y vigilante; desde ahí se mira, y también se es mirado. La reseña la presenta como un panóptico levantado entre dos escritores, una imagen poderosa para hablar de un poder que observa, ordena y, al mismo tiempo, se expone a que alguien descubra sus grietas.\n\nPara entender el atractivo de esa apuesta conviene recordar, como contexto general, qué significa el hard boiled en la tradición de la novela criminal: detectives duros, calles ásperas, diálogo cortante y una sospecha permanente de que la ley no siempre está del lado de la justicia. Es una literatura nacida para desconfiar de las versiones oficiales. Trasladar ese espíritu al México de los años cuarenta permite mirar una época de cambios con una linterna distinta: no la del discurso solemne, sino la del callejón, la oficina cerrada, el favor que se cobra y el expediente que desaparece. La corrupción, en ese registro, no es solo un tema; es el clima que respiran los personajes, la niebla que vuelve borrosa la frontera entre autoridad y delito. Por eso la novela criminal funciona tan bien como espejo histórico: obliga a preguntarse quién vigila a quién y qué precio paga quien se atreve a mirar demasiado de cerca.\n\nEl otro gran gancho es la escritura a cuatro manos. Escribir una novela entre dos no es simplemente repartirse capítulos: es negociar una voz, sostener un ritmo y lograr que el lector olvide dónde termina un autor y dónde empieza el otro. Cuando esa fusión funciona, el libro gana una tensión especial, como si el propio texto estuviera vigilado por dos miradas. La idea del panóptico, en el pensamiento general, remite a una estructura diseñada para observar sin ser visto, y aplicada a una novela sobre corrupción sugiere algo inquietante: el poder no solo castiga, también administra la visibilidad; decide qué se sabe, qué se calla y qué versión queda en pie. En una torre de cristal, sin embargo, nadie está del todo a salvo, porque la transparencia también puede volverse amenaza para quien manda.\n\nAl final, lo que la reseña pone sobre la mesa es una invitación doble: disfrutar una novela negra y, al mismo tiempo, asomarse a un México que se modernizaba sin dejar atrás sus viejas mañas. Parra y Padilla, según esa lectura, no usan el crimen como simple entretenimiento, sino como una llave para abrir las puertas del poder y mostrar lo que se mueve detrás. Si te gustan las historias donde cada pista revela algo más grande que un culpable, y donde el pasado se parece demasiado al presente, La torre de cristal promete esa clase de lectura que se disfruta por la intriga y se queda en la cabeza por las preguntas que deja abiertas."
+    "resumen": "Hay libros que se leen como una investigación y otros que se sienten como una trampa: entras por la primera página buscando a un culpable y, cuando levantas la vista, descubres que el sospechoso era todo un país. Esa es la promesa que deja esta reseña de La torre de cristal, la novela escrita a cuatro manos por Eduardo Antonio Parra y Carlos René Padilla, dos autores que abrevan de distintas corrientes de la novela criminal, entre ellas el hard boiled, para retratar la corrupción del México de los años cuarenta. El título ya avisa el juego: una torre de cristal parece transparente, pero también es frágil, alta y vigilante; desde ahí se mira, y también se es mirado. La reseña la presenta como un panóptico levantado entre dos escritores, una imagen poderosa para hablar de un poder que observa, ordena y, al mismo tiempo, se expone a que alguien descubra sus grietas.\n\nPara entender el atractivo de esa apuesta conviene recordar, como contexto general, qué significa el hard boiled en la tradición de la novela criminal: detectives duros, calles ásperas, diálogo cortante y una sospecha permanente de que la ley no siempre está del lado de la justicia. Es una literatura nacida para desconfiar de las versiones oficiales. Trasladar ese espíritu al México de los años cuarenta permite mirar una época de cambios con una linterna distinta: no la del discurso solemne, sino la del callejón, la oficina cerrada, el favor que se cobra y el expediente que desaparece. La corrupción, en ese registro, no es solo un tema; es el clima que respiran los personajes, la niebla que vuelve borrosa la frontera entre autoridad y delito. Por eso la novela criminal funciona tan bien como espejo histórico: obliga a preguntarse quién vigila a quién y qué precio paga quien se atreve a mirar demasiado de cerca.\n\nEl otro gran gancho es la escritura a cuatro manos. Escribir una novela entre dos no es simplemente repartirse capítulos: es negociar una voz, sostener un ritmo y lograr que el lector olvide dónde termina un autor y dónde empieza el otro. Cuando esa fusión funciona, el libro gana una tensión especial, como si el propio texto estuviera vigilado por dos miradas. La idea del panóptico, en el pensamiento general, remite a una estructura diseñada para observar sin ser visto, y aplicada a una novela sobre corrupción sugiere algo inquietante: el poder no solo castiga, también administra la visibilidad; decide qué se sabe, qué se calla y qué versión queda en pie. En una torre de cristal, sin embargo, nadie está del todo a salvo, porque la transparencia también puede volverse amenaza para quien manda.\n\nAl final, lo que la reseña pone sobre la mesa es una invitación doble: disfrutar una novela negra y, al mismo tiempo, asomarse a un México que se modernizaba sin dejar atrás sus viejas mañas. Parra y Padilla, según esa lectura, no usan el crimen como simple entretenimiento, sino como una llave para abrir las puertas del poder y mostrar lo que se mueve detrás. Si te gustan las historias donde cada pista revela algo más grande que un culpable, y donde el pasado se parece demasiado al presente, La torre de cristal promete esa clase de lectura que se disfruta por la intriga y se queda en la cabeza por las preguntas que deja abiertas.",
+    "resumen_en": "There are some books that are read as an investigation and others that feel as a trap: you come across the first page looking for a guilty person and, as you look up, you discover that the suspect was an entire country. That's the promise that leave this review of The Glass Tower, the novel written with four hands by Eduardo Antonio Parra and Carlos René Padilla, two authors that abound with different currents of the crime novel, including the hard boiled, to portray the corruption of Mexico from the 1940s. The title already warns the game: A glass tower looks clear but it's also fragile, high and monitoring and from there looks and also looks at. The review presents it as a panoptics built up between two writers, a powerful image to talk about a power that looks at, commands and at the same time exposes itself to someone discovering their cracks.\n\nTo understand the attractiveness of this bet, as a general context, we have to remember what hard boiled means in the tradition of the crime novel: tough detectives, rough streets, cutting dialogue and a continuous suspicion that law isn't always at the end of justice. It's a literature born to mistrust official versions. To move that spirit to Mexico from the 1940s allows to look at an age of change with a different light: not that of solemn discourse but that of an alley, an office closed, a favor charged and a missing file. Corruption, in that register, isn't just an issue: it's the climate that the characters breathe, the fog that blurks the border between authority and crime. That's why the crime novel works as well as an historic mirror: it forces us to ask ourselves who's monitoring who and what price does whoever dares to look too closely.\n\nThe other great hook is the four-hand writing. To write a novel between two isn't simply to distribute chapters: to negotiate a voice, to hold a rhythm and to get the reader to forget where an author ends and where the other starts. When that fusion works, the book gain a special tension as if the text itself was monitored by two looks. The idea of the panoptics, in general thought, refers to a structure designed to observe without being seen, and applied to a novel about corruption suggests something disturbing: power doesn't only punish, it also manages visibility and decides what's known, what's quiet and what's been put up with. At a glass tower, however, nobody's completely secure, because transparency can also become a threat to whoever commands.\n\nAt the end, what the review puts on the table is a double invitation: to enjoy a black novel and at the same time to face a Mexico that was modernized without leaving its old motif behind. Parra and Padilla, according to this reading, do not use crime as mere entertainment but as a key to opening up the gates of power and showing what moves behind. If you love stories where every track reveals something bigger than a culprit and where the past looks too much like today, The glass tower promises that kind of reading that you enjoy by intrigue and remains at your head by the questions that leave open."
   },
   {
     "title": "Normalistas de Ayotzinapa cuestionan que Alberto López Rosas sea vocero de Beatriz Mojica",
@@ -1751,7 +2422,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/NEUA3VCXAZGXDLK2KY2JY2OOBE.jpg?auth=e70f8d6f72fea773ee702b2185ab0135448cf67357ae69090ff8f5acdb4440ca&smart=true&width=1920&height=1080",
     "title_en": "Normalists from Ayotzinapa challenge Alberto López Rosas as spokesperson for Beatriz Mojica",
     "summary_en": "FCSM Students Reprove That The Exprocurator of Guerrero Reunited To The Team of The Proponent of Brunette",
-    "resumen": "A veces una protesta no nace de una noticia nueva, sino de un nombre que regresa. Eso ocurrió en la Autopista del Sol, a la altura del Parador del Marqués, en Chilpancingo, donde integrantes de la Federación de Estudiantes Campesinos Socialistas de México cuestionaron que Alberto López Rosas, exprocurador de Justicia de Guerrero, sea uno de los voceros de Beatriz Mojica Morga, precandidata de Morena a la gubernatura del estado. Para los normalistas, el problema no es solo político: López Rosas estaba al frente de la dependencia cuando, en 2011, fueron asesinados dos estudiantes de la Normal Rural de Ayotzinapa. Su incorporación al equipo de Mojica, justo cuando se acerca el aniversario de aquellos hechos, reabrió una herida que, aseguran, sigue sin justicia.\n\nLos nombres que volvieron a escucharse en la manifestación fueron los de Alexis Herrera Pino y Gabriel Echeverría de Jesús. A casi quince años de sus asesinatos, los estudiantes reprocharon que ningún funcionario se encuentre detenido por su presunta responsabilidad en lo ocurrido durante el desalojo de un bloqueo en esa vía. Uno de los manifestantes lo planteó con una pregunta que resumió el enojo del mitin: cómo es posible que, a dos días de cumplirse quince años de esa masacre, López Rosas sea nombrado vocero oficial de la candidata a la gubernatura. La frase no buscaba solo una respuesta administrativa; era un reclamo de memoria. Para la FECSM, que una figura vinculada institucionalmente con aquel episodio reaparezca ahora en un proyecto político actual significa que el pasado no ha sido esclarecido y, sin embargo, sigue avanzando como si nada hubiera pasado.\n\nLa inconformidad también alcanzó a la propia precandidata. Los estudiantes señalaron a Mojica Morga por sus presuntos vínculos políticos con el exgobernador Ángel Aguirre Rivero, quien ocupaba la gubernatura de Guerrero cuando ocurrieron los hechos, y cuestionaron además que López Rosas haya expresado respaldo a Aguirre, a quien acusaron de ser el autor intelectual. El contexto que recuerdan es preciso: el 12 de diciembre de 2011, estudiantes de la Escuela Normal Rural Raúl Isidro Burgos de Ayotzinapa bloquearon la Autopista del Sol, en las inmediaciones de Chilpancingo, para exigir atención a sus demandas educativas. El operativo de desalojo derivó en un enfrentamiento y en la muerte de Herrera Pino y Echeverría de Jesús, quienes recibieron impactos de arma de fuego. En ese momento, Aguirre Rivero era gobernador y López Rosas encabezaba la Procuraduría estatal, la dependencia responsable de las investigaciones ministeriales relacionadas con el caso.\n\nPor eso la protesta en el Parador del Marqués colocó otra vez aquellos asesinatos en el debate público, ahora atravesados por la disputa política en Guerrero. Los normalistas insistieron en que el paso de los años no ha traído una respuesta satisfactoria para las víctimas y sus familias, y cuestionaron que figuras relacionadas con el gobierno de Aguirre Rivero mantengan presencia en proyectos actuales. En un estado donde Ayotzinapa sigue demandando justicia por distintos episodios de violencia que han marcado la historia de su normal rural, el nombramiento de López Rosas abrió un nuevo frente de cuestionamientos. La exigencia de fondo, a quince años, sigue siendo la misma: que el caso no quede en el olvido y que quienes tenían responsabilidades institucionales expliquen, por fin, qué pasó."
+    "resumen": "A veces una protesta no nace de una noticia nueva, sino de un nombre que regresa. Eso ocurrió en la Autopista del Sol, a la altura del Parador del Marqués, en Chilpancingo, donde integrantes de la Federación de Estudiantes Campesinos Socialistas de México cuestionaron que Alberto López Rosas, exprocurador de Justicia de Guerrero, sea uno de los voceros de Beatriz Mojica Morga, precandidata de Morena a la gubernatura del estado. Para los normalistas, el problema no es solo político: López Rosas estaba al frente de la dependencia cuando, en 2011, fueron asesinados dos estudiantes de la Normal Rural de Ayotzinapa. Su incorporación al equipo de Mojica, justo cuando se acerca el aniversario de aquellos hechos, reabrió una herida que, aseguran, sigue sin justicia.\n\nLos nombres que volvieron a escucharse en la manifestación fueron los de Alexis Herrera Pino y Gabriel Echeverría de Jesús. A casi quince años de sus asesinatos, los estudiantes reprocharon que ningún funcionario se encuentre detenido por su presunta responsabilidad en lo ocurrido durante el desalojo de un bloqueo en esa vía. Uno de los manifestantes lo planteó con una pregunta que resumió el enojo del mitin: cómo es posible que, a dos días de cumplirse quince años de esa masacre, López Rosas sea nombrado vocero oficial de la candidata a la gubernatura. La frase no buscaba solo una respuesta administrativa; era un reclamo de memoria. Para la FECSM, que una figura vinculada institucionalmente con aquel episodio reaparezca ahora en un proyecto político actual significa que el pasado no ha sido esclarecido y, sin embargo, sigue avanzando como si nada hubiera pasado.\n\nLa inconformidad también alcanzó a la propia precandidata. Los estudiantes señalaron a Mojica Morga por sus presuntos vínculos políticos con el exgobernador Ángel Aguirre Rivero, quien ocupaba la gubernatura de Guerrero cuando ocurrieron los hechos, y cuestionaron además que López Rosas haya expresado respaldo a Aguirre, a quien acusaron de ser el autor intelectual. El contexto que recuerdan es preciso: el 12 de diciembre de 2011, estudiantes de la Escuela Normal Rural Raúl Isidro Burgos de Ayotzinapa bloquearon la Autopista del Sol, en las inmediaciones de Chilpancingo, para exigir atención a sus demandas educativas. El operativo de desalojo derivó en un enfrentamiento y en la muerte de Herrera Pino y Echeverría de Jesús, quienes recibieron impactos de arma de fuego. En ese momento, Aguirre Rivero era gobernador y López Rosas encabezaba la Procuraduría estatal, la dependencia responsable de las investigaciones ministeriales relacionadas con el caso.\n\nPor eso la protesta en el Parador del Marqués colocó otra vez aquellos asesinatos en el debate público, ahora atravesados por la disputa política en Guerrero. Los normalistas insistieron en que el paso de los años no ha traído una respuesta satisfactoria para las víctimas y sus familias, y cuestionaron que figuras relacionadas con el gobierno de Aguirre Rivero mantengan presencia en proyectos actuales. En un estado donde Ayotzinapa sigue demandando justicia por distintos episodios de violencia que han marcado la historia de su normal rural, el nombramiento de López Rosas abrió un nuevo frente de cuestionamientos. La exigencia de fondo, a quince años, sigue siendo la misma: que el caso no quede en el olvido y que quienes tenían responsabilidades institucionales expliquen, por fin, qué pasó.",
+    "resumen_en": "A protest sometimes doesn't come from new news but from a name that goes back. That happened at the Autopcha del Sol, at the height of the Parador del Marqués, in Chilpancingo, where members of the Federation of Socialist Peasant Students of Mexico questioned that Alberto López Rosas, an ex-procurador of Justice of Guerrero, was one of the spokesperson of Beatriz Mojica Maga, a purport of Morena to the state governorate. For normalists, the problem isn't just political: López Rosas was at the forefront of his dependence when, in 2011, two students from the Rural Norma of Ayotzinapa were killed. His participation with the Mojica team, just as the anniversary of those events approaches, reopened a wound that, they say, remains without justice.\n\nThe names that were once again heard at the demonstration were those of Alexis Herrera Pino and Gabriel Echeverria of Jesus. At about fifteen years after his murders, his students purported that no civil servants were arrested for his alleged responsibility for what had happened during his eviction from a blockade. One of the protesters put this with a question that summed up his anger: how can López Rosas be appointed as an official spokesperson for his office after his fifteenth birthday after his massacre? The sentence did not seek only an administrative response and was a memory claim. For FCSM, that a figure with institutional links with that episode now appears in an today's political project means that the past has been unclarified and, however, continues to advance as if nothing had happened.\n\nNon-conformity also reached its own preset. The students pointed to Mojica Manga for his alleged political links with former Governor Ángel Aguirre Rivero, who occupied Guerrero's governorate at the time of the events, and also questioned how López Rosas expressed his support for Aguirre, whom they accused of being an intellectual author. The context they remember is necessary: on 12 December 2011, students at the Raúl Isidro Burgos Rural Normal School of Ayotzinapa blocked the Autopcha del Sol, in the vicinity of Chilpancingo, to demand attention to their educational demands. The eviction operation resulted in a confrontation and the death of Herrera Pino and Echeverría of Jesus, who were hit by a firearm. At that time, Aguirre Rivero was Governor and López Rosas headed the State Procuraduría, the Unit responsible for ministerial investigations related to the case.\n\nThat's why the protest at Parador del Marqués once again put those murders into public debate, now undergoing the political dispute in Guerrero. The normalists insisted that the passing of the years have been unsuccessful for the victims and their families and questioned how figures related to the government of Aguirre Rivero have been present in current projects. In a state where Ayotzinapa continues to demand justice for different episodes of violence that have marked the history of his rural normality, the appointment of López Rosas opened a new face of challenges. The basic demand, at fifteen years old, remains the same: that the case be neglected and that those with institutional responsibilities explain at last what happened."
   },
   {
     "title": "“No sólo escribimos una novela entre dos, creamos un autor”, entrevista con Eduardo Antonio Parra y Carlos René Padilla",
@@ -1763,7 +2435,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.eluniversal.com.mx/resizer/v2/OMBLXRMILRHV5OBGD3C4TFUE5M.JPG?auth=08e311c37a79769051ffb594f9788ad9bd73a1b2130c15dd30322acf198dc9a1&smart=true&width=500",
     "title_en": "\"We write a novel between two and create an author,\" an interview with Eduardo Antonio Parra and Carlos René Padilla",
     "summary_en": "Following the murder of León Trotsky and his plot of conspirations, Eduardo Antonio Parra and Carlos Rene Padilla built a black novel in La Torre de Cristal that hurries into the dark alleyways of power in a modernized Mexico. In an interview, they talk about the exercise of writing with four hands till they get a living...",
-    "resumen": "Hay libros que nacen de una obsesión compartida y otros que, además, obligan a inventar una manera nueva de trabajar. Eso es lo que sugiere la frase que da título a esta entrevista con Eduardo Antonio Parra y Carlos René Padilla: no se trató solamente de escribir una novela entre dos, sino de crear un autor. La idea suena a juego, pero en el fondo plantea una pregunta muy seria para cualquier lector de literatura: ¿quién habla cuando dos escritores firman una misma historia? ¿Dónde queda el estilo de cada uno y qué voz aparece en el punto exacto en el que ambos se encuentran? En La torre de cristal, esa voz compartida se pone al servicio de una novela negra que parte de uno de los episodios más inquietantes de la historia mexicana del siglo XX: el asesinato de León Trotsky y la red de conspiraciones que lo rodeó. Desde ahí, la ficción se adentra en los callejones oscuros del poder en un país que, al mismo tiempo, intentaba modernizarse.\n\nEl punto de partida ya trae consigo una tensión irresistible. Trotsky, figura central de la Revolución rusa, terminó sus días exiliado en México, lejos del país que había ayudado a transformar y perseguido por las disputas internas del poder soviético. Su muerte en territorio mexicano convirtió un conflicto internacional en un hecho que también interpela a la historia nacional: qué hacía aquí, quiénes lo rodeaban, qué intereses se cruzaban a su alrededor y hasta qué punto la política mexicana de la época quedó atravesada por aquella trama. La novela negra es, quizá, el género ideal para volver sobre esas preguntas, porque no se conforma con la versión oficial ni con las explicaciones limpias. En la novela negra, cada pista abre otra sospecha, cada personaje puede ocultar algo y la verdad suele aparecer tarde, incompleta o con un costo demasiado alto para quien se atreve a buscarla.\n\nEse México en proceso de modernización del que habla la entrevista tampoco es un simple telón de fondo. Es un país que se piensa a sí mismo como nuevo, que levanta instituciones, ciudades y discursos de progreso, mientras por debajo siguen operando viejas formas de mando, favores, secretos y violencia. Ahí es donde la imagen de la torre de cristal cobra fuerza como metáfora: algo que promete transparencia, altura y orden, pero que también puede quebrarse, reflejar solo una parte de lo que ocurre y esconder, detrás de su brillo, una estructura mucho más frágil. Parra y Padilla, según se desprende de la conversación, usan ese contraste para hurgar en cómo se ejerce el poder cuando nadie está mirando, y en cómo las conspiraciones no siempre necesitan grandes escenarios: a veces se tejen en despachos, en conversaciones a media voz y en decisiones que luego la historia oficial se encarga de pulir.\n\nPero el otro gran tema de la entrevista es el oficio mismo de escribir a cuatro manos. Crear un autor entre dos implica negociar el tono, el ritmo, la mirada sobre los personajes y hasta la forma de entender el crimen y la justicia. No basta con repartirse capítulos; hay que construir una sensibilidad común que el lector pueda seguir sin sentir las costuras. Esa exigencia, lejos de ser un obstáculo, parece haber sido el motor del proyecto: dos trayectorias literarias que se obligan a escucharse, a ceder y a encontrar una tercera voz que no es exactamente la de ninguno, pero que solo pudo nacer del encuentro de ambos. Para quien se acerque a La torre de cristal, la invitación es doble: dejarse llevar por una trama de conspiraciones con raíces históricas y, al mismo tiempo, preguntarse cómo se escribe, en pleno siglo XXI, una novela sobre los secretos del poder sin caer en la simple reconstrucción del pasado."
+    "resumen": "Hay libros que nacen de una obsesión compartida y otros que, además, obligan a inventar una manera nueva de trabajar. Eso es lo que sugiere la frase que da título a esta entrevista con Eduardo Antonio Parra y Carlos René Padilla: no se trató solamente de escribir una novela entre dos, sino de crear un autor. La idea suena a juego, pero en el fondo plantea una pregunta muy seria para cualquier lector de literatura: ¿quién habla cuando dos escritores firman una misma historia? ¿Dónde queda el estilo de cada uno y qué voz aparece en el punto exacto en el que ambos se encuentran? En La torre de cristal, esa voz compartida se pone al servicio de una novela negra que parte de uno de los episodios más inquietantes de la historia mexicana del siglo XX: el asesinato de León Trotsky y la red de conspiraciones que lo rodeó. Desde ahí, la ficción se adentra en los callejones oscuros del poder en un país que, al mismo tiempo, intentaba modernizarse.\n\nEl punto de partida ya trae consigo una tensión irresistible. Trotsky, figura central de la Revolución rusa, terminó sus días exiliado en México, lejos del país que había ayudado a transformar y perseguido por las disputas internas del poder soviético. Su muerte en territorio mexicano convirtió un conflicto internacional en un hecho que también interpela a la historia nacional: qué hacía aquí, quiénes lo rodeaban, qué intereses se cruzaban a su alrededor y hasta qué punto la política mexicana de la época quedó atravesada por aquella trama. La novela negra es, quizá, el género ideal para volver sobre esas preguntas, porque no se conforma con la versión oficial ni con las explicaciones limpias. En la novela negra, cada pista abre otra sospecha, cada personaje puede ocultar algo y la verdad suele aparecer tarde, incompleta o con un costo demasiado alto para quien se atreve a buscarla.\n\nEse México en proceso de modernización del que habla la entrevista tampoco es un simple telón de fondo. Es un país que se piensa a sí mismo como nuevo, que levanta instituciones, ciudades y discursos de progreso, mientras por debajo siguen operando viejas formas de mando, favores, secretos y violencia. Ahí es donde la imagen de la torre de cristal cobra fuerza como metáfora: algo que promete transparencia, altura y orden, pero que también puede quebrarse, reflejar solo una parte de lo que ocurre y esconder, detrás de su brillo, una estructura mucho más frágil. Parra y Padilla, según se desprende de la conversación, usan ese contraste para hurgar en cómo se ejerce el poder cuando nadie está mirando, y en cómo las conspiraciones no siempre necesitan grandes escenarios: a veces se tejen en despachos, en conversaciones a media voz y en decisiones que luego la historia oficial se encarga de pulir.\n\nPero el otro gran tema de la entrevista es el oficio mismo de escribir a cuatro manos. Crear un autor entre dos implica negociar el tono, el ritmo, la mirada sobre los personajes y hasta la forma de entender el crimen y la justicia. No basta con repartirse capítulos; hay que construir una sensibilidad común que el lector pueda seguir sin sentir las costuras. Esa exigencia, lejos de ser un obstáculo, parece haber sido el motor del proyecto: dos trayectorias literarias que se obligan a escucharse, a ceder y a encontrar una tercera voz que no es exactamente la de ninguno, pero que solo pudo nacer del encuentro de ambos. Para quien se acerque a La torre de cristal, la invitación es doble: dejarse llevar por una trama de conspiraciones con raíces históricas y, al mismo tiempo, preguntarse cómo se escribe, en pleno siglo XXI, una novela sobre los secretos del poder sin caer en la simple reconstrucción del pasado.",
+    "resumen_en": "Books have been born from a shared obsession and some have been forced to come up with a new way of working. That's what the words that give title to this interview with Eduardo Antonio Parra and Carlos Rene Padilla suggest: it's about writing a novel between two but about creating an author. The idea sounds to play, but at his heart he puts a serious question to any literature reader: who speaks when two writers sign a same story? Where's the style of each and what voice appears at the exact point at which both are at? At The glass tower, that shared voice was put at the service of a black novel that was part of one of the most disturbing episodes of Mexican history of the twentieth century: the murder of León Trotsky and the network of conspirations that surrounded him. From there, fiction enters into the dark alleyways of power in a country that at the same time was trying to modernise itself.\n\nThe starting point already brings with it an irresistible tension. Trotsky, a central figure of the Russian Revolution, put an end to his Exiled Days in Mexico, far from the country that had helped to transform and be chased by internal challenges of the Soviet power. His death on Mexican territory turned an international conflict into a fact that interpels with national history as well: what did his place, who surrounded him, what interests were crossing around him and how far the Mexican politics of the time was passed through that plot. The black novel is perhaps an ideal genre to come back about these questions, because it does not conform with the official version or with clear explanations. In the black novel, each track opens up another suspicion, every character can hide something and the truth usually appears late, incomplete or at a high cost for whoever dares to seek it.\n\nThat Mexico currently undergoing a modernisation that the interview talks about isn't a mere backdrop. It's a country that thinks of itself as new, that raises institutions, cities and advanced discourse, while under them old forms of command, favours, secrets and violence continue to operate. That's where the image of the glass tower gain strength as a metaphor: something that promise transparency, height and order but that can also be broken, reflect only a part of what happens and hide behind its brilliance a much more fragile structure. Parra and Padilla, as it appears from the conversation, use that contrast to hurl into how power is exercised while nobody's looking and how conspirations do not always require great scenarios: sometimes they are knitted in office, half-voice conversations and decisions that later official history will polish.\n\nBut the other great issue of the interview is the office itself to write with four hands. Creating an author between two means negotiating the tone, rhythm, look at the characters and even how to understand crime and justice. A common sensitivities have to be built that the reader can continue without feeling seams. That demand, far from being an obstacle, appears to have been an engine of the project: two literary trajectories that have been forced to listen, to give up and to find a third voice that isn't exactly that of either but that could only have been born from both's encounter. For those who come to The Glass Tower, the invitation is double: to be put through a plot of conspirations with historic roots and at the same time to ask how we write a novel about the secrets of power in the 21st century without falling into mere reconstruction of the past."
   },
   {
     "title": "Jardines de niebla: Notas sobre El jardín al fondo de la noche, de Ximena Santaolalla",
@@ -1775,7 +2448,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.eluniversal.com.mx/resizer/v2/6TPTSSLEPBEWTPEF7RY4PXYBNI.jpeg?auth=a4db20aa335af209537e7ec17ddfd4f96cb165bfe5c6221a882c4a2500734241&smart=true&width=500",
     "title_en": "Fog Gardens: Notes about The Garden at the bottom of the Night by Ximena Santaolalla",
     "summary_en": "A reading of this novel published in 2025, where the Mexican writer revealed his childhood's injuries marked by sexual violence, trauma and impunity. A painful and catarctic account in which the complainant succeeded in making her pain literature",
-    "resumen": "Hay títulos que ya anuncian el clima de un libro antes de abrir la primera página. Jardines de niebla, como se nombra esta lectura de El jardín al fondo de la noche, de Ximena Santaolalla, sugiere justamente eso: un espacio que debería ser de calma, de infancia y de descubrimiento, cubierto por una bruma que no deja ver con claridad. La novela, publicada en 2025, es presentada aquí como el relato en el que la escritora mexicana reveló las heridas de una infancia marcada por la violencia sexual, el trauma y la impunidad. No es, por tanto, una lectura cómoda ni busca serlo. Es un texto doloroso y catártico, de esos que obligan a detenerse, a respirar y a preguntarse qué significa, para quien escribe y para quien lee, poner en palabras aquello que durante años pudo haber permanecido en silencio.\n\nEl centro de esa apuesta está en una frase que resume tanto el riesgo como la fuerza del libro: hacer del dolor literatura. No se trata de adornar el sufrimiento ni de convertirlo en espectáculo, sino de encontrar una forma capaz de sostenerlo. Cuando la violencia ocurre en la infancia, no solo deja una herida en el cuerpo o en la memoria; también altera la relación con la confianza, con la familia, con el lenguaje y con la propia historia. A eso se suma la impunidad, esa segunda herida que aparece cuando lo ocurrido no encuentra justicia ni reconocimiento, y la víctima queda sola frente a un relato que otros prefieren no escuchar. En ese contexto, escribir puede ser una manera de recuperar el control sobre la narración: decidir qué se cuenta, cómo se cuenta y desde qué lugar se mira lo que pasó, sin pedir permiso a quienes durante tanto tiempo impusieron el silencio.\n\nLa imagen del jardín ayuda a entender esa tensión. Un jardín es un lugar cerrado y a la vez vivo, donde algo crece aunque nadie lo cuide, donde la belleza y lo oculto conviven. Al fondo de la noche, ese jardín ya no es el escenario luminoso de la niñez idealizada, sino un territorio al que se vuelve de adulta para mirar de frente lo que quedó enterrado. La niebla de la que habla esta lectura no es solo un recurso poético: es también la forma en que la memoria traumática suele aparecer, por fragmentos, con zonas borrosas, con escenas que regresan sin orden y con preguntas que no siempre tienen respuesta. La literatura, en esos casos, no funciona como un expediente ni como una sentencia; funciona como un espacio donde lo fragmentado puede, al menos, tomar una forma que otros puedan acompañar.\n\nPor eso esta nota invita a leer a Santaolalla sin morbo y sin prisa. Lo que está en juego no es únicamente la historia personal que la novela revela, sino una conversación más amplia sobre cómo las escritoras mexicanas contemporáneas están narrando la violencia, el cuerpo y la memoria desde lugares que antes quedaban fuera de la literatura o se contaban en voz baja. El jardín al fondo de la noche se suma a esa conversación con una propuesta íntima y valiente: transformar una experiencia marcada por el daño y la falta de justicia en una obra que busca, en la palabra, una forma de catarsis. Leerla es aceptar entrar en esa niebla, sabiendo que no todo se va a despejar, pero que nombrar lo ocurrido ya es, en sí mismo, una manera de empezar a salir de la noche."
+    "resumen": "Hay títulos que ya anuncian el clima de un libro antes de abrir la primera página. Jardines de niebla, como se nombra esta lectura de El jardín al fondo de la noche, de Ximena Santaolalla, sugiere justamente eso: un espacio que debería ser de calma, de infancia y de descubrimiento, cubierto por una bruma que no deja ver con claridad. La novela, publicada en 2025, es presentada aquí como el relato en el que la escritora mexicana reveló las heridas de una infancia marcada por la violencia sexual, el trauma y la impunidad. No es, por tanto, una lectura cómoda ni busca serlo. Es un texto doloroso y catártico, de esos que obligan a detenerse, a respirar y a preguntarse qué significa, para quien escribe y para quien lee, poner en palabras aquello que durante años pudo haber permanecido en silencio.\n\nEl centro de esa apuesta está en una frase que resume tanto el riesgo como la fuerza del libro: hacer del dolor literatura. No se trata de adornar el sufrimiento ni de convertirlo en espectáculo, sino de encontrar una forma capaz de sostenerlo. Cuando la violencia ocurre en la infancia, no solo deja una herida en el cuerpo o en la memoria; también altera la relación con la confianza, con la familia, con el lenguaje y con la propia historia. A eso se suma la impunidad, esa segunda herida que aparece cuando lo ocurrido no encuentra justicia ni reconocimiento, y la víctima queda sola frente a un relato que otros prefieren no escuchar. En ese contexto, escribir puede ser una manera de recuperar el control sobre la narración: decidir qué se cuenta, cómo se cuenta y desde qué lugar se mira lo que pasó, sin pedir permiso a quienes durante tanto tiempo impusieron el silencio.\n\nLa imagen del jardín ayuda a entender esa tensión. Un jardín es un lugar cerrado y a la vez vivo, donde algo crece aunque nadie lo cuide, donde la belleza y lo oculto conviven. Al fondo de la noche, ese jardín ya no es el escenario luminoso de la niñez idealizada, sino un territorio al que se vuelve de adulta para mirar de frente lo que quedó enterrado. La niebla de la que habla esta lectura no es solo un recurso poético: es también la forma en que la memoria traumática suele aparecer, por fragmentos, con zonas borrosas, con escenas que regresan sin orden y con preguntas que no siempre tienen respuesta. La literatura, en esos casos, no funciona como un expediente ni como una sentencia; funciona como un espacio donde lo fragmentado puede, al menos, tomar una forma que otros puedan acompañar.\n\nPor eso esta nota invita a leer a Santaolalla sin morbo y sin prisa. Lo que está en juego no es únicamente la historia personal que la novela revela, sino una conversación más amplia sobre cómo las escritoras mexicanas contemporáneas están narrando la violencia, el cuerpo y la memoria desde lugares que antes quedaban fuera de la literatura o se contaban en voz baja. El jardín al fondo de la noche se suma a esa conversación con una propuesta íntima y valiente: transformar una experiencia marcada por el daño y la falta de justicia en una obra que busca, en la palabra, una forma de catarsis. Leerla es aceptar entrar en esa niebla, sabiendo que no todo se va a despejar, pero que nombrar lo ocurrido ya es, en sí mismo, una manera de empezar a salir de la noche.",
+    "resumen_en": "There are titles that have already announced the climate of a book before opening the first page. Mist gardens, as this reading from The Garden at the bottom of the night, by Ximena Santaolalla, is called, suggests just that: a space that should be of calm, of childhood and of discovery, covered by a mist that doesn't leave clear. The novel, published in 2025, is presented here as a tale in which the Mexican writer revealed the injuries of a childhood marked by sexual violence, trauma and impunity. Thus, it isn't a comfortable reading and does not seek to be. It's a painful and catharctic text, of those who have been forced to stop, to breathe and to ask ourselves what it means, for those who write and for those who read, to put into words what for years may have remained silent.\n\nThe centre of that bet is a phrase that sums up both the risk and the strength of the book: making pain literature. It's not about adorning suffering and turning it into a show but about finding a way to sustain it. When violence occurs in childhood, it doesn't only leave a wound to his body or memory, but it also disrupts his relationship with trust, family, language and his own history. To that end, impunity, that second wound that appears when what happened does not find justice or recognition, and the victim remains alone with an account that others would rather not listen to. In that context, writing can be a way of regaining control about storytelling: deciding what's been told, how you're told and from what place you look at what happened, without asking permission from those who have been applying for so long.\n\nThe garden's image helps you understand that tension. A garden is a closed and at the same time alive place, where something grows though nobody care about it, where beauty and occult coexist. At the bottom of the night, that garden is no longer the light stage of an idealised childhood but a place to be grown up to face what was buried. The fog that this reading talks about isn't just a poetic resource: it's also how trauma memory usually appears, by fragments, with blurred zones, with scenes that come back without order and with questions that have no answer at all. Literature, in these cases, does not work as a file or as a sentence. It works as a space where the fragmented can at least take a form that others can accompany.\n\nThat's why this note invites us to read Santaolalla without a morb and without a rush. What's at stake isn't just the personal story that the novel reveals, but a more extensive conversation about how contemporary Mexican writers are narrating violence, body and memory from locations that earlier remained outside of literature or were counted low. The garden at the bottom of the night adds to that conversation with an intimate and brave proposal: to transform an experience marked by damage and lack of justice into a work that seeks, in the word, a form of catarsis. To read her is to accept to get into that fog, knowing that everything isn't gonna clear up but that to name what happened is already, in itself, a way to get out of the night."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy domingo 13 de diciembre",
@@ -1787,7 +2461,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/U5YTGAPO7ZCKLK5QGEFRL3LTTI.jpg?auth=3fb1247fc3c41f9b9eef5565e4a72b6cd0dfad309e0c250fa74cbfb3e4d960f5&smart=true&width=1920&height=1080",
     "title_en": "EN VIVO ю 124; Climate CDMX and rest of Mexico today Sunday, December 13",
     "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country",
-    "resumen": "Este domingo 13 de diciembre, el clima en México amaneció dividido en dos historias que conviene tener presentes antes de salir de casa. Por un lado, el frente frío número 12 avanzará sobre el norte y el noreste del país, acompañado de rachas fuertes de viento, posibles tolvaneras y lluvias en distintas entidades. Por el otro, en buena parte del resto del territorio se espera cielo despejado a parcialmente nublado y baja probabilidad de lluvia. Esa combinación es la que da forma al contraste climático del día: mientras unas regiones deberán cuidarse del viento y del agua, otras vivirán una jornada mucho más tranquila, aunque no por ello libre del frío propio de la temporada.\n\nEl sistema frontal no llega solo. De acuerdo con el pronóstico, interactuará con la corriente en chorro subtropical y con una vaguada en niveles medios y altos de la atmósfera, una mezcla que favorecerá vientos fuertes a muy fuertes en el norte, el noreste y el noroeste. En cuanto a la lluvia, se esperan intervalos de chubascos en Nuevo León y Tamaulipas, además de precipitaciones aisladas en Chihuahua, Durango y Sinaloa. A eso se suma el ingreso de humedad desde el océano Pacífico, el golfo de México y el mar Caribe, que también generará lluvias en el occidente, el sur, el sureste y la península de Yucatán. Es decir, aunque el frente se concentre en una zona, la humedad mantendrá actividad en varias regiones del país al mismo tiempo.\n\nPara la Ciudad de México y el Valle de México, el mensaje principal es abrigarse bien en los extremos del día. Prevalecerá un ambiente frío a muy frío durante las primeras horas y también por la noche, una condición que se extenderá a las entidades de la Mesa del Norte y la Mesa Central. Quien salga temprano, regrese tarde o pase tiempo al aire libre notará ese descenso con mayor claridad, sobre todo si el viento acompaña. En diciembre, este tipo de mañanas y noches frías suele contrastar con las horas centrales, por lo que vestirse por capas puede marcar la diferencia entre pasar el día cómodo o resentir cada cambio de temperatura al entrar y salir de lugares cerrados.\n\nLa historia del frente frío 12 no termina el domingo. Su masa de aire frío favorecerá el descenso de las temperaturas y, durante la madrugada del lunes, provocará un evento de Norte en el litoral del golfo de México, con rachas de 60 a 80 kilómetros por hora en Tamaulipas y el norte de Veracruz. Por eso, seguir las actualizaciones en tiempo real resulta especialmente útil: los avisos pueden precisar qué zonas sentirán con más fuerza el viento, dónde caerá la lluvia y cómo evolucionará el frío conforme avance el sistema. Antes de emprender un traslado largo o planear actividades al aire libre, vale la pena revisar el reporte más reciente de tu localidad y tomar precauciones sencillas, como asegurar objetos que puedan volarse, manejar con cuidado si hay tolvaneras o pavimento mojado y no subestimar el abrigo, porque el domingo se moverá entre el viento del norte, la lluvia dispersa y un frío que se hará sentir al caer la noche."
+    "resumen": "Este domingo 13 de diciembre, el clima en México amaneció dividido en dos historias que conviene tener presentes antes de salir de casa. Por un lado, el frente frío número 12 avanzará sobre el norte y el noreste del país, acompañado de rachas fuertes de viento, posibles tolvaneras y lluvias en distintas entidades. Por el otro, en buena parte del resto del territorio se espera cielo despejado a parcialmente nublado y baja probabilidad de lluvia. Esa combinación es la que da forma al contraste climático del día: mientras unas regiones deberán cuidarse del viento y del agua, otras vivirán una jornada mucho más tranquila, aunque no por ello libre del frío propio de la temporada.\n\nEl sistema frontal no llega solo. De acuerdo con el pronóstico, interactuará con la corriente en chorro subtropical y con una vaguada en niveles medios y altos de la atmósfera, una mezcla que favorecerá vientos fuertes a muy fuertes en el norte, el noreste y el noroeste. En cuanto a la lluvia, se esperan intervalos de chubascos en Nuevo León y Tamaulipas, además de precipitaciones aisladas en Chihuahua, Durango y Sinaloa. A eso se suma el ingreso de humedad desde el océano Pacífico, el golfo de México y el mar Caribe, que también generará lluvias en el occidente, el sur, el sureste y la península de Yucatán. Es decir, aunque el frente se concentre en una zona, la humedad mantendrá actividad en varias regiones del país al mismo tiempo.\n\nPara la Ciudad de México y el Valle de México, el mensaje principal es abrigarse bien en los extremos del día. Prevalecerá un ambiente frío a muy frío durante las primeras horas y también por la noche, una condición que se extenderá a las entidades de la Mesa del Norte y la Mesa Central. Quien salga temprano, regrese tarde o pase tiempo al aire libre notará ese descenso con mayor claridad, sobre todo si el viento acompaña. En diciembre, este tipo de mañanas y noches frías suele contrastar con las horas centrales, por lo que vestirse por capas puede marcar la diferencia entre pasar el día cómodo o resentir cada cambio de temperatura al entrar y salir de lugares cerrados.\n\nLa historia del frente frío 12 no termina el domingo. Su masa de aire frío favorecerá el descenso de las temperaturas y, durante la madrugada del lunes, provocará un evento de Norte en el litoral del golfo de México, con rachas de 60 a 80 kilómetros por hora en Tamaulipas y el norte de Veracruz. Por eso, seguir las actualizaciones en tiempo real resulta especialmente útil: los avisos pueden precisar qué zonas sentirán con más fuerza el viento, dónde caerá la lluvia y cómo evolucionará el frío conforme avance el sistema. Antes de emprender un traslado largo o planear actividades al aire libre, vale la pena revisar el reporte más reciente de tu localidad y tomar precauciones sencillas, como asegurar objetos que puedan volarse, manejar con cuidado si hay tolvaneras o pavimento mojado y no subestimar el abrigo, porque el domingo se moverá entre el viento del norte, la lluvia dispersa y un frío que se hará sentir al caer la noche.",
+    "resumen_en": "On Sunday, December 13th, the climate in Mexico dawned divided into two stories that should be held before leaving the house. On the one hand, cold front number 12 will advance about the north and north-east of the country with strong wind pits, potential awnings and rain in different entities. On the other, most of the rest of the territory expects clear sky to partially clouded and low rain probability. That combination gives shape to climate contrast of the day: while some regions have to care about wind and water, others will have a much quieter day, but not free from the cold of the season.\n\nThe front system doesn't come by itself. According to the prognosis, it will interplay with the subtropical jet current and with a vague at medium and high atmospheric levels, a mixture that will favor strong to very strong winds in the north, north and north-west. In terms of rain, they are expected to have chubbasks at Nuevo León and Tamaulipas, as well as isolated rainfall at Chihuahua, Durango and Sinaloa. To that added the entrance of moisture from the Pacific Ocean, the Gulf of Mexico and the Caribbean Sea, which will also generate rain in the West, South, South-South and Yucatan Peninsula. That's to say, while the front's focused on an area, moisture will have activity in several regions of the country at the same time.\n\nFor Mexico City and the Valle de México, the main message is to get good care at the end of the day. A cold to very cold environment will prevail during the first few hours and also at night, a condition that will extend to the North and Central Tables. Whoever goes out earlier, goes back late or spends time outdoors will notice that descent more clearly, especially if the wind goes with them. In December, this type of mornings and cold nights usually contrasts with the central hours, so that dressing with layers can make a difference between passing a comfortable day or resenting every temperature change as you come and leave closed locations.\n\nThe cold front 12 story doesn't end on Sunday. His cold air mass will favor a fall in temperatures and, during the morning of Monday, will provoke an event from North at the coast of the Gulf of Mexico with pits of 60 to 80 km an hour at Tamaulipas and north of Veracruz. That's why monitoring updates in real time is especially useful: warnings can specify what areas will feel more strongly about the wind, where the rain will fall and how cold will evolve as the system advances. Before undertaking a long move or planning an outdoor activity, it's worth revising your town's most recent report and taking simple precautions, such as securing objects that can be blown up, carefully handling if there are awnings or wet paving and not underestimating the coat, because Sunday will move between the north wind, scattering rain and a cold that will be felt at night."
   },
   {
     "title": "Temblor hoy en México: noticias actividad sísmica 13 de diciembre de 2026",
@@ -1799,7 +2474,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/PS4BWDDURJCCJO36HT7B3P7BCE.png?auth=5361b99e0a7af6e968f040bc29b1fa11deb78c2dfc2a6d3190460f18779a737b&smart=true&width=1672&height=941",
     "title_en": "Today's earthquake in Mexico: news seismic activity December 13, 2026",
     "summary_en": "Keep up with all updates about telepast movements throughout the country",
-    "resumen": "La actividad sísmica de este domingo 13 de diciembre mantuvo la atención puesta en el sur del país, con registros que se fueron sumando desde la madrugada y un seguimiento en tiempo real para conocer magnitud, profundidad y zona de epicentro de cada movimiento. No se trata de un tema menor: México convive todos los días con esta realidad y, cuando aparecen varios sismos en pocas horas, la información precisa ayuda a dimensionar lo ocurrido sin caer en rumores. Por eso el monitoreo constante resulta clave, tanto para quienes sintieron algún movimiento como para quienes simplemente quieren saber qué pasó y dónde.\n\nEntre los registros de la jornada destacó un sismo de magnitud 4.4 localizado a 25 kilómetros al suroeste de Ciudad Hidalgo, Chiapas, a las 03:42 horas, con latitud 14.60, longitud -92.38 y una profundidad de 16 kilómetros. Más tarde, a las 04:34 horas, se registró otro movimiento de magnitud 4.0, ubicado a 143 kilómetros al suroeste de la misma Ciudad Hidalgo, con latitud 13.90, longitud -93.22 y una profundidad de 8 kilómetros. A esos reportes se sumó el de un sismo de magnitud 4.5 en el municipio de Matías Romero, en Oaxaca. Son cifras y ubicaciones que permiten seguir la actividad con datos concretos, en lugar de quedarse solo con la sensación de que la tierra se movió en algún punto del territorio.\n\nDetrás de estos registros hay una explicación geológica que ayuda a entender por qué el país tiembla con tanta frecuencia. México se encuentra en una zona sísmica porque bajo su territorio interactúan cinco placas tectónicas: la del Caribe, la de Norteamérica, la del Pacífico, la de Rivera y la de Cocos. Ese contacto constante coloca al país en una región de alta sismicidad, donde los movimientos forman parte de la dinámica natural del subsuelo. Comprenderlo no elimina la sorpresa de un temblor, pero sí recuerda que la preparación no debe depender de que haya ocurrido un sismo reciente: en un país así, estar listo es una tarea permanente, no una reacción de último momento.\n\nPrecisamente por eso, junto con los reportes del día, volvió a ponerse sobre la mesa un consejo práctico que muchas familias conocen pero no siempre tienen resuelto: la mochila de emergencia. Debe incluir agua embotellada y alimentos como comida enlatada, barras energéticas y frutos secos; un botiquín con gasas, vendas, curitas, antiséptico y medicamentos personales; y artículos de comunicación como linterna, pilas, radio portátil, silbato y batería externa. También conviene guardar papel higiénico, toallitas húmedas, gel antibacterial y jabón, además de identificaciones, actas importantes, copias de documentos y dinero en efectivo. Una muda de ropa, chamarra, impermeable y manta térmica completan lo básico, sin olvidar llaves, cubrebocas y, según cada hogar, artículos para bebés o alimento para mascotas. Revisarla de vez en cuando, mantenerla en un lugar accesible y acordar un punto de reunión familiar son pasos sencillos que pueden hacer una gran diferencia cuando el siguiente movimiento llegue sin avisar."
+    "resumen": "La actividad sísmica de este domingo 13 de diciembre mantuvo la atención puesta en el sur del país, con registros que se fueron sumando desde la madrugada y un seguimiento en tiempo real para conocer magnitud, profundidad y zona de epicentro de cada movimiento. No se trata de un tema menor: México convive todos los días con esta realidad y, cuando aparecen varios sismos en pocas horas, la información precisa ayuda a dimensionar lo ocurrido sin caer en rumores. Por eso el monitoreo constante resulta clave, tanto para quienes sintieron algún movimiento como para quienes simplemente quieren saber qué pasó y dónde.\n\nEntre los registros de la jornada destacó un sismo de magnitud 4.4 localizado a 25 kilómetros al suroeste de Ciudad Hidalgo, Chiapas, a las 03:42 horas, con latitud 14.60, longitud -92.38 y una profundidad de 16 kilómetros. Más tarde, a las 04:34 horas, se registró otro movimiento de magnitud 4.0, ubicado a 143 kilómetros al suroeste de la misma Ciudad Hidalgo, con latitud 13.90, longitud -93.22 y una profundidad de 8 kilómetros. A esos reportes se sumó el de un sismo de magnitud 4.5 en el municipio de Matías Romero, en Oaxaca. Son cifras y ubicaciones que permiten seguir la actividad con datos concretos, en lugar de quedarse solo con la sensación de que la tierra se movió en algún punto del territorio.\n\nDetrás de estos registros hay una explicación geológica que ayuda a entender por qué el país tiembla con tanta frecuencia. México se encuentra en una zona sísmica porque bajo su territorio interactúan cinco placas tectónicas: la del Caribe, la de Norteamérica, la del Pacífico, la de Rivera y la de Cocos. Ese contacto constante coloca al país en una región de alta sismicidad, donde los movimientos forman parte de la dinámica natural del subsuelo. Comprenderlo no elimina la sorpresa de un temblor, pero sí recuerda que la preparación no debe depender de que haya ocurrido un sismo reciente: en un país así, estar listo es una tarea permanente, no una reacción de último momento.\n\nPrecisamente por eso, junto con los reportes del día, volvió a ponerse sobre la mesa un consejo práctico que muchas familias conocen pero no siempre tienen resuelto: la mochila de emergencia. Debe incluir agua embotellada y alimentos como comida enlatada, barras energéticas y frutos secos; un botiquín con gasas, vendas, curitas, antiséptico y medicamentos personales; y artículos de comunicación como linterna, pilas, radio portátil, silbato y batería externa. También conviene guardar papel higiénico, toallitas húmedas, gel antibacterial y jabón, además de identificaciones, actas importantes, copias de documentos y dinero en efectivo. Una muda de ropa, chamarra, impermeable y manta térmica completan lo básico, sin olvidar llaves, cubrebocas y, según cada hogar, artículos para bebés o alimento para mascotas. Revisarla de vez en cuando, mantenerla en un lugar accesible y acordar un punto de reunión familiar son pasos sencillos que pueden hacer una gran diferencia cuando el siguiente movimiento llegue sin avisar.",
+    "resumen_en": "The seismic activity of this Sunday, December 13, remained focused on the south of the country with records that have been added from dawn and a real-time monitoring to know magnitude, depth and area of epicentre of each movement. It's not a minor issue: Mexico lives with this reality every day and, with several earthquakes occurring in a few hours, information needs to help scale up what happened without falling into rumors. That's why constant monitoring is key, both to those who felt some movement and to those who simply want to know what happened and where.\n\nA magnitude 4.4 earthquake situated 25 km south-west of Ciudad Hidalgo, Chiapas, at 3: 42 hours, with latitude 14.60, length -92.38 and a depth of 16 km was among the daily's record. Later, at 04: 34 hours, another movement with magnitude 4.0 was registered, located 143 km south-west of the same town Hidalgo with latitude 13.90, length -93.22 and an 8 km depth. To these reports was added that of an earthquake of magnitude 4.5 in the municipality of Matías Romero, Oaxaca. They are figures and locations that allow monitoring activity with concrete data, rather than being alone with the feeling that the earth moved somewhere in the territory.\n\nBehind these records there's a geological explanation that helps to understand why the country's trembling so often. Mexico found itself in an seismic area because under its territory they interacted with five tectonic plates: that of the Caribbean, that of North America, that of the Pacific, that of Rivera and that of Cocos. That constant contact puts the country into a high seismic region, where movements are part of the natural dynamics of the underground. To understand this does not remove the surprise of a tremor but does remember that preparation should not depend on a recent earthquake: to be ready in such a country is a permanent task, and not a last-minute reaction.\n\nThat's precisely why, with today's reports, a useful advice was put back on the table that many families know but have been unable to solve: an emergency backpack. It should include bottled water and food such as canned food, energy bars and nuts, a kit with gauze, bandages, curfew, antiseptics and personal medicines and communication items such as flashlight, batteries, portable radio, whistle and outside drums. It's also necessary to keep toilet paper, moist wipes, antibacterial gel and soap as well as identification, important minutes, copies of documents and cash. A mute of clothing, jacket, waterproof and thermal blanket complete the basic, without forgetting keys, cover and, according to each home, items for babies or pet food. Check them from time to time, keep them at an accessible place and agree to a family meeting point are simple steps that can make a big difference when the next move arrives without warning."
   },
   {
     "title": "Temblor hoy en México 12 de diciembre de 2026: se registra un sismo de magnitud 4.1 en Oaxaca",
@@ -1811,7 +2487,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/XSGPGZRSSBG3JKHFMHWVY7CRBQ.jpg?auth=e4ce0ca52905eb61339ef5dfdd37a8ce2e070ea23e48c93ea665156d01c7d910&smart=true&width=990&height=557",
     "title_en": "Today's earthquake in Mexico 12 December 2026: an earthquake of magnitude 4.1 was recorded in Oaxaca",
     "summary_en": "Keep up with all updates about telepast movements throughout the country",
-    "resumen": "La tierra no dio tregua durante el sábado 12 de diciembre y Oaxaca volvió a aparecer en el mapa sísmico del país. El movimiento que encabezó el seguimiento en vivo fue un sismo de magnitud 4.1 localizado a 97 kilómetros al sureste de Salina Cruz, registrado a las 23:07 horas, con una latitud de 15.45, una longitud de -94.70 y una profundidad de 17 kilómetros. No fue un hecho aislado: a lo largo de la jornada, el Servicio Sismológico Nacional mantuvo el monitoreo en tiempo real de la actividad en todo el territorio, actualizando magnitud, profundidad y zona de epicentro de cada evento, en una cobertura minuto a minuto que fue sumando temblores en distintas regiones, sobre todo en el sureste. En las actualizaciones difundidas no se detallaron afectaciones, y el foco estuvo puesto en seguir la actividad sísmica tal como se iba registrando.\n\nLa lista del día ayuda a entender por qué el sur concentró la atención. Antes del sismo de Salina Cruz, a las 19:44:38 se registró otro movimiento de magnitud 4.1 a 62 kilómetros al noroeste de Cintalapa, Chiapas, aunque mucho más profundo, a 147 kilómetros. Poco antes, a las 19:20:53, un sismo de magnitud 4.3 tuvo su epicentro a 92 kilómetros al suroeste de Ahome, Sinaloa, con una profundidad de apenas 10 kilómetros, recordando que la actividad no se limitó a una sola zona del país. Ya en la madrugada, Chiapas había acumulado varios registros: uno de magnitud 4.0 a 12 kilómetros al norte de Arriaga, a las 03:47 horas y con 121 kilómetros de profundidad; otro de magnitud 4.0 a 75 kilómetros al suroeste de Ciudad Hidalgo, a las 03:32 horas y a 15 kilómetros de profundidad; y el más fuerte de esa serie, de magnitud 4.8, a 76 kilómetros al suroeste de Tonalá, a la 01:59 horas y con una profundidad de solo 4 kilómetros. Esa combinación de magnitudes parecidas pero profundidades muy distintas es justamente lo que hace que cada temblor se sienta de manera diferente, y por eso los reportes insisten en dar no solo la magnitud, sino también dónde y a qué profundidad ocurrió.\n\nDetrás de esos números hay una explicación de fondo que la propia cobertura repasa: México está ubicado en una zona sísmica porque debajo del territorio nacional se encuentran cinco placas tectónicas, la del Caribe, la de Norteamérica, la del Pacífico, la de Rivera y la de Cocos. La interacción constante entre ellas ubica al país en una zona de alta sismicidad, algo que los habitantes del sur conocen bien y que explica por qué estados como Oaxaca y Chiapas aparecen una y otra vez en los reportes. También se recordó qué pasa después de un movimiento considerable: las rocas cercanas a la zona de ruptura quedan sometidas a un proceso de reacomodo y durante ese periodo se producen las réplicas, movimientos de menor magnitud que el evento principal que pueden registrarse minutos, días e incluso años después, en cantidades que van desde unos cuantos hasta cientos, según las características del sismo y de la zona afectada.\n\nPara detectarlos se usan sismógrafos o acelerógrafos, que registran el movimiento del suelo provocado por las ondas sísmicas. En ese esfuerzo, la Red Sísmica Mexicana amplía el monitoreo con 58 nuevas estaciones, 38 a cargo del Servicio Sismológico Nacional del Instituto de Geofísica y 20 de la Unidad de Instrumentación Sísmica del Instituto de Ingeniería, para que jornadas como la del 12 de diciembre, con temblores entre Oaxaca, Chiapas y Sinaloa, queden registradas con la mayor precisión posible."
+    "resumen": "La tierra no dio tregua durante el sábado 12 de diciembre y Oaxaca volvió a aparecer en el mapa sísmico del país. El movimiento que encabezó el seguimiento en vivo fue un sismo de magnitud 4.1 localizado a 97 kilómetros al sureste de Salina Cruz, registrado a las 23:07 horas, con una latitud de 15.45, una longitud de -94.70 y una profundidad de 17 kilómetros. No fue un hecho aislado: a lo largo de la jornada, el Servicio Sismológico Nacional mantuvo el monitoreo en tiempo real de la actividad en todo el territorio, actualizando magnitud, profundidad y zona de epicentro de cada evento, en una cobertura minuto a minuto que fue sumando temblores en distintas regiones, sobre todo en el sureste. En las actualizaciones difundidas no se detallaron afectaciones, y el foco estuvo puesto en seguir la actividad sísmica tal como se iba registrando.\n\nLa lista del día ayuda a entender por qué el sur concentró la atención. Antes del sismo de Salina Cruz, a las 19:44:38 se registró otro movimiento de magnitud 4.1 a 62 kilómetros al noroeste de Cintalapa, Chiapas, aunque mucho más profundo, a 147 kilómetros. Poco antes, a las 19:20:53, un sismo de magnitud 4.3 tuvo su epicentro a 92 kilómetros al suroeste de Ahome, Sinaloa, con una profundidad de apenas 10 kilómetros, recordando que la actividad no se limitó a una sola zona del país. Ya en la madrugada, Chiapas había acumulado varios registros: uno de magnitud 4.0 a 12 kilómetros al norte de Arriaga, a las 03:47 horas y con 121 kilómetros de profundidad; otro de magnitud 4.0 a 75 kilómetros al suroeste de Ciudad Hidalgo, a las 03:32 horas y a 15 kilómetros de profundidad; y el más fuerte de esa serie, de magnitud 4.8, a 76 kilómetros al suroeste de Tonalá, a la 01:59 horas y con una profundidad de solo 4 kilómetros. Esa combinación de magnitudes parecidas pero profundidades muy distintas es justamente lo que hace que cada temblor se sienta de manera diferente, y por eso los reportes insisten en dar no solo la magnitud, sino también dónde y a qué profundidad ocurrió.\n\nDetrás de esos números hay una explicación de fondo que la propia cobertura repasa: México está ubicado en una zona sísmica porque debajo del territorio nacional se encuentran cinco placas tectónicas, la del Caribe, la de Norteamérica, la del Pacífico, la de Rivera y la de Cocos. La interacción constante entre ellas ubica al país en una zona de alta sismicidad, algo que los habitantes del sur conocen bien y que explica por qué estados como Oaxaca y Chiapas aparecen una y otra vez en los reportes. También se recordó qué pasa después de un movimiento considerable: las rocas cercanas a la zona de ruptura quedan sometidas a un proceso de reacomodo y durante ese periodo se producen las réplicas, movimientos de menor magnitud que el evento principal que pueden registrarse minutos, días e incluso años después, en cantidades que van desde unos cuantos hasta cientos, según las características del sismo y de la zona afectada.\n\nPara detectarlos se usan sismógrafos o acelerógrafos, que registran el movimiento del suelo provocado por las ondas sísmicas. En ese esfuerzo, la Red Sísmica Mexicana amplía el monitoreo con 58 nuevas estaciones, 38 a cargo del Servicio Sismológico Nacional del Instituto de Geofísica y 20 de la Unidad de Instrumentación Sísmica del Instituto de Ingeniería, para que jornadas como la del 12 de diciembre, con temblores entre Oaxaca, Chiapas y Sinaloa, queden registradas con la mayor precisión posible.",
+    "resumen_en": "The earth did not give truce on Saturday, December 12 and Oaxaca once again appeared on the seismic map of the country. The movement leading the live monitoring was an earthquake of magnitude 4.1 located 97 km south-east of Salina Cruz, registered at 23: 07 hours with a latitude of 15.45, a length of -94.70 and a depth of 17 km. It was not an isolated fact: throughout the day, the National Sismological Service maintained real-time monitoring of activity throughout the Territory, updating magnitude, depth and area of epicentre of each event, at a minute-to-minute coverage that was summing up tremors in different regions, especially in the south-east. The published updates have been without details and the focus was placed on following seismic activity as currently occurring.\n\nThe list of the day helps to understand why South focused attention. Before the earthquake of Salina Cruz, at 19: 44: 38 another movement of magnitude 4.1 62 km north-west of Cintalapa, Chiapas, but far deeper, 147 km. Shortly before, at 19: 20: 53, an earthquake of magnitude 4.3 had its epicentre 92 km south-west of Ahome, Sinaloa, with a depth of barely 10 km, recalling that activity was not limited to a single area of the country. At dawn, Chiapas had accumulated several searches: one magnitude 4.0 to 12 km north of Arriaga at 3: 47 and with 121 km of depth, another magnitude 4.0 to 75 km south-west of Ciudad Hidalgo at 3: 32 and 15 km of depth and the strongest of that range magnitude 4.8, 76 km south-west of Tonala at 01: 59 and with a depth of only 4 km. That combination of similar magnitude but very different depths is just what makes each tremor feel different, and that's why report insists on giving not only magnitude but also where and at what depth happened.\n\nBehind these numbers there's an explanation of background that the cover itself goes through: Mexico is situated in a seismic area because under the national territory are five tectonic plates, that of the Caribbean, that of North America, that of the Pacific, that of Rivera and that of Cocos. The constant interplay between them puts the country in an area of high seismic status, something that South inhabitants know well and explain why states such as Oaxaca and Chiapas appear again and again in the reports. It was also remembered what happens after a considerable movement: the rocks close to the breakup area are undergoing a re-comodation and during that period there are repeated movements of less magnitude than the main event that can be recorded minutes, days and even years later, in quantity ranging from a few to hundreds, depending on the characteristics of the earthquake and the affected area.\n\nSeismographs or accelerologists are used to detect them and they record the movement of the ground caused by seismic waves. In this effort, the Mexican seismic network expands monitoring with 58 new stations, 38 by the National seismic service of the Institute of Geophysical and 20 by the seismic instrumentation unit of the Institute of Engineering, so that sessions such as that of December 12 with tremors between Oaxaca, Chiapas and Sinaloa will be registered with as high accuracy as possible."
   },
   {
     "title": "FGR catea residencia de 30 millones de pesos de Michelle Núñez, exalcaldesa de Valle de Bravo, por presunto desvío de recursos",
@@ -1823,7 +2500,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/EGRWEMCTFBC3RAD4VJ6PLNJHZM.jpg?auth=5d4f0985c5cf78ade8c1892042cf3af6b0b3542006547bf9eb30aaca0a2deb13&smart=true&width=1920&height=1080",
     "title_en": "FGR caters 30 million pesos residence by Michelle Núñez, former mayor of Valle de Bravo, for alleged diversion of resources",
     "summary_en": "The care undertaken by FGR and Marina forms part of an investigation into alleged irregularities in handling more than 40 mdp public resources",
-    "resumen": "La casa de una exalcaldesa, valuada en unos 30 millones de pesos, se convirtió en el nuevo escenario de una investigación federal que no deja de crecer. La Fiscalía General de la República cateó la residencia de Michelle Núñez Ponce, exalcaldesa de Valle de Bravo, Estado de México, como parte de una indagatoria por presuntos actos de corrupción y posibles irregularidades en el manejo de recursos públicos durante su administración municipal. La diligencia fue encabezada por personal de la Fiscalía Especializada en Materia de Combate a la Corrupción, con apoyo de elementos de la Secretaría de Marina,, que resguardaron el perímetro del inmueble. La propiedad se encuentra en la comunidad de Acatitlán, una zona residencial de Valle de Bravo, y el cateo quedó registrado en la carpeta de investigación FED/FEMCC-MEX/0000454/2026, abierta por posibles irregularidades en la aplicación de recursos federales durante su gobierno. No se ha informado sobre aseguramientos ni nuevas órdenes de aprehensión.\n\nEl origen de esta línea federal está en una denuncia presentada por la Auditoría Superior de la Federación ante la Fiscalía, por posibles irregularidades en el manejo de 40.7 millones de pesos correspondientes al Fondo de Aportaciones para la Infraestructura Social Municipal durante el ejercicio fiscal 2024. De acuerdo con los reportes sobre las observaciones de la auditoría, el municipio habría tenido dificultades para acreditar el destino de los recursos federales revisados, entre ellos los relacionados con obras de infraestructura, pavimentación y espacios deportivos. La investigación busca determinar si ese destino puede comprobarse y quiénes serían los posibles responsables. El cateo de la residencia representa una nueva diligencia dentro de esa indagatoria, que se desarrolla de manera independiente de los procedimientos penales que Núñez Ponce enfrenta ante las autoridades mexiquenses, de modo que la exfuncionaria suma ahora un frente federal al que ya tenía abierto en el Estado de México.\n\nEse frente estatal es, por sí solo, considerable. El cateo se realizó después de la detención de Michelle Núñez Ponce, ocurrida el pasado 2 de diciembre como parte de la Operación Enjambre, la estrategia de autoridades federales y estatales contra servidores públicos presuntamente relacionados con actividades delictivas. La exalcaldesa enfrenta dos procesos penales en el Estado de México, uno por extorsión agravada y otro por secuestro exprés con fines de extorsión, ambos relacionados con investigaciones de la Fiscalía General de Justicia del Estado de México. En el primer expediente se investigan presuntas exigencias económicas a comerciantes de Valle de Bravo a cambio de permitirles mantener abiertos sus establecimientos y continuar con sus actividades; uno de los casos corresponde a la denuncia de un propietario de una tlapalería, quien habría señalado que recibió amenazas y exigencias de dinero de manera periódica, además de pagos relacionados con la venta de materiales. La defensa ha cuestionado los elementos presentados por el Ministerio Público.\n\nEste mismo sábado 12 de diciembre, un juez determinó vincularla a proceso por su probable participación en el delito de secuestro exprés con fines de extorsión, por lo que deberá permanecer en prisión preventiva justificada en el penal de Santiaguito, en Almoloya de Juárez. El caso, por hechos de enero de 2026, se relaciona con una extrabajadora de La Tomasa que habría sido presionada para reclutar mujeres para reuniones de presuntos integrantes de La Nueva Familia Michoacana y amenazada ante su negativa; el juez dio tres meses para la investigación complementaria. Con ello, la exfuncionaria suma dos vinculaciones a proceso por delitos del fuero común, mientras la investigación federal por el presunto desvío de recursos públicos abre otro frente judicial. Núñez Ponce llegó a la presidencia municipal de Valle de Bravo para el periodo 2022-2024 y después obtuvo la reelección para gobernar durante 2025-2027, postulada por Morena en alianza con otros partidos, pero su segundo mandato quedó interrumpido tras su captura en el marco de la Operación Enjambre. Las investigaciones federales y estatales continúan mientras ella permanece en prisión."
+    "resumen": "La casa de una exalcaldesa, valuada en unos 30 millones de pesos, se convirtió en el nuevo escenario de una investigación federal que no deja de crecer. La Fiscalía General de la República cateó la residencia de Michelle Núñez Ponce, exalcaldesa de Valle de Bravo, Estado de México, como parte de una indagatoria por presuntos actos de corrupción y posibles irregularidades en el manejo de recursos públicos durante su administración municipal. La diligencia fue encabezada por personal de la Fiscalía Especializada en Materia de Combate a la Corrupción, con apoyo de elementos de la Secretaría de Marina,, que resguardaron el perímetro del inmueble. La propiedad se encuentra en la comunidad de Acatitlán, una zona residencial de Valle de Bravo, y el cateo quedó registrado en la carpeta de investigación FED/FEMCC-MEX/0000454/2026, abierta por posibles irregularidades en la aplicación de recursos federales durante su gobierno. No se ha informado sobre aseguramientos ni nuevas órdenes de aprehensión.\n\nEl origen de esta línea federal está en una denuncia presentada por la Auditoría Superior de la Federación ante la Fiscalía, por posibles irregularidades en el manejo de 40.7 millones de pesos correspondientes al Fondo de Aportaciones para la Infraestructura Social Municipal durante el ejercicio fiscal 2024. De acuerdo con los reportes sobre las observaciones de la auditoría, el municipio habría tenido dificultades para acreditar el destino de los recursos federales revisados, entre ellos los relacionados con obras de infraestructura, pavimentación y espacios deportivos. La investigación busca determinar si ese destino puede comprobarse y quiénes serían los posibles responsables. El cateo de la residencia representa una nueva diligencia dentro de esa indagatoria, que se desarrolla de manera independiente de los procedimientos penales que Núñez Ponce enfrenta ante las autoridades mexiquenses, de modo que la exfuncionaria suma ahora un frente federal al que ya tenía abierto en el Estado de México.\n\nEse frente estatal es, por sí solo, considerable. El cateo se realizó después de la detención de Michelle Núñez Ponce, ocurrida el pasado 2 de diciembre como parte de la Operación Enjambre, la estrategia de autoridades federales y estatales contra servidores públicos presuntamente relacionados con actividades delictivas. La exalcaldesa enfrenta dos procesos penales en el Estado de México, uno por extorsión agravada y otro por secuestro exprés con fines de extorsión, ambos relacionados con investigaciones de la Fiscalía General de Justicia del Estado de México. En el primer expediente se investigan presuntas exigencias económicas a comerciantes de Valle de Bravo a cambio de permitirles mantener abiertos sus establecimientos y continuar con sus actividades; uno de los casos corresponde a la denuncia de un propietario de una tlapalería, quien habría señalado que recibió amenazas y exigencias de dinero de manera periódica, además de pagos relacionados con la venta de materiales. La defensa ha cuestionado los elementos presentados por el Ministerio Público.\n\nEste mismo sábado 12 de diciembre, un juez determinó vincularla a proceso por su probable participación en el delito de secuestro exprés con fines de extorsión, por lo que deberá permanecer en prisión preventiva justificada en el penal de Santiaguito, en Almoloya de Juárez. El caso, por hechos de enero de 2026, se relaciona con una extrabajadora de La Tomasa que habría sido presionada para reclutar mujeres para reuniones de presuntos integrantes de La Nueva Familia Michoacana y amenazada ante su negativa; el juez dio tres meses para la investigación complementaria. Con ello, la exfuncionaria suma dos vinculaciones a proceso por delitos del fuero común, mientras la investigación federal por el presunto desvío de recursos públicos abre otro frente judicial. Núñez Ponce llegó a la presidencia municipal de Valle de Bravo para el periodo 2022-2024 y después obtuvo la reelección para gobernar durante 2025-2027, postulada por Morena en alianza con otros partidos, pero su segundo mandato quedó interrumpido tras su captura en el marco de la Operación Enjambre. Las investigaciones federales y estatales continúan mientras ella permanece en prisión.",
+    "resumen_en": "The house of an ex-mayor, valued at about 30 million pesos, became the new stage of an ever growing federal research. The Office of the Prosecutor-General catered for the residence of Michelle Núñez Ponce, former mayor of Valle de Bravo, Mexico, as part of an inquiry into alleged acts of corruption and potential irregularities in the management of public resources during his local administration. The procedure was headed by personnel from the Special Prosecutor's Office with the support of elements from the Marina Secretariat, who guarded the perimeter of the property. The property is found in the community of Acattitlan, a residential area of Valle de Bravo, and the catereo was registered with FED / FEMCC-MEX / 0000454 / 2026, open for potential irregularities in applying federal resources during his government. No information has been received about assurances and new orders for apprehension.\n\nThe source of this federal line is a complaint submitted by the Federation's Supreme Audit to the Public Prosecutor's Office about potential irregularities with respect to the handling of 40.7 million pesos from the Municipal Social Infrastructure Contributions Fund during fiscal year 2024. According to reports about the findings of the audit, the municipality had difficulties attesting to the destination of revised federal resources, including those related to infrastructure works, paving and sports spaces. The research aims to determine whether that destination can be checked and who will be responsible. The catereo of the residence represents a new care within that inquiry, that takes place independently of the criminal proceedings that Núñez Ponce faces with the Mexican authorities, so that the former civil service now adds up a federal front that was already open to them in Mexico.\n\nThat state front alone is considerable. The search was conducted after Michelle Núñez Ponce's arrest, last December 2 as part of Operation Enjambre, the strategy of federal and state authorities against public servants allegedly related to crime activity. The former mayor challenges two criminal proceedings in the State of Mexico, one for aggravated extortion and another for purport kidnapping for extortion purposes, both related to investigations by the Public Prosecutor's Office of the State of Mexico. The first file investigated alleged economic challenges to traders from Valle de Bravo in exchange for enabling them to keep their establishments open and continue with their activities. One of the cases relates to a complaint from an owner of a tlapaleria, who allegedly stated that they received regular threats and money demands as well as payments related to the sale of materials. The defence has questioned the elements put forward by the Public Prosecutor's Office.\n\nThat same Saturday, 12 December, a judge decided to link her to prosecution for his probable participation in the crime of purport kidnapping for extortion and should be held in justifiable pretrial detention at the Santiaguito prison in Almoloya de Juárez. The case, by January 2026, relates to a former worker from La Tomasa who had been pressurized to recruit women for meetings of suspected members of La Nueva Familia Michoacana and threatened with his refusal and gave his judge three months for his supplementary investigation. Thus, the former civil service adds up to two links to prosecution for common law offences while the federal investigation for the alleged diversion of public remedies opens another judicial front. Núñez ponce became president of Valle de Bravo for the 2022-2024 period and later obtained re-election to govern for 2025-2027, posited by Bruna in partnership with other parties, but his second term was suspended after his capture under Operation Enjambre. The federal and state investigations continue while she remains in prison."
   },
   {
     "title": "Caen 4 de la “Gente del Miguelito” en Michoacán; les aseguran armamento y equipo táctico",
@@ -1834,7 +2512,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-12 22:51",
     "image": "https://www.eluniversal.com.mx/resizer/v2/B757E6KLSZHNBFFDQ2TNC7MWFQ.jpeg?auth=a942f620b9181c53caa866f6fc949ae536a9750c5bb477db4d4a759a290c261a&smart=true&width=500",
     "title_en": "They fall 4 from Michoacan's \"Miguelito People\" and secure them with arms and tactical equipment",
-    "resumen": "Cuatro presuntos integrantes de la “Gente del Miguelito” cayeron en Michoacán, donde les aseguraron armamento y equipo táctico."
+    "resumen": "Cuatro presuntos integrantes de la “Gente del Miguelito” cayeron en Michoacán, donde les aseguraron armamento y equipo táctico.",
+    "resumen_en": "Four suspected members of the \"Miguelito People\" fell to Michoacan, where they were assured with arms and tactical equipment."
   },
   {
     "title": "La Suprema Corte activa la Inteligencia Artificial para agilizar la impartición de justicia: así se usará",
@@ -1846,7 +2525,8 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/4UYLXWFP5NEEBKWJCYHDJGCV6Y.jpg?auth=bddb1a1f3f2e6e42424b854762fde33432fc15e9e40ed501acf0049df5db5239&smart=true&width=1920&height=1080",
     "title_en": "The Supreme Court activates artificial intelligence to expedite the conduct of justice: this will be used",
     "summary_en": "The digital resource uses human transcripts and review to facilitate viewing of video discussions",
-    "resumen": "La Suprema Corte echó a andar la inteligencia artificial para agilizar la justicia, con transcripciones y revisión humana que facilitan consultar los videos de las discusiones."
+    "resumen": "La Suprema Corte echó a andar la inteligencia artificial para agilizar la justicia, con transcripciones y revisión humana que facilitan consultar los videos de las discusiones.",
+    "resumen_en": "The Supreme Court put up artificial intelligence to expedite justice with transcripts and human review that make it easier to consult the videos of the discussions."
   },
   {
     "title": "Prepárese antes de salir: Este es el pronóstico del clima en Bahía de Banderas este 13 de diciembre",
@@ -1858,377 +2538,7 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/CTM3ELFPRFFPZKHWJYQSE5AIMY.png?auth=caca8f0337dfee135c34970be02efc69018c8bcad9ae2bfab25373f77c0c4955&smart=true&width=1920&height=1080",
     "title_en": "Prepare before you leave: That's the climate forecast in Banderas Bay this December 13th",
     "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
-    "resumen": "Antes de salir este 13 de diciembre en Bahía de Banderas, revisa el pronóstico del clima para planear tu día."
-  },
-  {
-    "title": "Previsión meteorológica del clima en Ecatepec para este domingo 13 de diciembre",
-    "summary": "Debido a su localización, que le dan una gran variedad de climas, México es uno de los países con mayor biodiversidad y es hogar de al menos 12% de las especies del mundo",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/prevision-meteorologica-del-clima-en-ecatepec-para-este-domingo-13-de-diciembre/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-12 22:32",
-    "image": "https://www.infobae.com/resizer/v2/EF3WBKTHZBAGBNSXBDBXDBHDJM.png?auth=19c8f114c5902958a9bc39c6dec74d95956a01c04c9bba6641e5e1fa92d52b3d&smart=true&width=1920&height=1080",
-    "title_en": "Weather prediction of climate at Ecatepec for this Sunday, December 13th",
-    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
-    "resumen": "Así pinta el clima en Ecatepec este domingo 13 de diciembre: checa la previsión meteorológica antes de salir."
-  },
-  {
-    "title": "Prepárese antes de salir: Este es el pronóstico del clima en Monterrey este 13 de diciembre",
-    "summary": "Debido a su localización, que le dan una gran variedad de climas, México es uno de los países con mayor biodiversidad y es hogar de al menos 12% de las especies del mundo",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/preparese-antes-de-salir-este-es-el-pronostico-del-clima-en-monterrey-este-13-de-diciembre/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-12 22:31",
-    "image": "https://www.infobae.com/resizer/v2/H3VVX23BAFAUXMSL4DO4PCCFAY.png?auth=388ad03c4736ab179f6fda5d75c8dd8efbaa7960a4c8984c3c355ab7bd08aab2&smart=true&width=1920&height=1080",
-    "title_en": "Prepare to leave: That's the climate forecast in Monterrey this December 13",
-    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
-    "resumen": "Monterrey, prepárate: este es el pronóstico del clima para este 13 de diciembre antes de salir de casa."
-  },
-  {
-    "title": "Prepárese antes de salir: Este es el pronóstico del clima en Mazatlán este 13 de diciembre",
-    "summary": "La temperatura más baja registrada en el país fue la del 27 de diciembre de 1997, cuando el termómetro descendió hasta los -25 grados",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/preparese-antes-de-salir-este-es-el-pronostico-del-clima-en-mazatlan-este-13-de-diciembre/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-12 22:19",
-    "image": "https://www.infobae.com/resizer/v2/2VYP3KJI6BGJVGWJCFTKQMXERA.png?auth=bf376385f6266df344da972bd79b33ce7f8735c8892903cd25edd8061f7d88b0&smart=true&width=1920&height=1080",
-    "title_en": "Be ready before you leave: That's the climate forecast in Mazatlan this December 13th.",
-    "summary_en": "The lowest temperature in the country was that of 27 December 1997, as the thermometer declined to -25 degrees",
-    "resumen": "Si vas a salir en Mazatlán este 13 de diciembre, primero revisa el pronóstico del clima para el puerto."
-  },
-  {
-    "title": "Clima en Culiacán Rosales: conoce el pronóstico y prepárate antes de salir",
-    "summary": "Debido a su ubicación geográfica, que le dan una gran variedad de climas, México es uno de los países con mayor biodiversidad y es hogar de al menos 12% de las especies del mundo",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/clima-en-culiacan-rosales-conoce-el-pronostico-y-preparate-antes-de-salir/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-12 22:18",
-    "image": "https://www.infobae.com/resizer/v2/LKSZU72PPFBCNCTAN3EYUOSYGY.png?auth=29194d3058a3a50b319665d1a0255e537b3615c5182dc01a963d82465b089c6b&smart=true&width=1920&height=1080",
-    "title_en": "Climate at Culiacan Rosales: Know your prognosis and get ready before you leave",
-    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
-    "resumen": "Conoce cómo estará el clima en Culiacán Rosales y prepárate antes de salir con el pronóstico del día."
-  },
-  {
-    "title": "Acapulco de Juárez: el pronóstico del tiempo para este 13 de diciembre",
-    "summary": "La temperatura más baja registrada en el territorio mexicano fue la del 27 de diciembre de 1997, cuando el termómetro descendió hasta los -25 grados",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/acapulco-de-juarez-el-pronostico-del-tiempo-para-este-13-de-diciembre/",
-    "category": "Nación",
-    "date": "2026-12-12 22:18",
-    "image": "https://www.infobae.com/resizer/v2/HRPQWVLYDZG3RKI4YHN7MIO6NA.png?auth=cbfc7aa98d13ded8124e8165fc74a0c5a64081e0d8e97701ad20e042517e51fe&smart=true&width=1920&height=1080",
-    "title_en": "Acapulco de Juárez: the weather forecast for this December 13",
-    "summary_en": "The lowest recorded temperature in the Mexican territory was that of December 27, 1997, as the thermometer declined to the -25 degrees.",
-    "resumen": "Este es el pronóstico del tiempo para Acapulco de Juárez este 13 de diciembre, para que planees tu jornada en el puerto."
-  },
-  {
-    "title": "Conoce el clima de este 13 de diciembre en Mérida",
-    "summary": "La temperatura más baja registrada en el territorio mexicano fue la del 27 de diciembre de 1997, cuando el termómetro descendió hasta los -25 grados",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/conoce-el-clima-de-este-13-de-diciembre-en-merida/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-12 22:18",
-    "image": "https://www.infobae.com/resizer/v2/IBCQMKDY7RBY5IOO7CIQIBRRCE.png?auth=1537d0bef91f48fd7045e1465362a121f7836c6138d83a18462c989bfe8cdd1a&smart=true&width=1920&height=1080",
-    "title_en": "Know the climate of this December 13th at Mérida",
-    "summary_en": "The lowest recorded temperature in the Mexican territory was that of December 27, 1997, as the thermometer declined to the -25 degrees.",
-    "resumen": "Entérate de cómo estará el clima en Mérida este 13 de diciembre antes de organizar tu día."
-  },
-  {
-    "title": "Pronóstico del clima en Puebla de Zaragoza este 13 de diciembre: temperatura, lluvias y viento",
-    "summary": "Debido a su localización, que le dan una gran variedad de climas, México es uno de los países con mayor biodiversidad y es hogar de al menos 12% de las especies del mundo",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/pronostico-del-clima-en-puebla-de-zaragoza-este-13-de-diciembre-temperatura-lluvias-y-viento/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-12 22:17",
-    "image": "https://www.infobae.com/resizer/v2/UMVB6YJHXREWLMURQ2RN6TI5RE.png?auth=889b2f921b01b0ff085938147cfa6ce1539245ffcb91bcd737724b868ac057d7&smart=true&width=1920&height=1080",
-    "title_en": "Climate Proof at Puebla de Zaragoza this December 13th: temperature, rain and wind",
-    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
-    "resumen": "Temperatura, lluvias y viento: así viene el clima en Puebla de Zaragoza este 13 de diciembre."
-  },
-  {
-    "title": "Prepárese antes de salir: Este es el pronóstico del clima en Tijuana este 13 de diciembre",
-    "summary": "Debido a su localización, que le dan una gran variedad de climas, México es uno de los países con mayor biodiversidad y es hogar de al menos 12% de las especies del mundo",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/preparese-antes-de-salir-este-es-el-pronostico-del-clima-en-tijuana-este-13-de-diciembre/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-12 22:17",
-    "image": "https://www.infobae.com/resizer/v2/34EAZEPS2RHHVDCVTGRIMPTNVA.png?auth=b11bcef2ef67c5bc32a5f912818c308b6c339bd6f3a663b55d05f24133866889&smart=true&width=1920&height=1080",
-    "title_en": "Be ready before you leave: That's the climate forecast in Tijuana this December 13th.",
-    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
-    "resumen": "Antes de salir en Tijuana este 13 de diciembre, échale un ojo al pronóstico del clima."
-  },
-  {
-    "title": "Prepárese antes de salir: Este es el pronóstico del clima en Guadalajara este 13 de diciembre",
-    "summary": "La temperatura más alta registrada en el país fue la del 6 de julio de 1966, cuando el termómetro subió hasta los 58.5 grados",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/preparese-antes-de-salir-este-es-el-pronostico-del-clima-en-guadalajara-este-13-de-diciembre/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-12 22:17",
-    "image": "https://www.infobae.com/resizer/v2/XG4EEZY7KFDJ5P4XDCLRDTVO7A.png?auth=2a3a7e2229c1f9a683d25a19cef44de10d03e24342af007f8ae59726cca7d421&smart=true&width=1920&height=1080",
-    "title_en": "Be ready before you leave: That's the climate forecast in Guadalajara this December 13th.",
-    "summary_en": "The highest temperature in the country was that of 6 July 1966, as the thermometer increased to 58.5 degrees",
-    "resumen": "Guadalajara, prepárate antes de salir: este es el pronóstico del clima para este 13 de diciembre."
-  },
-  {
-    "title": "Clima en Cancún: pronóstico de lluvias y ráfagas de viento",
-    "summary": "Debido a su localización, que le dan una gran variedad de climas, México es uno de los países con mayor biodiversidad y es hogar de al menos 12% de las especies del mundo",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/clima-en-cancun-pronostico-de-lluvias-y-rafagas-de-viento/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-12 22:16",
-    "image": "https://www.infobae.com/resizer/v2/6DZTHOW5SJCOXA6LVI4FXRMRDA.png?auth=e6940630f11354f40218612183ec1fd02d73dad51a01d5775030cbfb81834e23&smart=true&width=1920&height=1080",
-    "title_en": "Climate at Cancún: Projected rain and wind bursts",
-    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
-    "resumen": "Cancún se prepara para una jornada con lluvias y rachas de viento, según el pronóstico del clima para el destino."
-  },
-  {
-    "title": "Conoce el clima de este 13 de diciembre en Ciudad de México",
-    "summary": "La temperatura más baja registrada en el país fue la del 27 de diciembre de 1997, cuando el termómetro descendió hasta los -25 grados",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/conoce-el-clima-de-este-13-de-diciembre-en-ciudad-de-mexico/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-12 22:16",
-    "image": "https://www.infobae.com/resizer/v2/BL6S5FU2BJHTFBPJWBWVN5GIZA.jpg?auth=1c70213a6f293763a5c82a4df439b2a0bb890829730d084c3e21326e9b1609a0&smart=true&width=1456&height=816",
-    "title_en": "Know about this December 13th climate in Mexico City",
-    "summary_en": "The lowest temperature in the country was that of 27 December 1997, as the thermometer declined to -25 degrees",
-    "resumen": "Así pinta el tiempo este 13 de diciembre en la Ciudad de México: conoce el pronóstico antes de salir."
-  },
-  {
-    "title": "Morena designa coordinadores para Gustavo A. Madero, Iztapalapa, Azcapotzalco y Tlalpan; definen perfiles con encuesta",
-    "summary": "Fueron designadas las actuales alcaldesas de Iztapalapa, Aleida Alavez, y Tlalpan, Gabriela Osorio",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/metropoli/morena-designa-coordinadores-para-gustavo-a-madero-iztapalapa-azcapotzalco-y-tlalpan-definen-perfiles-con-encuesta/",
-    "category": "Nación",
-    "date": "2026-12-12 22:14",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/MHZVY44IEFAD5CQ6BGRURUEWLU.jpg?auth=7886cc775adbf887def74149a099f8bbd018c8ecc7ec72969cd22a147dc7f963&smart=true&width=500",
-    "title_en": "Brunette appoints coordinators for Gustavo A. Madero, Iztapalapa, Azcapotzalco and Tlalpan and defines profiles with survey",
-    "summary_en": "The currently elected mayors of Iztapalapa, Aleida Alaquez and Tlalpan, Gabriela OSorio",
-    "resumen": "Morena ya tiene coordinadores en Gustavo A. Madero, Iztapalapa, Azcapotzalco y Tlalpan, definidos por encuesta, entre ellos las alcaldesas Aleida Alavez y Gabriela Osorio."
-  },
-  {
-    "title": "EN VIVO | Seguridad, narcotráfico y crimen en México hoy sábado 12 de diciembre: Vinculan a proceso a Michelle Núñez por secuestro exprés",
-    "summary": "Sigue las noticias más destacadas sobre narcotráfico y seguridad en tiempo real en Infobae México",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/12/en-vivo-seguridad-narcotrafico-y-crimen-en-mexico-hoy-viernes-12-de-diciembre-asf-pide-congelar-cuentas-bancarias-de-ruben-rocha-moya-y-samuel-garcia/",
-    "category": "Seguridad",
-    "date": "2026-12-12 22:08",
-    "image": "https://www.infobae.com/resizer/v2/7NDQ6B6IXFCKJKEWHSO2W3VH5E.jpg?auth=5b624690bdcf9fc2f269e6098e171ba8f51c52ce56bc2ab9fdd063cea5ca3d59&smart=true&width=1920&height=1280",
-    "summary_en": "Following the most outstanding news about drug trafficking and real-time security in Infobae Mexico",
-    "title_en": "EN VIVO) 124; Security, drug and crime in Mexico today Saturday 12 December: Michelle Núñez brought to trial for an explicit kidnapping",
-    "resumen": "La jornada de seguridad de este sábado 12 de diciembre estuvo marcada por la incautación de cerca de media tonelada de metanfetamina en Sinaloa, en medio de las noticias de narcotráfico y crimen en el país."
-  },
-  {
-    "title": "Bloqueos, accidentes y manifestaciones hoy sábado 12 de diciembre: Continúa cerrada la circulación en Calzada de Guadalupe",
-    "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/12/bloqueos-accidentes-y-manifestaciones-hoy-sabado-12-de-diciembre/",
-    "category": "Nación",
-    "date": "2026-12-12 22:00",
-    "image": "https://www.infobae.com/resizer/v2/NVFKQLZQCFHIZBDBFZ2NMBDDBY.jpg?auth=18610bab68e1bd2b2bb8b586807310ace9b4a9d1c8ab46d7dc91338be6e637de&smart=true&width=1920&height=1080",
-    "summary_en": "Keep up with real-time information about occurring in the Valle de México",
-    "title_en": "Blocks, accidents and events today Saturday 12 December: The traffic at Calzada de Guadalupe remains closed",
-    "resumen": "Bloqueos, accidentes y manifestaciones marcan este sábado 12 de diciembre en CDMX y Edomex: revisa en tiempo real las vialidades afectadas."
-  },
-  {
-    "title": "David Faitelson afirma que Chivas lo vetó de la final; cuestiona a Amaury Vergara",
-    "summary": "El periodista deportivo lamentó que el Rebaño no le permitiera el acceso al inmueble rojiblanco luego de que criticara fuertemente que el partido fuera exclusivo de Amazon Prime",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/david-faitelson-afirma-que-chivas-lo-veto-de-la-final-en-el-estadio-akron-cuestiona-a-amaury-vergara/",
-    "category": "Deportes",
-    "date": "2026-12-12 21:51",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/OKSFMEVKF5EW3LMG65DUGROYIE.jpg?auth=0a5d58b0694c50a3bbbd486169f32c5c03d477fecc88e8ea490e3ca23e11dda4&smart=true&width=500",
-    "title_en": "David Faielson claims that Chivas vetoed him from the final and challenges Amury Vergara",
-    "summary_en": "The sports journalist regretted that Rebaño did not allow him to have access to the Rojiblanca building after his strongly criticize that the party was an exclusive Amazon Prime",
-    "resumen": "David Faitelson aseguró que Chivas le negó el acceso a la final tras criticar que el partido fuera exclusivo de Amazon Prime, y cuestionó a Amaury Vergara."
-  },
-  {
-    "title": "EN VIVO | Clima CDMX y resto de México hoy sábado 12 de diciembre: frente frío 11 se aleja del país",
-    "summary": "Consulta en tiempo real actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en el país",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/12/en-vivo-clima-cdmx-y-resto-de-mexico-hoy-sabado-12-de-diciembre-frente-frio-11-se-aleja-del-pais/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-12 21:48",
-    "image": "https://www.infobae.com/resizer/v2/P7PAFOBLEBAHRJ5P4IVKYNYVJE.jpg?auth=15a0746793fc49d31d590a421af5048c0ce9b66e943fe67e103289e2376a136c&smart=true&width=1920&height=1080",
-    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country",
-    "title_en": "EN VIVO) 124; Climate CDMX and the rest of Mexico today Saturday 12 December: cold front 11 moves from the country",
-    "resumen": "El frente frío 11 se aleja del país: sigue en vivo las actualizaciones y alertas del clima en la CDMX y el resto de México."
-  },
-  {
-    "title": "Banxico alerta sobre más problemas para Pemex en 2027: sin recursos para nuevos proyectos en minería petrolera",
-    "summary": "El Banco Central dio cuenta sobre una nueva problemática financiera que enfrenta la empresa pública del Estado",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/banxico-alerta-sobre-mas-problemas-para-pemex-en-2027-sin-recursos-para-nuevos-proyectos-en-mineria-petrolera/",
-    "category": "Economía",
-    "date": "2026-12-12 21:39",
-    "image": "https://www.infobae.com/resizer/v2/6UFOVDPODRHFHIFZ54TV4UMA4I.jpg?auth=b9044fa5a9776256f26f9d9aa5a0925c17da49e17ffdbef17cc8cd28728b48ec&smart=true&width=1920&height=1080",
-    "title_en": "Banxico warns about more problems for pemex in 2027: with no resources for new oil mining projects",
-    "summary_en": "The Central Bank reported on a new financial problem faced by public state enterprise",
-    "resumen": "Banxico advirtió de más apuros financieros para Pemex en 2027, sin recursos para nuevos proyectos de minería petrolera."
-  },
-  {
-    "title": "Concamin expresa sorpresa por investigación comercial de EEUU y respalda a Sheinbaum en defensa de México",
-    "summary": "El desacuerdo anunciado por la administración de Donald Trump se difundió días antes de que se lleve a cabo la reunión del G20",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/concamin-expresa-sorpresa-por-investigacion-comercial-de-eeuu-y-respalda-a-sheinbaum-en-defensa-de-mexico/",
-    "category": "Ciencia",
-    "date": "2026-12-12 21:26",
-    "image": "https://www.infobae.com/resizer/v2/PAKJC6ZQHNBTNMD6PUYNLRD4CM.png?auth=aea0b9e06fdc91bd42f22cf48327faf9bae1aee896613a7cf3929a74a64585b1&smart=true&width=2752&height=1536",
-    "title_en": "Contemann expressed surprise at U.S. commercial research and supported Sheinbaum in defense of Mexico",
-    "summary_en": "The disagreement announced by Donald Trump's administration was spread days before the G20 meeting",
-    "resumen": "La Concamin se dijo sorprendida por la investigación comercial de Estados Unidos, anunciada días antes de la reunión del G20, y respaldó a Sheinbaum en la defensa de México."
-  },
-  {
-    "title": "Ángel Villacampa afirma que América ofrecerá su \"mejor versión\" en la vuelta de la semifinal; valora nivel de Pumas",
-    "summary": "El director técnico español habló luego del primer Clásico Capitalino de la antesala de la final del Apertura 2026 y señaló que las Águilas tendrán que ser mejores en el Estadio Banorte",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/angel-villacampa-afirma-que-america-ofrecera-su-mejor-version-en-la-vuelta-de-la-semifinal-valora-nivel-de-pumas/",
-    "category": "Deportes",
-    "date": "2026-12-12 21:18",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/B5NSEMFQAJFGPC5OXWO4ZOL3AY.jpg?auth=50a5d375536177cc2b8ceb6a97a7fa7117e7105532a777d6f34e6b751bbf311f&smart=true&width=500",
-    "title_en": "Ángel Villacampa claims that America will offer its \"best version\" at the turn of the semifinal and values the level of Pumas",
-    "summary_en": "The Spanish technical director spoke after the first Captain Classic at the end of the 2026 Opening and stated that the eagles will have to be better at Banorte Stadium",
-    "resumen": "Ángel Villacampa prometió la mejor versión del América en la vuelta de la semifinal ante Pumas, al que valoró tras el primer Clásico Capitalino."
-  },
-  {
-    "title": "Rayadas clasifica a la Final del Apertura 2026; espera a Pumas o al América",
-    "summary": "Monterrey se impuso a Chivas en el Estadio BBVA",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/resultado-rayadas-vs-chivas-semifinal-de-vuelta-apertura-2026/",
-    "category": "Deportes",
-    "date": "2026-12-12 21:16",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/MGXKRCWZMFDI3L64VH3UCQXBA4.jpg?auth=912227e87e5a8deb9d720db4c380075503bad1a133994b00f4a6bcdec342265a&smart=true&width=500",
-    "title_en": "Rayadas classifies at the Final of the 2026 Opening and expects Pumas or America",
-    "summary_en": "Monterrey set Chivas at BBVA Stadium",
-    "resumen": "Rayadas se impuso a Chivas en el Estadio BBVA y clasificó a la Final del Apertura 2026, donde espera a Pumas o al América."
-  },
-  {
-    "title": "Liberan a herrero chiapaneco acusado de huachicol en Veracruz; su familia denuncia robo de identidad",
-    "summary": "El juez desechó el proceso contra Rodolfo Hernández por falta de pruebas, explicó su esposa en entrevista con este medio",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/estados/liberan-a-herrero-chiapaneco-acusado-de-huachicol-en-veracruz-su-familia-denuncia-robo-de-identidad/",
-    "category": "Estados",
-    "date": "2026-12-12 21:07",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/DUXNVKKXNNE3ZEQTJTN5BRVGIU.jpg?auth=ae4e10e185b56d86dd4bbb29610cec6ffa953ae5bbbc483b2ce1fca5b69cf719&smart=true&width=500",
-    "title_en": "Chiapaneco blacksmith released accused of Huachicol in Veracruz, his family denouncing identity theft",
-    "summary_en": "The judge dismissed the proceedings against Rodolfo Hernández for lack of evidence, his wife explained in an interview with this media",
-    "resumen": "Un juez desechó por falta de pruebas el proceso por huachicol contra el herrero chiapaneco Rodolfo Hernández en Veracruz, cuya familia denuncia robo de identidad."
-  },
-  {
-    "title": "Detienen a cuatro miembros de la “Gente del Miguelito” en Arteaga, Michoacán, y aseguran arsenal con artefactos explosivos",
-    "summary": "Reportes periodísticos relacionan al jefe de esa célula, identificado como “El Miguelito”, con Los Caballeros Templarios",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/detienen-a-cuatro-miembros-de-la-gente-del-miguelito-en-arteaga-michoacan-y-aseguran-arsenal-con-artefactos-explosivos/",
-    "category": "Estados",
-    "date": "2026-12-12 21:05",
-    "image": "https://www.infobae.com/resizer/v2/FWQ5KS2X3ZCCFINWQYWXUCZMM4.jpg?auth=fdae3a4f52939afbe4434bc7c084aace49a32c431e67122593514582aaf39d47&smart=true&width=1920&height=1080",
-    "title_en": "They detain four members of the \"Miguelito People\" at Arteaga, Michoacan and secure an arsenal with explosive devices",
-    "summary_en": "Journalist reports relate to the head of that cell, identified as \"The Miguelito,\" with The Template Knights",
-    "resumen": "En Arteaga, Michoacán, fueron detenidos cuatro miembros de la Gente del Miguelito y se aseguró un arsenal con artefactos explosivos."
-  },
-  {
-    "title": "Comisiones del Congreso de la CDMX posponen discusión sobre Plan de Desarrollo y ley de rentas; programan sesión para el domingo",
-    "summary": "",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/metropoli/comisiones-del-congreso-de-la-cdmx-posponen-discusion-sobre-plan-de-desarrollo-y-ley-de-rentas-programan-sesion-para-el-domingo/",
-    "category": "Estados",
-    "date": "2026-12-12 20:45",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/AIQI5HYF55BCLBQNNJYC2QZNZA.jpg?auth=07e25f0e69237d7ade369972674c7df299bf607804d6f4d8601908a60d86abd1&smart=true&width=500",
-    "title_en": "CDMX Congress Commissions Postponer Discussion about Development Plan and Income Law and Scheduled Session for Sunday",
-    "resumen": "Las comisiones del Congreso de la CDMX pospusieron la discusión del Plan de Desarrollo y la ley de rentas, y programaron sesión para el domingo."
-  },
-  {
-    "title": "Caen tres de La Unión Tepito, entre ellos un menor en el Centro de la CDMX; chocaron su moto contra una patrulla",
-    "summary": "Tras un cruce de información, descubrieron que uno de los detenidos está relacionado con un intento de homicidio contra un policía",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/metropoli/caen-tres-de-la-union-tepito-entre-ellos-un-menor-en-el-centro-de-la-cdmx-chocaron-su-moto-contra-una-patrulla/",
-    "category": "Seguridad",
-    "date": "2026-12-12 20:41",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/T6ZCCGGJJZCZVKCSBYWY7G7G6E.jpg?auth=084007a047b7fc726b4f138340097b0b15ae0a4c54a53a7dfefc9271e00f3f1c&smart=true&width=500",
-    "title_en": "The Tebito Union's three fall, including a minor at the CDMX Center and his bike was hit by a patrol.",
-    "summary_en": "Following an information crossing, they found that one of the detainees was related to an attempt to murder a police officer",
-    "resumen": "Tres integrantes de La Unión Tepito, entre ellos un menor, fueron detenidos en el Centro de la CDMX tras chocar su moto contra una patrulla; uno estaría ligado a un intento de homicidio contra un policía."
-  },
-  {
-    "title": "Roberto Medina valora que Pumas jugará \"al tú por tú\" con América; sabe que la semifinal de vuelta \"es matar o morir\"",
-    "summary": "El director técnico mexicano aceptó que le hubiera gustado obtener la victoria en el estadio Olímpico Universitario, pero valoró la actitud de sus jugadoras ante las Águilas",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/roberto-medina-valora-que-pumas-jugara-al-tu-por-tu-con-america-sabe-que-la-semifinal-de-vuelta-es-matar-o-morir/",
-    "category": "Deportes",
-    "date": "2026-12-12 20:20",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/43IHYOXFG5DHJCG2OK4BQZYIYI.jpg?auth=4eb3b70ea9b9bc2afcab8f61d6aed2f8bac515a5a4ac6999632f58617d058709&smart=true&width=500",
-    "title_en": "Roberto Medina appreciates that Pumas will play \"you for you\" with America and knows that the semifinal back \"is to kill or die\"",
-    "summary_en": "The Mexican technical director agreed that he would have liked to have earned his victory at the University Olympic stage but appreciated his player's attitude to the Eagles",
-    "resumen": "Roberto Medina valoró que Pumas le jugó al tú por tú al América y advirtió que la semifinal de vuelta es matar o morir."
-  },
-  {
-    "title": "Productores mexicanos cierran filas con Sheinbaum ante tensiones comerciales con Estados Unidos",
-    "summary": "El gobierno de Donald Trump podría aplicar nuevas medidas arancelarias contra México",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/productores-mexicanos-cierran-filas-con-sheinbaum-ante-tensiones-comerciales-con-estados-unidos/",
-    "category": "Política",
-    "date": "2026-12-12 19:54",
-    "image": "https://www.infobae.com/resizer/v2/5EKLTQ6LVZDMPKXGMHCURUVER4.png?auth=425a04d3bbb279cdd707a3e797811f4c3f411763df26fdf03c1d5cc3bbb0f19d&smart=true&width=1408&height=768",
-    "title_en": "Mexican producers close with Sheinbaum with commercial tensions with the U.S.",
-    "summary_en": "Donald Trump's government could apply new tariff measures against Mexico",
-    "resumen": "Productores mexicanos cerraron filas con Sheinbaum ante las tensiones comerciales con Estados Unidos, donde podrían venir nuevas medidas arancelarias."
-  },
-  {
-    "title": "Chivas vs Cruz Azul; ¿Cuánto cuesta la suscripción a Amazon Prime Video para ver la Gran Final del Apertura 2026?",
-    "summary": "El balón rodará este domingo en la Final de Vuelta para definir al campeón del futbol mexicano",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/chivas-vs-cruz-azul-cuanto-cuesta-la-suscripcion-a-amazon-prime-video-para-ver-la-gran-final-del-apertura-2026/",
-    "category": "Deportes",
-    "date": "2026-12-12 19:35",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/YXXBNN4ZSVEITHRP2SXJGBM6YI.jpg?auth=4c102491dbc3edc10132db15324bdd7c6d3b2062446e57e0eaf478a091948137&smart=true&width=500",
-    "title_en": "Chivas vs. Blue Cross: How much does Amazon Prime Video sign up to watch the 2026 Grand Final?",
-    "summary_en": "The ball will be rolling this Sunday at the Final Fancy to define the Mexican football champion",
-    "resumen": "Este domingo se juega la Final de Vuelta entre Chivas y Cruz Azul para definir al campeón del Apertura 2026. Si quieres verla por Amazon Prime Video, aquí te contamos cuánto cuesta la suscripción."
-  },
-  {
-    "title": "Ariadna Montiel responde a Álvarez Máynez: MC terminó con las mismas mañanas del viejo régimen",
-    "summary": "La dirigente nacional de Morena reaccionó a los dichos del líder de Movimiento Ciudadano tras lo ocurrido con Samuel García",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/13/ariadna-montiel-responde-a-alvarez-maynez-mc-termino-con-las-mismas-mananas-del-viejo-regimen/",
-    "category": "Nación",
-    "date": "2026-12-12 19:21",
-    "image": "https://www.infobae.com/resizer/v2/A7E3AGE6RJAPRF4NUMAC5JHPOA.jpg?auth=df6d38f3146c142379aee1d55f1b3365a40bb1e43a5ae2ae8a33cedfa83e04e8&smart=true&width=1920&height=1080",
-    "title_en": "Ariadna Montiel responded to Alvarez Máynez: MC ended with the same mornings as the old regime",
-    "summary_en": "The national leader of Morena responded to the words of the citizen movement leader after what happened with Samuel García",
-    "resumen": "Ariadna Montiel, dirigente nacional de Morena, respondió a Álvarez Máynez tras lo ocurrido con Samuel García. Aseguró que Movimiento Ciudadano terminó recurriendo a las mismas mañas del viejo régimen."
-  },
-  {
-    "title": "Hacienda analiza solicitud de la Auditoría Superior para bloquear cuentas de Samuel García; Rocha está en la lista desde mayo, dice",
-    "summary": "A través de un comunicado, explicó que la incorporación a la Lista de Personas Bloqueadas causa suspensión inmediata de servicios financieros y operaciones",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/cartera/hacienda-analiza-solicitud-de-la-uif-para-bloquear-cuentas-de-samuel-garcia-informa-que-rocha-esta-en-la-lista-desde-mayo/",
-    "category": "Nación",
-    "date": "2026-12-12 18:41",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/C3JV6M7TKVGNVO6GTLK3STMSN4.jpg?auth=265318c864be54fd809e5bc37c02593b77f4cc30bad275ec16790d90b539d5e4&smart=true&width=500",
-    "title_en": "Finance analyzes Superior Audit's request to block Samuel García's accounts; Rocha has been listed since May, says",
-    "summary_en": "Through a statement, she explained that the entry into the list of blocked persons caused an immediate suspension of financial and operations services",
-    "resumen": "Hacienda analiza la solicitud de la Auditoría Superior para bloquear las cuentas de Samuel García y aclaró que Rocha está en esa lista desde mayo. Entrar a la Lista de Personas Bloqueadas implica la suspensión inmediata de servicios financieros y operaciones."
-  },
-  {
-    "title": "EU no prevé acuerdo comercial con México en el G20 e intensifica la presión arancelaria",
-    "summary": "El gobierno mexicano rechazó las acusaciones de Washington sobre sus prácticas manufactureras y mantiene la confianza en alcanzar un entendimiento comercial.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/internacionales/eu-preve-acuerdo-comercial-mexico-g20-e-intensifica-presion-arancelaria-20261212-848679.html",
-    "category": "Política",
-    "date": "2026-12-12 14:27",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/15/6ad177bedef7b.webp",
-    "title_en": "EU does not propose trade agreement with Mexico at G20 and intensifies tariff pressure",
-    "summary_en": "The Mexican government rejected Washington's accusations about its manufacturing practices and remains confident about a commercial understanding.",
-    "resumen": "Washington no anticipa un pacto comercial con México en el G20 y eleva la presión con aranceles, mientras el gobierno mexicano rechaza los señalamientos sobre su manufactura y confía en llegar a un entendimiento."
-  },
-  {
-    "title": "Lo que nos dejó 2026",
-    "summary": "Un año de cambios que redefinieron la agenda económica, política y social de México. En este espacio, especialistas analizan los hechos que marcaron 2026, sus efectos y los retos que dejan para el país rumbo al próximo año.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/videos/dejo-20261212-848678.html",
-    "category": "Economía",
-    "date": "2026-12-12 14:21",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/12/6b1dac9bb3d9c.jpeg",
-    "title_en": "That's what leave us 2026",
-    "summary_en": "A year of changes that re-defined Mexico's economic, political and social agenda. In this area, specialists discuss the events that marked 2026, their impact and challenges that leave the country for next year.",
-    "resumen": "2026 movió la agenda económica, política y social del país, y especialistas repasan qué hechos lo marcaron, qué efectos dejaron y qué retos abren para el año que viene."
+    "resumen": "Antes de salir este 13 de diciembre en Bahía de Banderas, revisa el pronóstico del clima para planear tu día.",
+    "resumen_en": "Before you leave this December 13th at Bahia de Banderas, check the climate forecast to plan your day."
   }
 ];
