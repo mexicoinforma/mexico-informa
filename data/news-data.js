@@ -6,7 +6,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/planes-gratis-en-cdmx-hoy-domingo-13-de-diciembre-pistas-de-hielo-villas-iluminadas-y-posadas-para-toda-la-familia/",
     "category": "Estados",
     "date": "2026-12-13 10:23",
-    "image": "https://www.infobae.com/resizer/v2/4IHCICO3EZHRDPDE6NPAXOEWZQ.png?auth=da58a3be0282fbbea6dcf994829e3c3b618f161ef645e3d6b471200fa33b6297&smart=true&width=1536&height=1024"
+    "image": "https://www.infobae.com/resizer/v2/4IHCICO3EZHRDPDE6NPAXOEWZQ.png?auth=da58a3be0282fbbea6dcf994829e3c3b618f161ef645e3d6b471200fa33b6297&smart=true&width=1536&height=1024",
+    "resumen": "Este domingo 13 de diciembre la Ciudad de México ofrece una cartelera gratuita de actividades navideñas para toda la familia, con pistas de hielo, villas iluminadas, posadas y espectáculos repartidos en distintas alcaldías, así que el reto no es encontrar plan, sino elegir por dónde empezar. En el norte, la alcaldía Gustavo A. Madero instaló dos pistas sin costo: la primera está en la explanada de la demarcación, en 5 de Febrero esquina con Vicente Villada, en la colonia La Villa, con sesiones de 30 minutos y préstamo de patines incluido, abierta todos los días de 13:00 a 22:00 horas y a unos minutos caminando de la estación La Villa-Basílica de la Línea 6 del Metro. La segunda es el Parque Edén Juventino Rosas, en Cuautepec, con una pista de alrededor de 910 metros cuadrados, considerada la más grande del norte de la ciudad y con personal de apoyo para quienes se suben al hielo por primera vez; abre de martes a domingo de 10:00 a 20:00 horas, con último acceso a las 19:30, cierra los lunes y se llega en el Cablebús Línea 1 desde Indios Verdes hasta Cuautepec, para caminar después unos ocho minutos.\n\nEn el sur oriente, el Bosque de Tláhuac alberga la Pista de Hielo Paz y Bienestar, que reabrió esta temporada tras trabajos de remodelación, con acceso libre y patines prestados sin costo de martes a domingo de 11:00 a 19:00 horas; la estación más cercana es Olivos, de la Línea 12, desde donde se toma transporte local hasta la entrada del bosque. En las tres sedes el requisito es sencillo: llegar con calcetines largos y pantalón largo para poder usar los patines prestados. Para quienes prefieren pasear entre luces, la Glorieta de Insurgentes, en Cuauhtémoc, mantiene su Villa Navideña hasta el 8 de enero de 2027, organizada por la Secretaría de Seguridad Ciudadana y el Sistema de Transporte Colectivo Metro, con árbol de Navidad, un nacimiento monumental y un túnel fotográfico de tres metros de altura y diez de profundidad. Dentro de la villa, la Brigada de Vigilancia Animal instaló un módulo de adopción de perros y gatos, y los módulos recreativos de la Policía Bancaria e Industrial y de la Policía Auxiliar completan la oferta, con la estación Insurgentes de la Línea 1 justo debajo de la glorieta.\n\nEl Complejo Cultural Los Pinos, en la primera sección del Bosque de Chapultepec, suma música a la jornada con dos conciertos gratuitos este domingo: a las 13:00 horas, la Orquesta Escuela Carlos Chávez presenta “Luces de diciembre” en el Salón Adolfo López Mateos, combinando obras de Rossini y Tchaikovsky con música navideña, y a las 16:00 horas la Orquesta Master Show ocupa el Helipuerto con “Los reyes del sabor”, una propuesta de jazz, Big Band y ritmos tropicales bailables bajo la dirección de Ismael Sánchez. El recinto está en Avenida Molino del Rey 252 y se llega desde Los Pinos/Constituyentes del Cablebús o desde Constituyentes, de la Línea 7 del Metro. Y si este fin de semana no alcanza, del 18 al 20 de diciembre el mismo espacio recibirá el festival Posadas en el Bosque, con pastorela, circo, cine, talleres navideños, observación astronómica y conciertos de salsa y cumbia sonidera.\n\nLa fiesta también llega a las 27 Utopías de la capital, que del 5 al 20 de diciembre forman parte del programa Luces de Invierno 2026 con paseos nevados, villas navideñas, nacimientos monumentales y arcos iluminados, todo sin costo, además de más de 60 presentaciones artísticas y culturales con pastorelas, teatro, circo, danza, ensambles corales y música. Diez sedes tienen instalaciones monumentales de piñatas, junto con concursos de piñatas y de cuentos; la red de Iztapalapa concentra 17 de los recintos participantes y los diez restantes se reparten en distintas alcaldías. Con tantas opciones el mismo día, lo práctico es ubicar la pista o la Utopía más cercana y revisar la programación específica de cada recinto antes de salir, para disfrutar el domingo en familia sin gastar y sin cruzar media ciudad."
   },
   {
     "title": "De las cuotas al control comercial: así convirtió La Nueva Familia Michoacana la extorsión en un negocio que alcanzó a gobiernos municipales del Edomex",
@@ -15,7 +16,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/de-las-cuotas-al-control-comercial-asi-convirtio-la-nueva-familia-michoacana-la-extorsion-en-un-negocio-que-alcanzo-a-gobiernos-municipales-del-edomex/",
     "category": "Seguridad",
     "date": "2026-12-13 10:20",
-    "image": "https://www.infobae.com/resizer/v2/SWOS3NFK6FEZRNTAGG5XDRU75U.jpg?auth=34b6c115c1f639a954cbe623933a156aeffa4497cddd80e5db684ff006494e54&smart=true&width=1920&height=1280"
+    "image": "https://www.infobae.com/resizer/v2/SWOS3NFK6FEZRNTAGG5XDRU75U.jpg?auth=34b6c115c1f639a954cbe623933a156aeffa4497cddd80e5db684ff006494e54&smart=true&width=1920&height=1280",
+    "resumen": "Una tortillería abierta por investigadores sirvió para asomarse a un mecanismo que iba mucho más allá del cobro de cuotas. La Fiscalía General de Justicia del Estado de México puso en marcha ese establecimiento para conocer las condiciones que enfrentaban los comerciantes y descubrió que La Nueva Familia Michoacana no solo exigía dinero para dejarlos trabajar, sino que también imponía a quién debían comprarle los insumos: según relató una fuente cercana a las investigaciones, había que comprarles la harina a ellos y por todo cobraban, incluidos los del ayuntamiento. El hallazgo permitió dimensionar un esquema en el que la organización establecía proveedores, restringía el ingreso de mercancías, controlaba el transporte y fijaba precios, de modo que sus ingresos no dependían solo de la extorsión directa, sino también de participar en las ganancias de la venta y distribución de productos. La red alcanzó la construcción, la producción y comercialización de carne, las madererías, las minas de arena y los expendios de huevo, y en municipios del sur mexiquense los comerciantes debían recurrir a establecimientos autorizados o aceptar las condiciones impuestas para seguir abiertos, un entramado que también tocó a líderes sindicales, empresarios y funcionarios municipales.\n\nLa Fiscalía comenzó a documentar la red en noviembre de 2024, buscando establecer cómo y cuánto extorsionaba el grupo, y encontró que el mecanismo permitía ganar en varios momentos de una misma cadena comercial: un comerciante podía pagar cuota para operar, comprar a un proveedor impuesto y cubrir un costo extra por trasladar la mercancía, gastos que terminaban en el precio final para los consumidores. En Malinalco, por ejemplo, no se podía vender cemento si no se adquiría en puntos determinados, y el control de los sindicatos de transporte habría desplazado a transportistas independientes para concentrar los traslados en agrupaciones sometidas a las condiciones de la red. El 21 de julio de 2025, autoridades federales y estatales desplegaron la Operación Liberación en 14 municipios, con 2 mil 866 elementos del Ejército, la Marina, la Guardia Nacional y corporaciones federales y estatales: intervinieron 52 establecimientos presuntamente usados como fuentes de financiamiento —negocios de materiales, ferreterías, minas, ranchos, distribuidoras y expendios de alimentos—, detuvieron a ocho personas y aseguraron mercancías, animales de granja y materiales como cemento, varilla, block y productos cárnicos, en municipios como Valle de Bravo, Malinalco, Texcaltitlán, Tejupilco, Sultepec, Tenancingo, Ixtapan de la Sal y Villa Victoria.\n\nEn Valle de Bravo, las indagatorias condujeron a Eli Jiménez, propietario de una comercializadora señalada como punto de abastecimiento regional, de quien el fiscal José Luis Cervantes explicó que presuntamente obligaba a otros proveedores a comprarle exclusivamente a él; incluso se documentó el caso de un comerciante privado de la libertad para exigirle un pago inicial y un porcentaje semanal de sus ventas, al que se le indicó comunicarse a un número telefónico para adquirir materiales solo en ese negocio. El empresario es padre de Diego Eli Jiménez, entonces regidor de Valle de Bravo, parentesco que por sí mismo no acredita participación del funcionario, pero muestra hasta dónde llegaron las pesquisas. La investigación también alcanzó a la entonces alcaldesa Michelle Núñez Ponce, con testimonios sobre su presunta relación con integrantes del grupo, reuniones organizadas para sus líderes Johnny y José Alfredo Hurtado Olascoaga, “El Pez” y “El Fresa”, y el señalamiento de que habría presionado a una mujer para reclutar jóvenes para fiestas de la organización. Núñez fue detenida el 3 de diciembre de 2026 en una nueva fase de la Operación Enjambre, vinculada a proceso el 9 de diciembre por extorsión agravada y tres días después por probable secuestro exprés con fines de extorsión, y permanece en prisión preventiva. Esa operación, iniciada en noviembre de 2024 contra presuntos vínculos entre funcionarios y grupos criminales, sumó a principios de diciembre de 2026 la detención de 28 personas —diez con señalamientos por presuntos nexos, nueve con La Nueva Familia Michoacana y uno con el Cártel Nuevo Imperio— y acumulaba 88 detenidos en cuatro despliegues en 30 municipios.\n\nLos precios documentados en las investigaciones de 2025 muestran cómo ese control se trasladaba al bolsillo de la gente. En Valle de Bravo, el millar de block con precio de referencia de 9 mil pesos en Toluca se vendía hasta en 20 mil, una diferencia de 122 por ciento; el camión de arena pasaba de 2 mil 600 a 4 mil 450 pesos, la tonelada de varilla de 17 mil 937 a 23 mil 950 pesos, un alza de 33.5 por ciento, y el alambrón costaba 144 por ciento más que en Toluca. En Sultepec, el kilo de pollo llegó a 120 pesos frente a un referente de 50, un aumento de 140 por ciento, y el kilo de carne se elevaba de 170 a 250 pesos, 47 por ciento más. Así, además de las cuotas, imponer proveedores y restringir el transporte permitía pasar parte del costo de la extorsión a quienes compraban alimentos y materiales, convirtiendo una red de cobros en un control sobre la economía cotidiana de comunidades enteras."
   },
   {
     "title": "Damián Alcázar comparte foto desde \"La Chingada\", la quinta del expresidente López Obrador",
@@ -24,7 +26,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/espectaculos/damian-alcazar-comparte-foto-desde-la-chingada-la-quinta-del-expresidenete-lopez-obrador/",
     "category": "Cultura",
     "date": "2026-12-13 10:16",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/EN6BDW4RPREPLGOYJO6NPJFO5Q.png?auth=1ffabb31ee736b7189e651c664fc64840409a29b72e64402d69b1485c17eb955&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/EN6BDW4RPREPLGOYJO6NPJFO5Q.png?auth=1ffabb31ee736b7189e651c664fc64840409a29b72e64402d69b1485c17eb955&smart=true&width=500",
+    "resumen": "Una fotografía bastó para volver a poner en la conversación a uno de los lugares más comentados de la política mexicana reciente. Damián Alcázar compartió una imagen desde \"La Chingada\", la quinta del expresidente Andrés Manuel López Obrador, a donde viajó acompañado de otras personas. La publicación despertó de inmediato la curiosidad de quienes siguen tanto la trayectoria del actor como los movimientos, cada vez más discretos, del exmandatario desde que dejó el poder. Y es que no se trata de un escenario cualquiera: el nombre de la propiedad, su ubicación en Palenque, Chiapas, y la decisión de López Obrador de retirarse ahí al terminar su sexenio convirtieron ese rincón en un símbolo que aparece en la discusión pública cada vez que alguien lo visita o se deja ver cerca de él.\n\nComo contexto general, \"La Chingada\" es el sitio al que López Obrador dijo que se retiraría al concluir su presidencia, con la intención de mantenerse alejado de la vida pública y de la actividad política cotidiana. Desde entonces, su presencia en actos y medios ha sido escasa en comparación con los años en que encabezaba conferencias diarias, por lo que cualquier imagen relacionada con su entorno suele leerse con lupa. Una visita, una fotografía o un mensaje desde la quinta tienden a interpretarse como señales, aunque en sí mismos no confirmen una reunión, una conversación ni algún acuerdo. Esa distancia entre lo que muestra una imagen y lo que el público imagina es, en buena medida, lo que alimenta el interés por publicaciones como la de Alcázar.\n\nEl otro protagonista de la historia también ayuda a entender la repercusión. Damián Alcázar es uno de los actores mexicanos más reconocidos de su generación, con una carrera que abarca cine, teatro y televisión, y papeles muy recordados en películas que ya forman parte de la cultura popular del país. A lo largo de los años, además de su trabajo artístico, ha expresado opiniones sobre asuntos públicos, por lo que su figura suele moverse entre el espectáculo y el debate político. Cuando un personaje así comparte una foto desde un lugar cargado de significado, la imagen deja de ser un simple recuerdo de viaje y se convierte en materia de conversación en redes sociales, donde cada detalle se comenta y se comparte. En la era de las publicaciones instantáneas, además, las fotografías de figuras conocidas funcionan como una ventana breve hacia espacios que el público rara vez ve, y esa mezcla de cercanía y misterio suele multiplicar su alcance mucho más allá del círculo de seguidores del actor.\n\nPor ahora, lo que se sabe es sencillo y conviene no adornarlo de más: el actor estuvo en la quinta, viajó en compañía de otras personas y compartió una fotografía desde ahí. No hay en la información disponible elementos para afirmar con quiénes conversó, cuánto duró la visita o cuál fue su motivo, y cualquier versión que agregue esos datos iría más allá de lo confirmado. Aun así, la escena resume bien el momento que vive el país frente a su expresidente: retirado de la escena diaria, pero todavía capaz de concentrar la atención con solo aparecer en el fondo de una historia. Mientras \"La Chingada\" siga siendo ese lugar mitad refugio y mitad símbolo, cada visita conocida seguirá despertando la misma pregunta entre curiosos y seguidores: qué hay detrás de la foto."
   },
   {
     "title": "México expresa solidaridad con Serbia por las explosiones en Barič y la SRE informa que no hay mexicanos afectados",
@@ -33,7 +36,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/mexico-expresa-solidaridad-con-serbia-por-las-explosiones-en-baric-y-la-sre-informa-que-no-hay-mexicanos-afectados/",
     "category": "Nación",
     "date": "2026-12-13 10:14",
-    "image": "https://www.infobae.com/resizer/v2/EDGEIRYXSVC7XJPWWTIXDOQBQE.JPG?auth=0c11f35e5515b13197bee36a46dae2607d75fe861f1e81d3456983ee1309371f&smart=true&width=5000&height=3333"
+    "image": "https://www.infobae.com/resizer/v2/EDGEIRYXSVC7XJPWWTIXDOQBQE.JPG?auth=0c11f35e5515b13197bee36a46dae2607d75fe861f1e81d3456983ee1309371f&smart=true&width=5000&height=3333",
+    "resumen": "México se sumó este domingo 13 de diciembre a las muestras de solidaridad internacional hacia Serbia tras las explosiones registradas en Barič, una localidad cercana a Belgrado, y la Secretaría de Relaciones Exteriores informó que, hasta el momento, no hay reportes de personas mexicanas afectadas. En un mensaje publicado en su cuenta de X, la cancillería envió condolencias a las familias de las personas fallecidas y deseó una pronta recuperación a quienes resultaron heridos. La Embajada de México en Serbia se mantiene atenta para atender a connacionales en el teléfono +381 69 3300 780 y en un correo electrónico, mientras la dependencia no ha reportado, por ahora, mexicanos lesionados ni fallecidos. La sede diplomática se ubica en la calle Ljutice Bogdana 5, en la zona de Dedinje, en Belgrado, y la cancillería podría actualizar el balance consular si surgen reportes de connacionales en la zona.\n\nLa emergencia comenzó alrededor de las 3:30 horas locales del sábado 12 de diciembre, cuando una serie de explosiones sacudió el complejo de manufactura de defensa Prva Iskra, en Barič, al suroeste de la capital serbia y a unos 29 kilómetros de Belgrado. Las cifras oficiales fueron cambiando conforme avanzaron las horas: los reportes más recientes hablan de al menos 13 personas muertas, frente a las 11 que se mencionaron en las primeras horas, además de al menos 1,772 personas que recibieron atención médica por lesiones asociadas a la explosión y más de 112 que permanecían hospitalizadas. Son números que provienen de reportes de medios internacionales y que todavía pueden actualizarse, por lo que el saldo definitivo dependerá de lo que confirmen las autoridades serbias en las próximas horas.\n\nLa magnitud del desastre obligó a declarar el estado de emergencia en el municipio de Obrenovac, que incluye a Barič, y a ordenar la evacuación de la localidad. Hacia la noche del sábado, cerca del 95 % de sus 6,000 habitantes ya había sido desalojado, y muchos pasaron la noche en escuelas y gimnasios, mientras Serbia decretó tres días de duelo nacional a partir del 13 de diciembre. La Cruz Roja de Serbia informó que muchas de las 2,000 viviendas de las zonas cercanas sufrieron daños; a los residentes se les recomendó no consumir agua del sistema de Obrenovac y usar cubrebocas por la mala calidad del aire, y la empresa Srbijagas suspendió temporalmente el suministro de gas natural en Obrenovac y zonas aledañas como medida de precaución.\n\nLo que todavía no está claro es qué provocó las explosiones. La fiscalía serbia para el crimen organizado investiga el caso junto con la policía y el Ejército, y el ministro de Defensa interino, Bratislav Gašić, afirmó en el sitio que por ahora no se descarta la posibilidad de sabotaje, aunque sin presentar pruebas públicas al respecto; el alcalde de Obrenovac, Milos Pekovic, calificó los hechos como \"muy sospechosos\", pero ninguna de esas versiones ha sido confirmada por una investigación oficial concluida. No es el primer incidente en la instalación: en 2006 una explosión destruyó parte de la fábrica, mató a tres trabajadores e hirió a otros tres, y el complejo también resultó muy dañado durante los bombardeos de la OTAN de 1999. En el plano internacional, la presidenta de la Comisión Europea, Ursula von der Leyen, aseguró que la Unión Europea está en solidaridad y lista para brindar la ayuda que se requiera; el subsecretario de Estado de Estados Unidos, Christopher Landau, expresó condolencias, y Rumania y Bosnia y Herzegovina también manifestaron su apoyo. El mensaje mexicano llega, además, en un año simbólico: en 2026 se cumple el 80.º aniversario del establecimiento de relaciones diplomáticas entre México y Serbia, cuya embajada en Belgrado es también concurrente ante Bosnia y Herzegovina, Montenegro y Macedonia del Norte."
   },
   {
     "title": "Cae a 6.6% la tasa de ocupación infantil no permitida en México; STPS aprueba plan hacia 2030",
@@ -42,7 +46,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/empresas/cae-6-6-tasa-ocupacion-infantil-permitida-mexico-stps-aprueba-plan-20261213-848716.html",
     "category": "Economía",
     "date": "2026-12-13 10:12",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2023/09/28/66e4a58679958.png"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2023/09/28/66e4a58679958.png",
+    "resumen": "Hay cifras que, detrás de un porcentaje aparentemente pequeño, cuentan una historia enorme sobre la infancia en México. La tasa de ocupación infantil no permitida bajó a 6.6% en 2025, frente al 7.5% registrado en 2022, una reducción de 0.9 puntos porcentuales según los resultados de la Encuesta Nacional de Trabajo Infantil 2025, elaborada por el Instituto Nacional de Estadística y Geografía. Los datos fueron revisados durante la cuadragésima tercera sesión ordinaria de la Comisión Intersecretarial para la Prevención y Erradicación del Trabajo Infantil y la Protección de Adolescentes Trabajadores en Edad Permitida en México, el organismo coordinado por la Secretaría del Trabajo y Previsión Social que reúne a distintas instituciones para atender un problema que no se resuelve solo con inspecciones ni solo con campañas: también exige escuela, ingresos familiares, vigilancia en los centros de trabajo y una idea muy clara de qué tareas nunca deberían recaer en una niña o un niño.\n\nLa reunión se celebró el 10 de diciembre de 2026 y sirvió para presentar el balance de acciones realizadas durante el año, además de formalizar la aprobación del Plan de Trabajo 2026-2030 de la comisión. Es decir, no se trató únicamente de celebrar una mejora estadística, sino de fijar una ruta para los próximos años. El dato más incómodo del reporte sigue estando en el campo: el sector agropecuario concentra todavía la mayor proporción de ocupación no permitida en el país. Aun así, también ahí hubo un avance importante, porque esa actividad bajó de 33.0% a 27.7%, una caída de 5.3 puntos porcentuales en el periodo de referencia. La lectura es doble y conviene no perderla de vista: el problema se está reduciendo, pero su centro de gravedad continúa en un sector donde, en términos generales, el trabajo familiar, la estacionalidad de las cosechas y la distancia de las autoridades pueden hacer más difícil detectar y corregir abusos.\n\nPara fortalecer la vigilancia, la dependencia federal capacitó a 421 personas servidoras públicas en la aplicación del Protocolo de Inspección para Prevenir y Erradicar el Trabajo Infantil y Proteger el Trabajo Adolescente en Edad Permitida. En paralelo, impartió una sesión virtual de formación sobre la instalación de comisiones locales, en la que participaron 21 funcionarios provenientes de seis entidades federativas que forman parte de la Red Nacional de Comisiones Locales. Ese detalle territorial importa mucho: las decisiones nacionales solo cambian la realidad si llegan a los municipios, a las comunidades agrícolas y a los lugares donde un menor puede estar trabajando sin que nadie lo registre. También se elaboró material informativo enfocado en el cumplimiento de la norma oficial NOM-038-STPS-2024, se organizó el Diálogo Intergeneracional sobre el Derecho a la Educación en Adolescentes en Edad Permitida para Trabajar y se difundió una campaña de comunicación social en el marco del 12 de junio, Día Mundial contra el Trabajo Infantil.\n\nAl cerrar el balance anual, la autoridad laboral insistió en mantener la articulación entre instituciones para proteger a este sector de la población y refrendó su compromiso con la defensa de los derechos humanos y laborales de la niñez y la adolescencia mexicanas, impulsando el trabajo conjunto para erradicar el trabajo infantil y proteger el trabajo adolescente en edad permitida en todo el territorio nacional. La distinción es clave para entender el fondo del asunto: no se trata de negar que un adolescente pueda trabajar en condiciones permitidas y seguras, sino de impedir que la infancia quede expuesta a ocupaciones que la ley no permite y que pueden comprometer su salud, su educación y su desarrollo. El descenso a 6.6% es una buena noticia, pero también un recordatorio de que todavía queda camino; el plan hacia 2030 será juzgado, al final, no por sus documentos, sino por si esa cifra sigue bajando y por si cada vez menos niñas y niños tienen que cambiar la escuela por el trabajo."
   },
   {
     "title": "Chivas vs Cruz Azul: qué necesita cada equipo para ser campeón y cuál es el criterio de desempate",
@@ -51,7 +56,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/chivas-vs-cruz-azul-que-necesita-cada-equipo-para-ser-campeon-y-cual-es-el-criterio-de-desempate/",
     "category": "Deportes",
     "date": "2026-12-13 10:08",
-    "image": "https://www.infobae.com/resizer/v2/SK43NEB4PNG23LKJE6G4VPTIQ4.jpg?auth=024308a084386237da48bc9994595d0cc880a4a29722e13b43529598ec2eb998&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/SK43NEB4PNG23LKJE6G4VPTIQ4.jpg?auth=024308a084386237da48bc9994595d0cc880a4a29722e13b43529598ec2eb998&smart=true&width=1920&height=1080",
+    "resumen": "La noche promete ser de esas que se quedan grabadas en la memoria de dos aficiones enormes. Chivas y Cruz Azul disputan este domingo 13 de diciembre la final de vuelta del Apertura 2026 en el Estadio Akron, en Zapopan, Jalisco, a partir de las 20:07 horas, tiempo del centro de México, con transmisión por Amazon Prime Video. No es un partido más: en noventa minutos, y quizá en algo más, se define al nuevo campeón del futbol mexicano. La Máquina llega con una ventaja ligera pero valiosísima, porque ganó la ida 2 goles a 1 el jueves pasado en el Estadio Banorte, mientras el Rebaño Sagrado se aferra a su casa, a su gente y a la sensación de que la serie todavía está viva. Un solo gol separa la fiesta cementera de una remontada rojiblanca, y esa distancia mínima convierte cada jugada, cada error y cada decisión en el banquillo en un posible punto de quiebre.\n\nLa ida dejó una historia que explica por qué nadie puede sentirse campeón todavía. Cruz Azul tomó la iniciativa desde el comienzo y buscó imponerse durante gran parte del encuentro, pero fue Guadalajara quien abrió el marcador por medio de José Castillo, que aprovechó una jugada nacida en un saque de banda, llegó al área de Gudiño y terminó con su remate. El golpe pudo haber desordenado a los celestes; en cambio, el equipo dirigido por Joel Huiqui mantuvo la presión pese a la desventaja y encontró la igualdad al minuto 55, cuando Gabriel Toro Fernández definió después de un pase filtrado de Andrés Montaño y una asistencia de Rodolfo Rotondi. La Máquina siguió generando oportunidades en busca de una diferencia mayor y, en un tiro de esquina, Nico Ibáñez anotó de chilena el gol que completó la remontada y dejó el marcador global 2-1. Fue una ventaja construida con paciencia, pero también una advertencia: Chivas ya demostró que puede pegar primero.\n\nCon ese global, las cuentas para la vuelta son claras y conviene tenerlas presentes antes del silbatazo inicial. Cruz Azul necesita empatar, con cualquier marcador, para proclamarse campeón y conseguir el bicampeonato; también le basta, por supuesto, volver a ganar. Guadalajara, en cambio, está obligado a ganar para aspirar al título, pero no cualquier victoria le entrega la copa de inmediato. El cuadro rojiblanco requiere imponerse por dos goles o más para coronarse de forma directa en el tiempo reglamentario. Si el equipo dirigido por Milito gana por un solo gol y empareja la serie, la definición pasará a los tiempos suplementarios y, si persiste la igualdad, a los penales. Aquí está el criterio que muchos aficionados preguntan en cada final: en esta instancia ya no vale la posición en la tabla, así que ningún empate global se resuelve por lo hecho en la fase regular; cualquier igualdad obliga a seguir jugando hasta encontrar un ganador en la cancha.\n\nEse escenario le pone un sabor especial al cierre del torneo. Chivas tendrá a su favor la condición de local y el antecedente de haber mostrado una mejor versión durante la Liguilla cada vez que jugó en casa, un impulso que buscará trasladar a la vuelta frente a su afición. Cruz Azul, por su parte, puede administrar la ventaja, pero sabe que encerrarse demasiado pronto sería invitar a la presión rojiblanca y que un gol tempranero en contra igualaría todo. En términos generales, las finales a doble partido suelen premiar tanto la valentía como la cabeza fría: atacar sin perder el orden, defender sin renunciar a hacer daño. Esta noche, el Akron será testigo de ese equilibrio. Si la Máquina resiste, levantará el título y firmará el bicampeonato; si el Rebaño remonta, la fiesta será local. Y si la serie termina empatada, el campeón se decidirá en el alargue o desde los once pasos, donde ya no hay ventaja que valga."
   },
   {
     "title": "Una nota viral dice que Bonafont, Ciel y Epura son las mejores aguas embotelladas, según Profeco. El problema es que no hay ningún estudio al respecto",
@@ -60,7 +66,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.xataka.com.mx/home/nota-viral-dice-que-bonafont-ciel-epura-mejores-aguas-embotelladas-profeco-problema-que-no-hay-ningun-estudio-al-respecto",
     "category": "Tecnología",
     "date": "2026-12-13 10:07",
-    "image": ""
+    "image": "",
+    "resumen": "Seguro te ha pasado: abres tus redes, ves una publicación que asegura que una autoridad ya analizó las marcas que compras todos los días y que tres de ellas salieron como las mejores, y por un momento sientes que por fin alguien resolvió una duda cotidiana. Eso es justamente lo que ocurre con una nota que circula desde hace algún tiempo y que afirma que la Procuraduría Federal del Consumidor, la Profeco, estudió diversas marcas de agua embotellada y encontró que Bonafont, Ciel y Epura obtuvieron los mejores resultados en pruebas microbiológicas y físico-químicas. Suena convincente, trae nombres conocidos y promete una respuesta sencilla a una pregunta que muchas familias se hacen al llenar el garrafón o elegir una botella. El problema, y es un problema importante, es que no existe ningún documento oficial que respalde esa información. Dicho de otro modo: la afirmación viaja de pantalla en pantalla, pero el estudio que supuestamente la sostiene no aparece.\n\nLa historia se vuelve más interesante cuando uno se pregunta por qué este tipo de publicaciones se comparten tan rápido. El agua no es un producto cualquiera: se bebe a diario, se ofrece a los niños, se lleva al trabajo y forma parte de decisiones de salud que a veces tomamos casi en automático. Cuando una nota promete decirnos cuál es la mejor opción, toca una preocupación real. Además, invocar a la Profeco le da un aire de autoridad, porque en general la gente asocia a esa institución con estudios comparativos y con la defensa de los consumidores frente a productos que no cumplen lo que prometen. Ese prestigio, sin embargo, también puede ser usado como atajo: basta mencionar el nombre de una dependencia conocida para que un mensaje parezca verificado, aunque nadie haya mostrado el documento, la fecha del análisis, las marcas comparadas ni la metodología empleada. Sin esos elementos, lo que queda no es una conclusión comprobable, sino una frase atractiva que se repite.\n\nAquí conviene detenerse en una distinción sencilla pero poderosa: que una nota sea viral no significa que sea verdadera, y que mencione pruebas microbiológicas y físico-químicas no significa que esas pruebas se hayan realizado en los términos que la publicación sugiere. En términos generales, un estudio serio sobre un producto de consumo debería poder rastrearse hasta su fuente: quién lo hizo, cuándo, con qué muestras, bajo qué criterios y dónde se publicaron los resultados completos. También debería permitir distinguir entre cumplir una norma, obtener una buena calificación en un rubro específico y ser declarado, sin más, el mejor entre todos. Son cosas distintas, y mezclarlas puede llevar a conclusiones exageradas. Por eso, antes de cambiar de marca o de recomendar una como ganadora absoluta, vale la pena buscar el documento original en los canales oficiales y revisar si realmente existe, si sigue vigente y si dice lo que la publicación viral asegura que dice. Si el rastro se pierde entre capturas, reenvíos y titulares sin enlace, la señal de alerta ya está ahí.\n\nLa lección de fondo va más allá del agua embotellada. Vivimos rodeados de rankings, listas de mejores y peores, y advertencias que se comparten con buena intención, pero la buena intención no sustituye a la evidencia. Esto no quiere decir que las marcas mencionadas sean buenas o malas, ni que haya que desconfiar de todo lo que se lee en internet; quiere decir, simplemente, que nadie debería dar por hecho un veredicto que la autoridad citada no ha publicado. Mientras no exista un estudio oficial que respalde esa afirmación, lo más honesto es tratarla como lo que es: una nota viral sin sustento comprobable. Y la próxima vez que una publicación prometa revelar, de una vez por todas, cuál es la mejor agua, quizá la pregunta más útil no sea qué marca ganó, sino dónde está el estudio que lo demuestra."
   },
   {
     "title": "Navidad en El Palacio de Hierro: cuatro experiencias que vale la pena vivir en CDMX",
@@ -69,7 +76,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/los-especiales/navidad-palacio-hierro-cuatro-experiencias-vale-pena-vivir-cdmx-20261213-848715.html",
     "category": "Estados",
     "date": "2026-12-13 10:01",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/13/6b1ebe076387a.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/13/6b1ebe076387a.jpeg",
+    "resumen": "Hay planes de diciembre que se disfrutan corriendo, entre compras, pendientes y listas interminables, y hay otros que invitan justamente a lo contrario: bajar el ritmo, mirar las luces con calma y compartir el momento con la familia o los amigos. Esa es la apuesta de El Palacio de Hierro para esta Navidad 2026 en la Ciudad de México, bajo el concepto ¡Por Fin es Navidad!, con cuatro experiencias repartidas entre sus establecimientos de Perisur, Centro y Polanco. La propuesta mezcla una villa navideña con chocolate caliente, un paseo en un pequeño tren, escaparates de fantasía, un árbol adornado con cristales y escenarios pensados para tomarse fotografías. Más que una sola visita, la idea puede leerse como un itinerario que empieza en el sur de la capital, continúa por las calles del Centro Histórico y termina en Polanco, con una personalidad distinta en cada parada y una manera diferente de despertar la ilusión de la temporada.\n\nLa primera parada lleva a Perisur, donde el Mercado de Navidad, disponible hasta el 24 de diciembre, recrea la atmósfera de una villa navideña con el aroma del chocolate caliente, puestos de regalos y luces que acompañan el recorrido. Es un plan para caminar sin prisa, descubrir detalles para regalar y degustar una copa de vino caliente, mientras los niños viven su propia aventura a bordo del Expresso Palacio, un trenecito que añade diversión a la visita. En el centro del mercado, un árbol navideño se convierte en el punto de encuentro para las fotografías familiares, ese lugar donde todos se reúnen antes de seguir paseando. La escena tiene algo de postal: sabores de temporada, niños emocionados y adultos que, por un rato, dejan de pensar en la agenda para compartir una tarde entre amigos o sorprender a los pequeños de la casa. Si la Navidad a veces se siente como una carrera, este mercado propone tratarla como un paseo.\n\nLa segunda experiencia apela a una tradición que muchos capitalinos conocen bien: caminar por el Centro Histórico y detenerse frente a las vitrinas de El Palacio de Hierro Centro. La iluminación dorada de su fachada y los escaparates de temporada ofrecen una postal que reúne arquitectura, diseño y fantasía, y el paseo tiene un atractivo intergeneracional difícil de igualar. Mientras los adultos recuperan recuerdos de su infancia frente a las vitrinas, los niños descubren los detalles de una decoración que estimula su imaginación. La recomendación es sencilla y vale la pena seguirla: dedicar algunos minutos a observar cada escaparate y levantar la mirada hacia la cúpula iluminada del edificio. En una ciudad que en diciembre se mueve a toda velocidad, ese gesto tan simple de detenerse a mirar puede convertirse en el momento más navideño del día, sin necesidad de comprar nada ni de apartar lugar.\n\nEl recorrido cierra en Polanco con dos experiencias que se complementan. Por un lado, Swarovski imprime su sello a la celebración con un árbol que combina destellos, esferas, lazos verdes y el emblemático cisne de la firma, y la visita puede redondearse con una pausa en el Café Swarovski con Nespresso. Por el otro, Christmastown, The Selfie Experience, propone cambiar el papel de espectador por el de protagonista: sus ocho escenarios temáticos, entre ellos uno inspirado en la tradicional galleta de jengibre, permiten interactuar con las ambientaciones, posar frente a la cámara y crear fotografías que difícilmente podrían reproducirse en casa. Es una alternativa para una salida con amigos, una cita en pareja o una sesión fotográfica familiar, estará disponible hasta el 24 de diciembre y su acceso es gratuito, aunque los visitantes deben escanear el código QR ubicado en el lugar, consultar los horarios y reservar un espacio, sujeto a disponibilidad. Al final, la campaña insiste en una idea que atraviesa todo el recorrido: uno de los regalos más preciados de diciembre puede ser, simplemente, el tiempo que compartimos con las personas que queremos."
   },
   {
     "title": "MAJA Sportswear inicia su expansión internacional en Guatemala y apunta a EU en 2027",
@@ -78,7 +86,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/los-especiales/maja-sportswear-inicia-expansion-internacional-guatemala-apunta-eu-20261213-848714.html",
     "category": "Economía",
     "date": "2026-12-13 10:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/13/6b1eae1f85e30.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/13/6b1eae1f85e30.jpeg",
+    "resumen": "Una marca mexicana nacida de la pesca deportiva acaba de dar el paso que muchas empresas sueñan y pocas se atreven a dar tan pronto: salir del país. MAJA Sportswear, firma de ropa outdoor fundada en Sinaloa, inauguró el pasado 10 de diciembre su primera tienda internacional en Ciudad de Guatemala, y ya tiene la mira puesta en un reto todavía mayor, porque contempla ingresar al mercado de Estados Unidos en 2027. El movimiento no llega en un momento de pausa, sino en plena aceleración: la compañía prevé cerrar 2026 con 150 establecimientos en México, un crecimiento de 42.8% respecto a como empezó el año.\n\nLa llegada a Guatemala no fue una ocurrencia de último minuto. Según explicó Sebastián de Nicolás, director de Expansión de la compañía, la incursión en Centroamérica es resultado de más de dos años de investigación de mercado. Antes de abrir una puerta física, MAJA ya vendía prendas a consumidores guatemaltecos mediante su plataforma de comercio electrónico, y esa experiencia le permitió identificar una demanda que ahora busca atender cara a cara. La nueva tienda está en la plaza comercial Deka 14, tiene 280 metros cuadrados en dos plantas y reúne sus colecciones de ropa y accesorios, además de una terraza y el Café Cueva MAJA, un formato que mezcla la compra con espacios de convivencia. La operación incluye también una tienda en línea con cobertura nacional en Guatemala. Y hay una decisión de fondo: replicará su modelo de establecimientos propios, sin distribuidores ni mayoristas, para mantener el control sobre la comercialización y el servicio al cliente.\n\nEse espíritu tiene raíces concretas. La firma inició 2026 con 105 establecimientos y proyecta concluir diciembre con 150, tras sumar 45 aperturas, y la siguiente semana inaugurará una tienda al sur de la Ciudad de México. Apenas en noviembre de 2025 había alcanzado las 100 tiendas, con una sucursal en Cabo San Lucas, Baja California Sur, y presencia en los 32 estados de la República. El contraste con sus orígenes es enorme. José Ignacio de Nicolás, fundador y CEO, recordó que el negocio surgió de su afición por la pesca deportiva y de la necesidad de prendas diseñadas para esa actividad. La empresa recibió su primer embarque en febrero de 2021 y al principio pensaba vender mediante distribuidores; sin embargo, abrir un establecimiento en Galerías Mazatlán, durante la pandemia, modificó el rumbo. El catálogo también se ensanchó: de la pesca y la playa pasó al senderismo, el ciclismo y el athleisure, que combina prendas deportivas con vestimenta cotidiana.\n\nCon esa base, Estados Unidos aparece como el siguiente examen. Parte del posicionamiento de MAJA se ha construido con colaboraciones con figuras del deporte y marcas de actividades al aire libre, entre ellas colecciones con Sergio “Checo” Pérez y con Jeep. También obtuvo exposición internacional orgánica cuando el atleta jamaicano Usain Bolt compartió en redes imágenes de una jornada de pesca con prendas adquiridas en Los Cabos. A eso se suma una alianza con National Geographic, junto al actor mexicano Diego Luna, anunciada en diciembre de 2026 para promover la exploración y el contacto con la naturaleza. Para 2027, la prioridad será su primera tienda en Estados Unidos, donde competirá con compañías especializadas que cuentan con redes internacionales. Todavía no se ha informado en qué ciudad iniciará, cuánto capital destinará ni cuántas tiendas abrirá fuera de México. Por eso Guatemala importa tanto: será su primer referente operativo en el extranjero y permitirá evaluar la aceptación de las colecciones, las ventas y la capacidad de replicar su modelo en otros mercados."
   },
   {
     "title": "SSC rescata a 82 tortugas en empresa de paquetería; investigan su procedencia",
@@ -87,7 +96,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/metropoli/ssc-rescata-a-82-tortugas-en-empresa-de-paqueteria-investigan-su-procedencia/",
     "category": "Salud",
     "date": "2026-12-13 09:57",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/SSQIFX25FZANTKMOHIV3EJWN54.jpg?auth=abd1c7e0b0c1f9dbc20d6c9d6779693e6f2bcd95c48eb9da68c3baa00f57d0eb&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/SSQIFX25FZANTKMOHIV3EJWN54.jpg?auth=abd1c7e0b0c1f9dbc20d6c9d6779693e6f2bcd95c48eb9da68c3baa00f57d0eb&smart=true&width=500",
+    "resumen": "Ochenta y dos tortugas aparecieron donde nadie espera encontrar vida silvestre: dentro de paquetes, en una empresa de paquetería de la alcaldía Venustiano Carranza, en la Ciudad de México. Elementos de la Secretaría de Seguridad Ciudadana rescataron a los ejemplares, que fueron localizados en tres paquetes y presentaban condiciones de salud delicadas, mientras las autoridades investigan su procedencia. La escena, por sí sola, ya dice mucho: animales vivos reducidos a mercancía, encerrados en cajas pensadas para objetos, en medio del flujo cotidiano de envíos que cruza la capital todos los días. Que el hallazgo haya ocurrido en una paquetería también plantea preguntas incómodas sobre cómo se mueve el comercio ilegal de fauna, qué tan fácil resulta esconderlo entre envíos ordinarios y cuántos casos similares podrían pasar inadvertidos si nadie revisa, sospecha o da aviso a tiempo.\n\nPor ahora, lo que se sabe es limitado y conviene no rellenar los huecos con suposiciones. Se trata de 82 ejemplares, localizados en tres paquetes, en una empresa de paquetería ubicada en Venustiano Carranza, y su estado de salud era delicado al momento del rescate. La procedencia está bajo investigación, lo que significa que todavía deberá aclararse de dónde venían, hacia dónde iban y quiénes estaban detrás del envío. Esa parte es clave, porque en este tipo de casos el rescate es apenas el primer paso: sin identificar la ruta y a los responsables, el riesgo es que la misma red vuelva a intentarlo con otros animales, por otra paquetería o por otro camino. También será importante saber qué especie o especies son, si cuentan con protección especial y qué destino les espera tras recibir atención, porque no todos los animales rescatados pueden regresar de inmediato a un hábitat natural, y menos si llegaron debilitados después de un traslado inadecuado.\n\nEl contexto general ayuda a entender por qué un hallazgo así preocupa tanto. En México, como en muchos países, la captura, el transporte y la venta de vida silvestre sin autorización están regulados, y numerosas especies de tortugas enfrentan presiones por la pérdida de hábitat, la contaminación y la extracción para el comercio de mascotas o para otros usos. Las tortugas suelen parecer animales resistentes, capaces de aguantar largos periodos sin comer, pero esa imagen engaña: en un encierro sin ventilación adecuada, sin agua, con temperaturas extremas, hacinadas y sometidas al movimiento de un traslado, pueden deshidratarse, estresarse, lesionarse o enfermar en poco tiempo. Además, cuando se juntan muchos ejemplares en un espacio reducido, cualquier infección puede propagarse con rapidez. Por eso, tras un rescate así, lo habitual en general es una valoración veterinaria, hidratación y cuidados básicos, y un periodo de observación antes de decidir su destino, ya sea en un centro especializado, en un espacio de resguardo o, cuando sea viable y seguro, en su entorno natural.\n\nEste caso también deja una lección sobre la vigilancia cotidiana. Las empresas de paquetería mueven a diario enormes volúmenes de cajas y sobres, y esa normalidad puede convertirse en camuflaje para quienes trafican con animales. Detectar un envío irregular exige protocolos, capacitación del personal y canales claros para reportar sospechas, además de coordinación con autoridades ambientales y de seguridad. Para la ciudadanía, la recomendación general es no comprar fauna silvestre de origen dudoso, no asumir que una tortuga pequeña es un juguete inofensivo y reportar cualquier venta o traslado sospechoso, porque detrás de cada compra puede haber captura ilegal y sufrimiento animal. Mientras la investigación avanza, lo inmediato es que 82 tortugas que viajaban ocultas en tres paquetes ya no siguen hacia un destino desconocido. Su recuperación dependerá de la atención que reciban ahora, y esclarecer su procedencia dirá si este rescate fue un hecho aislado o la punta visible de una red más amplia que opera a plena luz, entre cajas, etiquetas y rutas de reparto."
   },
   {
     "title": "Cancillería descarta mexicanos heridos tras explosión en Serbia; embajada se mantiene alerta",
@@ -96,7 +106,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/cancilleria-descarta-mexicanos-heridos-tras-explosion-en-serbia-embajada-se-mantiene-alerta/",
     "category": "Nación",
     "date": "2026-12-13 09:55",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/LVZLPMP57BCKNMBQXFVARICNXQ.jpg?auth=1bfd3c9701b4a837f931fea0149e6fde1f627fbfafefcaa21e92d87800430214&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/LVZLPMP57BCKNMBQXFVARICNXQ.jpg?auth=1bfd3c9701b4a837f931fea0149e6fde1f627fbfafefcaa21e92d87800430214&smart=true&width=500",
+    "resumen": "La noticia que llega desde Serbia es de esas que, antes que cualquier otra cosa, obligan a hacer una pregunta inmediata en México: ¿hay connacionales entre las personas afectadas? La respuesta oficial, hasta el momento, trae un respiro en medio de una jornada marcada por la tragedia. La Cancillería descartó que haya mexicanos heridos tras la explosión registrada en ese país europeo y confirmó que la embajada de México se mantiene alerta, siguiendo de cerca lo que ocurra y atenta a cualquier reporte que pudiera cambiar el panorama. No es un detalle menor: en situaciones así, la primera información suele ser fragmentaria, las cifras se mueven conforme avanzan las labores de emergencia y las autoridades locales van confirmando identidades, por lo que el seguimiento diplomático se vuelve la vía más confiable para las familias que, desde lejos, esperan saber si algún ser querido que viaja, estudia o vive fuera del país se encuentra bien.\n\nJunto con ese parte de tranquilidad para México, la Secretaría de Relaciones Exteriores expresó su solidaridad con el pueblo serbio y envió condolencias a las familias de las personas fallecidas. Es el gesto que corresponde cuando una comunidad enfrenta una pérdida repentina y violenta: reconocer el dolor ajeno, acompañar aunque sea a la distancia y dejar claro que, más allá de los comunicados, hay una relación entre países que también se mide en estos momentos. Para quienes leen la noticia desde México, el mensaje tiene dos lecturas que conviven sin contradecirse: por un lado, la certeza de que, según la información disponible, ningún mexicano resultó herido; por el otro, la conciencia de que detrás del titular hay familias serbias que hoy enfrentan una ausencia irreparable, y que la empatía no debería depender de la nacionalidad de las víctimas.\n\nQue la embajada se mantenga alerta significa, en términos generales, que la representación diplomática sigue el caso de forma activa: mantiene contacto con las autoridades locales, revisa si aparece algún reporte que involucre a ciudadanos mexicanos y está lista para brindar asistencia consular si alguien la necesita. Ese es, de fondo, el trabajo silencioso de la diplomacia consular en cualquier emergencia en el extranjero, ya sea un accidente, un desastre natural o un hecho violento: verificar, acompañar, orientar a las familias y servir de puente entre dos gobiernos cuando cada minuto cuenta. Por eso, cuando ocurre una tragedia lejos de casa, la recomendación habitual para quienes se encuentran en el país afectado es mantenerse informados por canales oficiales, seguir las indicaciones de las autoridades locales y, ante cualquier duda, acercarse a la representación de su país, que es la instancia encargada de apoyarlos.\n\nPor ahora, el dato central se mantiene firme y es el que más importa para la audiencia mexicana: no hay mexicanos heridos, de acuerdo con la Cancillería. Aun así, la propia condición de alerta de la embajada recuerda que este tipo de historias se siguen escribiendo durante horas, conforme las autoridades serbias avanzan en sus investigaciones y en la atención a las personas afectadas. Mientras tanto, queda la imagen de un país que, desde el otro lado del Atlántico, mira hacia Serbia con preocupación y con respeto, y la de una comunidad internacional que vuelve a comprobar lo frágil que puede ser la normalidad cuando una explosión irrumpe sin aviso. Seguir la información oficial, sin caer en rumores, será clave en las próximas horas tanto para confirmar que la situación de los mexicanos no cambia como para conocer, con la seriedad que merece, el alcance real de lo ocurrido."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy jueves 13 de diciembre: afectaciones en Paseo de la Reforma por carrera ROCK & ROLL",
@@ -106,7 +117,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-13 09:55",
     "image": "https://www.infobae.com/resizer/v2/SMA3I44PSJGPXHZJCTAHIVCSDU.jpg?auth=0be2737ddee523e0a7a91454fa36e305aced8aefed078e27a579f133829da1f1&smart=true&width=1920&height=1080",
-    "summary_en": "Keep up with real-time information about occurring in the Valle de México"
+    "summary_en": "Keep up with real-time information about occurring in the Valle de México",
+    "resumen": "Salir a la calle en la Ciudad de México este 13 de diciembre exige algo más que prender el auto o bajar al andén: exige revisar el mapa antes de dar el primer paso. La jornada viene cargada de afectaciones viales en distintos puntos del Valle de México, entre bloqueos, accidentes y manifestaciones que se van reportando en tiempo real, y a eso se suma un evento que por sí solo basta para reconfigurar la circulación en una de las zonas más transitadas de la capital: la carrera ROCK & ROLL MARATHON CDMX, que arrancó con salida en el Auditorio Nacional y llegada en Campo Marte. El resultado es una mañana en la que Paseo de la Reforma y sus alrededores, normalmente el corazón vial y simbólico de la ciudad, se convierten también en pista para los corredores, mientras miles de automovilistas buscan cómo rodear el circuito sin perder demasiado tiempo.\n\nEl recorrido de la carrera ayuda a entender por qué el impacto se siente en tantos puntos a la vez. La ruta incluye Paseo de la Reforma, Calzada de Chivatito, Monte Elbruz, Calzada Mahatma Gandhi, Fernando Alencastre, Lamartine, Rubén Darío, Molino del Rey, avenida Parque Lira y avenida de los Compositores, un trazo que serpentea entre Chapultepec, Polanco y el área del Auditorio Nacional. Es, en buena medida, el mapa de una de las zonas más emblemáticas de la capital: avenidas anchas, museos, oficinas, hoteles y el bosque urbano más grande de la ciudad, todo conectado por vialidades que a diario cargan con buena parte del tránsito del poniente. Cuando esas calles se cierran o se reducen para dar paso a los participantes, el efecto se propaga como una onda: la circulación se concentra en las rutas vecinas, los tiempos de traslado se alargan y cualquier accidente o manifestación adicional, como los que se han ido reportando durante el día —incluido el cierre de la circulación en Calzada de Guadalupe a la altura de Eje 4 Norte—, termina de complicar un panorama ya de por sí apretado.\n\nFrente a ese escenario, las autoridades recomendaron rutas alternativas para quienes necesiten moverse por la zona: Circuito Interior, avenida Chapultepec, Gutenberg, Presidente Masaryk, Paseo de las Palmas y avenida Constituyentes. Son, en general, los corredores que suelen absorber el tránsito cuando Reforma se cierra por eventos deportivos, marchas o celebraciones, algo que la Ciudad de México conoce bien: la avenida más famosa del país funciona también como su escenario público por excelencia, y cada vez que se llena de corredores, ciclistas o manifestantes, el resto de la red vial tiene que reorganizarse. La recomendación práctica para hoy es la de siempre, pero con más razón: anticipar la salida, revisar los reportes viales en tiempo real antes de elegir ruta, considerar el transporte público cuando sea posible y armarse de paciencia si el destino queda justo en el perímetro de Chapultepec y Polanco.\n\nAl final, la jornada deja una estampa muy capitalina: de un lado, la energía de una carrera que convierte las avenidas en fiesta deportiva y reúne a participantes y espectadores en torno al Auditorio Nacional y Campo Marte; del otro, la rutina de una metrópoli enorme que no se detiene, con sus bloqueos, sus accidentes y sus manifestaciones marcando el ritmo del día en el Valle de México. Para quien tenga que cruzar la ciudad este 13 de diciembre, la información en vivo será su mejor aliada, porque en una urbe de este tamaño el tránsito puede cambiar en cuestión de minutos. Revisar antes de salir, elegir bien la ruta alterna y no subestimar los tiempos de traslado puede ser la diferencia entre llegar a tiempo o quedarse atrapado viendo pasar, desde el auto, a los corredores que hoy se adueñaron de Reforma."
   },
   {
     "title": "¿Suéter, paraguas o lentes de sol?; así estará el clima este domingo en la CDMX",
@@ -115,7 +127,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/metropoli/sueter-paraguas-o-lentes-de-sol-asi-estara-el-clima-este-domingo-en-la-cdmx/",
     "category": "Medio Ambiente",
     "date": "2026-12-13 09:46",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/J34WAAHHLJC5BIXSS34SH2B5GM.jpg?auth=15ae41e0d5ba11925e4d996a64806b778ed4712b10dc848c3e1a66724d1e8a17&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/J34WAAHHLJC5BIXSS34SH2B5GM.jpg?auth=15ae41e0d5ba11925e4d996a64806b778ed4712b10dc848c3e1a66724d1e8a17&smart=true&width=500",
+    "resumen": "¿Con qué salir este domingo en la capital? El pronóstico anticipa una máxima de 23 grados en las próximas 24 horas, así que vale la pena revisar el clima antes de decidir entre suéter, paraguas o lentes de sol."
   },
   {
     "title": "Este es el mensaje que lleva Claudia Sheinbaum a la cumbre del G20",
@@ -124,7 +137,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/mexico/2026/12/13/mensaje-claudia-sheinbaum-cumbre-del-g20-estados-unidos.html",
     "category": "Estados",
     "date": "2026-12-13 09:45",
-    "image": ""
+    "image": "",
+    "resumen": "Claudia Sheinbaum ya tiene listo el mensaje que llevará a los líderes reunidos en Miami para la cumbre del G20. Lo adelantó en su mañanera rumbo a su participación en el foro del 15 y 16 de diciembre."
   },
   {
     "title": "El papa León XIV expresa su preocupación por los efectos de fenómenos meteorológicos en Latinoamérica y el Caribe",
@@ -133,7 +147,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/mundo/2026/12/13/el-papa-leon-xiv-expresa-su-preocupacion-por-los-efectos-de-fenomenos-meteorologicos-en-latinoamerica-y-el-caribe.html",
     "category": "Estados",
     "date": "2026-12-13 09:38",
-    "image": ""
+    "image": "",
+    "resumen": "El papa León XIV encendió las alertas por los fenómenos meteorológicos que golpean a Latinoamérica y el Caribe. Pidió a la Virgen de Guadalupe que proteja a las poblaciones afectadas."
   },
   {
     "title": "Qué hacer en Isla Aguada, el destino de color 'aqua splash' de pantone",
@@ -142,7 +157,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/destinos/que-hacer-en-isla-aguada-el-destino-de-color-aqua-splash-de-pantone/",
     "category": "Estados",
     "date": "2026-12-13 09:27",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/R7QLH33IRBGYZGVXD7W3HJFV2U.png?auth=f24098d7e7d3204ece220c161ab33e80389fd6613cb69eae343fc5372577b304&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/R7QLH33IRBGYZGVXD7W3HJFV2U.png?auth=f24098d7e7d3204ece220c161ab33e80389fd6613cb69eae343fc5372577b304&smart=true&width=500",
+    "resumen": "El color del año tiene su versión natural en Campeche: Isla Aguada deslumbra con tonos 'aqua splash' que parecen salidos de una paleta de Pantone. Un destino para descubrir qué hacer entre sus paisajes."
   },
   {
     "title": "Chivas vs. Cruz Azul EN VIVO HOY: ¿Dónde y a qué hora ver la gran final del Apertura 2026 en Liga MX?",
@@ -151,7 +167,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.elfinanciero.com.mx/deportes/2026/12/13/chivas-vs-cruz-azul-en-vivo-quien-es-campeon-del-apertura-2026-en-la-liga-mx/",
     "category": "Deportes",
     "date": "2026-12-13 09:25",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/IVZY9utLyevbpS9RFGe2v0stFfI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/R6PJ3I7T5ZFCPIHQB4MDYF63LU.jpg"
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/IVZY9utLyevbpS9RFGe2v0stFfI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/R6PJ3I7T5ZFCPIHQB4MDYF63LU.jpg",
+    "resumen": "¡Llegó el día de la gran final! Chivas y Cruz Azul se juegan el título del Apertura 2026 y aquí puedes consultar a qué hora arranca, dónde se juega y cómo verlo por streaming."
   },
   {
     "title": "¿Cuánto dinero se lleva el campeón de la Liga MX? La bolsa económica que se disputan Chivas y Cruz Azul",
@@ -160,7 +177,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.elfinanciero.com.mx/deportes/2026/12/13/cuanto-dinero-gana-el-campeon-de-liga-mx-en-la-final-chivas-vs-cruz-azul/",
     "category": "Deportes",
     "date": "2026-12-13 09:21",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/NwDxOGW8UwYzVu36GcBx25L-pd4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/KIMLOHJ2LZEZPH62EKRN22KZ7Y.jpeg"
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/NwDxOGW8UwYzVu36GcBx25L-pd4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/KIMLOHJ2LZEZPH62EKRN22KZ7Y.jpeg",
+    "resumen": "Además de la gloria, Chivas y Cruz Azul se disputan una jugosa bolsa económica en la final. Esto es lo que se lleva el campeón de la Liga MX, además del trofeo."
   },
   {
     "title": "Zapatistas, colectivos de búsqueda y sindicatos marchan este 19 de diciembre en CDMX: ruta y horario",
@@ -169,7 +187,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/zapatistas-colectivos-de-busqueda-y-sindicatos-marchan-este-19-de-diciembre-en-cdmx-ruta-y-horario/",
     "category": "Estados",
     "date": "2026-12-13 09:16",
-    "image": "https://www.infobae.com/resizer/v2/FENBM3EMWFHUBMFC3NEHTVXFQY.JPG?auth=9cdab1ed1f91770036a9aa16297355841fef209aef72c907f279ce92e0ca998d&smart=true&width=5500&height=3667"
+    "image": "https://www.infobae.com/resizer/v2/FENBM3EMWFHUBMFC3NEHTVXFQY.JPG?auth=9cdab1ed1f91770036a9aa16297355841fef209aef72c907f279ce92e0ca998d&smart=true&width=5500&height=3667",
+    "resumen": "Zapatistas, colectivos de búsqueda, la CNTE y organizaciones sociales saldrán a las calles de la CDMX este 19 de diciembre. La marcha arranca a las 16:00 horas y cerrará en el recinto Samir Flores Soberanes."
   },
   {
     "title": "Horario y canales para ver EN VIVO HOY la final de la Liga MX; Chivas y Cruz Azul definen al campeón",
@@ -178,7 +197,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/deportes/horario-y-canales-para-ver-en-vivo-hoy-la-final-de-la-liga-mx-chivas-y-cruz-azul-definen-al-campeon/",
     "category": "Deportes",
     "date": "2026-12-13 09:15",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/6WYL7QIEYNGZBAYNSQ3CCXEYIU.jpg?auth=6beb6b87478584aa1297e06f52af44f47ef3962fa1b8d28b4b250ebf5c716a1d&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/6WYL7QIEYNGZBAYNSQ3CCXEYIU.jpg?auth=6beb6b87478584aa1297e06f52af44f47ef3962fa1b8d28b4b250ebf5c716a1d&smart=true&width=500",
+    "resumen": "El Rebaño de Gabriel Milito y La Máquina de Joel Huiqui se miden en el estadio Akron por el campeonato del Apertura 2026. Revisa el horario y los canales para no perderte la final en vivo."
   },
   {
     "title": "CANACERO respalda a Sheinbaum ante presión comercial de EEUU y pide reducir aranceles al acero mexicano",
@@ -187,7 +207,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/canacero-respalda-a-sheinbaum-ante-presion-comercial-de-eeuu-y-pide-reducir-aranceles-al-acero-mexicano/",
     "category": "Economía",
     "date": "2026-12-13 09:14",
-    "image": "https://www.infobae.com/resizer/v2/ZGRCRUCA65HCHCWOWPNQ4M7RWE.jpeg?auth=7e811f6284ffca9add2abc2b1ca5ccbd34a1a62d5cab5e110e4f04e53385cc7a&smart=true&width=1600&height=1066"
+    "image": "https://www.infobae.com/resizer/v2/ZGRCRUCA65HCHCWOWPNQ4M7RWE.jpeg?auth=7e811f6284ffca9add2abc2b1ca5ccbd34a1a62d5cab5e110e4f04e53385cc7a&smart=true&width=1600&height=1066",
+    "resumen": "La industria del acero cerró filas con Sheinbaum frente a la presión comercial de Estados Unidos. La CANACERO pide bajar los aranceles al acero mexicano y frenar la triangulación y el exceso de capacidad."
   },
   {
     "title": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 13 de diciembre: FGR catea residencia de Michelle Núñez",
@@ -196,7 +217,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-13-de-diciembre-fgr-catea-residencia-de-michelle-nunez/",
     "category": "Nación",
     "date": "2026-12-13 09:12",
-    "image": "https://www.infobae.com/resizer/v2/PLSB4QAWYRGRVI63CTKMIYM66Q.png?auth=0784e2a1d8d3c7f61af5153892a9ff48b4b650b9cc609a1f0ea3daebc71762a2&smart=true&width=1587&height=885"
+    "image": "https://www.infobae.com/resizer/v2/PLSB4QAWYRGRVI63CTKMIYM66Q.png?auth=0784e2a1d8d3c7f61af5153892a9ff48b4b650b9cc609a1f0ea3daebc71762a2&smart=true&width=1587&height=885",
+    "resumen": "Sigue minuto a minuto lo más importante en seguridad, crimen y narcotráfico en México este 13 de diciembre, incluido el cateo de la FGR a la residencia de Michelle Núñez."
   },
   {
     "title": "Capturan a tres integrantes de Los Tlacos acusados de feminicidio y extorsión en Guerrero",
@@ -205,7 +227,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/capturan-a-tres-integrantes-de-los-tlacos-acusados-de-feminicidio-y-extorsion-en-guerrero/",
     "category": "Seguridad",
     "date": "2026-12-13 09:12",
-    "image": "https://www.infobae.com/resizer/v2/H4BKPHD3DBB7FEZG3IKDZKBQI4.jpg?auth=b88dc94c252b87f965e2a9dd83d42533307121d2606d20a63f48b83de178bdb3&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/H4BKPHD3DBB7FEZG3IKDZKBQI4.jpg?auth=b88dc94c252b87f965e2a9dd83d42533307121d2606d20a63f48b83de178bdb3&smart=true&width=1920&height=1080",
+    "resumen": "Tres integrantes de Los Tlacos cayeron en Guerrero acusados de feminicidio y extorsión. Entre ellos, 'Doña Michel' y 'Junior', señalados por el asesinato de una mujer a la que exigían el dinero de la droga que la obligaban a vender."
   },
   {
     "title": "Temblor hoy en México 13 de diciembre de 2026: se registra sismo de magnitud 4.0 en Chiapas",
@@ -226,7 +249,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.xataka.com.mx/educacion/mexico-quiere-modernizar-sus-escuelas-13-estados-mitad-sigue-internet",
     "category": "Tecnología",
     "date": "2026-12-13 09:01",
-    "image": ""
+    "image": "",
+    "resumen": "México quiere aulas más tecnológicas, pero la realidad va a otro ritmo: en 13 estados más de la mitad de las escuelas sigue sin internet. Oaxaca encabeza el rezago, con 83.19% de sus planteles desconectados."
   },
   {
     "title": "¿Cómo funcionará la nueva Clave Única Catastral en México?",
@@ -235,7 +259,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/econohabitat/funcionara-nueva-clave-unica-catastral-mexico-20261213-848666.html",
     "category": "Economía",
     "date": "2026-12-13 09:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2022/09/15/66e4a1a75457e.png"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2022/09/15/66e4a1a75457e.png",
+    "resumen": "Cada predio en México tendrá una identidad única: la nueva Clave Única Catastral usará un modelo nacional de 29 caracteres. Su adopción empezará en enero de 2027, con un año para migrar los registros actuales."
   },
   {
     "title": "G20 2026: aranceles, inversiones y comercio, ¿qué está en juego para México?",
@@ -244,7 +269,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/politica/g20-2026-aranceles-inversiones-comercio-juego-mexico-20261213-848601.html",
     "category": "Economía",
     "date": "2026-12-13 09:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/11/6b1c36a584521.png"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/11/6b1c36a584521.png",
+    "resumen": "Aranceles, inversiones y comercio: México llega a la cumbre del G20 en Miami con mucho en juego. Mientras los líderes hablan de crecimiento, energía e innovación, el país busca mejores condiciones comerciales con Estados Unidos."
   },
   {
     "title": "CDMX entra en modo decembrino: de las posadas, al teatro de autor y el arte contemporáneo",
@@ -253,7 +279,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/cultura/cdmx-entra-en-modo-decembrino-de-las-posadas-al-teatro-de-autor-y-el-arte-contemporaneo/",
     "category": "Estados",
     "date": "2026-12-13 08:58",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/HA4UZJ3DAFDUHLJAJKMUT42VZ4.png?auth=a088c98ef0b914901daff2e2655b783fa7338ba0ca1bf980458f0a69c74aa901&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/HA4UZJ3DAFDUHLJAJKMUT42VZ4.png?auth=a088c98ef0b914901daff2e2655b783fa7338ba0ca1bf980458f0a69c74aa901&smart=true&width=500",
+    "resumen": "La CDMX ya huele a diciembre: posadas, teatro de autor y arte contemporáneo llenan la agenda. Si aún no tienes plan para los próximos días, estas opciones pueden salvarte."
   },
   {
     "title": "Gobernador Samuel García inaugura Puente La Virgen; obra conecta varios puntos de Monterrey",
@@ -262,7 +289,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/estados/gobernador-samuel-garcia-inaugura-puente-la-virgen-obra-conecta-varios-puntos-de-monterrey/",
     "category": "Estados",
     "date": "2026-12-13 08:56",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/IVH636XQONBIZM2IOQHLJLQSGA.jpeg?auth=0296ff204473c8bfb9e0289e1584f1800df05f39ba7cb73e9e83cc78d5fa58c2&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/IVH636XQONBIZM2IOQHLJLQSGA.jpeg?auth=0296ff204473c8bfb9e0289e1584f1800df05f39ba7cb73e9e83cc78d5fa58c2&smart=true&width=500",
+    "resumen": "Monterrey estrenó el Puente La Virgen, inaugurado por el gobernador Samuel García. La obra, de 258 metros, ofrece un cruce peatonal seguro y accesible sobre el río Santa Catarina."
   },
   {
     "title": "Gemínidas 2026: la lluvia de estrellas que podrá verse esta noche en México",
@@ -271,7 +299,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/geminidas-2026-la-lluvia-de-estrellas-que-podra-verse-esta-noche-en-mexico/",
     "category": "Nación",
     "date": "2026-12-13 08:55",
-    "image": "https://www.infobae.com/resizer/v2/QHXWG4UQWZFM3L4QJZQRUNOGRA.jpg?auth=5af583f4e300abffebc6c0bf6fe5d735e4ce235ac914ec263f4da04c2bf578af&smart=true&width=990&height=556"
+    "image": "https://www.infobae.com/resizer/v2/QHXWG4UQWZFM3L4QJZQRUNOGRA.jpg?auth=5af583f4e300abffebc6c0bf6fe5d735e4ce235ac914ec263f4da04c2bf578af&smart=true&width=990&height=556",
+    "resumen": "Esta noche el cielo se llena de deseos: las Gemínidas alcanzan su pico de actividad entre el 13 y el 14 de diciembre y podrán verse desde México."
   },
   {
     "title": "Sheinbaum viaja a Miami para cumbre del G20; prepara encuentro con mexicanos",
@@ -280,7 +309,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-prepara-encuentro-con-mexicanos-en-miami-llega-bajo-fuerte-dispositivo-de-seguridad/",
     "category": "Política",
     "date": "2026-12-13 08:38",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/ECOSMLDMFJECTLW6GEPG35PQO4.jpg?auth=07deecdf207adb5452ceff182164e8de04e7d31129da4a5cee0ceb4f66e4c9ea&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/ECOSMLDMFJECTLW6GEPG35PQO4.jpg?auth=07deecdf207adb5452ceff182164e8de04e7d31129da4a5cee0ceb4f66e4c9ea&smart=true&width=500",
+    "resumen": "Sheinbaum ya viaja a Miami para la cumbre del G20, donde prepara un encuentro con mexicanos. Busca acuerdos clave con Trump, aunque todavía no se confirma una reunión bilateral."
   },
   {
     "title": "Sheinbaum viaja hoy a Miami para la cumbre del G20: agenda, comitiva y lo que busca México",
@@ -289,7 +319,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/sheinbaum-viaja-hoy-a-miami-para-la-cumbre-del-g20-agenda-comitiva-y-lo-que-busca-mexico/",
     "category": "Política",
     "date": "2026-12-13 08:32",
-    "image": "https://www.infobae.com/resizer/v2/LXCYL2CXF5GH3LKJ2XDQNN2SEE.jpg?auth=d65e0a8135b917a575d5d7d8f1299e89437e988638c62e71a994f6e6b20bdd36&smart=true&width=1920&height=1280"
+    "image": "https://www.infobae.com/resizer/v2/LXCYL2CXF5GH3LKJ2XDQNN2SEE.jpg?auth=d65e0a8135b917a575d5d7d8f1299e89437e988638c62e71a994f6e6b20bdd36&smart=true&width=1920&height=1280",
+    "resumen": "Con Marcelo Ebrard y Roberto Velasco en la comitiva, Sheinbaum viaja hoy a Miami para el G20 en plena negociación arancelaria con Washington. Aún no hay fecha ni hora para su encuentro bilateral con Donald Trump."
   },
   {
     "title": "Escuela de perros guía en México corre riesgo de cerrar; necesitan 5 mdp antes de 2027",
@@ -298,7 +329,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.elfinanciero.com.mx/cdmx/2026/12/13/escuela-de-perros-guia-en-mexico-corre-riesgo-de-cerrar-necesitan-5-mdp-antes-de-2027/",
     "category": "Economía",
     "date": "2026-12-13 08:30",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/I6TYxhkQ1rfdsjKglHYVOiIcnaY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/FOYGIQ5K7JGSPJTWND7WMIZRQU.png"
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/I6TYxhkQ1rfdsjKglHYVOiIcnaY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/FOYGIQ5K7JGSPJTWND7WMIZRQU.png",
+    "resumen": "La primera escuela de perros guía en México está en riesgo de desaparecer. Necesita reunir 5 millones de pesos antes de 2027 para servicios, salarios de entrenadores y el cuidado de los lomitos."
   },
   {
     "title": "Mala noche… ¡No!: Juan Gabriel, María Félix y las anécdotas del programa de Verónica Castro",
@@ -307,7 +339,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/mala-noche-no-juan-gabriel-maria-felix-y-las-anecdotas-del-programa-de-veronica-castro/",
     "category": "Cultura",
     "date": "2026-12-13 08:30",
-    "image": "https://www.infobae.com/resizer/v2/EJHXFC3FEZBLFHGPZ2YJZPFYX4.jpg?auth=8f39f4cc1928094605e8c7bca690251aed3b573dc20e2d277b5fde3107eb7172&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/EJHXFC3FEZBLFHGPZ2YJZPFYX4.jpg?auth=8f39f4cc1928094605e8c7bca690251aed3b573dc20e2d277b5fde3107eb7172&smart=true&width=1920&height=1080",
+    "resumen": "Juan Gabriel, María Félix y noches que hicieron historia: así conquistó en 1988 el programa de Verónica Castro, con entrevistas, música en vivo e invitados inesperados que marcaron la televisión mexicana."
   },
   {
     "title": "Para no caer con otra Marilyn Cote: Así es la regulación de la publicidad en redes sociales para médicos",
@@ -316,7 +349,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.elfinanciero.com.mx/salud/2026/12/13/para-no-caer-con-otra-marilyn-cote-asi-es-la-regulacion-de-la-publicidad-en-redes-sociales-para-medicos/",
     "category": "Tecnología",
     "date": "2026-12-13 08:29",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/okG0MLM9cVQkidS66qdtcl4n-YM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JNEXGRGG4NFU7D33LFWPCVVUHQ.png"
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/okG0MLM9cVQkidS66qdtcl4n-YM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JNEXGRGG4NFU7D33LFWPCVVUHQ.png",
+    "resumen": "Para que no se repita un caso como el de Marilyn Cote, los médicos que se anuncian en redes sociales deben cumplir trámites ante Cofepris. Así funciona la regulación de su publicidad."
   },
   {
     "title": "Agenda cultural HOY domingo 13 de diciembre en CDMX: de Majo Aguilar a Los Panchos Sinfónico, festivales y actividades gratuitas",
@@ -325,7 +359,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/agenda-cultural-hoy-domingo-13-de-diciembre-en-cdmx-de-majo-aguilar-a-los-panchos-sinfonico-festivales-y-actividades-gratuitas/",
     "category": "Estados",
     "date": "2026-12-13 08:24",
-    "image": "https://www.infobae.com/resizer/v2/NLPS6IUCRZALRGIXSHA6VVLPYU.png?auth=7317a570b8f586689ffcdb654f00045c58826c78a35742ded397be12eac218a0&smart=true&width=1536&height=1024"
+    "image": "https://www.infobae.com/resizer/v2/NLPS6IUCRZALRGIXSHA6VVLPYU.png?auth=7317a570b8f586689ffcdb654f00045c58826c78a35742ded397be12eac218a0&smart=true&width=1536&height=1024",
+    "resumen": "De Majo Aguilar a Los Panchos Sinfónico, la CDMX tiene plan para este domingo 13 de diciembre. Música, danza, exposiciones y actividades gratuitas para cerrar el fin de semana."
   },
   {
     "title": "Prevén calor, temperaturas de hasta 37°C y lluvias en Quintana Roo y Yucatán",
@@ -334,7 +369,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/yucatan/2026/12/13/preven-calor-temperaturas-de-hasta-37-c-y-lluvias-en-quintana-roo-y-yucatan.html",
     "category": "Estados",
     "date": "2026-12-13 08:19",
-    "image": ""
+    "image": "",
+    "resumen": "Calor de hasta 37 grados y lluvias en camino para Quintana Roo y Yucatán. Un nuevo frente frío elevará la probabilidad de precipitaciones en los próximos días, con lluvias aisladas desde hoy."
   },
   {
     "title": "Este es el mensaje que lleva Sheinbaum al G20; \"de lo que vive México\", dice",
@@ -343,7 +379,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/este-es-el-mensaje-que-lleva-sheinbaum-al-g20-de-lo-que-vive-mexico-dice/",
     "category": "Nación",
     "date": "2026-12-13 08:13",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/KMO7YGALWFFWXDJPCZIA44AELA.jpg?auth=943f4b5e515da703badfb22d5e9dc1afc56d83cf1b91e4ef25d27a49cc2fdf28&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/KMO7YGALWFFWXDJPCZIA44AELA.jpg?auth=943f4b5e515da703badfb22d5e9dc1afc56d83cf1b91e4ef25d27a49cc2fdf28&smart=true&width=500",
+    "resumen": "'De lo que vive México': con esa frase, Sheinbaum resume el mensaje que llevará al Foro Internacional G20 en Miami, los días 15 y 16 de diciembre."
   },
   {
     "title": "Frente Frío 12 congelará el amanecer del lunes: los 13 estados con heladas de 0 a 5 °C y rachas de viento hoy 13 de diciembre",
@@ -352,7 +389,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/frente-frio-12-congelara-el-amanecer-del-lunes-los-13-estados-con-heladas-de-0-a-5-c-y-rachas-de-viento-hoy-13-de-diciembre/",
     "category": "Estados",
     "date": "2026-12-13 08:10",
-    "image": "https://www.infobae.com/resizer/v2/I3SSOU6LQJGN7NZBMO4ZNXNEDY.png?auth=e1d7bc22085c81489346c4c87680592fa69b9671d754a382dafe88db16ce1b06&smart=true&width=2752&height=1536"
+    "image": "https://www.infobae.com/resizer/v2/I3SSOU6LQJGN7NZBMO4ZNXNEDY.png?auth=e1d7bc22085c81489346c4c87680592fa69b9671d754a382dafe88db16ce1b06&smart=true&width=2752&height=1536",
+    "resumen": "El lunes amanecerá con heladas de 0 a 5 °C en 13 estados por el Frente Frío 12, cuya masa de aire llegará al golfo en la madrugada y dejará un evento de Norte en Tamaulipas y el norte de Veracruz."
   },
   {
     "title": "‘Hoy No Me Puedo Levantar’ regresa a CDMX 20 años después: así fue su emotivo reestreno",
@@ -361,7 +399,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/hoy-no-me-puedo-levantar-regresa-a-cdmx-20-anos-despues-asi-fue-su-emotivo-reestreno/",
     "category": "Estados",
     "date": "2026-12-13 08:05",
-    "image": "https://www.infobae.com/resizer/v2/CN55NIZROZF2NLOCF33A46TTI4.jpeg?auth=d158f6a1d3d2fead667f1f8e3286ca782426e83c37586f0ab93b06f5186c86e7&smart=true&width=1280&height=960"
+    "image": "https://www.infobae.com/resizer/v2/CN55NIZROZF2NLOCF33A46TTI4.jpeg?auth=d158f6a1d3d2fead667f1f8e3286ca782426e83c37586f0ab93b06f5186c86e7&smart=true&width=1280&height=960",
+    "resumen": "Dos décadas después, ‘Hoy No Me Puedo Levantar’ volvió a la CDMX con su elenco original reunido entre lágrimas, aplausos y recuerdos de un fenómeno que marcó al teatro musical mexicano."
   },
   {
     "title": "Agenda deportiva de hoy, 13 de diciembre: partidos y eventos en vivo, horarios y dónde ver en México",
@@ -370,7 +409,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/agenda-deportiva-de-hoy-13-de-diciembre-partidos-y-eventos-en-vivo-horarios-y-donde-ver-en-mexico/",
     "category": "Nación",
     "date": "2026-12-13 08:04",
-    "image": "https://www.infobae.com/resizer/v2/4FEPXDJURBEUBBR5CF3YWX23JY.jpg?auth=985fc6863a150a7cfa60f283d3310db31c6ad57fa90be87ed04f3476af5c23b8&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/4FEPXDJURBEUBBR5CF3YWX23JY.jpg?auth=985fc6863a150a7cfa60f283d3310db31c6ad57fa90be87ed04f3476af5c23b8&smart=true&width=1920&height=1080",
+    "resumen": "La Final del Apertura 2026 entre Chivas y Cruz Azul se roba la agenda deportiva de este domingo 13 de diciembre: aquí los partidos, horarios y dónde verlos en México."
   },
   {
     "title": "7 lugares para festejar Año Nuevo en México",
@@ -379,7 +419,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/destinos/donde-festejar-ano-nuevo-7-opciones-en-mexico/",
     "category": "Estados",
     "date": "2026-12-13 08:03",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/DE73CWZN25B57OID3N5ODJKNSI.jpg?auth=2c1c8882008fbe16a5ace214535c75c42be0911274f71e703e9ff4554e5a79ca&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/DE73CWZN25B57OID3N5ODJKNSI.jpg?auth=2c1c8882008fbe16a5ace214535c75c42be0911274f71e703e9ff4554e5a79ca&smart=true&width=500",
+    "resumen": "¿Playa, bosque, la CDMX o una antigua hacienda? Siete lugares en México para recibir el 2027 con una nochevieja diferente junto a tus personas favoritas."
   },
   {
     "title": "Luces de Invierno 2026: cartelera de conciertos gratuitos en el Zócalo de la CDMX",
@@ -388,7 +429,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/arteseideas/luces-invierno-2026-cartelera-conciertos-gratuitos-zocalo-cdmx-20261213-848711.html",
     "category": "Estados",
     "date": "2026-12-13 08:00",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/03/01/69a510a2eaca6.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/03/01/69a510a2eaca6.jpeg",
+    "resumen": "Majo Aguilar, Ely Guerra, Raymix, La Castañeda y el Mariachi Vargas de Tecalitlán encabezan los 70 artistas de Luces de Invierno 2026, con conciertos gratuitos en el Zócalo capitalino."
   },
   {
     "title": "¿Mejorará la economía en México durante el 2027? Especialistas advierten riesgos por T-MEC y sequías",
@@ -397,7 +439,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/mejorara-la-economia-en-mexico-durante-el-2027-especialistas-advierten-riesgos-por-t-mec-y-sequias/",
     "category": "Economía",
     "date": "2026-12-13 07:58",
-    "image": "https://www.infobae.com/resizer/v2/VPNHXO2XZNDGXBXSDA5EBEZJXI.jpg?auth=fd4094f523bb9197238f9b1b7349ae0e80486e6df29a4eee33ab1f4d68572a99&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/VPNHXO2XZNDGXBXSDA5EBEZJXI.jpg?auth=fd4094f523bb9197238f9b1b7349ae0e80486e6df29a4eee33ab1f4d68572a99&smart=true&width=1920&height=1080",
+    "resumen": "Especialistas de la Universidad de Guadalajara prevén inflación a la baja y más de 60 mil empleos nuevos en el estado en 2027, aunque advierten riesgos por el T-MEC en julio y las sequías."
   },
   {
     "title": "“La mancha de sangre”: la película mexicana censurada que la UNAM rescató después de más de 50 años",
@@ -406,7 +449,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/la-mancha-de-sangre-la-pelicula-mexicana-censurada-que-la-unam-rescato-despues-de-mas-de-50-anos/",
     "category": "Cultura",
     "date": "2026-12-13 07:45",
-    "image": "https://www.infobae.com/resizer/v2/IM2SMO26W5EHBEN6DIDHCR65II.jpg?auth=7c15cdb61bf86e11363bf1bf2e13cfabb9c81fb9d39b0be7bf396124ce5ddac0&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/IM2SMO26W5EHBEN6DIDHCR65II.jpg?auth=7c15cdb61bf86e11363bf1bf2e13cfabb9c81fb9d39b0be7bf396124ce5ddac0&smart=true&width=1920&height=1080",
+    "resumen": "Filmada en 1937 por Adolfo Best Maugard, ‘La mancha de sangre’ fue censurada por hablar de prostitución, vida nocturna y sexualidad femenina; la UNAM la rescató más de 50 años después."
   },
   {
     "title": "Gasolina en Nuevo León: precio de la magna, premium y diésel este domingo 13 de diciembre",
@@ -416,7 +460,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 07:31",
     "image": "https://www.infobae.com/resizer/v2/HAGRJXU5YJFRHJTUKOO3SXEUAU.jpg?auth=611deb3d672514101c91b67ee35d380161841759da01a480cf7cbcee3431172d&smart=true&width=1920&height=1080",
-    "summary_en": "The National Energy Commission (NEC) is the body charged with daily information about the cost of fuel in the country"
+    "summary_en": "The National Energy Commission (NEC) is the body charged with daily information about the cost of fuel in the country",
+    "resumen": "Consulta cuánto cuestan hoy domingo 13 de diciembre la magna, la premium y el diésel en Nuevo León, según los precios que informa a diario la Comisión Nacional de Energía."
   },
   {
     "title": "Mariana Rodríguez y las elecciones de 2027 en Nuevo León: ¿qué dijo Sheinbaum sobre su posible candidatura?",
@@ -425,7 +470,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/politica/mariana-rodriguez-elecciones-2027-nuevo-leon-dijo-sheinbaum-sobre-posible-candidatura-20261213-848394.html",
     "category": "Estados",
     "date": "2026-12-13 07:22",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/10/6b1aae369bae9.png"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/10/6b1aae369bae9.png",
+    "resumen": "Ante una posible candidatura de Mariana Rodríguez en Nuevo León en 2027, Sheinbaum reiteró su rechazo a la sucesión familiar, aunque la prohibición del nepotismo electoral entra en vigor hasta 2030."
   },
   {
     "title": "Navidad 2026: Profeco alerta sobre los errores que debes evitar al comprar regalos y juguetes",
@@ -434,7 +480,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/navidad-2026-profeco-alerta-sobre-los-errores-que-debes-evitar-al-comprar-regalos-y-juguetes/",
     "category": "Nación",
     "date": "2026-12-13 07:15",
-    "image": "https://www.infobae.com/resizer/v2/CZUDCCEUQRBG5C7A2BTZBYSDE4.png?auth=ff0173a71290f3a904f2c855b6edf33c97812c125f55faa3a51206a22d88d8fa&smart=true&width=2752&height=1536"
+    "image": "https://www.infobae.com/resizer/v2/CZUDCCEUQRBG5C7A2BTZBYSDE4.png?auth=ff0173a71290f3a904f2c855b6edf33c97812c125f55faa3a51206a22d88d8fa&smart=true&width=2752&height=1536",
+    "resumen": "La Profeco alerta sobre los errores al comprar regalos y juguetes esta Navidad, porque entre compromisos y festejos la cuesta de enero puede alargarse hasta abril o mayo."
   },
   {
     "title": "Lluvia de estrellas Gemínidas 2026: cuándo, a qué hora y cómo verla desde México",
@@ -443,7 +490,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/arteseideas/lluvia-estrellas-geminidas-2026-hora-verla-mexico-20261213-848175.html",
     "category": "Economía",
     "date": "2026-12-13 07:07",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/09/24/66f29663bebf3.png"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/09/24/66f29663bebf3.png",
+    "resumen": "Las Gemínidas alcanzarán su punto máximo entre el 13 y el 14 de diciembre y podrán verse a simple vista desde México si el cielo está despejado."
   },
   {
     "title": "Clima hoy: Frente frío 12 y heladas de hasta -10 grados en Chihuahua, Durango y Baja California",
@@ -452,7 +500,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/estados/clima-hoy-frente-frio-12-heladas-10-grados-chihuahua-durango-baja-california-20261213-848710.html",
     "category": "Medio Ambiente",
     "date": "2026-12-13 07:04",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/10/6b1b4ece74e35.png"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/10/6b1b4ece74e35.png",
+    "resumen": "El Frente Frío 12 dejará hoy rachas de viento de hasta 70 km/h y heladas de hasta -10 grados en Chihuahua, Durango y Baja California, además de un evento de Norte."
   },
   {
     "title": "Yuri enfrenta falla de sonido en Despecho 2026 y canta a capela “Maldita Primavera” en el Estadio Alfredo Harp Helú",
@@ -461,7 +510,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/yuri-enfrenta-falla-de-sonido-en-despecho-2026-y-canta-a-capela-maldita-primavera-en-el-estadio-alfredo-harp-helu/",
     "category": "Deportes",
     "date": "2026-12-13 07:03",
-    "image": "https://www.infobae.com/resizer/v2/P3OJEUPB4FEIZNYD5DTSCUMVGA.png?auth=7bc3dda0ecb58d811e092e65b0fb61e6ee6eff464dbfde52ae8556e97818bd70&smart=true&width=2752&height=1536"
+    "image": "https://www.infobae.com/resizer/v2/P3OJEUPB4FEIZNYD5DTSCUMVGA.png?auth=7bc3dda0ecb58d811e092e65b0fb61e6ee6eff464dbfde52ae8556e97818bd70&smart=true&width=2752&height=1536",
+    "resumen": "Una falla de sonido interrumpió Despecho 2026 en el Estadio Alfredo Harp Helú, pero Yuri no se detuvo y cantó ‘Maldita Primavera’ a capela ante el público."
   },
   {
     "title": "Las gasolineras ya tienen un plan con el nuevo salario mínimo: que te despaches tú solo",
@@ -470,7 +520,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.xataka.com.mx/empresas-y-economia/gasolineras-tienen-plan-nuevo-salario-minimo-que-te-despaches-tu-solo",
     "category": "Tecnología",
     "date": "2026-12-13 07:01",
-    "image": ""
+    "image": "",
+    "resumen": "Ante el nuevo salario mínimo y los cambios regulatorios de 2027, las gasolineras analizan ampliar el autoservicio para que cargues combustible y pagues en la terminal del dispensario, sin que los despachadores desaparezcan del todo."
   },
   {
     "title": "El puerto de Veracruz: la probabilidad de lluvia de este 13 de diciembre",
@@ -479,7 +530,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/el-puerto-de-veracruz-la-probabilidad-de-lluvia-de-este-13-de-diciembre/",
     "category": "Medio Ambiente",
     "date": "2026-12-13 06:16",
-    "image": "https://www.infobae.com/resizer/v2/3XMEOJE67RCBNFMBZQXQEUOZOU.png?auth=dc9ac459b76944c3a1d9e6182e2c46d3adb30e161938b86baf85989b031e3cf8&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/3XMEOJE67RCBNFMBZQXQEUOZOU.png?auth=dc9ac459b76944c3a1d9e6182e2c46d3adb30e161938b86baf85989b031e3cf8&smart=true&width=1920&height=1080",
+    "resumen": "Con su clima tropical y húmedo ligado a los fenómenos del golfo de México, el puerto de Veracruz revisa hoy 13 de diciembre qué probabilidad hay de lluvia."
   },
   {
     "title": "Estaciones del Metrobús fuera de servicio en esta última hora de este 13 de diciembre",
@@ -489,7 +541,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-13 06:01",
     "image": "https://www.infobae.com/resizer/v2/VGIKDEL6TZGMDBL7LL3XNZFNHA.jpg?auth=a494233dc7c938771af2546fc14d5aa58003b1e36718e46717c22a88071b4dc3&smart=true&width=1920&height=1080",
-    "summary_en": "That means of transport has been moved to more than 22 million users throughout the 283 stations with which they have a total of 125 km"
+    "summary_en": "That means of transport has been moved to more than 22 million users throughout the 283 stations with which they have a total of 125 km",
+    "resumen": "Revisa qué estaciones del Metrobús están fuera de servicio este 13 de diciembre, en una red de 283 estaciones y 125 kilómetros que mueve a más de 22 millones de usuarios."
   },
   {
     "title": "Réplica de la Estela 18 de Uxmal: Dónde se obtuvo la piedra y qué tratamientos se le dio",
@@ -498,7 +551,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/merida/2026/12/13/replica-de-la-estela-18-de-uxmal-donde-se-obtuvo-la-piedra-y-que-tratamientos-se-le-dio.html",
     "category": "Estados",
     "date": "2026-12-13 06:00",
-    "image": ""
+    "image": "",
+    "resumen": "La piedra para la réplica de la Estela 18 de Uxmal salió de una cantera yucateca: así fue el proceso y los tratamientos de la nueva estela de Mérida."
   },
   {
     "title": "Banxico confirma que la inseguridad en México encarece los seguros: Jalisco y Guerrero encabezan los estados más afectados",
@@ -507,7 +561,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/banxico-confirma-que-la-inseguridad-en-mexico-encarece-los-seguros-jalisco-y-guerrero-encabezan-los-estados-mas-afectados/",
     "category": "Salud",
     "date": "2026-12-13 05:45",
-    "image": "https://www.infobae.com/resizer/v2/OIP5JXNRL5HOVAHIIEQAJTLFCQ.jpg?auth=43f4b41ae76daf81dbc17339d467afcd079980c90c49a1c95eb1e949584709aa&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/OIP5JXNRL5HOVAHIIEQAJTLFCQ.jpg?auth=43f4b41ae76daf81dbc17339d467afcd079980c90c49a1c95eb1e949584709aa&smart=true&width=1920&height=1080",
+    "resumen": "Banxico confirmó que la inseguridad encarece los seguros en México, con Jalisco y Guerrero como los estados más afectados, en medio de las reacciones por la reforma a los seguros de gastos médicos mayores."
   },
   {
     "title": "La calidad del aire en la CDMX y Edomex este 13 de diciembre",
@@ -516,7 +571,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/la-calidad-del-aire-en-la-cdmx-y-edomex-este-13-de-diciembre/",
     "category": "Estados",
     "date": "2026-12-13 05:30",
-    "image": "https://www.infobae.com/resizer/v2/BVGAMQYEPVCKLLPEEWX5SBN75M.jpg?auth=d0d143d73febef611e682f675dd8ae4d297de2ee06eb7b2bacaf857538e26172&smart=true&width=1456&height=816"
+    "image": "https://www.infobae.com/resizer/v2/BVGAMQYEPVCKLLPEEWX5SBN75M.jpg?auth=d0d143d73febef611e682f675dd8ae4d297de2ee06eb7b2bacaf857538e26172&smart=true&width=1456&height=816",
+    "resumen": "Así está hoy 13 de diciembre la calidad del aire en la CDMX y el Edomex, donde el monitoreo del oxígeno se realiza todos los días, cada hora."
   },
   {
     "title": "Editorial: Combate a la corrupción: avances simultáneos",
@@ -525,7 +581,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/opinion/002a1edi?partner=rss",
     "category": "Estados",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "Varios anuncios marcaron la jornada contra la corrupción: la ASF pidió a la UIF bloquear las cuentas de Samuel García, gobernador de Nuevo León, y de Rubén Rocha Moya, gobernador con licencia de Sinaloa."
   },
   {
     "title": "Los celestes cierran filas con colorido banderazo",
@@ -534,7 +591,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/deportes/a09n2dep?partner=rss",
     "category": "Deportes",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "Unos 400 integrantes de La Sangre Azul armaron un colorido banderazo en La Noria para cerrar filas con Cruz Azul antes de la vuelta de la final de la Liga MX frente al Guadalajara."
   },
   {
     "title": "Vinculan también a la ex edil morenista por plagio",
@@ -543,7 +601,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/politica/005n2pol?partner=rss",
     "category": "Seguridad",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "Michelle Núñez Ponce, ex alcaldesa morenista de Valle de Bravo, fue vinculada a un segundo proceso penal por presunto secuestro exprés con fines de extorsión, tras la valoración de un juez en Toluca."
   },
   {
     "title": "Pese a choque con la oposición, el respeto se impuso, enfatiza Higinio Martínez",
@@ -552,7 +611,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/politica/008n1pol?partner=rss",
     "category": "Política",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "Higinio Martínez, presidente del Senado, aseguró que pese al choque entre Morena y la oposición, el respeto se impuso y se aprobaron reformas para el bienestar de los mexicanos."
   },
   {
     "title": "Familiares de desaparecidos denuncian ante EZLN carencias para su búsqueda en Veracruz",
@@ -561,7 +621,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/estados/021n2est?partner=rss",
     "category": "Seguridad",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "Colectivos de familiares de desaparecidos en Veracruz denunciaron ante representantes del EZLN, en la movilización ‘Abrazo zapatista’, las carencias que enfrentan para buscar a los suyos."
   },
   {
     "title": "Feito Pipa y Estrés dominan Corales del Festival del Nuevo Cine Latinoamericano",
@@ -570,7 +631,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/espectaculos/a06n1esp?partner=rss",
     "category": "Cultura",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "El cine brasileño, invitado de honor del 47 Festival del Nuevo Cine Latinoamericano de La Habana, se llevó el Coral a mejor largometraje de ficción con ‘Feito Pipa’, de Allan Deberton, en una ceremonia que también reconoció a México y Cuba."
   },
   {
     "title": "José Antonio Rojas Nieto: Estrategia energética: la primera",
@@ -579,7 +641,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/economia/014a1eco?partner=rss",
     "category": "Nación",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "¿Cuánta electricidad necesitará México en 2040, en 2050 o en 2060? La respuesta dependerá, entre otros factores, de cuánto transporte, industria y vida doméstica logren funcionar con energía eléctrica."
   },
   {
     "title": "Recupera Lago de Pátzcuaro 500 hectáreas de agua perdidas en más de 30 años",
@@ -588,7 +651,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/estados/022n1est?partner=rss",
     "category": "Estados",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "Tras tres años de trabajos en su ribera y dos buenos periodos de lluvias, el Lago de Pátzcuaro recuperó unas 500 hectáreas de superficie de agua que se habían perdido durante más de tres décadas."
   },
   {
     "title": "Poblanos destinan 2.3 horas de la semana para acarrear agua",
@@ -597,7 +661,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/estados/020n3est?partner=rss",
     "category": "Estados",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "En Puebla, acarrear y almacenar agua consume en promedio 2.3 horas de trabajo a la semana, una carga cotidiana que reflejan los datos sobre uso del tiempo retomados en un estudio de vivienda."
   },
   {
     "title": "Plan General de Desarrollo, esencial para el rumbo y futuro de la CDMX",
@@ -606,7 +671,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/capital/023n1cap?partner=rss",
     "category": "Estados",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "La capital prepara su primer Plan General de Desarrollo tras un amplio proceso de consulta ciudadana, con la mira puesta en definir el rumbo de la ciudad para los próximos 20 años."
   },
   {
     "title": "Chivas y Cruz Azul apelan a su historia en una nueva realidad",
@@ -615,7 +681,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/deportes/a09n1dep?partner=rss",
     "category": "Deportes",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "Guadalajara y Cruz Azul vuelven a cruzarse con la historia a cuestas: en 1987 los rojiblancos remontaron en casa para quedarse con el campeonato, y hoy ambos apelan a ese pasado en una realidad muy distinta."
   },
   {
     "title": "México, subcampeón varonil y femenil en flag football de la Nations Cup",
@@ -624,7 +691,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/deportes/a11n2dep?partner=rss",
     "category": "Nación",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "México se quedó a un paso del título en la Nations Cup de flag football: tanto la selección femenil como la varonil cayeron ante Estados Unidos en las finales disputadas en Frisco, Texas."
   },
   {
     "title": "Rolando Cordera Campos: Reimaginar nuestra democracia",
@@ -633,7 +701,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/politica/011a2pol?partner=rss",
     "category": "Estados",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "Una manifestación de alcances nacionales en defensa de la democracia, realizada el pasado domingo 6 de diciembre, reaviva la reflexión sobre cómo reimaginar la democracia mexicana."
   },
   {
     "title": "Aplazan acuerdo de aranceles",
@@ -642,7 +711,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/economia/013n2eco?partner=rss",
     "category": "Economía",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "Las pláticas comerciales con Canadá y México no traerían anuncios inmediatos, en medio de la ofensiva arancelaria de Donald Trump y a días de la cumbre del G-20 en Florida."
   },
   {
     "title": "La Presidenta llega hoy a la cumbre del G-20; sin confirmar, cita con Trump",
@@ -651,7 +721,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/economia/013n4eco?partner=rss",
     "category": "Política",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "La presidenta Claudia Sheinbaum llega a Miami para participar en la cumbre de líderes del G-20, en medio de un fuerte operativo de seguridad y sin que esté confirmada una cita con Trump."
   },
   {
     "title": "La ASF presenta denuncias penales contra municipios en nueve estados",
@@ -660,7 +731,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/politica/005n3pol?partner=rss",
     "category": "Estados",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "La Auditoría Superior de la Federación comenzó a presentar denuncias penales por contrataciones irregulares e incumplimientos en obras o entregas atribuidos a municipios de nueve estados."
   },
   {
     "title": "Exige ONG a Jalisco aceptar recomendación de CNDH",
@@ -669,7 +741,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/estados/020n1est?partner=rss",
     "category": "Estados",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "Una organización de derechos humanos exigió a Jalisco aceptar por completo la recomendación de la CNDH por tortura, detenciones arbitrarias y uso excesivo de la fuerza contra 33 personas durante una megamarcha por agua limpia."
   },
   {
     "title": "Doce años presa y sin sentencia por un crimen que no cometió",
@@ -678,7 +751,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/politica/010n1pol?partner=rss",
     "category": "Seguridad",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "Mónica Yuliana Espinoza Balderas lleva 12 años presa y sin sentencia por un crimen que no cometió: fue detenida en Tehuacán por hombres de civil que la vendaron y esposaron, en un momento que ella pensó que era un secuestro."
   },
   {
     "title": "Apoyan empresas la política industrial de Sheinbaum",
@@ -687,7 +761,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/economia/013n3eco?partner=rss",
     "category": "Economía",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "Cámaras industriales y el sector manufacturero de exportación respaldaron a la presidenta Claudia Sheinbaum frente a los señalamientos de Estados Unidos sobre un supuesto exceso de capacidad productiva en México, apostando por el diálogo y la integración de América del Norte."
   },
   {
     "title": "Los altos costos de importación han encarecido el bacalao, aseguran comerciantes",
@@ -696,7 +771,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.jornada.com.mx/2026/12/13/capital/026n1cap?partner=rss",
     "category": "Economía",
     "date": "2026-12-13 05:23",
-    "image": ""
+    "image": "",
+    "resumen": "A dos semanas de la cena de Navidad, el bacalao ya cuesta entre 500 y mil pesos el kilo, un encarecimiento que los comerciantes atribuyen a los altos costos de importación."
   },
   {
     "title": "Gasolina en Puebla: precio de la magna, premium y diésel este domingo 13 de diciembre",
@@ -706,7 +782,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 05:16",
     "image": "https://www.infobae.com/resizer/v2/KHN4YFS3QBFB3KFQMORFGGCZMU.jpg?auth=5602fd43e2ee4d751a5e3de593e1adde6ce42be38f71590c08d844324e8bbdd9&smart=true&width=1920&height=1080",
-    "summary_en": "The National Commission for Energy (NEC) is the body charged with daily information about fuel prices in the country"
+    "summary_en": "The National Commission for Energy (NEC) is the body charged with daily information about fuel prices in the country",
+    "resumen": "Si vas a cargar combustible este domingo en Puebla, revisa cuánto cuestan hoy la magna, la premium y el diésel según los precios que informa a diario la Comisión Nacional de Energía."
   },
   {
     "title": "Crystal Mendivil revela que su esposo enfrenta una dura batalla contra la leucemia: “Estamos en la lucha”",
@@ -715,7 +792,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/crystal-mendivil-revela-que-su-esposo-enfrenta-una-dura-batalla-contra-la-leucemia-estamos-en-la-lucha/",
     "category": "Estados",
     "date": "2026-12-13 05:11",
-    "image": "https://www.infobae.com/resizer/v2/GC75VTHLDNBDRGZWL6OFRUURVY.jpg?auth=f4888b4c989b6ab5668ae951f31ee5b60beda4df2a33fcd99f6386e02e748e4d&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/GC75VTHLDNBDRGZWL6OFRUURVY.jpg?auth=f4888b4c989b6ab5668ae951f31ee5b60beda4df2a33fcd99f6386e02e748e4d&smart=true&width=1920&height=1080",
+    "resumen": "La conductora Crystal Mendivil contó que su esposo, Aarón Guerrero, enfrenta una dura batalla contra la leucemia, un diagnóstico al que llegaron tras un desmayo y una tos persistente. “Estamos en la lucha”, compartió."
   },
   {
     "title": "Hoy No Circula: qué autos descansan este domingo 13 de diciembre",
@@ -724,7 +802,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/hoy-no-circula-que-autos-descansan-este-domingo-13-de-diciembre/",
     "category": "Estados",
     "date": "2026-12-13 05:00",
-    "image": "https://www.infobae.com/resizer/v2/QD5UAFQZ75BKHGHVIUWMLHN2BM.png?auth=f1281456185d20496d5897bf0f863fc42c90d5374dc3bbd56400951a13746ed7&smart=true&width=1536&height=1024"
+    "image": "https://www.infobae.com/resizer/v2/QD5UAFQZ75BKHGHVIUWMLHN2BM.png?auth=f1281456185d20496d5897bf0f863fc42c90d5374dc3bbd56400951a13746ed7&smart=true&width=1536&height=1024",
+    "resumen": "Este domingo el Hoy No Circula no opera de manera habitual en la CDMX y el Estado de México, por lo que pueden circular todos los vehículos."
   },
   {
     "title": "Fernando Quirarte espera que Chivas repita la historia frente a Cruz Azul; “Está pasando lo mismo que hace 40 años”",
@@ -733,7 +812,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/deportes/fernando-quirarte-espera-que-chivas-repita-la-historia-frente-a-cruz-azul-esta-pasando-lo-mismo-que-hace-40-anos/",
     "category": "Nación",
     "date": "2026-12-13 04:44",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/JJKNMTCHZZH4DL66IRLEL5PVDM.jpg?auth=92bc4b2afe89c96202d74a7818db8a8cf3528073e1c17d472ad4636b90df87b6&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/JJKNMTCHZZH4DL66IRLEL5PVDM.jpg?auth=92bc4b2afe89c96202d74a7818db8a8cf3528073e1c17d472ad4636b90df87b6&smart=true&width=500",
+    "resumen": "Fernando Quirarte espera que Chivas repita frente a Cruz Azul la historia de aquella final: “Está pasando lo mismo que hace 40 años”, asegura el exjugador del Guadalajara."
   },
   {
     "title": "Se registra sismo de 4.1 de magnitud en Oaxaca",
@@ -742,7 +822,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/13/se-registra-sismo-de-41-de-magnitud/",
     "category": "Estados",
     "date": "2026-12-13 04:43",
-    "image": "https://www.infobae.com/resizer/v2/6FEUQO4LGRFYZGNBS7TRSM5SO4.jpg?auth=82f20c7f1645192d8e68a4f378b497ba3e1ec2f028a523ef9a6256964013ce3e&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/6FEUQO4LGRFYZGNBS7TRSM5SO4.jpg?auth=82f20c7f1645192d8e68a4f378b497ba3e1ec2f028a523ef9a6256964013ce3e&smart=true&width=1920&height=1080",
+    "resumen": "Un sismo de magnitud 4.1 se registró a las 23:07 horas a 97 kilómetros de Salina Cruz, Oaxaca, con una profundidad de 17.1 kilómetros."
   },
   {
     "title": "Fernando Quirarte recuerda lo especial que fue su gol al Cruz Azul en la final del 86; “Le di gracias al cielo para mi padre”",
@@ -751,7 +832,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/deportes/fernando-quirarte-recuerda-lo-especial-que-fue-su-gol-al-cruz-azul-en-la-final-del-86-le-di-gracias-al-cielo-para-mi-padre/",
     "category": "Nación",
     "date": "2026-12-13 04:38",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/UYOTYFKCPZHH7APAUWG6TSCR6Y.jpg?auth=494ff812967148356d0ff9e96f0c9e7fb02fdd594c1abb54927c4e621b4db3d3&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/UYOTYFKCPZHH7APAUWG6TSCR6Y.jpg?auth=494ff812967148356d0ff9e96f0c9e7fb02fdd594c1abb54927c4e621b4db3d3&smart=true&width=500",
+    "resumen": "Fernando Quirarte recuerda con cariño y nostalgia su gol al Cruz Azul en la final del 86, un momento en el que le dio gracias al cielo pensando en su padre."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy domingo 13 de diciembre: se espera un contraste climático por el frente frío número 12",
@@ -773,7 +855,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 04:17",
     "image": "https://www.infobae.com/resizer/v2/6NUTLUQRYVHCBJQ7HUJKEHJVOA.jpg?auth=663a3822d70c158a01430fb0aa7acc996edbf6d7a8bd451eaf579c1a42ae4da2&smart=true&width=1920&height=1080",
-    "summary_en": "The National Energy Commission (NEC) is the body charged with daily information about the cost of gasoline in the country"
+    "summary_en": "The National Energy Commission (NEC) is the body charged with daily information about the cost of gasoline in the country",
+    "resumen": "Consulta cuánto costaron este sábado en Jalisco la gasolina magna, la premium y el diésel, de acuerdo con la información diaria de la Comisión Nacional de Energía."
   },
   {
     "title": "Gabriel Caballero revela el secreto del Pachuca de Enrique Meza; la fórmula del 'Ojitos'",
@@ -782,7 +865,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/deportes/gabriel-caballero-revela-el-secreto-del-pachuca-de-enrique-meza-la-formula-del-ojitos/",
     "category": "Nación",
     "date": "2026-12-13 04:16",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/BDGHJVVYJVGRNDGNUNE2J4W6XY.jpg?auth=7acd2390b1b8b1f86750d2450bce2ff03341fa2210b606ec7e6087dac0f48925&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/BDGHJVVYJVGRNDGNUNE2J4W6XY.jpg?auth=7acd2390b1b8b1f86750d2450bce2ff03341fa2210b606ec7e6087dac0f48925&smart=true&width=500",
+    "resumen": "Gabriel Caballero, mundialista con México en Corea-Japón 2002, revela cuál era el secreto detrás de aquel Pachuca dirigido por Enrique Meza, el ‘Ojitos’."
   },
   {
     "title": "Ciudad de México: así quedó el precio de la gasolina hoy sábado 12 de diciembre",
@@ -792,7 +876,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 04:16",
     "image": "https://www.infobae.com/resizer/v2/7FSD6LWXONAJFKYGTVPFDIFWFU.jpg?auth=7399177e06f91d15746f9ca9f6e669980d9041f1bc1e432f7817962df3a28e10&smart=true&width=1920&height=1080",
-    "summary_en": "The cost of fuel in the country depends on a number of factors, including reference costs, tax burden and costs associated with transport logistics"
+    "summary_en": "The cost of fuel in the country depends on a number of factors, including reference costs, tax burden and costs associated with transport logistics",
+    "resumen": "Así quedaron este sábado los precios de la gasolina en la Ciudad de México, costos que dependen de factores como los precios de referencia, la carga impositiva y la logística de traslado."
   },
   {
     "title": "Gabi Caballero recuerda la Sudamericana a 20 años de la hazaña; \"Un título separado del resto\", asegura",
@@ -801,7 +886,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/deportes/gabi-caballero-recuerda-la-sudamericana-a-20-anos-de-la-hazana-un-titulo-separado-del-resto-asegura/",
     "category": "Nación",
     "date": "2026-12-13 03:58",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/6IAK2FWTYNDEHOEKFNYNNBODTY.jpg?auth=461d2c402c7ad5c81354a14c3465697cb1fb6066af641be9d510a42ce8a06640&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/6IAK2FWTYNDEHOEKFNYNNBODTY.jpg?auth=461d2c402c7ad5c81354a14c3465697cb1fb6066af641be9d510a42ce8a06640&smart=true&width=500",
+    "resumen": "A 20 años de la hazaña, Gabriel Caballero recuerda la Copa Sudamericana ganada en 2006 contra Colo-Colo, un logro que ningún otro club mexicano ha conseguido y que él considera un título separado del resto."
   },
   {
     "title": "‘La guerra se terminó’: Farmacias Guadalajara indemniza a tiktoker tras polémica por exhibidor de Ferrero",
