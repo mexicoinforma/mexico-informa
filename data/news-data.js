@@ -21,7 +21,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:32",
     "image": "",
     "title_en": "Microsoft's new fall report: Teams Failed, OneDrive and Flight Cancels",
-    "summary_en": "MEXICO.- Microsoft faces new disruptions in its Azure cloud services, affecting business platforms and air operations in different countries. The Indian carrier IndiGo, the largest in the country, cancelled at least 297 flights and reported delays with tens of services this Monday due to technological malfunctions. The Ministry of Aviation..."
+    "summary_en": "MEXICO.- Microsoft faces new disruptions in its Azure cloud services, affecting business platforms and air operations in different countries. The Indian carrier IndiGo, the largest in the country, cancelled at least 297 flights and reported delays with tens of services this Monday due to technological malfunctions. The Ministry of Aviation...",
+    "resumen": "Una jornada que debía arrancar con normalidad terminó convertida en una cadena de pantallas que no cargan, reuniones que no abren y vuelos que no despegan. Microsoft volvió a enfrentar interrupciones en Azure, su plataforma de servicios en la nube, y el golpe se sintió al mismo tiempo en oficinas de distintos países y en la operación aérea de India, donde IndiGo, la aerolínea más grande de ese país, canceló al menos 297 vuelos y acumuló retrasos en decenas de servicios durante el lunes. De acuerdo con el Ministerio de Aviación Civil indio, la interrupción obligó a la compañía a suspender aproximadamente el 12 por ciento de sus vuelos programados, una muestra de cuánto puede tambalearse la rutina digital cuando tropieza un proveedor tecnológico central.\n\nEl problema no fue uno solo, sino dos frentes abiertos casi al mismo tiempo. Por un lado, la empresa investigó fallas en su red de Europa occidental relacionadas con Azure Front Door, la capa de infraestructura que dirige las solicitudes de los usuarios hacia los servicios de Microsoft. El efecto se multiplicó: en Microsoft Teams hubo dificultades para acceder a conversaciones y participar en reuniones; en OneDrive for Business, problemas para consultar archivos guardados en la nube; en SharePoint Online, errores para abrir documentos y contenido compartido; y también se reportaron dificultades con Office para la web y con el centro de administración de Microsoft 365, donde algunos administradores no podían revisar el estado de sus servicios. La compañía identificó Europa occidental como el principal punto de concentración de los reportes, aunque todavía evaluaba el alcance geográfico completo de las fallas, mientras la plataforma Downdetector también registró avisos de usuarios en Estados Unidos.\n\nLa otra incidencia había comenzado antes, a las 17:30 GMT del domingo, cuando un fallo en Azure Storage, la infraestructura de almacenamiento, impidió durante horas que varios clientes accedieran a sus datos. Microsoft descartó que se tratara de un ciberataque y aseguró que la información de sus clientes no corría riesgo de perderse, un mensaje clave para los clientes preocupados por sus archivos. En India, IndiGo alertó en las primeras horas del lunes sobre problemas técnicos intermitentes en sus sistemas y explicó que sus equipos trabajaban junto con el proveedor tecnológico para recuperar los servicios y reajustar los horarios de vuelo; horas después informó que sus sistemas ya funcionaban y que la operación recuperaba la normalidad de manera progresiva. El Gobierno indio, por su parte, anunció que garantizará reembolsos íntegros para los pasajeros afectados lo antes posible y recordó que ha recomendado periódicamente a las aerolíneas mantener sistemas de respaldo y planes de contingencia para reducir este tipo de interrupciones.\n\nPara salir del paso, Microsoft redirigió las solicitudes de los usuarios hacia una infraestructura alternativa y señaló que sus datos de telemetría mostraban señales de recuperación, además de anunciar que mantendría el monitoreo durante un periodo prolongado para confirmar que el problema quedara resuelto y aplicar medidas adicionales si hiciera falta. La empresa reconoció el impacto en los clientes y en las empresas que dependen de sus servicios, aseguró que sus equipos trabajaron para restablecer las operaciones lo antes posible y confirmó la recuperación. Lo que vuelve más incómodo el episodio es su cercanía con otros tropiezos recientes: apenas un mes antes, en noviembre, otra caída global de Microsoft paralizó servicios de correo electrónico y oficinas públicas en varios países de Asia, y a eso se suma una falla reciente en los sistemas de la empresa española Amadeus que la semana pasada obligó a cancelar más de un centenar de vuelos en Japón. Juntos, estos episodios muestran por qué los respaldos y planes de contingencia se han vuelto indispensables cuando la nube no responde."
   },
   {
     "title": "Popocatépetl lanza 26 exhalaciones en el último día",
@@ -32,7 +33,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:31",
     "image": "https://www.infobae.com/resizer/v2/FXTMNM7GLFF6PCKSB4HVYQTHSU.jpg?auth=4b1db19be92a163d0b785368fc0cb7faa9dcdfa108d43a6decc3dce2e20699ca&smart=true&width=1920&height=1293",
     "title_en": "Popocatépetl throws 26 exhalations on the last day",
-    "summary_en": "Being an active volcano and one of the most at risk throughout the country, the Popocatépetl state is of main concern to people from neighbouring areas in Morelos, Puebla and the State of Mexico"
+    "summary_en": "Being an active volcano and one of the most at risk throughout the country, the Popocatépetl state is of main concern to people from neighbouring areas in Morelos, Puebla and the State of Mexico",
+    "resumen": "El Popocatépetl volvió a recordarle a quienes viven a su sombra que sigue despierto. En las últimas 24 horas, el volcán registró 26 exhalaciones, de acuerdo con el monitoreo diario que realizan el Centro Nacional de Prevención de Desastres y la Universidad Nacional Autónoma de México, las instituciones encargadas de vigilar de cerca su comportamiento. Don Goyo, como se le conoce popularmente, se mantiene en Amarillo Fase 2 dentro del Semáforo de Alerta Volcánica, un nivel que no implica evacuación, pero sí obliga a tomarse en serio cada recomendación. Es un volcán activo y uno de los de mayor riesgo del país, vigilado de cerca por las poblaciones vecinas de Morelos, Puebla y el Estado de México.\n\nEntender qué significa ese Amarillo Fase 2 ayuda a no caer ni en la alarma ni en la confianza excesiva. El semáforo volcánico funciona con tres colores, verde, amarillo y rojo, cada uno dividido en fases según la intensidad de la actividad. El verde marca la normalidad y el rojo advierte peligro y preparación para evacuar; el amarillo, en medio, señala actividad mayor y exige atención permanente. En su Fase 2, el volcán muestra un incremento de actividad con explosiones esporádicas, una pluma continua de vapor de agua, caída de ceniza leve a moderada en poblaciones cercanas, lanzamiento de fragmentos incandescentes y posibilidad de flujos piroclásticos de corto alcance asociados a las explosiones, además de crecimiento y destrucción de domos de lava y flujos de lodo o escombros también de corto alcance.\n\nLa historia reciente de Don Goyo explica por qué los especialistas lo vigilan sin bajar la guardia. Sus erupciones de los últimos años han sido de actividad moderada y constante, con emisiones frecuentes de fumarolas, cenizas y explosiones menores, pero con episodios que han quedado en la memoria: el 25 de diciembre de 2005 registró una explosión que lanzó una columna de humo y ceniza de tres kilómetros de altura y expulsó lava; en 2011 y 2012 se reportaron varias explosiones y emisiones de ceniza y fragmentos de roca, con actividad constante aunque sin daños mayores; y en 2013 hubo una erupción con columnas de ceniza de tres kilómetros y expulsión de fragmentos incandescentes a 700 metros del cráter. Durante 2025, el volcán ha mantenido un régimen de conducto abierto, con emisiones de baja a media amplitud, explosiones esporádicas y exhalaciones con ceniza y gases; en abril y mayo de ese año se registraron múltiples exhalaciones diarias, como las 41 en 24 horas del 16 de mayo o las 10 del 18 de mayo, acompañadas de tremor volcánico y emisiones de vapor y ceniza, sin que la alerta cambiara de Amarillo Fase 2.\n\nPor eso, las recomendaciones de las autoridades son directas y conviene repetirlas cada vez que el volcán da señales de actividad. La principal es no acercarse al Popocatépetl, sobre todo al cráter, por el peligro que implica la caída de fragmentos balísticos, esas rocas que una explosión puede lanzar sin aviso. Si se presentan aguaceros fuertes en la zona, también es importante mantenerse lejos de los fondos de las barrancas, porque el agua puede arrastrar lodo y escombros volcánicos con mucha fuerza. Las autoridades federales pidieron además a la ciudadanía no hacer caso a rumores y mantenerse atenta únicamente a la información de la Coordinación Nacional de Protección Civil por sus canales oficiales, como el sitio www.gob.mx/cenapred y la cuenta @CNPC_MX, mientras que para reportar emergencias relacionadas con la actividad volcánica están disponibles los teléfonos 800-713-4147 y 911. Al final, convivir con un volcán activo es un ejercicio de respeto y de información veraz: ni pánico ante cada exhalación, ni indiferencia ante las señales. Don Goyo seguirá respirando, y la tarea de todos es escucharlo con atención y actuar con prudencia."
   },
   {
     "title": "El modelo más reciente de pantalla Samsung Crystal UHD de 55 pulgadas ya tiene precio de remate para jugar GTA 6 durante Navidad 2026",
@@ -43,7 +45,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:31",
     "image": "",
     "title_en": "The latest model of Samsung Crystal UHD 55-inch display already has an outlays price to play GTA 6 during Christmas 2026",
-    "summary_en": "If you're thinking about buying a TV, this is a great time to get up and down for Samsung, as after an agreement with XBOX, you can now play GTA 6 without a console. That said, next we will show you this great 55-inch model that you can buy for only 5,799 pesos at Amazon Mexico. Samsung Display..."
+    "summary_en": "If you're thinking about buying a TV, this is a great time to get up and down for Samsung, as after an agreement with XBOX, you can now play GTA 6 without a console. That said, next we will show you this great 55-inch model that you can buy for only 5,799 pesos at Amazon Mexico. Samsung Display...",
+    "resumen": "Si llevas meses dándole vueltas a renovar la tele de la sala, esta puede ser la señal que estabas esperando para dejar de posponerlo. Una pantalla Samsung Crystal UHD de 55 pulgadas aparece ahora con precio de remate: 5,799 pesos en Amazon México, una cifra que la coloca en un terreno muy tentador justo cuando se acercan las compras de Navidad 2026 y muchos hogares buscan estrenar sin vaciar la cartera. No se trata solo de ver películas y series en grande; el atractivo extra está en el juego, porque tras el convenio con Xbox se plantea la posibilidad de jugar GTA 6 sin necesidad de tener una consola conectada al televisor. Esa combinación —tamaño generoso, precio contenido y una puerta de entrada al gaming— explica por qué este modelo se está moviendo como una de esas ofertas que vale la pena mirar con calma antes de que cambie el precio o se agote el inventario disponible en línea.\n\nLa idea de jugar sin consola suena a futuro, pero en realidad responde a una lógica sencilla que ya forma parte del entretenimiento en casa: en lugar de que todo el procesamiento ocurra en un aparato bajo la tele, el juego puede ejecutarse a distancia y llegar a la pantalla como una transmisión, de forma parecida a como hoy vemos una película en streaming. Para que esa experiencia funcione bien, en general, importan cosas muy terrenales: una conexión a internet estable, una red doméstica que no se sature cuando toda la familia está conectada y un control cómodo para sesiones largas. También conviene revisar con calma qué servicios están disponibles, qué suscripciones o cuentas podrían requerirse y en qué condiciones se ofrece cada título, porque esos detalles pueden variar y son los que al final definen si la promesa se ajusta a lo que cada quien espera. Entenderlo así evita comprar solo por el entusiasmo del momento.\n\nEn cuanto a la pantalla en sí, las 55 pulgadas suelen ser un punto dulce para muchas salas mexicanas: lo bastante grandes para que un partido, una película o una partida se sientan inmersivos, pero todavía manejables para espacios donde una tele mayor dominaría toda la pared. Antes de decidir, ayuda medir el mueble o el muro, pensar la distancia desde el sillón y revisar dónde quedarán las conexiones de corriente y de internet. También vale la pena fijarse en lo básico que uno usa todos los días: que el sistema sea fácil de navegar para toda la familia, que las aplicaciones habituales estén a la mano y que el sonido acompañe sin obligar de inmediato a comprar equipo extra. Son comprobaciones simples, pero marcan la diferencia entre una compra impulsiva de temporada y un estreno que se disfruta durante años, cada noche, sin pelearse con menús ni cables.\n\nPor eso, más que correr por la oferta, lo inteligente es tomarse unos minutos para contrastar el precio de 5,799 pesos con el presupuesto de fin de año y con el uso real que tendrá la tele en casa. Si el plan es reunir a la familia en Navidad, ver estrenos en grande y, además, asomarse a GTA 6 sin sumar el gasto de una consola, este Samsung Crystal UHD de 55 pulgadas entra de lleno en la conversación. Si, en cambio, la conexión de casa es inestable o la sala pide otro tamaño, quizá convenga esperar o comparar alternativas. Las ofertas de temporada vuelan y los precios en línea pueden cambiar sin aviso, así que quien ya tenía pensado estrenar pantalla tiene aquí un motivo concreto para decidir: un modelo reciente, un precio de remate y la promesa de jugar en grande desde el sillón, justo a tiempo para cerrar el año estrenando."
   },
   {
     "title": "Dónde está el jitomate más barato, según Profeco: reportan un promedio nacional de 47.89 pesos por kilo",
@@ -54,7 +57,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:30",
     "image": "https://www.infobae.com/resizer/v2/WXKDY5Q32FFEDJ2BYQDZJTC23Q.png?auth=ba13c34459812139a7e82f05d64cb9622bf0752e8efa55fa0876f6307ad0ffdf&smart=true&width=2752&height=1536",
     "title_en": "Where's the Cheapest Jitomate, according to Profecus: they report a national average of 47.89 pesos per kilo",
-    "summary_en": "The Unit noted differences of up to 35 pesos between commercial chains and announced co-ordination with producers to seek more affordable prices for families"
+    "summary_en": "The Unit noted differences of up to 35 pesos between commercial chains and announced co-ordination with producers to seek more affordable prices for families",
+    "resumen": "El jitomate volvió a convertirse en ese producto que puede salir barato o carísimo según la tienda en la que uno se pare, y la diferencia no es menor. El precio promedio nacional del kilogramo de jitomate saladette se ubicó en 47.89 pesos, de acuerdo con el monitoreo presentado este lunes por César Iván Escalante Ruiz, titular de la Procuraduría Federal del Consumidor (Profeco), durante la conferencia matutina. Pero ese promedio esconde una brecha enorme: el producto puede encontrarse desde 25 pesos por kilo y también se detectaron precios de hasta 64.90 pesos. Entre el punto más bajo y el más alto hay 39.90 pesos de diferencia por el mismo kilo, una distancia que en la compra semanal de una familia se nota de inmediato y que llevó a la dependencia a recomendar, sin rodeos, comparar antes de echarlo al carrito.\n\nEl repunte, además, no llegó de la nada. Escalante Ruiz explicó que el precio del jitomate volvió a subir después de una etapa de descenso: durante abril y mayo el promedio nacional alcanzó cerca de 57 pesos por kilogramo, después bajó y en las últimas semanas retomó una tendencia al alza. El seguimiento se concentra en el jitomate saladette por ser uno de los productos considerados dentro de la canasta del Paquete contra la Inflación y la Carestía (PACIC), aunque el organismo también identificó aumentos en el jitomate bola. Sobre las causas, el procurador señaló que las variaciones responden a diversos factores, entre ellos las condiciones de comercialización, la oferta disponible y la demanda de temporada, sin detallar qué peso tuvo cada uno de esos elementos en el alza reciente. Es decir, hay explicación general, pero no un solo culpable señalado con el dedo.\n\nCuando se mira cadena por cadena, el contraste también es claro. Chedraui registró el precio promedio más bajo del kilogramo de jitomate saladette, con 44.23 pesos, por debajo del promedio nacional de 47.89. En el otro extremo, La Comer registró el promedio más alto entre las cadenas incluidas en el monitoreo semanal, con 60.03 pesos por kilo. La brecha entre ambas empresas fue de 15.80 pesos, suficiente para que la elección de tienda pese tanto como la cantidad que se compra. Para quien hace el súper con lista en mano, el mensaje es práctico: el mismo producto, en la misma semana, puede costar bastante distinto a unas cuadras de distancia, y revisar precios antes de salir de casa puede ahorrar más que cualquier cupón de último minuto.\n\nAnte los incrementos, Profeco, la Secretaría de Agricultura y la Secretaría de Hacienda trabajan en una estrategia para conectar directamente a productores de jitomate con las cadenas comerciales, con el objetivo de mejorar las condiciones de venta para quienes producen el alimento y, al mismo tiempo, facilitar que los hogares encuentren precios más bajos en las tiendas de autoservicio. El plan contempla vincular a productores con las cadenas, acompañar a los agricultores para mejorar sus condiciones de venta y sumar a más productores ampliando su conexión con los comercios; la secretaria de Agricultura, Columba López, participa de manera cotidiana en las mesas de trabajo, buscando una oferta más directa y reducir intermediaciones que puedan elevar el costo final. Mientras eso madura, Profeco invitó a usar su herramienta «Quién es quién en los precios» para revisar costos en distintos establecimientos, recordó que la canasta básica de 24 productos debe mantenerse por debajo de 910 pesos según el acuerdo con cadenas comerciales y señaló que sigue cerca de 200 productos de temporada navideña para informar dónde se venden más baratos o más caros. Al final, la decisión queda en cada comprador, pero con estos números ya nadie puede decir que no había forma de saberlo."
   },
   {
     "title": "Festejo Cruz Azul Bicampeón EN VIVO | Aficionados de la Máquina comienzan a llegar para celebrar frente al Ángel de la Independencia",
@@ -78,7 +82,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:19",
     "image": "https://www.eluniversal.com.mx/resizer/v2/WTMSCAFKL5CAFPSJHLOQ2WZRZA.jpg?auth=6f839fe83a078a9d6f720bd80168c2766bbf0944a7f8de03d8672b320bd12276&smart=true&width=500",
     "title_en": "Joel Huiqui's \"proud\" by Blue Cross's bicampeate and thinks about winning the 12",
-    "summary_en": "The Mexican technical director spoke at press conference after The Machine defeated the Chivas and conquered the title of the 2026 Opening"
+    "summary_en": "The Mexican technical director spoke at press conference after The Machine defeated the Chivas and conquered the title of the 2026 Opening",
+    "resumen": "Hay noches que cambian la historia de un club, y para Cruz Azul esta fue una de ellas. La Máquina derrotó a las Chivas para conquistar el título del Apertura 2026 y completar un bicampeonato que, hasta hace no mucho, parecía un sueño lejano para una afición acostumbrada a sufrir hasta el último minuto. Después del partido, el director técnico mexicano Joel Huiqui habló en conferencia de prensa y resumió lo que sentía con una palabra que lo dice todo: se siente “orgulloso”. No era para menos. Levantar un trofeo ya es difícil en el futbol mexicano, donde cada torneo reparte ilusiones y frustraciones por igual, pero repetir la hazaña de inmediato exige algo más que talento: exige carácter, continuidad y una idea clara que resista la presión de todos los fines de semana.\n\nEl bicampeonato tiene un sabor especial porque confirma que lo conseguido antes no fue casualidad. En el deporte, ganar una vez puede explicarse por un buen momento, por una racha o por la inspiración de una noche; ganar dos veces seguidas habla de un proyecto. Significa que el equipo supo convivir con la etiqueta de campeón, que los rivales lo estudiaron, lo esperaron y trataron de frenarlo, y aun así encontró la manera de imponerse. Además, hacerlo frente a las Chivas le da un brillo extra a la celebración, porque se trata de uno de los clubes más populares del país y de un rival que siempre despierta emociones intensas en la tribuna. Para la afición celeste, vencer en una final así no solo suma una estrella: también alimenta esa rivalidad histórica que se vive en cada barrio, en cada oficina y en cada reunión familiar.\n\nLo más llamativo, sin embargo, es que Huiqui no se quedó atrapado en la fiesta. Apenas consumado el bicampeonato, el entrenador ya piensa en ganar la 12, es decir, en seguir ampliando la cosecha de títulos de Cruz Azul. Esa ambición dice mucho del momento que vive el equipo. Durante años, la conversación alrededor de La Máquina estuvo marcada por la espera, por las finales perdidas y por la sensación de que el destino siempre le jugaba una mala pasada. Hoy el discurso es otro: en lugar de conformarse con lo logrado, el banquillo mira hacia adelante y pone la siguiente meta sobre la mesa. Es el lenguaje de los equipos que quieren construir una época, no solo coleccionar una fotografía con el trofeo entre las manos.\n\nClaro que el camino no será sencillo. Defender un campeonato en la Liga MX implica cargar con la presión de ser el rival a vencer, administrar el cansancio, mantener la motivación del plantel y resistir los altibajos naturales de un torneo corto. Pero Cruz Azul llega a ese desafío con algo que antes le faltaba: la certeza de que puede ganar, y de que puede hacerlo dos veces seguidas. Para sus seguidores, esa confianza vale tanto como el trofeo, porque transforma la esperanza en expectativa. Huiqui lo sabe y por eso, entre el orgullo del bicampeonato y la ilusión de la 12, dejó claro que esta historia todavía no se cierra. La Máquina celebró, sí, pero ya encendió el motor para lo que viene, y su afición, que esperó tanto tiempo por noches como esta, tiene motivos de sobra para seguir soñando despierta. Porque en el futbol mexicano la gloria dura poco si no se defiende, y cada torneo vuelve a repartir las cartas desde cero, pero este plantel ya demostró que sabe jugar con la presión encima y salir adelante cuando el partido más quema. Esa es, al final, la mejor noticia para la afición celeste: el bicampeonato no se siente como un punto final, sino como el comienzo de una etapa en la que ganar dejó de ser una sorpresa para convertirse en una obligación asumida con orgullo."
   },
   {
     "title": "México y Japón acuerdan crear comisión para fortalecer relación bilateral hacia el 2050",
@@ -89,7 +94,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:19",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b20333e1de02.jpeg",
     "title_en": "Mexico and Japan agree to set up a commission to strengthen a bilateral relationship with 2050",
-    "summary_en": "The commission will be composed of specialists from both countries and will make recommendations to expand economic cooperation, strengthen supply chains and define a long-term bilateral agenda."
+    "summary_en": "The commission will be composed of specialists from both countries and will make recommendations to expand economic cooperation, strengthen supply chains and define a long-term bilateral agenda.",
+    "resumen": "México y Japón decidieron mirar mucho más allá de la coyuntura y ponerle fecha larga a su relación: el 2050. La presidenta de México, Claudia Sheinbaum, y la primera ministra de Japón, Sanae Takaichi, acordaron crear la Comisión México-Japón 2050, un grupo de trabajo integrado por especialistas de ambos países que formulará recomendaciones para ampliar la cooperación bilateral e identificar nuevas oportunidades de colaboración. El acuerdo se concretó durante una reunión entre ambas mandatarias en el marco de la Cumbre de Líderes del G20, un escenario donde las grandes decisiones económicas suelen tomarse entre encuentros bilaterales, y donde México y Japón coincidieron en fortalecer su vínculo como socios globales y establecer una agenda de mediano y largo plazo.\n\nLa idea de fondo es que la relación no dependa solo de los gobiernos en turno ni de los vaivenes de cada año. Una comisión de especialistas puede pensar con calma lo que la política diaria a veces no permite: hacia dónde va el comercio, qué industrias necesitarán ambos países, cómo proteger las cadenas de suministro y qué oportunidades nuevas pueden abrirse para empresas y trabajadores. En materia económica, las dos mandatarias coincidieron en profundizar la cooperación en seguridad económica mediante el Diálogo Económico de Alto Nivel México-Japón y otros mecanismos bilaterales ya existentes. También acordaron ampliar la cooperación estratégica en los puntos donde convergen el Plan México y los 17 sectores estratégicos identificados por el Gobierno de Japón, particularmente en el fortalecimiento de las cadenas de suministro, la infraestructura crítica y la energía, tres temas que hoy definen buena parte de la competencia económica mundial.\n\nNo es un detalle menor que la presidenta Sheinbaum haya destacado la importancia de la presencia de las empresas japonesas en México para el desarrollo productivo nacional, según informó la Secretaría de Relaciones Exteriores, y que haya expresado la disposición de su gobierno para seguir estrechando los vínculos económicos entre ambos países. Japón es, desde hace décadas, un socio industrial relevante para México, con presencia en sectores que generan empleo y cadenas de proveedores locales, mientras que México ofrece a las compañías japonesas una plataforma productiva y comercial de gran alcance. Cuando dos economías así se sientan a planear a 25 años, el mensaje para inversionistas y empresas es de certidumbre: hay voluntad política de que la relación crezca y de que existan canales permanentes para resolver problemas y aprovechar oportunidades.\n\nLa conversación, además, no se limitó a lo económico. Las mandatarias intercambiaron perspectivas sobre la situación en Asia-Pacífico y los principales desafíos globales, y coincidieron en la importancia de mantener el diálogo y la cooperación para atender los retos regionales. Ese componente político importa porque el comercio y la inversión no ocurren en el vacío: dependen de la estabilidad, de las reglas claras y de la confianza entre gobiernos. Como resumió la cancillería mexicana, con estos acuerdos México y Japón dan un nuevo impulso a su asociación estratégica, con una agenda orientada a ampliar la cooperación económica, promover la inversión y la innovación, y generar nuevas oportunidades de desarrollo y bienestar compartido. Queda por ver qué recomendaciones entregará la nueva comisión y cómo se traducirán en proyectos concretos, pero el primer paso ya está dado: dos países separados por el Pacífico decidieron planear juntos el camino hacia el 2050. El reto ahora será convertir esa visión de largo plazo en resultados que se sientan en la vida cotidiana: más inversión que genere empleos de calidad, cadenas de suministro más seguras frente a crisis internacionales, infraestructura moderna y una cooperación energética que ayude a ambos países a enfrentar la transición hacia fuentes más limpias. Si la comisión cumple su cometido, su trabajo no se medirá en discursos, sino en oportunidades concretas para las empresas, los trabajadores y las comunidades de México y Japón durante las próximas décadas."
   },
   {
     "title": "Cenas de Navidad y Año Nuevo serán 17% más caras en 2026; jitomate, el \"Grinch\" del menú",
@@ -100,7 +106,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:16",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/18/69444127cc2ca.jpeg",
     "title_en": "Christmas and New Year's dinners will be 17% more expensive by 2026 and tomato, the \"Grinch\" menu",
-    "summary_en": "The Anpic estimates that organizing a meeting at Christmas and New Year for 15 people will represent an approximately 18.900 pesos payout and especially concerns the price of the tomato, which is sold at more than 100 pesos a kilo."
+    "summary_en": "The Anpic estimates that organizing a meeting at Christmas and New Year for 15 people will represent an approximately 18.900 pesos payout and especially concerns the price of the tomato, which is sold at more than 100 pesos a kilo.",
+    "resumen": "Si este diciembre pensabas sentarte a la mesa sin mirar demasiado la cuenta, conviene preparar la cartera: las cenas de Navidad y Año Nuevo de 2026 saldrán 17% más caras que las del año anterior. La estimación es de la Alianza Nacional de Pequeños Comerciantes, la Anpec, que calculó cuánto cuesta reunir a 15 personas entre cena, bebidas, postres, decoración y regalos. El resultado no es menor: unos 18,900 pesos en total, alrededor de 1,260 pesos por persona. Para dimensionarlo, el año pasado esa misma reunión rondaba los 16,100 pesos, unos 1,073 por cubierto. La diferencia se siente en cada compra del mercado y del supermercado, y tiene un protagonista inesperado que se ha ganado el apodo del villano de la temporada: el jitomate, cuyo precio ya supera los 100 pesos por kilo y se ha convertido en el “Grinch” del menú navideño.\n\nEl desglose ayuda a entender a dónde se va el dinero. Las entradas, con botanas como frituras, patés, quesos y aceitunas, suman cerca de 2,100 pesos. El plato fuerte es, como suele ocurrir, el gasto mayor: pavo, pierna, bacalao y romeritos, acompañados de verduras, puré, pasta, rellenos y aderezos, representan alrededor de 8,400 pesos. Las bebidas tampoco se quedan atrás, porque entre cerveza, sidra para el brindis, tequila, ponche, refrescos y hielo se van unos 5,300 pesos. Los postres, con pastel y la clásica ensalada de manzana, agregan cerca de 1,700 pesos, mientras que ambientar la casa con gorros, sombreros, lentes divertidos, globos, luces, servilletas decoradas y un centro de mesa sencillo cuesta unos 1,400 pesos. Y eso sin contar el intercambio de regalos, para el que habría que apartar al menos 1,000 pesos adicionales. Como recordó Cuauhtémoc Rivera, presidente de la Anpec, estas dos fechas son de las más esperadas del cierre de año, pero también de las que más presionan el presupuesto familiar.\n\nDetrás de estos precios hay un entorno inflacionario que sigue apretando el poder adquisitivo. De acuerdo con el Inegi, la inflación anual llegó a 3.88% en noviembre, pero el golpe se nota con más fuerza en la comida: las frutas y verduras aumentaron 7.78% tan solo en ese mes y acumularon un incremento anual de 17.88%. Dentro de ese panorama, el caso del jitomate preocupa especialmente a la Anpec por lo mucho que se ha disparado su precio. Según los datos de Profeco en su sitio Quién es quién en los precios, esta hortaliza se vende hasta en 113.90 pesos, una cifra que explica por qué un ingrediente tan cotidiano en la cocina mexicana hoy puede encarecer salsas, guarniciones y platillos enteros de la cena. Cuando un producto básico se vuelve artículo de lujo, las familias terminan ajustando cantidades, buscando sustitutos o recortando en otros rubros de la celebración.\n\nLa alternativa de evitar la cocina y celebrar fuera de casa tampoco sale barata, y en muchos casos implica un desembolso considerablemente mayor según el lugar y los servicios incluidos. En hoteles de alta gama, las cenas de gala con menú especial, música en vivo y brindis parten de 5,000 pesos por persona y pueden llegar hasta 11,700 en los paquetes más completos. En hoteles y restaurantes de categoría media, las cenas de cuatro tiempos con DJ y animación oscilan entre 2,500 y 5,000 pesos por persona, dependiendo del plato fuerte y de si las bebidas están incluidas. Incluso la opción más moderada, con menús de tres tiempos y ambientación sencilla en algunos restaurantes, cuesta aproximadamente entre 1,400 y 2,100 pesos por persona. Así, ya sea en casa o fuera, el mensaje de esta temporada es el mismo: celebrar seguirá siendo posible, pero exigirá planear mejor, comparar precios y decidir con tiempo en qué vale la pena gastar y en qué se puede ahorrar sin perder el espíritu de la fiesta."
   },
   {
     "title": "LUXUN fortalece su capacidad financiera con una línea de crédito de 1,000 millones de pesos de Banco Multiva",
@@ -111,7 +118,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:16",
     "image": "https://www.infobae.com/resizer/v2/QP3RSDACKZDDFCJOR4U6YL6OKU.jpeg?auth=60e7eeb3df05cb8b37b91325db798c2dea9f90f3168fc5454de33d0b55f3eeb9&smart=true&width=1206&height=735",
     "title_en": "LUXUN strengthens its financial capacity with a 1 billion pesos credit line from Multiva Bank",
-    "summary_en": "The Regiomontana company closed the largest credit line in its history to develop solar production projects, energy storage, microsets and intelligent energy management in companies throughout the country"
+    "summary_en": "The Regiomontana company closed the largest credit line in its history to develop solar production projects, energy storage, microsets and intelligent energy management in companies throughout the country",
+    "resumen": "La conversación sobre energía en la industria mexicana dio un giro claro: hace unos años muchas empresas se preguntaban si valía la pena invertir en infraestructura propia, y hoy la pregunta es cómo hacerlo bien. En ese contexto, Grupo LUXUN, empresa con sede en Nuevo León, cerró una línea de crédito de 1,000 millones de pesos con Banco Multiva, la más grande de su historia, para desarrollar a mayor escala proyectos de generación solar, almacenamiento de energía, microredes y gestión energética inteligente en empresas de todo el país. No se trata de una compañía de un solo producto, como paneles solares, sino de un integrador que diseña, financia, instala y opera la infraestructura que cada cliente necesita según su operación, su consumo y sus objetivos.\n\nEl enfoque de la empresa parte de una idea sencilla pero poderosa: cada industria consume energía de manera distinta y, por lo tanto, necesita una combinación distinta de soluciones. La generación solar industrial es el componente más común, con paneles instalados en la planta del cliente que producen energía propia y reducen la dependencia de la red. A eso se suman los sistemas BESS de almacenamiento con baterías de litio, que permiten guardar energía para usarla cuando más se necesita, gestionar y reducir los picos de demanda y mantener la operación cuando la red falla. Las microredes industriales integran generación y almacenamiento en un sistema coordinado capaz de operar de forma autónoma ante cortes prolongados, algo crítico para industrias que no pueden permitirse paros no planificados. Y sobre todo ello trabajan plataformas de gestión inteligente que monitorean el consumo en tiempo real, anticipan variaciones en la demanda y optimizan los activos instalados para maximizar el ahorro y la eficiencia, convirtiendo una instalación en un sistema que trabaja activamente a favor de la operación.\n\nUna pieza clave del modelo es el esquema PPA, o Power Purchase Agreement, bajo el cual se desarrolla una parte importante de los proyectos: LUXUN financia, instala, opera y mantiene el sistema, mientras el cliente no desembolsa capital inicial y paga únicamente por la energía que se genera. Eso vuelve accesibles soluciones que antes exigían un desembolso significativo, especialmente para empresas que prefieren no inmovilizar capital. Pero para que ese modelo funcione, la compañía necesita recursos propios para construir y conservar los activos durante la vigencia de cada contrato, y ahí entra la alianza con Banco Multiva: la línea de crédito le da capacidad financiera para desarrollar más proyectos de forma simultánea, con la solidez que respalda compromisos de largo plazo con la industria. Como lo resumió Diego Ayala, CEO de Grupo LUXUN, las empresas en México están pasando de simplemente pagar su factura eléctrica a gestionar activamente su energía para optimizar costos, mejorar su eficiencia y fortalecer su competitividad, y con este financiamiento esas soluciones pueden llegar a muchas más industrias del país.\n\nLa empresa cerró 2026 con más de 60 megawatts firmados y busca seguir creciendo de forma sostenida en los próximos años, con una apuesta que no es solo por la escala, sino por la especialización. Una planta automotriz no opera igual que un complejo educativo ni que una cadena de hospitalidad, y por eso cuenta con equipos con experiencia en manufactura, alimentos y bebidas, plásticos, automotriz, educación, retail y hospitalidad. La alianza con Multiva se presenta, además, como una visión compartida sobre el potencial de la infraestructura energética privada en México y el papel del sistema financiero para acelerarla, en un momento en que la demanda energética industrial crece de forma sostenida por la expansión de la manufactura, la presión de las cadenas de suministro globales en materia de sostenibilidad y la necesidad de proteger la continuidad de las operaciones. Para las empresas mexicanas, el mensaje es que la energía dejó de ser un renglón fijo en el estado de resultados y se convirtió en una decisión estratégica, y que ahora existe un socio con mayor capacidad financiera y técnica para acompañarlas en ese cambio."
   },
   {
     "title": "“México y EEUU, un ejemplo de cooperación”: Sheinbaum defiende soberanía frente a Trump y habla sobre migrantes y la frontera",
@@ -122,7 +130,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:14",
     "image": "https://www.infobae.com/resizer/v2/U7SRLONJLBGJLMNKILZ5557YXE.JPG?auth=a278feb1d42a17d11801e319c521e696f0a99af831164c446a4dd132d291002a&smart=true&width=3063&height=2042",
     "title_en": "\"Mexico and the US, an example of cooperation\": Sheinbaum defends sovereignty against Trump and talks about migrants and border",
-    "summary_en": "With an exchange of more than 870 billion dollars as a central argument, the president outlined to the G20 Mexico's boundaries with respect to self-determination"
+    "summary_en": "With an exchange of more than 870 billion dollars as a central argument, the president outlined to the G20 Mexico's boundaries with respect to self-determination",
+    "resumen": "Cooperación sí, pero con límites claros: ese fue el mensaje que la presidenta Claudia Sheinbaum Pardo llevó este 14 de diciembre a la Cumbre de Líderes del G20 en Miami, Florida, donde planteó a México y Estados Unidos como ejemplo de lo que logra la cooperación. Al abrir su intervención agradeció a Donald Trump la anfitrionía y dedicó un reconocimiento a las mexicanas y los mexicanos que viven en Estados Unidos, a quienes describió como personas honestas, solidarias, trabajadoras y emprendedoras. Ese mismo día, en entrevista, precisó que no tendrá una reunión privada con Trump y que el contacto se limitará a un saludo formal, aunque sí asistirá a la cena oficial.\n\nPara sostener la idea de cooperación, Sheinbaum puso sobre la mesa la magnitud de la relación entre ambos países. Dijo que se trata de la relación comercial más importante del mundo, que cada día cruzan la frontera alrededor de 300 mil vehículos y que el intercambio entre exportaciones e importaciones supera los 870 mil millones de dólares. Con esas cifras como respaldo, afirmó también que México y Estados Unidos han avanzado en construir “la frontera más segura de la historia reciente” y en una colaboración estrecha en materia de seguridad que, según expresó, ayuda a ambas naciones. Pero enseguida marcó la condición que atraviesa todo su planteamiento: esa cooperación ocurre siempre con respeto a los territorios, las leyes y las decisiones soberanas de cada país, bajo una lógica de responsabilidad compartida y confianza mutua.\n\nLa parte más enfática del mensaje estuvo dedicada a la soberanía, entendida como el derecho de cada pueblo a decidir libremente su destino y construir su propio camino. Sheinbaum recordó que la política exterior mexicana se sustenta en principios constitucionales como la autodeterminación de los pueblos, la no intervención, la solución pacífica de las controversias y la cooperación internacional para el desarrollo. Desde esa base presentó además el modelo de desarrollo de México y citó resultados que atribuyó a datos del Banco Mundial: 17.3 millones de mexicanas y mexicanos habrían salido de la pobreza, mientras la población en esa condición pasó de 35 a 20 por ciento. También mencionó cifras históricas de empleo formal y niveles récord de inversión extranjera directa. Cerró esa parte con frases sobre la felicidad de José “Pepe” Mujica y Andrés Manuel López Obrador, y con la máxima de Benito Juárez: “Entre los individuos, como entre las naciones, el respeto al derecho ajeno es la paz”.\n\nDetrás del discurso, la agenda comercial sigue abierta y sin acuerdo cerrado durante la cumbre. Sheinbaum explicó que desde el viernes se acordó que no se firmaría un acuerdo en el evento, que el trabajo continúa y que la próxima semana habrá nuevas reuniones, con la condición de que el resultado sea aceptable para ambas partes y no vaya en contra de México. El 10 de diciembre ya había señalado que una eventual reunión con Trump dependería de cerrar un acuerdo sobre aranceles: México busca reducir los gravámenes al acero, el aluminio y los automóviles bajo la Sección 232, de hasta 50 por ciento en acero y aluminio y desde 25 por ciento en autos. Ese acuerdo bilateral, ha insistido, no sustituye al T-MEC, cuya revisión continúa por separado; el secretario de Economía, Marcelo Ebrard, se ha reunido en Washington con Jamieson Greer y Howard Lutnick. El 11 de diciembre, además, la Oficina del Representante Comercial de Estados Unidos informó que Greer consideró susceptibles de acción, bajo la Sección 301 de la Ley de Comercio de 1974, prácticas mexicanas de exceso de capacidad manufacturera, y que propondrá medidas futuras. La cumbre, en el complejo Trump National Doral Miami los días 14 y 15 de diciembre, aborda crecimiento, seguridad, energía e innovación, mientras México busca cooperar sin ceder su margen de decisión."
   },
   {
     "title": "Una escuela de Oaxaca tiene un aula de medios, pero con computadoras de cartón para denunciar que no tienen",
@@ -133,7 +142,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:13",
     "image": "",
     "title_en": "A Oaxaca school has a media classroom but with cardboard computers to report that they have no",
-    "summary_en": "Students at the General Macedonio Alcalá Secondary School in Cruz Blanca, Cuilapamma de Guerrero, Oaxaca, appeared in a video where they conduct activities with cardboard computer performances. Teachers and parents spread their images to report lack of equipment in the media classroom and call for support to get computers, tables and..."
+    "summary_en": "Students at the General Macedonio Alcalá Secondary School in Cruz Blanca, Cuilapamma de Guerrero, Oaxaca, appeared in a video where they conduct activities with cardboard computer performances. Teachers and parents spread their images to report lack of equipment in the media classroom and call for support to get computers, tables and...",
+    "resumen": "Hay protestas que no necesitan pancartas enormes para entenderse: a veces basta una fila de estudiantes sentados frente a computadoras hechas de cartón. Eso fue lo que mostraron alumnas y alumnos de la Escuela Secundaria General Macedonio Alcalá, en Cruz Blanca, Cuilápam de Guerrero, Oaxaca, en un video donde realizan actividades con representaciones de computadoras de cartón dentro de su aula de medios. La imagen tiene algo de escena escolar común y, al mismo tiempo, algo profundamente incómodo, porque el salón existe, las clases se intentan y la voluntad de aprender está presente, pero falta lo esencial para que ese espacio cumpla su función: el equipo real. Docentes y padres de familia difundieron las imágenes para denunciar la falta de equipo en el aula de medios y pedir apoyo para conseguir computadoras, mesas y otros elementos necesarios, convirtiendo una carencia cotidiana en un mensaje público difícil de ignorar.\n\nLa fuerza del video está en el contraste. Un aula de medios, en términos generales, es un espacio pensado para acercar a las y los estudiantes a herramientas digitales: practicar el uso de una computadora, aprender a buscar y organizar información, elaborar documentos, familiarizarse con programas básicos y desarrollar habilidades que hoy forman parte de la vida escolar, laboral y ciudadana. Cuando ese aprendizaje se simula con cartón, la lección cambia de sentido. Ya no se trata solo de imaginar dónde irían las teclas o cómo se vería una pantalla, sino de evidenciar la distancia entre lo que la educación promete y los recursos con los que realmente cuenta una comunidad escolar. El cartón, material frágil y provisional, se vuelve así un símbolo elocuente: representa la computadora ausente, pero también la creatividad de quienes se niegan a que la ausencia pase desapercibida.\n\nEn general, aprender tecnología sin tecnología tiene límites evidentes. Se pueden explicar conceptos, dibujar partes de un equipo o practicar rutinas en papel, y ese esfuerzo docente merece reconocimiento, pero ninguna simulación sustituye la experiencia de encender una máquina, equivocarse, corregir, guardar un archivo, navegar con criterio o crear algo propio en una pantalla. Las habilidades digitales se construyen con práctica repetida, con acceso constante y con acompañamiento, no solo con teoría. Por eso, cuando una escuela carece de equipo, el problema no es únicamente material: también puede traducirse en desventaja frente a estudiantes de otros planteles que sí practican a diario. Esa brecha, conocida de manera amplia como desigualdad en el acceso a herramientas digitales, afecta oportunidades de estudio, de empleo futuro y de participación en una sociedad donde cada vez más trámites, contenidos y trabajos pasan por una pantalla.\n\nLa denuncia de docentes y padres pone el acento en una responsabilidad compartida. Una comunidad escolar puede organizarse, visibilizar su situación y pedir ayuda, como ocurrió con la difusión de este video, pero la solución de fondo requiere que el apoyo llegue y se traduzca en equipo funcional, mobiliario adecuado y condiciones para usarlo de manera sostenida. No basta con que una computadora aparezca un día para la foto; en cualquier proyecto educativo, el equipamiento necesita mantenimiento, cuidado, espacios apropiados y personas capacitadas para integrarlo a las clases. Mientras tanto, la escena de Cruz Blanca deja una pregunta abierta para autoridades y sociedad: qué significa tener un aula de medios si dentro de ella las computadoras deben imaginarse. La respuesta de las y los estudiantes, sentados frente al cartón como si la clase pudiera seguir, es a la vez una muestra de ingenio y un reclamo sereno. Su mensaje no pide lástima, pide herramientas para aprender en igualdad de condiciones, y por eso la imagen se queda en la memoria mucho después de que termina el video."
   },
   {
     "title": "Asesinan a ‘El Seras’, comerciante de Irapuato, mientras transmitía en vivo; era fanático del Cruz Azul",
@@ -144,7 +154,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:11",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/-uNJqxM_dujo78sn74QvGwclKbY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/TPWLQJ7KTFG3XFFUIO5KOO574Q.png",
     "title_en": "They kill 'The Seras', an Iraqi merchant while they broadcast live and were a fan of the Blue Cross",
-    "summary_en": "The Guanajuato Prosecutor's Office investigated the murder of 'El Seras', a content creator whose establishment had been the target of an armed assault a few days earlier."
+    "summary_en": "The Guanajuato Prosecutor's Office investigated the murder of 'El Seras', a content creator whose establishment had been the target of an armed assault a few days earlier.",
+    "resumen": "Un creador de contenido de Irapuato conocido como ‘El Seras’ fue asesinado mientras transmitía en vivo, y la Fiscalía de Guanajuato ya investiga el caso. El golpe no llegó de la nada: su negocio ya había sufrido un ataque armado días antes, y el joven era seguidor del Cruz Azul."
   },
   {
     "title": "Así son las lujosas mansiones en Bosques de las Lomas: de jardines privados a señalamientos de narcotúneles",
@@ -155,7 +166,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:11",
     "image": "https://www.infobae.com/resizer/v2/QL4GXR7XDJGO5KOVMF6QDIH52M.jpg?auth=84522b5b40e7802e165c2f51925324aba166764beff7bdd2ac394f38a859bc97&smart=true&width=1920&height=1080",
     "title_en": "Thus are the luxurious mansions at Fromas de las Lomas: from private gardens to narcotúneles",
-    "summary_en": "Lomas de Chapultepec has been inhabited by entrepreneurs, politicians, artists and public characters"
+    "summary_en": "Lomas de Chapultepec has been inhabited by entrepreneurs, politicians, artists and public characters",
+    "resumen": "En Bosques de las Lomas, una de las zonas más exclusivas de la capital, las mansiones con jardines privados conviven ahora con señalamientos de posibles narcotúneles. La colonia ha sido hogar de empresarios, políticos, artistas y figuras públicas, lo que vuelve el contraste todavía más llamativo."
   },
   {
     "title": "Yolanda Andrade pide a García Harfuch investigar a una actriz por una casa con túneles en Bosques de las Lomas",
@@ -166,7 +178,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:09",
     "image": "",
     "title_en": "Yolanda Andrade asks García Harfuch to investigate an actress for a house with tunnels in Fromas de las Lomas",
-    "summary_en": "- Last weekend, TV conductor Yolanda Andrade tipped up social networks, as she unexpectedly asked the Secretary of Security and Civil Protection (SSPC), Omar García Harface, to investigate an actress and a drug dealer. Also, Televisa's exact also unleashed a \"wave\" of speculation after..."
+    "summary_en": "- Last weekend, TV conductor Yolanda Andrade tipped up social networks, as she unexpectedly asked the Secretary of Security and Civil Protection (SSPC), Omar García Harface, to investigate an actress and a drug dealer. Also, Televisa's exact also unleashed a \"wave\" of speculation after...",
+    "resumen": "Yolanda Andrade encendió las redes al pedir públicamente a Omar García Harfuch que investigue a una actriz y a un narcotraficante por una casa con túneles en Bosques de las Lomas. Su mensaje desató una ola de especulaciones sobre quién estaría detrás de esa propiedad."
   },
   {
     "title": "Participación del PIB turístico en el PIB nacional se redujo a 8.6% en 2025: Inegi",
@@ -177,7 +190,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:56",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/09/17/66e94b42e1dc0.png",
     "title_en": "The share of tourism GDP in national GDP was reduced to 8.6% in 2025:",
-    "summary_en": "The share of tourism GDP in national GDP during 2025 was 8.6%, a tenth percentage point lower than the previous year, and thus returned to the same share as it had in 2023, Inegi reported."
+    "summary_en": "The share of tourism GDP in national GDP during 2025 was 8.6%, a tenth percentage point lower than the previous year, and thus returned to the same share as it had in 2023, Inegi reported.",
+    "resumen": "El turismo pesó un poco menos en la economía mexicana: su participación en el PIB nacional bajó a 8.6% en 2025, una décima menos que el año anterior. Con ese ajuste, el sector volvió al mismo nivel que tenía en 2023, según las cifras oficiales."
   },
   {
     "title": "Peso ‘resiente’ falta de reunión entre Sheinbaum y Trump en el G20: ¿En cuánto cotiza HOY?",
@@ -188,7 +202,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:55",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/h5g6CGAv4n5PgeighEzVAGp0Tfs=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/MTYOAH2LIVBN7NUWHPWQKDHLAE.png",
     "title_en": "A 'resient' weight with a lack of meeting between Sheinbaum and Trump at G20: How much did HOY quote?",
-    "summary_en": "The lack of a trade agreement between Mexico and the US and the absence of a bilateral meeting between Sheinbaum and Trump at G20 put pressure on Mexican weight."
+    "summary_en": "The lack of a trade agreement between Mexico and the US and the absence of a bilateral meeting between Sheinbaum and Trump at G20 put pressure on Mexican weight.",
+    "resumen": "El peso mexicano resintió la falta de un acuerdo comercial con Estados Unidos y la ausencia de una reunión bilateral entre Sheinbaum y Trump en el G20. Esa incertidumbre volvió a presionar a la moneda frente al dólar al arranque de la jornada."
   },
   {
     "title": "Economías del G20 crecen al 1%, México por debajo del promedio, dice OCDE; advierte desaceleración económica",
@@ -199,7 +214,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:53",
     "image": "https://www.eluniversal.com.mx/resizer/v2/7CEPEOOBL5BF7INL6BAVVP47WM.jpg?auth=6ec13ee6acc5a083c5ea4f0fa216bc8c5243d9cbb5188ef70b9796606147117e&smart=true&width=500",
     "title_en": "G20 economies grow at 1%, Mexico under average, says OECD and warns economic slowdown",
-    "summary_en": "Mexico was under that percentage with 0.9%, if we consider growth with respect to the previous quarter"
+    "summary_en": "Mexico was under that percentage with 0.9%, if we consider growth with respect to the previous quarter",
+    "resumen": "Las economías del G20 crecieron 1% en conjunto, pero México quedó por debajo de ese promedio con un avance de 0.9% frente al trimestre anterior. La OCDE advirtió además que el panorama apunta a una desaceleración económica que conviene vigilar de cerca."
   },
   {
     "title": "Cecilia Patrón priorizará los servicios públicos y apoyos sociales en el presupuesto de Mérida para 2027",
@@ -210,7 +226,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:52",
     "image": "",
     "title_en": "Cecilia Patron to prioritize public services and social support in Merida's 2027 budget",
-    "summary_en": "MÉRIDA, Yucatan. On Monday, at his usual weekly press conference, Mayor Cecilia Patron Laviada reported that Merida's town council will exercise a budget of 6 billion pesos for 2027, with which she will seek to strengthen public services, public works, social support and security without increasing taxes..."
+    "summary_en": "MÉRIDA, Yucatan. On Monday, at his usual weekly press conference, Mayor Cecilia Patron Laviada reported that Merida's town council will exercise a budget of 6 billion pesos for 2027, with which she will seek to strengthen public services, public works, social support and security without increasing taxes...",
+    "resumen": "Mérida ejercerá en 2027 un presupuesto de 6 mil 556 millones de pesos, y la alcaldesa Cecilia Patrón promete enfocarlo en servicios públicos, obra, apoyos sociales y seguridad. La apuesta, aseguró, se hará sin subir impuestos a la ciudadanía."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy lunes 14 de diciembre: cierran la circulación en el Ángel de la Independencia por festejos de Cruz Azul",
@@ -234,7 +251,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:50",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/UNIb58ENceQ9SJof16PtuYHmwQ8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/5ZFSUN7LXJEBDHT6T4ID6RENDM.jpg",
     "title_en": "\"My father came to see me champion\": Willer Ditta felt his presence at the prisons at Cruz Azul vs.. Chivas",
-    "summary_en": "Cruz Azul was a MX League bug after beating Chivas in prisons and his father was reminded by his Colombian defense after his title at Akron Stadium."
+    "summary_en": "Cruz Azul was a MX League bug after beating Chivas in prisons and his father was reminded by his Colombian defense after his title at Akron Stadium.",
+    "resumen": "Cruz Azul se coronó bicampeón de la Liga MX al vencer a Chivas en penales, pero para Willer Ditta la noche tuvo un significado más profundo. El defensa colombiano sintió que su padre lo acompañaba en la definición y le dedicó el título conquistado en el Estadio Akron."
   },
   {
     "title": "Recuperar el gas natural: una oportunidad para México que no debe escapar",
@@ -245,7 +263,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:49",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/06/03/683f1fdbba0b2.r_d.1000-562-0.png",
     "title_en": "Recovery of Natural Gas: an opportunity for Mexico that should not escape",
-    "summary_en": "Each molecule of natural gas that reaches the atmosphere represents an economic and climate opportunity that Mexico lets escape. That's why President Claudia Sheinbaum's recent announcement about the start up of new natural gas recovery plants in South-South Africa deserves a reading that transcends its operational dimension. It's about..."
+    "summary_en": "Each molecule of natural gas that reaches the atmosphere represents an economic and climate opportunity that Mexico lets escape. That's why President Claudia Sheinbaum's recent announcement about the start up of new natural gas recovery plants in South-South Africa deserves a reading that transcends its operational dimension. It's about...",
+    "resumen": "Cada molécula de gas natural que se escapa a la atmósfera es dinero y clima que México deja ir, plantea esta opinión. El anuncio de nuevas plantas de recuperación en el sureste, hecho por la presidenta Sheinbaum, merece leerse más allá de lo operativo: como una oportunidad económica y ambiental."
   },
   {
     "title": "Papa León XIV acepta visitar México",
@@ -256,7 +275,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:46",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b202b5279a44.webp",
     "title_en": "Papa León XIV agrees to visit Mexico",
-    "summary_en": "Following an increased number of jobs, the federal government aims to connect producers directly with supermarkets to reduce intermediaries and offer more affordable prices."
+    "summary_en": "Following an increased number of jobs, the federal government aims to connect producers directly with supermarkets to reduce intermediaries and offer more affordable prices.",
+    "resumen": "El papa León XIV aceptó visitar México, en una noticia que abre la puerta a una gira papal largamente esperada en el país. Todavía no hay fecha confirmada para el viaje, así que la expectativa ahora está en cuándo se concretará."
   },
   {
     "title": "Muere motociclista tras derrapar en Eje 6 Sur; otro resulta gravemente lesionado en Iztapalapa",
@@ -267,7 +287,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:45",
     "image": "https://www.eluniversal.com.mx/resizer/v2/EHTGGIBFN5HTRBDT7EFVA2L3VQ.jpeg?auth=1085f99c4935f6e312f3cbaf7841b9f0cb1a48f4e570a29de683c9788fd6587b&smart=true&width=500",
     "title_en": "Dies biocyclist after melting at South Axis 6 and another seriously injured at Iztapalapa",
-    "summary_en": "The place was reached by families of the deceased youth"
+    "summary_en": "The place was reached by families of the deceased youth",
+    "resumen": "Un motociclista murió tras derrapar en Eje 6 Sur, en Iztapalapa, y otra persona resultó gravemente lesionada en el mismo accidente. Familiares del joven fallecido llegaron al sitio mientras se atendía la emergencia."
   },
   {
     "title": "Sheinbaum y Trump no tendrán reunión bilateral en el G20: No hay acuerdo final sobre el T-MEC",
@@ -304,7 +325,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:36",
     "image": "https://www.eluniversal.com.mx/resizer/v2/A7CEEJ3U6NBI5OJ5FXIXHHT66I.jpeg?auth=ccae08e06d4c22f51609ac762872a592b4892ccc99adb3e4ff42aa995a81563e&smart=true&width=500",
     "title_en": "Profect reports tomato up to 64.90 pesos per kilo and looks for agreements with commercial chains",
-    "summary_en": "Procurador Ivan Escalante Ruiz explained that the lowest price identified was 25 pesos per kilo"
+    "summary_en": "Procurador Ivan Escalante Ruiz explained that the lowest price identified was 25 pesos per kilo",
+    "resumen": "El jitomate se vende hasta en 64.90 pesos por kilo, mientras el precio más bajo detectado fue de 25 pesos, según Profeco. Ante esa brecha, la dependencia busca acuerdos con las cadenas comerciales para abaratar un producto básico en la mesa mexicana."
   },
   {
     "title": "\"Viene conmigo\": la presidenta Sheinbaum intervino en inglés para evitar que la policía apartara a una camarógrafa mexicana en el aeropuerto de Miami",
@@ -315,7 +337,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:36",
     "image": "https://www.infobae.com/resizer/v2/GYOM6MOGQFCV7IYAJMQU7HAMBM.jpg?auth=6e8996bc0f778b04dc4697de5a65f911978b739d7f887d89643a55b013f8d0c4&smart=true&width=1920&height=1080",
     "title_en": "\"He's with me\": President Sheinbaum spoke in English to stop police from detaining a Mexican cameraman from Miami airport",
-    "summary_en": "U.S. security personnel put the press worker away from the airport but the mandataria requested that she be allowed to join the tour with the Mexican group"
+    "summary_en": "U.S. security personnel put the press worker away from the airport but the mandataria requested that she be allowed to join the tour with the Mexican group",
+    "resumen": "Al salir del aeropuerto de Miami, el personal de seguridad estadounidense apartó a una camarógrafa mexicana, y la presidenta Sheinbaum intervino en inglés para pedir que la dejaran seguir con el grupo. «Viene conmigo», dijo, en un gesto que quedó grabado."
   },
   {
     "title": "Asesinatos en CDMX caen a su nivel más bajo en 20 años: SSC",
@@ -326,7 +349,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:31",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/NttOiTdw9nk_g2wWaLqsEEjviVg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/GTCD2SF3ZVG4VJZQFNQP5LOKYI.jpg",
     "title_en": "CDMX murders fall to their lowest level in 20 years: SSC",
-    "summary_en": "The CDMX's security strategy focuses on reducing crime recidivism, expanding monitoring and giving police more authority."
+    "summary_en": "The CDMX's security strategy focuses on reducing crime recidivism, expanding monitoring and giving police more authority.",
+    "resumen": "Los asesinatos en la Ciudad de México cayeron a su nivel más bajo en 20 años, de acuerdo con la Secretaría de Seguridad Ciudadana. La estrategia capitalina apuesta por reducir la reincidencia, ampliar la vigilancia y dar más facultades a la policía."
   },
   {
     "title": "Sheinbaum habla de soberanía ante Trump en el G20; reconoce a migrantes mexicanos en EU",
@@ -337,7 +361,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:30",
     "image": "https://www.eluniversal.com.mx/resizer/v2/XUJD2UKVRJBM3K5ZBNTYUPYJT4.jpg?auth=d161303659573b30232e4c42ac25da15602197b1d8b57a71857aa507b09c95f9&smart=true&width=500",
     "title_en": "Sheinbaum talks about sovereignty to Trump at G20 and recognizes Mexican migrants in the US",
-    "summary_en": "The President of Mexico did not achieve a bilateral meeting with his American counterpart"
+    "summary_en": "The President of Mexico did not achieve a bilateral meeting with his American counterpart",
+    "resumen": "En el G20, Sheinbaum defendió la soberanía de México frente a Trump y reconoció el aporte de los migrantes mexicanos en Estados Unidos. Sin embargo, la presidenta no logró concretar una reunión bilateral con su homólogo estadounidense durante la cumbre."
   },
   {
     "title": "Papa León XIV aceptó la invitación para visitar México durante llamada con Sheinbaum: \"Estaría próximo a dar alguna fecha\", afirma Segob",
@@ -348,7 +373,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:30",
     "image": "https://www.infobae.com/resizer/v2/RTW7KCZ5DBG6ZCJGMSGT2MDWFY.png?auth=f483d0ee4c037b54ed7fdf3118815312cb38ae08d8f14ab4a853d679f5bce98d&smart=true&width=2752&height=1536",
     "title_en": "Pope Leo XIV accepted an invitation to visit Mexico during his call with Sheinbaum: \"I would be about to give some date,\" Segob says.",
-    "summary_en": "The secretary Rosa Icela Rodriguez said that the pontif expressed his willingness and addressed with the mandataria peace and migration situation during phone meeting on Saturday"
+    "summary_en": "The secretary Rosa Icela Rodriguez said that the pontif expressed his willingness and addressed with the mandataria peace and migration situation during phone meeting on Saturday",
+    "resumen": "El papa León XIV aceptó la invitación de Sheinbaum para visitar México durante una llamada telefónica el sábado, según la secretaria Rosa Icela Rodríguez. El pontífice mostró disposición y podría dar una fecha pronto; también hablaron de paz y de la situación migratoria."
   },
   {
     "title": "Claudia Sheinbaum nombra a Guadalupe Silva Oliver como nueva directora del IPN",
@@ -359,7 +385,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:27",
     "image": "",
     "title_en": "Claudia Sheinbaum appoints Guadalupe Silva Oliver as new director of IPN",
-    "summary_en": "MEXICO.- President Claudia Sheinbaum Pardo appointed Guadalupe Silva Oliver as new general director of the National Polytechnical Institute (IPN) after she was among the three most widely elected women at the democratic consultation that, for the first time, met with the views of the Polytechnical community. Through his social networks, his [...]"
+    "summary_en": "MEXICO.- President Claudia Sheinbaum Pardo appointed Guadalupe Silva Oliver as new general director of the National Polytechnical Institute (IPN) after she was among the three most widely elected women at the democratic consultation that, for the first time, met with the views of the Polytechnical community. Through his social networks, his [...]",
+    "resumen": "Guadalupe Silva Oliver será la nueva directora general del IPN, nombrada por la presidenta Sheinbaum tras quedar entre las tres mujeres más votadas en la consulta a la comunidad politécnica. Fue la primera vez que ese ejercicio recogió la opinión de la comunidad para definir el cargo."
   },
   {
     "title": "Tarjeta Violeta 2026: fecha límite para recoger la tarjeta y recibir 2 mil 600 pesos",
@@ -370,7 +397,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:20",
     "image": "https://www.infobae.com/resizer/v2/IQYNPN4SY5EOLOUDDLYUVQCWLI.jpg?auth=c4241369cf44fbc00d57142a1d8cb076289b082eaf0aa50fbee44866fc0dd671&smart=true&width=1920&height=1080",
     "title_en": "Violet Card 2026: deadline for picking up and receiving 2,000 600 pesos",
-    "summary_en": "The surrender takes place with the delegations of the Welfare Secretariat for each municipality"
+    "summary_en": "The surrender takes place with the delegations of the Welfare Secretariat for each municipality",
+    "resumen": "Quienes reciben la Tarjeta Violeta 2026 tienen fecha límite para recogerla y acceder a los 2 mil 600 pesos del apoyo. La entrega se realiza en las delegaciones de la Secretaría de Bienestar de cada municipio, así que conviene no dejarlo pasar."
   },
   {
     "title": "Felifer Macías arranca la semana con Acción por tu Ciudad en Querétaro",
@@ -381,7 +409,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:19",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b2024fba6a76.jpeg",
     "title_en": "Fétifer Máías starts the week with Action for your City in Querétaro",
-    "summary_en": "The local president of Querétaro, Felipe Fernando Macías, began his activities with a day of the program \"Action for your City,\" through which work was undertaken to cleanse, maintain and improve public spaces."
+    "summary_en": "The local president of Querétaro, Felipe Fernando Macías, began his activities with a day of the program \"Action for your City,\" through which work was undertaken to cleanse, maintain and improve public spaces.",
+    "resumen": "El alcalde de Querétaro, Felipe Fernando Macías, arrancó la semana con una jornada de Acción por tu Ciudad. El programa llevó limpieza, mantenimiento y mejoras a espacios públicos de la capital queretana."
   },
   {
     "title": "¿Cómo afectarían al peso mexicano las nuevas amenazas arancelarias de Donald Trump?",
@@ -392,7 +421,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:18",
     "image": "",
     "title_en": "How would Donald Trump's new tariff threats affect his Mexican weight?",
-    "summary_en": "- The threat of U.S. President Donald Trump to impose more tariffs on Mexico could generate market volatility and put an upward pressure on the exchange rate, leading to a depreciation of the weight against the dollar. The magnitude of impact will depend, however, on whether the warnings are translated [...]"
+    "summary_en": "- The threat of U.S. President Donald Trump to impose more tariffs on Mexico could generate market volatility and put an upward pressure on the exchange rate, leading to a depreciation of the weight against the dollar. The magnitude of impact will depend, however, on whether the warnings are translated [...]",
+    "resumen": "Las nuevas amenazas arancelarias de Donald Trump contra México podrían sacudir los mercados y empujar el tipo de cambio al alza, depreciando al peso. El tamaño del golpe dependerá de si las advertencias se convierten en medidas reales."
   },
   {
     "title": "CDMX expropia inmueble en la colonia Tránsito; Invi construirá viviendas de interés social y popular",
@@ -403,7 +433,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:17",
     "image": "https://www.eluniversal.com.mx/resizer/v2/SXZASQI3WBAA3HV43Z3OEEJRXM.jpg?auth=cf1d3ac572fbbf28710d5a388b9e2617194b3c908fc7a27c6e7cbf428919c565&smart=true&width=500",
     "title_en": "Exposite CDMX building in the colony Transit and Ini will build social and popular housing",
-    "summary_en": "The capital Government will be charged with compensation through the Institute"
+    "summary_en": "The capital Government will be charged with compensation through the Institute",
+    "resumen": "La Ciudad de México expropió un inmueble en la colonia Tránsito para que el Invi construya ahí viviendas de interés social y popular. El gobierno capitalino, a través del instituto, pagará la indemnización correspondiente por la propiedad."
   },
   {
     "title": "Rezago social muy alto se concentra en 168 municipios del país: Inegi",
@@ -414,7 +445,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:17",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/10/23/68fa546d62f9d.jpeg",
     "title_en": "Social Rezago very high is focused in 168 municipalities of the country: Inegi",
-    "summary_en": "The very low and low grades dominated in the north and south-west while high and very high levels had a higher presence in the south and south-east of the country. Benito Juárez, in Mexico City, had the lowest figure."
+    "summary_en": "The very low and low grades dominated in the north and south-west while high and very high levels had a higher presence in the south and south-east of the country. Benito Juárez, in Mexico City, had the lowest figure.",
+    "resumen": "El rezago social muy alto se concentra en 168 municipios del país, sobre todo en el sur y sureste, mientras el norte y centro-occidente registran los niveles más bajos. La alcaldía Benito Juárez, en la capital, tuvo el menor valor del índice, según el Inegi."
   },
   {
     "title": "Migrantes mexicanos generan 2.3 billones de dólares en EU; analizan retos de quienes regresan al país",
@@ -424,7 +456,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-14 11:15",
     "image": "https://www.eluniversal.com.mx/resizer/v2/YTRHAO3RGFDD7DRM4QKMBQAUNU.jpeg?auth=83f892276c78254bea68cf37d46572f7154732ae3c949c9270a73181bb5f889e&smart=true&width=500",
-    "title_en": "Mexican migrants generate 2.3 billion dollars in the US and discuss challenges for returnees"
+    "title_en": "Mexican migrants generate 2.3 billion dollars in the US and discuss challenges for returnees",
+    "resumen": "Los migrantes mexicanos generan 2.3 billones de dólares en Estados Unidos, una cifra que dimensiona su peso económico del otro lado de la frontera. Al mismo tiempo, se analizan los retos que enfrentan quienes deciden regresar al país."
   },
   {
     "title": "A 36 años de la partida de Francisco Gabilondo Soler: las historias detrás de las canciones de Cri-Cri que marcaron a México",
@@ -435,7 +468,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:06",
     "image": "https://www.infobae.com/resizer/v2/OGUWWTT5ORCWZHCMH5RUHEIXCQ.jpg?auth=86386e4d857deb1161cfbb0f03dadef6d0d893cf56ef3863b6d3a795cdca4c77&smart=true&width=1920&height=1080",
     "title_en": "36 years after Francisco Gabilondo Soler's departure: The Stories Behind Cri-Cri's Songs That Marked Mexico",
-    "summary_en": "36 years after his departure, Gabilondo Soler left an archives of 226 songs and about 500 characters present in Mexican collective memory"
+    "summary_en": "36 years after his departure, Gabilondo Soler left an archives of 226 songs and about 500 characters present in Mexican collective memory",
+    "resumen": "A 36 años de la muerte de Francisco Gabilondo Soler, el legado de Cri-Cri sigue vivo en la memoria de México: 226 canciones y alrededor de 500 personajes. Sus historias marcaron generaciones enteras y todavía se cuentan en los hogares mexicanos."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy lunes 14 de diciembre: Frente Frío 12 congela el país con heladas de 0 a 5 °C y rachas de viento",
@@ -459,7 +493,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:04",
     "image": "https://www.eluniversal.com.mx/resizer/v2/FIBOCQERXVE4HLLB42HTTQNKN4.jpeg?auth=2c621a031590fab48090a69a716ad11a3e03fa41cee0a394e58b54276e0c989c&smart=true&width=500",
     "title_en": "Segob rejects that ASFand UIF have acted according to electoral times and acts according to research, says",
-    "summary_en": "Rosa Icela Rodriguez argued that it will be up to ASF and IIF to report about progress with research"
+    "summary_en": "Rosa Icela Rodriguez argued that it will be up to ASF and IIF to report about progress with research",
+    "resumen": "La secretaria Rosa Icela Rodríguez rechazó que la ASF y la UIF actúen al ritmo de los tiempos electorales. Aseguró que las investigaciones avanzan conforme a sus propios procesos y que corresponderá a esos órganos informar sobre los resultados."
   },
   {
     "title": "Recapturan a “El Lucas”, líder y uno de los fundadores de la Anti-Unión en CDMX",
@@ -483,7 +518,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2020/07/28/66eb6149d0054.png",
     "title_en": "The minimum wage: will your pension really improve if you gain more than you share with IMSS?",
-    "summary_en": "In addition to your pension, we have to share with the minimum wage if you gain more than that and have an impact on saving housing sub-account, Fonacot loans, Inphonavit credit and social security benefits."
+    "summary_en": "In addition to your pension, we have to share with the minimum wage if you gain more than that and have an impact on saving housing sub-account, Fonacot loans, Inphonavit credit and social security benefits.",
+    "resumen": "Cotizar en el IMSS con el salario mínimo ganando más puede salir caro: afecta la pensión, el ahorro de vivienda, préstamos de Fonacot, el crédito Infonavit y otras prestaciones. El alza al salario mínimo reabre la pregunta de cuánto se pierde con esa práctica."
   },
   {
     "title": "Sheinbaum confirmó lo que muchos pensaban de Olinia: no serán autos eléctricos para competir contra Tesla",
@@ -494,7 +530,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 11:00",
     "image": "",
     "title_en": "Sheinbaum confirmed what many thought of Olinia: they will not be electrical cars to compete with Tesla",
-    "summary_en": "Claudia Sheinbaum stated that Olinia isn't born to fight with big cars or to boast about global brands. The bet, she said, goes to the town centre and to short tours with logic of daily mobility. The message arrived at the morning of December 15, 2025, from the National Palace. That's how she insisted on the key idea: Olinia's mini..."
+    "summary_en": "Claudia Sheinbaum stated that Olinia isn't born to fight with big cars or to boast about global brands. The bet, she said, goes to the town centre and to short tours with logic of daily mobility. The message arrived at the morning of December 15, 2025, from the National Palace. That's how she insisted on the key idea: Olinia's mini...",
+    "resumen": "Sheinbaum aclaró que Olinia no nace para competir contra Tesla ni contra los autos grandes de las marcas globales. La apuesta es un vehículo pequeño para trayectos cortos y movilidad diaria en el centro de las ciudades, como lo explicó en la mañanera del 15 de diciembre de 2025."
   },
   {
     "title": "Papa León XIV acepta invitación para visitar México; aún no hay fecha, informa Rosa Icela Rodríguez",
@@ -505,7 +542,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 10:54",
     "image": "https://www.eluniversal.com.mx/resizer/v2/Z3H4WAWLFBAYRBPUP6EXYVUMVA.jpeg?auth=6413861658346b282b4e2eacb453ad08a0cfa78547b1d595c3a5542e666ca0f0&smart=true&width=500",
     "title_en": "Papa León XIV accepts an invitation to visit Mexico. No date yet, reports Rosa Icela Rodriguez",
-    "summary_en": "The Secretary of Government noted that during the conversation the situation of Mexicans living in the United States was also addressed."
+    "summary_en": "The Secretary of Government noted that during the conversation the situation of Mexicans living in the United States was also addressed.",
+    "resumen": "El papa León XIV aceptó la invitación para visitar México, aunque todavía no hay fecha definida, informó la secretaria Rosa Icela Rodríguez. En la conversación también se abordó la situación de los mexicanos que viven en Estados Unidos."
   },
   {
     "title": "En segunda fila, Claudia Sheinbaum posa junto al presidente de Corea del Sur en la foto oficial del G20",
@@ -528,7 +566,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-14 10:47",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/UR3_SJU0TNz7cbDyXGOpjoO2nho=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/N3MEZHLHHBEZTAB73KIAFYC3JM.jpeg",
-    "title_en": "USSEC promotes production of animal protein with sustainable soya in Mexico"
+    "title_en": "USSEC promotes production of animal protein with sustainable soya in Mexico",
+    "resumen": "USSEC impulsa en México la producción de proteína animal con soya sostenible, en un esfuerzo por hacer más responsable la cadena alimentaria. La iniciativa busca que la soya usada en la producción animal cumpla criterios de sostenibilidad."
   },
   {
     "title": "Sheinbaum descarta por ahora una reunión privada con Trump en el G20 de Miami",
@@ -552,7 +591,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 10:45",
     "image": "",
     "title_en": "Mexico gets 79 complaints from Mexicans recruited for Russian-Ukrainian war",
-    "summary_en": "MEXICO.- The Government of Mexico received 79 complaints from families of Mexicans who were allegedly recruited to participate in the armed conflict between Russia and Ukraine, said Rosa Icela Rodriguez, Secretary of Government. The civil servants stated that the federal authorities will have their attention and await responses from both countries to..."
+    "summary_en": "MEXICO.- The Government of Mexico received 79 complaints from families of Mexicans who were allegedly recruited to participate in the armed conflict between Russia and Ukraine, said Rosa Icela Rodriguez, Secretary of Government. The civil servants stated that the federal authorities will have their attention and await responses from both countries to...",
+    "resumen": "El gobierno de México recibió 79 quejas de familiares de mexicanos presuntamente reclutados para la guerra entre Rusia y Ucrania, informó Rosa Icela Rodríguez. Las autoridades federales mantendrán la atención del caso y esperan respuesta de ambos países."
   },
   {
     "title": "Movilizaciones y protestas marcan la agenda de este lunes en CDMX; prevén actividades en varias alcaldías",
@@ -563,7 +603,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 10:41",
     "image": "https://www.eluniversal.com.mx/resizer/v2/GLWWNGRREJDJPD3VZANKS3CTTU.jpg?auth=26420ab4baf8917941c386e8a960abc082ad2d41331477b5cb7088b5b3450dc2&smart=true&width=500",
     "title_en": "Mobilization and protests mark the agenda of this Monday at CDMX and anticipate activities at several mayors",
-    "summary_en": "Mobilization began from 6: 30"
+    "summary_en": "Mobilization began from 6: 30",
+    "resumen": "Este lunes la Ciudad de México amaneció con movilizaciones y protestas en varias alcaldías, con actividades previstas desde las 6:30 de la mañana. La agenda de manifestaciones marcó el ritmo de la capital desde temprano."
   },
   {
     "title": "Claudia Sheinbaum se reúne con la primera ministra de Japón en el G20: destaca la estrecha relación económica",
@@ -574,7 +615,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 10:41",
     "image": "https://www.infobae.com/resizer/v2/EWPAWMBKYBGGNBPBIV4T4GA2YM.jpg?auth=174f510bf47375cdc1daa1eba740d30970bd23dea6a3e1f9d2f662679bacf460&smart=true&width=1920&height=1080",
     "title_en": "Claudia Sheinbaum meets with Prime Minister of Japan at G20: Highlights close economic relations",
-    "summary_en": "Sheinbaum spoke with the Prime Minister of Japan and greeted Modi at G20 Miami 2026. No private meeting with Trump's been scheduled. Know his schedule"
+    "summary_en": "Sheinbaum spoke with the Prime Minister of Japan and greeted Modi at G20 Miami 2026. No private meeting with Trump's been scheduled. Know his schedule",
+    "resumen": "Sheinbaum se reunió con la primera ministra de Japón durante el G20 en Miami y destacó la estrecha relación económica entre ambos países. También saludó a Modi, mientras que no tiene prevista una reunión privada con Trump en la cumbre."
   },
   {
     "title": "Sheinbaum nombra a Guadalupe Silva como nueva directora del IPN: ‘Quedó entre las 3 mujeres más votadas’",
@@ -585,7 +627,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 10:36",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/6TXCGp4GdsYJRrAzUQ2dZY1iems=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/YPDFXJRBUBA7BFEPNU2OC2REWY.png",
     "title_en": "Sheinbaum appoints Guadalupe Silva as a new director of the IPN: 'He was among 3 most elected women'",
-    "summary_en": "Guadelupe Silva Oliver was the first woman to run the high school of Chemical Engineering and Extractive Industries, with 25 years of teaching."
+    "summary_en": "Guadelupe Silva Oliver was the first woman to run the high school of Chemical Engineering and Extractive Industries, with 25 years of teaching.",
+    "resumen": "Guadalupe Silva Oliver, nueva directora del IPN, quedó entre las tres mujeres más votadas en la consulta politécnica. Suma 25 años de trayectoria docente y fue la primera mujer en dirigir la Escuela Superior de Ingeniería Química e Industrias Extractivas."
   },
   {
     "title": "Amazon está rematando el mejor set de LEGO para regalar a los fans de Nintendo en Navidad: el Game Boy con 421 piezas",
@@ -609,7 +652,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 10:32",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b2019e186839.jpeg",
     "title_en": "Mexican Peso Loses Ground To The Dollar",
-    "summary_en": "Local operators are expecting to receive the latest announcement of the Banxico's monetary policy by Thursday. It will be expected that the rate will be at 6.25%."
+    "summary_en": "Local operators are expecting to receive the latest announcement of the Banxico's monetary policy by Thursday. It will be expected that the rate will be at 6.25%.",
+    "resumen": "El peso mexicano perdió terreno frente al dólar mientras los operadores esperan el jueves el último anuncio de política monetaria del Banxico en el año. El mercado anticipa que la tasa se mantendrá en 6.25%."
   },
   {
     "title": "Carlos Rivera y Cynthia Rodríguez anuncian el nacimiento de su hija María",
@@ -1177,7 +1221,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 06:04",
     "image": "https://cdn-3.expansion.mx/dims4/default/afe8ac0/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fc4%2F99%2F2ee2ac2043fe85bda5ebdc4268ae%2Fmarcha-gay-cdmx-2026.jpeg",
     "title_en": "We believe in politics but we mistrust politics",
-    "summary_en": "Although 6 out of 10 Mexicans believe in politics, 80% believe that parties will mainly seek their own benefits, according to an Ibero survey."
+    "summary_en": "Although 6 out of 10 Mexicans believe in politics, 80% believe that parties will mainly seek their own benefits, according to an Ibero survey.",
+    "resumen": "Seis de cada 10 mexicanos creen en la política, pero el 80% piensa que los partidos buscarán principalmente su propio beneficio, según una encuesta de la Ibero. La paradoja resume la desconfianza que atraviesa la vida pública del país."
   },
   {
     "title": "El Plan México de Sheinbaum incomoda al gobierno de Trump y da argumentos para más aranceles",
@@ -1188,7 +1233,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 05:55",
     "image": "https://cdn-3.expansion.mx/dims4/default/3beea4e/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F8a%2F91%2Fab4901cc4e408accfe78e3b56e32%2Fsobrecapacidad-plan-mexico-sheinbaum-trump-aranceles.jpeg",
     "title_en": "The Sheinbaum's Mexico Plan makes the Trump government uncomfortable and lays out arguments for more tariffs",
-    "summary_en": "The U.S. challenges Mexico's fiscal incentives and production targets while both countries are negotiating a tariff reduction."
+    "summary_en": "The U.S. challenges Mexico's fiscal incentives and production targets while both countries are negotiating a tariff reduction.",
+    "resumen": "El Plan México de Sheinbaum incomoda al gobierno de Trump, que cuestiona los estímulos fiscales y las metas de producción mexicanas. En plena negociación para reducir aranceles, Washington podría usar esos argumentos para justificar más gravámenes."
   },
   {
     "title": "Los OMV alertan por riesgos ventajas competitivas de Bait y CFE en Altán",
@@ -1199,7 +1245,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 05:55",
     "image": "https://cdn-3.expansion.mx/dims4/default/8d0eb36/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F02%2F12%2F676767a3417d8c9490102ca07b44%2Ftorre-de-comunicaciones-entre-marcas-mexicanas.png",
     "title_en": "MVCs alert for risks competitive benefits of Bait and CFE at Altan",
-    "summary_en": "Bait's participation in the infrastructure and CFE's share and commercial presence give rise to concern among MOTAPM, who fear unequal access to the wholesale capacity and prices of the Altan network."
+    "summary_en": "Bait's participation in the infrastructure and CFE's share and commercial presence give rise to concern among MOTAPM, who fear unequal access to the wholesale capacity and prices of the Altan network.",
+    "resumen": "Los operadores móviles virtuales alertan por posibles ventajas competitivas de Bait y la CFE dentro de Altán. Temen un acceso desigual a la capacidad y a las tarifas mayoristas de la red, lo que pondría en riesgo la competencia en telecomunicaciones."
   },
   {
     "title": "Horario y canales para ver EN VIVO HOY América vs Pumas; se juegan el pase a la final",
