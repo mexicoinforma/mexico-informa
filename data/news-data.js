@@ -8,7 +8,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:35",
     "image": "https://www.eluniversal.com.mx/resizer/v2/RA3YA6AJGZDBDINZSUCS7FJVOQ.jpg?auth=6d47bd1dfc31219e9e59ef8d4a3febc77f0405c228e0ecbf3707f4335cd47f60&smart=true&width=500",
     "title_en": "INN widely valid credentials to vote to come to an end on 31 December and will benefit more than 4 million voters",
-    "summary_en": "The measure aims at guaranteeing the right to vote for citizens during the federal and local electoral processes 2026-2027"
+    "summary_en": "The measure aims at guaranteeing the right to vote for citizens during the federal and local electoral processes 2026-2027",
+    "resumen": "Una credencial para votar que vence puede parecer un trámite menor, hasta que llega el día de la elección y ese plástico se convierte en la diferencia entre participar o quedarse fuera. Por eso la decisión de ampliar la vigencia de las credenciales que vencen el 31 de diciembre tiene un alcance que va mucho más allá de una fecha impresa: beneficiará a más de 4 millones de electores que, de otro modo, tendrían que renovar su documento para poder votar en los procesos electorales federal y locales de 2026-2027. La medida busca garantizar el derecho al voto de la ciudadanía en ese periodo, y en esa frase, breve como suena, está contenida una preocupación de fondo para cualquier democracia: que ningún requisito administrativo termine pesando más que la voluntad de las personas de elegir a sus representantes.\n\nPara millones de mexicanas y mexicanos, la credencial para votar es también su identificación cotidiana, el documento que se presenta en bancos, oficinas y trámites de todo tipo. Cuando su vigencia se acerca al final, no siempre hay tiempo, cercanía o condiciones para renovarla de inmediato: hay quienes viven lejos de un módulo, quienes trabajan jornadas que no dejan espacio, quienes enfrentan problemas de salud o de movilidad, y quienes simplemente no se enteran a tiempo de que su credencial está por vencer. Ampliar su vigencia para fines electorales reconoce esa realidad y evita que una fecha de vencimiento se convierta en una barrera silenciosa. No se trata de un favor, sino de proteger un derecho que la Constitución reconoce y que solo se ejerce de verdad cuando el Estado facilita, y no complica, su ejercicio.\n\nEl contexto también importa. Los procesos de 2026-2027 incluirán elecciones federales y locales, es decir, decisiones que tocan desde la representación nacional hasta los gobiernos más cercanos a la vida diaria de cada comunidad. En comicios así, cada voto cuenta y cada persona excluida por un trámite representa una voz menos en la definición del rumbo del país y de su localidad. Que más de 4 millones de electores puedan votar con una credencial cuya vigencia fue ampliada significa que la participación no dependerá de haber alcanzado a renovar un documento antes de una fecha límite, sino de la decisión libre de acudir a las urnas. Es, en el fondo, una apuesta por una democracia más incluyente, donde las reglas sirven a la ciudadanía y no al revés.\n\nQueda, por supuesto, la tarea de informar. Una ampliación de vigencia solo cumple su propósito si las personas beneficiadas saben que su credencial seguirá siendo válida para votar y no se quedan en casa creyendo que ya no pueden participar. También será importante que, pasado el proceso electoral, quienes tengan la credencial vencida la renueven para mantener vigente su identificación en la vida cotidiana. Pero el mensaje central de esta decisión es claro y vale la pena subrayarlo: el derecho al voto no debería perderse por una fecha impresa en un plástico. Con esta medida, millones de electores llegan a los procesos de 2026-2027 con la certeza de que su voz seguirá contando, y eso, en cualquier democracia que se tome en serio a su ciudadanía, es una noticia que merece ser celebrada y, sobre todo, ejercida."
   },
   {
     "title": "Los primeros 100 días de Claudia Sheinbaum",
@@ -19,7 +20,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:33",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/x4vRBircs_JBgng6FLeOrLm6dCU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/R4KLUCD7EBBQFDBPYMRG332XIQ.jpg",
     "title_en": "The first 100 days of Claudia Sheinbaum",
-    "summary_en": "Expand directly affects prices of products, generating a dominant effect that affects consumers and producers alike."
+    "summary_en": "Expand directly affects prices of products, generating a dominant effect that affects consumers and producers alike.",
+    "resumen": "A cien días de iniciado el gobierno de Claudia Sheinbaum, el balance pone el foco en un problema que se siente en el bolsillo: la extorsión encarece productos y termina golpeando tanto a quienes venden como a quienes compran, en una cadena que no se detiene en un solo sector."
   },
   {
     "title": "Movimiento Ciudadano denuncia a gobierno federal ante INE por intervenir en elección de Nuevo León",
@@ -30,7 +32,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:32",
     "image": "",
     "title_en": "Civil Movement Denounces Federal Government to INE for Reparations in Nuevo León's Choice",
-    "summary_en": "MEXICO.- The national leader of Civil Movement (MC), Jorge Álvarez Máynez, reported that she filed a complaint with the National Electoral Institute (INE) about the alleged interference of the federal government with the Nuevo León electoral process after President Claudia Sheinbaum Pardo questioned the potential candidacy of Mariana Rodriguez Cantú..."
+    "summary_en": "MEXICO.- The national leader of Civil Movement (MC), Jorge Álvarez Máynez, reported that she filed a complaint with the National Electoral Institute (INE) about the alleged interference of the federal government with the Nuevo León electoral process after President Claudia Sheinbaum Pardo questioned the potential candidacy of Mariana Rodriguez Cantú...",
+    "resumen": "La disputa por Nuevo León ya no se libra solo en las calles, en las encuestas o en los discursos de campaña: ahora también se pelea en los escritorios del Instituto Nacional Electoral. Movimiento Ciudadano presentó una denuncia contra el gobierno federal por una presunta intromisión en el proceso electoral de ese estado, luego de que la presidenta Claudia Sheinbaum Pardo cuestionó la posible candidatura de Mariana Rodríguez Cantú a la gubernatura por su vínculo matrimonial con el actual gobernador, Samuel García Sepúlveda. El dirigente nacional de Movimiento Ciudadano, Jorge Álvarez Máynez, informó de la presentación del recurso y acusó a Morena de violar las leyes electorales, con una frase que resume el tono de la confrontación: aseguró que la candidata de ese partido a la gubernatura, Clara Luz Flores Carrales, “no levanta. Por eso están desesperados”.\n\nEl documento fue dirigido a la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva del INE y denuncia presuntas violaciones a los principios de imparcialidad, neutralidad y equidad durante el Proceso Electoral Local de Nuevo León 2026-2027. Lo presentaron Juan Ignacio Zavala Gutiérrez, Juan Miguel Castro Rendón y Juan Manuel Ramírez Velasco, quienes representan a Movimiento Ciudadano ante el Consejo General del INE como consejero del Poder Legislativo, representante propietario y representante suplente, respectivamente. En el centro de la denuncia está la presunta intervención del gobierno federal en la contienda, a raíz de las declaraciones presidenciales sobre la posible candidatura de Mariana Rodríguez. Para Movimiento Ciudadano, que la titular del Ejecutivo federal se pronuncie sobre una eventual aspirante no es una simple opinión: es, desde su óptica, una intromisión que rompe el piso parejo que debe regir toda elección.\n\nEl origen del conflicto está en lo que Sheinbaum dijo el martes pasado durante su conferencia de prensa en Palacio Nacional. Ahí expresó su desacuerdo con que un gobernante deje el cargo a su esposa o que un familiar ocupe el puesto después de su administración. “Ustedes saben que más allá de Mariana [Rodríguez] y la opinión que yo pueda tener de ella nosotros no estamos de acuerdo en que un gobernante deje a su esposa o que un gobernante, después de un gobernante, quede un familiar. Afortunadamente ya quedó en la Constitución para el 2030”, declaró. La Presidenta también cuestionó que un familiar suceda a un mandatario, ya sea su hermano, primo o sobrino, y calificó esas prácticas como nepotismo: “Yo no estoy de acuerdo en que quien siga sea el hermano, primo, sobrino, no estoy de acuerdo con eso. Hay nepotismo en eso, no estoy de acuerdo con eso, pero bueno, ya la opinión sobre Mariana es otra cosa, es sobre la situación”, agregó.\n\nLo que sigue es una discusión de fondo sobre los límites del poder en tiempos electorales. De un lado, la defensa contra el nepotismo y las sucesiones familiares, un tema que ha generado amplio debate público y que ya quedó plasmado en la Constitución para 2030. Del otro, la exigencia de que las autoridades mantengan imparcialidad y no influyan, ni siquiera con declaraciones, en las decisiones que corresponden exclusivamente a la ciudadanía de Nuevo León. El INE tendrá que valorar si las palabras presidenciales constituyen una violación a los principios de neutralidad y equidad o si se trata de una postura política dentro de los márgenes permitidos. Mientras tanto, la elección nuevoleonesa suma un nuevo frente: el jurídico, donde cada declaración puede convertirse en expediente y cada expediente, en munición de campaña. Para las y los votantes, la pregunta de fondo sigue siendo la misma: que la decisión sobre quién gobierne Nuevo León se tome en las urnas, con reglas claras y sin que nadie, desde el poder, incline la balanza."
   },
   {
     "title": "¿Y si se cumpliera la amenaza militar de EU?",
@@ -41,7 +44,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:26",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/wiDCInWzmeBspvk6T4GQuCX-6HM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/KI77LE2Z4JFKRLMUEONIFFTOQM.jpg",
     "title_en": "What if the U.S. military threat was met?",
-    "summary_en": "If the unilateral American military presence - with missiles, drones or commands - became reality in actions of combat within Mexican territory, what role would have been to play with Sheinbaum's government with such a violation of our sovereignty?"
+    "summary_en": "If the unilateral American military presence - with missiles, drones or commands - became reality in actions of combat within Mexican territory, what role would have been to play with Sheinbaum's government with such a violation of our sovereignty?",
+    "resumen": "La pregunta incomoda y obliga a mirar el escenario completo: si Estados Unidos actuara militarmente dentro de México con misiles, drones o comandos, ¿qué margen le quedaría al gobierno mexicano frente a una violación directa de la soberanía nacional?"
   },
   {
     "title": "Asesinato del sacerdote Bertoldo Estrada: Detienen en Guerrero a implicado en el homicidio",
@@ -52,7 +56,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:25",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/lT1jdKqVjx-8NPBOXo49dB3fPWk=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/Y45GUUCYBFDXHLVDEGPZQYBBWU.jpeg",
     "title_en": "Killing of Bertoldo Estrada priest: Remanded at Guerrero",
-    "summary_en": "Harface reported about the detention of Miguel Ángel 'N', involved in the murder of priest Bertoldo Pantaleon Estrada."
+    "summary_en": "Harface reported about the detention of Miguel Ángel 'N', involved in the murder of priest Bertoldo Pantaleon Estrada.",
+    "resumen": "La investigación por el asesinato del sacerdote Bertoldo Pantaleón Estrada dio un paso en Guerrero con la detención de Miguel Ángel ‘N’, señalado como implicado en el homicidio, según informó Omar García Harfuch al dar a conocer el avance del caso."
   },
   {
     "title": "Los números positivos de Omar García",
@@ -63,7 +68,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:24",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/-49LUg6nqOGt8tUEp7KyvyBt1nE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/TEXP5F2AWBB6PBQXOIVJX2APFY.jpg",
     "title_en": "The Positive Numbers of Omar García",
-    "summary_en": "The positive figures submitted to senators at the Glosa of President Claudia Sheinbaum's First Government Report did not mean that the issue of security was resolved but there was progress."
+    "summary_en": "The positive figures submitted to senators at the Glosa of President Claudia Sheinbaum's First Government Report did not mean that the issue of security was resolved but there was progress.",
+    "resumen": "Las cifras de seguridad presentadas ante senadores durante la Glosa del Primer Informe muestran avances, pero no un problema resuelto. El balance reconoce resultados positivos sin perder de vista que la violencia sigue exigiendo respuestas de fondo."
   },
   {
     "title": "Alcaldía Miguel Hidalgo activa operativo navideño de Protección Civil; buscan prevenir incendios y explosiones hasta enero",
@@ -74,7 +80,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:23",
     "image": "https://www.eluniversal.com.mx/resizer/v2/V23DF5V3RBCZVAHA5ZV5YBLDAA.jpeg?auth=672108c2c66189fe25809793bbb773c06ab4990754e1238cfa1d533b9af7d713&smart=true&width=500",
     "title_en": "Mayor Miguel Hidalgo Active Civil Protection Christmas Operation and seek to prevent fires and explosions up to January",
-    "summary_en": "The edil explained that the operative aims to prevent accidents related to the use of gas tanks and electrical installations"
+    "summary_en": "The edil explained that the operative aims to prevent accidents related to the use of gas tanks and electrical installations",
+    "resumen": "La alcaldía Miguel Hidalgo puso en marcha un operativo navideño de Protección Civil que se mantendrá hasta enero para prevenir incendios y explosiones, con atención especial en tanques de gas e instalaciones eléctricas durante las fiestas decembrinas."
   },
   {
     "title": "¿Por qué decidiste reventar la marcha y vestir de negro a México?",
@@ -85,7 +92,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:22",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/mYqttDX9g-mx3Mt1sCO9AKxb_pA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/5VU2PE4ELRAHTPDUSRLUZ5GJKQ.jpg",
     "title_en": "Why did you decide to blow up the march and wear black to Mexico?",
-    "summary_en": "I figure you're a brother or a young mother. Because the black curtain didn't allow your age to be distinguished. But I did let them see your intention. You wanted to put up with fear."
+    "summary_en": "I figure you're a brother or a young mother. Because the black curtain didn't allow your age to be distinguished. But I did let them see your intention. You wanted to put up with fear.",
+    "resumen": "Una marcha, un telón negro y una pregunta directa: ¿por qué vestir de negro a México y reventar la protesta? El texto interpela a quien, oculto tras esa imagen, buscaba infundir miedo más que abrir un diálogo."
   },
   {
     "title": "Más trabajo para SSPC: Veracruz y Guerrero en la mira",
@@ -96,7 +104,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:18",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Y3Dmm3w5Vny0pP3ReF9a8TzcQh4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/AEXVGJEFI5CXZA4WUMXXB7JPVM.png",
     "title_en": "More work for SSPC: Veracruz and Guerrero at the glance",
-    "summary_en": "Now citrus producers are currently looking at crime and they seem to have been barely held up by the \"El Botox\" detention at Michoacan."
+    "summary_en": "Now citrus producers are currently looking at crime and they seem to have been barely held up by the \"El Botox\" detention at Michoacan.",
+    "resumen": "Después de la detención de “El Botox” en Michoacán, la delincuencia puso la mira en productores de cítricos y el trabajo para la Secretaría de Seguridad crece, con Veracruz y Guerrero como focos de atención en esta nueva etapa."
   },
   {
     "title": "Llévele, llévele... cobijas de García Harfuch: ¿Dónde comprar mercancía con la imagen del secretario?",
@@ -107,7 +116,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:16",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/PE-VLeUTDS3iibPe8OvjLrTGYB4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/V23FXZEAL5BMHO33LPIQTRUITQ.jpg",
     "title_en": "Take him and get him... and get his cover from Garcia Harface: Where to buy merchandise with his cover?",
-    "summary_en": "The \"fever\" for having a blanket or a doll from Mexico's Security Secretary Omar García Harface reached the digital platforms."
+    "summary_en": "The \"fever\" for having a blanket or a doll from Mexico's Security Secretary Omar García Harface reached the digital platforms.",
+    "resumen": "La imagen de Omar García Harfuch saltó de la función pública a las plataformas digitales: cobijas y muñecos con su figura se venden en línea y muestran cómo la popularidad de un funcionario también se convierte en mercancía."
   },
   {
     "title": "García Harfuch es padrino: Asiste a graduación de cadetes de la Escuela Naval Militar",
@@ -118,7 +128,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:15",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/kF8o4Yh1O_ZYgGCNOtst4pd2pFc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/U6RROZKA5NHXHKHOTU3NSZHPTI.jpeg",
     "title_en": "García Harface's best man: A cadet graduate from Military Naval School",
-    "summary_en": "President Claudia Sheinbaum attended the Guardian Graduate Ceremony, located at Antón Lizardo, Veracruz."
+    "summary_en": "President Claudia Sheinbaum attended the Guardian Graduate Ceremony, located at Antón Lizardo, Veracruz.",
+    "resumen": "En Antón Lizardo, Veracruz, la ceremonia de graduación de guardiamarinas de la Escuela Naval Militar reunió a la presidenta Claudia Sheinbaum y a Omar García Harfuch como padrino de una nueva generación de cadetes navales."
   },
   {
     "title": "‘A calar’ el terreno: Harfuch viaja a Sinaloa para conocer dónde estará la nueva prisión tras balacera",
@@ -129,7 +140,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:14",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/zs_1Oj6JSy1BLenYYF0ZGj3Q--Q=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/MHNP4IEGSJEODFJO6QWBLKILA4.jpg",
     "title_en": "'To clear 'the ground: Harface travels to Sinaloa to find out where the new prison will be after shooting.",
-    "summary_en": "\"The visits are part of a unique strategy with shared objectives and continuous co-ordination between federal institutions and state and local authorities.\""
+    "summary_en": "\"The visits are part of a unique strategy with shared objectives and continuous co-ordination between federal institutions and state and local authorities.\"",
+    "resumen": "Omar García Harfuch viajó a Sinaloa para conocer el terreno donde estará una nueva prisión, tras una balacera reciente, y defendió la coordinación constante entre instituciones federales, estatales y municipales como eje de la estrategia de seguridad."
   },
   {
     "title": "Precio del dólar hoy lunes 14 de diciembre en México: peso mexicano retrocede y vuelve a rozar las 20 unidades",
@@ -140,7 +152,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:11",
     "image": "https://www.infobae.com/resizer/v2/FHLZQOY7URGQVO4N6T76BZKT2Q.jpg?auth=863c9c5331cbde60a4a1d1d00fd34371724fcb377727a7202957e42848a2c4e1&smart=true&width=1920&height=1080",
     "title_en": "The price of the dollar today Monday 14 December in Mexico: Mexican weight goes back and again scattering all 20 units",
-    "summary_en": "Investors keep their attention at the G20 Leaders Summit and at the latest international banks' monetary policy decisions"
+    "summary_en": "Investors keep their attention at the G20 Leaders Summit and at the latest international banks' monetary policy decisions",
+    "resumen": "El peso arrancó la jornada retrocediendo frente al dólar y volvió a rozar las 20 unidades, mientras los inversionistas siguen atentos a la Cumbre de Líderes del G20 y a las decisiones de política monetaria de bancos internacionales."
   },
   {
     "title": "México marca tema en el G20: Finlandia y España retoman mensaje de Sheinbaum sobre la felicidad",
@@ -151,7 +164,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:11",
     "image": "https://www.infobae.com/resizer/v2/OGPAMLVTWJAXJPQ5REH3FX2EWM.JPG?auth=3af76bdca66cecfe537990da4e0c052dbbbb0ddfcb1d26efe04398ac6ba2e900&smart=true&width=8256&height=5504",
     "title_en": "Mexico's G20 theme: Finland and Spain Rejoin Sheinbaum's message about Happiness",
-    "summary_en": "Mexico's president's proposal to measure progress by quality of life found support for European leaders that linked her with the risks and benefits of today's most disruptive technologies"
+    "summary_en": "Mexico's president's proposal to measure progress by quality of life found support for European leaders that linked her with the risks and benefits of today's most disruptive technologies",
+    "resumen": "La idea de medir el progreso por la calidad de vida y la felicidad, planteada por Claudia Sheinbaum en el G20, encontró eco en líderes de Finlandia y España, que la vincularon con los riesgos y beneficios de la tecnología más disruptiva."
   },
   {
     "title": "Sheinbaum y Trump no tendrán reunión bilateral en el G20: No hay acuerdo final sobre el T-MEC",
@@ -175,7 +189,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:09",
     "image": "https://www.eluniversal.com.mx/resizer/v2/4CNPDTV2SRFSFLQSI6YYJFGR4Q.jpg?auth=ec5298c3addf6c26a4655ecce554ce33e6ce99abd1c19417eec88b11d7f73449&smart=true&width=500",
     "title_en": "CDMX will install 600 free mental health stations and clinical laboratories and will invest 400 mdp",
-    "summary_en": "With this, the capital administration aims to move from 319 health care centers run by the IMSS- Welfare to a total of 919"
+    "summary_en": "With this, the capital administration aims to move from 319 health care centers run by the IMSS- Welfare to a total of 919",
+    "resumen": "La Ciudad de México instalará 600 estaciones gratuitas de salud mental y laboratorios clínicos con una inversión de 400 millones de pesos, para pasar de 319 centros a cargo del IMSS-Bienestar a un total de 919 puntos de atención."
   },
   {
     "title": "Asesinan a tiros al influencer mexicano \"El Seras\" cuando transmitía en vivo en su canal",
@@ -186,7 +201,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b204b3b23339.png",
     "title_en": "They shoot and kill Mexican influence \"El Seras\" as they broadcast live on their channel",
-    "summary_en": "The state prosecutor's office opened an investigation but there's currently no official statement about crime."
+    "summary_en": "The state prosecutor's office opened an investigation but there's currently no official statement about crime.",
+    "resumen": "El influencer conocido como “El Seras” fue asesinado a tiros mientras transmitía en vivo en su canal. La fiscalía estatal abrió una investigación, aunque hasta ahora no hay un comunicado oficial que explique cómo ocurrió el crimen."
   },
   {
     "title": "EEUU acusa a 20 personas de traficar armas desde Arizona para abastecer al Cártel de Sinaloa",
@@ -197,7 +213,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:05",
     "image": "https://www.infobae.com/resizer/v2/SXEEHD4AXFAARO3QDNKAP6M5FM.png?auth=6e449e1b84a21c765573ea03889bd21c854575e32848d9f530d31b6e0ce551a1&smart=true&width=2752&height=1536",
     "title_en": "The U.S. accused 20 people of arms trafficking from Arizona to supply Sinaloa's cartel",
-    "summary_en": "A hidden rifle with Christmas ornaments allowed U.S. agents to discover a network that bought hundreds of weapons by means of loans in Phoenix to smuggle them to Mexico. The investigation lasted a year and resulted in charges against 20 people"
+    "summary_en": "A hidden rifle with Christmas ornaments allowed U.S. agents to discover a network that bought hundreds of weapons by means of loans in Phoenix to smuggle them to Mexico. The investigation lasted a year and resulted in charges against 20 people",
+    "resumen": "Un rifle oculto entre adornos navideños destapó en Arizona una red que compraba cientos de armas con prestanombres en Phoenix para enviarlas a México. Tras un año de investigación, Estados Unidos acusó a 20 personas de abastecer al Cártel de Sinaloa."
   },
   {
     "title": "MC denuncia ante el INE al Gobierno federal por presunta intromisión en Nuevo León rumbo a las elecciones 2027",
@@ -221,7 +238,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:02",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b204b3354f96.jpeg",
     "title_en": "Sheinbaum discard signing trade agreement between Mexico and the EU at G20 summit",
-    "summary_en": "The President of Mexico stated that a bilateral meeting with American President Donald Trump was not scheduled at the G20 summit."
+    "summary_en": "The President of Mexico stated that a bilateral meeting with American President Donald Trump was not scheduled at the G20 summit.",
+    "resumen": "Claudia Sheinbaum descartó que México y Estados Unidos firmen un acuerdo comercial durante la cumbre del G20 y aclaró que no está previsto un encuentro bilateral con Donald Trump en ese marco, pese a las expectativas previas."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy lunes 14 de diciembre: Frente Frío 12 congela el país con heladas de 0 a 5 °C y rachas de viento",
@@ -245,7 +263,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:01",
     "image": "",
     "title_en": "Puebla will manufacture the Olinia mini car with chips made in the country",
-    "summary_en": "To put a car from scratch into a country that has been maquilador of foreign giants for decades sounds like a capital challenge. Nevertheless, the Mexican government has already put into place its own car project: Puebla will house the production plant of Olinia, the mini-electric car developed with technologies created at national universities. The..."
+    "summary_en": "To put a car from scratch into a country that has been maquilador of foreign giants for decades sounds like a capital challenge. Nevertheless, the Mexican government has already put into place its own car project: Puebla will house the production plant of Olinia, the mini-electric car developed with technologies created at national universities. The...",
+    "resumen": "Puebla será la sede donde se fabricará Olinia, el mini auto eléctrico mexicano desarrollado con tecnología de universidades nacionales y chips hechos en el país, un intento de pasar de maquilador de gigantes extranjeros a creador propio."
   },
   {
     "title": "Diputados impulsan iniciativa para regular motocicletas en México: cuáles serían las nuevas obligaciones",
@@ -256,7 +275,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:00",
     "image": "https://www.infobae.com/resizer/v2/FYRUEIPP3FDFJACGFXSDOZOLIU.jpg?auth=662c5504f6bc0abbb3e32500729e7a107d62dda532d8d160cd01610903ca4d21&smart=true&width=1920&height=1279",
     "title_en": "Retirees are promoting an initiative to regulate motorcycles in Mexico: what new obligations will be",
-    "summary_en": "The proposal aims at reducing bad roads and protecting those using these vehicles to work or move daily through roads and roads"
+    "summary_en": "The proposal aims at reducing bad roads and protecting those using these vehicles to work or move daily through roads and roads",
+    "resumen": "Diputados impulsan una iniciativa para regular las motocicletas en México con nuevas obligaciones para sus conductores. La propuesta busca reducir siniestros viales y proteger a quienes usan estos vehículos para trabajar o moverse a diario."
   },
   {
     "title": "Hay 79 quejas por reclutamiento de mexicanos para la guerra en Rusia-Ucrania",
@@ -267,7 +287,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:59",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ux1GPWr5VPuK6NSmbZ2VyVtokqw=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JPJCLP66FNASNEJLGTZZ7SIPRM.jpg",
     "title_en": "There are 79 complaints about recruitment of Mexicans for war in Russia - Ukraine",
-    "summary_en": "Mexican authorities held meetings with ambassadors from Russia and Ukraine about recruitment of Mexicans for war in those countries."
+    "summary_en": "Mexican authorities held meetings with ambassadors from Russia and Ukraine about recruitment of Mexicans for war in those countries.",
+    "resumen": "México suma 79 quejas por el reclutamiento de mexicanos para la guerra entre Rusia y Ucrania. Autoridades mexicanas se reunieron con embajadores de ambos países para abordar un problema que ya preocupa a familias y gobierno."
   },
   {
     "title": "La ‘gran apuesta’ de Sheinbaum en el G20: ¿Qué sabemos de su reunión a tres bandas con Mark Carney y Lula?",
@@ -278,7 +299,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:58",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/lSrOMBWiynVaraLfRlFRY7kMu5Y=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/5QHGI3BCQZGQZIIFZXQFS2NVZM.jpg",
     "title_en": "Sheinbaum's \"big bet\" at G20: What do we know about his 3-party meeting with Mark Carney and Lula?",
-    "summary_en": "Sheinbaum will meet with Ireland's Prime Minister Micheál Martin as well as with those from Japan and the Netherlands and other leaders."
+    "summary_en": "Sheinbaum will meet with Ireland's Prime Minister Micheál Martin as well as with those from Japan and the Netherlands and other leaders.",
+    "resumen": "En el G20, Claudia Sheinbaum prepara una agenda intensa de encuentros con líderes como Mark Carney y Lula, además de reuniones con mandatarios de Irlanda, Japón y Países Bajos, en una apuesta diplomática a varias bandas."
   },
   {
     "title": "Claudia Sheinbaum se reúne con la primera ministra de Japón en el G20: acuerdan una comisión bilateral hacia 2050",
@@ -315,7 +337,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:52",
     "image": "",
     "title_en": "The minimum wage will be increased by only 1 out of 10 workers: information limits benefits",
-    "summary_en": "The 10.5% increase to minimum wages by 2027 (and 5% for the Free Zone of the North Border) will improve the purchasing power of workers but that increase will reach only 1 in 10 jobs, said the Centre for Private Sector Economics (CEESP). In his economic analysis [...]"
+    "summary_en": "The 10.5% increase to minimum wages by 2027 (and 5% for the Free Zone of the North Border) will improve the purchasing power of workers but that increase will reach only 1 in 10 jobs, said the Centre for Private Sector Economics (CEESP). In his economic analysis [...]",
+    "resumen": "El aumento de 10.5% al salario mínimo en 2027 mejorará el poder adquisitivo, pero solo llegará a uno de cada diez trabajadores, advierte el CEESP, porque la informalidad deja fuera a la mayoría de las personas ocupadas."
   },
   {
     "title": "Los relojes binacionales de poder de la presidenta Sheinbaum",
@@ -326,7 +349,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:48",
     "image": "https://www.eluniversal.com.mx/resizer/v2/A6SCZRJ2MZGWVJKXIMD2RO5HUE.png?auth=fa1159998b1722356c475bf8e52e0dc9e00cfb615a3ca1d357aa8c621be7bafa&smart=true&width=500",
     "title_en": "President Sheinbaum's binational power watches",
-    "summary_en": "Three political times are marking President Sheinbaum's sexenium. Political time of national economic stagnation. The corrosive tariff dynamics of the Trump Presidency have caused serious damage in the short term."
+    "summary_en": "Three political times are marking President Sheinbaum's sexenium. Political time of national economic stagnation. The corrosive tariff dynamics of the Trump Presidency have caused serious damage in the short term.",
+    "resumen": "Tres tiempos políticos marcan el sexenio de Claudia Sheinbaum, entre ellos un estancamiento económico nacional agravado por la dinámica arancelaria de Donald Trump, cuyo daño de corto plazo ya se siente en la relación binacional."
   },
   {
     "title": "Explicador: ¿Cuáles son los municipios con mayor y menor rezago social en México?",
@@ -337,7 +361,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:48",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b2046d651531.png",
     "title_en": "Explorer: What are the municipalities with the greatest and least social backwardness in Mexico?",
-    "summary_en": "The Inegi identified 168 municipalities with a high degree of social backwardness and 596 with a very low. Education, health and housing conditions are part of the measure."
+    "summary_en": "The Inegi identified 168 municipalities with a high degree of social backwardness and 596 with a very low. Education, health and housing conditions are part of the measure.",
+    "resumen": "El Inegi identificó 168 municipios con rezago social muy alto y 596 con uno muy bajo. La medición toma en cuenta educación, salud y condiciones de vivienda para mostrar dónde la desigualdad sigue siendo más profunda."
   },
   {
     "title": "La sucesión en la presidencia del INE y los escenarios ante un nombramiento hasta enero de 2027",
@@ -348,7 +373,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:47",
     "image": "https://www.eluniversal.com.mx/resizer/v2/M66HW4UZTRDKZANNUZMAJ7P2TU.png?auth=acd95fe6f15f1b0ba55b04954e82046f96f0f4e775b23f119fd592644699aacb&smart=true&width=500",
     "title_en": "The succession of the INE and the scenarios to an appointment up to January 2027",
-    "summary_en": "The succession of Guadeloupe Taddei Zavala to the presidency of the General Council of the National Electoral Institute (INE) has entered a phase of more political complexity."
+    "summary_en": "The succession of Guadeloupe Taddei Zavala to the presidency of the General Council of the National Electoral Institute (INE) has entered a phase of more political complexity.",
+    "resumen": "La sucesión de Guadalupe Taddei Zavala al frente del INE entró en una fase de mayor complejidad política, con escenarios que apuntan a que el nombramiento de quien la releve podría definirse hasta enero de 2027."
   },
   {
     "title": "Claudia Sheinbaum, Dante Delgado y el dardo envenenado",
@@ -359,7 +385,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:47",
     "image": "https://www.eluniversal.com.mx/resizer/v2/DVNBPWXOJBEO5AFT5GMLB3NNHA.png?auth=b34e734b915bac5dbad2b1768ffc758ebda07564e38333ddbe44ee19859ce05c&smart=true&width=500",
     "title_en": "Claudia Sheinbaum, Dante Delgado and the poisoned dart",
-    "summary_en": "The national press recently reported a fringes between Dante Delgado and Claudia Sheinbaum, as the latter pronounced itself against the potential nomination of the wife of today's Governor of Nuevo León, Samuel García, as a successor to the governorate."
+    "summary_en": "The national press recently reported a fringes between Dante Delgado and Claudia Sheinbaum, as the latter pronounced itself against the potential nomination of the wife of today's Governor of Nuevo León, Samuel García, as a successor to the governorate.",
+    "resumen": "El choque entre Dante Delgado y Claudia Sheinbaum por la posible candidatura de Mariana Rodríguez en Nuevo León reabrió el debate sobre sucesiones familiares y dejó un dardo político que sigue marcando la discusión electoral."
   },
   {
     "title": "La jaula de revisiones anuales y el rehén manufacturero del T-MEC",
@@ -370,7 +397,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:47",
     "image": "https://www.eluniversal.com.mx/resizer/v2/SBEFPSABXJFKDMGDVTHT7L7HXM.png?auth=405a1080fe875ebe226ce6b97d502d3b1d905ce2caab9727c019830e53d1174e&smart=true&width=500",
     "title_en": "The Annual Review Cage and T-MEC's manufacturing hostage",
-    "summary_en": "Without a fourth round in sight and with the automobile industry caught up with the rules of origin, Mexico challenges a minimum agreement in Miami before a Democratic Congress in Washington redefines the board in January and sets the course for the next decade."
+    "summary_en": "Without a fourth round in sight and with the automobile industry caught up with the rules of origin, Mexico challenges a minimum agreement in Miami before a Democratic Congress in Washington redefines the board in January and sets the course for the next decade.",
+    "resumen": "Sin una cuarta ronda a la vista y con la industria automotriz atrapada en el pulso por las reglas de origen, México apuesta a un acuerdo mínimo del T-MEC en Miami antes de que Washington redefina el tablero en enero."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy 14 de diciembre?",
@@ -394,7 +422,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:46",
     "image": "https://www.eluniversal.com.mx/resizer/v2/Z3BY7MJFKNAYLESB64DRBZ5TTI.png?auth=c53d34dd2acb2d88a5dac8983a4a9a4897f35667311eb8750c300009a9c90928&smart=true&width=500",
     "title_en": "The EZLN versus 4T: from historic confrontation to solidarity with search mothers and electoral tension",
-    "summary_en": "To examine the historic opposition of the Zapatista National Liberation Army (EZLN) to the central figure of Andrés Manuel López Obrador, his challenges to the policies of the Fourth Transformation and to the political groups that support that nation project allows us to discuss the meaning of his current presence in Mexico City."
+    "summary_en": "To examine the historic opposition of the Zapatista National Liberation Army (EZLN) to the central figure of Andrés Manuel López Obrador, his challenges to the policies of the Fourth Transformation and to the political groups that support that nation project allows us to discuss the meaning of his current presence in Mexico City.",
+    "resumen": "La histórica oposición del EZLN a Andrés Manuel López Obrador y a la Cuarta Transformación contrasta hoy con gestos de solidaridad hacia las madres buscadoras, en un momento de tensión coyuntural y presencia zapatista en la Ciudad de México."
   },
   {
     "title": "Festejo Cruz Azul Bicampeón EN VIVO | Llegaron los jugadores de la Máquina al Ángel de la Independencia",
@@ -418,7 +447,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:46",
     "image": "https://www.infobae.com/resizer/v2/YJ5FVYPDPZGTFCCHLWKLGEBVT4.png?auth=6549441dfc4378f760e416b0c700fa96d125136761401da4046ca72aa4bed9d0&smart=true&width=1536&height=1024",
     "title_en": "\"La Rana\" of the CJNG remains at Puente Grande: they have been brought to formal trial for possession of army weapons",
-    "summary_en": "Jonathan \"N,\" an alleged cartel leader, was arrested during searches at home in the municipality of ocotlan in Jalisco"
+    "summary_en": "Jonathan \"N,\" an alleged cartel leader, was arrested during searches at home in the municipality of ocotlan in Jalisco",
+    "resumen": "Jonathan “N”, conocido como “La Rana” y presunto líder del CJNG, permanecerá en Puente Grande tras abrirse juicio formal en su contra por posesión de armas del Ejército, luego de ser detenido en cateos en Ocotlán, Jalisco."
   },
   {
     "title": "Metrobús CDMX: líneas, costo y estado de servicio en la última hora de este 14 de diciembre",
@@ -429,7 +459,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:45",
     "image": "https://www.infobae.com/resizer/v2/NJ3VI4QENNGIDPD7NSOTJPPAAA.jpg?auth=7c08313e0e6fe0d1ee6b36adb4ed09ded8a46f44a6db66e2bd9f4e9a4b29c95c&smart=true&width=1920&height=1080",
     "title_en": "CDMX Metrobus: Lines, Cost and Status of Service Last Hour of December 14",
-    "summary_en": "That means of transport includes more than 22 million users a year and moves them through its seven lines"
+    "summary_en": "That means of transport includes more than 22 million users a year and moves them through its seven lines",
+    "resumen": "El Metrobús de la Ciudad de México, con siete líneas y más de 22 millones de usuarios al año, actualiza este 14 de diciembre el estado de su servicio, sus rutas y el costo para quienes se mueven por la capital."
   },
   {
     "title": "Infiniti revivirá el Q50S: el hermano de lujo del nuevo Nissan Skyline que llegará en 2027",
@@ -440,7 +471,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:41",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b2045d2d58f0.jpeg",
     "title_en": "Infiniti will revere the Q50S: the luxury brother of the new Nissan Skyline to come by 2027",
-    "summary_en": "Nissan's premium division confirms the return of Q50S with 3.0 L biturbo engine. He'll get to the U.S. first, Mexico remains unconfirmed."
+    "summary_en": "Nissan's premium division confirms the return of Q50S with 3.0 L biturbo engine. He'll get to the U.S. first, Mexico remains unconfirmed.",
+    "resumen": "Infiniti confirmó el regreso del Q50S, el hermano de lujo del nuevo Nissan Skyline, con motor 3.0 litros biturbo. Llegará primero a Estados Unidos en 2027, mientras su llegada a México sigue sin confirmación oficial."
   },
   {
     "title": "Sheinbaum presume ante Trump relación comercial México-EU: ‘Es la más importante del mundo’, dice en el G20",
@@ -451,7 +483,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:36",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/tkHf3qrqNHo6ppxBQav776uS6N4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/UBN5L5OCXBH7NNBHJYUPTLZTY4.jpeg",
     "title_en": "Sheinbaum presupposes to Trump commercial relationship Mecicoa-EU: 'It's the most important in the world,' says at G20",
-    "summary_en": "President Claudia Sheinbaum remarked that cooperation with Donald Trump's government has created 'the safest border in history' between US and Mexico."
+    "summary_en": "President Claudia Sheinbaum remarked that cooperation with Donald Trump's government has created 'the safest border in history' between US and Mexico.",
+    "resumen": "Ante Donald Trump en el G20, Claudia Sheinbaum presumió la relación comercial entre México y Estados Unidos como la más importante del mundo y aseguró que la cooperación bilateral creó la frontera más segura de la historia."
   },
   {
     "title": "Ganaderos de Sonora recurren a mercados de predicción ante cierres fronterizos por gusano barrenador",
@@ -462,7 +495,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:35",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/02/6b109a5bcb9c0.jpeg",
     "title_en": "Sonora's farmers resort to prediction markets with border closures by barrenador worm",
-    "summary_en": "The measure was adopted owing to a lack of traditional agricultural insurance or futures contracts that support border closure by regulatory or health restrictions."
+    "summary_en": "The measure was adopted owing to a lack of traditional agricultural insurance or futures contracts that support border closure by regulatory or health restrictions.",
+    "resumen": "Ganaderos de Sonora recurrieron a mercados de predicción ante los cierres fronterizos por el gusano barrenador, ante la falta de seguro agropecuario tradicional o contratos de futuros que respalden esas restricciones sanitarias y regulatorias."
   },
   {
     "title": "Amazon está rematando el monitor ideal para trabajar y jugar videojuegos: Xiaomi A27i con 144 Hz",
@@ -473,7 +507,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:31",
     "image": "",
     "title_en": "Amazon is currently remodeling the ideal monitor to work and play video games: Xiaomi A27i with 144 Hz",
-    "summary_en": "If you were expecting to renew your PC set next year, you can start with this Xiaomi A27i monitor that has a very good quality and price ratio. It's a 27-inch size, full HD resolution, 144 Hz and you can find it at Amazon Mexico with 30% discount that leave its price at only 1,966 pesos. Can be paid to seven months without..."
+    "summary_en": "If you were expecting to renew your PC set next year, you can start with this Xiaomi A27i monitor that has a very good quality and price ratio. It's a 27-inch size, full HD resolution, 144 Hz and you can find it at Amazon Mexico with 30% discount that leave its price at only 1,966 pesos. Can be paid to seven months without...",
+    "resumen": "El monitor Xiaomi A27i, de 27 pulgadas, resolución Full HD y 144 Hz, aparece en Amazon México con 30% de descuento y precio de 1,966 pesos, una opción para trabajar y jugar que puede pagarse a meses."
   },
   {
     "title": "MC denuncia al gobierno federal ante el INE; acusa presunta intromisión en elecciones de Nuevo León",
@@ -484,7 +519,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:29",
     "image": "https://www.eluniversal.com.mx/resizer/v2/2JJTOM7KWZAPDGLUEOAUNYSKE4.jpg?auth=f71ef372b1baa60cb42f928b166ca2f5225096a3a1133fcbc3fadad2eb53e7b4&smart=true&width=500",
     "title_en": "MC denounces the federal government to INN and charges alleged interference with Nuevo León elections",
-    "summary_en": "Brunette violated all electoral laws, remarked national leader Jorge Alvarez Máynez"
+    "summary_en": "Brunette violated all electoral laws, remarked national leader Jorge Alvarez Máynez",
+    "resumen": "Movimiento Ciudadano denunció al gobierno federal ante el INE por presunta intromisión en las elecciones de Nuevo León. Jorge Álvarez Máynez acusó a Morena de violar las leyes electorales en la disputa por la gubernatura."
   },
   {
     "title": "Ante amenaza de Sección 301, agro mexicano debe preparar su defensa técnica y jurídica: GCMA",
@@ -495,7 +531,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:26",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2023/03/30/66e44f9d7e08a.jpeg",
     "title_en": "Under Section 301 threat, Mexican Agro should prepare his technical and legal defence: GCMA",
-    "summary_en": "To face the research opened by the ICTR under Section 301, the Mexican food and food industry should not wait for the announcement of tariff measures to act, stated the Agricultural Markets Consultation Group."
+    "summary_en": "To face the research opened by the ICTR under Section 301, the Mexican food and food industry should not wait for the announcement of tariff measures to act, stated the Agricultural Markets Consultation Group.",
+    "resumen": "Frente a la investigación de Estados Unidos bajo la Sección 301, el sector agroalimentario mexicano debe preparar desde ahora su defensa técnica y jurídica, advierte el GCMA, sin esperar a que se anuncien medidas arancelarias."
   },
   {
     "title": "Claudia Sheinbaum: México y EE.UU. no firmarán un acuerdo comercial en la cumbre del G20 en Florida",
@@ -506,7 +543,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:21",
     "image": "",
     "title_en": "Claudia Sheinbaum: Mexico and the U.S. will not sign a trade agreement at the G20 summit in Florida",
-    "summary_en": "MEXICO CIUTY. - Mexico and the U.S. were trying to close an interim trade agreement at the G20 summit but they did not achieve this, as Mexico's president, Claudia Sheinbaum Pardo, admitted on Monday in Miami, just before the start of the multilateral event. \"Since Friday we have agreed that she did [...]"
+    "summary_en": "MEXICO CIUTY. - Mexico and the U.S. were trying to close an interim trade agreement at the G20 summit but they did not achieve this, as Mexico's president, Claudia Sheinbaum Pardo, admitted on Monday in Miami, just before the start of the multilateral event. \"Since Friday we have agreed that she did [...]",
+    "resumen": "México y Estados Unidos aspiraban a cerrar un acuerdo comercial provisional en la cumbre del G20 en Florida, pero no lo lograron, admitió Claudia Sheinbaum en Miami justo antes del inicio de la cita multilateral."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy lunes 14 de diciembre: cierran la circulación en el Ángel de la Independencia por festejos de Cruz Azul",
@@ -530,7 +568,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:19",
     "image": "https://www.eluniversal.com.mx/resizer/v2/WGFLCA4CHJGPFJEDWJIHVWZLJM.jpeg?auth=eb0daf3dd133cb9fa3521dbed0355d395d0bbd3ba00a0489b45c688d2c4da17e&smart=true&width=500",
     "title_en": "Sheinbaum at G20: from \"formal greeting\" with Trump to meeting with leaders; President gets agreements",
-    "summary_en": "The President also participated in the official family photo of the G20 leaders summit"
+    "summary_en": "The President also participated in the official family photo of the G20 leaders summit",
+    "resumen": "Del saludo formal con Donald Trump a los encuentros con otros líderes, Claudia Sheinbaum buscó acuerdos en el G20 y participó en la foto oficial de familia de la cumbre, en una jornada de intensa diplomacia mexicana."
   },
   {
     "title": "Sheinbaum en el G20: así quedó México entre Brasil y Corea del Sur",
@@ -541,7 +580,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:13",
     "image": "https://www.infobae.com/resizer/v2/XNCXNCT7MVFF7NHG6XS2LJ5SGM.JPG?auth=12c8854e3a6c1de04189916e7cf95f5c01a61c69f2aea01691b2e93355ffce7c&smart=true&width=3616&height=2416",
     "title_en": "Sheinbaum at G20: Thus remained Mexico between Brazil and South Korea",
-    "summary_en": "The Mexican mandataria remained on the same side of the oval table as the Brazilian table with Xi Jinping and three other rulers located between them and Donald Trump as host"
+    "summary_en": "The Mexican mandataria remained on the same side of the oval table as the Brazilian table with Xi Jinping and three other rulers located between them and Donald Trump as host",
+    "resumen": "En la mesa ovalada del G20, Claudia Sheinbaum quedó del mismo lado que el presidente de Brasil, con Xi Jinping y otros tres gobernantes entre ambos y Donald Trump como anfitrión, en una imagen que también cuenta diplomacia."
   },
   {
     "title": "Cruz Azul celebra el bicampeonato en el Ángel de la Independencia: Miles de aficionados se reúnen",
@@ -552,7 +592,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:08",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/06/6b15e6eda98a8.jpeg",
     "title_en": "The Blue Cross celebrates its bicampeate at Angel of Independence: Thousands of amateurs come together",
-    "summary_en": "The Celestial hobby met from noon at Angel of Independence to celebrate with his team his eleventh MX League title."
+    "summary_en": "The Celestial hobby met from noon at Angel of Independence to celebrate with his team his eleventh MX League title.",
+    "resumen": "Miles de aficionados de Cruz Azul se reunieron desde el mediodía en el Ángel de la Independencia para celebrar con el equipo su undécimo título de Liga MX, en una fiesta celeste que tomó uno de los símbolos de la capital."
   },
   {
     "title": "¿Por qué el precio del jitomate se disparó hasta los 100 pesos por kilo? Banxico explica las causas",
@@ -563,7 +604,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:01",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/a3Z46FllMS9kwdmklOC5z7CB8H4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/UL33WVVOVVC3DF75WA35YXTVFQ.jpg",
     "title_en": "Why did the price of the tomato come up to 100 pesos a kilo? Banxico explains the causes",
-    "summary_en": "The climate conditions that affect crops, up to high demand, are why the price of Mexican tomato has increased."
+    "summary_en": "The climate conditions that affect crops, up to high demand, are why the price of Mexican tomato has increased.",
+    "resumen": "El jitomate llegó hasta los 100 pesos por kilo y Banxico explica las causas: el clima que afecta las cosechas y una alta demanda se combinaron para disparar el precio de un producto básico en la mesa mexicana."
   },
   {
     "title": "“México y EEUU, un ejemplo de cooperación”: Sheinbaum defiende soberanía frente a Trump, habla sobre migrantes y la frontera",
@@ -600,7 +642,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:54",
     "image": "https://www.eluniversal.com.mx/resizer/v2/QANKYLL2GJH7NCC7KNT43RPC3Y.jpg?auth=f090f796b17b43017d873a6b65f6274b6c570552009158b7627cf620758093c2&smart=true&width=500",
     "title_en": "Wrap up an alcoholic with CDMX and date and how to operate in December",
-    "summary_en": "At the CDMX, an alcoholic will be active day and night during the Decembrine Festivals. We'll tell you what his sanctions could be."
+    "summary_en": "At the CDMX, an alcoholic will be active day and night during the Decembrine Festivals. We'll tell you what his sanctions could be.",
+    "resumen": "El alcoholímetro en la Ciudad de México estará activo día y noche durante las fiestas decembrinas. Conocer fechas, forma de operación y posibles sanciones puede evitar que una celebración termine en un problema mayor."
   },
   {
     "title": "Licencias de manejo permanentes: por qué no existen en todo el mundo si son tan populares en México",
@@ -611,7 +654,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:53",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/08/6937790f61621.jpeg",
     "title_en": "Permanent Operating Licences: why they don't exist throughout the world if they're so popular in Mexico",
-    "summary_en": "The CDMX's permanent leave is one of the most widely sought after processes at the moment, but most countries have an exception. We told you where she existed, why barely anyone uses her and if she's useful for driving abroad."
+    "summary_en": "The CDMX's permanent leave is one of the most widely sought after processes at the moment, but most countries have an exception. We told you where she existed, why barely anyone uses her and if she's useful for driving abroad.",
+    "resumen": "La licencia de manejo permanente de la Ciudad de México es uno de los trámites más buscados, pero en la mayoría de los países es una excepción. Su historia explica por qué casi nadie la usa en el mundo."
   },
   {
     "title": "LUXUN fortalece su capacidad financiera con una línea de crédito de 1,000 millones de pesos de Banco Multiva",
@@ -635,7 +679,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:47",
     "image": "https://www.eluniversal.com.mx/resizer/v2/WFLS3VQFXBGRFLKIJF2LOROO7I.jpg?auth=7e16b52701673cc3f180f2a9978aa980a99b8bc3876ece999bf6e5bc81559ad1&smart=true&width=500",
     "title_en": "Brunette's MEP at Michoacan accuses an error with his property statement and claims his mother's ranch",
-    "summary_en": "On his Facebook account, Juan Carlos Barragan stated that the ranch is a \"rustic\" property of ejidal origin"
+    "summary_en": "On his Facebook account, Juan Carlos Barragan stated that the ranch is a \"rustic\" property of ejidal origin",
+    "resumen": "El diputado morenista Juan Carlos Barragán aseguró que hubo un error en su declaración patrimonial y que el rancho señalado en Michoacán es un predio rústico de origen ejidal propiedad de su mamá, según publicó en Facebook."
   },
   {
     "title": "Alcalde de Tapilula, Chiapas, entrega a su hermano a la Fiscalía tras acusaciones de presuntas agresiones y lo exhibe en redes sociales",
@@ -646,7 +691,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:47",
     "image": "https://www.infobae.com/resizer/v2/IQEBAUH5FFCLRK7NED7JOUTU7M.jpg?auth=9653d6ce6bd8b1aa5f3962bb4d89501e28461256933181a98c2b8cba2a20465b&smart=true&width=1920&height=1080",
     "title_en": "Mayor of Tapilula, Chiapas, surrender his brother to the Prosecutor's Office after charges of alleged attacks and exposes him to social networks",
-    "summary_en": "Rosemberg Diaz stated that his report was submitted to the authorities to investigate his statements and his responsibilities"
+    "summary_en": "Rosemberg Diaz stated that his report was submitted to the authorities to investigate his statements and his responsibilities",
+    "resumen": "Rosemberg Díaz, alcalde de Tapilula, Chiapas, entregó a su hermano a la Fiscalía y lo exhibió en redes sociales para que se investiguen los señalamientos en su contra y se deslinden responsabilidades ante las autoridades."
   },
   {
     "title": "Peso ‘resiente’ falta de reunión entre Sheinbaum y Trump en el G20: ¿En cuánto cotiza HOY?",
@@ -670,7 +716,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:39",
     "image": "https://www.eluniversal.com.mx/resizer/v2/BTL2CNHBUZEO3HBXBJY7K6WMQI.jpg?auth=1e320a79ad47728013c984c2b057f665d929632e678cda7d7047150df4820246&smart=true&width=500",
     "title_en": "Riviera Nayarit in two days: Saxilite, Divers and Nuevo Nayarit",
-    "summary_en": "Discover how to conduct seawilite, Dig and Nuevo Nayarit in two days and one night: surf, crafts and local cuisine."
+    "summary_en": "Discover how to conduct seawilite, Dig and Nuevo Nayarit in two days and one night: surf, crafts and local cuisine.",
+    "resumen": "Sayulita, Bucerías y Nuevo Nayarit se pueden recorrer en dos días y una noche entre surf, artesanías y gastronomía local, una ruta corta por la Riviera Nayarit para quien busca mar sin alejarse demasiado."
   },
   {
     "title": "Máynez denuncia al Gobierno ante el INE por intervenir en elección de Nuevo León: ‘Violó todas las leyes’",
@@ -707,7 +754,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:36",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/QbbrncG73BL3i_aRqbprAYaFPu0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ZWSWPRFMTFE37OTXMUL3MJB57Q.jpg",
     "title_en": "Segob responded to Máynez: \"Denies that an application to freeze Samuel García's accounts have an electoral motive\"",
-    "summary_en": "Segob stated that for FSA and FIU there are no electoral times for related investigations."
+    "summary_en": "Segob stated that for FSA and FIU there are no electoral times for related investigations.",
+    "resumen": "La Secretaría de Gobernación respondió a Jorge Álvarez Máynez y negó que la solicitud de congelar cuentas de Samuel García tenga motivo electoral, al asegurar que para la ASF y la UIF no existen tiempos electorales."
   },
   {
     "title": "Sheinbaum presenta ante el G20 postura de México sobre soberanía, economía y cooperación global",
@@ -718,7 +766,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:33",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b2035932be2b.jpeg",
     "title_en": "Sheinbaum puts to the G20 his Mexican stance about sovereignty, economy and global cooperation",
-    "summary_en": "The president emphasized cooperation with the United States and stated that 17.3 million Mexicans have been out of poverty, according to World Bank figures."
+    "summary_en": "The president emphasized cooperation with the United States and stated that 17.3 million Mexicans have been out of poverty, according to World Bank figures.",
+    "resumen": "Ante el G20, Claudia Sheinbaum presentó la postura de México sobre soberanía, economía y cooperación global, destacó la cooperación con Estados Unidos y afirmó que 17.3 millones de mexicanos salieron de la pobreza según el Banco Mundial."
   },
   {
     "title": "Reportan nueva caída de Microsoft en Azure: fallan Teams, OneDrive y cancelan vuelos",
@@ -742,7 +791,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:31",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/11/11/6913df83903c8.png",
     "title_en": "Uncertainty about TMEC challenges private investment in Mexico: OECD",
-    "summary_en": "The head of the economic department for Mexico at the OECD, Alberto González Pandiella, explained that companies require predictability to engage resources in large-scale industrial projects that require important investments and have several-year implementation horizons."
+    "summary_en": "The head of the economic department for Mexico at the OECD, Alberto González Pandiella, explained that companies require predictability to engage resources in large-scale industrial projects that require important investments and have several-year implementation horizons.",
+    "resumen": "La incertidumbre por el T-MEC frena la inversión privada en México, advierte la OCDE, porque las empresas necesitan previsibilidad para comprometer recursos en proyectos industriales de gran escala y horizontes de varios años."
   },
   {
     "title": "Popocatépetl lanza 26 exhalaciones en el último día",
@@ -779,7 +829,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 12:23",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b20334766848.jpeg",
     "title_en": "Sheinbaum participates in official family photo at the G20 Leaders Summit in Miami",
-    "summary_en": "The president coincided with leaders as Xi Jinping, Emmanuel Macron and Luiz Inácio Lula da Silva."
+    "summary_en": "The president coincided with leaders as Xi Jinping, Emmanuel Macron and Luiz Inácio Lula da Silva.",
+    "resumen": "Claudia Sheinbaum participó en la fotografía oficial de familia de la Cumbre de Líderes del G20 en Miami, donde coincidió con mandatarios como Xi Jinping, Emmanuel Macron y Luiz Inácio Lula da Silva."
   },
   {
     "title": "Joel Huiqui se siente “orgulloso” por bicampeonato de Cruz Azul; ya piensa en ganar la 12",
