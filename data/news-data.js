@@ -6,7 +6,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/tecnologia/inteligencia-artificial-reconfigura-industria-exportadora-mexico-banxico-20261214-848865.html",
     "category": "Tecnología",
     "date": "2026-12-14 09:38",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2010/08/07/66e4763358568.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2010/08/07/66e4763358568.jpeg",
+    "resumen": "El equipo de cómputo que alimenta a los centros de datos de inteligencia artificial en Estados Unidos está reconfigurando las exportaciones manufactureras de México. Esa demanda impulsa una industria que crece rápido, pero depende más de insumos importados y tiene menos vínculos con proveedores nacionales que la automotriz. Entre julio de 2025 y junio de 2026, el equipo de cómputo representó 37.6 por ciento de las ventas manufactureras al exterior del norte de México y 51.2 por ciento de las del centro norte, según el Banco de México. En esas regiones, el equipo de transporte, donde entran automóviles y autopartes, aportó 27.7 y 30.2 por ciento del total manufacturero, respectivamente: el cómputo ya lo supera con claridad en ambas zonas.\n\nEl relevo coincidió con una caída de alrededor de 10 por ciento en las ventas externas de equipo de transporte del norte y el centro del país respecto de 2024, entre incertidumbre comercial y aranceles estadounidenses a la industria automotriz mexicana. En su Reporte sobre las Economías Regionales de julio a septiembre de 2026, publicado el 10 de diciembre, el banco central concluye que el crecimiento del cómputo habría compensado con creces esa debilidad en el norte y el centro norte, aun cuando ambas industrias no generan la misma actividad dentro del país: el nuevo motor sostiene el monto exportado, pero no necesariamente deja la misma derrama local.\n\nEntre enero de 2024 y septiembre de 2026, las exportaciones manufactureras distintas de las automotrices crecieron 96.8 por ciento en dólares corrientes; el equipo de cómputo, periféricos y componentes electrónicos aportó 79.7 puntos porcentuales, es decir, explicó 82.3 por ciento de ese crecimiento. En contraste, la producción manufacturera sin equipo de transporte apenas creció 2.2 por ciento, con 1.4 puntos aportados por el cómputo. La distancia se explica en parte por el origen de los componentes: si una empresa importa las piezas de un servidor, lo ensambla en México y lo vende a Estados Unidos, la exportación incluye valor creado en otros países. Según la matriz de insumo-producto de 2018 del Inegi, el valor agregado nacional era de entre 15.9 y 27.1 por ciento en las ramas de cómputo, frente a hasta 75.6 por ciento en algunas ramas manufactureras de mayor valor agregado, excluido el transporte.\n\nLa aceleración se concentró desde la segunda mitad de 2025, sobre todo en el centro norte, impulsada por Jalisco: ahí las ventas externas crecieron alrededor de 216 por ciento en términos reales entre julio de 2025 y junio de 2026 respecto del total de 2024, frente a 98 por ciento en las seis entidades fronterizas; entre ambas zonas reunieron cerca de 99 por ciento de las exportaciones de equipo de cómputo analizadas. En Jalisco, empresarios logísticos reportaron mayor demanda para transportar componentes ligados a la inteligencia artificial en el tercer trimestre de 2026, mientras proveedores automotrices hablaron de recortes y proyectos aplazados. El beneficio tampoco se reparte parejo: el cómputo habría generado valor agregado adicional equivalente a 5.3 por ciento del PIB de 2024 del norte, frente a un efecto negativo de 1.1 por ciento del transporte, y de 4.1 por ciento en el centro norte. En el centro, donde el transporte aún es 64.3 por ciento de las exportaciones manufactureras, la ganancia habría sido prácticamente absorbida por la caída automotriz; en el sur, el efecto conjunto fue 0.42 por ciento del PIB regional de 2024, diez veces menos, en proporción, que en el norte. El reto es que este auge se traduzca en más valor creado dentro del país."
   },
   {
     "title": "Reforma a seguros de gastos médicos: estos son los 10 cambios que establece la ley para asegurados",
@@ -15,7 +16,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/14/reforma-a-seguros-de-gastos-medicos-estos-son-los-10-cambios-que-establece-la-ley-para-asegurados/",
     "category": "Salud",
     "date": "2026-12-14 09:34",
-    "image": "https://www.infobae.com/resizer/v2/36U4DNGPAZDPHEWKCRIY7N6GKI.png?auth=0e3914df8b2f22b2fc9826d3a357ca4939f6650346311cbcd9c0a6183fd4bea0&smart=true&width=1005&height=644"
+    "image": "https://www.infobae.com/resizer/v2/36U4DNGPAZDPHEWKCRIY7N6GKI.png?auth=0e3914df8b2f22b2fc9826d3a357ca4939f6650346311cbcd9c0a6183fd4bea0&smart=true&width=1005&height=644",
+    "resumen": "Más de 15 millones de personas en México tienen seguro de gastos médicos, y una reforma a cinco leyes busca acabar con la letra chica y las redes cerradas. Este lunes, en la conferencia mañanera, Luisa María Alcalde, consejera jurídica del Ejecutivo Federal, explicó que el objetivo es frenar o evitar abusos de las aseguradoras, con reglas comunes, transparencia en la contratación y mejores vías de defensa. Las modificaciones abarcan la Ley sobre el Contrato de Seguro, la Ley de Instituciones de Seguros y Fianzas, la Ley de Protección y Defensa al Usuario de Servicios Financieros, la Ley General de Salud y la Ley Federal de Protección al Consumidor, en diez cambios principales.\n\nEl primer cambio es la libertad de elección: el asegurado podrá seleccionar médico y hospital sin que la compañía lo obligue a usar solo su red ni lo presione hacia un especialista o centro específico. Fuera de la red, deberá aplicarse un tabulador con diferencias razonables y transparentes, en vez de negar la atención o cobrar costos desconocidos de antemano. En urgencias o con riesgo para la vida, podrá acudirse al hospital o médico más cercano, aunque no tenga convenio, y la aseguradora cubrirá conforme a la póliza; Alcalde lo ejemplificó con un infarto en carretera. Los hospitales privados, además, atenderán de inmediato las urgencias, sin esperar autorización ni resolver antes una controversia de pago. También habrá portabilidad: la compañía entregará constancia de antigüedad y periodos de espera cumplidos con al menos 20 días hábiles de anticipación, para cambiarse sin perder lo acumulado ni empezar de cero.\n\nPara las personas mayores de 60 años, que suelen enfrentar primas crecientes, antes de renovar podrán ajustarse deducible, coaseguro, suma asegurada o nivel de hospitales, con alternativas por escrito y conservando antigüedad y beneficios. Habrá un producto básico estandarizado para ese grupo, con contrato modelo de la Comisión Nacional de Seguros y Fianzas para comparar coberturas; un seguro individual garantizado contratable hasta al menos los 70 años, reconociendo antigüedad para reducir esperas; y renovación vitalicia en el producto obligatorio para mayores de 60, para que cumplir 80 no cancele la cobertura. Esa comisión publicará reclamaciones negativas, tiempos de respuesta y gastos no cubiertos por compañía. Habrá criterios homogéneos para urgencia y preexistencia, y las aseguradoras deberán informar exclusiones, límites, deducibles, coaseguros, esperas, renovación, tiempos de autorización y pago, comisiones de agentes, cálculo y cambios de prima y cancelación, además de avisar con diez días los cambios de red y explicar antes las diferencias de costo.\n\nPara reclamar habrá línea de urgencias las 24 horas, con folio y hora de recepción, informe de acciones en máximo cuatro horas y decisión en 24; mantener el caso en revisión no contará como respuesta. La CONDUSEF tendrá hasta 30 días hábiles para dictámenes técnicos y un procedimiento especial si la demora pone en riesgo la vida, un órgano o una función, donde bastará identificar a la persona y a la aseguradora: podrá requerir respuesta en dos horas, la compañía responderá en cuatro y decidirá en 24, con enlace al hospital, propuestas de solución y posible intervención de la CONAMED, sin que aceptar una solución impida reclamar después. Los hospitales privados publicarán catálogo actualizado de servicios, insumos y paquetes con precios y cargos adicionales, y la PROFECO vigilará la publicidad, turnará quejas a la CONDUSEF en tres días hábiles, podrá colaborar en verificaciones y publicar alertas. La reforma concluyó su proceso en el Congreso, con 314 votos a favor y 104 en contra en la Cámara de Diputados; falta publicarla en el Diario Oficial de la Federación y luego habrá 180 días naturales para implementarla, incluida la línea de urgencias, la gestión especial de la CONDUSEF y reglas de la Secretaría de Salud y otras autoridades. Según Alcalde, no implica costos adicionales para las aseguradoras y habrá diálogo con compañías y hospitales para evaluar su aplicación y los precios."
   },
   {
     "title": "México confirma 79 quejas de familias por mexicanos reclutados en la guerra entre Rusia y Ucrania",
@@ -24,7 +26,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/14/mexico-confirma-79-quejas-de-familias-por-mexicanos-reclutados-en-la-guerra-entre-rusia-y-ucrania/",
     "category": "Nación",
     "date": "2026-12-14 09:33",
-    "image": "https://www.infobae.com/resizer/v2/F7AXFRGO3FGQJA26RFRLBUXNJI.jpg?auth=b06789d9d516d78f171190b657de2df7ea576ce11a33695ee7206095fbe74f18&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/F7AXFRGO3FGQJA26RFRLBUXNJI.jpg?auth=b06789d9d516d78f171190b657de2df7ea576ce11a33695ee7206095fbe74f18&smart=true&width=1920&height=1080",
+    "resumen": "Setenta y nueve familias mexicanas viven hoy con una pregunta que no tiene respuesta: dónde están sus seres queridos. El gobierno de México confirmó que existen 79 quejas relacionadas con connacionales que habrían sido reclutados en Rusia para ser enviados a la guerra que ese país mantiene con Ucrania, y aseguró que el tema no quedará abandonado mientras las familias sigan esperando noticias. La cifra pone rostro a una historia que comenzó con promesas de trabajo bien pagado y terminó, para muchos, en silencio, distancia e incertidumbre. Detrás de cada expediente hay madres, padres e hijos que buscan saber si esa persona está viva, en qué condiciones se encuentra y cómo terminó en medio de un conflicto armado a miles de kilómetros de casa.\n\nLa secretaria de Gobernación, Rosa Icela Rodríguez, explicó durante la conferencia matutina de este lunes que la Secretaría de Relaciones Exteriores ha mantenido comunicación con los embajadores de Rusia y de Ucrania en México. Según lo expuesto, los reclutamientos habrían ocurrido por iniciativa de agencias privadas, una versión que el gobierno mexicano sigue verificando por la vía diplomática. Rodríguez insistió en que no se hará a un lado el interés de las familias por conocer el paradero de sus seres queridos y señaló que todavía se espera información para determinar si el envío de los jóvenes se dio de común acuerdo o fuera de la ley. Tampoco se confirmó si alguno de los mexicanos identificados ha logrado regresar al país, mientras el Gabinete de Seguridad y la cancillería continúan dando seguimiento al caso. Un punto que aumenta la angustia es que ni Rusia ni Ucrania establecieron un plazo para entregar información, por lo que la funcionaria anunció que pedirá a Relaciones Exteriores informar públicamente los tiempos previstos para recibir una respuesta de ambas naciones.\n\nEl fin de semana, el canciller Roberto Velasco se reunió con Nikoláy V. Sofínskiy, embajador de Rusia, y con Serhii Pohoreltsev, embajador de Ucrania. De acuerdo con la cancillería, ambos gobiernos se comprometieron a revisar los expedientes caso por caso, con protocolos de protección adaptados a la situación particular de cada persona identificada. Ese compromiso es, por ahora, la principal ruta para las familias. Las quejas conocidas en semanas anteriores describen un patrón inquietante: jóvenes captados por agencias privadas mediante falsas ofertas laborales, que perdieron comunicación una vez que ya se encontraban en Rusia. Algunas familias supieron que sus hijos estaban en medio de la guerra por imágenes compartidas en redes sociales, y ahora buscan esclarecer si su participación fue voluntaria o si hubo irregularidades. Desde principios de diciembre, la presidenta Claudia Sheinbaum ya había adelantado que existía registro de mexicanos enviados a la guerra y que, según la versión rusa, el reclutamiento no proviene del Kremlin, sino de compañías privadas; aun así, subrayó, se trata de mexicanos en Rusia y México quiere saber dónde están.\n\nLa investigación sobre el mecanismo de captación apunta a anuncios en Facebook e Instagram concentrados en ocho estados: Guanajuato, Estado de México, Michoacán, Veracruz, Tlaxcala, Nuevo León, Jalisco y Oaxaca, según el rastreo del Consejo Ciudadano para la Seguridad y Justicia junto con la Guardia Nacional. Las vacantes ofrecían sueldos de hasta 3,600 dólares mensuales para puestos de mecánico, electricista o vigilante. Los reportes describen promesas de sueldos elevados, bonos de contratación, alojamiento y alimentos cubiertos, además de la garantía explícita de que la actividad no implicaba participar en el conflicto bélico, pese a que en la mayoría de los casos documentados sí terminaron involucrados. A nivel internacional, una comisión de derechos humanos de la ONU calificó en octubre pasado el reclutamiento de extranjeros hacia las fuerzas rusas como trata de personas y violación de derechos humanos fundamentales. Para las 79 familias, sin embargo, el debate jurídico es secundario frente a lo urgente: recibir una respuesta clara, caso por caso, sobre dónde están los suyos."
   },
   {
     "title": "Stellantis recortará su producción en 9 plantas de EU, Canadá y México en el 1T de 2027",
@@ -33,7 +36,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/empresas/stellantis-recortara-produccion-9-plantas-eu-canada-mexico-1t-20261214-848864.html",
     "category": "Economía",
     "date": "2026-12-14 09:32",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2026/02/09/698a6705c2006.r_d.1512-604-0.png"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2026/02/09/698a6705c2006.r_d.1512-604-0.png",
+    "resumen": "El arranque de 2027 traerá un freno importante para una de las armadoras más grandes de Norteamérica. Stellantis, la empresa matriz de Chrysler, anunció este lunes que planea recortar la producción en nueve plantas durante los tres primeros meses del año, una medida con la que busca responder a las condiciones del mercado y reducir los inventarios de vehículos. El ajuste alcanzará a instalaciones en Estados Unidos, Canadá y México, e incluirá al menos una semana de producción en cuatro plantas de Míchigan, dos de Ohio, dos de México y una de Canadá. En algunos casos, sin embargo, la pausa será mucho más larga: los planes contemplan desde una parada de una semana hasta periodos que abarcan aproximadamente la mitad del trimestre o algo más, una señal de que la compañía quiere bajar el ritmo de sus líneas antes de seguir acumulando autos sin vender.\n\nPara México, el dato más concreto está en Toluca. En esa planta, donde se fabrican vehículos Jeep, la producción se recortará durante seis semanas y la instalación permanecerá inactiva durante la mayor parte de enero y las dos primeras semanas de febrero, según el comunicado de la empresa. El recorte más prolongado anunciado corresponde a Windsor, en Ontario, Canadá, donde se fabrican minivanes y el Dodge Charger: ahí serán ocho semanas de producción. En Sterling Heights, Míchigan, donde se ensamblan camionetas Ram, la actividad se suspenderá durante la semana del 4 de enero. La empresa declinó hacer comentarios sobre el impacto de la medida en su inventario total de vehículos y tampoco quedó claro cuántos vehículos se planeaba eliminar del cronograma de producción debido a la reducción anunciada. Esa falta de detalle deja abiertas preguntas clave para trabajadores, proveedores e inversionistas que siguen de cerca la salud de la armadora.\n\nLa noticia podría aumentar la inquietud entre los inversionistas respecto a la estrategia de reestructuración del director ejecutivo Antonio Filosa, que depende en gran medida de unas ventas y unas utilidades sólidas en Norteamérica. También plantea dudas sobre los esfuerzos de la empresa por volver a tener un flujo de caja positivo en 2027, justo el año en el que se aplicarán estos recortes. El mercado reaccionó de inmediato: las acciones de Stellantis bajaban un 2% en las operaciones de la mañana, en un año en el que ya han caído alrededor de un 70% y se encuentran en los niveles más bajos desde que comenzaron a cotizar en 2021. El fabricante italo-estadounidense arrastra además el golpe de fuertes caídas en ventas y cuota de mercado de hace unos años, un deterioro que provocó la destitución de su antiguo director ejecutivo, Carlos Tavares, a finales de 2024.\n\nFilosa, que asumió el cargo en junio de 2025, supervisa un plan de negocio de 60,000 millones de euros, equivalentes a 70,000 millones de dólares, que incluye el lanzamiento de 60 nuevos modelos de automóviles de aquí a 2030. La empresa también está reenfocando su cartera de 14 marcas, destinando el 70% de las inversiones en marcas y productos a Jeep, Ram, Peugeot y Fiat. Hay señales mixtas en el camino: las ventas en Estados Unidos han mejorado este año, con un aumento del 3% en los primeros nueve meses, pero el inventario de autos se disparó, con un 23% más interanual en el tercer trimestre, según dijo en octubre el director financiero, João Laranjo, quien afirmó que se trabajaba para ajustar la producción a la demanda y equilibrar los volúmenes con la rentabilidad. Los recortes del primer trimestre parecen ser justamente ese ajuste, aunque su alcance en plantas como la de Toluca muestra que equilibrar las cuentas también significa detener líneas durante semanas."
   },
   {
     "title": "Cae \"El Preciso\", presunto líder de la Fuerza Anti-Unión; operaba en la zona centro de CDMX",
@@ -42,7 +46,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/metropoli/cae-el-preciso-presunto-lider-de-la-fuerza-anti-union-operaba-en-la-zona-centro-de-cdmx/",
     "category": "Estados",
     "date": "2026-12-14 09:29",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/YQS5CFHG6ZHSHIO2VWNP3I77VQ.jpeg?auth=148f203ba1fa432209ad695311ef2e79aaa12e6e7fc14cb4ae912037a9135991&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/YQS5CFHG6ZHSHIO2VWNP3I77VQ.jpeg?auth=148f203ba1fa432209ad695311ef2e79aaa12e6e7fc14cb4ae912037a9135991&smart=true&width=500",
+    "resumen": "La captura de un hombre identificado con el alias de “El Preciso” vuelve a poner bajo los reflectores una de las disputas criminales que más han marcado a la zona centro de la Ciudad de México en los últimos años. De acuerdo con la información disponible, se trata de un presunto líder de la Fuerza Anti-Unión, una organización que surgió precisamente en confrontación con otro grupo con presencia histórica en esa parte de la capital, y las autoridades lo relacionan con diversos hechos violentos derivados de la disputa por el control territorial. Cuando dos grupos se pelean un territorio, lo que está en juego no es solo una calle, sino el dominio sobre actividades ilícitas y sobre la vida cotidiana de quienes trabajan y viven ahí.\n\nPara entender el peso de una detención así conviene recordar el contexto general. La zona centro de la capital concentra mercados, corredores comerciales, transporte, vida nocturna y una enorme circulación diaria de personas, lo que la convierte en un espacio especialmente disputado. En ese entorno, el control territorial suele traducirse, según han documentado durante años autoridades y especialistas en seguridad, en capacidad para extorsionar, para imponer reglas informales y para decidir quién puede operar y bajo qué condiciones. Por eso las pugnas entre grupos no se quedan en el mundo del crimen organizado: se filtran en forma de miedo, de negocios que cierran temprano, de cuotas que nadie denuncia por temor y de episodios de violencia que ocurren a plena luz del día, frente a gente que solo pasaba por ahí. Cada hecho violento vinculado a esa disputa deja, además, una sensación de vulnerabilidad que tarda mucho más en disiparse que el operativo que lo siguió.\n\nEn ese marco, la caída de un presunto mando no es un dato menor, pero tampoco debe leerse como el final automático del problema. La experiencia en la capital y en otras ciudades del país muestra que las organizaciones criminales suelen reacomodarse tras la detención de una figura relevante: alguien ocupa el lugar, se renegocian lealtades o, en el peor de los casos, la vacante abre una nueva ronda de confrontaciones entre quienes aspiran a quedarse con el control. Por eso, más allá del anuncio de la captura, lo que verdaderamente importa es lo que ocurra después: si la investigación logra sostenerse con pruebas sólidas ante un juez, si se desarticulan las redes que sostenían la operación en el centro y si la presencia de las autoridades se mantiene en el territorio el tiempo suficiente para que vecinos y comerciantes sientan un cambio real y no solo una noticia de un día. También es importante recordar que, mientras no exista una sentencia, la persona detenida debe ser considerada presuntamente responsable, y que corresponde a las instancias de justicia determinar, con debido proceso, su participación en los hechos que se le atribuyen.\n\nAl final, lo que esta detención deja sobre la mesa es una pregunta que la Ciudad de México se ha hecho muchas veces: cómo recuperar de manera duradera los espacios donde la disputa criminal se volvió parte del paisaje. El centro de la capital es mucho más que un territorio en pugna; es el corazón comercial, cultural e histórico de la ciudad, un lugar por el que millones de personas transitan y del que dependen miles de familias. Que las autoridades relacionen a “El Preciso” con hechos violentos derivados de esa disputa habla de la dimensión del conflicto, pero también de la expectativa que genera cada captura entre quienes han vivido bajo esa presión. La verdadera medida del operativo no estará en el momento de la detención, sino en si, semanas y meses después, las calles del centro son un poco más seguras para la gente que las camina todos los días."
   },
   {
     "title": "Temblor hoy 14 de diciembre en México: se registró un sismo de magnitud 4.0 en Chiapas",
@@ -64,7 +69,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/gobierno-de-mexico-recibe-79-quejas-por-reclutamiento-de-connacionales-fueron-enrolados-para-la-guerra-entre-rusia-y-ucrania/",
     "category": "Política",
     "date": "2026-12-14 09:28",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/C35S4ZMGFFFW5HCO5ZNYYRQR74.jpeg?auth=e936388c74dea03073bd69886edc8e7223dac07d0822e7483c9297b4626ca7e1&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/C35S4ZMGFFFW5HCO5ZNYYRQR74.jpeg?auth=e936388c74dea03073bd69886edc8e7223dac07d0822e7483c9297b4626ca7e1&smart=true&width=500",
+    "resumen": "Setenta y nueve quejas. Detrás de ese número hay historias de mexicanos que, de una u otra forma, terminaron enrolados en la guerra entre Rusia y Ucrania, un conflicto que se libra a miles de kilómetros de casa pero cuyas consecuencias ya tocaron directamente a familias en México. El Gobierno de México ha recibido esas 79 quejas relacionadas con el reclutamiento de connacionales, un dato que obliga a mirar de frente una realidad incómoda: en una guerra que lleva años consumiendo vidas y recursos, también hay ciudadanos mexicanos involucrados, y hay quienes hoy buscan respuestas, ayuda o alguna vía para que sus seres queridos salgan de una situación que puede volverse irreversible. Cada queja representa a una persona con familia y con una historia que no cabe en una cifra.\n\nPara dimensionar el fenómeno ayuda recordar el contexto general del conflicto. Desde que Rusia lanzó su invasión a gran escala de Ucrania en 2022, ambos bandos han recurrido, en distintas formas y momentos, a combatientes extranjeros: voluntarios que se suman por convicción, personas atraídas por ofertas económicas o por promesas de empleo, y también casos en los que el reclutamiento ocurre en condiciones poco claras, con información incompleta sobre lo que realmente espera al otro lado. En redes sociales y plataformas digitales han circulado durante estos años ofertas dirigidas a latinoamericanos, a veces presentadas como trabajos bien pagados o como oportunidades de una vida distinta, sin que siempre quede claro que el destino final es un frente de guerra. Esa mezcla de necesidad económica, engaño o simple desconocimiento del riesgo es, en términos generales, el terreno en el que prosperan este tipo de enrolamientos, y México no ha sido ajeno a esa dinámica, como lo muestra el hecho de que ya existan decenas de quejas formales ante las autoridades.\n\nEl problema, una vez que una persona está dentro de una estructura militar en guerra, es que salir no depende solo de su voluntad. En términos generales, quienes se enrolan en fuerzas armadas extranjeras quedan sujetos a contratos, a disciplina militar y a las leyes del país al que se incorporaron, lo que puede complicar enormemente cualquier intento de regresar. A eso se suma el riesgo más evidente y más grave: el de morir o resultar herido en combate, en un conflicto caracterizado por el uso intensivo de artillería, drones y ataques a larga distancia, donde incluso las tareas que se presentan como alejadas del frente pueden ser peligrosas. Para las familias, la incertidumbre suele ser devastadora: comunicaciones intermitentes, información contradictoria, dificultad para confirmar si un ser querido sigue con vida y escasas vías institucionales para intervenir en lo que, formalmente, ocurre bajo la jurisdicción de otro Estado. Por eso las quejas ante el Gobierno mexicano tienen también un componente de búsqueda de acompañamiento consular y de presión diplomática, aunque el margen de acción de cualquier gobierno en estos casos suele ser limitado y depende de circunstancias muy concretas.\n\nQue existan 79 quejas registradas plantea, además, preguntas de fondo para México. Una es de prevención: cómo advertir con claridad a quienes reciben ofertas sospechosas de trabajo o de enrolamiento en el extranjero, especialmente cuando esas ofertas llegan por canales informales y prometen ingresos difíciles de rechazar. Otra es de atención: qué tipo de apoyo pueden recibir las familias que ya están en esta situación y qué información se les puede ofrecer sin generar falsas expectativas. Y una tercera, inevitable, es la reflexión sobre qué lleva a un connacional a terminar en una guerra ajena, ya sea por dinero, por engaño, por aventura o por convicción. Mientras esas respuestas se construyen, el dato central permanece: hay 79 quejas sobre la mesa y, detrás de cada una, una familia esperando noticias de alguien que hoy está en medio de uno de los conflictos más sangrientos de este siglo."
   },
   {
     "title": "Máynez denuncia al Gobierno ante el INE por intervenir en elección de Nuevo León: ‘Violó todas las leyes’",
@@ -73,7 +79,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.elfinanciero.com.mx/nacional/2026/12/14/maynez-denuncia-al-gobierno-ante-el-ine-por-intervenir-en-eleccion-de-nuevo-leon-violo-todas-las-leyes/",
     "category": "Estados",
     "date": "2026-12-14 09:28",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/bGOEHBNjzDsn3Vu40AnG-UViyvY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XUFGJWYVARFDZCLDJC6PJC2ZDY.jpg"
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/bGOEHBNjzDsn3Vu40AnG-UViyvY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XUFGJWYVARFDZCLDJC6PJC2ZDY.jpg",
+    "resumen": "La disputa por Nuevo León subió de tono antes de la contienda por la gubernatura. Movimiento Ciudadano presentó una denuncia ante el Instituto Nacional Electoral contra el Gobierno federal, al que acusa de intervenir en el proceso electoral de 2027. El anuncio lo hizo este lunes 14 de diciembre Jorge Álvarez Máynez, dirigente nacional del partido, quien sostuvo en redes sociales que Morena ha vulnerado las reglas electorales: “Denunciamos ante el INE el intento del gobierno federal por intervenir en las elecciones de Nuevo León. Morena violó todas las leyes electorales y aun así su candidata no levanta. Por eso están desesperados”. Máynez busca así que la autoridad revise si existió una intromisión indebida desde el poder federal.\n\nEn el escrito, Movimiento Ciudadano señala como denunciados al Gobierno federal y a quienes resulten responsables. La queja fue dirigida a la persona titular de la Unidad Técnica de lo Contencioso Electoral de la Secretaría Ejecutiva del INE, la instancia encargada de recibir y tramitar este tipo de procedimientos. La denuncia llega en medio de las diferencias entre la administración de Claudia Sheinbaum y el Gobierno de Nuevo León, encabezado por el emecista Samuel García, y a unos días del inicio de las precampañas rumbo a la renovación de la gubernatura en 2027. Todavía no hay una resolución: por ahora es una acusación de un partido que la autoridad electoral deberá valorar con los elementos que reciba.\n\nLos señalamientos de Máynez ocurren después de que la presidenta Claudia Sheinbaum cuestionó las aspiraciones políticas de Mariana Rodríguez Cantú, esposa del gobernador Samuel García, quien busca convertirse en candidata de Movimiento Ciudadano para competir por la gubernatura de Nuevo León. A ese cruce se sumó otro frente: la Auditoría Superior de la Federación solicitó a la Unidad de Inteligencia Financiera incorporar a personas relacionadas con investigaciones por presuntas irregularidades financieras a la Lista de Personas Bloqueadas. Entre los nombres vinculados se encuentra el del gobernador Samuel García. Además, la Auditoría presentó una denuncia ante la Fiscalía General de la República por una presunta triangulación de recursos públicos. Frente a la acusación de intervención, la Secretaría de Gobernación defendió la autonomía de la Auditoría y rechazó que el Gobierno federal intervenga en los procesos electorales. Sostuvo que la Auditoría decide con independencia del Poder Ejecutivo y conforme a sus atribuciones. Así, mientras Movimiento Ciudadano ve una presión política rumbo a 2027, el Gobierno federal separa la fiscalización de la competencia electoral.\n\nSamuel García aseguró que su administración ya entregó la documentación para aclarar tres observaciones correspondientes a la Cuenta Pública 2025, rechazó que sus cuentas bancarias estén congeladas y sostuvo que su gobierno ha actuado correctamente en el manejo de los recursos públicos. “Papelito habla y no hay nada que esconder”, afirmó. En un mensaje difundido el sábado 12 de diciembre, explicó que, de un presupuesto estatal cercano a los 170 mil millones de pesos, la fiscalización federal derivó en tres pliegos de observaciones. También detalló que recibió la notificación el 28 de noviembre y que, dentro del plazo de 30 días establecido, su administración presentó información para solventar los señalamientos. “Estoy seguro que este mes de diciembre voy a cerrar con cero observaciones, cero detalles de mi cuenta pública 2025”, expresó. La documentación entregada por el Gobierno de Nuevo León deberá ser revisada por la Auditoría para determinar si las tres observaciones quedan solventadas. Esos señalamientos corresponden a la fiscalización de la Cuenta Pública 2025 y son distintos de las indagatorias financieras que derivaron en la solicitud de bloqueo de cuentas. Quedan así dos rutas abiertas: la electoral, ante el INE, y la de fiscalización, donde falta la valoración final."
   },
   {
     "title": "Milei declara al Cártel del Golfo y Cártel del Noreste como organizaciones terroristas; van a ‘lista negra’",
@@ -82,7 +89,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.elfinanciero.com.mx/mundo/2026/12/14/cartel-del-golfo-y-cartel-del-noreste-son-organizaciones-terroristas-en-argentina/",
     "category": "Seguridad",
     "date": "2026-12-14 09:22",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/V-AnxQYU_Usn3tZh-mET__J1XhU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/CEHBAMYR6ZBKZECINNLS7LILXA.jpg"
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/V-AnxQYU_Usn3tZh-mET__J1XhU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/CEHBAMYR6ZBKZECINNLS7LILXA.jpg",
+    "resumen": "Argentina amplió su lista negra con dos organizaciones criminales mexicanas: el Cártel del Golfo y el Cártel del Noreste serán declaradas organizaciones terroristas, anunció este lunes 14 de diciembre el Gobierno de Javier Milei. La medida también alcanzará a grupos de Colombia, El Salvador, Sudán y Brasil, que serán inscritos en el registro argentino de personas y entidades vinculadas al terrorismo y su financiamiento, por representar una amenaza real o potencial para la seguridad nacional. El Ejecutivo determinó que seis de estas organizaciones reúnen los requisitos para su inscripción en el Registro Público de Personas y Entidades Vinculadas a Actos de Terrorismo y su Financiamiento, conocido como RePET. Buenos Aires extiende así a más grupos una estrategia que ya había aplicado contra otros cárteles mexicanos.\n\nDe Colombia aparecen la Segunda Marquetalia, una disidencia de la antigua guerrilla de las Fuerzas Armadas Revolucionarias de Colombia, y el Clan del Golfo, surgido tras la desmovilización de grupos paramilitares y dedicado principalmente al narcotráfico. De México se suman el Cártel del Golfo y el Cártel del Noreste, este último surgido de una escisión de Los Zetas. También figura la Mara Salvatrucha, la MS-13, una pandilla fundada en la década de los ochenta en Los Ángeles por inmigrantes salvadoreños que posteriormente se expandió por Centroamérica. La primera resolución se completa con la rama sudanesa de la Hermandad Musulmana, una organización islamista. El anuncio comprende además a dos organizaciones criminales brasileñas: el Primer Comando de la Capital y el Comando Vermelho. Respecto de estos últimos, la Presidencia de Argentina aseguró que existen “vínculos operativos entre estas organizaciones y estructuras del crimen organizado que actúan” en el país, así como con el grupo chií libanés Hizbulá, particularmente en la Triple Frontera entre Argentina, Brasil y Paraguay.\n\nLa decisión se apoya, según lo informado, en reportes reservados elaborados por los ministerios de Seguridad y de Relaciones Exteriores. De acuerdo con esos informes, la capacidad operativa de estas organizaciones “configuran riesgos que trascienden la criminalidad doméstica y comprometen, de manera real o potencial, la seguridad nacional y la vida, los bienes y el patrimonio de los habitantes” de Argentina. El Gobierno argentino no las presenta solo como grupos dedicados a delitos comunes o al narcotráfico, sino como estructuras que podrían afectar directamente la seguridad del país. En términos generales, estas listas facilitan controles financieros, restricciones y cooperación entre autoridades, aunque su efecto depende de las herramientas de cada Estado y de la información que comparta. La inscripción no desarticula por sí sola a una organización que opera fuera de ese territorio, pero puede cerrarle espacios para mover recursos u apoyarse en redes locales.\n\nCon el anuncio de este lunes 14 de diciembre, ya son cinco los cárteles mexicanos que el Gobierno de Javier Milei ha declarado organizaciones terroristas. El primero fue el Cártel de Jalisco Nueva Generación, que recibió esta designación el pasado 26 de marzo, poco más de un mes después de la muerte de su líder, Nemesio Oseguera Cervantes, alias ‘El Mencho’. Posteriormente, el 21 de octubre, el Gobierno argentino anunció la incorporación del Cártel de Sinaloa y La Nueva Familia Michoacana a su lista negra. Ahora se agregan el Cártel del Golfo y el Cártel del Noreste. La inscripción en el RePET permite a las autoridades argentinas aplicar sanciones financieras y restricciones operativas contra estas organizaciones criminales y sus integrantes, así como reforzar la cooperación internacional en materia de seguridad y justicia. Argentina trata así a estos grupos bajo el marco del terrorismo y su financiamiento."
   },
   {
     "title": "Cruz Azul sigue festejando su bicampeonato y se prepara para llegar al Ángel de la Independencia al mediodía",
@@ -106,7 +114,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 09:20",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/-008D1JbKB8T7KxBMG-sLIRfFGg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/L4FURWFY6RAYHETVZR4F3HFABM.png",
     "title_en": "What about the meeting with Trump? That's Sheinbaum's agenda at the G20 summit in Miami.",
-    "summary_en": "At President Sheinbaum's morning conference, the report by Profeco on petrol prices was submitted."
+    "summary_en": "At President Sheinbaum's morning conference, the report by Profeco on petrol prices was submitted.",
+    "resumen": "La pregunta que flotaba sobre la participación de Claudia Sheinbaum en la cumbre del G20 era si, al fin, se sentaría cara a cara con Donald Trump. Por ahora, la respuesta que dejó la conferencia mañanera de este lunes es que ese encuentro no está confirmado. La secretaria de Gobernación, Rosa Icela Rodríguez, detalló la agenda de la presidenta en Miami y, en esa lista, no aparece ninguna reunión bilateral con su homólogo de Estados Unidos, pese a que el encuentro había sido anunciado y era uno de los momentos más esperados de la visita. Detrás de esa expectativa había temas concretos y urgentes para México: Sheinbaum quería tratar con Trump los asuntos pendientes del Tratado entre México, Estados Unidos y Canadá, el T-MEC, entre ellos la reducción de los aranceles al acero, al aluminio y a los vehículos, gravámenes que pesan sobre industrias que venden buena parte de su producción al mercado estadounidense.\n\nSin esa bilateral en el programa, la agenda de este lunes quedó cargada de otros encuentros. La mandataria participará a las 9:00 horas en la plenaria titulada ‘Criterio económico y desregulación’, uno de los espacios donde los líderes ponen sobre la mesa sus posturas sobre la economía global. Después se reunirá con el primer ministro de Irlanda, Micheál Martin, así como con los jefes de gobierno de Japón y de Países Bajos, y sostendrá un encuentro trilateral con Mark Carney y con Luiz Inácio Lula da Silva, presidente de Brasil. La mañanera también dejó otro tema diplomático: Rosa Icela Rodríguez respondió sobre la llamada de Sheinbaum con el papa León XIV, la describió como muy cordial y muy cálida, y aseguró que el pontífice acepta venir a México y le dará una fecha a la presidenta, porque todavía no está confirmada.\n\nEl resto de la conferencia bajó de la diplomacia a la cartera de las familias. La Procuraduría Federal del Consumidor, Profeco, admitió que los altos precios del jitomate afectan a la población, pues hay lugares donde el kilo se vende hasta en 100 pesos. Para enfrentar el problema se presentó el plan impulsado por la presidenta para bajar el costo: la Secretaría de Agricultura y Profeco promueven la conexión directa entre productores de jitomate y cadenas comerciales, con la idea de mejorar las condiciones para que las familias lo encuentren a precio accesible en tiendas de autoservicio. De acuerdo con Profeco, el precio promedio del kilo es de 47.89 pesos, y entre los supermercados donde se vende más barato están Chedraui, con 44.23 pesos; Bodega Aurrera, con 45.41, y Walmart, con 46.19.\n\nTambién hubo anuncios sobre seguros e internet. Luisa María Alcalde, consejera jurídica de la Presidencia, explicó los cambios que deberán hacer las aseguradoras tras la aprobación de la reforma de seguro de gastos médicos: por primera vez se define en la ley qué es ese seguro, se podrá elegir médico y hospital dentro o fuera de la red, con tabuladores, sin que las aseguradoras obliguen a cambiar; en urgencias se podrá acudir a cualquier hospital; habrá portabilidad garantizada, con una constancia que debe entregarse 10 días hábiles antes de renovar para cambiar de aseguradora, y protección para mayores de 60 años, con posibilidad de ajustar deducible y coaseguro. Profeco, por su parte, detalló la simplificación de los contratos de adhesión de ocho proveedores de internet, entre ellos Telmex y Megacable: se redujeron 41 por ciento, de más de 20 a 12 páginas, para beneficiar a más de 150 millones de líneas con términos más claros, consentimiento para cobrar adicionales, cancelación inmediata, aviso con 30 días hábiles ante modificaciones y compensación por fallas."
   },
   {
     "title": "La Mañanera de la presidenta Claudia Sheinbaum hoy lunes 14 de diciembre: gobierno espera respuesta de Ucrania y Rusia sobre mexicanos reclutados, México en G20 y reforma a seguros médicos",
@@ -128,7 +137,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/14/ipn-tiene-nueva-directora-general-tras-consulta-sheinbaum-designa-a-guadalupe-silva-oliver/",
     "category": "Tecnología",
     "date": "2026-12-14 09:18",
-    "image": "https://www.infobae.com/resizer/v2/X3QJQFOJUBCCLG3JMVWB3TG5VE.jpeg?auth=86d7e1f5fcc885424e381e0882b81c7bad75d9bc31e0575a49ba336e27f29625&smart=true&width=705&height=435"
+    "image": "https://www.infobae.com/resizer/v2/X3QJQFOJUBCCLG3JMVWB3TG5VE.jpeg?auth=86d7e1f5fcc885424e381e0882b81c7bad75d9bc31e0575a49ba336e27f29625&smart=true&width=705&height=435",
+    "resumen": "El Instituto Politécnico Nacional ya tiene nueva directora general, y su llegada marca un antes y un después en la forma de elegir a quien encabeza la institución. La presidenta Claudia Sheinbaum Pardo nombró este 14 de diciembre a Guadalupe Silva Oliver como titular del IPN, según informó en su cuenta oficial de X. Con esa designación se cierra la etapa de Arturo Reyes Sandoval, quien encabezaba el Politécnico desde 2020, y se abre una nueva, encabezada por una mujer formada en las propias aulas de la casa que ahora dirigirá.\n\nEl perfil de Silva Oliver ayuda a entender la elección. En su mensaje, la mandataria la describió como ingeniera química petrolera egresada del propio IPN y doctora en ingeniería por la UNAM. Agregó que en 2018 se convirtió en la primera mujer directora de la Escuela Superior de Ingeniería Química e Industrias Extractivas, la Esiqie, plantel donde, de acuerdo con ese mensaje, ha dedicado 25 años ininterrumpidos a la docencia. Otros datos difundidos sobre su trayectoria señalan que también es maestra en Ciencias por el Politécnico y que suma 27 años en la institución, cifra que corresponde a su trayectoria total, mientras que los 25 años mencionados por la presidenta se refieren a su labor docente. Sheinbaum precisó además que Silva Oliver quedó entre las tres mujeres más votadas en la consulta que, por primera vez, se convocó para conocer la opinión de la comunidad politécnica, y cerró su anuncio con el lema “La técnica al servicio de la patria”, afirmando que la transformación continúa en el IPN.\n\nLo que hace distinto este nombramiento es el camino que llevó hasta él. El proceso comenzó el 6 de mayo de 2026, cuando la presidenta planteó democratizar la elección de la persona titular del IPN, cuyo nombramiento corresponde por ley a la Presidencia de la República, y pidió al secretario de Educación Pública, Mario Delgado, elaborar una propuesta para que la comunidad pudiera opinar. Sheinbaum informó que hubo 80 aspirantes, 22 mujeres y 58 hombres, y que más de cinco mil personas participaron durante el primer día. El 1 de diciembre, Delgado presentó los seis perfiles con mayor respaldo, tres mujeres y tres hombres: María Guadalupe Vargas Jacobo, Guadalupe Silva Oliver y María Isabel Rojas Ruiz, por un lado, y Mario Alberto Rodríguez Casas, Héctor Leoncio Martínez y Carlos Ruiz Cárdenas, por el otro. El 11 de diciembre, en su conferencia matutina, Sheinbaum destacó los perfiles de las tres mujeres con más respaldo y habló de una participación inédita; tres días después llegó el anuncio.\n\nEl relevo ocurre al término del segundo periodo de Arturo Reyes Sandoval, quien asumió la Dirección General el 14 de diciembre de 2020 por designación del entonces presidente Andrés Manuel López Obrador. Su último año al frente no fue tranquilo: se registraron protestas estudiantiles en distintas unidades académicas, en las que alumnos exigieron su destitución, y también una ruptura con la Fundación Politécnico A.C., tema sobre el cual Sheinbaum le pidió explicar públicamente las razones y planteó que, si hubo irregularidades, deben investigarse. Por ahora no se ha dado a conocer la fecha de toma de protesta de la nueva directora ni el número de votos que obtuvo cada perfil, y cualquier detalle sobre el calendario de transición deberá ser confirmado por la SEP o por el propio IPN. Lo que sí quedó claro es que el Politécnico concluye un proceso que, de acuerdo con la presidenta, se llevó a cabo por primera vez en su historia mediante una consulta a su comunidad."
   },
   {
     "title": "Electricidad limita la fabricación en México de equipos para centros de datos de Estados Unidos",
@@ -137,7 +147,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/tecnologia/electricidad-limita-fabricacion-mexico-equipos-centros-datos-estados-unidos-20261214-848860.html",
     "category": "Economía",
     "date": "2026-12-14 09:16",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/12/6acdc2632fa7f.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/12/6acdc2632fa7f.jpeg",
+    "resumen": "La falta de suministro eléctrico se convirtió en el principal freno para que fabricantes del centro norte de México respondan a la demanda de Estados Unidos de equipos para centros de datos, según lo identificado por Banxico entre empresas de la región."
   },
   {
     "title": "Sheinbaum, Lula y Milei, las voces latinoamericanas en el G20; cumbre estará marcada por guerras y la IA",
@@ -146,7 +157,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/mundo/sheinbaum-lula-y-milei-las-voces-latinoamericanas-en-el-g20-cumbre-estara-marcada-por-guerras-y-la-ia/",
     "category": "Nación",
     "date": "2026-12-14 09:10",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/YDWLFVKR5VHSPNL2L72OIDMT7M.jpeg?auth=bcda75d8271ef2170066c01589b0140545619df95db755dd7481e6e107f4e4a5&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/YDWLFVKR5VHSPNL2L72OIDMT7M.jpeg?auth=bcda75d8271ef2170066c01589b0140545619df95db755dd7481e6e107f4e4a5&smart=true&width=500",
+    "resumen": "Sheinbaum, Lula y Milei llevarán la voz de América Latina a una cumbre del G20 atravesada por las guerras y la inteligencia artificial, donde expertos temen que la presencia de Xi relegue las prioridades regionales."
   },
   {
     "title": "Sheinbaum designa a Guadalupe Silva Oliver como nueva directora del IPN",
@@ -155,7 +167,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/politica/sheinbaum-designa-guadalupe-silva-oliver-nueva-directora-ipn-20261214-848859.html",
     "category": "Economía",
     "date": "2026-12-14 09:10",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2022/07/11/66e85cff996f3.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2022/07/11/66e85cff996f3.jpeg",
+    "resumen": "Guadalupe Silva Oliver será la nueva directora general del Instituto Politécnico Nacional, luego de que la presidenta Claudia Sheinbaum la designara este lunes tras ubicarse entre las tres mujeres más votadas en la consulta democrática."
   },
   {
     "title": "Asesinan a ‘El Seras’, creador de contenido, en plena transmisión en vivo",
@@ -164,7 +177,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/espectaculos/2026/12/14/asesinan-a-el-seras-creador-de-contenido-en-plena-transmision-en-vivo.html",
     "category": "Estados",
     "date": "2026-12-14 09:10",
-    "image": ""
+    "image": "",
+    "resumen": "Conmoción en Guanajuato por el asesinato del creador de contenido conocido como ‘El Seras’, atacado dentro de su negocio mientras transmitía en vivo y promocionaba sus productos, en un video que rápidamente se viralizó."
   },
   {
     "title": "¿Vas a llevar a tu perro a un restaurante? Lo que debes saber para que ambos disfruten la comida",
@@ -173,7 +187,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/bistronomie/vas-llevar-perro-restaurante-debes-disfruten-comida-20261214-848386.html",
     "category": "Estados",
     "date": "2026-12-14 09:08",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/10/6b1b08e091d67.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/10/6b1b08e091d67.jpeg",
+    "resumen": "Llevar a tu perro a comer fuera es cada vez más común en la Ciudad de México, pero disfrutarlo exige elegir bien el restaurante, detectar señales de estrés y no compartirle alimentos que puedan hacerle daño."
   },
   {
     "title": "Cruz Azul celebra su bicampeonato en el Ángel de la Independencia; la fiesta celeste no termina",
@@ -182,7 +197,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/deportes/cruz-azul-celebra-su-bicampeonato-en-el-angel-de-la-independencia-la-fiesta-celeste-no-termina/",
     "category": "Deportes",
     "date": "2026-12-14 09:05",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/SQKEF6QKVJE4VIYHJJIGQJABGA.jpg?auth=34cd37acb8f0ffa8725badea9ff98c0f7462c549cf23ec8f75d339c9cc53a1f2&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/SQKEF6QKVJE4VIYHJJIGQJABGA.jpg?auth=34cd37acb8f0ffa8725badea9ff98c0f7462c549cf23ec8f75d339c9cc53a1f2&smart=true&width=500",
+    "resumen": "La afición de Cruz Azul tomó el Ángel de la Independencia y las calles de la Ciudad de México para celebrar el bicampeonato y la undécima estrella, mientras algunos seguidores ya piden un estadio propio."
   },
   {
     "title": "Los demócratas buscan detalles sobre cómo el gobierno de Trump usa el dinero del petróleo venezolano",
@@ -191,7 +207,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/mundo/2026/12/14/los-democratas-buscan-detalles-sobre-como-el-gobierno-de-trump-usa-el-dinero-del-petroleo-venezolano.html",
     "category": "Economía",
     "date": "2026-12-14 09:04",
-    "image": ""
+    "image": "",
+    "resumen": "Senadores demócratas pidieron a la firma auditora KPMG conservar documentos y comunicaciones sobre el manejo, por parte del gobierno de Trump, de los ingresos que Estados Unidos obtiene de las exportaciones petroleras venezolanas."
   },
   {
     "title": "¿Cómo mantener vivo un restaurante durante 23 años? La historia de Ángel Vázquez e Intro",
@@ -200,7 +217,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/bistronomie/mantener-vivo-restaurante-23-anos-historia-angel-vazquez-e-intro-20261214-848773.html",
     "category": "Estados",
     "date": "2026-12-14 09:03",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/13/6b1f5f99dd5cc.png"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/13/6b1f5f99dd5cc.png",
+    "resumen": "Intro cumple 23 años en Puebla y su fundador, el chef Ángel Vázquez, repasa lo que implica emprender, construir una empresa familiar, formar cocineros y seguir vigente en una industria que siempre busca la novedad."
   },
   {
     "title": "Sheinbaum confirma que no habrá reunión con Trump en el G20; \"más que el saludo formal\", dice",
@@ -209,7 +227,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-confirma-que-no-habra-reunion-con-trump-en-el-g20-mas-que-el-saludo-formal-dice/",
     "category": "Política",
     "date": "2026-12-14 09:02",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/VKVYSZXW6FBKNLMW4QDVQSKEGY.jpg?auth=31cd539cdd12bd65152ab04c3fca1bfd078a2307fd3ede3bc97be317e54180a7&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/VKVYSZXW6FBKNLMW4QDVQSKEGY.jpg?auth=31cd539cdd12bd65152ab04c3fca1bfd078a2307fd3ede3bc97be317e54180a7&smart=true&width=500",
+    "resumen": "Claudia Sheinbaum confirmó que en el G20 no tendrá una reunión con Donald Trump, más allá del saludo formal, aunque sí asistirá a la cena que el mandatario ofrecerá en Mar-a-Lago."
   },
   {
     "title": "MC denuncia ante el INE al Gobierno federal por presunta intromisión en la elección de Nuevo León 2026-2027",
@@ -218,7 +237,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/14/mc-denuncia-ante-el-ine-al-gobierno-federal-por-presunta-intromision-en-la-eleccion-de-nuevo-leon-2026-2027/",
     "category": "Estados",
     "date": "2026-12-14 09:02",
-    "image": "https://www.infobae.com/resizer/v2/MW5KPNNHNRHJFLHJ7ZRPQHBPNE.jpg?auth=2b92e19a71c735b0e7892cdaae3452696598b6c93dcfced630e7426b1b6beb93&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/MW5KPNNHNRHJFLHJ7ZRPQHBPNE.jpg?auth=2b92e19a71c735b0e7892cdaae3452696598b6c93dcfced630e7426b1b6beb93&smart=true&width=1920&height=1080",
+    "resumen": "Movimiento Ciudadano acudió al INE para denunciar al Gobierno federal por una presunta intromisión en la elección local de Nuevo León rumbo al proceso 2026-2027, abriendo un nuevo frente de disputa política."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy lunes 14 de diciembre: tráiler vuelca en la carretera México-Toluca",
@@ -240,7 +260,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/politica/papa-leon-xiv-acepta-visitar-mexico-aun-hay-fecha-confirmada-20261214-848855.html",
     "category": "Economía",
     "date": "2026-12-14 08:59",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2026/11/09/6af23a37d3510.r_d.634-448-0.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2026/11/09/6af23a37d3510.r_d.634-448-0.jpeg",
+    "resumen": "El papa León XIV aceptó visitar México tras una nueva invitación de la presidenta Claudia Sheinbaum durante una llamada telefónica el pasado fin de semana, aunque todavía no existe una fecha confirmada para el viaje."
   },
   {
     "title": "Sheinbaum nombra a Guadalupe Silva Oliver como nueva directora del IPN; esta es su trayectoria",
@@ -249,7 +270,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-nombra-a-guadalupe-silva-oliver-como-nueva-directora-del-ipn-esta-es-su-trayectoria/",
     "category": "Nación",
     "date": "2026-12-14 08:58",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/ADU3KPCRH5FONCIGGKPJCWHCQE.png?auth=9f1383d9d5962e26bf1a5dec0bd4b4a450353a0e77138ffdf94d32ffff26ba21&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/ADU3KPCRH5FONCIGGKPJCWHCQE.png?auth=9f1383d9d5962e26bf1a5dec0bd4b4a450353a0e77138ffdf94d32ffff26ba21&smart=true&width=500",
+    "resumen": "Guadalupe Silva Oliver, ingeniera química, asumirá la dirección del IPN tras el nombramiento anunciado por Sheinbaum. Su llegada marca un precedente ligado a la consulta democrática de la comunidad politécnica y abre una nueva etapa para la institución."
   },
   {
     "title": "Joel Huiqui estalla de felicidad y amenaza con el tricampeonato",
@@ -258,7 +280,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/14/joel-huiqui-estalla-de-felicidad-y-amenaza-con-el-tricampeonato/",
     "category": "Deportes",
     "date": "2026-12-14 08:55",
-    "image": "https://www.infobae.com/resizer/v2/Q2KCZMLBGFGKRDFU4CNNVE2UFQ.jpg?auth=2803e611d7410b9ef9c1f6ad199bd6d86fb2d397f890a5780e8443be2362dbdf&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/Q2KCZMLBGFGKRDFU4CNNVE2UFQ.jpg?auth=2803e611d7410b9ef9c1f6ad199bd6d86fb2d397f890a5780e8443be2362dbdf&smart=true&width=1920&height=1080",
+    "resumen": "Joel Huiqui no escondió su euforia tras llevar a Cruz Azul al bicampeonato de la Liga MX, logro que consiguió después de tomar el banquillo como interino. Ahora, el técnico ya advierte que su equipo va por el tricampeonato."
   },
   {
     "title": "Peso mexicano se deprecia frente al dólar al inicio de una semana marcada por la política monetaria",
@@ -267,7 +290,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/mercados/precio-dolar-hoy-14-diciembre-2026-cuanto-cotiza-20261214-848851.html",
     "category": "Política",
     "date": "2026-12-14 08:45",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/26/6b08f1bb20a91.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/26/6b08f1bb20a91.jpeg",
+    "resumen": "El peso mexicano arrancó la semana perdiendo terreno frente al dólar, en un ambiente de cautela entre los operadores locales. La atención está puesta en el último anuncio de política monetaria del Banxico en el año, previsto para el jueves."
   },
   {
     "title": "Semar y FGR incineran cifra récord de drogas; superan las 58 toneladas en 2026",
@@ -276,7 +300,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/semar-y-fgr-incineran-cifra-record-de-drogas-superan-las-58-toneladas-en-2026/",
     "category": "Nación",
     "date": "2026-12-14 08:44",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/T6WPSNOFP5BTZPSZ67LZ6H77MQ.jpeg?auth=5b2c787c86335c8d464f8af6ca294cf7c9ffaefe04af78b3e32ad6fe80a64ac1&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/T6WPSNOFP5BTZPSZ67LZ6H77MQ.jpeg?auth=5b2c787c86335c8d464f8af6ca294cf7c9ffaefe04af78b3e32ad6fe80a64ac1&smart=true&width=500",
+    "resumen": "La Semar y la FGR incineraron una cantidad récord de drogas y ya superan las 58 toneladas destruidas en 2026. Marina sostuvo que esta destrucción golpea directamente las estructuras financieras del narcotráfico y reduce su capacidad de operación."
   },
   {
     "title": "De cantarle a Los Chapitos y El Chino Ántrax a recibir 10 millones de pesos en votos: Tony Aguirre, el narco y La Mansión VIP",
@@ -285,7 +310,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/14/de-cantarle-a-los-chapitos-y-el-chino-antrax-a-recibir-10-millones-de-pesos-en-votos-tony-aguirre-el-narco-y-la-mansion-vip/",
     "category": "Seguridad",
     "date": "2026-12-14 08:44",
-    "image": "https://www.infobae.com/resizer/v2/YXEWP7O7QND4LH7HT2SBHDEVDE.jpg?auth=316a0d98291757361a263eb02bc4a1aa2f9e7a80daaf7a831851510327a85510&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/YXEWP7O7QND4LH7HT2SBHDEVDE.jpg?auth=316a0d98291757361a263eb02bc4a1aa2f9e7a80daaf7a831851510327a85510&smart=true&width=1920&height=1080",
+    "resumen": "Tony Aguirre, cantante de narcocorridos, se convirtió en el gran ganador de La Mansión VIP pese a no partir como favorito del público. Su historia, marcada por canciones dedicadas a figuras del narco, terminó con millones de pesos en votos a su favor."
   },
   {
     "title": "Embajada de EU alerta a migrantes por fraudes con ‘coyotes’: ‘Te usan y te abandonan’",
@@ -307,7 +333,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/tendencias/tony-aguirre-gana-la-mansion-vip-2-y-se-lleva-los-2-millones-de-pesos-asi-es-la-historia-del-cantante-sonorense/",
     "category": "Cultura",
     "date": "2026-12-14 08:34",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/BOGG5IP23JGQ5FBHC5RQW5N6K4.png?auth=076782b3cf5cb7be5d4d8dd51a9c93e612b3a7f5e9fb6a94cf8da4c8d0788d20&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/BOGG5IP23JGQ5FBHC5RQW5N6K4.png?auth=076782b3cf5cb7be5d4d8dd51a9c93e612b3a7f5e9fb6a94cf8da4c8d0788d20&smart=true&width=500",
+    "resumen": "El cantante sonorense Tony Aguirre ganó La Mansión VIP 2 y se llevó el premio de 2 millones de pesos. En la definición superó a Itatí López por 20 mil puntos, cerrando así una participación que sorprendió a muchos seguidores."
   },
   {
     "title": "Milei declara al Cártel del Golfo y Cártel del Noreste como entidades ligadas al terrorismo; busca frenar su expansión criminal",
@@ -318,7 +345,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 08:33",
     "image": "https://www.eluniversal.com.mx/resizer/v2/P2ZMJNTA4RCDLOKGMAPZ7DJIEE.jpg?auth=883b0f2115cb2d9bf29eac78830d1ca493ef1436a14e732e6e1af333304efabf&smart=true&width=500",
     "title_en": "Milei declares the Gulf and North-East Cartel as entities linked to terrorism and seeks to stop its criminal expansion",
-    "summary_en": "Incorporate 8 organisations from Colombia, Mexico, the United States, Sudan and Brazil into registration of persons and entities related to terrorism"
+    "summary_en": "Incorporate 8 organisations from Colombia, Mexico, the United States, Sudan and Brazil into registration of persons and entities related to terrorism",
+    "resumen": "El gobierno de Milei declaró al Cártel del Golfo y al Cártel del Noreste como entidades vinculadas al terrorismo, en un intento por frenar su expansión criminal. Ambos grupos serán incorporados a un registro junto con otras organizaciones de varios países."
   },
   {
     "title": "Tensión comercial con EU, Sheinbaum presenta Plan México y construcción impulsa la industria",
@@ -328,7 +356,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Tecnología",
     "date": "2026-12-14 08:33",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b1ffe0a2013d.jpeg",
-    "summary_en": "\"The First of The Economist\" concentrates the most important notes of the paper's cover with the context and analysis that mark the economic agenda of the day. Follow us on our social networks to keep you posted!"
+    "summary_en": "\"The First of The Economist\" concentrates the most important notes of the paper's cover with the context and analysis that mark the economic agenda of the day. Follow us on our social networks to keep you posted!",
+    "resumen": "La tensión comercial con Estados Unidos, la presentación del Plan México por parte de Sheinbaum y el impulso de la construcción a la industria marcan la agenda económica del día. Tres temas que concentran la atención y el análisis de la jornada."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy lunes 14 de diciembre: Frente Frío 12 congela el país con heladas de 0 a 5 °C y rachas de viento",
@@ -352,7 +381,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 08:29",
     "image": "",
     "title_en": "Cold Front 12 will cause Northern event in the Gulf of Mexico and Yucatan Peninsula",
-    "summary_en": "MÉRIDA, Yucatan. - The Regional Hydrometeorological Center \"Mérida,\" of the Yucatan Peninsula Basin Agency, published its meteorological prognosis valid from 6: 00 p.m. on Monday 14 to 6: 00 p.m. on Tuesday, 15 December 2026. During this day will prevail very hot atmosphere, with probability of high contommentias..."
+    "summary_en": "MÉRIDA, Yucatan. - The Regional Hydrometeorological Center \"Mérida,\" of the Yucatan Peninsula Basin Agency, published its meteorological prognosis valid from 6: 00 p.m. on Monday 14 to 6: 00 p.m. on Tuesday, 15 December 2026. During this day will prevail very hot atmosphere, with probability of high contommentias...",
+    "resumen": "El frente frío 12 provocará un evento de norte en el Golfo de México y la Península de Yucatán, según el pronóstico para este lunes y martes. En la región también se espera ambiente muy caluroso, con probabilidad de chubascos y tormentas fuertes."
   },
   {
     "title": "Árbol de Navidad Coca-Cola en Mérida: una tradición de 29 años que invita a celebrar la temporada",
@@ -363,7 +393,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 08:27",
     "image": "",
     "title_en": "Coca-Cola Christmas Tree in Merida: A 29-year-old tradition that invites you to celebrate the season",
-    "summary_en": "The Christmas season at Mérida has one of its most representative celebrations with the Coca-Cola Christmas Tree, a tradition powered by Bepensa and Coca-Cola that, for 29 years, has been part of the Decembrine celebrations of the capital Yucateca. His presence represents an opportunity to share his Christmas spirit and keep his..."
+    "summary_en": "The Christmas season at Mérida has one of its most representative celebrations with the Coca-Cola Christmas Tree, a tradition powered by Bepensa and Coca-Cola that, for 29 years, has been part of the Decembrine celebrations of the capital Yucateca. His presence represents an opportunity to share his Christmas spirit and keep his...",
+    "resumen": "En Mérida, el Árbol de Navidad Coca-Cola cumple 29 años como una de las celebraciones más representativas de la temporada decembrina. Impulsada por Bepensa y Coca-Cola, esta tradición invita a compartir el espíritu navideño y a mantener vivas las costumbres de la capital yucateca."
   },
   {
     "title": "Rosa Icela Rodríguez encabeza mañanera en Palacio Nacional; releva a Sheinbaum por viaje al G20 en Miami",
@@ -374,7 +405,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 08:22",
     "image": "https://www.eluniversal.com.mx/resizer/v2/FIBOCQERXVE4HLLB42HTTQNKN4.jpeg?auth=2c621a031590fab48090a69a716ad11a3e03fa41cee0a394e58b54276e0c989c&smart=true&width=500",
     "title_en": "Rosa Icela Rodriguez heads morning at National Palace and relays Sheinbaum to G20 in Miami",
-    "summary_en": "The President will participate on Monday and Tuesday at G20 summit events"
+    "summary_en": "The President will participate on Monday and Tuesday at G20 summit events",
+    "resumen": "Rosa Icela Rodríguez encabezó la mañanera en Palacio Nacional en relevo de Sheinbaum, quien viajó a Miami por la cumbre del G20. La Presidenta participará este lunes y martes en las actividades de ese encuentro internacional."
   },
   {
     "title": "Elecciones y las crisis que vienen",
@@ -385,7 +417,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 08:17",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/oGCb_yls0L8LcmueJl4C3AIWtYw=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JUOJT2R365H4ZN7OTLXHXBOKRU.jpg",
     "title_en": "Elections and challenges",
-    "summary_en": "The public agenda includes a great debate that has come to the streets throughout the country with civil society organisations and opposition parties that have come to take and camp at the INN's sitting room protesting about the excessive presentation that the electoral authority has given and allowed the \"agreements\" of..."
+    "summary_en": "The public agenda includes a great debate that has come to the streets throughout the country with civil society organisations and opposition parties that have come to take and camp at the INN's sitting room protesting about the excessive presentation that the electoral authority has given and allowed the \"agreements\" of...",
+    "resumen": "El debate electoral llegó a las calles con manifestaciones de organizaciones civiles y partidos de oposición que protestan por la sobrerepresentación permitida por la autoridad electoral. La inconformidad escaló incluso hasta la toma y el campamento en el salón de sesiones del INE."
   },
   {
     "title": "Aumento al salario mínimo beneficiará solo a 1 de cada 10 trabajadores, dice CEESP; informalidad limitará beneficios",
@@ -396,7 +429,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 08:16",
     "image": "https://www.eluniversal.com.mx/resizer/v2/SR3W6EHTFFCDZFMHV52EBLXGTE.jpg?auth=8fe0c07b5b15fb7dcabd2578d2fca2cb81d09dbf77c9458415dca2006758a45b&smart=true&width=500",
     "title_en": "Increase to minimum wage will benefit only 1 out of 10 workers, says CEESP and information will restrict benefits",
-    "summary_en": "For CEESP, the wage rise has an effective reach \"limited by high information that characterizes the Mexican labour market\""
+    "summary_en": "For CEESP, the wage rise has an effective reach \"limited by high information that characterizes the Mexican labour market\"",
+    "resumen": "El aumento al salario mínimo beneficiará solo a uno de cada diez trabajadores, advierte el CEESP, porque la elevada informalidad del mercado laboral mexicano deja a buena parte de la población ocupada fuera de su alcance y limita el efecto real de la medida."
   },
   {
     "title": "Mazatlán y Escuinapa registran hechos de violencia; asesinan a 3 personas y atacan tienda deportiva con explosivo artesanal",
@@ -407,7 +441,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 08:14",
     "image": "https://www.eluniversal.com.mx/resizer/v2/3YWROUBZ45HAHMZTDX5L6LG6HY.jpg?auth=5764310d09904ffa9459d4c651823480a090eab9b062d2a1bdfd049de8944230&smart=true&width=500",
     "title_en": "Mazatlán and Escuinapa record violence and kill 3 people and attack sports tent with artisan explosives",
-    "summary_en": "The explosion caused concern among neighbours of Felipe Ángel colony"
+    "summary_en": "The explosion caused concern among neighbours of Felipe Ángel colony",
+    "resumen": "Mazatlán y Escuinapa vivieron una jornada de violencia con tres personas asesinadas y un ataque con un explosivo artesanal contra una tienda deportiva, un estallido que causó inquietud entre vecinos de la colonia Felipe Ángeles y encendió la alarma en la zona."
   },
   {
     "title": "Sheinbaum en el G20: esta es la agenda completa de su participación en la cumbre de Miami",
@@ -418,7 +453,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 08:10",
     "image": "https://www.infobae.com/resizer/v2/TUTSYIUXXJE7PBF7BZWO2AM4YA.jpg?auth=7373438f423db841422b61c3d11be4aea131f21e0df0c983ca07ffd08230d3a6&smart=true&width=1920&height=1080",
     "title_en": "Sheinbaum at G20: That's the complete agenda for his participation at the Miami summit",
-    "summary_en": "The mandataria travelled on Sunday and holds Plan Mexico as its axis, while Washington does not propose to announce trade agreements or a bilateral meeting with Trump"
+    "summary_en": "The mandataria travelled on Sunday and holds Plan Mexico as its axis, while Washington does not propose to announce trade agreements or a bilateral meeting with Trump",
+    "resumen": "Claudia Sheinbaum llegó a la cumbre del G20 en Miami con el Plan México como eje de su agenda, en un viaje que mantiene la atención puesta en su participación y en un escenario donde Washington no prevé anunciar acuerdos comerciales ni un encuentro bilateral con Trump."
   },
   {
     "title": "Huawei regresa el 5G a su gama media-alta en México con los Nova 16s: cámaras RYYB y batería de 7,000 mAh",
@@ -429,7 +465,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 08:09",
     "image": "",
     "title_en": "Huawei returns 5G to its midrange -high in Mexico with the Nova 16s: RYYB cameras and 7,000 mAh drums",
-    "summary_en": "Huawei Nova 16s and Nova 16s Pro get to Mexico. The medium-high and high range of China's brand finally lands in our country with a clear approach: to offer best color interpretation in their cameras. And that's how the firm keeps betting on its characteristic RYYB arrangement to capture more light from your photos. The bad news is that..."
+    "summary_en": "Huawei Nova 16s and Nova 16s Pro get to Mexico. The medium-high and high range of China's brand finally lands in our country with a clear approach: to offer best color interpretation in their cameras. And that's how the firm keeps betting on its characteristic RYYB arrangement to capture more light from your photos. The bad news is that...",
+    "resumen": "Huawei trae de vuelta el 5G a su gama media-alta en México con los Nova 16s y Nova 16s Pro, teléfonos que apuestan por cámaras con arreglo RYYB para captar más luz y mejorar el color, además de una batería de 7,000 mAh como carta fuerte."
   },
   {
     "title": "La meta de 2.5 canastas básicas para el salario mínimo es clara y no cambiará: Marath Bolaños",
@@ -440,7 +477,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 08:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/06/6ac570f456d4b.png",
     "title_en": "The target of 2.5 basic baskets for minimum wage is clear and will not change: Marath Bolaños",
-    "summary_en": "The goal of reaching 2.5 basic baskets for minimum wage by 2030 remains unchanged, said Marath Bolaños. Once that level has been reached, increases will have to preserve purchasing power."
+    "summary_en": "The goal of reaching 2.5 basic baskets for minimum wage by 2030 remains unchanged, said Marath Bolaños. Once that level has been reached, increases will have to preserve purchasing power.",
+    "resumen": "La meta de que el salario mínimo alcance para 2.5 canastas básicas en 2030 se mantiene firme y no cambiará, afirmó Marath Bolaños, quien subrayó que, una vez logrado ese nivel, los aumentos deberán cuidar que no se pierda el poder adquisitivo de los trabajadores."
   },
   {
     "title": "Agenda laboral: ¿Qué cambios dejó el 2026?",
@@ -451,7 +489,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 08:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2023/12/11/66e4d20a53668.png",
     "title_en": "Work agenda: What changes did 2026 leave?",
-    "summary_en": "The 2026 labour reforms re-defined the rules for businesses and workers in Mexico, but challenges remained with respect to employment formalization, wage equality, digital disconnection and regulation of new technologies."
+    "summary_en": "The 2026 labour reforms re-defined the rules for businesses and workers in Mexico, but challenges remained with respect to employment formalization, wage equality, digital disconnection and regulation of new technologies.",
+    "resumen": "Las reformas laborales de 2026 cambiaron las reglas para empresas y trabajadores en México, pero el camino hacia 2027 todavía trae retos importantes en formalización del empleo, igualdad salarial, desconexión digital y regulación de las nuevas tecnologías que transforman la forma de trabajar en el país."
   },
   {
     "title": "¿Cuándo es el festival Posadas del Bosque en Chapultepec?",
@@ -462,7 +501,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 08:03",
     "image": "https://www.eluniversal.com.mx/resizer/v2/AHFX6C37VFHTPA5SD24UUDO7JE.png?auth=61a69a13b6706968181940c1e1ec9d9701428ad1d844985a42c82da94b2a5f2a&smart=true&width=500",
     "title_en": "When's the Posada del Bosque festival at Chapultepec?",
-    "summary_en": "To demand an inn or a wish from the stars? The Posada del Bosque festival will offer telescopes and a good dose of art to celebrate the Christmas season"
+    "summary_en": "To demand an inn or a wish from the stars? The Posada del Bosque festival will offer telescopes and a good dose of art to celebrate the Christmas season",
+    "resumen": "El festival Posadas del Bosque en Chapultepec promete una celebración navideña distinta, entre pedir posada, mirar las estrellas con telescopios y disfrutar una buena dosis de arte, una combinación pensada para vivir la temporada en uno de los espacios más emblemáticos de la ciudad."
   },
   {
     "title": "América vs. Pumas HOY: ¿A qué hora y dónde ver EN VIVO la semifinal de vuelta de Liga MX Femenil?",
@@ -473,7 +513,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 08:00",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/nu7JBt_eu3h1zxNqY7PsSgSqDlE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/7MFZI32XLBG7HPTPST2AZFPKME.jpeg",
     "title_en": "Americas vs. Fumas HOY: What time and where to watch EN VIVO the semifinal back of MX Women's League?",
-    "summary_en": "Time consultation, headquarters, transmission channels and tipping criteria for the semifinal America vs. The 2026 opening of the MX Women's League."
+    "summary_en": "Time consultation, headquarters, transmission channels and tipping criteria for the semifinal America vs. The 2026 opening of the MX Women's League.",
+    "resumen": "América y Pumas se juegan hoy el pase a la final en la semifinal de vuelta de la Liga MX Femenil del Apertura 2026, un duelo para el que conviene tener claros el horario, la sede, los canales de transmisión y los criterios de desempate."
   },
   {
     "title": "K-Swiss pisa fuerte en México: estrena tienda en Masaryk y prepara su expansión",
@@ -483,7 +524,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-14 08:00",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/G2iNyEDTGUSTU-vtzf7u82uv_XY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/HPYG2L7IBNDF7N4TWM6SXHLLNA.png",
-    "title_en": "K-Swiss Stretch Stretch in Mexico: Stretch at Masaryk and Prepare its Extension"
+    "title_en": "K-Swiss Stretch Stretch in Mexico: Stretch at Masaryk and Prepare its Extension",
+    "resumen": "K-Swiss pisa fuerte en México con la apertura de una tienda en Masaryk y planes para seguir creciendo en el país, una apuesta que muestra el interés de la marca por ganar presencia y acercarse a nuevos clientes en el mercado mexicano."
   },
   {
     "title": "Competencia bursátil y reto tecnológico 2026",
@@ -494,7 +536,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 08:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/08/04/6890da24bc0b8.png",
     "title_en": "Stock market competition and technological challenge 2026",
-    "summary_en": "The close 2026 closure invites you to read the balance sheet of the Mexican Stock Exchange (BMV) with magnifying glass, beyond the daily noise of prices. When a stock market works well, it performs an irreplaceable mission to the real economy, as it is a source of financing and to give money mobility, enabling saving and investing them to..."
+    "summary_en": "The close 2026 closure invites you to read the balance sheet of the Mexican Stock Exchange (BMV) with magnifying glass, beyond the daily noise of prices. When a stock market works well, it performs an irreplaceable mission to the real economy, as it is a source of financing and to give money mobility, enabling saving and investing them to...",
+    "resumen": "El cierre de 2026 invita a mirar con lupa el balance del Grupo Bolsa Mexicana de Valores, más allá del ruido diario de las cotizaciones, en un momento marcado por la competencia bursátil y el reto tecnológico para un mercado clave en el financiamiento de la economía."
   },
   {
     "title": "Sheinbaum tiene primera participación en el G20; sigue expectativa por encuentro con Trump",
@@ -505,7 +548,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 07:56",
     "image": "https://www.eluniversal.com.mx/resizer/v2/VCSP3I77OBD3NAE4IQO7BERJHA.jpg?auth=96a2e3e825fa0ccedf3171b4f88b8827f5a5cfa9c63fdabe89bbb1f5e241ae39&smart=true&width=500",
     "title_en": "Sheinbaum has first participation in the G20 and remains an expectation with Trump",
-    "summary_en": "The President participated in the first plenary session: \"Economic growth and deregulation\""
+    "summary_en": "The President participated in the first plenary session: \"Economic growth and deregulation\"",
+    "resumen": "Claudia Sheinbaum tuvo su primera participación en el G20 dentro de la plenaria dedicada al crecimiento económico y la desregulación, mientras sigue creciendo la expectativa por un posible encuentro con Trump durante la cumbre y por los mensajes que deje su presencia internacional."
   },
   {
     "title": "Acciones de INCA, de Slim, debutan sin OPI en la BMV tras escisión de Inbursa",
@@ -516,7 +560,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 07:52",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2026/05/26/6a1646b56a7e8.r_d.1293-473-0.jpeg",
     "title_en": "INCA, Slim's actions debuting without OPI at BMV after Inbursa's division",
-    "summary_en": "The INCA Capital Investment shares, controlled by the magnate Carlos Slim and his family, debuted this Monday at BMV with an opening price of 1783 pesos, determined at an auction after his split from Inbursa Financial Group."
+    "summary_en": "The INCA Capital Investment shares, controlled by the magnate Carlos Slim and his family, debuted this Monday at BMV with an opening price of 1783 pesos, determined at an auction after his split from Inbursa Financial Group.",
+    "resumen": "Las acciones de Inversiones de Capitales INCA, controlada por Carlos Slim y su familia, debutaron este lunes en la BMV sin oferta pública inicial, con un precio de apertura de 17.83 pesos fijado en subasta tras su escisión de Grupo Financiero Inbursa."
   },
   {
     "title": "Frente Frío 12 congelará el amanecer del lunes: los 13 estados con heladas de 0 a 5 °C y rachas de viento hoy 14 de diciembre",
@@ -540,7 +585,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 07:51",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/2KdewiJ2ocLnClAGKLXtF3k1Vgw=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/AYXREPV4MRDPFO4WXZLXCCX2ZU.jpg",
     "title_en": "What's up with Line B? Fire's been reported near the CDMX Metro",
-    "summary_en": "A fire in the vicinity of Metro Line B caused manoeuvres and delays in capital transport on the morning of Monday 14 December."
+    "summary_en": "A fire in the vicinity of Metro Line B caused manoeuvres and delays in capital transport on the morning of Monday 14 December.",
+    "resumen": "La mañana de este lunes se complicó para quienes usan la Línea B del Metro capitalino, luego de registrarse un incendio cerca de sus inmediaciones. El siniestro obligó a realizar maniobras en la zona y provocó retrasos en el servicio de transporte para los usuarios."
   },
   {
     "title": "Así recibió la alcaldesa de Miami-Dade a Sheinbaum antes del G20: “¡Viva México!”",
@@ -551,7 +597,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 07:47",
     "image": "https://www.infobae.com/resizer/v2/G42AR2JL25EVLFF2ES66AY75LU.jpeg?auth=fef5fee711c0dbb56e856bd7cd21b901aff19095f8a614d2e441ab00894bed59&smart=true&width=1920&height=1080",
     "title_en": "That's how the mayor of Miami-Dade received Sheinbaum before G20: \"Long live Mexico!\"",
-    "summary_en": "Daniella Levine Cava posted an X message that highlighted family and cultural links between Florida County and the country as well as thank the Museum of Miami for receiving them"
+    "summary_en": "Daniella Levine Cava posted an X message that highlighted family and cultural links between Florida County and the country as well as thank the Museum of Miami for receiving them",
+    "resumen": "Con un efusivo “¡Viva México!”, la alcaldesa de Miami-Dade, Daniella Levine Cava, dio la bienvenida a la presidenta Claudia Sheinbaum antes del G20. En su mensaje destacó los lazos familiares y culturales entre Florida y México, y agradeció al Museum of Miami por recibirlas."
   },
   {
     "title": "Los 10 principales cisnes negros para 2027",
@@ -562,7 +609,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 07:41",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/j66n6uRDgVff3Ka_PFJkhDdOIUU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/CU45H7ATCBG5PGK3UHEPBHBMSY.jpg",
     "title_en": "The top 10 black swan by 2027",
-    "summary_en": "To face a critical cross-border security incident or commercial triangulation of Asian capitals, or to put an end to requests for extradition from Mexican politicians, Washington invokes national security to suspend tariff preferences and impose 25% punitive prices on Mexican manufactures."
+    "summary_en": "To face a critical cross-border security incident or commercial triangulation of Asian capitals, or to put an end to requests for extradition from Mexican politicians, Washington invokes national security to suspend tariff preferences and impose 25% punitive prices on Mexican manufactures.",
+    "resumen": "De cara a 2027, un análisis plantea diez escenarios extremos que podrían sacudir a México, entre ellos un choque con Washington por seguridad o comercio. En ese caso, Estados Unidos podría suspender preferencias arancelarias e imponer tarifas punitivas del 25% a las manufacturas mexicanas."
   },
   {
     "title": "Predicción del estado del tiempo en Ciudad de México para este lunes 14 de diciembre",
@@ -586,7 +634,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 07:30",
     "image": "https://www.infobae.com/resizer/v2/ZAAYB6Y3NNHCHNJK45AKAHNNCQ.jpeg?auth=1117396d93c62128e9a578eaaf2f6f37bd5a4fb15209dd678791f57614f59880&smart=true&width=2048&height=1364",
     "title_en": "U.S. Ambassador welcomes Sheinbaum's arrival to Florida: \"To strengthen our work at Mission Mexico\"",
-    "summary_en": "The U.S. representative posted a welcome message at X and stated that his goal was to advance collaboration with Donald Trump and the Mexican mandataria after his arrival at international airport"
+    "summary_en": "The U.S. representative posted a welcome message at X and stated that his goal was to advance collaboration with Donald Trump and the Mexican mandataria after his arrival at international airport",
+    "resumen": "El embajador de Estados Unidos celebró en redes sociales la llegada de Claudia Sheinbaum a Florida. En su mensaje de bienvenida aseguró que buscará fortalecer el trabajo conjunto en Misión México e impulsar la colaboración promovida por Donald Trump y la mandataria mexicana."
   },
   {
     "title": "Sonora a escena",
@@ -597,7 +646,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 07:29",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/fyG43pdWrSVl1f6vx_IcruxhKfQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/G3RO2BVBHBGDPMRXOOTR5QP4T4.jpg",
     "title_en": "Sound to stage",
-    "summary_en": "SOMOS filed a complaint with INN. The project of the Technical Unit for Electoral Disputes, put to the consideration of members of the Commission for Complaints and Complaints, warned an interference by the president with the electoral process and propose as an precautionary measure to withdraw that reference from social networks."
+    "summary_en": "SOMOS filed a complaint with INN. The project of the Technical Unit for Electoral Disputes, put to the consideration of members of the Commission for Complaints and Complaints, warned an interference by the president with the electoral process and propose as an precautionary measure to withdraw that reference from social networks.",
+    "resumen": "Una queja presentada por SOMOS ante el INE puso a Sonora en el centro de la discusión electoral. El proyecto analizado advertía una posible intromisión de la presidenta en el proceso y proponía, como medida cautelar, retirar de redes sociales la referencia señalada."
   },
   {
     "title": "Alan Mozo rompe su maldición y es campeón por primera vez tras dejar Pumas y Chivas",
@@ -608,7 +658,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 07:29",
     "image": "https://www.infobae.com/resizer/v2/GY4S4TR6KVG5LNIZXVFLJS5ZC4.jpg?auth=6ad23860573438c38b6d5bd885f9a38d9a93f56b009d7cae3ec2bd6aba9a26e7&smart=true&width=1920&height=1080",
     "title_en": "Alan Mozo broke his curse and was champion for the first time after leaving Fumas and Chivas",
-    "summary_en": "The 29-year-old football player reached the Celeste as a whole at the beginning of September with his tournament currently under way"
+    "summary_en": "The 29-year-old football player reached the Celeste as a whole at the beginning of September with his tournament currently under way",
+    "resumen": "Alan Mozo por fin levantó un título y rompió una larga racha sin campeonatos, luego de su paso por Pumas y Chivas. El futbolista de 29 años se sumó al conjunto celeste a inicios de septiembre, cuando el torneo ya estaba en marcha."
   },
   {
     "title": "7 de 8 alcaldías de CDMX perfilan continuidad en elecciones 2027; la Cuauhtémoc es un ‘volado’",
@@ -645,7 +696,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 07:16",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/KzArpSm0uFb4ut9Ns8mwOUvU_oo=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/UPPWGJNCEBD6DLJ4JYWMXNYOKE.jpg",
     "title_en": "Excess capacity: call for attention",
-    "summary_en": "Excess capacity and structural production (ECPE) is a concept developed by the ICTR following the decision of the Supreme Court of the United States that declared illegal in February the tariffs applied under the Act of International Economic Powers of Emergency, in order to rebuild the tariff wall that Trump says requires the Union..."
+    "summary_en": "Excess capacity and structural production (ECPE) is a concept developed by the ICTR following the decision of the Supreme Court of the United States that declared illegal in February the tariffs applied under the Act of International Economic Powers of Emergency, in order to rebuild the tariff wall that Trump says requires the Union...",
+    "resumen": "El exceso de capacidad y producción estructural se convirtió en un nuevo argumento de Estados Unidos para sostener su muro arancelario. El concepto surgió tras el fallo que declaró ilegales ciertos aranceles de emergencia, y hoy funciona como llamada de atención para el comercio."
   },
   {
     "title": "Indicadores del 14 al 18 de diciembre: Consumo, actividad económica y anuncio de Banxico",
@@ -656,7 +708,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 07:00",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/01/15/69697fd63d925.png",
     "title_en": "Indicators from 14 to 18 December: Consumption, economic activity and announcement of Banxico",
-    "summary_en": "The country's third week indicator schedule includes information about economic expectations, private consumption, retail and economic activity. The main issue will be the last announcement of monetary policy of the year of Banxico."
+    "summary_en": "The country's third week indicator schedule includes information about economic expectations, private consumption, retail and economic activity. The main issue will be the last announcement of monetary policy of the year of Banxico.",
+    "resumen": "La tercera semana de diciembre traerá datos clave sobre expectativas económicas, consumo privado, ventas minoristas y actividad económica en México. Todas las miradas estarán puestas, sobre todo, en el último anuncio de política monetaria del año por parte de Banxico, programado en este calendario."
   },
   {
     "title": "Cae “El Güero Loco”, líder de una célula del CJNG en Michoacán buscado por el FBI",
@@ -680,7 +733,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 06:51",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/CmFx9Y93FFyPpTeIXumW-1KL5Is=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/KTYWHR6UQNDKJEAG7L7TS4ZL6Y.jpg",
     "title_en": "The ghost of fuel disposal at pemex",
-    "summary_en": "Along with the gifts, carols and Christmas tree, the threat of fuel disposal is becoming a decembrine tradition that indicates a permanent problem with supply in different regions of the country."
+    "summary_en": "Along with the gifts, carols and Christmas tree, the threat of fuel disposal is becoming a decembrine tradition that indicates a permanent problem with supply in different regions of the country.",
+    "resumen": "Con la temporada navideña también regresa el temor a un desabasto de combustibles en Pemex. La amenaza, que ya parece tradición decembrina, vuelve a evidenciar problemas permanentes de suministro que afectan a distintas regiones del país."
   },
   {
     "title": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy lunes 14 de diciembre: Yolanda Andrade pide a Harfuch investigar a una actriz y un narco por casa con túneles en Bosques de las Lomas",
@@ -691,7 +745,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 06:50",
     "image": "https://www.infobae.com/resizer/v2/EVW4NSYZLZDZJH5IXX5VQBP6AY.jpg?auth=a73688af57fbdee6e7d8fd343048ef60ba7f4d1ef67c050abff31ac769a978ba&smart=true&width=1920&height=1080",
     "title_en": "EN VIVO) 124; Security, crime and drug trafficking in Mexico today Monday, December 14: Yolanda Andrade asks Harface to investigate an actress and a narco at home with tunnels at Fromas de las Lomas",
-    "summary_en": "Following the most important news about violent events occurring in the country"
+    "summary_en": "Following the most important news about violent events occurring in the country",
+    "resumen": "La jornada de seguridad de este lunes sigue marcada por hechos violentos en distintas partes del país. Entre los temas del día destaca la petición de Yolanda Andrade a Harfuch para investigar a una actriz y a un narco por una casa con túneles en Bosques de las Lomas."
   },
   {
     "title": "México en el G20 de Miami: la hora de las potencias medias",
@@ -702,7 +757,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 06:43",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/eC-vbiYgMv0ttiCl7uUzkiKhigQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/PV4DCVB6DNGR5PDZRV6GGAOFYE.jpg",
     "title_en": "Mexico at the G20 of Miami: the hour of middlepower",
-    "summary_en": "A forum that for years wished to care about everything, about climate and health and about debt equality, resulted in increasingly long statements and increasingly tenuous commitments. To come back to growth as a central issue was a correction that many members requested with a low voice."
+    "summary_en": "A forum that for years wished to care about everything, about climate and health and about debt equality, resulted in increasingly long statements and increasingly tenuous commitments. To come back to growth as a central issue was a correction that many members requested with a low voice.",
+    "resumen": "México llega al G20 de Miami en un momento en que las potencias medias buscan mayor peso en la agenda global. Tras años de declaraciones largas y compromisos débiles, el foro intenta volver a poner el crecimiento económico como asunto central de la discusión."
   },
   {
     "title": "Lenia Batres: dos años pueden salirle muy caros a México",
@@ -971,7 +1027,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/metropoli/preven-210-mdp-para-nuevos-espacios/",
     "category": "Salud",
     "date": "2026-12-14 04:41",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/D2QTXZDQ2REKJDDMLX233GA3AM.jpg?auth=2339a928f0657a1ba7a8ee796c1896cfc6506f11aa73afbe5b24c37e445eec47&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/D2QTXZDQ2REKJDDMLX233GA3AM.jpg?auth=2339a928f0657a1ba7a8ee796c1896cfc6506f11aa73afbe5b24c37e445eec47&smart=true&width=500",
+    "resumen": "La Ciudad de México proyecta destinar 210 millones de pesos a albergues para personas en situación de calle y crear cuatro comunidades de cuidado. La propuesta busca atender necesidades inmediatas y facilitar el acceso a salud, asistencia social y procesos de reintegración comunitaria."
   },
   {
     "title": "Majo Aguilar cierra Luces de Invierno 2026 en el Zócalo: así fue su concierto",
