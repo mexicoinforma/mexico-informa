@@ -8,7 +8,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 03:11",
     "image": "https://www.eluniversal.com.mx/resizer/v2/VGQ55P5UMVGXFMF3PXFFJLREKA.jpg?auth=bd8b66c60b9e6e0d29ec0e9bf757b8f30fa335c932554269feea779de400d28d&smart=true&width=500",
     "title_en": "Cuautla, under the siege of extortion, and merchants have been living with threats and flat bills",
-    "summary_en": "That crime has become one of the main security challenges in the municipality and in Morelos, where traders and carriers face threats and flat charges. To this end, the Cuautla Plan and the Protection Network have been implemented."
+    "summary_en": "That crime has become one of the main security challenges in the municipality and in Morelos, where traders and carriers face threats and flat charges. To this end, the Cuautla Plan and the Protection Network have been implemented.",
+    "resumen": "Abrir un negocio cada mañana debería ser un acto de rutina: levantar la cortina, acomodar la mercancía, esperar a los primeros clientes y pensar en cómo cerrar el día con algo de ganancia. En Cuautla, sin embargo, esa rutina convive con una sombra que se ha vuelto parte del paisaje para muchos comerciantes y transportistas: la extorsión. El cobro de piso y las amenazas se describen como uno de los principales problemas de seguridad del municipio y de Morelos, una presión que no solo golpea el bolsillo de quien trabaja, sino que también siembra miedo en las calles, en los mercados y en las rutas por donde se mueve la vida diaria de la ciudad.\n\nCuando la extorsión se instala, el daño va mucho más allá de una cuota ilegal. En términos generales, este delito obliga a los negocios a destinar parte de sus ingresos a quienes los amenazan, encarece los productos, reduce la capacidad de contratar personal y puede empujar a cerrar locales que tardaron años en construirse. Para los transportistas, el riesgo se suma a cada recorrido: trabajar bajo intimidación significa salir a la calle sin la certeza de volver con tranquilidad. Y para los clientes y vecinos, el efecto también se siente, porque un comercio que cierra o que vive con temor deja de ser un punto de encuentro y se convierte en un recordatorio de que la violencia puede tocar a cualquiera.\n\nFrente a ese panorama, en Cuautla se implementaron el Plan Cuautla y la Red de Protección, dos respuestas que buscan contener un delito que se ha convertido en una de las mayores preocupaciones de seguridad en la zona. La sola existencia de una estrategia con nombre propio habla de la dimensión del problema: no se trata de hechos aislados ni de una queja pasajera, sino de una situación que obligó a articular acciones específicas para proteger a comerciantes y transportistas. En contextos como este, la coordinación entre autoridades y sectores afectados suele ser clave, porque denunciar extorsión implica un riesgo personal enorme y nadie debería enfrentar solo a quienes lo amenazan.\n\nLa pregunta de fondo es si esas medidas lograrán devolver la confianza a quienes hoy trabajan entre amenazas. La extorsión prospera donde hay miedo a denunciar, donde las víctimas sienten que nadie las respalda y donde el cobro ilegal se normaliza como un costo más de hacer negocios. Romper ese círculo exige presencia constante, protección real para quien se atreve a hablar y resultados visibles que demuestren que el Estado puede imponerse al crimen. Mientras tanto, en Cuautla la vida sigue entre cortinas que se levantan con esperanza y la incertidumbre de no saber qué traerá el día. Porque detrás de cada comercio amenazado hay una familia que depende de ese ingreso, y detrás de cada ruta intimidada hay trabajadores que solo buscan ganarse la vida. Que una ciudad histórica y trabajadora viva bajo asedio no debería aceptarse como normalidad: recuperar la tranquilidad de sus calles es también recuperar el derecho más básico de su gente, el de trabajar sin miedo. En el fondo, lo que está en juego no es solo la seguridad de unos cuantos negocios, sino la confianza de toda una comunidad en que las reglas las pone la ley y no la amenaza. Cuando esa confianza se recupera, el comercio respira, las calles se llenan de nuevo y la ciudad vuelve a parecerse a sí misma: un lugar donde el esfuerzo diario vale más que el miedo y donde nadie tiene que pagar por el derecho a trabajar."
   },
   {
     "title": "Violencia contra sacerdotes en México: no hay cifras oficiales desglosadas",
@@ -19,7 +20,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 03:00",
     "image": "",
     "title_en": "Violence against priests in Mexico: No official figure broken down",
-    "summary_en": "Dimension of violence against the sector, complicated"
+    "summary_en": "Dimension of violence against the sector, complicated",
+    "resumen": "Hay violencias que se cuentan y violencias que se intuyen. La que enfrentan sacerdotes, religiosas y otros integrantes de la Iglesia católica en México pertenece, en buena medida, a la segunda categoría: todos saben que existe, pero nadie puede decir con precisión oficial cuántas víctimas ha dejado. La desaparición de sor Catalina Baltazar Lucas en Jalisco, localizada con vida el 9 de diciembre en Reynosa, Tamaulipas, volvió a poner el tema sobre la mesa y recordó que quienes dedican su vida a acompañar comunidades tampoco están a salvo de los homicidios, las desapariciones y las amenazas que golpean al país.\n\nEl Centro Católico Multimedial ha documentado 14 asesinatos de sacerdotes desde 2018, mientras que tres sacerdotes siguen desaparecidos por casos de años anteriores. Son cifras que ya de por sí duelen, pero que además cargan con una limitación importante: provienen del registro de un organismo eclesial, no de una estadística pública diseñada para seguir este fenómeno. Ni el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública ni el Registro Nacional de Personas Desaparecidas y No Localizadas desglosan en sus reportes públicos a las víctimas por ministerio religioso. Sus datos integran estos casos en las estadísticas generales de incidencia delictiva y desapariciones, sin permitir identificar cuántas de las víctimas pertenecen al ámbito eclesiástico. Dimensionar el problema, entonces, se vuelve una tarea complicada desde el arranque.\n\nLo que sí advierte el Centro Católico Multimedial es que durante 2026 la violencia contra el sector religioso se manifiesta principalmente mediante extorsiones y cobro de piso, con alrededor de 900 casos corroborados en los últimos años. A ello se suman agresiones contra laicos colaboradores y ministros de otras denominaciones, entre ellos pastores evangélicos en Chiapas. El organismo también señala que los niveles de impunidad superan el 80 por ciento y que documentar incidentes es especialmente difícil en regiones sometidas al control de grupos del crimen organizado, donde el miedo puede silenciar incluso el registro de los hechos. En sus datos, nueve entidades concentran una parte importante de las agresiones: Chiapas, Estado de México, Guerrero, Hidalgo, Colima, Guanajuato, Ciudad de México, Tabasco y Baja California, donde templos y sedes parroquiales han sido blanco de ataques o han tenido que suspender actividades por bloqueos y enfrentamientos armados.\n\nLa falta de cifras oficiales desglosadas no es un detalle técnico menor: lo que no se mide tiende a quedar fuera de la discusión pública y de las políticas de protección. Detrás de cada caso hay comunidades que pierden a sus referentes religiosos, familias que esperan respuestas y personas cuya labor pastoral las expone en territorios donde la violencia manda. El caso de sor Catalina, localizada con vida, tuvo un desenlace que muchos otros no han tenido. Por eso la pregunta que deja esta historia va más allá de los números: cuánto tiempo más seguirá siendo invisible, en los registros oficiales, la violencia contra quienes acompañan, orientan y sirven a los demás. Contar bien no devuelve a nadie, pero es el primer paso para proteger a quienes siguen en riesgo y para que las comunidades afectadas dejen de cargar solas con la incertidumbre. Sin registros claros, cada agresión corre el riesgo de tratarse como un hecho aislado, cuando en realidad forma parte de un patrón que merece atención, prevención y justicia. Nombrar el problema con datos también es una forma de no dejar solas a las víctimas ni a quienes hoy continúan su labor en medio de la inseguridad."
   },
   {
     "title": "Kekén recibe siete insignias Mujeres Seguras",
@@ -30,7 +32,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 03:00",
     "image": "",
     "title_en": "Kekén gets seven secure women's badges",
-    "summary_en": "Following actions to strengthen an employment culture of respect, equality and well-being, the food and food company Kekén received seven secure women's insignia, an recognition awarded by the town council of Mérida, through the Municipal Institute of Women, information was published in a statement. That initiative aims at..."
+    "summary_en": "Following actions to strengthen an employment culture of respect, equality and well-being, the food and food company Kekén received seven secure women's insignia, an recognition awarded by the town council of Mérida, through the Municipal Institute of Women, information was published in a statement. That initiative aims at...",
+    "resumen": "Un espacio de trabajo seguro no se construye con un solo anuncio ni con una ceremonia: se construye con protocolos que funcionan, con capacitación constante y con una cultura donde el respeto sea la norma y no la excepción. Esa es, al menos, la apuesta que quedó reconocida cuando la empresa agroalimentaria Kekén recibió siete insignias Mujeres Seguras, un reconocimiento que otorga el Ayuntamiento de Mérida a través del Instituto Municipal de las Mujeres como resultado de las acciones encaminadas a fortalecer una cultura laboral de respeto, igualdad y bienestar al interior de la compañía.\n\nLa iniciativa Mujeres Seguras tiene un objetivo claro: involucrar a empresas, instituciones educativas y organizaciones de la sociedad civil en la prevención y atención de las violencias contra las mujeres, mediante procesos de sensibilización, capacitación y fortalecimiento de protocolos que contribuyan a generar espacios seguros. No se trata únicamente de reaccionar cuando ocurre un problema, sino de crear condiciones para prevenirlo y de saber cómo atenderlo si sucede. En el caso de Kekén, las siete insignias corresponden a siete de sus operaciones: oficinas generales, producción, tres plantas de alimentos balanceados y sus dos plantas procesadoras, ubicadas en Umán y Sahé, lo que refleja el alcance de las acciones implementadas en distintas áreas de la empresa y no solo en una oficina o un centro de trabajo aislado.\n\nDurante la ceremonia de entrega, la alcaldesa de Mérida, Cecilia Patrón Laviada, destacó la participación de empresas como Kekén que se suman a la lucha contra la violencia hacia las mujeres mediante iniciativas que promueven la capacitación y la generación de espacios laborales seguros. Por parte de la compañía, Patricia Zelaya González, gerente de Capital Humano, señaló que el reconocimiento materializa el compromiso adquirido con el Ayuntamiento de Mérida a principios de 2026, a través de acciones de sensibilización, capacitación y revisión de protocolos y políticas internas. Su frase resume bien el espíritu del momento: esta insignia es solo el comienzo. En Kekén, dijo, se trabaja para construir entornos donde las personas tengan oportunidad de crecer, expresarse y desarrollarse plenamente, bajo una cultura organizacional basada en el respeto.\n\nEl reconocimiento a Kekén forma parte de un esfuerzo más amplio: Yahayra Centeno Ceballos, directora del Instituto Municipal de las Mujeres, informó que se entregaron 46 insignias a empresas, instituciones educativas, organizaciones de la sociedad civil y mercados municipales, reconociendo su participación en la prevención y atención de las violencias. Con sus siete insignias, Kekén refrenda su responsabilidad de impulsar ambientes laborales seguros, inclusivos y libres de violencia, fortaleciendo una cultura empresarial que coloca en el centro la dignidad, la igualdad y el desarrollo integral de las personas. El reto, como sugiere la propia empresa, empieza ahora: que el distintivo se traduzca todos los días en lugares donde trabajar también signifique sentirse segura. En términos generales, este tipo de reconocimientos importan porque ponen el tema sobre la mesa dentro de las empresas y obligan a mirar prácticas que a veces se dan por sentadas: cómo se atiende una queja, qué canales existen para pedir ayuda, qué tan preparadas están las personas encargadas de responder y qué mensaje recibe quien se atreve a hablar. Cuando esos mecanismos existen y se conocen, la prevención deja de ser un discurso y se convierte en una herramienta cotidiana que puede marcar la diferencia para muchas trabajadoras."
   },
   {
     "title": "Guerra entre Rusia y Ucrania: canciller Roberto Velasco pide a embajadas frenar reclutamiento de mexicanos",
@@ -41,7 +44,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 02:39",
     "image": "https://www.infobae.com/resizer/v2/UVFHBSWYENA7FFEKFU3KBLG47M.jpg?auth=d1557926acf1e076a7550cff5ab02d9cdf61579308c401b82e31887142818f36&smart=true&width=1920&height=1080",
     "title_en": "Russian and Ukrainian War: Chancellor Roberto Velasco asks embassies to stop recruitment of Mexicans",
-    "summary_en": "The Secretary for Foreign Affairs met with the diplomatic representatives of both nations"
+    "summary_en": "The Secretary for Foreign Affairs met with the diplomatic representatives of both nations",
+    "resumen": "Una oferta de trabajo que promete buen sueldo, casa y comida puede sonar como la salida que muchas familias esperan, pero para decenas de mexicanos esa promesa terminó en algo muy distinto: incorporarse a labores de combate en la guerra entre Rusia y Ucrania. Ante esa realidad, el Gobierno mexicano decidió subir el tono diplomático y pedir cuentas directamente a las dos partes en conflicto. El canciller Roberto Velasco se reunió por separado, este fin de semana y por instrucción de la presidenta Claudia Sheinbaum, con los embajadores de Rusia y de Ucrania, con un objetivo claro: frenar el reclutamiento de connacionales captados con falsas ofertas laborales difundidas en redes sociales y atender los casos de quienes ya están allá.\n\nLa dimensión del problema ayuda a entender la urgencia. Kiev reporta 64 mexicanos, de entre 18 y 55 años, incorporados al bando ruso, una cifra ajustada a la baja después de que el proyecto ucraniano “Quiero Vivir” difundiera una lista; semanas atrás, organizaciones civiles mexicanas hablaban de unos 80 casos documentados. Detrás de cada número hay familias que afirman llevar meses sin contacto con sus hijos, sin saber con certeza dónde están ni en qué condiciones. Velasco recibió por separado a Nikoláy V. Sofínskiy, embajador de Rusia, y a Serhii Pohoreltsev, representante de Ucrania en México, en encuentros realizados horas antes del arranque de la cumbre del G20 y centrados en las redes que usan anuncios de empleo fraudulentos para atraer a hombres mexicanos hacia el frente.\n\nLa conversación con ambos embajadores se ordenó en cuatro ejes: prevenir el reclutamiento mediante ofertas engañosas, atender los casos ya identificados, proteger los derechos de los connacionales involucrados y mantener una cooperación diplomática continua. Según informó la cancillería, los dos gobiernos se comprometieron a revisar los expedientes caso por caso, con protocolos de protección adaptados a la situación particular de cada persona. La presidenta ya había adelantado a principios de mes que su gobierno tenía registro de mexicanos enviados al frente, aunque después matizó que, según la versión rusa, el reclutamiento no proviene del Kremlin, sino de compañías privadas que operan al margen del Estado. “Ellos dicen que son empresas privadas, que no es el Gobierno de Rusia, de todas maneras son mexicanos que están en Rusia, y queremos saber dónde están”, declaró Sheinbaum el viernes previo a las reuniones. Moscú se mostró dispuesto a cooperar en la localización, y se pidió verificar cualquier oferta laboral en ambos países con los consulados mexicanos.\n\nLos casos conocidos dibujan un patrón que se repite con inquietante precisión: sueldos elevados, bonos de contratación, alojamiento y alimentación cubiertos, y la garantía explícita de que el trabajo no implicaría participar en el conflicto bélico, promesa incumplida en la mayoría de los casos documentados. Alan Addi Lira Navarro, veracruzano de 26 años viajó a Moscú en septiembre y dejó de comunicarse con su familia a finales de octubre, tras despedirse antes de partir hacia territorio ucraniano. En Tlaxcala, Salvador Hernández Téllez aceptó lo que creyó un contrato como guardia de seguridad en una fábrica rusa, con una paga equivalente a tres millones de pesos anuales; tras volar con escala en Estambul, alertó en noviembre que lo habían trasladado al frente. César Gabriel Rosal Mata, de San Luis Potosí, salió convencido de que cosecharía tomate en Estados Unidos y en días terminó embarcado rumbo a Rusia, reconocido después por su familia en videos con uniforme militar; a la lista se suma un mecánico de Tabasco buscado en circunstancias similares. El Consejo Ciudadano para la Seguridad y Justicia y la Guardia Nacional rastrearon el mecanismo hasta anuncios en Facebook e Instagram concentrados en Guanajuato, Estado de México, Michoacán, Veracruz, Tlaxcala, Nuevo León, Jalisco y Oaxaca, con vacantes de mecánico, electricista o vigilante de hasta 3,600 dólares mensuales. En octubre, una comisión convocada por la ONU calificó esa práctica como trata de personas."
   },
   {
     "title": "Diputado de Morena gana 1 mdp y compra al contado un rancho de 40 mdp; declara no tener ahorros ni deudas",
@@ -52,7 +56,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 02:11",
     "image": "https://www.eluniversal.com.mx/resizer/v2/4QJU3ML2QVH2JGGWL7Y7K3TO3M.jpg?auth=0bc4991d183cdbed4d9db275d9876d67df22aa48bdf30e5e4c5509b17eb27636&smart=true&width=500",
     "title_en": "Brunette's deputy wins 1 mdp and buys a ranch of 40 mdp and claims to have no savings or debts",
-    "summary_en": "Juan Carlos Barragan paid his bills for the property, with an estimated value of between 40 and 50 mdp and was disabled in June for 20 years for irregularities at the Future Fellowship 2018"
+    "summary_en": "Juan Carlos Barragan paid his bills for the property, with an estimated value of between 40 and 50 mdp and was disabled in June for 20 years for irregularities at the Future Fellowship 2018",
+    "resumen": "Hay cuentas que, a primera vista, simplemente no cuadran, y esta es una de ellas. Un diputado de Morena que gana un millón de pesos compró al contado un rancho valuado en unos 40 millones de pesos, mientras en su declaración afirma no tener ahorros ni deudas. El legislador es Juan Carlos Barragán, quien pagó de contado por el predio, cuyo valor se estima entre 40 y 50 millones de pesos. La sola comparación entre el ingreso reportado y el precio estimado del inmueble abre una pregunta inevitable para cualquier ciudadano que revisa los números: ¿de dónde salió el dinero para cerrar una operación de ese tamaño sin recurrir a un crédito y sin contar, según lo declarado, con ahorros previos?\n\nConviene detenerse en lo que significan esos tres datos puestos uno junto al otro. Ganar un millón de pesos y adquirir un bien de 40 millones equivale, en términos puramente aritméticos, a destinar cuarenta veces ese ingreso a una sola compra, sin contar gastos de vida, impuestos ni ningún otro compromiso. Si además la operación fue al contado, no hay un financiamiento bancario que explique cómo se cubrió la diferencia a lo largo del tiempo. Y si en la declaración no aparecen ahorros, tampoco queda asentado un patrimonio acumulado del que hubiera podido salir el pago; si no aparecen deudas, tampoco consta un préstamo que hubiera permitido completar el monto. En general, las declaraciones patrimoniales de los servidores públicos existen precisamente para que este tipo de contrastes puedan revisarse: son el instrumento con el que la ciudadanía y las autoridades pueden comparar ingresos, bienes, ahorros y obligaciones, y detectar inconsistencias que merezcan una explicación documentada.\n\nEl caso suma un antecedente que le da todavía más peso público. En junio, Barragán fue inhabilitado por 20 años por irregularidades en la Beca Futuro 2018. Una inhabilitación de esa duración no es una sanción menor en la vida de un funcionario: en términos generales, este tipo de medidas busca impedir que una persona ocupe cargos o encargos públicos durante el periodo impuesto, como consecuencia de faltas administrativas que la autoridad consideró acreditadas. Que ese antecedente conviva con una compra millonaria pagada en efectivo y con una declaración sin ahorros ni deudas hace que el escrutinio sea mayor, porque ya no se trata solo de una operación inmobiliaria llamativa, sino de la trayectoria completa de alguien que ha ejercido responsabilidades públicas y que, por lo mismo, está sujeto a un estándar de transparencia más exigente que el de un particular.\n\nNada de esto, por sí solo, sustituye a una investigación ni equivale a una sentencia, y es importante decirlo con claridad: una diferencia entre ingresos y patrimonio es una señal que obliga a explicar, no una prueba automática de un delito. En casos así, lo que la ciudadanía puede esperar razonablemente es que las instancias competentes revisen la documentación de la compraventa, el origen de los recursos y la congruencia de la declaración presentada, y que el propio legislador ofrezca una explicación pública y verificable de cómo se financió el rancho. También es legítimo preguntar qué efectos prácticos tiene la inhabilitación de 20 años impuesta en junio y cómo se relaciona con el cargo que hoy ocupa. Mientras esas respuestas no lleguen con documentos en la mano, la imagen que queda es la de una aritmética imposible de ignorar: un millón de pesos de ingreso, un rancho de entre 40 y 50 millones pagado al contado, cero ahorros y cero deudas. En un país donde la confianza en los representantes se construye o se pierde con hechos comprobables, cerrar esa brecha con transparencia no es un favor al público: es la obligación mínima de quien pide y ejerce el voto de la gente."
   },
   {
     "title": "Certeza laboral a 183 docentes: Entrega primeras constancias de la basificación Tbcey",
@@ -63,7 +68,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 02:05",
     "image": "",
     "title_en": "Work with 183 teachers: First constancy of Tbcey basification",
-    "summary_en": "Governor Joaquín Díaz Mena gave basification constances to teachers from the Yucatan (Tbcey) and instructed to manage resources for the missing 510 teachers, according to a statement. \"He was given to his worthy man, to his oldest in his classroom,\" he said. \"Each change of administration we had to [...]"
+    "summary_en": "Governor Joaquín Díaz Mena gave basification constances to teachers from the Yucatan (Tbcey) and instructed to manage resources for the missing 510 teachers, according to a statement. \"He was given to his worthy man, to his oldest in his classroom,\" he said. \"Each change of administration we had to [...]",
+    "resumen": "Durante más de una década, su trabajo dependió de una firma que podía no llegar. Cada cambio de administración significaba volver a esperar, volver a preguntarse si el contrato se renovaría y si el salón de clases seguiría siendo suyo el siguiente ciclo. Esa incertidumbre empezó a quedar atrás para 183 docentes del Telebachillerato Comunitario del Estado de Yucatán, el Tbcey, que recibieron sus constancias de basificación de manos del gobernador Joaquín Díaz Mena. Es la primera basificación en la historia de este subsistema, y para quienes la recibieron no se trata de un papel más: es, en palabras de una de las maestras, la cristalización de un sueño largamente esperado, la certeza laboral.\n\nLa entrega se realizó el pasado martes 15 en el Centro de Convenciones Yucatán Siglo XXI, en Mérida, y las bases tienen efectos desde el 1 de septiembre de 2026. Todos los docentes beneficiados trabajaron más de una década con contratos temporales. Erika de Jesús Mex Aké, maestra del plantel “Tepich Carrillo”, en Acanceh, recibió su base después de 12 años de servicio y lo resumió con una frase que muchos de sus compañeros podrían firmar: “Cada cambio de administración teníamos que estar a la deriva para ver si se nos renovaba el contrato. Hoy es un día de mucha alegría, porque por fin se va a cristalizar el sueño que todos teníamos: la certeza laboral”. Rommel Humberto Manzano Chi, maestro del plantel de Ekmul, en Tixkokob, contó que aunque las condiciones mejoraron en los últimos años, faltaba lo más importante, la seguridad laboral; recordó además que firmaban tres contratos por ciclo escolar y que llegaron a esperar hasta cuatro meses sin recibir salario, una realidad que explica por qué una base cambia mucho más que un estatus administrativo: cambia la tranquilidad con la que una familia planea su vida.\n\nEl gobernador insistió en que el criterio fue la antigüedad y el mérito, no las cercanías políticas. “Una base docente es certeza laboral para la familia, para los hijos, es justicia social. No le dimos la base a mis amigos o conocidos, no vimos colores ni ideologías, se le dio al que lo merece, al más antiguo en las aulas”, afirmó Díaz Mena durante su intervención. Al mismo tiempo, instruyó al secretario de Educación, Juan Balam Várguez, a gestionar más recursos para continuar con la basificación de los 510 docentes que todavía están pendientes, de modo que esta primera entrega no sea un punto final, sino el inicio de un proceso que alcance a toda la plantilla. Balam Várguez, por su parte, señaló que la entrega es un acto de justicia y el cumplimiento de la palabra empeñada por el gobernador con quienes llevan la educación a las comunidades, una descripción que pone el acento en el carácter rural y comunitario de estos planteles.\n\nLas cifras ayudan a dimensionar lo que está en juego. El Tbcey cumple 13 años de servicio, está integrado por 231 planteles y en ellos estudian cerca de 11 mil jóvenes; su plantilla suma 693 docentes, de los cuales 183 ya recibieron su base en esta primera entrega y 510 siguen en espera. Para las comunidades donde estos maestros enseñan, la noticia tiene un significado que va más allá de lo laboral: un docente con base es un docente que puede quedarse, echar raíces y acompañar a varias generaciones de estudiantes sin que cada ciclo escolar empiece con la amenaza de no volver. Después de años de contratos temporales y esperas sin salario, esa permanencia es, para 183 familias, la diferencia entre trabajar a la deriva y trabajar con futuro."
   },
   {
     "title": "Mérida en Domingo: El 2026 fue un mal año para los comerciantes",
@@ -74,7 +80,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 02:05",
     "image": "",
     "title_en": "Merida on Sunday: 2026 was a bad year for traders",
-    "summary_en": "Merida's commercial activity on Sunday had a moderate influx during the morning with few foreign visitors and little movement at the jobs of crafts and typical products installed at Plaza Grande. During a tour of the area, it was noted that a good share of local visitors used their bins to rest or [...]"
+    "summary_en": "Merida's commercial activity on Sunday had a moderate influx during the morning with few foreign visitors and little movement at the jobs of crafts and typical products installed at Plaza Grande. During a tour of the area, it was noted that a good share of local visitors used their bins to rest or [...]",
+    "resumen": "Diciembre llegó a la Plaza Grande de Mérida, pero para muchos comerciantes de Mérida en Domingo el ambiente no se parece al de una temporada alta. Durante la mañana, la afluencia fue apenas moderada: se vieron pocos visitantes extranjeros y el movimiento frente a los puestos de artesanías y productos típicos fue escaso. Buena parte de quienes paseaban por el parque eran vecinos que ocupaban las bancas para descansar o simplemente cruzaban el lugar, sin detenerse a mirar la mercancía. La escena contrasta con la expectativa habitual de estas fechas, cuando el aguinaldo, las compras navideñas y el flujo de paseantes suelen dar un respiro a quienes venden en espacios públicos. Esta vez, ese impulso no apareció con la fuerza esperada y dejó a los vendedores con la sensación de que el año se les escapa sin una recuperación que les permita compensar los meses de ventas flojas que ya cargan a cuestas.\n\nEl movimiento que sí se notó estuvo concentrado en otro tipo de compras. Las tiendas de ropa registraron mayor actividad, con familias en busca de prendas para los tradicionales estrenos de diciembre, y también hubo personas interesadas en artículos navideños como series de luces, cola de gato y esferas. Es decir, el Centro Histórico no estaba vacío, pero el gasto se dirigía sobre todo a necesidades o compromisos muy concretos de la temporada. Para los puestos dominicales, que dependen en buena medida de la compra espontánea, del recuerdo para llevar a casa o del antojo de una prenda típica, esa diferencia pesa mucho. Cuando el bolsillo familiar está apretado, lo primero que se recorta suele ser lo que puede esperar, y ahí quedan atrapadas las artesanías y muchos productos elaborados por manos locales.\n\nGabriel Marrufo, vendedor de prendas típicas, describió unas ventas que continúan bajas. Desde su experiencia, hay épocas del año en las que el comercio dominical afloja y quienes llevan tiempo en el programa lo saben, pero esta vez no ve margen para un repunte en los días que quedan de 2026. Su cálculo es directo: casi todos ya cobraron el aguinaldo y, aun así, las ventas no subieron. También señaló que los gastos propios de las fiestas decembrinas reducen el dinero disponible para otros productos, de modo que incluso el ingreso extra de fin de año termina comprometido en celebraciones, alimentos y compromisos familiares. Su pronóstico, compartido con resignación, es cerrar el año con resultados poco favorables.\n\nLa percepción de María Manzanero es todavía más dura. Ella ofrece playeras, batas y tejidos elaborados por ella misma y considera que 2026 ha sido uno de los años más complicados para quienes participan en esta actividad. Al explicar el bajón, apuntó al encarecimiento de los productos básicos: si el kilo de tomate está casi en 50 pesos, argumentó, el sueldo alcanza para menos y comprar carne u otras cosas se vuelve una elección difícil. Manzanero participa en Mérida en Domingo desde sus inicios, hace unos 40 años, y recuerda una etapa muy distinta, cuando el programa era un verdadero boom y el 24 y 25 de diciembre se vendía muchísimo. Hoy, entre risas, dice que a veces parece que uno viene a perder el tiempo. Detrás de la broma queda una preocupación seria: sin visitantes que compren y con familias cuidando cada peso, ni siquiera la Navidad logró cambiar el rumbo de un mal año para estos comerciantes."
   },
   {
     "title": "¿Quién ganó La Mansión VIP 2 y se llevó los 2 millones de pesos? Tabla de posiciones final por votos",
@@ -85,7 +92,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 01:59",
     "image": "https://www.infobae.com/resizer/v2/EWQZ2BASNREVZE7OBV2FI7YCNM.jpg?auth=87db7e0f8e83b35e7fe4de96bfeedf4ab77ef62a7cb3f0100071a76b1cbfe0ac&smart=true&width=1280&height=720",
     "title_en": "Who won The VIP manor 2 and got the 2 million pesos? Table of final positions by vote",
-    "summary_en": "The season included challenges between physical attacks, voluntary abandonment and the deportation of Cintia Cossio and Paola Suárez"
+    "summary_en": "The season included challenges between physical attacks, voluntary abandonment and the deportation of Cintia Cossio and Paola Suárez",
+    "resumen": "La segunda temporada de La Mansión VIP ya tiene campeón y el premio quedó en manos de Tony Aguirre. El cantante de regional mexicano se llevó los dos millones de pesos la noche del domingo 13 de diciembre de 2026, al cerrar una competencia de cinco semanas marcada por expulsiones, abandonos y enfrentamientos físicos entre los participantes. El reality de HotSpanish acumuló, según se reveló en la final, 31 mil millones de reproducciones, con un pico de más de 8 millones en una sola gala. Aguirre se convirtió así en el segundo ganador del programa, después de que Sol León obtuviera el triunfo en la primera edición.\n\nLa pelea por el primer lugar fue voto a voto. Aguirre superó a Itatí López, quien quedó en segundo sitio, por una diferencia cercana a los 20 mil puntos en las votaciones del público: el campeón acumuló 949,431 votos frente a los 929,607 de López. Desde las 19:05 horas del domingo ya encabezaba la tabla de posiciones; las votaciones cerraron poco después de las 21:30 y la revelación de lugares comenzó a las 21:34, con HotSpanish anunciando los resultados de menor a mayor. Detrás de los dos finalistas quedaron Jorjais, con 479,460 votos; Jlexis, con 438,266; y La Cukis, con 397,524. Completaron la tabla Odette Orlena, Paolita Suárez, João Ferreira, Edwin Mendoza, Cintia Cossio, Carlos Alberto, Deiby Ruiz, Bellakath, Karely Ruiz y Yetus Prime. Antes del top 3, HotSpanish bendijo a los participantes y les entregó una pieza de oro de 14 kilates con su nombre grabado.\n\nSi algo definió a esta edición, además de los votos, fue la polémica. La temporada arrancó con las salidas voluntarias de Dani Flow y Jorge Durán, quienes abandonaron el encierro en los primeros días por decisión propia, sin pasar por las votaciones del público. Después llegaron los episodios más comentados: Cintia Cossio fue expulsada tras agredir a Odette Orlena, mientras que Paola Suárez perdió su lugar después de golpear a Aldo Arturo, quien también abandonó el reality a raíz del incidente. Las cuatro eliminaciones oficiales por votación fueron Abel Robles, Rod Contreras, Anahí Ríos y Alejandra Gaxiola, en ese orden, aunque tanto Cossio como Suárez regresaron más adelante gracias a un deseo que ejerció el propio Tony Aguirre dentro de las dinámicas del programa. También generó controversia Doña Alegría, Leticia Guajardo, madre de Poncho de Nigris, señalada en redes por comentarios calificados de racistas y clasistas. La competencia incluso se extendió una semana adicional por acuerdo entre los participantes, superando las cinco semanas de convivencia, y en la final se anunció que en adelante habrá únicamente una temporada por año. La transmisión cerró con todo el elenco reunido para apagar las luces de la mansión.\n\nEl triunfo también corona una trayectoria construida paso a paso. Tony Aguirre es un cantante y compositor de 35 años, originario de Ciudad Obregón, Sonora, que inició su carrera musical en 2008 dentro del rap y el hip-hop y que, antes de consolidarse, trabajó como cocinero de sushi mientras buscaba abrirse camino. Con el tiempo dio el salto al regional mexicano, se mudó a Tijuana, Baja California, se integró al sello Kartel Music y encontró su lugar en los corridos contemporáneos y la música bélica. Su canción más reconocida es El Gavilán, que interpreta junto a Peso Pluma y Luis R. Conríquez y que supera los 500 millones de reproducciones en plataformas digitales; también ha colaborado con Grupo Firme, Xavi y Paty Cantú, entre otros, y es coautor de temas de Luis R. Conríquez y de Los Tucanes de Tijuana. En la mansión lideró la tabla de Super Chats desde la primera semana, y esa constancia terminó reflejándose en la votación final que lo dejó como campeón."
   },
   {
     "title": "Morena siendo Morena",
@@ -96,7 +104,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 01:52",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b1fa029a7a26.jpeg",
     "title_en": "Brunette being Brunette",
-    "summary_en": "A look at today's juncture through our charicaturists's eyes and pencil."
+    "summary_en": "A look at today's juncture through our charicaturists's eyes and pencil.",
+    "resumen": "Con trazo e ironía, los caricaturistas retratan el momento que vive el país y el papel de Morena en la coyuntura. Una mirada breve y punzante que dice, en un dibujo, lo que muchos comentan en voz baja."
   },
   {
     "title": "Sinaloa y NL, con anomalías por más de 3,000 millones de pesos",
@@ -107,7 +116,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 01:42",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b1f9773765ad.jpeg",
     "title_en": "Sinaloa and NL with anomalies of more than 3 billion pesos",
-    "summary_en": "He presents Governor García in video office of damaged irregularities sealed by ASF. Samuel García attributed these actions to political attacks at the start of the electoral campaigns at the entity but stated that she will not be involved in the electoral contest even though his wife, Mariana Rodriguez will be MC's candidate to relieve him."
+    "summary_en": "He presents Governor García in video office of damaged irregularities sealed by ASF. Samuel García attributed these actions to political attacks at the start of the electoral campaigns at the entity but stated that she will not be involved in the electoral contest even though his wife, Mariana Rodriguez will be MC's candidate to relieve him.",
+    "resumen": "Dos gobernadores, dos entidades y una misma sombra: la del dinero público que, según la fiscalización federal, no termina de cuadrar. Las investigaciones por una posible triangulación de recursos que involucran a Samuel García, gobernador de Nuevo León, y a Rubén Rocha Moya, gobernador con licencia de Sinaloa, escalaron este fin de semana después de que la Auditoría Superior de la Federación solicitara a la Unidad de Inteligencia Financiera el bloqueo de las cuentas de ambos, así como de socios cercanos. En el caso neoleonés no se trata todavía de un congelamiento consumado: fue una solicitud que aún debe procesar el ente dependiente de la Secretaría de Hacienda, y la UIF todavía revisa las pruebas contra García. Rocha Moya, en cambio, ya figura en la lista de personas bloqueadas desde mayo de 2026.\n\nLa respuesta de Samuel García llegó en video, publicado en redes sociales, con un oficio en la mano y un mensaje directo: negó tener sus cuentas congeladas, aseguró encontrarse tranquilo y resumió su defensa en una frase, «papelito habla y no hay nada que esconder». El documento que mostró es una notificación oficial de la ASF fechada el 30 de octubre, relativa a tres pliegos de observaciones de la fiscalización de la Cuenta Pública 2025 que, aseguró, ya fueron contestados y solventados. Al mismo tiempo, atribuyó las acciones en su contra a ataques políticos ante el inicio de las campañas electorales en la entidad, aunque sostuvo que no intervendrá en la contienda, pese a que su esposa, Mariana Rodríguez, será la candidata de Movimiento Ciudadano para relevarlo. Del otro lado, Rocha Moya, también señalado por Estados Unidos por crimen organizado según la nota, no se ha pronunciado al respecto, y ese silencio contrasta con la defensa pública y en video del mandatario neoleonés.\n\nDetrás de los pronunciamientos hay cifras que explican la magnitud del caso. La ASF pidió congelar cuentas no solo de ambos gobernadores, sino también de despachos, empresas y un extitular de salud estatal, tras detectar presuntas triangulaciones de recursos públicos hacia cuentas personales, y además abrió procesos por presuntas faltas administrativas graves. En Nuevo León se identificaron operaciones entre proveedores, intermediarios y un despacho jurídico vinculado con el entorno familiar del gobernador, específicamente con Samuel Orlando García Mascorro, padre de Samuel García. También se presentó una denuncia ante la Fiscalía General de la República, y se calcula que las irregularidades podrían alcanzar los 7,200 millones de pesos. Los datos de la auditoría indican que entre 2022 y la segunda entrega de la Cuenta Pública 2025 se han identificado posibles irregularidades por más de 5,896.3 millones de pesos en esa administración, de las cuales solo se han logrado justificar 2,838.3 millones; la ASF ha determinado un desfalco por 1,629.8 millones y ha emprendido 49 acciones de responsabilidad administrativa sancionatoria.\n\nEn Sinaloa, el patrón descrito es distinto pero también preocupante: diversas constructoras presentaron irregularidades en el registro de sus proyectos y una de ellas, constituida por dos familiares de Rocha Moya, recibió contratos de obra pública de instituciones estatales y municipales. Ahí se detectaron 628.6 millones de pesos en irregularidades ejercidos por el gobierno local y las dos universidades autónomas de la entidad, de los cuales se han justificado 463 millones, quedan 62.7 millones pendientes por recuperar y se han emprendido al menos 22 acciones de promoción de Responsabilidad Administrativa Sancionatoria por mal manejo de recursos. En términos generales, este tipo de procesos suele avanzar por etapas —observaciones, respuestas de los entes fiscalizados, solventaciones y, en su caso, sanciones o denuncias—, por lo que lo que hoy son señalamientos y solicitudes deberá contrastarse con lo que resuelvan la UIF, la fiscalía y las instancias administrativas. Mientras tanto, la disputa ya se juega también en el terreno político, con un gobernador que habla de ataques electorales y otro que guarda silencio."
   },
   {
     "title": "Cruz Azul bicampeón: sigue los festejos en vivo tras la final de la Liga MX",
@@ -118,7 +128,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 01:41",
     "image": "https://www.infobae.com/resizer/v2/CH3BOBI73NH6BD5QNNWFJFU7QA.JPG?auth=67712a290370f7d6d403a2f0deee73c5629ed551f47085ce1a02442f862edabc&smart=true&width=5738&height=3552",
     "title_en": "Blue Cross bicampeon: Following Festivals Live after MX League Final",
-    "summary_en": "Cruz Azul earned his eleventh MX League championship after winning Chivas in prison for 5-4 at the end of the 2026 Opening"
+    "summary_en": "Cruz Azul earned his eleventh MX League championship after winning Chivas in prison for 5-4 at the end of the 2026 Opening",
+    "resumen": "Hay finales que se ganan con autoridad y finales que se sobreviven con el corazón en la mano, y la del Apertura 2026 fue de las segundas. Cruz Azul es bicampeón del futbol mexicano después de vencer 5-4 en penales a Chivas, en una final de vuelta disputada en el Estadio Akron que cerró con empate 3-3 en el marcador global. Es decir, nadie logró imponerse en el tiempo de juego a lo largo de la serie y todo, absolutamente todo, quedó en manos de la tanda desde los once pasos, ese momento en el que un torneo entero se reduce a unos cuantos disparos y a la frialdad de quien cobra y de quien ataja. Con ese desenlace, el equipo dirigido por Joel Huiqui suma su undécimo título de Liga MX y confirma la condición que más presume cualquier afición: no solo llegar a lo más alto, sino quedarse ahí y repetir.\n\nEl bicampeonato tiene un peso particular en el futbol mexicano, porque el formato de torneos cortos hace que cada semestre sea prácticamente una historia nueva, con planteles que cambian, rivales que se refuerzan y una liguilla que no perdona una mala noche. Repetir título en ese contexto habla de una base que resistió la presión de ser el equipo a vencer, de un grupo que supo cargar con la etiqueta de campeón durante meses y que, llegado el momento decisivo, encontró la manera de cerrar la obra aunque fuera por la vía más dramática posible. Ganar en penales, además, deja una imagen que se queda grabada: la del plantel entero corriendo a celebrar después del último cobro, y la del rival, en este caso Chivas, quedándose a un paso de la gloria en su propia casa, porque la final de vuelta se jugó en el Estadio Akron, en Guadalajara. La fotografía de la premiación lo resume: Erik Lira y Osinachi Ebere levantando el trofeo en el podio, rodeados por sus compañeros.\n\nPero la fiesta de una final así no se queda en el estadio. La celebración se trasladó a la Ciudad de México, donde cientos de aficionados se concentraron en el Ángel de la Independencia para festejar el campeonato. La glorieta de Paseo de la Reforma, punto de reunión tradicional de las grandes celebraciones deportivas de la capital, se llenó de banderas, cánticos y matracas, mientras la Secretaría de Seguridad Ciudadana mantenía un operativo vial en la zona para ordenar la llegada de la gente y el tránsito en los alrededores. Es una escena conocida para el aficionado mexicano: en cuanto cae el último penal, la ciudad se entera, las calles se tiñen del color del campeón y el Ángel se convierte, por unas horas, en la extensión de la tribuna. Para la afición celeste, acostumbrada históricamente a sufrir las finales, celebrar dos títulos seguidos en ese escenario tiene un sabor especial, porque convierte la euforia de una noche en la confirmación de una época.\n\nQueda ahora seguir, minuto a minuto, el desarrollo de los festejos y las reacciones de jugadores y aficionados, que es justo lo que promete la cobertura en vivo de esta noche de campeonato. Habrá imágenes de la glorieta llena, declaraciones de los protagonistas y el recuento de una final que se definió por el margen más estrecho que existe en el futbol: un penal de diferencia. Cruz Azul se va de Guadalajara con su undécima estrella y con el bicampeonato bajo el brazo; Chivas se queda con la frustración de haber empatado la serie 3-3 y perdido la tanda 5-4 ante su gente. Y en la Ciudad de México, entre banderas y matracas, la afición de La Máquina tiene motivos de sobra para alargar la fiesta: no todos los días se celebra un bicampeonato, y mucho menos uno que se ganó sufriendo hasta el último disparo."
   },
   {
     "title": "El INE recibió presupuestos operativos históricos",
@@ -129,7 +140,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 01:21",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b1f9745ddd4f.jpeg",
     "title_en": "The INE received historic operating budgets",
-    "summary_en": "Budgetary height occurred in currently investigated areas by alleged corruption networks of his former Guadelupe Taddei."
+    "summary_en": "Budgetary height occurred in currently investigated areas by alleged corruption networks of his former Guadelupe Taddei.",
+    "resumen": "El INE manejó presupuestos operativos sin precedente, y el aumento se concentró justo en áreas hoy bajo investigación por presuntas redes de corrupción ligadas a su expresidenta Guadalupe Taddei. La coincidencia enciende las alertas sobre cómo se gastó ese dinero."
   },
   {
     "title": "Morena, PT y PVEM confirman alianza en NL",
@@ -140,7 +152,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 01:19",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/09/28/6abae489d744e.jpeg",
     "title_en": "Brunette, PT and PVEM confirm partnership in NL",
-    "summary_en": "Ariadna Montiel Reyes reported that we have been formalised as a united coalition and we will have History, composed of Brunette, PT and PVEM, to contend by Nuevo León's governorate with Clara Luzo Flores Carrales, whose registration as a unique preset was officialized last Friday."
+    "summary_en": "Ariadna Montiel Reyes reported that we have been formalised as a united coalition and we will have History, composed of Brunette, PT and PVEM, to contend by Nuevo León's governorate with Clara Luzo Flores Carrales, whose registration as a unique preset was officialized last Friday.",
+    "resumen": "Morena, el PT y el PVEM formalizaron la coalición Juntos Haremos Historia para buscar la gubernatura de Nuevo León. Clara Luz Flores Carrales quedó registrada como precandidata única, según informó Ariadna Montiel Reyes."
   },
   {
     "title": "Morena designa a coordinadores",
@@ -151,7 +164,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 01:16",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/17/6afbefe668a72.jpeg",
     "title_en": "Brunette appoints coordinators",
-    "summary_en": "Brunette appointed eight coordinators of the Defence of Transformation and National Sovereignty as mayors of Mexico City, seven of them currently with their demarcation, as an initial territorial organization movement leading to the 2027 elections."
+    "summary_en": "Brunette appointed eight coordinators of the Defence of Transformation and National Sovereignty as mayors of Mexico City, seven of them currently with their demarcation, as an initial territorial organization movement leading to the 2027 elections.",
+    "resumen": "Morena nombró a ocho coordinadores de la Defensa de la Transformación y la Soberanía Nacional en alcaldías de la capital, siete de ellos actuales titulares de esas demarcaciones. Es su primer movimiento de organización territorial rumbo a las elecciones de 2027."
   },
   {
     "title": "Sabotajes en Valle",
@@ -162,7 +176,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 01:15",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/xaVcjfcQhi35trhglHWf1gT6WeE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/4MF7O4I32JHC3H6QYVB5CMVAYY.jpeg",
     "title_en": "Farms and rods in Valle",
-    "summary_en": "Marian Yunuén Jaimes Hernández was no more of the same but part of a political operation by the Secretary of Government of Mexico, Horacio Duarte, protector of Núñez ponce."
+    "summary_en": "Marian Yunuén Jaimes Hernández was no more of the same but part of a political operation by the Secretary of Government of Mexico, Horacio Duarte, protector of Núñez ponce.",
+    "resumen": "Marian Yunuén Jaimes Hernández no habría sido una pieza más, sino parte de una operación política atribuida al secretario de Gobierno del Estado de México, Horacio Duarte, señalado como protector de Núñez Ponce. La columna pone el foco en los sabotajes y en quién mueve los hilos detrás."
   },
   {
     "title": "Lo que Greer debe explicar antes de que Trump imponga otro arancel",
@@ -173,7 +188,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 01:11",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/05/14/6825576ea5d28.r_d.267-195-0.png",
     "title_en": "What Greer should explain before Trump lays down another tariff",
-    "summary_en": "President Claudia Sheinbaum travelled yesterday to Miami for the G20 summit. He wants Donald Trump to reduce tariffs to Mexican cars, steel and aluminum, but nothing indicates that the U.S. wants to and from Friday challenges another problem because Jamieson Greer, commercial representative of the US (HRR), by his sign at..."
+    "summary_en": "President Claudia Sheinbaum travelled yesterday to Miami for the G20 summit. He wants Donald Trump to reduce tariffs to Mexican cars, steel and aluminum, but nothing indicates that the U.S. wants to and from Friday challenges another problem because Jamieson Greer, commercial representative of the US (HRR), by his sign at...",
+    "resumen": "Claudia Sheinbaum viajó a Miami para la cumbre del G20 con la mira en que Donald Trump reduzca los aranceles a autos, acero y aluminio mexicanos, aunque nada apunta a que Estados Unidos quiera ceder. Para colmo, Jamieson Greer, representante comercial estadounidense, enfrenta desde el viernes un problema adicional que debería explicar antes de otro golpe arancelario."
   },
   {
     "title": "Objetivo: Nuevo León",
@@ -184,7 +200,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 01:09",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/05/14/6825475c19bb3.png",
     "title_en": "Target: New Lion",
-    "summary_en": "The precampaigns by the Nuevo León governorate, start under the sign of controversy. At the federal level, for the confrontation between the Fourth Transformation and the emecist president Samuel García Flores. At local level, by the implosion of an official coalition. Both recent events mark the start of a reserved prognosis contest."
+    "summary_en": "The precampaigns by the Nuevo León governorate, start under the sign of controversy. At the federal level, for the confrontation between the Fourth Transformation and the emecist president Samuel García Flores. At local level, by the implosion of an official coalition. Both recent events mark the start of a reserved prognosis contest.",
+    "resumen": "Las precampañas por la gubernatura de Nuevo León arrancan envueltas en polémica: en lo federal, el choque entre la Cuarta Transformación y el gobernador emecista Samuel García Flores; en lo local, la implosión de la coalición oficialista. Con ese arranque, la contienda se perfila de pronóstico reservado."
   },
   {
     "title": "Litigan en acuerdos reparatorios más de 2,400 millones de pesos",
@@ -195,7 +212,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 01:07",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b1f9264df160.jpeg",
     "title_en": "More than 2.4 billion pesos have been awarded under reparatory arrangements",
-    "summary_en": "The civil servants explain that these mechanisms allow for the resolution of some conflicts arising from the commission of offences through mediation, conciliation and restoration boards and have to be concluded without necessary prosecution and conviction."
+    "summary_en": "The civil servants explain that these mechanisms allow for the resolution of some conflicts arising from the commission of offences through mediation, conciliation and restoration boards and have to be concluded without necessary prosecution and conviction.",
+    "resumen": "Más de 2,400 millones de pesos están en juego en acuerdos reparatorios, mecanismos que buscan resolver conflictos derivados de delitos mediante mediación, conciliación y juntas restaurativas. La idea es reparar sin que todo tenga que terminar en un proceso judicial y una sentencia."
   },
   {
     "title": "Convenios reparatorios suben 185% y recuperan 700 millones de pesos",
@@ -206,7 +224,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 01:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/04/17/69e2fab2597a8.jpeg",
     "title_en": "Reparatory agreements rise by 185% and recover 700 million pesos",
-    "summary_en": "According to figures from the Penal Policy and Programme of Criminal Prosecution 2026, during 2025, the Public Prosecutor's Office of Mexico City signed 4,274 reparatory agreements, an increase of 185% from the previous year and had been able to recover more than 700 million pesos to remedy damage to the victims."
+    "summary_en": "According to figures from the Penal Policy and Programme of Criminal Prosecution 2026, during 2025, the Public Prosecutor's Office of Mexico City signed 4,274 reparatory agreements, an increase of 185% from the previous year and had been able to recover more than 700 million pesos to remedy damage to the victims.",
+    "resumen": "Los acuerdos reparatorios se dispararon en la capital: la Fiscalía firmó 4,274 durante 2025, un aumento de 185% frente al año anterior. Ese avance permitió recuperar más de 700 millones de pesos para reparar el daño a las víctimas."
   },
   {
     "title": "Ejército capturan a El Güero Loco presunto jefe de plaza del CJNG",
@@ -217,7 +236,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 01:01",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b1f9249722cc.jpeg",
     "title_en": "The Mad Güero was captured by an army with an alleged head of CJNG square",
-    "summary_en": "Elements of the National Defense Secretariat (Defense) have arrested César \"N,\" alias El Güero Loco or J3, and have been identified by state authorities as an alleged leader of a CJNG cell and have a search document issued by the U.S. FBI."
+    "summary_en": "Elements of the National Defense Secretariat (Defense) have arrested César \"N,\" alias El Güero Loco or J3, and have been identified by state authorities as an alleged leader of a CJNG cell and have a search document issued by the U.S. FBI.",
+    "resumen": "Elementos de la Defensa detuvieron en Marcos Castellanos, Michoacán, a César “N”, alias El Güero Loco o J3. Las autoridades estatales lo identifican como presunto líder de una célula del CJNG y cuenta con una ficha de búsqueda del FBI de Estados Unidos."
   },
   {
     "title": "INE concluye evaluaciones para capacitadores 2027",
@@ -228,7 +248,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 00:58",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/23/6b051ced6ae77.jpeg",
     "title_en": "INE Finds Performance Assessments 2027",
-    "summary_en": "The National Electoral Institute (INE) reported the completion of maps of 77 people to serve as Electoral Supervisors and Supervisors (SE) and Electoral Training and Training (CAE) for the 2027 elections."
+    "summary_en": "The National Electoral Institute (INE) reported the completion of maps of 77 people to serve as Electoral Supervisors and Supervisors (SE) and Electoral Training and Training (CAE) for the 2027 elections.",
+    "resumen": "El INE concluyó las evaluaciones de 77 personas que se desempeñarán como supervisoras y capacitadoras electorales rumbo a las elecciones de 2027. Con ese paso, el instituto sigue armando la estructura que operará el proceso."
   },
   {
     "title": "Temblor hoy en México: noticias actividad sísmica 14 de diciembre de 2026",
@@ -239,7 +260,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 00:57",
     "image": "https://www.infobae.com/resizer/v2/STQDGTFSXNETTP7W7OC5CLVX7M.png?auth=b6b9a3cb36fae2363555e5cfd82e9a79ee976627aa2a90b8ec97320dcf8394ab&smart=true&width=1408&height=768",
     "title_en": "Today's earthquake in Mexico: news seismic activity December 14, 2026",
-    "summary_en": "Keep up with all updates about telepast movements throughout the country"
+    "summary_en": "Keep up with all updates about telepast movements throughout the country",
+    "resumen": "La actividad sísmica de este 14 de diciembre se sigue en vivo en todo el país, con actualizaciones sobre los movimientos telúricos registrados. Consulta aquí los reportes más recientes para saber dónde tembló."
   },
   {
     "title": "Denuncian bajo presupuesto para desaparecidos",
@@ -250,7 +272,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 00:56",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b1f9227d46d8.jpeg",
     "title_en": "Low budget report for missing persons",
-    "summary_en": "The Mexican state spent only 4.13 cents per 100 pesos of federal and state public spending on search tasks."
+    "summary_en": "The Mexican state spent only 4.13 cents per 100 pesos of federal and state public spending on search tasks.",
+    "resumen": "La búsqueda de personas desaparecidas recibe apenas 4.13 centavos por cada 100 pesos del gasto público federal y estatal, según la denuncia. Una cifra mínima que deja en evidencia lo relegada que está esta tarea en el presupuesto."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy lunes 14 de diciembre",
@@ -261,7 +284,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 00:56",
     "image": "https://www.infobae.com/resizer/v2/JSTYDNEKTRGVLA4LWYTDJNT4XI.png?auth=9b7786b040ad956de0b101d1aa34084703bfdca1a665f5e889f602023fd5dba2&smart=true&width=2752&height=1536",
     "title_en": "_",
-    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country"
+    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country",
+    "resumen": "El clima de este lunes 14 de diciembre en la Ciudad de México y el resto del país se sigue en tiempo real, con alertas y reportes de las condiciones meteorológicas. Revisa las actualizaciones antes de salir de casa."
   },
   {
     "title": "Los mejores memes de la final Chivas vs Cruz Azul: de la falla del “Piojo” Alvarado a la santificación de Huiqui",
@@ -272,7 +296,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 00:49",
     "image": "https://www.infobae.com/resizer/v2/BBGTW5PVKVG6TOPQHFMS2WMZFU.jpg?auth=bedfd2ab7286a0c32e04a49979a166d39c36c7d3f568464debe7fd4e3ad59c83&smart=true&width=1920&height=1080",
     "title_en": "The best memes of the final Chivas vs. Blue Cross: from the Failed \"Pijo\" to the sanctification of Huiqui",
-    "summary_en": "The Blue Cross is an opening 2026 bicampoon and the Membes did not forgive the Fairy Pijo or Chivas"
+    "summary_en": "The Blue Cross is an opening 2026 bicampoon and the Membes did not forgive the Fairy Pijo or Chivas",
+    "resumen": "Cruz Azul se coronó bicampeón del Apertura 2026 y las redes hicieron lo suyo: los memes no perdonaron la falla del “Piojo” Alvarado ni a Chivas. Del otro lado, Huiqui terminó convertido en santo por la afición celeste."
   },
   {
     "title": "EU cuestiona modelo exportador mexicano",
@@ -283,7 +308,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 00:43",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b1f8f0fbea9f.jpeg",
     "title_en": "EU challenges Mexican export model",
-    "summary_en": "Following an investigation, ICTR concluded that employment incentives and conditions in Mexico give its exporters an undue advantage and opened the door to sanctions."
+    "summary_en": "Following an investigation, ICTR concluded that employment incentives and conditions in Mexico give its exporters an undue advantage and opened the door to sanctions.",
+    "resumen": "Estados Unidos puso en duda el modelo exportador mexicano: tras una investigación, la USTR concluyó que los incentivos y las condiciones laborales del país dan a sus exportadoras una ventaja indebida. Con ese dictamen, la puerta a posibles sanciones quedó abierta."
   },
   {
     "title": "Sheinbaum, sin pacto ni cita con Trump... por ahora",
@@ -294,7 +320,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 00:40",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/11/6b1c3f24e802b.png",
     "title_en": "Sheinbaum, with no pact and no date with Trump... for now",
-    "summary_en": "Claudia Sheinbaum arrived this Sunday to American territory with no clear vision of holding a bilateral meeting with his counterpart Donald Trump as part of his G20 meeting held on December 14 and 15 in Miami, Florida."
+    "summary_en": "Claudia Sheinbaum arrived this Sunday to American territory with no clear vision of holding a bilateral meeting with his counterpart Donald Trump as part of his G20 meeting held on December 14 and 15 in Miami, Florida.",
+    "resumen": "Claudia Sheinbaum ya está en Estados Unidos para la reunión del G20 en Miami, pero por ahora no hay señales claras de una cita cara a cara con Donald Trump."
   },
   {
     "title": "Comercio México-EU; túnel de incertidumbre",
@@ -305,7 +332,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 00:31",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/05/15/6825868672b6c.png",
     "title_en": "México-EU trade and uncertainty tunnel",
-    "summary_en": "Mexico entered a dark tunnel, in its most important commercial relationship."
+    "summary_en": "Mexico entered a dark tunnel, in its most important commercial relationship.",
+    "resumen": "La relación comercial más importante de México atraviesa un momento oscuro y lleno de incertidumbre frente a Estados Unidos."
   },
   {
     "title": "Gobierno no moverá meta de recuperación del salario mínimo",
@@ -316,7 +344,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 00:28",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b1f8b8dc2daf.jpeg",
     "title_en": "Government will not move target of minimum wage recovery",
-    "summary_en": "The plan to achieve 2.5 basic baskets for the minimum wage by 2030 remains unchanged after that level, increases will have to preserve purchasing power, they explain."
+    "summary_en": "The plan to achieve 2.5 basic baskets for the minimum wage by 2030 remains unchanged after that level, increases will have to preserve purchasing power, they explain.",
+    "resumen": "El gobierno mantiene intacta su meta de llevar el salario mínimo a 2.5 canastas básicas en 2030; alcanzado ese punto, los aumentos deberán cuidar el poder de compra."
   },
   {
     "title": "Hacienda cierra la llave y los proveedores pagan la cuenta",
@@ -327,7 +356,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 00:19",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/05/15/682635235d735.r_d.277-233-0.png",
     "title_en": "Treasury closes key and vendors pay account",
-    "summary_en": "The liquidity crisis that drags the Mexican government is already inocular. And in the health sector she has a very concrete face: that of companies that extend to public hospitals. Despite what's been approved by the Federation's Performance Budget (FEP) 2026, the government's recharging itself with its vendors, who have been turned into a flank without their search..."
+    "summary_en": "The liquidity crisis that drags the Mexican government is already inocular. And in the health sector she has a very concrete face: that of companies that extend to public hospitals. Despite what's been approved by the Federation's Performance Budget (FEP) 2026, the government's recharging itself with its vendors, who have been turned into a flank without their search...",
+    "resumen": "La falta de liquidez del gobierno ya se siente en los hospitales públicos, donde las empresas que los surten están cargando con el costo pese a lo aprobado en el Presupuesto 2026."
   },
   {
     "title": "Querétaro suma proyectos de inversión por 30,000 millones de pesos",
@@ -338,7 +368,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 00:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/13/6b1f831f7312f.jpeg",
     "title_en": "I want to sum up investment projects for 30 billion pesos",
-    "summary_en": "In addition, investments amounting to $20 billion have been planned at data centres for the next 10 years."
+    "summary_en": "In addition, investments amounting to $20 billion have been planned at data centres for the next 10 years.",
+    "resumen": "Querétaro acumula proyectos de inversión por 30,000 millones de pesos y además espera 20,000 millones de dólares en centros de datos en la próxima década."
   },
   {
     "title": "¿Habrá acuerdo con Trump? Sheinbaum admite que México sigue negociando con EU",
@@ -349,7 +380,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 23:59",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/m7bpFHavCeZcJvmce9mDSTvOzOo=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/57A6XNCU75FODBVN3SBHBOEWNA.jpg",
     "title_en": "Is there an agreement with Trump? Sheinbaum admits that Mexico continues to negotiate with US",
-    "summary_en": "Claudia Sheinbaum recognized that Mexico still doesn't have a trade agreement with the U.S.. That's what she said before the G20 Summit in Miami."
+    "summary_en": "Claudia Sheinbaum recognized that Mexico still doesn't have a trade agreement with the U.S.. That's what she said before the G20 Summit in Miami.",
+    "resumen": "Antes de la Cumbre del G20 en Miami, Claudia Sheinbaum reconoció que México aún no cierra un acuerdo comercial con Estados Unidos y que la negociación sigue abierta."
   },
   {
     "title": "Chivas vs Cruz Azul: La Máquina es bicampeón tras ganar la tanda de penales de la final Apertura 2026 de la Liga MX",
@@ -373,7 +405,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 23:55",
     "image": "https://www.eluniversal.com.mx/resizer/v2/M2PHLZB4IRGAVETDMPA7YZA7HM.jpg?auth=7007eeb2afeb3a8ced356dcffa1790185bc955e40f25acd12fcee8f676f54b1a&smart=true&width=500",
     "title_en": "Cruz Azul is a bicampoon of Mexican football and the Machine gets to 11 titles",
-    "summary_en": "The machine sealed the title by means of the penaltis"
+    "summary_en": "The machine sealed the title by means of the penaltis",
+    "resumen": "La Máquina lo hizo otra vez: Cruz Azul se coronó bicampeón del futbol mexicano desde los penaltis y llegó a 11 títulos."
   },
   {
     "title": "Andrés Gudiño se viste de figura ante Chivas; guía a Cruz Azul rumbo al bicampeonato",
@@ -384,7 +417,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 23:48",
     "image": "https://www.eluniversal.com.mx/resizer/v2/RYTDSVOPLFF27CSICCRZJXBVLU.jpg?auth=c2d97c2258edf5fe1b940ba419846ea422e586f5e426197601484f651d70187e&smart=true&width=500",
     "title_en": "Andres Gudiño dresses as his figure before Chivas and guides Cruz Azul to his biampeonate",
-    "summary_en": "The Mexican doorman responded more and more to Joel Huiqui's confidence"
+    "summary_en": "The Mexican doorman responded more and more to Joel Huiqui's confidence",
+    "resumen": "Andrés Gudiño respondió con creces a la confianza de Joel Huiqui y se convirtió en la figura de Cruz Azul ante Chivas rumbo al bicampeonato."
   },
   {
     "title": "Melate, Revancha y Revanchita resultados de hoy 13 de diciembre",
@@ -395,7 +429,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 23:46",
     "image": "https://www.infobae.com/resizer/v2/TY5YSXP7Z5B5BJYOIR7NIO7DLU.jpg?auth=ac1990c5986b32bdf37a6780f5358de549b4727627877388942fb24132d9efa7&smart=true&width=1920&height=1080",
     "title_en": "Melate, Revancha and Revanchita results today December 13",
-    "summary_en": "At once the Melate draw results released by the Mexican lottery and figure out if she's been one of the winners"
+    "summary_en": "At once the Melate draw results released by the Mexican lottery and figure out if she's been one of the winners",
+    "resumen": "Ya están los resultados del Melate, la Revancha y la Revanchita del 13 de diciembre: revisa si tus números salieron entre los ganadores."
   },
   {
     "title": "¿Cuánto dinero gana el campeón de la Liga MX? La bolsa económica que llevó Cruz Azul ante Chivas",
@@ -431,7 +466,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-13 23:33",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/13/6b1f7fa308703.jpeg",
-    "title_en": "The U.S. Needs Wage-Fitted Growth"
+    "title_en": "The U.S. Needs Wage-Fitted Growth",
+    "resumen": "Una mirada a por qué Estados Unidos necesita que su crecimiento venga impulsado por los salarios."
   },
   {
     "title": "Posadas arrancan con bajas temperaturas: Frente frío 12 amenaza con heladas y lluvias intensas",
@@ -442,7 +478,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 23:28",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ZPPriGyvRYzX4ggBrZUpacznA8I=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/KDKV57H2KFCM7KUDYJHPIC46NU.jpg",
     "title_en": "Posades start with low temperatures: cold front 12 threat with frost and heavy rain",
-    "summary_en": "The lowest temperatures are expected in the Serbian areas of Chihuahua and Durango."
+    "summary_en": "The lowest temperatures are expected in the Serbian areas of Chihuahua and Durango.",
+    "resumen": "Las posadas arrancan con frío: el frente frío 12 amenaza con heladas y lluvias intensas, con las temperaturas más bajas en las zonas serranas de Chihuahua y Durango."
   },
   {
     "title": "Quién ganó la final Chivas vs Cruz Azul del Apertura 2026 de la Liga MX",
@@ -453,7 +490,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 23:21",
     "image": "https://www.infobae.com/resizer/v2/J77B5Q3JJBEMZBWOO5UVW5CTME.JPG?auth=89a1de0e39223b22d36206ebf7ce454c2c57ade48d65c3af62b8079e5ebd1287&smart=true&width=3418&height=2138",
     "title_en": "Who won the Chivas vs. Blue Cross Final of the 2026 MX League Opening",
-    "summary_en": "The Cementer Machine equal the global at 3-3 and defined the 2026 Opening from the 11 paces at Akron Stadium"
+    "summary_en": "The Cementer Machine equal the global at 3-3 and defined the 2026 Opening from the 11 paces at Akron Stadium",
+    "resumen": "Cruz Azul igualó 3-3 el global ante Chivas y definió el Apertura 2026 desde los once pasos en el Estadio Akron para quedarse con la final."
   },
   {
     "title": "Otra vez los malditos penales: Los mejores memes del Chivas vs. Cruz azul en la final de Liga MX",
@@ -464,7 +502,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 23:15",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ZlFiH4phrmSHH47YnQ7CI7tIDXU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/GGGKQF4YFNDP3BYK2ACRPOQPA4.jpeg",
     "title_en": "Once again the fucking pics: The best memories of Chivas vs.. Blue Cross at MX League Final",
-    "summary_en": "The end of Chivas vs. Blue Cross ended with The Machine winning at the global score 2 to 1."
+    "summary_en": "The end of Chivas vs. Blue Cross ended with The Machine winning at the global score 2 to 1.",
+    "resumen": "Otra vez los penales marcaron la final de Chivas contra Cruz Azul, que en la ida dejó a La Máquina arriba 2 a 1 en el global, y los memes no tardaron en llegar."
   },
   {
     "title": "La presidenta Sheinbaum promociona el Plan México ante CEOs de EU previo al G20",
@@ -475,7 +514,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 23:11",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/11/6b1ba15b947f0.jpeg",
     "title_en": "President Sheinbaum promotes Plan Mexico to EU CEOs prior to G20",
-    "summary_en": "To members of the Business Roundtable, the Mandataria outlined the competitive benefits of the country, fiscal incentives and record figures of FDI"
+    "summary_en": "To members of the Business Roundtable, the Mandataria outlined the competitive benefits of the country, fiscal incentives and record figures of FDI",
+    "resumen": "Previo al G20, Sheinbaum presentó el Plan México ante CEOs de Estados Unidos de la Business Roundtable, destacando ventajas competitivas, incentivos fiscales y cifras récord de inversión extranjera directa."
   },
   {
     "title": "La presidenta Claudia Sheinbaum alista agenda bilateral y participación plenaria en la Cumbre del G20",
@@ -486,7 +526,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 23:11",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/11/6b1c3f24e802b.png",
     "title_en": "President Claudia Sheinbaum's leading bilateral agenda and plenary participation at the G20 Summit",
-    "summary_en": "He will have meetings with the leaders of Japan, Canada and Brazil and will participate in the MIKTA mechanism and put forward a model of shared prosperity"
+    "summary_en": "He will have meetings with the leaders of Japan, Canada and Brazil and will participate in the MIKTA mechanism and put forward a model of shared prosperity",
+    "resumen": "Sheinbaum prepara una agenda cargada en el G20, con encuentros con los mandatarios de Japón, Canadá y Brasil, participación en MIKTA y la exposición de su modelo de prosperidad compartida."
   },
   {
     "title": "Hay 3,214 planes privados de pensiones en México; administran 2.2% del PIB",
@@ -497,7 +538,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 23:07",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/22/6a61774aac791.webp",
     "title_en": "There are 3,214 private pension schemes in Mexico and they manage 2.2% of GDP",
-    "summary_en": "The private schemes registered by the Consar cover a total of 2.05 million people, most of them high-wage workers."
+    "summary_en": "The private schemes registered by the Consar cover a total of 2.05 million people, most of them high-wage workers.",
+    "resumen": "En México hay 3,214 planes privados de pensiones registrados que administran el equivalente al 2.2% del PIB y cubren a 2.05 millones de personas, en su mayoría trabajadores de altos salarios."
   },
   {
     "title": "Daniela Leal: \"llevamos el softbol mexicano fuera de las fronteras\"",
@@ -508,7 +550,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 23:06",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/13/6b1f790ea0782.jpeg",
     "title_en": "Daniela Leal: \"We get Mexican softball off the border\"",
-    "summary_en": "The Mexican League of Softball (LMS) takes an historic step after three seasons of its creation by presenting its first International Series. It will be held between Braves de León and The Softball Eagle in Fresno, California, February 27 and 28"
+    "summary_en": "The Mexican League of Softball (LMS) takes an historic step after three seasons of its creation by presenting its first International Series. It will be held between Braves de León and The Softball Eagle in Fresno, California, February 27 and 28",
+    "resumen": "El softbol mexicano cruza la frontera: a tres temporadas de su creación, la Liga Mexicana de Softbol presentará su primera Serie Internacional, con Bravas de León y El Águila Softbol enfrentándose en Fresno, California, el 27 y 28 de febrero."
   },
   {
     "title": "Agentes de IA: la apuesta tecnológica del sector financiero en 2027",
@@ -519,7 +562,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 23:03",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/13/6b1f7824680df.png",
     "title_en": "IA agents: the financial sector's technological bet in 2027",
-    "summary_en": "Mexico's financial institutions have been planning to increase their investment in artificial intelligence by 44% during 2027 while they have advanced to systems capable of performing tasks, interacting and preventing fraud under monitoring schemes, says Rodrigo González, CEO of Nova Resolution Systems"
+    "summary_en": "Mexico's financial institutions have been planning to increase their investment in artificial intelligence by 44% during 2027 while they have advanced to systems capable of performing tasks, interacting and preventing fraud under monitoring schemes, says Rodrigo González, CEO of Nova Resolution Systems",
+    "resumen": "La banca mexicana quiere agentes de inteligencia artificial que no solo analicen, sino que ejecuten tareas, intervengan en operaciones y ayuden a prevenir fraudes bajo supervisión. Para lograrlo, las instituciones prevén elevar 44% su inversión en esta tecnología durante 2027."
   },
   {
     "title": "Tarjeta amarilla en los territorios de Trump",
@@ -530,7 +574,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 23:02",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/05/14/682563b603f23.png",
     "title_en": "Yellow card in Trump territories",
-    "summary_en": "It was not an invention of the means or an irrational expectation of the market. It was the Mexican government itself that had been feeding the hope to close the year with an interim trade agreement that would relieve U.S. tariffs in cars, steel, aluminium and copper. Even President Claudia Sheinbaum conditioned the usefulness of a bilateral meeting with..."
+    "summary_en": "It was not an invention of the means or an irrational expectation of the market. It was the Mexican government itself that had been feeding the hope to close the year with an interim trade agreement that would relieve U.S. tariffs in cars, steel, aluminium and copper. Even President Claudia Sheinbaum conditioned the usefulness of a bilateral meeting with...",
+    "resumen": "La esperanza de cerrar el año con un acuerdo comercial interino que aliviara los aranceles de Estados Unidos a autos, acero, aluminio y cobre fue alimentada por el propio gobierno mexicano. Incluso la presidenta Claudia Sheinbaum condicionó la utilidad de un encuentro bilateral a ese avance."
   },
   {
     "title": "Rayadas a un paso de su quinto título de Liga MX Femenil",
@@ -541,7 +586,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 22:53",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/13/6b1f7623001f0.jpeg",
     "title_en": "Reached to a step from his fifth MX Women's League title",
-    "summary_en": "The regio team advanced to its second consecutive final, by getting the ticket by eliminating the Chivas (2-1 at the global)."
+    "summary_en": "The regio team advanced to its second consecutive final, by getting the ticket by eliminating the Chivas (2-1 at the global).",
+    "resumen": "Rayadas está a un paso de su quinto título de la Liga MX Femenil tras meterse a su segunda final consecutiva. El equipo regio dejó fuera a Chivas con un 2-1 en el marcador global."
   },
   {
     "title": "Temperaturas en Culiacán Rosales: prepárate antes de salir de casa",
@@ -552,7 +598,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 22:47",
     "image": "https://www.infobae.com/resizer/v2/LKSZU72PPFBCNCTAN3EYUOSYGY.png?auth=29194d3058a3a50b319665d1a0255e537b3615c5182dc01a963d82465b089c6b&smart=true&width=1920&height=1080",
     "title_en": "Temperatures at Culiacan Rosales: get ready before you leave the house",
-    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen": "Antes de salir de casa en Culiacán Rosales, conviene revisar cómo se comportarán las temperaturas. El pronóstico del día te ayuda a planear mejor tu jornada."
   },
   {
     "title": "Clima en Acapulco de Juárez: cuál será la temperatura máxima y mínima este 14 de diciembre",
@@ -563,7 +610,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 22:47",
     "image": "https://www.infobae.com/resizer/v2/G7ZVMA422RFDPEEGA5U4YF3EMI.png?auth=3de95826ae9621998688bbc0c3309c929c97664b2b9e90f7ffbcf203345e65fe&smart=true&width=1920&height=1080",
     "title_en": "Climate at Acapulco de Juárez: what will be the maximum and minimum temperature this December 14",
-    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen": "Acapulco de Juárez ya tiene su panorama climático para este 14 de diciembre, con las temperaturas máxima y mínima previstas para la jornada. Revisa el pronóstico antes de organizar tu día."
   },
   {
     "title": "Predicción del estado del tiempo en Puebla de Zaragoza para este lunes 14 de diciembre",
@@ -574,7 +622,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 22:47",
     "image": "https://www.infobae.com/resizer/v2/ZKOOCAZWMNGVRDOT6QIK4L343A.png?auth=5b01708745d6e4f9865ecb39d83eeb3497e3341959cedff696e7b19b081d9e15&smart=true&width=1920&height=1080",
     "title_en": "Projection of the state of time in Puebla de Zaragoza for this Monday, December 14",
-    "summary_en": "The lowest temperature in the country was that of 27 December 1997, when the thermometer decreased to -25 degrees"
+    "summary_en": "The lowest temperature in the country was that of 27 December 1997, when the thermometer decreased to -25 degrees",
+    "resumen": "Puebla de Zaragoza arranca este lunes 14 de diciembre con su pronóstico del tiempo listo para consultar. Checa cómo se espera la jornada antes de salir."
   },
   {
     "title": "Temperaturas en Monterrey: prepárate antes de salir de casa",
@@ -585,7 +634,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 22:46",
     "image": "https://www.infobae.com/resizer/v2/M7AFGNJ4PBDE5NPOAHOJPNX3CA.png?auth=566ac7994b53ddb22982c4b1462dd63941d1dc4fdf4c481cd26a4ab6567c0a54&smart=true&width=1920&height=1080",
     "title_en": "Monterrey: get ready before you leave the house",
-    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen": "Si vas a salir en Monterrey, primero echa un vistazo a las temperaturas previstas. Conocer el pronóstico te permite prepararte mejor para el día."
   },
   {
     "title": "Tijuana: el pronóstico del clima para este 14 de diciembre",
@@ -596,7 +646,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 22:46",
     "image": "https://www.infobae.com/resizer/v2/ES3SLBIXOZCRHMVSFGKG7W244E.png?auth=38ea33f9517573cc0e2306d0dead9168d77ae6de48262ea4bf24867035b5e5a9&smart=true&width=1920&height=1080",
     "title_en": "Tijuana: climate forecast for this December 14",
-    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen": "Tijuana ya tiene definido su pronóstico del clima para este 14 de diciembre. Consulta cómo se espera el tiempo antes de planear tus actividades."
   },
   {
     "title": "Temblor hoy en México 13 de diciembre de 2026: se registra sismo de magnitud 5.2 en Oaxaca",
@@ -620,7 +671,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 22:31",
     "image": "https://www.infobae.com/resizer/v2/X2Q42KENNNAVJEV5G5PWZIZJHE.jpg?auth=5c99df492dedbf284142163965588e362c75fb521bd51a8578199987f56aac36&smart=true&width=1920&height=1080",
     "title_en": "A man dies at Metro Hidalgo: what happened at Line 3",
-    "summary_en": "The ETC Metro reported that an energy cut was made to rescue the person who fell to the track area"
+    "summary_en": "The ETC Metro reported that an energy cut was made to rescue the person who fell to the track area",
+    "resumen": "Un hombre murió en la zona de vías de la estación Hidalgo de la Línea 3 del Metro. Para rescatar a la persona que cayó a las vías, se realizó un corte de energía."
   },
   {
     "title": "Predicción del clima: estas son las temperaturas en Bahía de Banderas",
@@ -631,7 +683,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 22:31",
     "image": "https://www.infobae.com/resizer/v2/XUQTZY4KWJG4LB6TSFBQ7IO2EU.png?auth=c37dff6f1ad93f8dc92cd8d9b1073503589ebe1f6a68ec3eaa1af8b8b2383828&smart=true&width=1920&height=1080",
     "title_en": "Climate prediction: these are the temperatures at Bahia de Banderas",
-    "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees"
+    "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees",
+    "resumen": "Bahía de Banderas ya cuenta con su predicción de temperaturas para la jornada. Revisa el pronóstico para saber cómo se comportará el clima."
   },
   {
     "title": "Acceso a mercados, incentivos fiscales y estabilidad económica; esto expuso Sheinbaum ante empresarios de EU en el G20",
@@ -641,7 +694,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-13 22:27",
     "image": "https://www.eluniversal.com.mx/resizer/v2/O3VOGQBDNNHAXF2DKXEJA2AA6Q.jpg?auth=7c4f67d013bd95a9b70cad7fa83ce3512270053ca36488e4f25a37374608b687&smart=true&width=500",
-    "title_en": "Market access, fiscal incentives and economic stability, with Sheinbaum exposed to US entrepreneurs at G20"
+    "title_en": "Market access, fiscal incentives and economic stability, with Sheinbaum exposed to US entrepreneurs at G20",
+    "resumen": "Ante empresarios de Estados Unidos en el G20, Sheinbaum puso sobre la mesa el acceso a mercados, los incentivos fiscales y la estabilidad económica. Esos fueron los ejes de su exposición."
   },
   {
     "title": "Predicción del clima: estas son las temperaturas en Mazatlán",
@@ -652,7 +706,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 22:18",
     "image": "https://www.infobae.com/resizer/v2/7GNL6AVAPRFVDFCLFCM72BUKGE.png?auth=60b2d1349376f31a44e38a6ce7b1b63fe2d2100d352f75b251aea95378ebf0b8&smart=true&width=1920&height=1080",
     "title_en": "Climate prediction: these are the temperatures at Mazatlan",
-    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen": "Mazatlán ya tiene su predicción de temperaturas para consultar antes de salir. Checa el pronóstico y prepárate para la jornada."
   },
   {
     "title": "Las últimas previsiones para Santiago Ixcuintla: temperatura, lluvias y viento este 14 de diciembre",
@@ -663,7 +718,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 22:18",
     "image": "https://www.infobae.com/resizer/v2/V55K73VDGZGBJP3URF3KFHH7YQ.png?auth=9394ef9f492638265edb585b9d92cd7caf11c52de86ca61132dbed0926cb3a98&smart=true&width=1920&height=1080",
     "title_en": "The latest forecasts for Santiago Ixcuintla: temperature, rain and wind this December 14",
-    "summary_en": "The lowest recorded temperature in the Mexican territory was that of December 27, 1997, as the thermometer declined to the -25 degrees."
+    "summary_en": "The lowest recorded temperature in the Mexican territory was that of December 27, 1997, as the thermometer declined to the -25 degrees.",
+    "resumen": "Santiago Ixcuintla ya tiene sus previsiones más recientes para este 14 de diciembre, con temperatura, lluvias y viento. Consulta el pronóstico antes de organizar tu día."
   },
   {
     "title": "Temperaturas en Ecatepec: prepárate antes de salir de casa",
@@ -674,7 +730,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 22:17",
     "image": "https://www.infobae.com/resizer/v2/WHC4WVADFJFFZKHHRCTDSAEVOE.png?auth=dedba864f0a8bf1abeda6eae563dc5b7c72c7857103d8d1428e29833c20dd16a&smart=true&width=1920&height=1080",
     "title_en": "Ecatepec temperatures: get ready before you leave the house",
-    "summary_en": "The lowest temperature in the country was that of 27 December 1997, as the thermometer declined to -25 degrees"
+    "summary_en": "The lowest temperature in the country was that of 27 December 1997, as the thermometer declined to -25 degrees",
+    "resumen": "Antes de salir de casa en Ecatepec, vale la pena revisar las temperaturas previstas. El pronóstico te ayuda a prepararte mejor para la jornada."
   },
   {
     "title": "Clima en Mérida: cuál será la temperatura máxima y mínima este 14 de diciembre",
@@ -685,7 +742,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 22:17",
     "image": "https://www.infobae.com/resizer/v2/IBCQMKDY7RBY5IOO7CIQIBRRCE.png?auth=1537d0bef91f48fd7045e1465362a121f7836c6138d83a18462c989bfe8cdd1a&smart=true&width=1920&height=1080",
     "title_en": "Climate in Merida: what will be the maximum and minimum temperature this December 14",
-    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen": "Mérida ya tiene su pronóstico para este 14 de diciembre, con la temperatura máxima y la mínima esperadas. Revísalo antes de planear tus actividades."
   },
   {
     "title": "Conoce como estará el clima de este 14 de diciembre en Guadalajara",
@@ -696,7 +754,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 22:17",
     "image": "https://www.infobae.com/resizer/v2/AJQMDJWGKVBWDAFMZMAXMVZZ2E.png?auth=5204c9e38625f5ac79b15a1130194f6f99698f50bf9468e54fc89450b5941176&smart=true&width=1920&height=1080",
     "title_en": "Know how the climate will be this December 14 at Guadalajara",
-    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen": "Guadalajara amanece este 14 de diciembre con el tiempo por definir: consulta cómo se comportará el clima en la ciudad durante la jornada para planear tu día sin sorpresas."
   },
   {
     "title": "Clima en Cancún: pronóstico de lluvias y ráfagas de viento",
@@ -707,7 +766,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 22:16",
     "image": "https://www.infobae.com/resizer/v2/4AL5PWA3E5DI7EPR6JF6Z3NAPI.png?auth=06fddb4478a20df16db0ad60d3fdd8dbc108d20b776716821e510833dd830488&smart=true&width=1920&height=1080",
     "title_en": "Climate at Cancún: Projected rain and wind bursts",
-    "summary_en": "The lowest temperature in the country was that of 27 December 1997, when the thermometer decreased to -25 degrees"
+    "summary_en": "The lowest temperature in the country was that of 27 December 1997, when the thermometer decreased to -25 degrees",
+    "resumen": "Cancún se prepara para un día de lluvias y ráfagas de viento, así que vale la pena revisar el pronóstico antes de salir o planear actividades al aire libre."
   },
   {
     "title": "Predicción del estado del tiempo en Ciudad de México para este lunes 14 de diciembre",
@@ -718,7 +778,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 22:16",
     "image": "https://www.infobae.com/resizer/v2/2RPSHR2EUZHC3FMCUT33N6DNX4.jpg?auth=65f0b7ef03682e8455d52589c04b87101cbeb9c11ebdbb1455b31cab30f27465&smart=true&width=1456&height=816",
     "title_en": "Projection of the state of time in Mexico City for this Monday, December 14",
-    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen": "Este lunes 14 de diciembre la Ciudad de México tendrá su propio pulso climático: conoce la predicción del tiempo para anticiparte a lo que viene en la capital."
   },
   {
     "title": "Localizan a Émeline y Renaud, la pareja belga desaparecida en Nayarit",
@@ -729,7 +790,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 21:48",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/5QIf1RSk-NjPpnZO6XZrj-nCosI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/AWBLRTEKDBDJFI4HET5DPPUOCQ.jpg",
     "title_en": "They place Émaline and Renaud, the missing Belgian couple at Nayarit",
-    "summary_en": "Émeline Verstraeten and Renaud Bulpa were found at a beach area of San Blas after a search operation."
+    "summary_en": "Émeline Verstraeten and Renaud Bulpa were found at a beach area of San Blas after a search operation.",
+    "resumen": "La búsqueda llegó a su fin: Émeline Verstraeten y Renaud Bulpa, la pareja belga desaparecida en Nayarit, fueron localizados en una zona de playa de San Blas tras un operativo de búsqueda."
   },
   {
     "title": "Embajador de EU espera avances en cooperación con México; da la bienvenida a Sheinbaum en Miami",
@@ -740,7 +802,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 21:44",
     "image": "https://www.eluniversal.com.mx/resizer/v2/NGUP2SBMAJA4VB26E6TUOHJBHA.jpg?auth=29506c0e7fe0d498c8e757f07e4265d0b15cc84c93dbd03f289dfb3b430c71a4&smart=true&width=500",
     "title_en": "EU Ambassador expects progress with Mexico and welcomes Sheinbaum to Miami",
-    "summary_en": "The ambassador welcomed Claudia Sheinbaum to Miami and expressed his wish to strengthen the joint work between the two countries"
+    "summary_en": "The ambassador welcomed Claudia Sheinbaum to Miami and expressed his wish to strengthen the joint work between the two countries",
+    "resumen": "Con una bienvenida a Claudia Sheinbaum a su llegada a Miami, el embajador de Estados Unidos dejó ver su apuesta por reforzar la cooperación y el trabajo conjunto con México."
   },
   {
     "title": "Comisiones del Congreso de la CDMX aprueban la Ley de Rentas Justas, pasa para su votación al Pleno",
@@ -751,7 +814,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 21:43",
     "image": "https://www.infobae.com/resizer/v2/G4FTNN24CFEZLOYGQDTAEHUO3I.jpg?auth=ca8f8cda694a69f320eb33cc24cf7d5d44524384ee14b9f276b46f2a47a8ad4a&smart=true&width=1920&height=1080",
     "title_en": "CDMX Congressional Committees approve the Just Income Act and pass for vote to plenary",
-    "summary_en": "Amidst opposition challenges, the capital Legislature gave his best call to this initiative"
+    "summary_en": "Amidst opposition challenges, the capital Legislature gave his best call to this initiative",
+    "resumen": "La Ley de Rentas Justas dio un paso más en el Congreso capitalino: las comisiones la aprobaron pese a las críticas de la oposición y ahora pasará a votación en el Pleno."
   },
   {
     "title": "Camioneta embiste a asistentes de la Caravana Coca-Cola en Acapulco; reportan al menos 10 heridos",
@@ -762,7 +826,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 21:42",
     "image": "https://www.eluniversal.com.mx/resizer/v2/D47IHBOP6JBULBNIEWQSG23IGY.jpg?auth=da52401fcce9110fd363bcc767f5c5ee2e35c112bf6295778db277094484c4a4&smart=true&width=500",
     "title_en": "Camioneta embetised assistants from La Caravana Coca-Cola at Acapulco and reported at least 10 wounded",
-    "summary_en": "The events happened after 7: 30 at the height of the Krystal Hotel"
+    "summary_en": "The events happened after 7: 30 at the height of the Krystal Hotel",
+    "resumen": "La Caravana Coca-Cola en Acapulco terminó en emergencia cuando una camioneta embistió a asistentes a la altura del hotel Krystal, después de las 7:30 de la noche, dejando al menos 10 heridos."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy jueves 13 de diciembre: Continúa bloqueo en la Autopista México-Cuernavaca",
@@ -786,7 +851,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 21:31",
     "image": "https://www.infobae.com/resizer/v2/TY5YSXP7Z5B5BJYOIR7NIO7DLU.jpg?auth=ac1990c5986b32bdf37a6780f5358de549b4727627877388942fb24132d9efa7&smart=true&width=1920&height=1080",
     "title_en": "Melate, Revancha and Revanchita collection results from 11 December",
-    "summary_en": "At once the Melate draw results released by the Mexican lottery and figure out if she's been one of the winners"
+    "summary_en": "At once the Melate draw results released by the Mexican lottery and figure out if she's been one of the winners",
+    "resumen": "Ya están los números ganadores del Melate, la Revancha y la Revanchita del 11 de diciembre: revisa si tu boleto salió entre los afortunados."
   },
   {
     "title": "La noche de fiesta terminó en tragedia en Acapulco: Atropellan a 10 personas en caravana navideña",
@@ -797,7 +863,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 21:28",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/TZlACVnEkeOtzpCEWmw7H5fJgB4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/T2NNYWIMWBF6BMUQDDRH3TDBRI.jpg",
     "title_en": "The party night ended in tragedy at Acapulco: They hit 10 people by Christmas caravan",
-    "summary_en": "A truck hit a number of people across from the Krystal Beach Hotel, in the Dorada area of Acapulco, Sunday night."
+    "summary_en": "A truck hit a number of people across from the Krystal Beach Hotel, in the Dorada area of Acapulco, Sunday night.",
+    "resumen": "Lo que era una noche de fiesta en Acapulco se convirtió en tragedia: una camioneta atropelló a 10 personas frente al hotel Krystal Beach, en la zona Dorada, durante la caravana navideña del domingo."
   },
   {
     "title": "Iztapalapa enciende su tercer árbol monumental; prepara villas navideñas y actividades gratuitas",
@@ -808,7 +875,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 21:27",
     "image": "https://www.eluniversal.com.mx/resizer/v2/6XM2IPY2DNFCNHKJLERBAXT6ZU.jpg?auth=12cf404f63ce90538c26fa0b97ff9c25a56596cca3b5f2622d0ce0ea8e158f7d&smart=true&width=500",
     "title_en": "Iztapalapa lights its third monumental tree and prepares Christmas villas and free activities",
-    "summary_en": "The mayor announced that as part of these events, Carlos Vives will give a concert next December 19 at the sports town"
+    "summary_en": "The mayor announced that as part of these events, Carlos Vives will give a concert next December 19 at the sports town",
+    "resumen": "Iztapalapa encendió su tercer árbol monumental y prepara villas navideñas y actividades gratuitas, con un concierto de Carlos Vives el próximo 19 de diciembre en la ciudad deportiva como parte de las jornadas."
   },
   {
     "title": "Detienen a \"Güero Loco\", presunto líder de Los Calaveras en Michoacán; FBI lo busca por robos a mano armada en Nueva York",
@@ -819,7 +887,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 21:25",
     "image": "https://www.eluniversal.com.mx/resizer/v2/7DFB2N32JFBXZJC3XASNTKHRV4.jpg?auth=190cdc8c9cd9bc15a7a901733b9f0fe96f9ab3502a7158519d294bce56e97a9f&smart=true&width=500",
     "title_en": "They stop \"Güero Loco,\" suspected leader of Los Calaveras at Michoacan. FBI looks for him for armed robberies in New York",
-    "summary_en": "La Güero Loco \"is referred to as an alleged leader of the\" Los Calaveras \"cell and an alleged head of square in the municipalities of Tingüindín, Cotija and Tocumbo"
+    "summary_en": "La Güero Loco \"is referred to as an alleged leader of the\" Los Calaveras \"cell and an alleged head of square in the municipalities of Tingüindín, Cotija and Tocumbo",
+    "resumen": "Cayó el “Güero Loco”, señalado como presunto líder de la célula Los Calaveras y jefe de plaza en Tingüindín, Cotija y Tocumbo, en Michoacán, mientras el FBI lo busca por robos a mano armada en Nueva York."
   },
   {
     "title": "La ilusión por ver a Chivas campeón es máxima; ni precios exorbitantes ni una fractura impiden a la afición soñar",
@@ -830,7 +899,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-13 20:41",
     "image": "https://www.eluniversal.com.mx/resizer/v2/LEAEJMUBVBEEJKGRZWDIU7IJEM.jpg?auth=050ec5fdd39cd042d0c22cf10ddc838212c4b2af311187ccd5657610bbffe1fc&smart=true&width=500",
     "title_en": "The illusion of seeing Chivas champion is high, neither exorbitant prices nor a fracture prevents a dream hobby",
-    "summary_en": "The Red and White followers did everything to watch the Rebel conquer the title of the 2026 Opening at Akron stage"
+    "summary_en": "The Red and White followers did everything to watch the Rebel conquer the title of the 2026 Opening at Akron stage",
+    "resumen": "Ni los precios exorbitantes ni una fractura frenaron a la afición rojiblanca, que hizo de todo para estar en el estadio Akron y soñar con ver a Chivas campeón del Apertura 2026."
   },
   {
     "title": "Condenan a cuatro personas por tráfico de 16 migrantes vietnamitas en Chiapas; reciben hasta 12 años de prisión",
@@ -2409,7 +2479,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-13 16:26",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/13/6b1f1b4892637.webp",
-    "resumen": "Majo Aguilar, Ely Guerra, Raymix, La Castañeda y el Mariachi Vargas de Tecalitlán encabezan los 70 artistas de Luces de Invierno 2026, con conciertos gratuitos en el Zócalo capitalino.",
+    "resumen": "El Zócalo capitalino se llena de música con Luces de Invierno 2026: Majo Aguilar, Ely Guerra, Raymix, La Castañeda y el Mariachi Vargas de Tecalitlán encabezan una cartelera gratuita con 70 artistas y agrupaciones.",
     "title_en": "Winter lights 2026: free concert billboard at the CDMX Zocalo",
     "summary_en": "Makho Aguilar, Ely Guerra, Raymix, La Castañeda and the Mariachi Varga de Tecalitlan are part of the 70 artists and groups that will participate in the Decembrine celebrations of the capital Zócalo. Know the dates and schedules of the main presentations.",
     "resumen_en": "Makho Aguilar, Ely Guerra, Raymix, La Castañeda and the Mariachi Varga of Tecalitlán lead the 70 Winter lights 2026 artists with free concerts at the capital's Zócalo."
