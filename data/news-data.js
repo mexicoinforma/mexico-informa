@@ -8,7 +8,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 06:28",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/X-bbjuS8GLxDtdSuO82VhMmNJZA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/SEL222TYFFHJRPJBJABLY2ZETU.jpg",
     "title_en": "Lenia Batres: Two years can get very expensive to Mexico",
-    "summary_en": "Two years of bad conduct by the Supreme Court can leave costs that survive his office's renews. A cancelled investment project, an unprotected right or an undocumented institution can take far more to recover."
+    "summary_en": "Two years of bad conduct by the Supreme Court can leave costs that survive his office's renews. A cancelled investment project, an unprotected right or an undocumented institution can take far more to recover.",
+    "resumen": "¿Puede una presidencia de dos años dejar daños que duren mucho más que el encargo? Esa es la advertencia central de esta columna sobre la posible llegada de Lenia Batres a la presidencia de la Suprema Corte de Justicia de la Nación. El argumento no se centra solo en la discusión jurídica sobre cómo debe resolverse la sucesión, sino en el estilo de conducción que, según el autor, la ministra ha mostrado frente al desacuerdo. Una inversión cancelada, un derecho que queda sin protección o una institución que pierde prestigio no se recuperan simplemente porque cambie la persona que la encabeza, y por eso el texto pide mirar las consecuencias antes de que la decisión se consume.\n\nEl punto de partida es una frase de la propia Batres en una columna sobre la presidencia de la Corte, donde se refiere a sus compañeros como ocho personas que pueden o no estar interesadas en cumplir el derecho. Para el autor, esa expresión coloca bajo sospecha a todo el Pleno sin aportar hechos concretos y revela una forma preocupante de entender la autoridad: identificar la interpretación propia con el derecho y tratar las diferencias como un problema de rectitud de los demás. Quien preside un tribunal colegiado, recuerda, dirige debates, tramita y turna asuntos y representa al Poder Judicial, pero las sentencias corresponden al conjunto. Por eso importa tanto si quien conduce favorece una deliberación rigurosa o agrava la confrontación entre quienes deben resolver.\n\nLa columna repasa varios episodios públicos para sostener esa preocupación. Menciona un video difundido en diciembre de 2023 en el que se le atribuyen insultos a una vecina, una sesión del 9 de noviembre de 2026 en la que reprochó al presidente Hugo Aguilar el orden de las intervenciones y sugirió presentar proyectos después de que se resolviera la sucesión, y otro momento, el 13 de agosto de 2026, en el que habló de una animadversión insana al retirar un proyecto. También recuerda el debate del 19 de enero de 2026 sobre un párrafo de su proyecto en la consulta a trámite 1/2025, cuando siete integrantes se apartaron de ese párrafo y seis pidieron suprimirlo. En esa discusión, Yasmín Esquivel subrayó que las decisiones de la Corte no deben representar la voluntad individual de quien presenta el proyecto. Para el autor, aceptar esa regla, incluso cuando incomoda, es una prueba básica para quien aspira a presidir el tribunal.\n\nEl texto conecta ese debate interno con un costo económico que ya se estaría sintiendo. Cita datos de Coparmex del 1 de octubre de 2026: entre 3,721 empresas afiliadas encuestadas, 67.8% reportó efectos negativos de la reforma judicial sobre sus decisiones de inversión o expansión y 28.8% dijo haber reducido o pospuesto proyectos. También menciona advertencias de la OCDE, que señaló que un Poder Judicial percibido como parcial puede desalentar la inversión, y del FMI, que pidió priorizar profesionalismo, independencia y rendición de cuentas. En ese entorno, una presidencia que aumentara la percepción de parcialidad podría llevar a aplazar proyectos, exigir mayores rendimientos para compensar la incertidumbre o buscar otro destino, con efectos sobre proveedores, trabajadores y familias.\n\nA ello se suma la credibilidad democrática. La columna recuerda que la participación en la elección de la Suprema Corte de 2025 fue de aproximadamente 13.02% y que en el Consejo General del INE se plantearon cuestionamientos sobre los acordeones y las irregularidades detectadas, aunque el Tribunal Electoral confirmó por mayoría la validez de la elección. Esa validez jurídica, sostiene el autor, no cierra la evaluación pública del desempeño: la legitimidad cotidiana exige demostrar imparcialidad y capacidad de proteger derechos. Al final, el texto aclara que la respuesta no debe ser una orden política para imponer o excluir a una persona, sino resolver la contradicción entre las normas de sucesión por los procedimientos constitucionales. Su conclusión es que el perfil de Batres resulta inconveniente porque México necesita una conducción que fortalezca la confianza y respete el desacuerdo, y que advertir el riesgo ahora es parte de defender el Estado de derecho."
   },
   {
     "title": "La Mañanera de la presidenta Claudia Sheinbaum hoy lunes 14 de diciembre",
@@ -19,7 +20,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 06:28",
     "image": "https://www.infobae.com/resizer/v2/3TIZ3MML6FB65LMXH32QWIRAMQ.png?auth=2f1c269686b58891e28a398fbbdfa3ca71e5f48bc3dd06e6afa817013b39a49f&smart=true&width=2752&height=1536",
     "title_en": "The Mañanera of President Claudia Sheinbaum today Monday, December 14",
-    "summary_en": "During his morning conference, the Mexican mandataria will provide information about the national situation and will answer questions from national and international press"
+    "summary_en": "During his morning conference, the Mexican mandataria will provide information about the national situation and will answer questions from national and international press",
+    "resumen": "La conferencia matutina de este lunes 14 de diciembre tuvo un giro particular: mientras la presidenta Claudia Sheinbaum se encuentra en Miami para asistir a la cumbre del G-20, en Palacio Nacional se presentaron los detalles de una reforma a los seguros de gastos médicos que busca blindar a las personas mayores de 60 años. La secretaria de Gobierno, Rosa Icela Rodríguez, informó del viaje presidencial y compartió la agenda del día, que incluye la participación en una plenaria sobre criterio económico y desregulación a las 9:00 horas y una reunión con el primer ministro de Irlanda, Micheál Martin. Rodríguez afirmó que la asistencia de Sheinbaum al G-20 es de suma importancia para presentar el Plan México ante líderes de otras naciones.\n\nEl tema central de la mañana, sin embargo, fue la salud y el bolsillo de los asegurados. Luisa María Alcalde, consejera jurídica del Ejecutivo Federal, explicó los alcances de la reforma a los seguros de gastos médicos. Uno de los puntos más relevantes es que las personas mayores de 60 años podrán iniciar un contrato con las aseguradoras, algo que atiende una de las quejas históricas de quienes buscan protección médica justo cuando más la necesitan. Además, por primera vez se establece con claridad en la ley qué es un seguro de gastos médicos: a cambio de una prima, cubre hospitalización, cirugías, honorarios médicos y medicinas.\n\nLa reforma también toca la libertad de elección del paciente. El asegurado podrá elegir médico y hospital dentro o fuera de la red de la aseguradora; si opta por un prestador fuera de la red, la compañía deberá pagar conforme a un tabulador con diferencias razonables y transparentes, algo que antes no estaba garantizado. Las aseguradoras ya no podrán condicionar ni presionar al usuario para que elija un médico u hospital específico. Y en caso de urgencia o riesgo de vida, el paciente podrá acudir a cualquier hospital o médico, y la aseguradora deberá pagar conforme a la cobertura contratada, incluso si el prestador no pertenece a su red.\n\nOtro cambio apunta a quién decide el tratamiento. El contralor médico deberá ser ratificado por la Secretaría de Salud y no podrá instruir, condicionar ni sustituir las decisiones clínicas del médico tratante: la decisión sobre el tratamiento corresponderá al doctor, no a la aseguradora. En materia de transparencia, las compañías deberán notificar con diez días de anticipación los cambios en su red de prestadores, ofrecer planes fuera de ella y explicar previamente las diferencias de costo a cargo del usuario, con el fin de evitar cobros sorpresivos. También se destacó que Ricardo Anaya, presidente de la Junta de Coordinación Política en la Cámara de Diputados, impulsó la reforma de seguros de gastos médicos.\n\nLa mañanera dejó además un apunte sobre el precio de los alimentos. Iván Escalante, procurador del Consumidor, explicó que las secretarías de Agricultura y Hacienda, junto con Profeco, están impulsando la conexión directa entre productoras y productores de jitomate y las cadenas comerciales, para que los precios sean accesibles para las familias. Así, entre la agenda internacional en Miami, la protección a los adultos mayores frente a las aseguradoras y el esfuerzo por abaratar el jitomate, la conferencia de este lunes combinó política exterior, salud y economía doméstica en una sola mañana."
   },
   {
     "title": "El puerto de Veracruz: la probabilidad de lluvia de este 14 de diciembre",
@@ -30,7 +32,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 06:16",
     "image": "https://www.infobae.com/resizer/v2/2DO77C63NRGUBHOPUUULZQZGJ4.png?auth=565b0e165d536f110ed8db2b5f544ac900602ddb4a0c728a9b0053dfe6c38230&smart=true&width=1920&height=1080",
     "title_en": "The port of Veracruz: the rain probability of this December 14",
-    "summary_en": "The town of Veracruz is characterized by its great historic and cultural value"
+    "summary_en": "The town of Veracruz is characterized by its great historic and cultural value",
+    "resumen": "Si vives en el puerto de Veracruz o planeas visitarlo este lunes 14 de diciembre, el pronóstico juega a tu favor: la probabilidad de lluvia antes del anochecer es del 0%. Se espera una temperatura máxima de 23 grados a lo largo de la tarde, vientos de aproximadamente 9 kilómetros por hora y una nubosidad del 56%. Es decir, un día mayormente nublado pero sin lluvia, de esos que permiten organizar actividades al aire libre, viajes y actos importantes con mayor seguridad, siempre que se consulte el pronóstico para prever posibles eventos adversos.\n\nEn Veracruz, anticiparse a las condiciones del clima no es un detalle menor. La nota subraya que resulta indispensable para sectores como el transporte marítimo y aéreo, que dependen del estado del tiempo para operar con eficacia y minimizar accidentes o retrasos ocasionados por fenómenos severos. En un puerto con actividad constante, saber si habrá lluvia, viento o nubosidad ayuda a planear desde la operación de embarcaciones hasta los traslados de quienes llegan o salen de la ciudad.\n\nEl contexto climático del puerto ayuda a entender el pronóstico. La ciudad de Veracruz, ubicada en la costa del Golfo de México, tiene un clima cálido y húmedo durante la mayor parte del año, con una temperatura promedio anual alrededor de los 25 grados centígrados y veranos muy calurosos que a menudo superan los 30 grados, especialmente entre mayo y agosto. La humedad alta es constante por la cercanía al mar, lo que potencia la sensación térmica y genera un ambiente tropical típico. Frente a ese patrón, una máxima de 23 grados se siente como un respiro fresco para los veracruzanos.\n\nLa temporada de lluvias se presenta principalmente entre junio y octubre, cuando las precipitaciones pueden ser intensas y frecuentes, con tormentas eléctricas y, en algunos años, fenómenos asociados a ciclones tropicales o huracanes que requieren medidas preventivas. En esa temporada la humedad relativa puede superar en ocasiones el 80%. En contraste, los meses de noviembre a febrero suelen ser más frescos debido a los frentes fríos conocidos como nortes, que generan vientos fuertes, descenso en la temperatura y marejadas en la costa, aunque las temperaturas rara vez bajan de los 15 grados. Este lunes, con viento moderado y sin lluvia, el puerto se ubica justo en ese tramo más amable del año.\n\nEl clima también marca el ritmo turístico de la ciudad. De acuerdo con la Secretaría de Turismo, los meses con mayor afluencia suelen coincidir con las temporadas vacacionales y algunas festividades: Semana Santa, entre marzo y abril, cuando llegan muchos turistas nacionales e internacionales atraídos por el clima cálido y las playas; julio y agosto, con las vacaciones de verano y atractivos como el Acuario de Veracruz, el fuerte de San Juan de Ulúa y el malecón a alta concurrencia; y febrero, con el Carnaval de Veracruz, considerado uno de los más destacados de México. Para este 14 de diciembre, el mensaje práctico es sencillo: nubosidad sin lluvia y una tarde templada para disfrutar el puerto."
   },
   {
     "title": "Metrobús hoy 14 de diciembre: estado del servicio en esta última hora",
@@ -41,7 +44,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 06:15",
     "image": "https://www.infobae.com/resizer/v2/NJ3VI4QENNGIDPD7NSOTJPPAAA.jpg?auth=7c08313e0e6fe0d1ee6b36adb4ed09ded8a46f44a6db66e2bd9f4e9a4b29c95c&smart=true&width=1920&height=1080",
     "title_en": "Metrobus today December 14: state of service at this last hour",
-    "summary_en": "It's the second most widely used means of mobility in Mexico City only after the Multidimensional Civil Transport System (CSC) Metro"
+    "summary_en": "It's the second most widely used means of mobility in Mexico City only after the Multidimensional Civil Transport System (CSC) Metro",
+    "resumen": "Si te mueves en Metrobús este lunes 14 de diciembre, conviene revisar el estado del servicio antes de salir, porque no todas las líneas operan con normalidad. De acuerdo con el reporte de la última hora, la Línea 1, que va de Indios Verdes a El Caminero, mantiene servicio regular y sin estaciones afectadas. Lo mismo ocurre con la Línea 4, que corre de San Lázaro a las terminales 1 y 2 del Aeropuerto Internacional de la Ciudad de México, con la Línea 5, de Río de los Remedios a Preparatoria 1, y con la Línea 6, que cubre de Villa de Aragón a El Rosario: todas reportan operación regular.\n\nLas afectaciones se concentran en tres líneas. En la Línea 2, que va de Tepalcates a Tacubaya, hay intervención en la estación Escandón. En la Línea 3, que corre de Tenayuca a Pueblo Santa Cruz Atoyac, la intervención es en la estación Goma. Y en la Línea 7, que va de Indios Verdes a Campo Marte, se reporta una manifestación con afectación en el tramo de París a Campo Marte, por lo que quienes viajan hacia esa zona deben prever retrasos o buscar alternativas. El reporte aclara que el estado de la Línea Emergente no es incluido por el Metrobús en esta actualización.\n\nEl contexto ayuda a dimensionar por qué estos avisos importan tanto. El Metrobús es el segundo medio de transporte más usado en la Ciudad de México, solo detrás del Sistema de Transporte Colectivo Metro, y de acuerdo con datos del Inegi mueve más de 22 millones de usuarios al año. Su red suma 125 kilómetros y 283 estaciones, la mayoría dentro del territorio capitalino y pocas en el Estado de México, con líneas que tienen número y color distintivos. Ante la alta demanda y los percances viales, el sistema implementó en su página oficial un apartado con actualizaciones del estado de servicio cada hora, señalando cortes en tramos o estaciones sin servicio.\n\nLa nota también recuerda los datos prácticos para los usuarios. El costo para subir al Metrobús es de 6 pesos sin importar la distancia, mientras que el trayecto de San Lázaro a la terminal 1 o 2 del aeropuerto en la Línea 4 cuesta 30 pesos. El servicio es gratuito para adultos mayores de 70 años, personas con discapacidad y niños menores de cinco años. Los transbordos son gratuitos siempre que se realicen dentro de las primeras dos horas de haber ingresado al sistema y con recorrido en una sola dirección. El pago se hace con la tarjeta de Movilidad Integrada, que puede adquirirse en las estaciones, o con billetera electrónica, tarjeta bancaria, tarjeta sin contacto y CoDi.\n\nEl horario de operación es de lunes a viernes de 4:30 a 24:00 horas, y los sábados, domingos y días festivos de 5:00 a 24:00 horas. El sistema, inaugurado en 2005, emplea autobuses articulados con capacidad aproximada de 160 pasajeros, biarticulados de 240, unidades de 60 pasajeros en la Línea 4 y autobuses de doble piso de 90 en la Línea 7. Para este lunes, el resumen útil es claro: la mayoría de las líneas opera con regularidad, pero Escandón, Goma y el tramo París-Campo Marte requieren paciencia y un plan alterno."
   },
   {
     "title": "El Partido Verde lo vuelve a hacer y se dobla ante Morena",
@@ -52,7 +56,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 06:14",
     "image": "https://www.eluniversal.com.mx/resizer/v2/JOGZSPDAWRCYZACBRTYSR2SSTY.jpg?auth=a3c583dd3646ee6cf988633cece53a6614d6048915c26910b2ff5e3f920bcb68&smart=true&width=500",
     "title_en": "The Green Party does it again and bends to Brunette",
-    "summary_en": "The Horseback"
+    "summary_en": "The Horseback",
+    "resumen": "El Partido Verde lo vuelve a hacer: esa es la frase con la que esta columna de opinión abre su crítica y resume su tesis, que el partido se dobla ante Morena una vez más. Se trata de un texto de opinión, no de una nota informativa, y su valor está en la lectura política que propone: la de un aliado que, a ojos del autor, termina cediendo frente al partido dominante en lugar de sostener una posición propia. Cuando una columna usa una expresión como doblarse, está señalando una relación de subordinación, y el lector debe tomarla como eso, una interpretación de los hechos y no como un hecho comprobado por sí mismo.\n\nPara entender el peso de esa crítica conviene recordar, como contexto general, el papel que el Partido Verde ha jugado en la política mexicana reciente como aliado electoral y legislativo de Morena. En una coalición, los partidos socios negocian candidaturas, posiciones y votaciones, y esa negociación siempre genera tensiones: cada aliado quiere conservar identidad y espacios, pero también necesita mantener la alianza que le da acceso al poder. Cuando un socio cede en una negociación visible, sus críticos lo leen como debilidad y sus defensores como pragmatismo. La columna se coloca claramente en la primera lectura, la de la cesión repetida.\n\nEl título mismo sugiere un patrón, no un episodio aislado. Decir que lo vuelve a hacer implica que, para el autor, ya hubo ocasiones anteriores en las que el Verde habría cedido ante Morena, y que esta nueva ocasión confirma una conducta. Ese tipo de argumento es común en la columna política: se toma un hecho reciente y se le da sentido dentro de una historia más larga de decisiones. El lector que quiera formarse su propio juicio debería contrastar esa lectura con los hechos concretos de la negociación de la que habla el texto y con la versión de los propios involucrados.\n\nTambién vale la pena notar lo que está en juego para un partido aliado. Si un socio de coalición aparece siempre cediendo, corre el riesgo de perder perfil propio ante los votantes, que podrían preguntarse para qué votar por él si al final decide Morena. Pero si rompe o endurece su posición, arriesga los espacios que la alianza le garantiza. Ese dilema entre identidad y supervivencia es el trasfondo de fondo de críticas como esta, y explica por qué cada cesión se vuelve noticia y materia de columna.\n\nEn resumen, esta pieza es una crítica de opinión que presenta al Partido Verde como un aliado que nuevamente se pliega ante Morena. Su fuerza está en la frase y en el patrón que denuncia; su límite, como el de toda columna, es que ofrece una interpretación. Lo recomendable es leerla completa en la fuente original, revisar los hechos que menciona y compararlos con otras versiones, para decidir si se trató de una cesión, de una negociación normal entre aliados o de una estrategia calculada. En política, como recuerda este debate, la diferencia entre doblarse y negociar suele estar en quién cuenta la historia."
   },
   {
     "title": "La 4T arrecia lucha por el poder",
@@ -63,7 +68,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 06:13",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/WBbCbsl6PbDBo1VciVQ00N2auhA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/WAHBODFYBZGVZGL7SSRFTFCVXU.jpg",
     "title_en": "The 4 R's fight for power",
-    "summary_en": "The issues related to the Governor of Nuevo León, Samuel García, and his statements against Rubén Rocha Moya have to be analysed as well as his denunciations about the management of public resources at the National Electoral Institute during Guadeloupe Taddei's management."
+    "summary_en": "The issues related to the Governor of Nuevo León, Samuel García, and his statements against Rubén Rocha Moya have to be analysed as well as his denunciations about the management of public resources at the National Electoral Institute during Guadeloupe Taddei's management.",
+    "resumen": "La lucha por el poder dentro de la 4T se arreciaría, y esta columna la analiza a partir de casos como el del gobernador de Nuevo León, Samuel García, los señalamientos contra Rubén Rocha Moya y el manejo de recursos públicos. Una lectura de opinión sobre las tensiones internas del oficialismo."
   },
   {
     "title": "“Antes de proyecto nocturno en Naucalli, va la rehabilitación”",
@@ -74,7 +80,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 06:12",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ZI53E2VYNFAYNJGRPHSB6I3LXY.jpg?auth=c1a2b37895d10685abbdfaa516fe445d1c1873a420eab074d7017d28ccfccc1e&smart=true&width=500",
     "title_en": "\"Before the Night Project at Naucalli, Rehab goes\"",
-    "summary_en": "Naucalpan authorities require that overnight activities at park are still up but there's still no clear deadline"
+    "summary_en": "Naucalpan authorities require that overnight activities at park are still up but there's still no clear deadline",
+    "resumen": "En Naucalpan, las autoridades precisaron que antes del proyecto nocturno en el parque Naucalli va la rehabilitación del espacio. Las actividades por las noches siguen en pie, pero todavía no hay un plazo definido para ponerlas en marcha."
   },
   {
     "title": "Lo más importante de este año es que conseguimos un equipo sólido: Joel Huiqui",
@@ -85,7 +92,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 06:02",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b1fdab48a248.png",
     "title_en": "The most important thing about this year is that we get a solid team: Joel Huiqui",
-    "summary_en": "Cruz Azul achieved three out of five potential titles in 2026, highlighting an unpublished MX League biampeonate and his coach emphasized his group unit as his main virtue."
+    "summary_en": "Cruz Azul achieved three out of five potential titles in 2026, highlighting an unpublished MX League biampeonate and his coach emphasized his group unit as his main virtue.",
+    "resumen": "Cruz Azul cerró el año con tres de cinco títulos posibles, incluido un bicampeonato inédito de Liga MX, y su entrenador Joel Huiqui lo resume así: lo más importante fue conseguir un equipo sólido. El técnico resaltó la unidad del grupo como la principal virtud de La Máquina."
   },
   {
     "title": "Descubre Asturias; la ruta indiana que une al Cantábrico con México",
@@ -96,7 +104,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 06:00",
     "image": "https://www.eluniversal.com.mx/resizer/v2/7JOSIXRB7NDV3HQWH7PWZK43JU.jpg?auth=9044d97556236d05e7ed31fc65f8a175cd3714e505f06cd1bc886a8e9d7e21d5&smart=true&width=500",
     "title_en": "Discover Asturias and the Indian route that links the Cantabric with Mexico",
-    "summary_en": "He tours the Indian route to Asturias: palaces, seaside peoples and the story that links the Cantabric with Mexico."
+    "summary_en": "He tours the Indian route to Asturias: palaces, seaside peoples and the story that links the Cantabric with Mexico.",
+    "resumen": "Palacetes, pueblos marineros y una historia que cruza el Atlántico: la ruta indiana de Asturias une el Cantábrico con México y guarda la huella de quienes emigraron y volvieron. Un recorrido para descubrir ese vínculo entre dos orillas."
   },
   {
     "title": "¿Contingencia ambiental en CDMX? Esta es la calidad del aire del 14 de diciembre",
@@ -107,7 +116,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 05:46",
     "image": "https://www.infobae.com/resizer/v2/WB4DFAYFVZFQVHODJREOYGEDOQ.jpg?auth=1e9c57a09e9407aeacdb0f55c7fc3719f7945f5b2cf019803bcbcc7060ea1108&smart=true&width=1456&height=816",
     "title_en": "Environmental Contingency at CDMX? That's the air quality of December 14.",
-    "summary_en": "Each day and at every hour, the Atmospheric Monitoring Board publishes the state of the environment in the capital and conurban area of the Edomex. That's the 3: 00 report."
+    "summary_en": "Each day and at every hour, the Atmospheric Monitoring Board publishes the state of the environment in the capital and conurban area of the Edomex. That's the 3: 00 report.",
+    "resumen": "¿Habrá contingencia ambiental en la Ciudad de México este 14 de diciembre? La Dirección de Monitoreo Atmosférico publica cada hora el estado del ambiente en la capital y la zona conurbada del Estado de México, con el reporte de las 05:00 como referencia para saber cómo amaneció el aire."
   },
   {
     "title": "Duarte: ¿hospitalizado o escondido y operando?",
@@ -118,7 +128,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 05:45",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/MdafWbfxA8QPIJ6k-OjJQ1aS70s=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/HGGSHBWTQFDDRG6QMN2S7SRNQM.jpg",
     "title_en": "Duarte: hospitalized or hidden and operating?",
-    "summary_en": "Do not rule out the possibility that, rather than go to care for an evil, you have been looking for a safeguard that would remove reflection and at the same time allow you to continue to operate in the politics of the State of Mexico after the blow to Michelle Núñez and other worldly officials."
+    "summary_en": "Do not rule out the possibility that, rather than go to care for an evil, you have been looking for a safeguard that would remove reflection and at the same time allow you to continue to operate in the politics of the State of Mexico after the blow to Michelle Núñez and other worldly officials.",
+    "resumen": "¿Hospitalizado o escondido y operando? Esta columna plantea que Duarte, más que haberse atendido un mal, pudo haber buscado un resguardo que le quitara reflectores y le permitiera seguir operando en la política del estado. Una duda que el texto deja abierta."
   },
   {
     "title": "Argentina aprueba la importación de vehículos mexicanos sin arancel",
@@ -129,7 +140,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 05:31",
     "image": "https://www.eluniversal.com.mx/resizer/v2/PNYDH4PGZVH57OBCTUNAELLGDE.jpg?auth=89ea5ea9cf8dae09cca49f0d4da96c13620a4f41ac9e0ec86facd986b4348b9d&smart=true&width=500",
     "title_en": "Argentina approves importation of Mexican vehicles without a tariff",
-    "summary_en": "Temporary agreement signed for 3 thousand 700 units to get into that country"
+    "summary_en": "Temporary agreement signed for 3 thousand 700 units to get into that country",
+    "resumen": "Argentina aprobó la importación de vehículos mexicanos sin arancel mediante un acuerdo temporal que permitirá el ingreso de 3 mil 700 unidades a ese país. Una puerta que se abre para la industria automotriz de México en el mercado argentino."
   },
   {
     "title": "Museo Diario de Yucatán: articulistas emprenden un viaje por más de 100 años de historia",
@@ -140,7 +152,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 05:30",
     "image": "",
     "title_en": "Yucatan Diary Museum: Artists undertake a journey for more than 100 years of history",
-    "summary_en": "MÉRID.- A linotype that still works, pages of old editions and even a wooden table that remained in memory for 30 years surprised the artists Edgardo Arredondo Gómez and Herminio José Piña Valladares while they visited the Diario Museum of Yucatan (MUDY). The commentators went through the different halls with them..."
+    "summary_en": "MÉRID.- A linotype that still works, pages of old editions and even a wooden table that remained in memory for 30 years surprised the artists Edgardo Arredondo Gómez and Herminio José Piña Valladares while they visited the Diario Museum of Yucatan (MUDY). The commentators went through the different halls with them...",
+    "resumen": "Un linotipo que aún funciona, páginas de antiguas ediciones y una mesa de madera guardada en la memoria por 30 años sorprendieron a los articulistas Edgardo Arredondo Gómez y compañía en el Museo Diario de Yucatán, en Mérida. Un viaje por más de 100 años de historia del periodismo yucateco."
   },
   {
     "title": "Millonarios contratos de salud en Yucatán a empresa con oscuros antecedentes",
@@ -151,7 +164,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 05:30",
     "image": "",
     "title_en": "Millions of health contracts in Yucatan to company with dark background",
-    "summary_en": "A company with a history of irregularities in other states, linked with a former Brunette counsellor in the centre of the country, has been awarded contracts with more than 190 million pesos for the supply of medicines, surgical tools and specialized services at public hospitals in Yucatan. It's about Santek Health, S.A. de C.V., a..."
+    "summary_en": "A company with a history of irregularities in other states, linked with a former Brunette counsellor in the centre of the country, has been awarded contracts with more than 190 million pesos for the supply of medicines, surgical tools and specialized services at public hospitals in Yucatan. It's about Santek Health, S.A. de C.V., a...",
+    "resumen": "Una empresa con antecedentes de irregularidades en otros estados, vinculada con un exconsejero de Morena en el centro del país, habría obtenido contratos de salud en Yucatán por más de 190 millones de pesos. La investigación pone la lupa sobre cómo se entregaron esos recursos."
   },
   {
     "title": "Cruz Azul bicampeón: sigue las reacciones y los festejos en vivo tras la final de la Liga MX",
@@ -175,7 +189,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 05:19",
     "image": "https://www.infobae.com/resizer/v2/4BIB43ZLJRFADBLJPKA4FYM4Y4.png?auth=1b95923dd8eee23591cfe076c1f8f4c059316c64e14a1792ad501bc2af3ac4c4&smart=true&width=657&height=391",
     "title_en": "_",
-    "summary_en": "Keep up with real-time information about occurring in the Valle de México"
+    "summary_en": "Keep up with real-time information about occurring in the Valle de México",
+    "resumen": "Bloqueos, accidentes y manifestaciones marcan la jornada de este lunes 14 de diciembre en el Valle de México. La cobertura en vivo sigue minuto a minuto lo que ocurre en las calles para que puedas planear tus traslados."
   },
   {
     "title": "¿Cuál es el precio de la gasolina hoy lunes 14 de diciembre en Nuevo León?",
@@ -186,7 +201,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 05:17",
     "image": "https://www.infobae.com/resizer/v2/HAGRJXU5YJFRHJTUKOO3SXEUAU.jpg?auth=611deb3d672514101c91b67ee35d380161841759da01a480cf7cbcee3431172d&smart=true&width=1920&height=1080",
     "title_en": "What's the price of gasoline today Monday, December 14 in Nuevo León?",
-    "summary_en": "The National Energy Commission (NEC) is the body charged with daily information about the cost of fuel in the country"
+    "summary_en": "The National Energy Commission (NEC) is the body charged with daily information about the cost of fuel in the country",
+    "resumen": "La Comisión Nacional de Energía informa todos los días el costo de los carburantes en el país, y este lunes 14 de diciembre toca revisar cuánto cuesta la gasolina en Nuevo León. Un dato clave para el bolsillo de los automovilistas regios."
   },
   {
     "title": "Cae 40% inversión en autos y se triplica en cómputo",
@@ -197,7 +213,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 05:16",
     "image": "https://www.eluniversal.com.mx/resizer/v2/YKV3AVJLPVHLJNOYWEG6YYLWEM.jpg?auth=2c7cbebbfdfbf24abd20ff9ef8ff4bf600d95e11a8a52ae11567e9aec79ca325&smart=true&width=500",
     "title_en": "Falling 40% investment in cars and tripled in computation",
-    "summary_en": "U.S. protectionism transformed capital flows to Mexico, say entrepreneurs, and increased data centers are transitory and generate fewer jobs, say analysts"
+    "summary_en": "U.S. protectionism transformed capital flows to Mexico, say entrepreneurs, and increased data centers are transitory and generate fewer jobs, say analysts",
+    "resumen": "La inversión en autos cayó 40% mientras la de cómputo se triplicó, un giro que empresarios atribuyen al proteccionismo de Estados Unidos. Señalan además que el auge de los centros de datos es transitorio y genera menos puestos de trabajo de lo que parece."
   },
   {
     "title": "¿Cuál es el precio de la gasolina hoy lunes 14 de diciembre en Puebla?",
@@ -208,7 +225,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 05:16",
     "image": "https://www.infobae.com/resizer/v2/VX5JKAU7EZD6JJMPC5XYN2OCGU.jpg?auth=739b0f8a470ca061792b04861ddebdd6a126070bcacec65f1c90b609ff4b98a6&smart=true&width=1920&height=1080",
     "title_en": "What's the price of gasoline today Monday, December 14 in Puebla?",
-    "summary_en": "The National Commission for Energy (NEC) is the body charged with daily information about fuel prices in the country"
+    "summary_en": "The National Commission for Energy (NEC) is the body charged with daily information about fuel prices in the country",
+    "resumen": "Como cada día, la Comisión Nacional de Energía da a conocer el costo de los carburantes, y este lunes 14 de diciembre la pregunta es cuánto cuesta la gasolina en Puebla. Revisa el precio antes de cargar el tanque."
   },
   {
     "title": "Perfilan continuidad en 7 de 8 alcaldías de la CDMX",
@@ -245,7 +263,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 05:12",
     "image": "https://www.infobae.com/resizer/v2/XNSY2754CBD7ZKQW4QNLLHE6ZA.jpg?auth=bc4522703540152cddb127aed3fb1e3bec920d56c4d4d6d8b87159b8b57edb3e&smart=true&width=1280&height=720",
     "title_en": "What's going on at Metro and Metrobus today, December 14?",
-    "summary_en": "Information and update of public transport service in the capital this Monday live minute to minute"
+    "summary_en": "Information and update of public transport service in the capital this Monday live minute to minute",
+    "resumen": "Metro y Metrobús arrancan este lunes 14 de diciembre con información en vivo, minuto a minuto, sobre el estado del servicio de transporte público en la capital. Lo que necesitas saber antes de salir de casa."
   },
   {
     "title": "Así fue la vez que Kiss recibió la Llave de la Ciudad de Toluca en su despedida de México",
@@ -256,7 +275,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 05:09",
     "image": "https://www.infobae.com/resizer/v2/52T4FMREXJFKRJBOTGUWI6H2IQ.jpg?auth=e759773ffc3a31107cb63dcff548ea1e20552df39f23e7ceedd4cfea4cd80458&smart=true&width=1920&height=1080",
     "title_en": "That's how it was the time that Kiss received the Key from the town of Toluca at his farewell from Mexico.",
-    "summary_en": "The American hard rock band was declared 'Distinguished Visitor' four days before the then mayor gave him the City Key"
+    "summary_en": "The American hard rock band was declared 'Distinguished Visitor' four days before the then mayor gave him the City Key",
+    "resumen": "Cuatro días después de ser declarada Visitante Distinguida, la banda Kiss recibió la Llave de la Ciudad de Toluca en su despedida de México. Así fue aquella visita de la legendaria banda estadounidense de hard rock."
   },
   {
     "title": "Fans de Santos Bravos se quejan de OCESA por precios elevados de boletos y paquetes VIP en México",
@@ -267,7 +287,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 05:08",
     "image": "https://www.infobae.com/resizer/v2/JWTL3LONYZCG7FE77ZUXY4LYPI.png?auth=2fadfaac0776085a2ebd8160364955729a95e424dbf23e64bffc0448b2f66c4a&smart=true&width=1678&height=937",
     "title_en": "Fan de Santos Braves complain about OCESA for high prices of tickets and VIP packages in Mexico",
-    "summary_en": "The claim arises at an hour after the sale of tickets begins"
+    "summary_en": "The claim arises at an hour after the sale of tickets begins",
+    "resumen": "A horas de que comience la venta de boletos, fans de Santos Bravos se quejan de OCESA por los precios elevados de las entradas y los paquetes VIP en México. El reclamo crece en redes sociales."
   },
   {
     "title": "América busca el pase a la final de la Liga Femenil MX; Pumas sueña con otra hazaña",
@@ -278,7 +299,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 05:00",
     "image": "https://www.eluniversal.com.mx/resizer/v2/G4C24YTUM5C6XH4XA6PVDYYKLM.jpg?auth=f5bfa02e50c1c4f788477e362e01c38b171ac5c04e30216eb92bf806bc8f8a5e&smart=true&width=500",
     "title_en": "America looks for a pass to the end of MX Women's League and dreams with another goal",
-    "summary_en": "The champion team goes through the pass to the final, in front of some pines looking for another feat."
+    "summary_en": "The champion team goes through the pass to the final, in front of some pines looking for another feat.",
+    "resumen": "El América, equipo campeón, va por el pase a la final de la Liga Femenil MX, mientras Pumas sueña con otra hazaña frente a las azulcremas. Una semifinal con todo en juego para ambos equipos."
   },
   {
     "title": "La resolución de la 301 es un arma de negociación",
@@ -289,7 +311,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 05:00",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/giA1Ajc8WReyE40jwi8SadC4W30=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/DHARCS2X3ZBQLAOKCJHTCXOHTI.jpg",
     "title_en": "The 301 resolution is a negotiating weapon",
-    "summary_en": "In March, HRR opened 16 simultaneous investigations into economies from China and the European Union to Vietnam, Japan and Mexico. On November 25, she decided 14 and published to each of them, on the same day, the diagnosis and the proposed tariff. Mexico and Norway have been put out."
+    "summary_en": "In March, HRR opened 16 simultaneous investigations into economies from China and the European Union to Vietnam, Japan and Mexico. On November 25, she decided 14 and published to each of them, on the same day, the diagnosis and the proposed tariff. Mexico and Norway have been put out.",
+    "resumen": "En marzo, el USTR abrió 16 investigaciones simultáneas a economías como China, la Unión Europea, Vietnam, Japón y México, y el 25 de noviembre resolvió 14 de ellas. Esta columna sostiene que la resolución de la Sección 301 es, en realidad, un arma de negociación."
   },
   {
     "title": "Miles visitan el Zócalo para disfrutar la decoración navideña",
@@ -300,7 +323,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 04:56",
     "image": "https://www.eluniversal.com.mx/resizer/v2/AURDFADD5RETTODYL3YQXQA4YU.jpg?auth=de8b36c65721a35296216061e608dd1ffe9e26f085c2e567e2109225f341a74a&smart=true&width=500",
     "title_en": "Thousands visit Zócalo to enjoy Christmas décor",
-    "summary_en": "Although the 2026 Winter lights festival has not been opened, passeants take advantage and take photos with birth and pineatas"
+    "summary_en": "Although the 2026 Winter lights festival has not been opened, passeants take advantage and take photos with birth and pineatas",
+    "resumen": "Aunque el festival Luces de Invierno 2026 aún no ha sido inaugurado, miles de paseantes ya visitan el Zócalo para disfrutar la decoración navideña y tomarse fotos con el nacimiento y las piñatas. El centro de la capital ya huele a Navidad."
   },
   {
     "title": "Estados Unidos amenaza con nuevos aranceles a productos mexicanos",
@@ -311,7 +335,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 04:55",
     "image": "",
     "title_en": "U.S. Threat with New Tariffs to Mexican Products",
-    "summary_en": "The U.S. opens up the possibility of charges"
+    "summary_en": "The U.S. opens up the possibility of charges",
+    "resumen": "Estados Unidos abrió la posibilidad de imponer nuevos gravámenes a productos mexicanos, una amenaza arancelaria que vuelve a poner en alerta a los exportadores del país."
   },
   {
     "title": "Culpa EU a México de sobrecapacidad antes del G20",
@@ -322,7 +347,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 04:47",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/nwSS63td8rLQmef9G1d8WbMBAlE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OFGJL4JUTNFHROHK5KT4KVGIZM.png",
     "title_en": "Culpates US to Mexico of Overapacity before G20",
-    "summary_en": "The Trump administration aims to impose new tariffs on 14 countries."
+    "summary_en": "The Trump administration aims to impose new tariffs on 14 countries.",
+    "resumen": "Antes del G20, la administración Trump culpa a México de sobrecapacidad y busca imponer nuevos aranceles a 14 países. Un frente comercial que se calienta justo cuando los líderes se reúnen."
   },
   {
     "title": "Vivienda vertical en Yucatán: los retos de vivir en departamentos",
@@ -437,7 +463,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 03:50",
     "image": "",
     "title_en": "Editorial: Brazil: fiscal example",
-    "summary_en": "The Brazil Congress passed a new five percent tax on big tech multinationals, known as big techics. The levy will apply to companies with a global income of more than $800 million (about 16 billion pesos) with more than 100 million reais (345 million pesos) in that country. The..."
+    "summary_en": "The Brazil Congress passed a new five percent tax on big tech multinationals, known as big techics. The levy will apply to companies with a global income of more than $800 million (about 16 billion pesos) with more than 100 million reais (345 million pesos) in that country. The...",
+    "resumen": "El Congreso de Brasil aprobó un nuevo impuesto de cinco por ciento a las grandes multinacionales de tecnología, las llamadas big techs, que se aplicará a las empresas con ingresos mundiales elevados. Este editorial lo presenta como un ejemplo fiscal a seguir."
   },
   {
     "title": "Avanza en San Lázaro prohibición a bodas entre menores o con un adulto",
@@ -448,7 +475,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 03:50",
     "image": "",
     "title_en": "Progress in San Lazaro Prohibition of weddings with or with an adult",
-    "summary_en": "The Constitutional Points Commission of the Chamber of Deputies adopted a reform to include from article 4 of the Constitution to prohibit marriages between minors or with an adult as well as to prevent forced cohabitation of children and adolescents, and even to force them to join and live with them constantly and with them as an equal person with them."
+    "summary_en": "The Constitutional Points Commission of the Chamber of Deputies adopted a reform to include from article 4 of the Constitution to prohibit marriages between minors or with an adult as well as to prevent forced cohabitation of children and adolescents, and even to force them to join and live with them constantly and with them as an equal person with them.",
+    "resumen": "La Comisión de Puntos Constitucionales de la Cámara de Diputados aprobó una reforma para prohibir desde el artículo cuarto de la Constitución los matrimonios entre menores de edad o con una persona adulta. El avance en San Lázaro busca cerrar la puerta a las bodas infantiles."
   },
   {
     "title": "Bernardo Bátiz V.: El tercer poder y el arte",
@@ -459,7 +487,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 03:50",
     "image": "",
     "title_en": "Bernardo Bátiz V.: The third power and art",
-    "summary_en": "From high school, with respect to civismo, at least at my time, we have learned that the people of Mexico have been exercising their popular sovereignty in a representative democracy, as is our own, through the three branches of power, the executive, the legislature and one more, that are always mentioned in third place, the judiciary. Last and least known, his..."
+    "summary_en": "From high school, with respect to civismo, at least at my time, we have learned that the people of Mexico have been exercising their popular sovereignty in a representative democracy, as is our own, through the three branches of power, the executive, the legislature and one more, that are always mentioned in third place, the judiciary. Last and least known, his...",
+    "resumen": "Desde la secundaria, en la materia de Civismo, aprendimos que el pueblo de México ejerce su soberanía popular en una democracia representativa. Con esa memoria arranca esta columna de Bernardo Bátiz V. sobre el tercer poder y el arte."
   },
   {
     "title": "Mariana Rodríguez inicia precampaña por la candidatura al gobierno de NL",
@@ -470,7 +499,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 03:50",
     "image": "",
     "title_en": "Mariana Rodriguez Begins Protest for NL's Retirement to Government",
-    "summary_en": "Salinas Victoria, NL., Between his statements against her husband, state president Samuel García, after the Federation's Supreme Audit (ASF) requested the FIU to block his bank accounts for alleged triangulations of public resources, yesterday Mariana Rodriguez Cantú tipped his campaign by..."
+    "summary_en": "Salinas Victoria, NL., Between his statements against her husband, state president Samuel García, after the Federation's Supreme Audit (ASF) requested the FIU to block his bank accounts for alleged triangulations of public resources, yesterday Mariana Rodriguez Cantú tipped his campaign by...",
+    "resumen": "En Salinas Victoria, Nuevo León, Mariana Rodríguez inició su precampaña por la candidatura al gobierno del estado, entre señalamientos contra su esposo, el mandatario Samuel García, luego de que la Auditoría Superior de la Federación solicitara a la Unidad de Inteligencia Financiera información. Una contienda que arranca bajo la lupa."
   },
   {
     "title": "Personas con ceguera no logran laborar en empresas a pesar de estar capacitadas",
@@ -481,7 +511,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 03:50",
     "image": "",
     "title_en": "People with blindness have been unable to work at companies while trained",
-    "summary_en": "In his relentless fight to get better, be autonomous and get into work, youth and adults with some visual disabilities travel from all over Mexico to the National School for Blind Lices. Ignacio Trigueros. That's where they can finish their basic education, learn how to read at Braille, count, sew, cook and move by themselves. Nevertheless, everything..."
+    "summary_en": "In his relentless fight to get better, be autonomous and get into work, youth and adults with some visual disabilities travel from all over Mexico to the National School for Blind Lices. Ignacio Trigueros. That's where they can finish their basic education, learn how to read at Braille, count, sew, cook and move by themselves. Nevertheless, everything...",
+    "resumen": "Jóvenes y adultos con discapacidad visual viajan de todo México a la Escuela Nacional para Ciegos en busca de autonomía e inserción laboral, pero al salir se topan con empresas que no los contratan pese a estar capacitados. Una barrera que persiste."
   },
   {
     "title": "Arriba la presidenta Sheinbaum a la Cumbre del G-20 en Miami",
@@ -492,7 +523,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 03:50",
     "image": "",
     "title_en": "President Sheinbaum up to the G-20 Summit in Miami",
-    "summary_en": "Miami. At the Group of 20 (G-20) summit we \"come to represent the people of Mexico and our nation with dignity and to uphold our international policy principles and to always seek, as we have to do, best relations with the United States,\" stated President Claudia Sheinbaum at the start of her third official visit to..."
+    "summary_en": "Miami. At the Group of 20 (G-20) summit we \"come to represent the people of Mexico and our nation with dignity and to uphold our international policy principles and to always seek, as we have to do, best relations with the United States,\" stated President Claudia Sheinbaum at the start of her third official visit to...",
+    "resumen": "La presidenta Claudia Sheinbaum arribó a Miami para la Cumbre del Grupo de los 20, donde, dijo, viene a representar dignamente al pueblo de México y a defender los principios de política internacional del país. La agenda incluye la presentación del Plan México."
   },
   {
     "title": "Dólar débil, uno de los pronósticos más errados este 2026",
@@ -503,7 +535,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 03:50",
     "image": "",
     "title_en": "Weak dollars, one of the most bad forecasts this 2026",
-    "summary_en": "The weak dollar this 2026 was one of the most bad forecasts from investors at the start of the year. That's how the U.S., Mexico's leading commercial partner,'s been showing historic economic growth amidst an artificial intelligence boom."
+    "summary_en": "The weak dollar this 2026 was one of the most bad forecasts from investors at the start of the year. That's how the U.S., Mexico's leading commercial partner,'s been showing historic economic growth amidst an artificial intelligence boom.",
+    "resumen": "El dólar débil fue una de las previsiones más equivocadas de este 2026 para los inversionistas: Estados Unidos, principal socio comercial de México, registra un comportamiento distinto al esperado. Un pronóstico fallido que movió los mercados."
   },
   {
     "title": "Contratistas y choferes exigen a la Federación pagos por obra ferroviaria en Nogales, Sonora",
@@ -514,7 +547,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 03:50",
     "image": "",
     "title_en": "Building contractors and drivers demand from Federation payments for railway works at Nogales, Sonora",
-    "summary_en": "Nogales, Son., personnel of contractors, independent carriers, heavy machinery operators of the Nogales- Imuris railway project have blocked yesterday four hours the federal highway Mexico 15, at the entrance south of Nogales, to demand that the federal government pay at least 3 billion pesos for jobs performed in this area..."
+    "summary_en": "Nogales, Son., personnel of contractors, independent carriers, heavy machinery operators of the Nogales- Imuris railway project have blocked yesterday four hours the federal highway Mexico 15, at the entrance south of Nogales, to demand that the federal government pay at least 3 billion pesos for jobs performed in this area...",
+    "resumen": "Personal de empresas contratistas, transportistas independientes y operadores de maquinaria pesada del proyecto ferroviario Nogales-Ímuris bloquearon por cuatro horas la carretera federal en Nogales, Sonora. Exigen a la Federación los pagos por la obra ferroviaria."
   },
   {
     "title": "Cruz Azul repite la gloria",
@@ -525,7 +559,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 03:50",
     "image": "",
     "title_en": "Blue Cross repeats glory",
-    "summary_en": "Zapopan, Jal., Cruz Azul, the team founded by workers of a concrete factory, once again reached the summit of Mexican football and dedicated itself to his first bicampion since the 1979-80 season. To embroiard his star 11, at an end that was extended to the definition from the prison manchon - with global tipstick (3-3) in 90 minutes..."
+    "summary_en": "Zapopan, Jal., Cruz Azul, the team founded by workers of a concrete factory, once again reached the summit of Mexican football and dedicated itself to his first bicampion since the 1979-80 season. To embroiard his star 11, at an end that was extended to the definition from the prison manchon - with global tipstick (3-3) in 90 minutes...",
+    "resumen": "Zapopan fue testigo de otra noche de gloria: Cruz Azul, el equipo fundado por trabajadores de una fábrica de cemento, se consagró bicampeón del futbol mexicano por primera vez desde la temporada 1979-80. La Máquina repite en lo más alto."
   },
   {
     "title": "El país no subsidia las ventas al exterior: CCE",
@@ -536,7 +571,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 03:50",
     "image": "",
     "title_en": "The country does not suspend sales abroad: CDC",
-    "summary_en": "The Business Coordination Board (CDC) expressed its disagreement with the findings of the research conducted by the Office of the U.S. Commercial Representative (ICTR), which argues that Mexico's policies generate an excess production capacity and leave the country exposed to commercial sanctions."
+    "summary_en": "The Business Coordination Board (CDC) expressed its disagreement with the findings of the research conducted by the Office of the U.S. Commercial Representative (ICTR), which argues that Mexico's policies generate an excess production capacity and leave the country exposed to commercial sanctions.",
+    "resumen": "El Consejo Coordinador Empresarial manifestó su desacuerdo con las conclusiones de la investigación de la Oficina del Representante Comercial de Estados Unidos y sostiene que México no subsidia las ventas al exterior. La defensa empresarial frente a la presión comercial."
   },
   {
     "title": "En Valle de Bravo, operativo contra la extorsión a comercios",
@@ -547,7 +583,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 03:50",
     "image": "",
     "title_en": "In Valle de Bravo, an anti-extortion operation for businesses",
-    "summary_en": "Valle de Bravo, Méx, La Secretaria de Seguridad del Estados de México, with the support of the federal forces that have been deployed for a week in this southern town of Mexico, undertook an operation aimed at receiving complaints and complaints from traders about extortion from them."
+    "summary_en": "Valle de Bravo, Méx, La Secretaria de Seguridad del Estados de México, with the support of the federal forces that have been deployed for a week in this southern town of Mexico, undertook an operation aimed at receiving complaints and complaints from traders about extortion from them.",
+    "resumen": "En Valle de Bravo, Estado de México, un operativo contra la extorsión a comercios se desplegó con respaldo de fuerzas federales llegadas desde hace una semana al municipio del sur mexiquense. La respuesta oficial ante un delito que golpea a los negocios locales."
   },
   {
     "title": "Corresponde a la Corte resolver contradicción sobre su titular: Mier",
@@ -558,7 +595,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 03:50",
     "image": "",
     "title_en": "It's up to the Court to resolve contradiction about its incumbent: Mier",
-    "summary_en": "Referring to the constitutional contradiction for the appointment of the next incumbent of the Supreme Court of Justice of the Nation (SCJN), Ignacio Mier (Morena) said that whoever had the responsibility to interpret the Magna Charter was the highest court."
+    "summary_en": "Referring to the constitutional contradiction for the appointment of the next incumbent of the Supreme Court of Justice of the Nation (SCJN), Ignacio Mier (Morena) said that whoever had the responsibility to interpret the Magna Charter was the highest court.",
+    "resumen": "Ignacio Mier, de Morena, sostuvo que corresponde a la Suprema Corte resolver la contradicción constitucional sobre el nombramiento de su próximo titular. El debate sobre la sucesión en el máximo tribunal sigue abierto."
   },
   {
     "title": "Critica EU añejo rezago salarial; admite avances a partir de 2019",
@@ -569,7 +607,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 03:50",
     "image": "",
     "title_en": "Review of the EU's retirement pay lag and acceptance of progress from 2019 onwards",
-    "summary_en": "The U.S. claims that Mexican administrations have held for decades the minimum wage to attract investment and to support exports but that the increases applied since 2019 by Andrés Manuel López Obrador and Claudia Sheinbaum represent a \"welcome shift of direction.\""
+    "summary_en": "The U.S. claims that Mexican administrations have held for decades the minimum wage to attract investment and to support exports but that the increases applied since 2019 by Andrés Manuel López Obrador and Claudia Sheinbaum represent a \"welcome shift of direction.\"",
+    "resumen": "Estados Unidos sostiene que las administraciones mexicanas anteriores a 2018 contuvieron durante décadas el salario mínimo para atraer inversión y apuntalar las exportaciones, aunque admite avances a partir de 2019. Una crítica al rezago salarial histórico de México."
   },
   {
     "title": "Vinculan a proceso a ex mando policial de Mexicali, acusado de desaparición forzada",
@@ -580,7 +619,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 03:50",
     "image": "",
     "title_en": "Reunited with former police command of Mexicali accused of enforced disappearance",
-    "summary_en": "Mexicali, BC., The monitoring judge María de Jesús Acosta Sumaran linked to prosecution Pedro Ariel N former director of public security of Mexicali, for the crime of enforced disappearance but rejected the charges of car theft and criminal association that the General Prosecutor's Office of Baja California (FGECC) sought were charged with."
+    "summary_en": "Mexicali, BC., The monitoring judge María de Jesús Acosta Sumaran linked to prosecution Pedro Ariel N former director of public security of Mexicali, for the crime of enforced disappearance but rejected the charges of car theft and criminal association that the General Prosecutor's Office of Baja California (FGECC) sought were charged with.",
+    "resumen": "La jueza de control María de Jesús Acosta Sumarán vinculó a proceso a Pedro Ariel N, exdirector de Seguridad Pública municipal de Mexicali, acusado de desaparición forzada. El exmando policial enfrentará el proceso penal."
   },
   {
     "title": "Pide SRE cooperación a Rusia y Ucrania contra reclutamiento engañoso",
@@ -591,7 +631,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 03:50",
     "image": "",
     "title_en": "Requests SRE cooperation with Russia and Ukraine against misleading recruitment",
-    "summary_en": "Foreign Minister Roberto Velasco Alvarez met separately with ambassadors to Mexico from Ukraine, Serhii Pomoreltsev and Russia, Nikoláy V. Sofínskiy, to whom he called for cooperation to prevent the recruitment of Mexicans through deceits to fight the war between them."
+    "summary_en": "Foreign Minister Roberto Velasco Alvarez met separately with ambassadors to Mexico from Ukraine, Serhii Pomoreltsev and Russia, Nikoláy V. Sofínskiy, to whom he called for cooperation to prevent the recruitment of Mexicans through deceits to fight the war between them.",
+    "resumen": "El canciller Roberto Velasco Álvarez se reunió por separado con los embajadores en México de Ucrania, Serhii Pohoreltsev, y de Rusia, Nikoláy V. Sofínskiy, para pedir cooperación contra el reclutamiento engañoso de mexicanos. La diplomacia mexicana busca proteger a sus connacionales."
   },
   {
     "title": "ONG de EU salen en defensa del juez Sigales",
