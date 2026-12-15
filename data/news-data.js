@@ -8,7 +8,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 18:35",
     "image": "https://www.eluniversal.com.mx/resizer/v2/IG6Q4IR7YNHL5KYJU6YK3VR6AM.jpg?auth=45e6ca63cb75093f0e7f4f9fd3195159b30ed80275f03c50c6716c4b9f6a76d2&smart=true&width=500",
     "title_en": "Sheinbaum cold front alert number 12, with heavy rain projected in at least seven states",
-    "summary_en": "Through her X account, the president referred to climate conditions"
+    "summary_en": "Through her X account, the president referred to climate conditions",
+    "resumen": "Cuando el invierno se anuncia desde la más alta tribuna del país, conviene prestar atención. La presidenta Claudia Sheinbaum alertó por la llegada del frente frío número 12 y por el pronóstico de lluvias intensas en al menos siete estados, un aviso que compartió a través de su cuenta de X al referirse a las afectaciones que pueden derivarse de estas condiciones climáticas. Que el mensaje venga de la propia mandataria no es un detalle menor: subraya que no se trata de un simple descenso de temperatura para sacar la chamarra, sino de un fenómeno capaz de alterar la vida cotidiana en varias regiones al mismo tiempo, desde los traslados y las actividades al aire libre hasta la seguridad de comunidades expuestas a crecidas, encharcamientos o deslaves. En un país tan diverso en geografía y climas como México, una misma masa de aire frío puede sentirse de maneras muy distintas según la altitud, la cercanía al mar y la infraestructura de cada lugar, y por eso los avisos oficiales buscan que la población no baje la guardia aunque en su ciudad el cielo parezca, por momentos, tranquilo.\n\nEn términos generales, los frentes fríos son el pan de cada temporada invernal en México: masas de aire polar que descienden desde el norte, empujan el aire cálido y, al encontrarse con humedad, pueden provocar nubosidad, lluvias, vientos fuertes y caídas marcadas de temperatura. Su numeración, como en este caso el número 12, forma parte de la manera en que las autoridades meteorológicas llevan el registro de la temporada, que suele extenderse durante los meses más fríos del año. No todos los frentes dejan los mismos efectos ni todos traen lluvia; algunos solo enfrían las mañanas y otros, como el que ahora se anuncia, combinan el frío con precipitaciones intensas, que es precisamente la mezcla que más preocupa a protección civil. La lluvia intensa en poco tiempo puede saturar drenajes, volver peligrosos los vados y arroyos, reducir la visibilidad en carretera y afectar viviendas construidas en zonas bajas o cercanas a cauces, mientras que el frío sostenido golpea sobre todo a niñas, niños, personas adultas mayores y quienes no cuentan con un techo bien abrigado.\n\nPor eso, más allá del titular, el valor de una alerta así está en lo que cada familia hace con ella en las horas siguientes. En general, las recomendaciones de prevención ante frentes fríos y lluvias fuertes son conocidas pero vale la pena repetirlas: mantenerse informado por canales oficiales, evitar cruzar corrientes de agua aunque parezcan bajas, no refugiarse bajo árboles durante tormentas, revisar techos y desagües, asegurar objetos que el viento pueda mover y abrigarse por capas, poniendo especial atención en los cambios bruscos de temperatura al salir de casa. También es prudente extremar cuidados con el uso de calentadores y fogatas en espacios cerrados, porque cada invierno se repiten accidentes por mala ventilación, y tener a la mano linterna, documentos importantes y números de emergencia. Ninguna de estas medidas requiere grandes recursos, pero juntas pueden marcar la diferencia entre un susto y una tragedia, sobre todo en comunidades donde la lluvia llega de noche o donde las vías de comunicación se cortan con facilidad.\n\nLa alerta presidencial, en suma, funciona como un recordatorio de que el clima no es un tema lejano ni exclusivo de los pronósticos de televisión: atraviesa la salud, la movilidad, el campo, la escuela y el trabajo. Con al menos siete estados bajo pronóstico de lluvias intensas, la invitación es a tomarse el aviso en serio sin caer en pánico, a seguir la evolución del frente frío número 12 en las actualizaciones oficiales y a cuidar, en especial, a quienes son más vulnerables al frío y al agua. El invierno mexicano a veces se disfraza de días soleados y tardes templadas, y esa aparente calma puede engañar; cuando las autoridades advierten, lo más sensato es escuchar, prepararse y esperar a que el fenómeno pase con la casa, la familia y la comunidad lo más protegidas posible."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy 14 de diciembre?: afectaciones a la Línea 4 del MB por manifestantes",
@@ -32,7 +33,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 18:30",
     "image": "",
     "title_en": "The accounts of Samuel García, Rubén Rocha and Guadalupe Taddei are frozen and 16 have been investigated.",
-    "summary_en": "The bank accounts of Nuevo León Governor Samuel García, and of Sinaloa Governor Rubén Rocha Moya and his former President of the National Electoral Institute (INE), Guadalupe Taddei, were frozen as part of an investigation into alleged financial irregularities and public spending. That's an audit..."
+    "summary_en": "The bank accounts of Nuevo León Governor Samuel García, and of Sinaloa Governor Rubén Rocha Moya and his former President of the National Electoral Institute (INE), Guadalupe Taddei, were frozen as part of an investigation into alleged financial irregularities and public spending. That's an audit...",
+    "resumen": "Tres nombres de peso en la vida pública mexicana amanecieron en el centro de una medida que no pasa inadvertida: las cuentas bancarias de Samuel García, gobernador de Nuevo León; de Rubén Rocha Moya, gobernador con licencia de Sinaloa, y de Guadalupe Taddei, expresidenta del Instituto Nacional Electoral, fueron congeladas como parte de investigaciones por presuntas irregularidades financieras y en el ejercicio del gasto público. No se trata de casos aislados ni de una acción limitada a esas tres figuras. Fuentes de la Auditoría Superior de la Federación confirmaron que la medida, ejecutada a través de la Unidad de Inteligencia Financiera, alcanza a 16 funcionarios y exfuncionarios públicos, además de personas físicas y morales presuntamente vinculadas con las operaciones investigadas. El congelamiento, conviene recordarlo, es una medida cautelar administrativa que suspende de inmediato retiros, pagos, transferencias e inversiones de las personas señaladas mientras continúan los procedimientos legales para deslindar responsabilidades; no equivale por sí mismo a una sentencia, pero sí deja a los investigados sin poder mover su dinero y coloca el caso bajo una lupa pública intensa.\n\nEn el caso de Nuevo León, la investigación apunta a Samuel García, a su entorno familiar —incluido su padre, Samuel Orlando García Mascorro— y a un despacho jurídico relacionado con ellos, por una presunta red de triangulación y simulación de operaciones por más de 7 mil 200 millones de pesos del erario estatal. De acuerdo con las indagatorias, los recursos habrían sido transferidos mediante pagos a proveedores y empresas privadas, operaciones que habrían facilitado la adquisición de inmuebles de alto valor, entre ellos un terreno de 17 hectáreas en San Pedro Garza. Por estos hechos, la Auditoría Superior presentó una denuncia penal ante la Fiscalía General de la República desde el pasado 16 de octubre. En Sinaloa, en tanto, las auditorías señalan a Rocha Moya por presuntos desvíos de recursos y esquemas de triangulación financiera; según los informes de fiscalización, organismos públicos estatales y municipales adjudicaron contratos de obra pública a una constructora constituida por familiares de un servidor público de su administración. Rocha Moya ya figuraba en la Lista de Personas Bloqueadas de la Secretaría de Hacienda desde mayo de 2026, y la nueva medida amplía las restricciones sobre sus activos y los de familiares vinculados.\n\nEl tercer frente toca al árbitro electoral. Guadalupe Taddei, expresidenta del INE, afronta investigaciones por presuntas contrataciones irregulares tanto en el instituto como en Organismos Públicos Locales Electorales. La Auditoría presentó denuncias penales ante la Fiscalía contra exservidores públicos de primer nivel del organismo electoral y contratistas, por posibles anomalías en la adquisición de materiales electorales y pagos a proveedores. Además de los tres nombres más visibles, las autoridades identificaron a otros investigados hasta sumar 16 servidores y exservidores públicos, entre ellos un extitular de una Secretaría de Salud estatal y autoridades municipales, así como empresas y despachos que presuntamente habrían resultado beneficiados con las transferencias irregulares. La amplitud de la lista sugiere que las pesquisas no se limitan a una sola dependencia ni a un solo estado, sino que abarcan distintos niveles de gobierno y también al sector privado que habría participado en las operaciones bajo sospecha.\n\nFrente a las lecturas políticas que inevitablemente acompañan una noticia así, la secretaria de Gobernación, Rosa Icela Rodríguez Velázquez, rechazó en la conferencia mañanera en Palacio Nacional que las investigaciones respondan a tiempos políticos o electorales, y sostuvo que las autoridades actúan conforme obtienen resultados de las indagatorias, que no comenzaron recientemente sino que se desarrollan desde hace meses. En sus palabras, para la Auditoría Superior y otras instancias autónomas no existen tiempos políticos ni electorales. Ahora, lo que sigue es el terreno de las pruebas: las denuncias penales, los procedimientos administrativos y la defensa que presenten los señalados determinarán si las sospechas se sostienen o se desvanecen. Mientras tanto, el congelamiento de cuentas ya envió un mensaje contundente sobre el alcance de la fiscalización y dejó una pregunta flotando en la conversación pública: hasta dónde llegarán estas investigaciones y qué responsabilidades, si las hay, terminarán por acreditarse."
   },
   {
     "title": "El arte del brindis decembrino: Las mejores bebidas para Navidad en casa",
@@ -43,7 +45,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 18:29",
     "image": "",
     "title_en": "The art of Decembrine toast: The best Christmas drinks at home",
-    "summary_en": "At high level of desembrine hospitality, the beverage bar is the meeting place where the ice will be broken, the conversation will light and a cycle will be closed with the loved ones. To design a liquid letter for Christmas Eve dinner or season meetings requires balance: integrating Mexican recipes and [...]"
+    "summary_en": "At high level of desembrine hospitality, the beverage bar is the meeting place where the ice will be broken, the conversation will light and a cycle will be closed with the loved ones. To design a liquid letter for Christmas Eve dinner or season meetings requires balance: integrating Mexican recipes and [...]",
+    "resumen": "Hay cenas que se recuerdan por el platillo principal y otras que quedan grabadas por el brindis. En la alta hospitalidad decembrina, la barra de bebidas es el punto de encuentro donde se rompe el hielo, se enciende la conversación y se celebra el cierre de un ciclo junto a los seres queridos. Diseñar una carta líquida para la cena de Nochebuena o las reuniones de temporada exige equilibrio: integrar recetas mexicanas tradicionales con coctelería fresca de autor y propuestas sin alcohol igual de sofisticadas para consentir a cada invitado. Bajo la filosofía del lujo relajado, la selección debe dialogar tanto con el menú de la velada como con el clima del destino, ya sea una noche fría de invierno o una celebración templada en el sureste. La guía se ordena, precisamente, por temperatura y estilo, para que nadie improvise a última hora y cada copa encuentre su momento: la bienvenida, el banquete, la sobremesa dulce o el cierre de la noche.\n\nPara las noches frescas y la sobremesa, los clásicos calientes aportan nostalgia y calidez. El ponche navideño de frutas, la infusión emblemática de la temporada con tejocote, guayaba, manzana, caña de azúcar y ramas de canela, se sirve bien caliente en tazas de cerámica artesanal y permite ofrecer decantadores aparte con ron, brandy o tequila para que cada asistente agregue su toque al gusto. El champurrado o el chocolate caliente, espesos y aterciopelados, a base de cacao de origen, leche y especias, maridan de maravilla con pan dulce artesanal o postres de temporada. Y el rompope o ponche de huevo, mezcla cremosa de leche, yemas, azúcar, canela y nuez moscada recién rallada, es versátil para servirse con un toque de licor o en versión virgen. Son bebidas que abrazan, que perfuman la casa y que conectan de inmediato con los recuerdos de posadas y reuniones familiares de otros diciembres.\n\nCuando el clima es cálido, como en Mérida, o el banquete es abundante, convienen las opciones frescas. El clericot de autor se prepara con vino tinto, blanco o rosado bien frío, macerado con fruta fresca picada —manzana, fresa, uva, piña o cítricos locales— y terminado con un toque de agua mineral gasificada. La margarita o cóctel de granada, festivo y sumamente fotogénico, combina tequila artesanal, jugo fresco de limón y reducción o semillas de granada roja que aportan color rubí y acidez equilibrada. El coquito caribeño, versión cremosa y tropical con leche de coco, leche condensada, canela y ron añejo, se sirve bien frío en vasos cortos con hielo cristalino. Y una barra contemporánea no olvida a quienes celebran sin destilados: ponche frío de nuez con leches, canela y nueces tostadas licuadas; mocktail de manzana y canela con burbujas suaves y rodaja de naranja deshidratada; o limonada de fresa y aguas frescas de temporada, ligeras y refrescantes para acompañar los platos fuertes sin saturar el paladar, pensadas para niñas y niños, mujeres embarazadas o invitados que prefieren no tomar alcohol.\n\nPara elevar la experiencia, la guía propone estaciones distintivas: un trago de bienvenida artesanal de mezcal ahumado infusionado con un hilo de miel melipona y cítricos locales, flanqueado por hieleras con cervezas artesanales bien frías; copas pequeñas con sorbetes cien por ciento veganos de frutas locales como mango, pitahaya o maracuyá entre los tiempos del banquete para limpiar el paladar; y una barra de carajillos agitados, preparados al momento en cristalería helada, para alargar la conversación al cerrar la velada. El montaje también cuenta: mesa auxiliar o imperial de madera lavada de parota con caminos de lino en tonos gris pardo, arena o verde salvia; follaje denso tropical entre botellas y decantadores; velas cilíndricas en fanales de cristal; y la carta de bebidas impresa sobre papel de algodón artesanal con bordes rasgados a mano. El consejo práctico final es de logística pura: calcular al menos 1.5 kilogramos de hielo por persona, tener cristalería variada y tazas térmicas, preparar con antelación las garnituras —rodajas de cítricos, semillas de granada, romero y rajas de canela— y mantener siempre a la vista jarras de agua natural y mineral infusionada con pepino o menta. Con eso, el brindis decembrino deja de ser un detalle y se convierte, como debe ser, en el corazón de la fiesta."
   },
   {
     "title": "Un adulto mayor en Torreón lleva 15 años viviendo dentro de un auto: \"Mi corazón se parte de vivir aquí\"",
@@ -54,7 +57,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 18:26",
     "image": "",
     "title_en": "A grown-up in Torreon has been living inside a car for about 15 years: \"My heart starts living here\"",
-    "summary_en": "Juan Manuel Alaníz Chavez, an adult with an age of 83, has been living inside a silver Ford Ka for 15 years. And that's that without a place to save itself from cold and more support than the 6 400 bimonthly pesos that she gets from her pension (that they can't afford to rent a quarter and survive at the same time), that little car has been..."
+    "summary_en": "Juan Manuel Alaníz Chavez, an adult with an age of 83, has been living inside a silver Ford Ka for 15 years. And that's that without a place to save itself from cold and more support than the 6 400 bimonthly pesos that she gets from her pension (that they can't afford to rent a quarter and survive at the same time), that little car has been...",
+    "resumen": "Hay historias que caben en una sola imagen y, aun así, duelen como si ocuparan una vida entera. Hace ya 15 años que Juan Manuel Alaníz Chávez, un adulto mayor de 83 años, duerme en el interior de un Ford Ka plateado en Torreón. Sin un hogar donde resguardarse del frío ni más apoyo que los 6,400 pesos bimestrales que recibe por parte de la pensión, ese pequeño vehículo se ha convertido en su casa, su refugio y también en la medida exacta de lo que no le alcanza: el dinero, cuenta su caso, no le da para rentar un cuarto y sobrevivir al mismo tiempo. La frase que resume su situación es de una sencillez que desarma: “Mi corazón se parte de vivir aquí”. Detrás de esas palabras hay quince inviernos y quince veranos dentro de un automóvil, quince años de acomodar el cuerpo en un espacio pensado para viajar unas horas, no para envejecer, y de mirar la ciudad desde una ventanilla que separa, con un cristal, la vida de los demás de la propia.\n\nPensar en lo que significa dormir cada noche en un auto ayuda a dimensionar el caso más allá del titular. En general, un vehículo no ofrece lo que cualquier vivienda mínima debería garantizar: no hay baño, no hay cocina, no hay un lugar seguro para guardar pertenencias, medicinas o documentos, ni una cama donde el cuerpo descanse de verdad. El frío de la madrugada y el calor del mediodía se sienten sin filtros, la privacidad es casi nula y la seguridad depende de dónde se estacione y de la buena voluntad del entorno. Para una persona de 83 años, además, cada una de estas carencias pesa el doble: el descanso fragmentado, la postura forzada durante horas y la exposición constante a los cambios de temperatura pueden resentir la salud, mientras que tareas tan básicas como asearse, cambiarse de ropa o preparar un alimento caliente se vuelven una logística diaria. Que esta situación se prolongue durante 15 años habla también de una normalización silenciosa: lo extraordinario se vuelve paisaje y el vecino que vive en un coche termina formando parte del fondo de la calle, visto por todos y atendido por casi nadie.\n\nEl dato económico del caso es tan elocuente como la imagen. Una pensión de 6,400 pesos cada dos meses equivale, en promedio, a unos 3,200 pesos mensuales, una cantidad con la que en cualquier ciudad mexicana resulta muy difícil cubrir al mismo tiempo una renta, aunque sea de un cuarto modesto, y además comida, transporte, medicinas y artículos de primera necesidad. Es la aritmética que enfrentan muchas personas adultas mayores que trabajaron toda su vida, en empleos formales o informales, y que al llegar a la vejez descubren que el apoyo que reciben alcanza para sobrevivir, pero no necesariamente para vivir con un techo digno. En términos generales, la vejez sin vivienda combina varias vulnerabilidades a la vez: ingresos bajos y fijos, redes familiares a veces ausentes o también precarias, dificultades para acceder a programas sociales o para completar trámites, y un mercado de renta que rara vez ofrece opciones pensadas para quien vive de una pensión pequeña. Cuando esas piezas se juntan, el resultado puede ser tan extremo como un automóvil convertido en dormitorio permanente.\n\nPor eso la historia de Juan Manuel no debería leerse solo como una anécdota triste de temporada, sino como una pregunta incómoda sobre cómo cuidamos a quienes ya cuidaron, trabajaron y construyeron antes que nosotros. Nadie debería partirse el corazón, a los 83 años, por el lugar donde duerme. Detrás de cada caso así suele haber oportunidades de ayuda que van desde la atención de las autoridades locales y los programas de asistencia social hasta la solidaridad vecinal que avisa, acompaña y no se acostumbra a mirar hacia otro lado. Mientras esa respuesta llega, queda el retrato de un hombre, un Ford Ka plateado y quince años de noches a la intemperie disfrazada de techo de lámina. Contarlo, con respeto y sin morbo, es una manera de insistir en que una sociedad se mide también por el lugar que les deja a sus mayores para descansar."
   },
   {
     "title": "Willer Ditta manda mensaje a Antonio Nelli después de ganar el campeonato con Cruz Azul",
@@ -65,7 +69,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 18:21",
     "image": "https://www.infobae.com/resizer/v2/IYROOW6CKNCJNNU37HCYM32R3U.JPG?auth=fdc49349e3bd333569fec74d7e9f3da54fa8d31a1681a02076bbee0a726afef6&smart=true&width=3585&height=2390",
     "title_en": "Willer Ditta texts Antonio Nelli after his championship with Blue Cross",
-    "summary_en": "The Colombian football player celebrated with his family after their plight"
+    "summary_en": "The Colombian football player celebrated with his family after their plight",
+    "resumen": "Cruz Azul logró el bicampeonato de la Liga MX bajo la dirección de Joel Huiqui, al derrotar a Chivas en tanda de penales para coronarse en el Estadio Akron. Pero detrás de la euforia cementera había una historia mucho más íntima y dolorosa. Antes de las emociones desbordadas por la victoria, el conjunto vivió el duelo por el fallecimiento de Willer Emilio Ditta Hernández, papá del defensor colombiano Willer Ditta. En medio de ese luto, el comentarista de TUDN Antonio Nelli realizó comentarios que provocaron el reproche y el enojo de la afición, pues sugirió a Chivas aprovecharse de la pérdida del colombiano para sacar ventaja. Durante todo ese tiempo, el defensa no había dicho nada al respecto; estaba, sencillamente, atendiendo el duelo de su familia. Fue hasta después de levantar el bicampeonato, ya con la copa en las manos y el festejo compartido con los suyos, cuando Ditta decidió hablar y dedicarle un mensaje al periodista, un mensaje que sorprendió por su tono: lejos de la revancha, eligió la reconciliación.\n\nEn conversación con la prensa, Willer Ditta explicó que no siguió de cerca lo ocurrido debido a la situación personal que atravesaba, aunque sí recibió información sobre las declaraciones del comentarista. Desde su perspectiva, en el momento de la polémica no le tomó relevancia, porque su atención estaba en el luto que vivía su familia; aun así, consideró que el comentarista no pensó antes de hablar y que, en consecuencia, su declaración causó controversia. “Tampoco sé por la situación en la que estaba pasando. No pude verlo mucho, simplemente me dijeron que había un comentario, pero pues nada. Capaz que en ese momento no pensó mucho y nada, nada”, declaró el defensor al referirse a lo sucedido. Sus palabras, pausadas y sin estridencias, contrastaron con el ruido que el tema había generado en redes y en la conversación futbolera durante los días de la final.\n\nLo más significativo vino después. El futbolista señaló que no guarda resentimiento hacia Nelli y confirmó que las disculpas del comunicador —quien pidió una disculpa pública a Cruz Azul y a los familiares del jugador— fueron aceptadas. “En mi corazón no hay nada de resentimiento. Espero que —eh, vi que pidió disculpas—, así que son bien recibidas”, expresó. Y fue más allá: Ditta pidió evitar nuevos ataques a raíz de la controversia y transmitió un mensaje de reconciliación para todos. “En estos momentos no hay que enviar más odio a nadie, así que simplemente amor y paz para todos”. En un entorno donde las polémicas suelen escalar y donde cada declaración se convierte en munición para la siguiente, la respuesta del colombiano funcionó como un freno sereno: ni ajuste de cuentas ni victimismo, solo el reconocimiento de un error, la aceptación de una disculpa y una invitación a bajar el volumen.\n\nPara entender el peso de ese gesto hay que recordar lo que Ditta acababa de vivir. Su padre murió el jueves 10 de diciembre, a los 53 años, a causa de un infarto fulminante, alrededor de las 09:00 horas, pese a la atención médica que recibió. El señor tenía planeado acompañar a su hijo en las dos finales, en la Ciudad de México y en Guadalajara, y la familia ya se encontraba en la capital días previos al partido. Cruz Azul informó el fallecimiento mediante un comunicado en el que expresó sus condolencias: “Lamentamos el sensible fallecimiento de Willer Emilio Ditta Hernández, padre de nuestro jugador Willer Emilio Ditta Pérez. Expresamos nuestro más sentido pésame y deseamos pronta resignación a sus familiares y seres queridos. Descanse en paz”. Antes de que se confirmara la decisión del colombiano, el cuerpo técnico encabezado por Joel Huiqui manifestó que respetaría cualquier determinación del jugador sobre su participación; Ditta le comunicó al entrenador que sí estaría disponible para jugar esa noche, una presencia relevante para la estructura del equipo, que cuenta con dos centrales de perfil zurdo y cuya ausencia habría obligado a modificar la distribución habitual de la última línea en un partido por el campeonato. Jugó, ganó, festejó con su familia tras la difícil situación que atravesaron y, al final, dejó el mensaje que quizá mejor resume su final: amor y paz para todos."
   },
   {
     "title": "Reabren las grutas de Loltún en Yucatán tras seis años cerradas; buscan impulsar el turismo en el sur",
@@ -76,7 +81,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 18:17",
     "image": "https://www.eluniversal.com.mx/resizer/v2/W3OXS65FXFF6DOWN3R7E2SJU7U.jpg?auth=6dec7307fc4671a6c85b722b748f2e81ce6e5dd57048ea745e3129813d63bc23&smart=true&width=500",
     "title_en": "Reopen the Gruetes of Loltún in Yucatan after six closed years and seek to boost tourism in the South",
-    "summary_en": "The return of the visitors marks the end of a long closing period that began in March 2020, when the site suspended its activities by the pandemic"
+    "summary_en": "The return of the visitors marks the end of a long closing period that began in March 2020, when the site suspended its activities by the pandemic",
+    "resumen": "Después de seis años sin visitantes, las grutas de Loltún vuelven a abrir sus puertas en Yucatán. El sitio había cerrado en marzo de 2020 por la pandemia y ahora busca atraer de nuevo turismo hacia el sur del estado."
   },
   {
     "title": "¿Y dónde está la alcaldesa? Detienen a Alejandro ‘N’, jefe de la policía municipal de Malinalco",
@@ -87,7 +93,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 18:17",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/3QysfEYYXimzlsH_EbmxzRc233A=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ND6ULNDQ7NGSZKZQAODKWIGOOQ.jpeg",
     "title_en": "And where's the mayor? Alexander 'N', head of Malinalco Municipal Police, arrested",
-    "summary_en": "That's what we know about the detention of police chief at Malinalco at the Edomex while Marlén 'N', mayor of the municipality, is currently at large."
+    "summary_en": "That's what we know about the detention of police chief at Malinalco at the Edomex while Marlén 'N', mayor of the municipality, is currently at large.",
+    "resumen": "El jefe de la policía municipal de Malinalco, Alejandro ‘N’, fue detenido en el Estado de México, mientras la alcaldesa Marlén ‘N’ sigue prófuga y crece la pregunta sobre dónde se encuentra la edil del municipio."
   },
   {
     "title": "Martes de quincena, pero no para multas: Hoy No Circula del 15 de noviembre en CDMX y Edomex",
@@ -98,7 +105,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 18:15",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/m8gcS_jvwsdM9cOYcVRdATh4OcQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/VTLMW66MRNGLLCDHMLSD233W5A.jpeg",
     "title_en": "Tuesday of fortnight but not for fines: Today doesn't run November 15th at CDMX and Edomex",
-    "summary_en": "The Today No Circula program restricts the movement of vehicles with pink and holograms 1 and 2."
+    "summary_en": "The Today No Circula program restricts the movement of vehicles with pink and holograms 1 and 2.",
+    "resumen": "Este martes de quincena, el Hoy No Circula en la Ciudad de México y el Estado de México restringe la circulación de los vehículos con engomado rosa y hologramas 1 y 2."
   },
   {
     "title": "Mérida descarta ampliar horario para venta de pirotecnia en fin de año; elimina 52 permisos en el Centro",
@@ -109,7 +117,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 18:11",
     "image": "https://www.eluniversal.com.mx/resizer/v2/JL5GOESW7BHEVL5F7BQXTJJHKA.jpg?auth=75965a27cbb706ceb4d20002e37441490c7f05f81002cd1d27e31af6c6ce8675&smart=true&width=500",
     "title_en": "Mérida excludes an extension of time for sale of pyrotechnics at year's end and removes 52 permits at the Center",
-    "summary_en": "The technical secretary of the Public Market Service explained that the only points of sale that will be authorized will have to meet the required safety and distance measures"
+    "summary_en": "The technical secretary of the Public Market Service explained that the only points of sale that will be authorized will have to meet the required safety and distance measures",
+    "resumen": "Mérida no ampliará el horario para vender pirotecnia en fin de año y además eliminó 52 permisos en el Centro. Solo se autorizarán puntos que respeten distancias y medidas de seguridad, explicó el área de Mercados."
   },
   {
     "title": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy lunes 14 de diciembre: alcalde de Tapilula, Chiapas, entrega a su hermano a la Fiscalía tras acusaciones de presuntas agresiones",
@@ -133,7 +142,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 18:08",
     "image": "https://www.eluniversal.com.mx/resizer/v2/MIEQXDRKHFC67DCEPDKUMC6OZM.jpg?auth=a9640ef7437a939811936a0c75814897c541a487a1ea54e7cd69800494675561&smart=true&width=500",
     "title_en": "Profect offers more than 600 advice to pilgrims at Basilica of Guadalupe and monitors shops and services",
-    "summary_en": "The Unit puts 4 000 524 precious and checks more than 10 000 products to monitor that providers respect consumer rights"
+    "summary_en": "The Unit puts 4 000 524 precious and checks more than 10 000 products to monitor that providers respect consumer rights",
+    "resumen": "Durante las peregrinaciones a la Basílica de Guadalupe, la Profeco dio más de 600 asesorías, colocó 4 mil 524 preciadores y revisó más de 10 mil productos para vigilar que los comercios respetaran los derechos de los consumidores."
   },
   {
     "title": "Fracking en Coahuila: denuncian nuevo pozo de Pemex sin consulta previa",
@@ -144,7 +154,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 18:08",
     "image": "",
     "title_en": "Fracking in Coahuila: report new pemex well without prior consultation",
-    "summary_en": "MÉXICO.- The extraction of gas using hydraulics fracking again challenges Mexico. The Mexican Alliance against Fracking reported that Mexican Oil (pemex) prepares the drilling of the Xikau-1 well, in Hidalgo, Coahuila, without talking to the inhabitants about the potential effects on water, the medium..."
+    "summary_en": "MÉXICO.- The extraction of gas using hydraulics fracking again challenges Mexico. The Mexican Alliance against Fracking reported that Mexican Oil (pemex) prepares the drilling of the Xikau-1 well, in Hidalgo, Coahuila, without talking to the inhabitants about the potential effects on water, the medium...",
+    "resumen": "El fracking vuelve a encender la polémica: la Alianza Mexicana contra el Fracking denunció que Pemex prepara el pozo Xikau-1 en Hidalgo, Coahuila, sin consultar a los habitantes sobre los posibles efectos en el agua."
   },
   {
     "title": "Puebla pondrá en marcha el sistema eléctrico EcoBus en 2027 con inversión de 1,000 millones de pesos",
@@ -155,7 +166,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 18:05",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2022/03/18/66e45579890eb.png",
     "title_en": "Puebla will launch the EcoBus electrical system in 2027 with an investment of 1 billion pesos",
-    "summary_en": "The president Alejandro Armenta Mier said that there will be a system that includes the bicycle system, the Urban Network for Articulated Transport (RITA) and the auxiliary transport of the earlier one, also known as Metrobus."
+    "summary_en": "The president Alejandro Armenta Mier said that there will be a system that includes the bicycle system, the Urban Network for Articulated Transport (RITA) and the auxiliary transport of the earlier one, also known as Metrobus.",
+    "resumen": "Puebla prepara para 2027 el EcoBus, un sistema eléctrico con inversión de 1,000 millones de pesos. Según Alejandro Armenta, se integrará con bicicletas, la RUTA y el transporte auxiliar, para mover la ciudad con una red más conectada."
   },
   {
     "title": "La moda indígena de Sheinbaum salta a la pasarela en México",
@@ -166,7 +178,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 18:04",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b2081e3a8885.jpeg",
     "title_en": "The indigenous fashion of Sheinbaum leapes to the catwalk in Mexico",
-    "summary_en": "Fitted with interiors, coats and custom suits, whether re-invented or built with ancestral techniques, they are now an inspiration for traditional artisan under the supervision of the Cultural Secretariat."
+    "summary_en": "Fitted with interiors, coats and custom suits, whether re-invented or built with ancestral techniques, they are now an inspiration for traditional artisan under the supervision of the Cultural Secretariat.",
+    "resumen": "La moda indígena impulsada por Sheinbaum llega a la pasarela con vestidos entallados, abrigos y trajes a medida, reinventados o hechos con técnicas ancestrales, que ahora inspiran a artesanos tradicionales con supervisión de la Secretaría de Cultura."
   },
   {
     "title": "Diputados del PT y PVEM chocan en el Congreso capitalino; discrepan por nombrar salones al Che y Fidel Castro",
@@ -177,7 +190,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 18:00",
     "image": "https://www.eluniversal.com.mx/resizer/v2/X5BMOQ3YEBE5NMOEEF7Z6UMDYU.jpg?auth=10eccd2565c50f15defdb7384da254f0b832a16e871c3a806c076fa64a23c66e&smart=true&width=500",
     "title_en": "PT and PVEM deputies collide at the capital's Congress and disagree with their name as \"The Che and Fidel Castro\"",
-    "summary_en": "Javier Ramos, from PVEM, revels that Fidel Castro and the 'Che' Guevara are against the principles that have been built up by our Constitution"
+    "summary_en": "Javier Ramos, from PVEM, revels that Fidel Castro and the 'Che' Guevara are against the principles that have been built up by our Constitution",
+    "resumen": "En el Congreso capitalino, diputados del PT y del PVEM se enfrentaron por la propuesta de nombrar salones en honor al Che Guevara y Fidel Castro; Javier Ramos sostuvo que ambos contradicen los principios constitucionales."
   },
   {
     "title": "(FOTOS) Así celebraron el bicampeonato del Cruz Azul en el Ángel: ‘Que se burlen ahora. Las cosas cambiaron’",
@@ -188,7 +202,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 18:00",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/mYzA9BiSjI-odERbNZxog1HXE2s=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/PW3WX65EKVBPFIGUTM5DTXTHZQ.jpg",
     "title_en": "(PHOTOS) Thus they celebrated the Blue Cross's bicampeate at the Angel: 'Let them mock now. Things have changed.",
-    "summary_en": "Cruz Azul celebrated the MX League's bicampeatoning with thousands of Reforma amateurs. The machine left behind the mockery by \"crossing 'after winning the 2026 Opening."
+    "summary_en": "Cruz Azul celebrated the MX League's bicampeatoning with thousands of Reforma amateurs. The machine left behind the mockery by \"crossing 'after winning the 2026 Opening.",
+    "resumen": "Miles de celestes tomaron Reforma y el Ángel para festejar el bicampeonato de Cruz Azul en la Liga MX. Tras ganar el Apertura 2026, la afición celebró dejar atrás las burlas del famoso 'cruzazulear': ahora, dicen, las cosas cambiaron."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy lunes 14 de diciembre: liberan el Ángel de la Independencia luego de los festejos del Cruz Azul",
@@ -225,7 +240,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 17:44",
     "image": "",
     "title_en": "Brunette's deputy wins 1 million and buys a cash ranch of 40 million pesos",
-    "summary_en": "Juan Carlos Barragan, local deputy of Michoacan by Morena, bought a ranch of 244 thousand 965 metres - more than 24 hectares - with an estimated value of between 40 and 50 million pesos. Just in June 2026 she was disabled for 20 years to divert public money from the Future Fellowship 2018. [...]"
+    "summary_en": "Juan Carlos Barragan, local deputy of Michoacan by Morena, bought a ranch of 244 thousand 965 metres - more than 24 hectares - with an estimated value of between 40 and 50 million pesos. Just in June 2026 she was disabled for 20 years to divert public money from the Future Fellowship 2018. [...]",
+    "resumen": "Juan Carlos Barragán, diputado local de Morena en Michoacán, compró de contado un rancho de más de 24 hectáreas valuado entre 40 y 50 millones de pesos, pese a haber sido inhabilitado 20 años por desviar recursos públicos."
   },
   {
     "title": "Tractocamiones International LTS13 reduce costos operativos y eleva eficiencia de la flota de TMS",
@@ -236,7 +252,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 17:43",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/IaTGF7JF0yUH_997mcuLYPMoP-k=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XSQODICSOFE4LL2RZIBLIQ2GO4.jpg",
     "title_en": "Tracktocamions International LTS13 reduces operational costs and increases efficiency of TMS fleet",
-    "summary_en": "The carrier report an improvement of 6% in fuel performance and projects savings about 600 000 pesos per month and incorporated a dedicated maintenance model at its installations to increase the availability of the units."
+    "summary_en": "The carrier report an improvement of 6% in fuel performance and projects savings about 600 000 pesos per month and incorporated a dedicated maintenance model at its installations to increase the availability of the units.",
+    "resumen": "La transportista TMS reportó que sus tractocamiones International LTS13 mejoraron 6% el rendimiento de combustible, con ahorros proyectados de casi 600 mil pesos mensuales, y sumó mantenimiento especializado para elevar la disponibilidad de sus unidades."
   },
   {
     "title": "Tarde templada pero con viento en CDMX; Protección Civil emite recomendaciones",
@@ -247,7 +264,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 17:42",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2019/07/12/66e99f0db8d59.jpeg",
     "title_en": "Trembling but wind late at CDMX and Civil Protection issues recommendations",
-    "summary_en": "According to the National Meteorological Service, some areas of the capital have a 30 to 50 km / h high-rise wind."
+    "summary_en": "According to the National Meteorological Service, some areas of the capital have a 30 to 50 km / h high-rise wind.",
+    "resumen": "La capital tendrá una tarde templada, pero no hay que confiarse: se esperan rachas de viento de 30 a 50 km/h en algunas zonas. Protección Civil emitió recomendaciones para cuidarse ante el clima de este día en la CDMX."
   },
   {
     "title": "UIF congela cuentas de Samuel García, Rubén Rocha y Guadalupe Taddei; investigan a 16 funcionarios y exfuncionarios",
@@ -258,7 +276,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 17:41",
     "image": "https://www.eluniversal.com.mx/resizer/v2/BXGE5T7P5JG2ZHJIZOYBR5PEIQ.jpg?auth=d4e772ca6bfff34a6e47372ffd5328916dbc1f4236e1834df0c83c0bbc24d374&smart=true&width=500",
     "title_en": "UIF freezes accounts of Samuel García, Rubén Rocha and Guadeloupe Taddei and they investigate 16 officials and former officials",
-    "summary_en": "The measure includes 16 public officials and former public officials and related persons and companies for investigations into alleged irregularities in public resource management and financial operations"
+    "summary_en": "The measure includes 16 public officials and former public officials and related persons and companies for investigations into alleged irregularities in public resource management and financial operations",
+    "resumen": "La UIF congeló cuentas de Samuel García, Rubén Rocha y Guadalupe Taddei, dentro de investigaciones que alcanzan a 16 funcionarios y exfuncionarios, además de personas y empresas vinculadas, por presuntas irregularidades con recursos públicos y operaciones financieras."
   },
   {
     "title": "Pemex prepara pozo de fracking en Hidalgo, Coahuila, sin consulta previa, alerta ONG",
@@ -269,7 +288,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 17:30",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/6cpCBUL4_56t-u46KwzgacJC3_4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XCWWWJAGCVH4JENBSUCHYXIFVI.jpg",
     "title_en": "pemex prepares fracking well at Hidalgo, Coahuila, without prior consultation, NGO alert",
-    "summary_en": "The organization reported that pemex established machinery for drilling a well, called Xikau-1, in the municipality of Hidalgo, Coahuila."
+    "summary_en": "The organization reported that pemex established machinery for drilling a well, called Xikau-1, in the municipality of Hidalgo, Coahuila.",
+    "resumen": "Una organización alertó que Pemex ya instaló maquinaria para perforar el pozo Xikau-1, de fracking, en Hidalgo, Coahuila, y denunció que el proyecto avanza sin una consulta previa a la población."
   },
   {
     "title": "Con rezago medio, 33% de los municipios de Querétaro",
@@ -280,7 +300,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 17:28",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/06/09/68475529d46e3.jpeg",
     "title_en": "With an average lag, 33% of the municipalities of Querétaro",
-    "summary_en": "According to Inegi data, between the 2020 and 2025 measurements, two municipalities of Querétaro have been undergoing a change in social backwardness, have been passing from low to medium, these are San Joaquín and Cadereyta de Montes"
+    "summary_en": "According to Inegi data, between the 2020 and 2025 measurements, two municipalities of Querétaro have been undergoing a change in social backwardness, have been passing from low to medium, these are San Joaquín and Cadereyta de Montes",
+    "resumen": "Un tercio de los municipios de Querétaro vive con rezago social medio, según datos del Inegi. Entre 2020 y 2025, San Joaquín y Cadereyta de Montes pasaron de nivel bajo a medio, un retroceso que enciende alertas locales."
   },
   {
     "title": "Sheinbaum responde a amenaza arancelaria de EU; pide acuerdo y rechaza una imposición",
@@ -291,7 +312,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 17:27",
     "image": "https://www.eluniversal.com.mx/resizer/v2/VKVYSZXW6FBKNLMW4QDVQSKEGY.jpg?auth=31cd539cdd12bd65152ab04c3fca1bfd078a2307fd3ede3bc97be317e54180a7&smart=true&width=500",
     "title_en": "Sheinbaum responded to EU tariff threat and called for an agreement and rejected a tax",
-    "summary_en": "Sheinbaum stated that Mexico seeks a negotiated solution while industry advocates economic integration of North America"
+    "summary_en": "Sheinbaum stated that Mexico seeks a negotiated solution while industry advocates economic integration of North America",
+    "resumen": "Ante la amenaza arancelaria de Estados Unidos, Sheinbaum pidió buscar un acuerdo negociado y rechazó cualquier imposición, mientras el sector industrial defiende la integración económica de Norteamérica como vía para resolver el diferendo comercial entre ambos países."
   },
   {
     "title": "Adolescente de 15 años es herido por arma de fuego en Nuevo León; lo reportan grave",
@@ -302,7 +324,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 17:25",
     "image": "",
     "title_en": "A 15-year-old teenager was wounded by a gun in Nuevo León and reported serious",
-    "summary_en": "MONTERREY.- The handling of a firearm inside a house in Montemorelos, Nuevo León, ended with a seriously injured teenager. Due to the health conditions of the minor, age 15, his or her emergency was required to be moved to a hospital at the Mexican Social Security Institute (IMSS) in Monterrey. The events happened the night [...]"
+    "summary_en": "MONTERREY.- The handling of a firearm inside a house in Montemorelos, Nuevo León, ended with a seriously injured teenager. Due to the health conditions of the minor, age 15, his or her emergency was required to be moved to a hospital at the Mexican Social Security Institute (IMSS) in Monterrey. The events happened the night [...]",
+    "resumen": "Un adolescente de 15 años resultó gravemente herido tras la manipulación de un arma de fuego dentro de una vivienda en Montemorelos, Nuevo León, y fue trasladado de emergencia a un hospital del IMSS en Monterrey."
   },
   {
     "title": "Sin visa en EEUU, pero con 9.5 millones en Super Chats anónimos: el vacío legal detrás del triunfo de Tony Aguirre en La Mansión VIP",
@@ -313,7 +336,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 17:21",
     "image": "https://www.infobae.com/resizer/v2/NRX6X3TLWZGI3A6Z2AGYU3ARP4.png?auth=b83ee36b3a00cf13a87546d5d478b8e2fdb88b0e95b2bd1c828e745d77ecee81&smart=true&width=2752&height=1536",
     "title_en": "No visa in the U.S. but with 9.5 million at Super Chats anonymous: the legal vacuum behind Tony Aguirre's triumph at The VIP manor",
-    "summary_en": "The sonorean singer earned an out-of-law reality after picking up 9.49 million pesos in anonymous internet donations"
+    "summary_en": "The sonorean singer earned an out-of-law reality after picking up 9.49 million pesos in anonymous internet donations",
+    "resumen": "Tony Aguirre ganó La Mansión VIP sin visa para Estados Unidos, pero con 9.49 millones de pesos captados en Super Chats anónimos. Su triunfo en un reality fuera de regulación oficial abre preguntas sobre el vacío legal de estas donaciones."
   },
   {
     "title": "Sheinbaum habla con Trump en el G20 y descarta ruptura con EU pese a no concretar reunión; afirma que seguirán trabajando",
@@ -324,7 +348,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 17:19",
     "image": "https://www.eluniversal.com.mx/resizer/v2/5UXDR2NS6ZD67LUI4EPWNS7XM4.jpg?auth=3c07bf04defa37b08b1d1fd62985787d6ab48481edd700a37dda98e0a479e3f1&smart=true&width=500",
     "title_en": "Sheinbaum talks with Trump at the G20 and discard his breakup with the US even though his meeting isn't complete. He says they will continue to work.",
-    "summary_en": "He also ruled out that this occasion we can have a conversation about Ismael's case \"El Mayo\" Zambada"
+    "summary_en": "He also ruled out that this occasion we can have a conversation about Ismael's case \"El Mayo\" Zambada",
+    "resumen": "Sheinbaum conversó con Trump durante el G20 y, aunque no se concretó una reunión, descartó una ruptura con Estados Unidos y aseguró que ambos gobiernos seguirán trabajando; tampoco se hablaría del caso de Ismael ‘El Mayo’ Zambada."
   },
   {
     "title": "Joel Huiqui se une a lista de técnicos bicampeones en la Liga MX; conoce quiénes son el resto",
@@ -335,7 +360,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 17:15",
     "image": "https://www.eluniversal.com.mx/resizer/v2/PUBQKF3YONGYJCWSUVFT6T25JE.jpg?auth=eca051f4e4ffadb760a988fe1f0fd51ee33ae941087ab6bd9afec39c0bbb7044&smart=true&width=500",
     "title_en": "Joel Huiqui joins with a list of biked technicians at MX League and knows who the rest are",
-    "summary_en": "The Blue Cross coach made a story by beeping his face in front of Chivas"
+    "summary_en": "The Blue Cross coach made a story by beeping his face in front of Chivas",
+    "resumen": "Joel Huiqui hizo historia con Cruz Azul al coronarse frente a Chivas y se sumó a la selecta lista de técnicos bicampeones de la Liga MX, integrada por otros entrenadores que lograron la hazaña."
   },
   {
     "title": "Ventas de autoservicios caen durante noviembre; promociones del Buen Fin no impulsan el consumo: Antad",
@@ -346,7 +372,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 17:15",
     "image": "https://www.eluniversal.com.mx/resizer/v2/DYDY2THZDVAYVDKXQU6F6DSCRA.jpg?auth=ac13767271ef07b8c450ff5051f2b40b5719eba44c90823c363fb063887416ee&smart=true&width=500",
     "title_en": "Self-service sales fall during November and good end promotions do not drive consumption:",
-    "summary_en": "It contrasts with the 241 billion pesos that reached domestic sales during the discount campaign, according to the Economics Secretariat"
+    "summary_en": "It contrasts with the 241 billion pesos that reached domestic sales during the discount campaign, according to the Economics Secretariat",
+    "resumen": "Ni el Buen Fin logró levantar las ventas de autoservicios, que cayeron durante noviembre, según la Antad. El dato contrasta con los 241 mil millones de pesos en ventas nacionales de la campaña que reportó la Secretaría de Economía."
   },
   {
     "title": "Así operaba la red que enviaba armas de Arizona al Cártel de Sinaloa; EU acusa a 20 personas",
@@ -357,7 +384,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 17:13",
     "image": "https://www.eluniversal.com.mx/resizer/v2/ZWCDZRC2FBCX3AVLFIK65J62ZQ.jpg?auth=25d72e3935d4e1d478b3ed033001dfe710e64413d89de1a1598a9b52be587fce&smart=true&width=500",
     "title_en": "That's how the network that sent Arizona arms to the Sinaloa Cartel operated. The U.S. accused 20 people.",
-    "summary_en": "The Arizona Prosecutor's Office announced a total of 79 charges against the 20 people"
+    "summary_en": "The Arizona Prosecutor's Office announced a total of 79 charges against the 20 people",
+    "resumen": "Estados Unidos acusó a 20 personas de integrar una red que enviaba armas desde Arizona al Cártel de Sinaloa, con un total de 79 cargos anunciados por la Oficina de la Fiscalía de Arizona contra los señalados."
   },
   {
     "title": "UIF congela las cuentas de Samuel García, Rubén Rocha y Guadalupe Taddei: hay en total 16 entidades intervenidas",
@@ -368,7 +396,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 17:10",
     "image": "https://www.infobae.com/resizer/v2/UUUXPDM7S5EODDBZU5POGTQ6KA.jpg?auth=6685f952db703da304e9d6465fa34e85ac8aaa1f47bab26a7546fd74a7f33f43&smart=true&width=1920&height=1080",
     "title_en": "UIF freezes the accounts of Samuel García, Rubén Rocha and Guadalupe Taddei: there are a total of 16 interested entities",
-    "summary_en": "Federation's Supreme Audit requested to freeze 16 financial and moral persons"
+    "summary_en": "Federation's Supreme Audit requested to freeze 16 financial and moral persons",
+    "resumen": "A petición de la Auditoría Superior de la Federación, la UIF congeló los activos bancarios de Samuel García, Rubén Rocha y Guadalupe Taddei, dentro de una intervención que alcanza a 16 personas físicas y morales."
   },
   {
     "title": "Tabe exige a CDMX y Fiscalía capitalina atender denuncias por agresiones de personas en situación de calle; pide investigar",
@@ -379,7 +408,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 17:09",
     "image": "https://www.eluniversal.com.mx/resizer/v2/HPKD56GQERFYRFPZM6HLYPIHFI.jpg?auth=868b490d12d56b91c4f38b7d7202c47e486c163f6249b251bbdc9e18506002c1&smart=true&width=500",
     "title_en": "Tajikistan requires CDMX and Public Prosecutor's Office to listen to complaints about attacks by street people and to investigate",
-    "summary_en": "Mauricio Tabe mentioned that last December 3 a neighbor was hit with a stick and suffered a head damage and she received attention from the Red Cross"
+    "summary_en": "Mauricio Tabe mentioned that last December 3 a neighbor was hit with a stick and suffered a head damage and she received attention from the Red Cross",
+    "resumen": "Mauricio Tabe pidió al gobierno capitalino y a la Fiscalía atender denuncias por agresiones de personas en situación de calle e investigar los casos. Recordó que el 3 de diciembre una vecina fue golpeada con un palo y atendida por la Cruz Roja."
   },
   {
     "title": "Sesenta nacimientos de Cándida Fernández llegan al Museo de El Carmen",
@@ -390,7 +420,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 17:07",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b2072cbe1f0e.jpeg",
     "title_en": "Sixty births of Cándda Fernández come to the Museum of El Carmen",
-    "summary_en": "The collection of one of the main connoisseurs of Mexican popular art brings together beens of mud, palm, coconut, maize and wax from Bajío to Yucatan, until late January 2027."
+    "summary_en": "The collection of one of the main connoisseurs of Mexican popular art brings together beens of mud, palm, coconut, maize and wax from Bajío to Yucatan, until late January 2027.",
+    "resumen": "Sesenta nacimientos de Cándida Fernández, una de las grandes conocedoras del arte popular mexicano, se exhiben en el Museo de El Carmen: belenes de barro, palma, coco, hoja de maíz y cera, del Bajío a Yucatán, hasta enero de 2027."
   },
   {
     "title": "PAN y PRI formalizan alianzas electorales para 2027 en Jalisco y Quintana Roo",
@@ -401,7 +432,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 17:05",
     "image": "https://www.infobae.com/resizer/v2/4LV7WOYJ6JAEJKPFIGXLXF6FTY.jpg?auth=d9a3177b0ce42a064bf430a290cc1f3b6a9a6aa049255e5dd9bfe9a0f1821242&smart=true&width=818&height=506",
     "title_en": "PAN and PRI form electoral alliances for 2027 at Jalisco and Quintana Roo",
-    "summary_en": "The two parties agree to coordinate applications, platforms and opposition actions in both entities, where they seek to face Brunette and, in Jeliscian territory, also Civil Movement"
+    "summary_en": "The two parties agree to coordinate applications, platforms and opposition actions in both entities, where they seek to face Brunette and, in Jeliscian territory, also Civil Movement",
+    "resumen": "PAN y PRI formalizaron alianzas para las elecciones de 2027 en Jalisco y Quintana Roo, donde coordinarán candidaturas y plataformas para enfrentar a Morena y, en Jalisco, también a Movimiento Ciudadano."
   },
   {
     "title": "Secretaría de Seguridad de Tamaulipas solicita 450 armas nuevas; entrega está prevista para 2027",
@@ -412,7 +444,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 16:56",
     "image": "https://www.eluniversal.com.mx/resizer/v2/KYCO4JXII5CBVC5JSTPM343RIQ.jpg?auth=d2a2aadf693d27c9caf80f98f36662c9bc0526b367384c0f70a81be29cd3dca6&smart=true&width=500",
     "title_en": "Tamaulipas Security Secretariat Requests 450 New Weapons",
-    "summary_en": "Carlos Arturo Pancardo Escudero emphasized the continuous surveillance they offer through different operations"
+    "summary_en": "Carlos Arturo Pancardo Escudero emphasized the continuous surveillance they offer through different operations",
+    "resumen": "Tamaulipas quiere renovar el equipo de su Secretaría de Seguridad: solicitó 450 armas nuevas, con entrega prevista para 2027. Carlos Arturo Pancardo Escudero destacó además la vigilancia permanente que mantienen mediante distintos operativos en el estado."
   },
   {
     "title": "Gobernadora de Sinaloa desconoce situación de las cuentas de Rubén Rocha; afirma que solo la UIF puede informar sobre bloqueos",
@@ -423,7 +456,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 16:56",
     "image": "https://www.eluniversal.com.mx/resizer/v2/TZMVQILAY5FYTH7YKNQ5M2Q424.jpg?auth=760c686f5d7d8aef62a1e3d3bc3ffe880fb9327c80af5631e630c85448286944&smart=true&width=500",
     "title_en": "Governor of Sinaloa ignores status of Rubén Rocha's accounts and claims that only FIU can report about blockades",
-    "summary_en": "When Graciela Domínguez was interviewees with her, with an outside captive form, she did not have more information to be published through official communiqués"
+    "summary_en": "When Graciela Domínguez was interviewees with her, with an outside captive form, she did not have more information to be published through official communiqués",
+    "resumen": "La gobernadora de Sinaloa, Graciela Domínguez, dijo desconocer la situación de las cuentas de Rubén Rocha y sostuvo que solo la UIF puede informar sobre los bloqueos, más allá de lo difundido en comunicados oficiales."
   },
   {
     "title": "Álvaro Obregón rehabilita Avenida de la Paz en San Ángel; invierte 37 millones en mejorar la movilidad",
@@ -434,7 +468,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 16:55",
     "image": "https://www.eluniversal.com.mx/resizer/v2/BZSSLNRAN5D7LL4EDGY7ESLWUE.jpg?auth=acbb44858b919a92e9baebd8c63d4141c834a6c17431904614e7ba615716568c&smart=true&width=500",
     "title_en": "Alvaro Obregón Rehabilitates Avenida de la Paz at San Ángel, investing 37 million to improve mobility",
-    "summary_en": "In a statement, the demarcation explained that the intervention involved an extension of the banquetes, with an average width of 4.40 metres on the north and five metres on the south"
+    "summary_en": "In a statement, the demarcation explained that the intervention involved an extension of the banquetes, with an average width of 4.40 metres on the north and five metres on the south",
+    "resumen": "La alcaldía Álvaro Obregón rehabilitó la Avenida de la Paz, en San Ángel, con una inversión de 37 millones de pesos que incluyó banquetas más anchas, de 4.40 metros al norte y cinco al sur."
   },
   {
     "title": "La SHCP anuncia nueva paraestatal: Inversión Mixta Puente Nuevo Laredo",
@@ -445,7 +480,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 16:55",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2019/09/06/66e950579ce5e.jpeg",
     "title_en": "The SHCP Announces New Parastatal: Joint Investment New Laredo Bridge",
-    "summary_en": "Based on what was published in the Official Journal of the Federation (DOF), the first strategic infrastructure project of the new company will be the new international bridge called Puente Ciudad Transforma 4 / 5, located at Nuevo Laredo in Tamaulipas."
+    "summary_en": "Based on what was published in the Official Journal of the Federation (DOF), the first strategic infrastructure project of the new company will be the new international bridge called Puente Ciudad Transforma 4 / 5, located at Nuevo Laredo in Tamaulipas.",
+    "resumen": "La SHCP anunció una nueva paraestatal, Inversión Mixta Puente Nuevo Laredo, según lo publicado en el Diario Oficial. Su primer proyecto estratégico será el puente internacional Puente Ciudad Transformación 4/5, en Nuevo Laredo, Tamaulipas."
   },
   {
     "title": "Tren Interurbano México - Toluca mantendrá servicio lento por obras de mantenimiento",
@@ -456,7 +492,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 16:50",
     "image": "https://www.infobae.com/resizer/v2/FP2WD63QUFFUFPPP36ZBHF5EBU.jpg?auth=b8e1716d5c0730b14137e68f76e167c8e23bf2cfcbaadbd125221b04938b0c9f&smart=true&width=1920&height=1080",
     "title_en": "Interurban train Mexico - Toluca will maintain slow service for maintenance works",
-    "summary_en": "The authorities requested passengers to care about an increased number of passing times as a result of their conduct"
+    "summary_en": "The authorities requested passengers to care about an increased number of passing times as a result of their conduct",
+    "resumen": "El Tren Interurbano México-Toluca seguirá operando con servicio lento por obras de mantenimiento, por lo que las autoridades pidieron a los pasajeros tomar precauciones ante los mayores tiempos de traslado que provocarán las maniobras programadas."
   },
   {
     "title": "China se opone a ley que prohibiría presencia de autos chinos en Estados Unidos",
@@ -467,7 +504,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 16:37",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/04/23/69ead8c4edf96.jpeg",
     "title_en": "China opposes law that would outlaw the presence of Chinese cars in the U.S.",
-    "summary_en": "Last Saturday, December 12, the Chinese government told GM and the other U.S. shipowners that the bill, currently in the U.S. Senate, could keep Chinese cars out of the US market up to 2042."
+    "summary_en": "Last Saturday, December 12, the Chinese government told GM and the other U.S. shipowners that the bill, currently in the U.S. Senate, could keep Chinese cars out of the US market up to 2042.",
+    "resumen": "China rechazó un proyecto de ley en el Senado de Estados Unidos que podría mantener fuera de ese mercado a los autos chinos hasta 2042, y advirtió del tema a GM y otras armadoras estadounidenses."
   },
   {
     "title": "Temblor hoy 14 de diciembre en México: Se registra sismo de 2.5 en Baja California Sur",
@@ -504,7 +542,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 16:30",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/07/6a4da92521729.webp",
     "title_en": "Mexican stock market spreads losses and INCA crumbles 14% at its market debut",
-    "summary_en": "The indexes spread last week's decline, at an atypical day where S & P / BMV IPC began to operate with a sample of 36 stations."
+    "summary_en": "The indexes spread last week's decline, at an atypical day where S & P / BMV IPC began to operate with a sample of 36 stations.",
+    "resumen": "La Bolsa mexicana alargó las pérdidas de la semana pasada en una jornada atípica, con el S&P/BMV IPC operando ya con 36 emisoras. La nota amarga fue INCA, que se desplomó 14% justo en su debut bursátil."
   },
   {
     "title": "Gripe aviar H5N1: Ya se confirmaron cuatro brotes en Yucatán, no dos, dice la OMSA",
