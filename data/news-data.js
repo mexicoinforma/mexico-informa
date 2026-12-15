@@ -8,7 +8,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 12:33",
     "image": "https://www.infobae.com/resizer/v2/C3OHJ5AIZ5FLVF427RBPRLZSLY.jpg?auth=11012cf85455b8447616fde5c1ef1c2daea39969f913535c3cafb0ba401c331d&smart=true&width=1920&height=1080",
     "title_en": "Hugo Aguilar ruled out his term of office after his proposals: \"That's no debate in the Court\"",
-    "summary_en": "The House of Deputies analyzes an initiative put forward by Morena to extend his office at the Supreme Court for two more years"
+    "summary_en": "The House of Deputies analyzes an initiative put forward by Morena to extend his office at the Supreme Court for two more years",
+    "resumen": "Hugo Aguilar Ortiz puso un límite claro a la especulación sobre su futuro al frente de la Suprema Corte de Justicia de la Nación: su mandato como presidente termina el 31 de agosto y no está buscando quedarse más tiempo. El ministro presidente respondió así a la discusión abierta en la Cámara de Diputados sobre una posible reforma que ampliaría de dos a cuatro años el periodo de quien encabeza el máximo tribunal. Lo dijo ante medios en Oaxaca, la tarde del 14 de diciembre, para bajar el tono a una polémica que, según él, no ocurre dentro de la Corte. Aguilar sostuvo que el encargo que recibió del pueblo de México tiene una fecha definida y que hasta ese último día de agosto ejercerá la presidencia conforme a las reglas vigentes. Así descartó extender su gestión, aunque el debate legislativo sigue abierto fuera del tribunal.\n\nEl ministro también negó que la sucesión haya provocado tensiones o una fractura entre las ministras y los ministros. Al ser cuestionado sobre si la llegada prevista de Lenia Batres Guadarrama a la presidencia generaba divisiones en el Pleno, Aguilar respondió que no existe controversia interna sobre ese relevo. Explicó que puede haber posturas individuales y que es legítimo que la ciudadanía analice el funcionamiento del Poder Judicial, pero aclaró que jurídicamente no hay ningún expediente abierto ni asunto enlistado en la Corte sobre una eventual prolongación de su mandato. La polémica, insistió, está en la opinión pública, no en el tribunal. Su prioridad, dijo, es impulsar cambios administrativos internos y llevar el nuevo modelo de justicia a las instancias inferiores, mientras la Corte trabaja con el calendario actual.\n\nLa discusión legislativa comenzó el 8 de diciembre, cuando Alfonso Ramírez Cuéllar, vicecoordinador parlamentario de Morena, y Olga Sánchez Cordero, exministra de la Suprema Corte, presentaron una iniciativa para modificar los artículos 94, 99 y 100 de la Constitución. La propuesta plantea que la presidencia de la Corte dure cuatro años en lugar de dos y que, al concluir el primer periodo, se realice una votación interna para definir si la persona titular continúa otros dos años o si el cargo se renueva. También contempla periodos de cuatro años por votación interna en el Tribunal Electoral, el Tribunal de Disciplina Judicial y el Órgano de Administración Judicial. De fondo, los legisladores buscan resolver una contradicción que dejó la reforma judicial de 2024: el artículo 94 establece una rotación cada dos años vinculada a la votación popular, mientras el artículo 97 mantiene la regla de que las ministras y los ministros elijan a su titular cada cuatro años. En su exposición de motivos, argumentan que el respaldo en las urnas legitima el acceso a la judicatura, pero no garantiza por sí solo las aptitudes técnicas de conducción colegiada, interlocución y generación de consensos que exige encabezar el tribunal como primero entre iguales.\n\nEl punto más delicado es qué pasaría con la sucesión ya prevista. Con las reglas derivadas de la reforma judicial, después de Aguilar correspondería asumir la presidencia a quien obtuvo el segundo lugar en votación, es decir, a Lenia Batres, en septiembre de 2027. Por eso, un cambio al mecanismo podría modificar el calendario de rotación y poner en juego ese relevo. Sin embargo, la iniciativa incluye artículos transitorios según los cuales las personas titulares actuales, incluido Aguilar Ortiz, concluirían su encargo conforme a las reglas con las que fueron electas, y el nuevo método se aplicaría únicamente a partir de las siguientes renovaciones. Esa precisión define el alcance de la propuesta. Aguilar no busca quedarse ni reconoce un debate interno: su mandato, repite, termina el 31 de agosto. Ahora corresponde al Congreso decidir si corrige la contradicción constitucional, cómo y desde cuándo regiría el nuevo esquema."
   },
   {
     "title": "Amazon tiene a precio de remate el regalo perfecto para los fans de Batman: el LEGO Batimóvil con 330 piezas",
@@ -19,7 +20,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 12:33",
     "image": "",
     "title_en": "Amazon has at a price to put out the perfect gift for Batman fans: the best mobile LEGO with 330 pieces",
-    "summary_en": "Christmas's coming up and if you haven't got a gift for that DC comics fan yet, then you should pay attention to this LEGO collector, the DC Batman Batmobile, a replica of the most famous car of superheroes with 330 pieces to arm and perfect to display. You can find him at Amazon Mexico for only 556 pesos and if you use a..."
+    "summary_en": "Christmas's coming up and if you haven't got a gift for that DC comics fan yet, then you should pay attention to this LEGO collector, the DC Batman Batmobile, a replica of the most famous car of superheroes with 330 pieces to arm and perfect to display. You can find him at Amazon Mexico for only 556 pesos and if you use a...",
+    "resumen": "Si buscas un regalo navideño para un fan de DC, este Batimóvil de LEGO para armar y exhibir aparece en Amazon México por 556 pesos. Son 330 piezas de la réplica del auto más famoso de Batman."
   },
   {
     "title": "Elecciones 2027 llegarán con un INE debilitado y ante una crisis de credibilidad: OPINE",
@@ -30,7 +32,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 12:30",
     "image": "",
     "title_en": "Elections 2027 will come with a weakened INE and a crisis of credibility: OPINE",
-    "summary_en": "MÉXICO.- The National Electoral Institute (INE) will come to the 2027 elections and a crisis of credibility after cuts to its budget and the recent scandals of its former president, Guadalupe Taddei. Thus indicates the findings in the report \"The Referee Without Rebels: Corruption, Designations and Rules To 2027,\"..."
+    "summary_en": "MÉXICO.- The National Electoral Institute (INE) will come to the 2027 elections and a crisis of credibility after cuts to its budget and the recent scandals of its former president, Guadalupe Taddei. Thus indicates the findings in the report \"The Referee Without Rebels: Corruption, Designations and Rules To 2027,\"...",
+    "resumen": "Cuando un árbitro llega debilitado a la contienda, la duda no recae solo sobre sus decisiones: también alcanza a todo el partido. Eso advierte el informe «El árbitro sin candados: corrupción, designaciones y reglas rumbo a 2027», elaborado por el Laboratorio para la Democracia, el Laboratorio Electoral y DiSentir. A seis meses de las elecciones intermedias en las que se renovará la Cámara de Diputados, el Observatorio Permanente de Integridad Electoral (OPINE) sostiene que el Instituto Nacional Electoral (INE) se encamina a 2027 con una crisis de credibilidad y con sus funciones centrales comprometidas: dar certeza electoral y conducir el proceso con imparcialidad e independencia. Los estudios describen a un instituto cuestionado por su falta de autonomía, un recorte de 6 mil millones de pesos respecto de lo solicitado, las reglas de sobrerrepresentación y un trato inequitativo a los participantes políticos.\n\nEl primer foco está en la forma de contratar. Tras revisar las actas de fallo, los investigadores encontraron que en las oficinas centrales la proporción del gasto asignado por adjudicación directa o mediante excepciones a la licitación pasó de 21.6 por ciento en 2024, equivalente a 576 millones de pesos, a 45.5 por ciento en 2025, con mil 240 millones. El informe añade que, de un presupuesto contratado de 4 mil 960 millones de pesos durante 2025, alrededor de 3 mil 461 millones se asignaron sin licitaciones abiertas. A ello se suma un señalamiento delicado: durante la organización de la elección judicial de 2025, cinco proveedores cuyos proyectos habían sido descartados en licitaciones por incumplir requisitos técnicos recibieron después contratos por excepción por un monto conjunto de 281 millones de pesos. Entre ellos figuran TOL Producciones, con 198.7 millones; Curvas y Bordes de México, con 49.9 millones; Grummec, con 9.2 millones; Dirección Sport, con 8.7 millones, y Productos Metálicos Alfil, con 2.4 millones. Para los autores, afectaron la transparencia de las contrataciones.\n\nEl documento también retoma observaciones del Órgano Interno de Control del propio instituto sobre cinco empresas —Cajas Graf, Formas Finas y Materiales, Corporativo ZEG, Comercializadora JVLY y Seriplast de México— que presuntamente compartían socios y representantes legales. Habrían simulado competencia en licitaciones locales y obtenido 106 contratos en 27 Organismos Públicos Locales Electorales entre 2014 y 2025, por 2 mil 461.1 millones de pesos. Entre lo señalado aparece el descarte de una cotización de Talleres Gráficos de México que habría sido 34.3 millones de pesos más económica, así como la reducción de penalizaciones por retrasos. El otro frente es interno: el OPINE cuestiona la integración de la Junta General Ejecutiva y relaciona la concentración de decisiones con la reforma de octubre de 2024 a los artículos 45 y 48 de la Ley General de Instituciones y Procedimientos Electorales. Esos cambios permitieron a la entonces consejera presidenta, Guadalupe Taddei —cuya gestión unilateral y los presuntos actos de corrupción que se le atribuyen forman parte del diagnóstico— nombrar titulares de direcciones ejecutivas sin requerir ocho votos del Consejo General. Tras su salida renunciaron cerca de 60 mandos medios y superiores y quedaron vacantes 12 de los 17 puestos de la Junta, lo que, según los investigadores, golpeó la estabilidad y la independencia de las áreas técnicas.\n\nEl tercer eje mira a las reglas con las que se repartirá el poder en 2027. El 30 de noviembre, el Consejo General aprobó por nueve votos contra uno el acuerdo INE/CG745/2026, que mantiene la verificación de los límites de sobrerrepresentación por partido político y no por coalición para las diputaciones de representación proporcional. Los autores cuestionan que se estableciera sin deliberación suficiente y aportan un dato que alimenta la polémica: en 91 de los 95 distritos que el convenio de coalición contabilizó al Partido Verde Ecologista de México y al Partido del Trabajo, Morena fue la fuerza más votada, mientras la afiliación efectiva solo corrigió 24 casos. Con contrataciones bajo sospecha, una estructura directiva diezmada y reglas disputadas, el OPINE concluye que estos factores pueden erosionar la confianza en el árbitro antes de los comicios. La pregunta que deja es incómoda: si quien debe garantizar elecciones limpias llega cuestionado, ¿quién le devuelve la credibilidad al proceso?"
   },
   {
     "title": "“No lograron sacarme el millón”: DJ Pablito Mix acusa extorsión tras caso de abuso sexual",
@@ -41,7 +44,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 12:29",
     "image": "https://www.infobae.com/resizer/v2/FI46CP24KZGWPEDSPNNII4UDFI.jpg?auth=53dc7cf7f36ef57dd0af7cf71146a0a4533697b4253ed7559896924b5a82fa01&smart=true&width=3264&height=2218",
     "title_en": "\"They didn't get me out of a million\": DJ pablito mix accused extortion after sexual abuse",
-    "summary_en": "Amidst the issue at CDMX about the criminal proceedings against him, the promoter of the Cumbiaton stated from his study that they have been trying to remove his million"
+    "summary_en": "Amidst the issue at CDMX about the criminal proceedings against him, the promoter of the Cumbiaton stated from his study that they have been trying to remove his million",
+    "resumen": "Frente a un teclado, desde su estudio de grabación, Pablito Mix decidió salir a hablar en medio de la polémica que lo rodea en la Ciudad de México. El DJ y productor musical, cuyo nombre es Pablo Alejandro Becerril Maíz, publicó un video dirigido a sus seguidores y a la opinión pública después de que reportes extraoficiales señalaran que un juez capitalino lo había vinculado a proceso por el presunto delito de abuso sexual en agravio de una joven de 25 años, identificada como Jaqueline. De acuerdo con esos primeros reportes, la resolución derivaría de una denuncia por hechos que, según la carpeta de investigación, habrían ocurrido el 17 de mayo de 2025. Hasta el cierre de la nota, ni la Fiscalía General de la Ciudad de México ni el Tribunal Superior de Justicia capitalino habían emitido un posicionamiento sobre el caso, por lo que una parte central de la historia seguía sin confirmación oficial y el proceso debía leerse con esa cautela: lo difundido eran versiones extraoficiales y la respuesta pública del propio músico.\n\nEn su mensaje, Pablito Mix cuestionó de frente las versiones que circulan sobre el asunto y las calificó como difamaciones publicadas por medios que consideró amarillistas. Aseguró que se encuentra trabajando en su estudio, igual que su equipo legal, y que sus abogados ya están atendiendo el tema y han tomado medidas ante la justicia. También recordó que su nombre artístico es una marca registrada y adelantó que su defensa actúa por la vía legal, aunque no precisó qué acciones habría iniciado ni contra qué personas o medios irían dirigidas. Su petición a quienes lo siguen fue no replicar información que, desde su perspectiva, no corresponde con los hechos, y no caer ante lo que llamó noticias amarillistas, falsas o chismes. El tono del video fue el de alguien que busca recuperar el control del relato: informar él mismo, mostrarse activo en su trabajo y trasladar la discusión al terreno de sus abogados, sin entrar todavía en los detalles del expediente ni responder punto por punto a la acusación que motivó los reportes.\n\nLa parte más contundente de su respuesta llegó en una historia de Instagram, donde sostuvo que un juez habría determinado que no lograron conseguir el millón que, según su versión, pretendían sacarle. Con esa frase, el productor planteó el caso como un presunto intento de extorsión y escribió que ya basta de extorsiones, además de pedir que se haga justicia frente a lo que describió como abusos que están de moda. No explicó en esa publicación quiénes habrían intentado obtener ese dinero, en qué contexto se habría planteado la exigencia ni qué documento respaldaría su afirmación sobre la determinación judicial. Lo que sí prometió fue hablar a fondo del tema en su momento, presentar las pruebas correspondientes y hacerlo conforme a la ley. Esa promesa deja la parte más delicada de su versión pendiente de exhibirse: por ahora, la acusación de extorsión es su dicho público, mientras que la vinculación a proceso reportada extraoficialmente tampoco contaba, al cierre de la nota, con un pronunciamiento de las autoridades consultadas.\n\nAsí, el caso queda planteado entre dos relatos que todavía no se encuentran en un documento público verificable. De un lado están los reportes sobre una denuncia y una posible vinculación a proceso por hechos presuntamente ocurridos en mayo de 2025; del otro, un músico que se dice difamado, asegura que su equipo legal ya actúa y acusa un intento de sacarle un millón. En términos generales, una vinculación a proceso no equivale a una condena, sino a una etapa en la que un juez considera que existen elementos para que la investigación continúe bajo control judicial, mientras las partes pueden aportar pruebas y la presunción de inocencia sigue vigente. Por eso, lo que venga después será clave: una confirmación o precisión oficial de la Fiscalía y del Tribunal, el alcance real de las medidas anunciadas por la defensa y las pruebas que Pablito Mix prometió presentar. Mientras tanto, su mensaje busca que sus seguidores esperen esa explicación y no den por cerrada una historia que, con la información disponible, continúa abierta y en disputa."
   },
   {
     "title": "Antorcha Campesina en Hidalgo exige esclarecer asesinato de líder local en Veracruz; sostiene que buscan intimidar a dirigentes sociales",
@@ -51,7 +55,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-15 12:28",
     "image": "https://www.eluniversal.com.mx/resizer/v2/XALYQPWJYZF6XM33UOPF6ZSPJM.jpg?auth=021c372c2ee4c8a207c51a0198483c38ebec3f743dd20526f61ef7605d66cad5&smart=true&width=500",
-    "title_en": "Peasant Torcha at Hidalgo challenges to clear up murder of local leader at Veracruz and claims they seek to intimidate social leaders"
+    "title_en": "Peasant Torcha at Hidalgo challenges to clear up murder of local leader at Veracruz and claims they seek to intimidate social leaders",
+    "resumen": "Desde Hidalgo, Antorcha Campesina exigió que se esclarezca el asesinato de un líder local en Veracruz. La organización sostiene que el crimen busca intimidar a dirigentes sociales."
   },
   {
     "title": "Mujeres con Bienestar Edomex 2026: ¿Ya cayó el pago de diciembre a las beneficiaras?",
@@ -62,7 +67,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 12:26",
     "image": "https://www.infobae.com/resizer/v2/H26MSMGA2NG23AIRO4BYZIG7OA.jpg?auth=ad980d41b9144999647180f51be3ad9a5dbff844bed7de3188802762a5554872&smart=true&width=1920&height=1080",
     "title_en": "Women with Wellbeing Edomex 2026: Do we have a December payment for them?",
-    "summary_en": "The program provides bimonthly support with the card assigned to each incumbent"
+    "summary_en": "The program provides bimonthly support with the card assigned to each incumbent",
+    "resumen": "Las beneficiarias de Mujeres con Bienestar en el Estado de México se preguntan si ya llegó el pago de diciembre. El apoyo se entrega cada dos meses en la tarjeta de cada titular."
   },
   {
     "title": "‘Comienza un nuevo capítulo’: ¿Qué temas impulsará la alianza México-Brasil-Canadá para ‘frenar’ a Trump?",
@@ -73,7 +79,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 12:24",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Ms3rKVsJlBba8B6G6cqw3g5GNj0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/GN2TP2LXVRGXPNHH2JPITYVSMY.jpg",
     "title_en": "'A new chapter begins': What issues will the Mexican-Brazilian-Canada partnership drive to 'stop' Trump?",
-    "summary_en": "The anti-Trump front will seek to expand trade and investment between Mexico, Brazil and Canada, three countries that face tariff tensions with the U.S.."
+    "summary_en": "The anti-Trump front will seek to expand trade and investment between Mexico, Brazil and Canada, three countries that face tariff tensions with the U.S..",
+    "resumen": "México, Brasil y Canadá abren un nuevo capítulo de alianza frente a las tensiones arancelarias con Estados Unidos. El frente buscará ampliar el comercio y las inversiones entre los tres países."
   },
   {
     "title": "Lucero y Yuri anuncian gira juntas por México en 2027: fechas, sedes y cuándo inicia la venta de boletos",
@@ -84,7 +91,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 12:19",
     "image": "https://www.infobae.com/resizer/v2/YDNAWWRI6ZB6VKNMVGBNQVW3JA.jpg?auth=b573b8bffebf82f8263c6ba9b52a44e9755bc5486d5c19ef951f3824181b952e&smart=true&width=1920&height=1080",
     "title_en": "Lucero and Yuri Announce Tour Together in Mexico in 2027: Dates, Headquarters and When Ticket Sale Begins",
-    "summary_en": "The singers will join their voices in three corners of the country with a show that promises nostalgia, great success and a celebration of their musical trajectories"
+    "summary_en": "The singers will join their voices in three corners of the country with a show that promises nostalgia, great success and a celebration of their musical trajectories",
+    "resumen": "Lucero y Yuri unirán sus voces en una gira conjunta por México en 2027, con tres escenarios en el país. El espectáculo promete nostalgia, grandes éxitos y una celebración de ambas trayectorias."
   },
   {
     "title": "México y Corea del Sur retoman diálogo en el G20: “Somos vecinos”, bromea Sheinbaum",
@@ -95,7 +103,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 12:19",
     "image": "https://www.infobae.com/resizer/v2/GJFZ6TW2PVDZHIPTSYGGA32STI.jpg?auth=2504a01a8ba77460e4f2eb99f5f7febed2693467dec5bc924531ad0a5ab1ac6c&smart=true&width=1920&height=1080",
     "title_en": "Mexico and South Korea Rejoin Dialogue at G20: \"We are Neighbors,\" Sheinbaum Joks",
-    "summary_en": "Claudia Sheinbaum and Lee Jae-myung held a bilateral meeting in September during the president's visit to Mexico City"
+    "summary_en": "Claudia Sheinbaum and Lee Jae-myung held a bilateral meeting in September during the president's visit to Mexico City",
+    "resumen": "México y Corea del Sur retomaron su diálogo en el G20, donde Claudia Sheinbaum bromeó llamando vecinos a ambos países. La presidenta ya se había reunido con Lee Jae-myung en septiembre en la Ciudad de México."
   },
   {
     "title": "PAN defiende voto contra Ley de Rentas y PGD; líder de diputados panistas afirma que protege a familias capitalinas",
@@ -106,7 +115,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 12:17",
     "image": "https://www.eluniversal.com.mx/resizer/v2/2AGNSDOZQZAAXBZMT6AUGWP274.jpg?auth=a37f70de621ab04ecabcb9ee5badbf3d4ba99b23a9e9218be2079579284321e5&smart=true&width=500",
     "title_en": "PAN Defends Vote against Income and GFDP Act and Leader of Panist MPs Realizes to Protect Capital Families",
-    "summary_en": "Yesterday, Clara Brugada stated that those who vote against the Just Income Act support the continuation of rental increases"
+    "summary_en": "Yesterday, Clara Brugada stated that those who vote against the Just Income Act support the continuation of rental increases",
+    "resumen": "El PAN defendió su voto contra la Ley de Rentas y el PGD, al asegurar que así protege a las familias capitalinas. Clara Brugada había afirmado que votar en contra respalda que los alquileres sigan encareciéndose."
   },
   {
     "title": "México, con casi mil personas con gusano barrenador del ganado: ¿Cuántas viven en la Península de Yucatán?",
@@ -117,7 +127,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 12:17",
     "image": "",
     "title_en": "Mexico with nearly a thousand people with cattle's caterer worm: how many live on the Yucatan Peninsula?",
-    "summary_en": "Mexico approaches the first million people infested by the cattle's steamworm. Thirteen out of every 100 patients live at the Yucatan Peninsula."
+    "summary_en": "Mexico approaches the first million people infested by the cattle's steamworm. Thirteen out of every 100 patients live at the Yucatan Peninsula.",
+    "resumen": "México se acerca a las mil personas infestadas por el gusano barrenador del ganado. Trece de cada cien enfermos viven en la Península de Yucatán."
   },
   {
     "title": "Trump suprime la pausa del almuerzo en la cumbre del G20 y bromea con la “elegante” Claudia Sheinbaum",
@@ -128,7 +139,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 12:17",
     "image": "",
     "title_en": "Trump removes lunch pause at G20 summit and joks with \"elegant\" Claudia Sheinbaum",
-    "summary_en": "DORAL, Florida, Estados Unidos U.S. President Donald Trump decided this Tuesday that G20 summit leaders would skip their lunch break and eat while they were debating. He joked, however, that the measure would have been beyond \"two extremely elegant women\": Mexico's President Claudia Sheinbaum and [...]"
+    "summary_en": "DORAL, Florida, Estados Unidos U.S. President Donald Trump decided this Tuesday that G20 summit leaders would skip their lunch break and eat while they were debating. He joked, however, that the measure would have been beyond \"two extremely elegant women\": Mexico's President Claudia Sheinbaum and [...]",
+    "resumen": "En la cumbre del G20, Donald Trump decidió que los líderes comieran mientras debatían, sin pausa para el almuerzo. Bromeó con que la medida no gustaría a dos mujeres extremadamente elegantes, entre ellas Claudia Sheinbaum."
   },
   {
     "title": "Morena lanza dardo a MC por candidatos en Sonora y Nuevo León; \"no es un buen proyecto para la gente\", arremete",
@@ -139,7 +151,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 12:14",
     "image": "https://www.eluniversal.com.mx/resizer/v2/2X3DIVK43ZDJTOX3YDJEEGTTWQ.jpg?auth=ebf5a8be9bb0ac8cdf8b6e17e87edfcc928800c193cbf17238108dc715dd99c2&smart=true&width=500",
     "title_en": "Brunette throws dart at MC by candidates at Sonora and Nuevo León, \"lt's a bad project for people,\" she challenges",
-    "summary_en": "The Guinda party's leader, Ariadna Montiel, emphasized the alliance with PT at the entity"
+    "summary_en": "The Guinda party's leader, Ariadna Montiel, emphasized the alliance with PT at the entity",
+    "resumen": "Morena arremetió contra Movimiento Ciudadano por sus candidatos en Sonora y Nuevo León, al decir que no es un buen proyecto para la gente. Su dirigente, Ariadna Montiel, destacó además la alianza con el PT en la entidad."
   },
   {
     "title": "La USTR alista 2 anuncios sobre México: Aranceles por la Sección 301 y acuerdo sobre Sección 232",
@@ -150,7 +163,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 12:13",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/01/6b0f68e7b0a96.png",
     "title_en": "The best information about Mexico: Section 301 and Section 232",
-    "summary_en": "The RTR) includes two spots related to Mexico: applying tariffs for \"structural excess capacity and production\" under Section 301 and an agreement on Section 232 focused on reducing car tariffs."
+    "summary_en": "The RTR) includes two spots related to Mexico: applying tariffs for \"structural excess capacity and production\" under Section 301 and an agreement on Section 232 focused on reducing car tariffs.",
+    "resumen": "La USTR prepara dos anuncios sobre México: aranceles de la Sección 301 por el exceso estructural de capacidad y producción, y un acuerdo de la Sección 232. Este último se enfocaría en reducir los aranceles a los autos."
   },
   {
     "title": "Se queda en la cárcel mujer acusada de matar a golpes a su hija de un año y cinco meses en Iztacalco: abren juicio formal",
@@ -161,7 +175,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 12:11",
     "image": "https://www.infobae.com/resizer/v2/CZ5RBN245JDKTNXYM6HPMY34AI.jpg?auth=d47b17b3a0a9b8b2d608c08a181819588f2806e03d8979f59ed583a2861c1688&smart=true&width=4000&height=2250",
     "title_en": "He remains in jail with a woman accused of beating his daughter a year and five months old at Iztacalco: they open formal proceedings",
-    "summary_en": "The expert's findings established that the minor suffered trauma as she was thrown at a hard object and that she will be held in pretrial detention while the investigation continues"
+    "summary_en": "The expert's findings established that the minor suffered trauma as she was thrown at a hard object and that she will be held in pretrial detention while the investigation continues",
+    "resumen": "Una mujer acusada de matar a golpes a su hija de un año y cinco meses en Iztacalco permanecerá en prisión preventiva, con juicio formal abierto. Los peritajes establecieron que la menor sufrió un traumatismo al ser arrojada contra un objeto duro."
   },
   {
     "title": "Sheinbaum saluda a Trump en cumbre del G20; acuerdan conversar para llegar a \"mejores acuerdos comerciales\"",
@@ -172,7 +187,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 12:08",
     "image": "https://www.eluniversal.com.mx/resizer/v2/RND2QSR5VRHLJKQ7OS27BXRGZA.jpg?auth=c986544944716a8aa5c244742bd1722f6d0ad51cfa17571a6a463e84cfc2cd51&smart=true&width=500",
     "title_en": "Sheinbaum salutes Trump at G20 summit and agrees to discuss best trade agreements",
-    "summary_en": "Following a failure to conduct a bilateral meeting, the President of Mexico met with the President of the EU"
+    "summary_en": "Following a failure to conduct a bilateral meeting, the President of Mexico met with the President of the EU",
+    "resumen": "Aunque no se concretó una reunión bilateral, Claudia Sheinbaum saludó a Donald Trump en la cumbre del G20. Ambos acordaron conversar para llegar a mejores acuerdos comerciales."
   },
   {
     "title": "México marca tema en el G20: Finlandia y España retoman mensaje de Sheinbaum sobre la felicidad e IA",
@@ -196,7 +212,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 12:07",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/04/03/67ef417937a2c.png",
     "title_en": "Stellantis discard dismissals in Mexico by stops at its plants of Toluca and Saltillo",
-    "summary_en": "Following Stellantis's implementation of a number of technical stops scheduled at its nine production plants in North America during the first quarter of 2027, Assistant Secretary of Economics Ximena Escobedo argued that the car guarantees jobs conservation in Mexico."
+    "summary_en": "Following Stellantis's implementation of a number of technical stops scheduled at its nine production plants in North America during the first quarter of 2027, Assistant Secretary of Economics Ximena Escobedo argued that the car guarantees jobs conservation in Mexico.",
+    "resumen": "Stellantis descartó despidos en México pese a los paros en sus plantas de Toluca y Saltillo. La subsecretaria de Economía, Ximena Escobedo, sostuvo que la automotriz garantiza la conservación de empleos en el país."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy martes 15 de diciembre",
@@ -233,7 +250,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 12:03",
     "image": "",
     "title_en": "CDMX wants to put new rules to income: increases cannot exceed inflation",
-    "summary_en": "The Civil and Social Retirement and Retirement Relations Act of CDMX gave its first step. The decision was adopted with 13 votes to seven. He will come to the plenary for his discussion and vote on Tuesday, 15 December. Brugada defended the initiative and announced another law to stimulate housing..."
+    "summary_en": "The Civil and Social Retirement and Retirement Relations Act of CDMX gave its first step. The decision was adopted with 13 votes to seven. He will come to the plenary for his discussion and vote on Tuesday, 15 December. Brugada defended the initiative and announced another law to stimulate housing...",
+    "resumen": "La CDMX dio el primer paso para poner nuevas reglas a las rentas, con aumentos que no podrán superar la inflación. Comisiones del Congreso capitalino aprobaron el dictamen con 13 votos a favor y siete en contra."
   },
   {
     "title": "UIF congela 16 cuentas tras auditorías: el golpe que alcanza a Samuel, Taddei y Rocha",
@@ -257,7 +275,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 12:01",
     "image": "",
     "title_en": "Killing of \"Compacio\" clown in García, Nuevo León",
-    "summary_en": "MÉXICO.- Miguel Ángel de la O, known as \"Compacio\" clown, was killed in an attack with bullets earlier this Monday in the municipality of García, Nuevo León. The attack on the clown occurred at the Santa Mónica Residential colony soon after midnight, as armed subjects arrived outside his [...]"
+    "summary_en": "MÉXICO.- Miguel Ángel de la O, known as \"Compacio\" clown, was killed in an attack with bullets earlier this Monday in the municipality of García, Nuevo León. The attack on the clown occurred at the Santa Mónica Residential colony soon after midnight, as armed subjects arrived outside his [...]",
+    "resumen": "Miguel Ángel de la O, conocido como el payaso Cometín, fue asesinado a balazos la madrugada de este lunes en García, Nuevo León. El ataque ocurrió poco después de la medianoche en la colonia Residencial Santa Mónica."
   },
   {
     "title": "México jugará contra Uruguay su primer partido del año 2027",
@@ -268,7 +287,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:59",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/06/24/6a3c907399782.jpeg",
     "title_en": "Mexico to play its first match of 2027 against Uruguay",
-    "summary_en": "For Mexico it will be the seventh game in Rafael Márquez's age, with an adverse balance of one triumph, two empates and three defeats."
+    "summary_en": "For Mexico it will be the seventh game in Rafael Márquez's age, with an adverse balance of one triumph, two empates and three defeats.",
+    "resumen": "México abrirá su actividad de 2027 enfrentando a Uruguay en su primer partido del año. Será el séptimo juego en la era de Rafael Márquez, con saldo de un triunfo, dos empates y tres derrotas."
   },
   {
     "title": "Congreso de Nuevo León le pedirá a Samuel García que solicite licencia para que respondar por investigación",
@@ -279,7 +299,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:58",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/tNUpFhOlEtNCA7QS7WD_IrSB6lA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/7VDNDB6CTZGNBP3QCXYXCDPHEY.jpg",
     "title_en": "Congress of Nuevo León will ask Samuel García to apply for permission to answer for research",
-    "summary_en": "The president of the New Lion Congress stated that the best thing to do at this time is to get out of office and that they are two powerful research lines that have been put up simultaneously against them."
+    "summary_en": "The president of the New Lion Congress stated that the best thing to do at this time is to get out of office and that they are two powerful research lines that have been put up simultaneously against them.",
+    "resumen": "El Congreso de Nuevo León pedirá a Samuel García que solicite licencia para responder por la investigación en su contra. Su presidenta afirmó que lo mejor es que el gobernador se separe del cargo ante dos líneas de investigación abiertas simultáneamente."
   },
   {
     "title": "Grupo Bimbo impulsa la economía circular con empaques más reciclables",
@@ -290,7 +311,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:56",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21652235ed7.jpeg",
     "title_en": "Bimbo Group drives circular economy with more recyclable packaging",
-    "summary_en": "The paniler reported that 99% of his packages are recyclable and highlighted the recovery of more than 1.3 million kilograms of plastic materials to manufacture inputs for his logistics operations in Mexico."
+    "summary_en": "The paniler reported that 99% of his packages are recyclable and highlighted the recovery of more than 1.3 million kilograms of plastic materials to manufacture inputs for his logistics operations in Mexico.",
+    "resumen": "Casi todos los empaques de Grupo Bimbo ya son reciclables: la panificadora reportó un 99% y destacó haber recuperado más de 1.3 millones de kilogramos de plásticos para elaborar insumos destinados a su logística en México."
   },
   {
     "title": "La Mañanera de la presidenta Claudia Sheinbaum hoy martes 15 de diciembre: ISSSTE e IMSS presentan anvances en el Plan de 12 acciones en 120 días",
@@ -313,7 +335,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-15 11:55",
     "image": "https://www.eluniversal.com.mx/resizer/v2/EXG7GLIRJFG23CF4QAQNIQH43U.jpg?auth=5f4c71171c598e0f650f75e8c2a9e6c6f49101e752a60e8f8d1f3571ffa694d0&smart=true&width=500",
-    "title_en": "Trump removes lunch pause at G20 and joks with \"elegant\" president Sheinbaum"
+    "title_en": "Trump removes lunch pause at G20 and joks with \"elegant\" president Sheinbaum",
+    "resumen": "En plena cumbre del G20, Trump suprimió la pausa del almuerzo y bromeó al referirse a la presidenta Sheinbaum como “elegante”."
   },
   {
     "title": "Morena CDMX defiende Ley de Rentas Justas; acusa a la oposición de desacreditar el dictamen",
@@ -324,7 +347,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:51",
     "image": "https://www.eluniversal.com.mx/resizer/v2/NW4CFMD7BFANDJK4YHUGBIAL54.jpeg?auth=8777caa0f8de088ad47934bb8ec38cb170c33f56e5a3b49c77295788f01b94e9&smart=true&width=500",
     "title_en": "Brunette CDMX advocates Just Income Act and accuses opposition of discredit",
-    "summary_en": "Bankers note that the law attacks housing construction, denying more than 80,000 actions of social and affordable housing"
+    "summary_en": "Bankers note that the law attacks housing construction, denying more than 80,000 actions of social and affordable housing",
+    "resumen": "Morena en la CDMX salió a defender la Ley de Rentas Justas y acusó a la oposición de desacreditar el dictamen, en medio de señalamientos de banqueros de que la norma ataca la construcción de vivienda y niega más de 80 mil acciones de vivienda social y asequible."
   },
   {
     "title": "Mueren dos jóvenes tras choque de motocicleta contra un árbol en Xochimilco; investigan el accidente",
@@ -335,7 +359,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:50",
     "image": "https://www.eluniversal.com.mx/resizer/v2/3YWROUBZ45HAHMZTDX5L6LG6HY.jpg?auth=5764310d09904ffa9459d4c651823480a090eab9b062d2a1bdfd049de8944230&smart=true&width=500",
     "title_en": "Two young people die after a motorcycle crash at a tree at Xochymilco and investigate the incident",
-    "summary_en": "Following the impact, both occupants were put onto the asphalt tape, unconscious and with serious injuries"
+    "summary_en": "Following the impact, both occupants were put onto the asphalt tape, unconscious and with serious injuries",
+    "resumen": "Dos jóvenes murieron tras estrellar su motocicleta contra un árbol en Xochimilco; tras el impacto quedaron tendidos sobre el asfalto, inconscientes y con lesiones graves, y el accidente ya se investiga."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy martes 15 de diciembre: continúa cerrada la circulación en Sidar y Rovirosa",
@@ -359,7 +384,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:50",
     "image": "https://www.infobae.com/resizer/v2/RZQI4YD2LREEPNSKB2V5H7VVBA.jpg?auth=4e348f35f119104897d108fd1ed8f6027357b91ed11347f561f231e966779efd&smart=true&width=1920&height=1080",
     "title_en": "Do you want some new wear without spending? Know the credit system to barter clothing at Utopies of the CDMX",
-    "summary_en": "Any person can come to these spaces, however, there are some rules that you have to follow for your clothing to be acquired"
+    "summary_en": "Any person can come to these spaces, however, there are some rules that you have to follow for your clothing to be acquired",
+    "resumen": "Renovar el guardarropa sin gastar es posible en las Utopías de la CDMX mediante un sistema de créditos para intercambiar prendas, abierto a cualquier persona, aunque las piezas deben cumplir algunas reglas para ser aceptadas."
   },
   {
     "title": "Investigan el nacimiento de un bebé en el estacionamiento del Hospital O’Horán",
@@ -370,7 +396,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:49",
     "image": "",
     "title_en": "They investigate the birth of a baby at the O'Horan hospital parking lot",
-    "summary_en": "MÉRIDA, Yucatan. - Health authorities at Yucatan have recognized that the birth of a baby in the parking lot at the new O'Horan hospital should have been absent and have announced a number of measures to guarantee a safer care and obstetrics service. At the morning conference of Governor Joaquín Díaz Mena, the co-ordinator of..."
+    "summary_en": "MÉRIDA, Yucatan. - Health authorities at Yucatan have recognized that the birth of a baby in the parking lot at the new O'Horan hospital should have been absent and have announced a number of measures to guarantee a safer care and obstetrics service. At the morning conference of Governor Joaquín Díaz Mena, the co-ordinator of...",
+    "resumen": "El nacimiento de un bebé en el estacionamiento del nuevo Hospital O’Horán, en Mérida, ya se investiga: autoridades de salud de Yucatán reconocieron que no debió ocurrir y anunciaron medidas para una atención obstétrica y materna más segura."
   },
   {
     "title": "Ley de Rentas podría agravar crisis de vivienda en la CDMX, alertan Desarrolladores Inmobiliarios; prevén menos inversión y empleos",
@@ -380,7 +407,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-15 11:48",
     "image": "https://www.eluniversal.com.mx/resizer/v2/K2ZZ5JJUHRATVEKOO6YMFC5FR4.jpg?auth=f4adf6150b5458ecc18c155cf0459a6e1f986852cf9dfa3dd1e848618e4db4e5&smart=true&width=500",
-    "title_en": "Retirement Act could aggravate housing crisis at CDMX, alert Retirement Developer and have less investment and jobs"
+    "title_en": "Retirement Act could aggravate housing crisis at CDMX, alert Retirement Developer and have less investment and jobs",
+    "resumen": "Desarrolladores inmobiliarios advierten que la Ley de Rentas podría agravar la crisis de vivienda en la CDMX, con menos inversión y menos empleos en el horizonte."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy 15 de diciembre? Caos en la Línea 7 del STC",
@@ -404,7 +432,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:46",
     "image": "https://www.infobae.com/resizer/v2/6KA5P5XFURG7TNEYNJO5VA2W4M.jpg?auth=af8cacb3a61e02c0118f0bd1d70f801a260ca45daea9b55adf79ca5c62011c17&smart=true&width=1920&height=1080",
     "title_en": "Christian Ebere and African football players who have been champions at MX League",
-    "summary_en": "Ebere entered the list of African football champions from MX League after the Blue Cross biampeonate in 2026"
+    "summary_en": "Ebere entered the list of African football champions from MX League after the Blue Cross biampeonate in 2026",
+    "resumen": "Christian Ebere se sumó a la lista de futbolistas africanos campeones de la Liga MX después del bicampeonato de Cruz Azul en 2026."
   },
   {
     "title": "Sheinbaum, Lula y Carney se reúnen en el G20 de Miami: “Renovamos lazos de amistad y cooperación”",
@@ -428,7 +457,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:42",
     "image": "https://www.infobae.com/resizer/v2/WYSVPDEJRZBE3IRLSDRYW66C24.jpg?auth=0d6af551edf22fdc2450341a0b9685013487df98ec47220079dba708838db079&smart=true&width=1920&height=1080",
     "title_en": "Air pollution in CDMX and Edomex: Semarnat launches 11 measures to improve air quality and care for health",
-    "summary_en": "Two atypical ozone contingencies by December resulted in a review of vehicle programs and emissions from fuels, industries and large works"
+    "summary_en": "Two atypical ozone contingencies by December resulted in a review of vehicle programs and emissions from fuels, industries and large works",
+    "resumen": "Tras dos contingencias por ozono atípicas para diciembre, Semarnat lanzó 11 medidas para mejorar la calidad del aire en la CDMX y el Edomex, con revisión de programas vehiculares y de emisiones de combustibles, industrias y grandes obras."
   },
   {
     "title": "Hoy No Circula este martes 15 de diciembre: placas que descansan hasta las 22 h y multas",
@@ -452,7 +482,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:41",
     "image": "https://www.infobae.com/resizer/v2/BWPO3M6XXJHHFEHFNTNWD6ADUU.jpeg?auth=1be23667182202d261df9abd4fdfc79e395e999460c70577fc2d7826879f6e6a&smart=true&width=1920&height=1080",
     "title_en": "Trump flattering Sheinbaum and challenges the president's laughter at G20: \"Extremely elegant\"",
-    "summary_en": "An informal comment by the US president at the Doral summit became the most visible reflection of a diplomatic link that advanced without signed agreement and with the review of the T-MEC at the 2027 horizon"
+    "summary_en": "An informal comment by the US president at the Doral summit became the most visible reflection of a diplomatic link that advanced without signed agreement and with the review of the T-MEC at the 2027 horizon",
+    "resumen": "Un comentario informal de Trump en la cumbre de Doral, al llamar “extremadamente elegante” a Sheinbaum y desatar su risa, se volvió el reflejo más visible de un vínculo diplomático que avanza sin acuerdo firmado y con la revisión del T-MEC en el horizonte de 2027."
   },
   {
     "title": "¿Quién es El Bebeto? La trayectoria del cantante que quedó en medio de un ataque armado en Puebla",
@@ -463,7 +494,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:41",
     "image": "https://www.infobae.com/resizer/v2/E7YQBG5ICZADLC3PA3RSIQXJXE.jpeg?auth=58d9e7e2a15002f01dca8ff46e1dc3c27d0cc5c326222223899ee8556323f7ab&smart=true&width=911&height=619",
     "title_en": "Who's The Baby? The path of the singer who remained amidst an armed attack in Puebla",
-    "summary_en": "Carlos Alberto García Villanueva has built a path between the Sinalean and mariachi gangs, but his name now seizes after a violent assault"
+    "summary_en": "Carlos Alberto García Villanueva has built a path between the Sinalean and mariachi gangs, but his name now seizes after a violent assault",
+    "resumen": "Carlos Alberto García Villanueva, El Bebeto, construyó su camino entre la banda sinaloense y el mariachi, pero hoy su nombre acapara la atención tras quedar en medio de un ataque armado en Puebla."
   },
   {
     "title": "CDMX y Edomex prevén modificar el Hoy No Circula: Las 11 nuevas medidas contra contingencias ambientales",
@@ -474,7 +506,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:35",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/p7OvrCGOjpi_vFXedWWY90O2p7g=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/RZQYQH457JD33AD2O2MFL7LSQE.jpg",
     "title_en": "CDMX and Edomex propose to amend Non-Circula today: 11 new measures against environmental contingencies",
-    "summary_en": "The Mexico City and the State of Mexico discuss possible adjustments to today's program and other measures to reduce pollutant emissions and avoid contingencies."
+    "summary_en": "The Mexico City and the State of Mexico discuss possible adjustments to today's program and other measures to reduce pollutant emissions and avoid contingencies.",
+    "resumen": "La CDMX y el Edomex analizan modificar el Hoy No Circula dentro de 11 nuevas medidas para reducir las emisiones contaminantes y evitar contingencias ambientales."
   },
   {
     "title": "Sheinbaum acuerda con Trump en el G20 hablar pronto para llegar a mejores acuerdos comerciales",
@@ -485,7 +518,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:35",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b217a43cb197.png",
     "title_en": "Sheinbaum agrees with Trump at G20 to talk soon to get better trade agreements",
-    "summary_en": "President Claudia Sheinbaum reported this Tuesday that she agreed with her American counterpart Donald Trump, talking soon to get better trade agreements and strengthening cooperation between Mexico and the U.S.."
+    "summary_en": "President Claudia Sheinbaum reported this Tuesday that she agreed with her American counterpart Donald Trump, talking soon to get better trade agreements and strengthening cooperation between Mexico and the U.S..",
+    "resumen": "Sheinbaum informó que acordó con Trump, en el G20, conversar pronto para alcanzar mejores acuerdos comerciales y fortalecer la cooperación entre México y Estados Unidos."
   },
   {
     "title": "Tenoch Huerta y Mabel Cadena, los mexicanos presentes en el estreno mundial de \"Avengers: Doomsday\"",
@@ -495,7 +529,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Deportes",
     "date": "2026-12-15 11:33",
     "image": "https://www.eluniversal.com.mx/resizer/v2/VLC2FHD3WRDUBBFKEO2EHFRTIA.jpg?auth=7ec1f2a0102ed606fb098d6ab14f50b439a5943750ba50448cbed4a995c28b7c&smart=true&width=500",
-    "title_en": "Tenoch Huerta and Mabel Cadena, Mexicans at the world premiere of \"Avengers: Doomsday\""
+    "title_en": "Tenoch Huerta and Mabel Cadena, Mexicans at the world premiere of \"Avengers: Doomsday\"",
+    "resumen": "Tenoch Huerta y Mabel Cadena pusieron el acento mexicano en el estreno mundial de “Avengers: Doomsday”."
   },
   {
     "title": "Una noche para sanar los corazones rotos; así se vivió la primera edición de Concierto Despecho 2026",
@@ -506,7 +541,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:33",
     "image": "https://www.eluniversal.com.mx/resizer/v2/IYC5VFP3UFC45D2PNVK5TK35HM.png?auth=9b6d7dde875a0e66606c8ecc809ad8dea70453dffbf86ed5cfedfd64294da068&smart=true&width=500",
     "title_en": "A night to heal broken hearts. Thus was the first edition of the Decompor 2026",
-    "summary_en": "On December 12, 6 great figures from Mexican romantic music met to sing in the name of love"
+    "summary_en": "On December 12, 6 great figures from Mexican romantic music met to sing in the name of love",
+    "resumen": "Seis grandes figuras de la música romántica mexicana se reunieron el 12 de diciembre para cantar al desamor en la primera edición de Concierto Despecho 2026, una noche pensada para sanar corazones rotos."
   },
   {
     "title": "Sheinbaum se reencuentra con Xi Jinping durante el G20: presume saludo y destaca acercamiento con China tras reunión en APEC",
@@ -517,7 +553,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:28",
     "image": "https://www.infobae.com/resizer/v2/OF7WMEFIYZFRPHBL62LLFIH2FM.jpg?auth=400d2c4db3e2b129ab30a52c12fd76172ae1d38fa0666d5a40c9edabbabb869f&smart=true&width=1920&height=1080",
     "title_en": "Sheinbaum Reunited with Xi Jinping during G20: I Rejog and Highlight with China after meeting at APEC",
-    "summary_en": "The Mandataria also met with President Lula da Silva and Prime Minister Mark Carney on December 15"
+    "summary_en": "The Mandataria also met with President Lula da Silva and Prime Minister Mark Carney on December 15",
+    "resumen": "Sheinbaum se reencontró con Xi Jinping durante el G20 y destacó el acercamiento con China tras su reunión en APEC; este 15 de diciembre también se reunió con Lula da Silva y Mark Carney."
   },
   {
     "title": "Stellantis detendrá la producción de autos en Toluca y Saltillo, además de otras siete plantas en EU y Canadá",
@@ -528,7 +565,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:27",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/04/03/67ef417937a2c.png",
     "title_en": "Stellantis will stop car production at Toluca and Saltillo as well as seven other plants at EU and Canada",
-    "summary_en": "The measure aims to reduce the excess inventory of Jeep and RAM and prepare the group to implement its new business strategy in the coming years."
+    "summary_en": "The measure aims to reduce the excess inventory of Jeep and RAM and prepare the group to implement its new business strategy in the coming years.",
+    "resumen": "Stellantis detendrá la producción de autos en Toluca y Saltillo, además de otras siete plantas en Estados Unidos y Canadá, para reducir el exceso de inventario de Jeep y RAM y preparar su nueva estrategia de negocios."
   },
   {
     "title": "Felifer fortalece vigilancia en Querétaro por fiestas decembrinas, a través de la SSPMQ",
@@ -539,7 +577,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:25",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b2177ded8429.jpeg",
     "title_en": "Felifer strengthens surveillance at Querétaro for Decembrine Festivals through SSPMQ",
-    "summary_en": "The whole state of force in operation Guadalupo-Reyes"
+    "summary_en": "The whole state of force in operation Guadalupo-Reyes",
+    "resumen": "Felifer reforzó la vigilancia en Querétaro para las fiestas decembrinas a través de la SSPMQ, con todo el estado de fuerza desplegado en el operativo Guadalupe-Reyes."
   },
   {
     "title": "México registra más de 18 mil niños y adolescentes desaparecidos: UNICEF alerta por riesgos de infancias frente a la violencia",
@@ -550,7 +589,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:24",
     "image": "https://www.infobae.com/resizer/v2/SUTPLW5ELZGO5JPIZBQEVKQVB4.jpg?auth=e98e274915bbd74afe64b8fd74931106ae109a433c835611dc67f3aa4acd2417&smart=true&width=1920&height=1080",
     "title_en": "Mexico has more than 18 thousand missing children and adolescents: UNICEF monitoring for risks of violence",
-    "summary_en": "The main problem identified was forced recruitment of minors for organized crime to be exploited."
+    "summary_en": "The main problem identified was forced recruitment of minors for organized crime to be exploited.",
+    "resumen": "México registra más de 18 mil niñas, niños y adolescentes desaparecidos y UNICEF alerta por los riesgos que enfrentan frente a la violencia, con el reclutamiento forzado por el crimen organizado para explotarlos como principal problema identificado."
   },
   {
     "title": "Accidentes de motociclistas en México aumentaron más de 600% en siete años: Gobierno analiza afectaciones económicas",
@@ -561,7 +601,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:24",
     "image": "https://www.infobae.com/resizer/v2/KLO2U2RY25H77JNCZR2SWJ724Q.jpg?auth=935752d185f53557b00e53ef95821aec8d9351b30f20f7d55cfb5f324c75fbd7&smart=true&width=1456&height=816",
     "title_en": "Motorcyclist accidents in Mexico increased by more than 600% in seven years: Government analyzes economic repercussions",
-    "summary_en": "IMSS indicated that 62 thousand more motorcycle accidents were reported in 2025 than in 2018"
+    "summary_en": "IMSS indicated that 62 thousand more motorcycle accidents were reported in 2025 than in 2018",
+    "resumen": "Los accidentes de motociclistas en México aumentaron más de 600% en siete años y el Gobierno analiza sus afectaciones económicas; el IMSS indicó que en 2025 se reportaron 62 mil accidentes más que en 2018."
   },
   {
     "title": "Sheinbaum saluda a presidente Xi Jinping en cumbre del G20; dan seguimiento a reunión de APEC",
@@ -572,7 +613,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:23",
     "image": "https://www.eluniversal.com.mx/resizer/v2/DNX5X2WM7JHQ5GD5FGCRWROFXY.jpg?auth=303cf222ea5ddcf8aafbdfb546dd046d2cdd62159e77da5badfcbdd793ae995e&smart=true&width=500",
     "title_en": "Sheinbaum salutes President Xi Jinping at G20 summit and following up with APEC meeting",
-    "summary_en": "The President stated that with the Chinese president they confirmed their will to strengthen friendship and cooperation"
+    "summary_en": "The President stated that with the Chinese president they confirmed their will to strengthen friendship and cooperation",
+    "resumen": "En la cumbre del G20, Sheinbaum saludó a Xi Jinping y ambos dieron continuidad a lo conversado en APEC. La presidenta destacó la intención compartida de reforzar la amistad y la cooperación entre México y China."
   },
   {
     "title": "‘Martes de quincena’ no le cae bien al peso: ¿Cuánto pierde ante el dólar HOY?",
@@ -583,7 +625,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:23",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/12_xhPVRSnND0KsW5pu_V_uSFW8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/5UP5BE7TWBEMDKVKNIYPFCQYIQ.png",
     "title_en": "'fortnight's Tuesday 'doesn't suit the weight: how much do you lose to the HOY dollar?",
-    "summary_en": "The narrow interest rate differential between Mexico and the U.S. keeps investors cautious while the dollar's sale at 2034 pesos at banks."
+    "summary_en": "The narrow interest rate differential between Mexico and the U.S. keeps investors cautious while the dollar's sale at 2034 pesos at banks.",
+    "resumen": "El peso no tuvo un buen martes de quincena frente al dólar, que se vende en 20.34 pesos en bancos. La cautela de los inversionistas se explica por el estrecho diferencial de tasas entre México y Estados Unidos."
   },
   {
     "title": "Organismos empresariales de Zacatecas solicitan medidas fiscales para el 2027",
@@ -594,7 +637,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:21",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2022/02/01/66e47702bd55f.png",
     "title_en": "Company agencies in Zacatecas demand fiscal measures by 2027",
-    "summary_en": "The organisations propose to phase out the Nóminas Tax, strengthen their trust and assign all the resources earned by the tax to the tourist promotion."
+    "summary_en": "The organisations propose to phase out the Nóminas Tax, strengthen their trust and assign all the resources earned by the tax to the tourist promotion.",
+    "resumen": "Empresarios de Zacatecas pidieron ajustes fiscales de cara a 2027, entre ellos bajar gradualmente el Impuesto sobre Nóminas. También plantearon fortalecer su fideicomiso y que todo lo recaudado por hospedaje se destine a promover el turismo."
   },
   {
     "title": "Peso retrocede ante fortaleza del dólar",
@@ -605,7 +649,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:18",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21767700e11.webp",
     "title_en": "Weight back to the strength of the dollar",
-    "summary_en": "The weight devotes as operators evaluate US economic data and await the Banxico's monetary policy decision."
+    "summary_en": "The weight devotes as operators evaluate US economic data and await the Banxico's monetary policy decision.",
+    "resumen": "El peso perdió terreno ante un dólar más fuerte, en una jornada de espera en los mercados. Los operadores siguen atentos a los datos económicos de Estados Unidos y a la próxima decisión de política monetaria del Banxico."
   },
   {
     "title": "Precio del dólar hoy martes 15 de diciembre en México: peso mexicano abre con ganancias, pero revierte su avance",
@@ -616,7 +661,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:18",
     "image": "https://www.infobae.com/resizer/v2/NWSLDNREBNFFVNSDRVZBZJOPWU.jpg?auth=499ca519211e1c184ed49d3f790b10db62dd7e640b919d8dfece346c33d99a72&smart=true&width=1920&height=1080",
     "title_en": "Today's dollar price Tuesday December 15th in Mexico: Mexican peso opens with profits but challenges its advance",
-    "summary_en": "The dollar keeps a negative trend against Mexican peso for the third consecutive day"
+    "summary_en": "The dollar keeps a negative trend against Mexican peso for the third consecutive day",
+    "resumen": "El dólar abrió este martes 15 de diciembre con el peso avanzando, pero ese impulso se revirtió. Aun así, la divisa estadounidense mantiene una tendencia negativa frente a la moneda mexicana por tercer día consecutivo."
   },
   {
     "title": "Moisés Saba, el magnate que murió con su familia en un accidente de helicóptero cuando viajaba de Nueva York a México",
@@ -627,7 +673,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:17",
     "image": "https://www.infobae.com/resizer/v2/SYQXYIBEGNENLMS32SEWSQ4ITE.png?auth=18d40d3c17d736093aed84dc19c0c70d19c251a6f41ea1457ad8ec74ad7d2062&smart=true&width=1536&height=1024",
     "title_en": "Moses Saba, the magnate who died with his family in a helicopter incident while travelling from New York to Mexico",
-    "summary_en": "On the night of 10 January 2010, after landing at Toluca from New York, the Apusto helicopter, with his wife and his son and daughter-in-law and his wife, was travelling with his wife and his daughter-in-law and his daughter-in-law, crashed into a Baranca of San Lorenzo Acicilco, Cuajimalpa."
+    "summary_en": "On the night of 10 January 2010, after landing at Toluca from New York, the Apusto helicopter, with his wife and his son and daughter-in-law and his wife, was travelling with his wife and his daughter-in-law and his daughter-in-law, crashed into a Baranca of San Lorenzo Acicilco, Cuajimalpa.",
+    "resumen": "Moisés Saba, presidente de Unefon, murió junto a su esposa, su hijo y su nuera la noche del 10 de enero de 2010. El helicóptero Agusta en el que viajaban desde Nueva York se estrelló en una barranca de San Lorenzo Acopilco, Cuajimalpa, tras aterrizar en Toluca."
   },
   {
     "title": "Pablito Mix reacciona a acusaciones de presunto abuso y denuncia extorsión: ‘No pudieron sacarme el millón’",
@@ -638,7 +685,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:16",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/pPTxX2hcitP8utWeaapI2lA97V4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/ZZPDN7SZSFDDJIPDF2XJZORZDY.jpg",
     "title_en": "Pablito Mix Reacts to Allegations of Allegations of Abuse and Denouncing Expand: 'They Can't Take My Mil'",
-    "summary_en": "He was accused of allegedly abusing a young lady in Mexico City, after which the DJ spoke about and denied the statements."
+    "summary_en": "He was accused of allegedly abusing a young lady in Mexico City, after which the DJ spoke about and denied the statements.",
+    "resumen": "Pablito Mix salió a responder tras ser acusado de presunto abuso contra una joven en la Ciudad de México. El DJ negó los señalamientos y aseguró que se trata de una extorsión: «No pudieron sacarme el millón»."
   },
   {
     "title": "México en 2027: crecimiento de 2.0%, inflación persistente y un peso bajo presión",
@@ -649,7 +697,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:15",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b2163a1b7b97.jpeg",
     "title_en": "Mexico in 2027: 2.0% growth, persistent inflation and low pressure",
-    "summary_en": "By Janneth Quiroz Zamora, Director of Economics, Currency and Money Retirement."
+    "summary_en": "By Janneth Quiroz Zamora, Director of Economics, Currency and Money Retirement.",
+    "resumen": "El panorama para México en 2027 apunta a un crecimiento de 2.0%, con la inflación persistente y el peso bajo presión. Así lo plantea Janneth Quiroz Zamora, directora de Análisis Económico, Cambiario y Bursátil de Monex."
   },
   {
     "title": "El Rey León ofrecerá concierto navideño gratuito en CDMX este 18 de diciembre",
@@ -660,7 +709,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:15",
     "image": "https://www.infobae.com/resizer/v2/TP3RY2B6J5AORBJUGQ43LF36BM.jpg?auth=43f9d4969aaf906f7bfc4fafd71fcaae81870560375c1d66d5bbb061b1ef56c0&smart=true&width=1920&height=1290",
     "title_en": "The Lion King will offer free Christmas concert at CDMX this December 18",
-    "summary_en": "We'll give you headquarters and schedule so you don't miss the show."
+    "summary_en": "We'll give you headquarters and schedule so you don't miss the show.",
+    "resumen": "El Rey León tendrá un concierto navideño gratuito en la CDMX este 18 de diciembre. La nota detalla la sede y los horarios para que nadie se pierda el espectáculo."
   },
   {
     "title": "Combate al crimen, comercio y defensa de la democracia marcan reunión de México, Brasil y Canadá; esto acordaron en el G20",
@@ -671,7 +721,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:12",
     "image": "https://www.eluniversal.com.mx/resizer/v2/NTOBY5GSY5C5HEPSWDYKYGGPXU.png?auth=0fd70237cc9eb32b405ebb221637f09233ab13f9f0a633e877e505d5bec53964&smart=true&width=500",
     "title_en": "To fight crime, trade and defence of democracy mark meeting from Mexico, Brazil and Canada, this they agreed at G20",
-    "summary_en": "The leaders of the three nations held an event in the United States and also talked about the environment and gender equality"
+    "summary_en": "The leaders of the three nations held an event in the United States and also talked about the environment and gender equality",
+    "resumen": "México, Brasil y Canadá se reunieron en el marco del G20, en Estados Unidos, con el combate al crimen, el comercio y la defensa de la democracia al centro. Los líderes también abordaron el medio ambiente y la igualdad de género."
   },
   {
     "title": "Bailar o Morir (BOM): el encuentro musical de Miranda! y Lali",
@@ -682,7 +733,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:11",
     "image": "",
     "title_en": "Dancing or Dying (BOM): Miranda's and Lali's musical encounter",
-    "summary_en": "MÉRID.- What was born as a moment of fun among friends ended up becoming BOM (Daila or die), a music project that brought Miranda! and Lali together in an album with influence from the electronic pop, house and album. Lali Esposito, Ale Sergi and Juliana Gattas had already coincided with individual music projects but [...]"
+    "summary_en": "MÉRID.- What was born as a moment of fun among friends ended up becoming BOM (Daila or die), a music project that brought Miranda! and Lali together in an album with influence from the electronic pop, house and album. Lali Esposito, Ale Sergi and Juliana Gattas had already coincided with individual music projects but [...]",
+    "resumen": "Lo que empezó como diversión entre amigos se convirtió en BOM (Baila o Morir), el proyecto que unió a Miranda! y Lali. El álbum mezcla electro pop, house e italo disco, con Lali Espósito, Ale Sergi y Juliana Gattas ya conocidos entre sí por trabajos anteriores."
   },
   {
     "title": "Oficial: México enfrentará a Uruguay en el Estadio Corregidora de Querétaro",
@@ -693,7 +745,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:09",
     "image": "https://www.infobae.com/resizer/v2/XM5742GUHFC57J6G3LORQSWPPU.JPG?auth=1d1641faff8cef652182662750932eb51bc0ea0d9c94d50204964600164b4b49&smart=true&width=6658&height=4392",
     "title_en": "Officer: Mexico to face Uruguay at the Corregidora Stadio of Querétaro",
-    "summary_en": "The last time they faced them was November 2025"
+    "summary_en": "The last time they faced them was November 2025",
+    "resumen": "Ya es oficial: México se medirá con Uruguay en el Estadio Corregidora de Querétaro. Será un nuevo capítulo entre ambas selecciones, que se enfrentaron por última vez en noviembre de 2025."
   },
   {
     "title": "Hallan a dos hombres asesinados cerca del Ayuntamiento de Concordia, Sinaloa",
@@ -704,7 +757,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:05",
     "image": "",
     "title_en": "Two men killed near Concordia town hall, Sinaloa",
-    "summary_en": "MEXICO.- At Plajuela Morelos, close to the town president of Concordia, they found the bodies of two men with bullet hits. To date, the authorities have been unaware of whether those responsible have been put to leave them at that place. On the morning of this Tuesday, people who walked through the square alerted town council personnel about..."
+    "summary_en": "MEXICO.- At Plajuela Morelos, close to the town president of Concordia, they found the bodies of two men with bullet hits. To date, the authorities have been unaware of whether those responsible have been put to leave them at that place. On the morning of this Tuesday, people who walked through the square alerted town council personnel about...",
+    "resumen": "Dos hombres fueron hallados asesinados en la Plazuela Morelos, cerca de la presidencia municipal de Concordia, Sinaloa. Los cuerpos presentaban impactos de bala y las autoridades aún no saben si las víctimas fueron abandonadas en ese lugar."
   },
   {
     "title": "Hieren a equipo de ‘El Bebeto’ en Puebla: Atacaron a balazos autobús donde viajaban",
@@ -728,7 +782,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:03",
     "image": "https://www.eluniversal.com.mx/resizer/v2/LHPMR2YPINHSBNBJ355UNXIZBY.jpg?auth=c61cc8020c9242782120f2ef4b35bd357685c070149faab583615f803ad0ef12&smart=true&width=500",
     "title_en": "The official plane of Veracruz adds 120 flights during Rocío Nahle's government.",
-    "summary_en": "The information contrasts with Nahle's announcement of 28 November about the sale of official aircraft and helicopters as part of measures to generate savings"
+    "summary_en": "The information contrasts with Nahle's announcement of 28 November about the sale of official aircraft and helicopters as part of measures to generate savings",
+    "resumen": "El avión oficial de Veracruz acumula 120 vuelos durante el gobierno de Rocío Nahle, señalados como viajes partidistas. El dato contrasta con lo anunciado el 28 de noviembre sobre vender aeronaves oficiales para generar ahorros."
   },
   {
     "title": "Colectivos ambientalistas exigen intervención de Sheinbaum para revisar nueva ley ambiental: denuncian retroceso y aprobación acelerada",
@@ -739,7 +794,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 11:01",
     "image": "https://www.infobae.com/resizer/v2/WUOVTSYYY5B27GSQVAFXZAOGWI.jpg?auth=c6486d2b8841c200176fa6fc3de604f84daf9281e76c2ddcf1fa1ab4f6f0f8d2&smart=true&width=1500&height=738",
     "title_en": "Environmental collectives demand Sheinbaum's intervention to review new environmental law: they report receding and accelerating approval",
-    "summary_en": "The Act replaced the legislation that had been in force for 40 years and put forward important changes but also warns about retreats in environmental defence"
+    "summary_en": "The Act replaced the legislation that had been in force for 40 years and put forward important changes but also warns about retreats in environmental defence",
+    "resumen": "Colectivos ambientalistas pidieron a Sheinbaum intervenir para revisar la nueva ley ambiental, que sustituye a una vigente desde hace 40 años. Denuncian retrocesos en la defensa del medio ambiente y una aprobación acelerada, pese a los cambios importantes que propone."
   },
   {
     "title": "IMSS reporta 72 mil accidentes de motocicleta al año; hace un llamado a conducir con casco y sin efectos del alcohol",
@@ -750,7 +806,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 10:55",
     "image": "https://www.eluniversal.com.mx/resizer/v2/BL3I7DVVZFBAZETTDQPJ77CKBQ.jpg?auth=2d10212b4b98ef5dd0a9e618536af55ca4b7aefbe35d757e77a4fdec3d4b5c7f&smart=true&width=500",
     "title_en": "IMSS reports 70,000 motorcycle accidents a year and calls for a ride with an anti-alcohol",
-    "summary_en": "IMSS Director Zoé Robledo said that the figure represented an exponential increase from 2018"
+    "summary_en": "IMSS Director Zoé Robledo said that the figure represented an exponential increase from 2018",
+    "resumen": "El IMSS reporta 72 mil accidentes de motocicleta al año, un incremento exponencial respecto a 2018, según su director, Zoé Robledo. Ante esa cifra, el llamado es claro: usar casco y no conducir bajo los efectos del alcohol."
   },
   {
     "title": "Cae \"La Paloma\", presunta líder del Cártel de Colima; también detiene a dos operadoras financieras",
@@ -761,7 +818,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 10:53",
     "image": "https://www.eluniversal.com.mx/resizer/v2/CKB5CF4TZVGP7EP4SCAFE3BRUM.jpeg?auth=6950074f155b0a170b65ffe46f77b434139e2ba0634350281a88b4fc59ffcdf2&smart=true&width=500",
     "title_en": "Cae \"La Paloma,\" alleged leader of the Colima Cartel, also stops two financial operators",
-    "summary_en": "They were arrested by federal and state elements deployed for operation called Gusano Blanco"
+    "summary_en": "They were arrested by federal and state elements deployed for operation called Gusano Blanco",
+    "resumen": "Elementos federales y estatales detuvieron a «La Paloma», presunta líder del Cártel de Colima. En la operación Gusano Blanco también cayeron dos presuntas operadoras financieras."
   },
   {
     "title": "Chirey Tiggo 8 Pro 2027: nueva imagen, más equipamiento y precios en México",
@@ -772,7 +830,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 10:53",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b216fd57d108.jpeg",
     "title_en": "Chirey Tiggo 8 Pro 2027: new image, more equipment and prices in Mexico",
-    "summary_en": "The 3-row SUV's petrol version adopts the design of Tiggo 8 Pro hybrid plug-in, adds equipment and arrives to Mexico in two versions from $589,900 pesos."
+    "summary_en": "The 3-row SUV's petrol version adopts the design of Tiggo 8 Pro hybrid plug-in, adds equipment and arrives to Mexico in two versions from $589,900 pesos.",
+    "resumen": "La Chirey Tiggo 8 Pro 2027 a gasolina llega a México con nueva imagen, más equipamiento y dos versiones desde $589,900 pesos. Esta SUV de tres filas adopta el diseño de su variante híbrida enchufable."
   },
   {
     "title": "Camila dice “Adios” con sus últimos conciertos en México: fechas, sedes y horarios",
@@ -783,7 +842,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 10:50",
     "image": "https://www.infobae.com/resizer/v2/SCE2KGYIRFH3ZAG765QBE37LQU.jpg?auth=e4da193732cde108abb7183bed2160986390d60951481aabad543e9bd8cec6a1&smart=true&width=2993&height=2245",
     "title_en": "Camila says \"Adios\" with his latest concerts in Mexico: dates, headquarters and schedules",
-    "summary_en": "Camilla challenges four concerts in Mexico before the closure of Farewell World Tour, a tour that brings together Mario Domm, Pablo Hurtado and Samo and keeps an open mind about the future of the group"
+    "summary_en": "Camilla challenges four concerts in Mexico before the closure of Farewell World Tour, a tour that brings together Mario Domm, Pablo Hurtado and Samo and keeps an open mind about the future of the group",
+    "resumen": "Camila encara cuatro conciertos en México antes de cerrar su Adiós World Tour, con Mario Domm, Pablo Hurtado y Samo al frente. La despedida deja abierta la incógnita sobre qué seguirá para el grupo."
   },
   {
     "title": "UIF bloqueó cuentas de 16 personas tras solicitud de la ASF por mal uso del gasto público",
@@ -794,7 +854,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 10:44",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/04/29/69f1b3d2801a5.jpeg",
     "title_en": "UIF blocked accounts of 16 people after ASF's request for misusing public spending",
-    "summary_en": "The Financial Intelligence Unit (FIU) of the Ministry of Finance and Public Credit (SHCP) reported that it did conduct an account blockade of 16 people following an application by the Federation's Supreme Audit (ASF) to detect mismanagement of public resources."
+    "summary_en": "The Financial Intelligence Unit (FIU) of the Ministry of Finance and Public Credit (SHCP) reported that it did conduct an account blockade of 16 people following an application by the Federation's Supreme Audit (ASF) to detect mismanagement of public resources.",
+    "resumen": "La UIF bloqueó las cuentas de 16 personas a petición de la ASF, que detectó mal manejo de recursos públicos. La medida fue informada por la propia Unidad de Inteligencia Financiera, dependiente de Hacienda."
   },
   {
     "title": "Violencia imparable en Sinaloa: dejan dos muertos frente a la presidencia municipal de Concordia",
@@ -805,7 +866,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 10:44",
     "image": "https://www.infobae.com/resizer/v2/AV5JIA4ZBZFUTAPSSKNSHMJNII.jpg?auth=d7a7054870008def09946cafe611d76ad38b2062add25f2f7f5dd8ac7b35c215&smart=true&width=1920&height=1080",
     "title_en": "Unstoppable violence in Sinaloa: Two killed in front of the town president of Concordia",
-    "summary_en": "At the beginning of December eight suspected members of Los Chapitos were killed in a confrontation with federal forces"
+    "summary_en": "At the beginning of December eight suspected members of Los Chapitos were killed in a confrontation with federal forces",
+    "resumen": "Dos muertos fueron dejados frente a la presidencia municipal de Concordia, en otro episodio de la violencia en Sinaloa. A principios de diciembre, ocho presuntos integrantes de Los Chapitos fueron abatidos en un enfrentamiento con fuerzas federales."
   },
   {
     "title": "Amazon está rematando el celular con mucha batería ideal para regalar en Navidad: el Xiaomi Redmi Note 17 de 128 GB",
@@ -816,7 +878,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 10:43",
     "image": "",
     "title_en": "Amazon's cutting his cell phone with a lot of batteries ideal to give at Christmas: the Xiaomi Redmi Note 17 of 128 GB",
-    "summary_en": "If you want to give a good gift at Christmas, then you should have an eye at this 128 GB Xiaomi Redmi Note 17 cell phone, which though looks basic, has an enormous 7.700 mAh and Android 16 that makes it a good, fair and cheap choice. Can be found at Amazon Mexico for only 4,697 pesos in Green and Violet colors. Can be paid at 15..."
+    "summary_en": "If you want to give a good gift at Christmas, then you should have an eye at this 128 GB Xiaomi Redmi Note 17 cell phone, which though looks basic, has an enormous 7.700 mAh and Android 16 that makes it a good, fair and cheap choice. Can be found at Amazon Mexico for only 4,697 pesos in Green and Violet colors. Can be paid at 15...",
+    "resumen": "Amazon México remata el Xiaomi Redmi Note 17 de 128 GB en 4,697 pesos, en colores Verde y Violeta, como opción para regalar en Navidad. Destaca por su batería de 7,700 mAh y Android 16, con pago a 15 meses entre las opciones mencionadas."
   },
   {
     "title": "Roblox tiene su propio Spotify Wrapped: estos fueron los juegos más populares en México durante 2026",
@@ -827,7 +890,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 10:43",
     "image": "",
     "title_en": "Roblox has his own Spotify Wrapped: these were the most popular games in Mexico during 2026",
-    "summary_en": "Roblox also has his own year-end review. The platform presented Roblox Replay 2026, a report that compiles the trends, experiences and activities that have been among its million users in recent months. And while much of the attention's in the most popular video games, data also show how Roblox has become..."
+    "summary_en": "Roblox also has his own year-end review. The platform presented Roblox Replay 2026, a report that compiles the trends, experiences and activities that have been among its million users in recent months. And while much of the attention's in the most popular video games, data also show how Roblox has become...",
+    "resumen": "Roblox presentó su propio resumen de fin de año, Roblox Replay 2026, con las tendencias y experiencias que marcaron a su comunidad. El reporte también revela cuáles fueron los juegos más populares en México durante 2026."
   },
   {
     "title": "Fórmulas y consejos para calcular el aguinaldo",
@@ -838,7 +902,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 10:41",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b216d5fecbb5.jpeg",
     "title_en": "Formulas and advice for calculating an aquinald",
-    "summary_en": "The 2026 aquinald equals at least 15 days of salary but the amount may vary by income and time worked, as the basis for calculation depends on the daily salary and how long each person has been employed."
+    "summary_en": "The 2026 aquinald equals at least 15 days of salary but the amount may vary by income and time worked, as the basis for calculation depends on the daily salary and how long each person has been employed.",
+    "resumen": "Calcular el aguinaldo 2026 parte de un mínimo de 15 días de salario, pero el monto final varía en cada caso. La clave está en el sueldo diario y en el tiempo que cada persona lleva trabajando."
   },
   {
     "title": "UIF bloquea cuentas de 16 personas por irregularidades en recursos públicos detectadas por la ASF",
@@ -849,7 +914,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 10:38",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/05/6aec2826495d2.jpeg",
     "title_en": "FIU blocks accounts of 16 people for irregularities in public resources found by FSA",
-    "summary_en": "The FIU put eight physical and eight moral persons on its list of blockades after requests from the FSA for financial research."
+    "summary_en": "The FIU put eight physical and eight moral persons on its list of blockades after requests from the FSA for financial research.",
+    "resumen": "La UIF sumó a ocho personas físicas y ocho morales a su lista de bloqueados por irregularidades con recursos públicos. Las incorporaciones respondieron a solicitudes de investigación financiera de la ASF."
   },
   {
     "title": "FGR atrae caso de Jeshua Cisneros, joven que habría sido arrojado a un canal de aguas negras por policías del Edomex",
@@ -860,7 +926,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 10:37",
     "image": "https://www.infobae.com/resizer/v2/T627T2YXGFHDNND6EOSHDJBXY4.jpg?auth=9e0ba5b5fb122d8f9b417b0eb8217c7257a503d8c6b9ea6cb3652d31833638c4&smart=true&width=1920&height=1080",
     "title_en": "FGR attracts case of Jeshua Cisneros, a young man who had been thrown into a black water channel by police officers from the Edomex",
-    "summary_en": "The families were notified during a meeting with the Government and required thorough proceedings after reporting months of delays and omissions in previous state investigations"
+    "summary_en": "The families were notified during a meeting with the Government and required thorough proceedings after reporting months of delays and omissions in previous state investigations",
+    "resumen": "La FGR atrajo el caso de Jeshua Cisneros, el joven que habría sido arrojado a un canal de aguas negras por policías del Edomex. Las familias, notificadas en una reunión con Gobernación, exigieron diligencias exhaustivas tras meses de retrasos y omisiones estatales."
   },
   {
     "title": "IMSS e ISSSTE presentan avances del plan 12 acciones en 120 días; destacan obras hospitalarias y basificación de médicos",
@@ -974,7 +1041,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 10:04",
     "image": "https://cdn-3.expansion.mx/dims4/default/db5bf6a/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F0e%2Ff9%2F69e5a6b340958233ec2a14dda21f%2Fsheinbaum-carney-lula-g20.jpeg",
     "title_en": "Mexico, Canada and Brazil Announce Alliance about Trading and Combating Organized Crime",
-    "summary_en": "Lula said on Monday at G20 that applying tariffs means \"using trade as a weapon,\" after the U.S. announced that it's evaluating applying new customs charges to Brazilian products."
+    "summary_en": "Lula said on Monday at G20 that applying tariffs means \"using trade as a weapon,\" after the U.S. announced that it's evaluating applying new customs charges to Brazilian products.",
+    "resumen": "México, Canadá y Brasil anunciaron una alianza en comercio y combate al crimen organizado. En el G20, Lula advirtió el lunes que aplicar aranceles equivale a «usar el comercio como arma», tras el anuncio de Estados Unidos de evaluar nuevas tasas a productos brasileños."
   },
   {
     "title": "Wall Street abre con números mixtos, mientras hay ganancias en tecnológicas",
@@ -1154,7 +1222,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 08:37",
     "image": "https://cdn-3.expansion.mx/dims4/default/d608029/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Feb%2Fe3%2Fb40643a14725bc952ad02f5a63c8%2Fbancos-25-diciembre-mexico-navidad.jpg",
     "title_en": "Will the banks open on December 24 and 25? That's how they'll be operating during Christmas week in Mexico",
-    "summary_en": "The national banking and securities Commission's schedule should be taken into account by customers of banking institutions operating in the country."
+    "summary_en": "The national banking and securities Commission's schedule should be taken into account by customers of banking institutions operating in the country.",
+    "resumen": "¿Habrá bancos abiertos el 24 y 25 de diciembre? Así operarán durante la semana de Navidad en México. Los clientes deben tomar en cuenta el calendario de la Comisión Nacional Bancaria y de Valores."
   },
   {
     "title": "De 2,499 a 899 pesos: uno de los mejores teclados gamer de Razer ya tiene oferta histórica en Amazon para estrenar en Navidad 2026",
@@ -1204,7 +1273,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 07:07",
     "image": "https://cdn-3.expansion.mx/dims4/default/ea05b3a/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Ff6%2F10%2Fea7e8bec47a082a02ff677894fa0%2Fistock-160364335.jpg",
     "title_en": "2026 confirmed the strength and fragility of Mexican trade",
-    "summary_en": "Fair reading is neither triumphalist nor pessimistic. Mexico shown that it can export far more in an adverse environment but vulnerability grew with its fortress."
+    "summary_en": "Fair reading is neither triumphalist nor pessimistic. Mexico shown that it can export far more in an adverse environment but vulnerability grew with its fortress.",
+    "resumen": "2026 dejó una lección doble para el comercio mexicano: fortaleza para exportar más incluso en un entorno adverso, pero también mayor vulnerabilidad. La lectura, advierte la columna, no es ni triunfalista ni pesimista."
   },
   {
     "title": "Izzi ya ofrece Crunchyroll a todos sus suscriptores y tendrá un precio especial los primeros cuatro meses",
