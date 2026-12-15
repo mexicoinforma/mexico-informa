@@ -8,7 +8,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 00:10",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/gC9ooRrwSvnLy9QHc20wKMFYZJY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/SAKGB5C5C5AGHNN3UJQHDQMEX4.jpeg",
     "title_en": "'If you should, pay them ': Mayor of Tapilula, Chiapas, surrender his brother to the authorities",
-    "summary_en": "Rosemberg Díaz, mayor of Tapilula, confirmed his brother's surrender to the authorities after his report of assault."
+    "summary_en": "Rosemberg Díaz, mayor of Tapilula, confirmed his brother's surrender to the authorities after his report of assault.",
+    "resumen": "Hay frases que se dicen fácil en un discurso y se vuelven mucho más pesadas cuando toca aplicarlas en casa. En Tapilula, Chiapas, el alcalde Rosemberg Díaz Utrilla decidió poner esa idea a prueba frente a las cámaras: presentó a su propio hermano ante las autoridades después de que el hombre fuera señalado como presunto responsable de una agresión. Su mensaje, repetido con insistencia durante una transmisión en vivo difundida en las redes sociales del Ayuntamiento, fue directo y sin rodeos: si su hermano la debe, su hermano la paga. No se trató de un comunicado frío ni de una declaración leída por un vocero, sino de una escena pública en la que el presidente municipal buscó dejar claro que el parentesco no sería un escudo frente a una denuncia.\n\nSegún explicó el propio alcalde, todo comenzó con una denuncia que llegó a las autoridades por la vía digital y en la que se señalaba la presunta participación de su hermano en un delito de agresión. Díaz Utrilla mencionó a Marcos Velasco como el ciudadano que habría presentado esa denuncia y sostuvo que, como cualquier persona que acude a pedir atención, merecía ser escuchado y atendido. A partir de ese señalamiento, el director municipal realizó la búsqueda correspondiente y localizó al hermano del alcalde como el presunto responsable. El edil insistió en que la detención se llevó a cabo sin violencia, que el hombre no presentaba golpes, que no opuso resistencia y que la entrega se hacía de manera voluntaria, un detalle que subrayó varias veces como parte de su intento de mostrar que el procedimiento se estaba haciendo a la vista de todos y sin excesos.\n\nEl discurso del alcalde también se apoyó en una idea que repitió como eje de su actuación: en Chiapas no debe haber impunidad. Díaz Utrilla recordó los dichos del gobernador Eduardo Ramírez y de su administración en ese sentido, y afirmó que en su municipio no se toleraría a nadie que estuviera involucrado en un hecho de este tipo, sin importar quién fuera. “El que nada debe, nada teme”, fue otra de las frases con las que acompañó la entrega, junto con un llamado a no desinformar y a permitir que las autoridades hagan su trabajo. En ese mismo tono, pidió que se presentaran las pruebas correspondientes y aseguró que su deber como autoridad es con el pueblo, no con su familia, una declaración que busca separar su papel como hermano de su responsabilidad como presidente municipal.\n\nAl final de la transmisión se observó cómo el hombre fue esposado para ser trasladado a Pichucalco, donde el caso se llevará en un territorio que el propio alcalde describió como neutro. Ese traslado es un punto importante, porque apunta a que la investigación no se quede únicamente en el ámbito local donde el acusado es hermano de la máxima autoridad municipal, sino que avance en un espacio distinto, ante la Fiscalía General del Estado de Chiapas, a la que fue entregado. Hasta ese momento, el alcalde no detalló públicamente en qué consistió exactamente la agresión denunciada ni ofreció más información sobre las circunstancias del hecho, por lo que lo que sigue ahora es el trabajo de las autoridades encargadas de investigar, reunir pruebas y determinar responsabilidades conforme a la ley. Lo ocurrido en Tapilula deja una imagen poco común en la política local: un alcalde entregando a un familiar cercano y diciendo, en público, que la ley debe aplicarse igual para todos. Más allá del impacto de la frase y de la transmisión en vivo, el caso ahora entra en la etapa que realmente importa para la ciudadanía, la de la investigación formal. Será ahí donde se deberá esclarecer qué pasó, escuchar a las partes, valorar las pruebas y decidir si existen elementos para proceder. Mientras tanto, el mensaje que Rosemberg Díaz Utrilla quiso dejar grabado es claro: en su municipio, aseguró, nadie estará por encima de la justicia, ni siquiera su propio hermano."
   },
   {
     "title": "Temblor hoy en México: noticias actividad sísmica 15 de diciembre de 2026",
@@ -19,7 +20,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 00:02",
     "image": "https://www.infobae.com/resizer/v2/STQDGTFSXNETTP7W7OC5CLVX7M.png?auth=b6b9a3cb36fae2363555e5cfd82e9a79ee976627aa2a90b8ec97320dcf8394ab&smart=true&width=1408&height=768",
     "title_en": "Today's earthquake in Mexico: news seismic activity December 15, 2026",
-    "summary_en": "Keep up with all updates about telepast movements throughout the country"
+    "summary_en": "Keep up with all updates about telepast movements throughout the country",
+    "resumen": "En México, revisar si tembló ya forma parte de la rutina de muchas personas al despertar, y este martes 15 de diciembre no es la excepción. Desde las primeras horas del día se mantiene un seguimiento en vivo de la actividad sísmica en todo el país, con actualizaciones minuto a minuto sobre cualquier movimiento telúrico que se registre en el territorio nacional. La información de referencia para este monitoreo es la del Servicio Sismológico Nacional, el organismo encargado de vigilar de manera permanente lo que ocurre bajo el suelo mexicano y de reportar, cuando sucede un sismo, datos clave como su magnitud, su profundidad y la zona donde se ubicó el epicentro. Esos tres elementos son los que permiten entender, de entrada, qué tan fuerte fue un movimiento, qué tan cerca de la superficie se originó y en qué punto del país comenzó.\n\nQue exista un seguimiento continuo no es un capricho ni una exageración: México está ubicado en una zona sísmica, y esa condición forma parte de su geografía. Debajo del territorio nacional interactúan cinco placas tectónicas: la de Norteamérica, la del Pacífico, la de Cocos, la de Rivera y la del Caribe. El contacto y el movimiento constante entre estas placas es lo que ubica al país en una zona de alta sismicidad y explica por qué los temblores son un fenómeno recurrente en distintas regiones, especialmente en las costas del Pacífico y en el sur y centro del país, aunque en realidad pueden registrarse movimientos en diversas entidades. Entender ese contexto ayuda a leer las noticias sísmicas con menos alarma y con más información: que haya registros frecuentes no significa automáticamente que exista una emergencia, porque buena parte de la actividad que detectan los instrumentos es de baja magnitud y muchas veces ni siquiera se percibe en la superficie.\n\nPor eso, en una cobertura en vivo como la de este martes, lo importante no es solo saber si hubo un movimiento, sino conocer sus características completas antes de sacar conclusiones. La magnitud indica la energía liberada, la profundidad ayuda a estimar qué tan intenso pudo sentirse en las zonas cercanas y el epicentro permite ubicar a qué comunidades pudo afectar en mayor medida. También es fundamental esperar la información oficial y sus actualizaciones, porque los primeros reportes de un sismo pueden ajustarse conforme los especialistas revisan los registros de las estaciones sismológicas distribuidas por el país. En tiempos en los que un rumor corre más rápido que un dato confirmado en redes sociales, seguir la información del Servicio Sismológico Nacional es la mejor manera de distinguir entre un temblor real, una percepción aislada o simplemente una cadena de mensajes sin sustento.\n\nMientras el monitoreo de este 15 de diciembre continúa, el llamado de fondo es el de siempre en un país sísmico: estar informados y preparados sin caer en pánico. Conocer las rutas de evacuación en casa, en el trabajo y en la escuela, identificar las zonas seguras, tener a la mano documentos importantes y saber cómo actuar durante y después de un movimiento son medidas generales de prevención que pueden marcar la diferencia cuando ocurre un sismo de mayor intensidad. Conviene recordar que los temblores no se pueden predecir con fecha y hora exacta; lo que sí existe es la vigilancia permanente y la información oficial en tiempo real. Así, la jornada de este martes transcurre con los instrumentos atentos y con la población pendiente de cualquier actualización. Si se registra un movimiento relevante, los datos de magnitud, profundidad y epicentro serán la guía para saber dónde se sintió, con qué fuerza y si se requieren acciones adicionales por parte de las autoridades de protección civil. Y si el día avanza sin novedades importantes, también eso forma parte de la normalidad sísmica de México: un país que convive todos los días con el movimiento de cinco placas tectónicas y que ha aprendido, a fuerza de experiencia, que la mejor respuesta ante un temblor empieza mucho antes de que la tierra se mueva, con información confiable y con una cultura de prevención que se practique todo el año, no solo cuando suena la alerta."
   },
   {
     "title": "Sheinbaum defiende la soberanía y la cooperación",
@@ -30,7 +32,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 23:57",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b20d5d624239.jpeg",
     "title_en": "Sheinbaum challenges sovereignty and cooperation",
-    "summary_en": "The Mexican president highlighted the work of migrants in the US and his economic model's achievements and advanced strategic alliances with Japan, the European Union and India."
+    "summary_en": "The Mexican president highlighted the work of migrants in the US and his economic model's achievements and advanced strategic alliances with Japan, the European Union and India.",
+    "resumen": "Hay una idea que México quiso dejar sobre la mesa frente a las economías más grandes del planeta: crecer no tiene por qué significar que otro pierda. En la primera plenaria de la Cumbre del G20 en Miami, la presidenta Claudia Sheinbaum defendió un orden internacional de prosperidad compartida y colocó la soberanía nacional como eje de la política exterior mexicana, sin renunciar por ello a cooperar con sus socios. Durante la sesión dedicada al crecimiento económico y la desregulación, sostuvo que es posible construir un mundo en el que todas las naciones se desarrollen sin que el avance de una vaya en detrimento de las demás, una frase que resume el tono de su intervención: apertura hacia afuera, pero con límites claros sobre las decisiones internas de cada país.\n\nEl ejemplo que puso al centro fue la relación con Estados Unidos, a la que describió como una muestra global de lo que puede lograrse mediante la cooperación. Recordó que ambos países sostienen la relación comercial más importante del mundo, con un intercambio que supera los 870,000 millones de dólares y un tránsito diario de unos 300,000 vehículos a lo largo de la frontera común. Esa integración, afirmó, genera beneficios directos para las empresas, para las y los trabajadores y para la sociedad de los dos lados. También habló de seguridad: aseguró que se ha avanzado en construir la frontera más segura de la historia reciente y en una colaboración estrecha en esa materia, siempre, subrayó, con respeto a los territorios y a las leyes de cada nación. En ese mismo mensaje reconoció a las y los migrantes mexicanos que viven en Estados Unidos por su contribución en ambos lados de la frontera, un gesto que conecta la agenda económica con la humana.\n\nHacia adentro, la mandataria expuso el modelo de desarrollo que impulsa su gobierno, basado en combinar inversión pública y privada con una distribución justa de la riqueza. Para respaldarlo citó cifras del Banco Mundial según las cuales 17.3 millones de personas han salido de la pobreza en México, con una reducción de la población en esa condición del 35% al 20%. Más allá de los números, planteó una reflexión sobre la justicia social: la verdadera grandeza de un país, dijo, se mide por el bienestar y la felicidad de su gente. Es una manera de presentar el crecimiento no solo como una meta macroeconómica, sino como algo que debería sentirse en la vida cotidiana de las familias.\n\nLa agenda no se quedó en el discurso. Antes de la plenaria, Sheinbaum se reunió con la primera ministra de Japón, Sanae Takaichi, con quien coincidió en fortalecer la relación bilateral y acordó crear la Comisión México-Japón 2050 para identificar nuevas oportunidades de colaboración. Con la presidenta de la Comisión Europea, Ursula von der Leyen, y el primer ministro de Países Bajos, Rob Jetten, abordó el avance del Acuerdo Global Modernizado entre México y la Unión Europea, así como las inversiones neerlandesas en el país. También saludó al primer ministro de India, Narendra Modi, con quien refrendó los lazos de cooperación. Por la noche, acompañada por el secretario de Relaciones Exteriores, Roberto Velasco Álvarez, asistió a la cena de gala ofrecida por Donald Trump y su esposa Melania Trump en Mar-a-Lago, cerrando una jornada en la que México buscó mostrarse como un socio confiable, abierto a alianzas estratégicas en Asia y Europa, pero firme en defender su soberanía."
   },
   {
     "title": "Samuel García y familiares serían investigados por huachicol fiscal, lavado de dinero y crimen organizado, ligados a “El Señor de los Buques”",
@@ -41,7 +44,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 23:56",
     "image": "https://www.infobae.com/resizer/v2/PYZNAMW7BVBM7GN6TI7AJYQ2QA.png?auth=61d91fb926bbf5c025239833a950d5079e476112c172cb088dc92a37844b1d7b&smart=true&width=2752&height=1536",
     "title_en": "Samuel García and family members would be investigated by fiscal police, money laundering and organized crime, linked to \"The Lord of Ships\"",
-    "summary_en": "The Governor of Nuevo León would face a federal inquiry that connects state public money, fuel smuggling and links with the Northeast Cartel"
+    "summary_en": "The Governor of Nuevo León would face a federal inquiry that connects state public money, fuel smuggling and links with the Northeast Cartel",
+    "resumen": "El caso estalló en cuestión de horas y ya mezcla dinero público, combustible de contrabando y crimen organizado. Primero se supo que la Unidad de Inteligencia Financiera solicitó formalmente el congelamiento de las cuentas del gobernador de Nuevo León, Samuel García, y después trascendió que el mandatario y su red familiar serían investigados por una trama con tres frentes: la triangulación de recursos públicos por 7,200 millones de pesos, el huachicol fiscal y presuntos nexos con el crimen organizado ligados a Roberto Blanco Cantú, conocido como “El Señor de los Buques”. Según investigaciones periodísticas citadas en la nota, la indagatoria federal involucraría a familiares, colaboradores cercanos y al menos 35 empresas del entorno del gobernador, y apuntaría a que el despacho jurídico de su padre operó como punto de confluencia entre dinero público estatal y recursos de una red de contrabando de combustible con conexiones al Cártel del Noreste. Son señalamientos en investigación, no una sentencia.\n\nLa tarde del lunes se dio a conocer que la UIF pidió a la Comisión Nacional Bancaria y de Valores incorporar a García, a su padre Samuel García Mascorro, al despacho jurídico que comparten y a la empresa Saga Tierras y Bienes Inmuebles a la Lista de Personas Bloqueadas. La medida se habría desprendido de seis oficios que la Auditoría Superior de la Federación envió el viernes 11 de diciembre a la UIF. García negó el bloqueo en un video: dijo que sus cuentas seguían activas, aunque reconoció que podrían suspenderlas. Vinculó la difusión con el arranque, el 13 de diciembre, de la campaña por la gubernatura, en la que su esposa Mariana Rodríguez es aspirante de Movimiento Ciudadano; no se habría pedido bloquear las cuentas de ella, aunque se advirtió de una posible contaminación financiera.\n\nLa ASF documentó operaciones por más de 7,200 millones de pesos provenientes del Gobierno de Nuevo León, de los cuales al menos 728.13 millones habrían llegado al despacho jurídico vinculado con García y su padre. El órgano fiscalizador habría presentado una denuncia penal ante la Fiscalía General de la República desde el 16 de octubre. Ese despacho es GMA Firma Jurídica Fiscal, operado por Samuel García Mascorro y Samuel García Villarreal, padre y medio hermano del gobernador. La investigación federal habría organizado el caso en cuatro ejes —red familiar, corrupción, huachicol y crimen organizado— y parte de los recursos habría facilitado la adquisición de inmuebles de alto valor, entre ellos un terreno de 17 hectáreas en San Pedro Garza García. El despacho también habría recibido dinero de redes de contrabando de combustible.\n\nLas rutas del dinero descritas son varias. Una señala que GMA facturó 308.7 millones de pesos a Enerey Latinoamérica, empresa que recibió 68.4 millones de Petroland, que a su vez facturó 701.5 millones a Energéticos Citrícola; ambas habrían formado parte de la red que Blanco Cantú utilizó para mover combustible de contrabando, y el despacho habría operado para que clientes gasolineros obtuvieran devoluciones de IVA. Otras rutas mencionan 4.9 millones desde BSQ Global Corporation y 22 depósitos de NR Latinoamérica por 78.4 millones desde 2022, con conexiones hacia empresas investigadas por huachicol fiscal. El vínculo más directo con Blanco Cantú sería José Antonio Cortés Huerta, alias “El Titán”, identificado como su operador y detenido el 10 de mayo de 2026, quien habría contratado, a través de JCH Capital, al despacho de un tío del gobernador, que recibió 1.3 millones por servicios contables. También habría movimientos hacia Texas, empresas fantasma y personas fallecidas. Blanco Cantú es buscado desde septiembre de 2025 como presunto cerebro de una red que introdujo al menos 18 millones de litros de diésel ilegal con documentación falsa; en marzo de 2025, un buque llegó a Tampico declarando aditivos y en realidad cargaba 10 millones de litros de diésel. García ha rechazado cualquier ilegalidad suya o del despacho de su padre y sostuvo que la conducta de sus clientes es responsabilidad de ellos, mientras el dirigente de Movimiento Ciudadano, Jorge Álvarez Máynez, presentó una queja ante el INE por un presunto intento federal de intervenir en la elección de Nuevo León 2026-2027."
   },
   {
     "title": "Banamex prevé pausa en decisión de política monetaria; nuevo recorte, a mediados del 2027",
@@ -52,7 +56,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 23:25",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b20cb065cf2e.jpeg",
     "title_en": "Banamex anticipates pause in decision of monetary policy, new cut, mid 2027",
-    "summary_en": "He believes that the potential conditions of slack in the economy are being underestimated."
+    "summary_en": "He believes that the potential conditions of slack in the economy are being underestimated.",
+    "resumen": "Todo apunta a que esta semana no habrá movimiento en el costo del dinero, pero la historia no termina ahí. Banamex anticipa que la decisión de política monetaria de este jueves será de pausa, con lo que la tasa objetivo cerraría el año en 6.25 por ciento. El siguiente capítulo, según su lectura, llegaría hacia mediados de 2027, cuando Banco de México buscaría una ventana para aplicar un recorte de 25 puntos base y llevarla a 6.00 por ciento. No se trata de un giro brusco, sino de un paso medido dentro de una postura que, a juicio de Iván Arias, director de estudios económicos de la institución, sigue inclinada entre la mayoría de los integrantes de la Junta de Gobierno a reducir la restricción monetaria. La advertencia de fondo es que se estarían subestimando las posibles condiciones de holgura de la economía, un punto clave porque de esa holgura depende, en buena medida, cuánto espacio queda para que los precios sigan moderándose sin presionar de más la actividad.\n\nEl pronóstico viene acompañado de una foto de crecimiento sin sobresaltos, pero tampoco sin dudas. Banamex estima que la economía crecerá 2.0 por ciento este año y otro 2.0 por ciento en 2027, un ritmo que, en palabras de Arias, implica que prácticamente no hay holgura significativa en el horizonte de corto plazo. A eso se suma que parte de las decisiones de inversión se mantiene a la espera de la negociación del TLCAN, un factor que introduce incertidumbre sobre los planes de las empresas. Con ese escenario, la inflación se ubicaría en 3.9 por ciento tanto al cierre de este año como el próximo, mientras el tipo de cambio terminaría este año en 20.00 pesos por dólar y se colocaría en 20.8 durante 2027. Arias fue directo al conectar esas piezas: con el crecimiento observado este año y el esperado para el siguiente, ya no habría condiciones de holgura que permitan que la inflación subyacente siga bajando, de ahí la cautela para mover la tasa demasiado pronto y la idea de esperar una mejor ventana el próximo año.\n\nLa presentación no se quedó en tasas y pronósticos. Edgardo del Rincón, director general de Banamex, puso el momento en una escala mayor: la reconfiguración económica de América del Norte está abriendo oportunidades y, en su visión, México está llamado a ser protagonista, siempre que cuente con instituciones fuertes, competitivas y con visión de largo plazo. Ese mensaje también sirve para explicar la etapa que atraviesa el propio banco, a dos años de haberse separado de Citi, que todavía conserva una participación mayoritaria. Del Rincón enumeró cinco prioridades: concretar la desconsolidación para ser una institución plenamente independiente, más ágil y eficiente; crecer con disciplina; construir su marca corporativa y de inversión, con el relanzamiento de su banca corporativa a inicios de 2027; mantener el impulso de Fomento Social Banamex; y acelerar la transformación tecnológica y digital, además de preparar la Oferta Pública de Acciones para avanzar cuando existan autorizaciones regulatorias y las condiciones del mercado lo permitan.\n\nEsa oferta, precisó, sería dual, en los mercados bursátiles de México y Estados Unidos, y se daría en la primera mitad de 2027, en un trabajo estrecho con Citi y con líderes a nivel mundial. Del Rincón también destacó la llegada de Fernando Chico Pardo como accionista de referencia, a quien atribuyó una enorme atención hacia la institución y una visión que reta a elevar el nivel y exigirse más. Como respaldo, mencionó crecimientos de doble dígito en la cartera de crédito y en la utilidad, además de un avance digital que ya suma 10 millones de clientes digitales, con 72 por ciento de clientes activos por esa vía y más de 700,000 clientes nuevos entre enero y junio de este año. Así, entre una pausa monetaria cercana y un recorte posible a mitad de 2027, el banco se presenta mirando dos frentes: la prudencia de la política monetaria y su propia transformación."
   },
   {
     "title": "CCE se suma a la petición de revisar los riesgos de la iniciativa de rentas en la CDMX; advierte efectos contrarios en oferta habitacional",
@@ -63,7 +68,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 23:23",
     "image": "https://www.eluniversal.com.mx/resizer/v2/GW7XSKP3PVHJ7AQAEZ4VFSDNVM.jpg?auth=73fc25e3a67a350e8274510ac7b2a7f155855d8330d485f9052d5ac4290a3bc4&smart=true&width=500",
     "title_en": "EC adds to the demand to review the risks of the income initiative at the CDMX and warns against an impact on housing supply",
-    "summary_en": "The corporate body agrees with ABM that more access to affordable housing is required as an incentive to investment"
+    "summary_en": "The corporate body agrees with ABM that more access to affordable housing is required as an incentive to investment",
+    "resumen": "El sector empresarial se suma a las voces que piden revisar con lupa la iniciativa de rentas en la capital, pues advierte que podría terminar reduciendo la oferta de vivienda en lugar de ampliarla. La salida, plantea, pasa por incentivar la inversión para que haya más casas accesibles para quienes buscan rentar en la ciudad."
   },
   {
     "title": "Dogma en Doral, aranceles sobre la mesa",
@@ -74,7 +80,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 23:23",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/05/14/682563b603f23.png",
     "title_en": "Dogma at Doral, tiries on table",
-    "summary_en": "Mexico's president, Claudia Sheinbaum, reached the G20 Leaders' Summit in Miami without a trade agreement under his arm or a private bilateral meeting with Donald Trump, but with the promise to put to the world's leading economies the benefits of what they call a moral economy and \"Mexican humanism\" and that they have been pitted by..."
+    "summary_en": "Mexico's president, Claudia Sheinbaum, reached the G20 Leaders' Summit in Miami without a trade agreement under his arm or a private bilateral meeting with Donald Trump, but with the promise to put to the world's leading economies the benefits of what they call a moral economy and \"Mexican humanism\" and that they have been pitted by...",
+    "resumen": "Claudia Sheinbaum llegó a la Cumbre de Líderes del G20 en Miami sin acuerdo comercial ni reunión privada con Donald Trump, pero con la intención de defender la economía moral y el humanismo mexicano ante las grandes potencias. La columna pone en duda si ese discurso alcanza cuando los aranceles están sobre la mesa."
   },
   {
     "title": "DJ Pablito Mix es acusado de presuntamente drogar y abusar de una joven en CDMX",
@@ -85,7 +92,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 23:22",
     "image": "https://www.infobae.com/resizer/v2/UOAQGPGX2NEVLC6FCR6APC3QBQ.jpg?auth=1a3e71e5fbc2d6618d9b2391fa7a326af3bd5168d56a9b5d74e43186e3a3cdfa&smart=true&width=1920&height=1080",
     "title_en": "DJ Pablito Mix charged with allegedly drugging and abusing a young lady at CDMX",
-    "summary_en": "A judge linked DJ proceedings after toxicological tests that detected benzodiazepines and fentanyl in the victim"
+    "summary_en": "A judge linked DJ proceedings after toxicological tests that detected benzodiazepines and fentanyl in the victim",
+    "resumen": "Un juez vinculó a proceso al DJ Pablito Mix, acusado de presuntamente drogar y abusar de una joven en la Ciudad de México. Los exámenes toxicológicos practicados a la víctima detectaron benzodiazepinas y fentanilo, un hallazgo que ahora forma parte central de la investigación y del proceso judicial que enfrenta el músico."
   },
   {
     "title": "Transferencias podrían desplazar al efectivo hacia el 2030",
@@ -96,7 +104,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 23:13",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/05/29/6a1a5721641f7.jpeg",
     "title_en": "Transfers could move cash by 2030",
-    "summary_en": "Electronic transfers and other digital means of payment could shift cash as the main payment mechanism in Mexico by 2030, according to payment technology forecasts, Praxis."
+    "summary_en": "Electronic transfers and other digital means of payment could shift cash as the main payment mechanism in Mexico by 2030, according to payment technology forecasts, Praxis.",
+    "resumen": "El efectivo podría perder su trono en México hacia 2030, cuando las transferencias electrónicas y otros pagos digitales se convertirían en la forma principal de pagar. Así lo prevé la tecnológica de pagos Praxis, en un escenario que cambiaría la manera en que millones de personas mueven su dinero todos los días."
   },
   {
     "title": "México está envejeciendo: ¿estamos preparados para sostener el retiro?",
@@ -107,7 +116,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 23:11",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/06/03/683f1fdbba0b2.r_d.1000-562-0.png",
     "title_en": "Mexico's getting old: are we ready to sustain retirement?",
-    "summary_en": "Mexico challenges a demographic shift that will transform the economy, labour market, consumption and financial needs of millions of people. It's often discussed as a pension and hospital issue, but demography redefines who works, what they buy and how they fund an increasingly long life."
+    "summary_en": "Mexico challenges a demographic shift that will transform the economy, labour market, consumption and financial needs of millions of people. It's often discussed as a pension and hospital issue, but demography redefines who works, what they buy and how they fund an increasingly long life.",
+    "resumen": "México envejece y ese cambio demográfico va mucho más allá de pensiones y hospitales: transformará la economía, el mercado laboral, el consumo y las finanzas de millones de personas. La pregunta de fondo es si el país está preparado para sostener el retiro y financiar vidas cada vez más largas."
   },
   {
     "title": "Alejandra Guzmán responde a supuesta demanda de empresario: ‘No tienen contratos ni nada, no me voy a dejar’",
@@ -118,7 +128,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 22:54",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/JAhenXOa2HTpmyzgXGZacUrJncI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/TVKJBPKVCVEYJFKUNCEGDKRAR4.jpg",
     "title_en": "Alejandra Guzmán responded to an alleged demand from an entrepreneur: 'They have no contracts or anything, I will not leave'",
-    "summary_en": "Alejandra Guzmán responded to the entrepreneurs who have been preparing legal actions for the cancellation of their concert at Veracruz. That's what they demand and what the singer said."
+    "summary_en": "Alejandra Guzmán responded to the entrepreneurs who have been preparing legal actions for the cancellation of their concert at Veracruz. That's what they demand and what the singer said.",
+    "resumen": "Alejandra Guzmán no se quedó callada ante la supuesta demanda de empresarios por la cancelación de su concierto en Veracruz y aseguró que no tienen contratos ni nada. La cantante adelantó que no se va a dejar, mientras del otro lado preparan acciones legales por lo ocurrido con esa presentación."
   },
   {
     "title": "Banamex: desconsolidación de Citi y lanzar Oferta Pública, entre las prioridades para el 2027",
@@ -129,7 +140,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 22:35",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/10/03/68e06a46646b9.jpeg",
     "title_en": "Banamex: Unconsolidation of Citi and launch Public Offer, among the priorities for 2027",
-    "summary_en": "The first, she explained, is to put into effect Citi's deconsolidation and be a fully independent, more agile and efficient bench."
+    "summary_en": "The first, she explained, is to put into effect Citi's deconsolidation and be a fully independent, more agile and efficient bench.",
+    "resumen": "Banamex ya trazó sus prioridades rumbo a 2027 y la primera es concretar su desconsolidación de Citi para operar como un banco plenamente independiente. En la lista también figura lanzar una oferta pública, en una etapa en la que busca volverse una institución más ágil y eficiente para competir en el mercado mexicano."
   },
   {
     "title": "Impulsa Nesim Issa Tafich movilidad laboral operativa en el norte de México",
@@ -140,7 +152,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 22:29",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/eFLT-uLdih5yEIGVsiK3iq201XA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/GYXKPGFPJFADZBSWJ7RIP7IQ5A.jpeg",
     "title_en": "Impusa Nesim Issa Tafich Operating Labour Mobility in Northern Mexico",
-    "summary_en": "In the north of the Country to get ahead with daily efforts remains the engine of thousands of households."
+    "summary_en": "In the north of the Country to get ahead with daily efforts remains the engine of thousands of households.",
+    "resumen": "En el norte del país, donde salir adelante a base de esfuerzo diario sigue siendo el motor de miles de hogares, Nesim Issa Tafich impulsa la movilidad laboral operativa. El tema pone el foco en cómo el trabajo operativo puede convertirse en una vía para que familias mejoren sus condiciones y avancen en la región."
   },
   {
     "title": "Clima: temperatura y probabilidad de lluvia para Puerto Vallarta este 15 de diciembre",
@@ -151,7 +164,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 22:21",
     "image": "https://www.infobae.com/resizer/v2/GKA3FFW4JFEB7GOJJXLN52MWJM.jpg?auth=0e6afbb455d1ff051763747db8015f9da4f28384c065c1e5b997011e10cc4009&smart=true&width=1920&height=1080",
     "title_en": "Climate: temperature and rain probability for Puerto Vallarta this December 15th",
-    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen": "Antes de salir de casa en Puerto Vallarta conviene echar un vistazo al pronóstico de este 15 de diciembre, con la temperatura esperada y la probabilidad de lluvia para la jornada. Revisar el clima con tiempo ayuda a planear el día, elegir qué ponerse y evitar sorpresas si cambian las condiciones."
   },
   {
     "title": "Las últimas previsiones para Mazatlán: temperatura, lluvias y viento este 15 de diciembre",
@@ -162,7 +176,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 22:20",
     "image": "https://www.infobae.com/resizer/v2/7GNL6AVAPRFVDFCLFCM72BUKGE.png?auth=60b2d1349376f31a44e38a6ce7b1b63fe2d2100d352f75b251aea95378ebf0b8&smart=true&width=1920&height=1080",
     "title_en": "The latest forecasts for Mazatlan: temperature, rain and wind this December 15th",
-    "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees"
+    "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees",
+    "resumen": "Mazatlán tiene listas sus últimas previsiones para este 15 de diciembre, con el detalle de temperatura, lluvias y viento que se esperan durante la jornada. Consultar el pronóstico antes de planear actividades al aire libre puede marcar la diferencia para organizar el día y salir preparado ante cualquier cambio en las condiciones del clima."
   },
   {
     "title": "Clima en Culiacán Rosales: cuál será la temperatura máxima y mínima este 15 de diciembre",
@@ -173,7 +188,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 22:20",
     "image": "https://www.infobae.com/resizer/v2/LKSZU72PPFBCNCTAN3EYUOSYGY.png?auth=29194d3058a3a50b319665d1a0255e537b3615c5182dc01a963d82465b089c6b&smart=true&width=1920&height=1080",
     "title_en": "Climate at Culiacan Rosales: What will be the maximum and minimum temperature this December 15th",
-    "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees"
+    "summary_en": "The lowest recorded temperature in Mexico was that of December 27, 1997, as the thermometer decreased to -25 degrees",
+    "resumen": "Para Culiacán Rosales ya está disponible el pronóstico de este 15 de diciembre, con la temperatura máxima y mínima previstas para la jornada. Revisar esos valores antes de salir ayuda a planear el día, decidir qué ropa usar y estar preparado ante los cambios de clima que puedan presentarse en la ciudad."
   },
   {
     "title": "Clima en Santiago Ixcuintla: conoce el pronóstico y prepárate antes de salir",
@@ -184,7 +200,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 22:20",
     "image": "https://www.infobae.com/resizer/v2/EKS25HWKZFA6LHHRU5CTA4AOUI.png?auth=a5a45c97e24ed26ebec75a093465867db0f6ea114bbf7efb88d9a3b907e4e8b7&smart=true&width=1920&height=1080",
     "title_en": "Climate at Santiago Ixcuintla: Know the prognosis and get ready before leaving",
-    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen": "Antes de salir de casa en Santiago Ixcuintla, vale la pena revisar cómo estará el clima para organizar mejor tu día y evitar sorpresas en la calle. La nota reúne el pronóstico para esta jornada, pensado para que puedas planear tus actividades con mayor tranquilidad."
   },
   {
     "title": "Clima en Ecatepec: temperatura y probabilidad de lluvia para este martes 15 de diciembre",
@@ -195,7 +212,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 22:19",
     "image": "https://www.infobae.com/resizer/v2/WHC4WVADFJFFZKHHRCTDSAEVOE.png?auth=dedba864f0a8bf1abeda6eae563dc5b7c72c7857103d8d1428e29833c20dd16a&smart=true&width=1920&height=1080",
     "title_en": "Climate at Ecatepec: temperature and rain probability for this Tuesday December 15th",
-    "summary_en": "The lowest temperature in the country was that of 27 December 1997, as the thermometer declined to -25 degrees"
+    "summary_en": "The lowest temperature in the country was that of 27 December 1997, as the thermometer declined to -25 degrees",
+    "resumen": "Si este martes 15 de diciembre te mueves por Ecatepec, conviene checar antes la temperatura y qué tanta probabilidad de lluvia habrá durante la jornada. Con esa información podrás decidir cómo vestirte, si llevar paraguas y cómo organizar tus traslados sin que el clima te tome por sorpresa."
   },
   {
     "title": "Adiós a la incertidumbre, conoce las condiciones climáticas en Acapulco de Juárez este 15 de diciembre",
@@ -206,7 +224,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 22:19",
     "image": "https://www.infobae.com/resizer/v2/G7ZVMA422RFDPEEGA5U4YF3EMI.png?auth=3de95826ae9621998688bbc0c3309c929c97664b2b9e90f7ffbcf203345e65fe&smart=true&width=1920&height=1080",
     "title_en": "Farewell to uncertainty, know climate conditions at Acapulco de Juárez this December 15th",
-    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen": "Para quienes estarán este 15 de diciembre en Acapulco de Juárez, ya hay una guía para conocer las condiciones climáticas de la jornada y salir sin incertidumbre. Revisar el pronóstico antes de tus planes te ayudará a organizar el día con más calma y a prepararte mejor."
   },
   {
     "title": "Clima en Mérida: conoce el pronóstico y prepárate antes de salir",
@@ -217,7 +236,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 22:18",
     "image": "https://www.infobae.com/resizer/v2/IBCQMKDY7RBY5IOO7CIQIBRRCE.png?auth=1537d0bef91f48fd7045e1465362a121f7836c6138d83a18462c989bfe8cdd1a&smart=true&width=1920&height=1080",
     "title_en": "Climate in Merida: Know the prognosis and get ready before leaving",
-    "summary_en": "The lowest recorded temperature in the Mexican territory was that of December 27, 1997, as the thermometer declined to the -25 degrees."
+    "summary_en": "The lowest recorded temperature in the Mexican territory was that of December 27, 1997, as the thermometer declined to the -25 degrees.",
+    "resumen": "Si vas a salir en Mérida, no te lances sin antes revisar el pronóstico del clima para esta jornada y preparar lo necesario según lo que se espera. Conocer de antemano cómo estará el tiempo te permitirá planear tus actividades, tus traslados y tu ropa con mayor tranquilidad."
   },
   {
     "title": "Clima: las temperaturas que predominarán este 15 de diciembre en Puebla de Zaragoza",
@@ -228,7 +248,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 22:18",
     "image": "https://www.infobae.com/resizer/v2/ZKOOCAZWMNGVRDOT6QIK4L343A.png?auth=5b01708745d6e4f9865ecb39d83eeb3497e3341959cedff696e7b19b081d9e15&smart=true&width=1920&height=1080",
     "title_en": "Climate: temperatures that will prevail this December 15th at Puebla de Zaragoza",
-    "summary_en": "The lowest temperature in the country was that of 27 December 1997, as the thermometer declined to -25 degrees"
+    "summary_en": "The lowest temperature in the country was that of 27 December 1997, as the thermometer declined to -25 degrees",
+    "resumen": "Este 15 de diciembre, quienes viven o se mueven por Puebla de Zaragoza pueden consultar qué temperaturas predominarán durante la jornada para no salir desprevenidos. Revisar el pronóstico con tiempo ayuda a elegir mejor la ropa, organizar los traslados y planear las actividades del día con más tranquilidad."
   },
   {
     "title": "Clima: temperatura y probabilidad de lluvia para Monterrey este 15 de diciembre",
@@ -239,7 +260,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 22:18",
     "image": "https://www.infobae.com/resizer/v2/H3VVX23BAFAUXMSL4DO4PCCFAY.png?auth=388ad03c4736ab179f6fda5d75c8dd8efbaa7960a4c8984c3c355ab7bd08aab2&smart=true&width=1920&height=1080",
     "title_en": "Climate: temperature and rain probability for Monterrey this December 15th",
-    "summary_en": "The lowest temperature in the country was that of 27 December 1997, when the thermometer decreased to -25 degrees"
+    "summary_en": "The lowest temperature in the country was that of 27 December 1997, when the thermometer decreased to -25 degrees",
+    "resumen": "Monterrey tendrá este 15 de diciembre una jornada en la que convendrá revisar la temperatura y la probabilidad de lluvia antes de salir a la calle. Esa información te servirá para decidir si llevas paraguas, cómo te vistes y cómo organizas tus actividades y traslados durante el día."
   },
   {
     "title": "Clima: temperatura y probabilidad de lluvia para Tijuana este 15 de diciembre",
@@ -250,7 +272,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 22:17",
     "image": "https://www.infobae.com/resizer/v2/OJOK2DWRQRASZBWPEY7DHHI274.png?auth=763d73e4b8b5130475f8500846b707a9b5924f18da6b268ae7248b2c3967c088&smart=true&width=1920&height=1080",
     "title_en": "Climate: rain temperature and probability for Tijuana this December 15th",
-    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen": "Si este 15 de diciembre estarás en Tijuana, checa antes la temperatura y la probabilidad de lluvia para que el clima no te agarre desprevenido en la calle. Con el pronóstico a la mano podrás planear mejor tu ropa, tus traslados y las actividades que tengas previstas para la jornada."
   },
   {
     "title": "Las últimas previsiones para Guadalajara: temperatura, lluvias y viento este 15 de diciembre",
@@ -261,7 +284,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 22:17",
     "image": "https://www.infobae.com/resizer/v2/XG4EEZY7KFDJ5P4XDCLRDTVO7A.png?auth=2a3a7e2229c1f9a683d25a19cef44de10d03e24342af007f8ae59726cca7d421&smart=true&width=1920&height=1080",
     "title_en": "The latest forecasts for Guadalajara: temperature, rain and wind this December 15th",
-    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen": "Guadalajara ya tiene las últimas previsiones para este 15 de diciembre, con información sobre temperatura, lluvias y viento para que nadie salga a ciegas. Revisar esos datos antes de tus planes te ayudará a organizar traslados, elegir la ropa adecuada y moverte por la ciudad con mayor tranquilidad."
   },
   {
     "title": "Clima en Cancún: temperatura y probabilidad de lluvia para este martes 15 de diciembre",
@@ -272,7 +296,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 22:17",
     "image": "https://www.infobae.com/resizer/v2/6DZTHOW5SJCOXA6LVI4FXRMRDA.png?auth=e6940630f11354f40218612183ec1fd02d73dad51a01d5775030cbfb81834e23&smart=true&width=1920&height=1080",
     "title_en": "Climate at Cancún: temperature and rain probability for this Tuesday December 15th",
-    "summary_en": "The lowest recorded temperature in the Mexican territory was that of December 27, 1997, as the thermometer declined to the -25 degrees."
+    "summary_en": "The lowest recorded temperature in the Mexican territory was that of December 27, 1997, as the thermometer declined to the -25 degrees.",
+    "resumen": "Este martes 15 de diciembre en Cancún conviene revisar la temperatura y la probabilidad de lluvia antes de organizar tus planes o salir a la calle. Conocer el pronóstico de la jornada te permitirá prepararte mejor, decidir qué llevar contigo y disfrutar el día sin sorpresas por el clima."
   },
   {
     "title": "Temperaturas en Ciudad de México: prepárate antes de salir de casa",
@@ -283,7 +308,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 22:16",
     "image": "https://www.infobae.com/resizer/v2/2RPSHR2EUZHC3FMCUT33N6DNX4.jpg?auth=65f0b7ef03682e8455d52589c04b87101cbeb9c11ebdbb1455b31cab30f27465&smart=true&width=1456&height=816",
     "title_en": "Temperatures in Mexico City: get ready before you leave the house",
-    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species"
+    "summary_en": "Due to its geographical location, that give them a great variety of climate, Mexico is one of the countries with the highest biodiversity and home to at least 12% of the world's species",
+    "resumen": "Antes de salir de casa en la Ciudad de México, revisa cómo estarán las temperaturas para organizar tu jornada sin que el clima te tome por sorpresa. Con esa información podrás elegir mejor tu ropa, planear tus traslados y moverte por la capital con mayor tranquilidad durante el día."
   },
   {
     "title": "Rayadas y América protagonizarán la final de la Liga MX Femenil por tercera ocasión",
@@ -294,7 +320,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 22:05",
     "image": "https://www.infobae.com/resizer/v2/IM5DFFB4MFG65G4NTINNLI7674.JPG?auth=8cb60727345e4f9c3fd153b3f846fddb21f87d23f3fb62560945c39066929147&smart=true&width=4265&height=2724",
     "title_en": "Rayadas and America will be leading the final of the MX Women's League for the third time",
-    "summary_en": "The azulcrema set sealed its pass with a global 6-2 while the regiomontan exceeded 2-1 to Guadalajara to be established as a title definition"
+    "summary_en": "The azulcrema set sealed its pass with a global 6-2 while the regiomontan exceeded 2-1 to Guadalajara to be established as a title definition",
+    "resumen": "Rayadas y América volverán a verse las caras en la final de la Liga MX Femenil, en lo que será su tercera ocasión definiendo el título entre ellas. Las azulcremas llegaron con un 6-2 global, mientras las regiomontanas avanzaron tras superar 2-1 a Guadalajara en su serie."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy 14 de diciembre?: sin servicio de Félix Cuevas a Ciudad de los Deportes Línea 1 del MB",
@@ -318,7 +345,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:58",
     "image": "https://www.eluniversal.com.mx/resizer/v2/4CBMMYAYO5B6RMAAK5DS6535JM.jpg?auth=35f975dc667309f71ec397073a3c376aebc5120d18859f1dc18df1f8e7b739ab&smart=true&width=500",
     "title_en": "They bring to trial an alleged person responsible for leaving a funeral crown at the PRI's office in Sinaloa and face threat charges",
-    "summary_en": "The public prosecutor's office's investigations into this case came from June 10 this year."
+    "summary_en": "The public prosecutor's office's investigations into this case came from June 10 this year.",
+    "resumen": "Un juez vinculó a proceso al presunto responsable de dejar una corona fúnebre en la casa de una diputada priista en Sinaloa, en un caso que ahora enfrenta por amenazas. La investigación estatal se remonta a los hechos ocurridos el pasado 10 de junio de este año."
   },
   {
     "title": "¡Las ‘Águilas’ vuelan a la final! América GOLEA a Pumas y accede a la gran final de la Liga MX Femenil",
@@ -342,7 +370,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:58",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/AEdLhm-ZmP1gKqUYYe8MWRZx-qo=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/QQ7B7GTIYBDZBAYDHLKBXLRN6M.jpg",
     "title_en": "Penta, Liv Morgan and Cody Rhodes gain their fight at the John Supper Classic: WWE event results",
-    "summary_en": "The WWE had a special event with John Cena as an organizer, where Mexican Penta Zero Miedo participated."
+    "summary_en": "The WWE had a special event with John Cena as an organizer, where Mexican Penta Zero Miedo participated.",
+    "resumen": "Penta Zero Miedo salió con la mano en alto en el John Cena Classic, un evento especial de la WWE organizado por el propio Cena. Liv Morgan y Cody Rhodes también ganaron sus combates en una función que puso al mexicano entre los protagonistas de la noche."
   },
   {
     "title": "Presentarán el plan de rescate del teatro José Peón Contreras de Mérida",
@@ -353,7 +382,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:55",
     "image": "",
     "title_en": "They will present the rescue plan of José Peón Contreras de Merida theater",
-    "summary_en": "Also works of restoration of the Peon Contreras"
+    "summary_en": "Also works of restoration of the Peon Contreras",
+    "resumen": "El teatro José Peón Contreras de Mérida tendrá un plan de rescate que será presentado próximamente, con obras de restauración ya en preparación para el recinto. El anuncio pone sobre la mesa el futuro de este espacio cultural de la capital yucateca y los trabajos que se alistan para recuperarlo."
   },
   {
     "title": "Educación de Chiapas emite extrañamiento a dos escuelas por acercamiento de organización israelí; notifica a Cancillería",
@@ -364,7 +394,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:54",
     "image": "https://www.eluniversal.com.mx/resizer/v2/CTAQQEW7SRGPBEI5BDXYU2GP2Q.jpg?auth=64d34c67cdcb790cd05d8cbbb28c8802930426bd0ca61f194a4174f5ad022be3&smart=true&width=500",
     "title_en": "Chiapas's education issues miss to two schools for an approach to an Israeli organization and notify Chancellery",
-    "summary_en": "In relation to the administrative procedure, the incumbent of Education explained that the letter of miss addressed to the polls also became known to the Secretariat of Foreign Affairs"
+    "summary_en": "In relation to the administrative procedure, the incumbent of Education explained that the letter of miss addressed to the polls also became known to the Secretariat of Foreign Affairs",
+    "resumen": "Educación de Chiapas emitió un extrañamiento a dos escuelas por el acercamiento de una organización israelí y notificó el caso a la Cancillería. El titular de la dependencia explicó que el escrito dirigido a los planteles también se hizo del conocimiento de Relaciones Exteriores."
   },
   {
     "title": "Vinculan a escolta de Adán Augusto López con tráfico de personas en expediente judicial",
@@ -375,7 +406,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:54",
     "image": "",
     "title_en": "They join an escort of Adam Augusto López with traffic of persons in judicial proceedings",
-    "summary_en": "Bryan Roberto B. Y., linked to proceedings for human trafficking and organized crime, linked with one of these crimes an escort of Aman Augusto López Hernández, Senator of Brunette during his initial hearing. Luis Chaparro revealed details of the judicial file that refers to the intervention of phone communications between the accused and his..."
+    "summary_en": "Bryan Roberto B. Y., linked to proceedings for human trafficking and organized crime, linked with one of these crimes an escort of Aman Augusto López Hernández, Senator of Brunette during his initial hearing. Luis Chaparro revealed details of the judicial file that refers to the intervention of phone communications between the accused and his...",
+    "resumen": "Un escolta de Adán Augusto López Hernández fue señalado en un expediente judicial relacionado con tráfico de personas, según lo expuesto en una audiencia inicial. Bryan Roberto B. Y., vinculado a proceso por ese delito y delincuencia organizada, lo vinculó con uno de estos ilícitos durante la diligencia."
   },
   {
     "title": "Coparmex alerta por controles en la Ley de Rentas de la CDMX: podrían reducir las viviendas disponibles",
@@ -386,7 +418,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:51",
     "image": "https://www.infobae.com/resizer/v2/TDOZIDQZ6NFGLE7R3QAJUVG36A.jpg?auth=ef0c6ce659d55adef02283e5ab9548f4c25120bd560d5dce61724ef50cdca5fb&smart=true&width=1920&height=1080",
     "title_en": "Coparmex monitoring alert in the CDMX Income Act: could reduce available housing",
-    "summary_en": "The corporate organisation rejected that price limits and contract restrictions are the mechanism for solving housing problems in capital"
+    "summary_en": "The corporate organisation rejected that price limits and contract restrictions are the mechanism for solving housing problems in capital",
+    "resumen": "La Coparmex advirtió que los controles previstos en la Ley de Rentas de la Ciudad de México podrían reducir las viviendas disponibles en la capital. La organización empresarial rechazó que poner límites de precio y restricciones a los contratos sea la vía para resolver el problema habitacional."
   },
   {
     "title": "Ley de Rentas Justas en CDMX podría afectar pago de hipotecas; Asociación de Bancos de México alerta por impacto en créditos",
@@ -397,7 +430,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:45",
     "image": "https://www.eluniversal.com.mx/resizer/v2/CC4ZV5NC4NEWXHTF74H5IDVJNY.jpg?auth=2675b761fbf7a3e86837381c2052bc58817924e8c1580ac6672777f1fb8d27db&smart=true&width=500",
     "title_en": "CDMX Just Income Act could affect mortgage payment and Mexico Bank Association with an impact alert for credit",
-    "summary_en": "The agency reiterated its readiness to maintain a dialogue with the authorities of Mexico City and to contribute to meeting housing targets"
+    "summary_en": "The agency reiterated its readiness to maintain a dialogue with the authorities of Mexico City and to contribute to meeting housing targets",
+    "resumen": "La Asociación de Bancos de México alertó que la Ley de Rentas Justas en la Ciudad de México podría afectar el pago de hipotecas y tener impacto en los créditos. El organismo reiteró su disposición al diálogo con las autoridades capitalinas para contribuir a los objetivos de vivienda."
   },
   {
     "title": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy lunes 14 de diciembre: alcalde de Tapilula, Chiapas, entrega a su hermano a la Fiscalía tras acusaciones de presuntas agresiones",
@@ -421,7 +455,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:41",
     "image": "https://www.infobae.com/resizer/v2/3UK45PYLCJDB3K3PUN5N6P7DFI.png?auth=3203746230715d06c2acb63415a9a7e187349604911cd1e1f656112cf97fdf9e&smart=true&width=2752&height=1536",
     "title_en": "From Sinaloa Cartel to Northeast Cartel: five Mexican criminal organisations have been designated as terrorists by the Argentinian Government",
-    "summary_en": "The official resolution incorporated the Gulf and Northeast groupings into their national security register"
+    "summary_en": "The official resolution incorporated the Gulf and Northeast groupings into their national security register",
+    "resumen": "Argentina sumó a las organizaciones del Golfo y del Noreste a su registro de seguridad nacional, con lo que ya son cinco los grupos criminales mexicanos designados como terroristas por ese gobierno. La lista va del Cártel de Sinaloa al Cártel del Noreste, según la resolución oficial."
   },
   {
     "title": "América femenil frena la ilusión histórica de Pumas",
@@ -432,7 +467,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:36",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b20b549d0a37.jpeg",
     "title_en": "Women's America challenges the historic illusion of Pumas",
-    "summary_en": "The Eagles beat 4-0 to Fumas at Banorte Stadium, closed the semifinal with a total of 6-2 to 55,457 amateurs, an attendance record for a semifinal of the Women's League and will fight his fourth consecutive final against Rayadas, looking for his first biampeonate and his fourth star."
+    "summary_en": "The Eagles beat 4-0 to Fumas at Banorte Stadium, closed the semifinal with a total of 6-2 to 55,457 amateurs, an attendance record for a semifinal of the Women's League and will fight his fourth consecutive final against Rayadas, looking for his first biampeonate and his fourth star.",
+    "resumen": "América femenil goleó 4-0 a Pumas en el Estadio Banorte y cerró la semifinal con global de 6-2, ante 55,457 aficionados, récord para una semifinal de la Liga Femenil. Las Águilas disputarán su cuarta final consecutiva contra Rayadas, en busca del bicampeonato y su cuarta estrella."
   },
   {
     "title": "Quintana Roo, Edomex y Querétaro atraen capital peruano",
@@ -443,7 +479,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:32",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/29/695355cdd76a5.jpeg",
     "title_en": "Quintana Roo, Edomex and Queretaro attract Peruvian capital",
-    "summary_en": "The Audiovisual Bilateral Business Committee - Peru del Comce identifies opportunities in coffee, cacaotero, agroindustrial, textiles, tourism, technological and mining sectors of different entities."
+    "summary_en": "The Audiovisual Bilateral Business Committee - Peru del Comce identifies opportunities in coffee, cacaotero, agroindustrial, textiles, tourism, technological and mining sectors of different entities.",
+    "resumen": "Quintana Roo, el Estado de México y Querétaro se perfilan como destinos atractivos para el capital peruano, según el Comité Empresarial Bilateral México-Perú del Comce. El organismo identifica oportunidades en sectores como el cafetalero, cacaotero, agroindustrial, textil, turístico, tecnológico y minero en distintas entidades del país."
   },
   {
     "title": "América golea a Pumas y firma pase a Final de la Liga Femenil; buscará el bicampeonato vs Rayadas",
@@ -454,7 +491,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:27",
     "image": "https://www.eluniversal.com.mx/resizer/v2/7KF444O2HJFTBD6Q3CHDCAPQRE.jpg?auth=f751bf2b36052534abbc4033e01fbed02587df1e404b50cb6fb74f86e3e8f2c8&smart=true&width=500",
     "title_en": "America pounding at Pumas and signing pass to Final of the Women's League and will look for a biampeonate vs. Rayadas",
-    "summary_en": "More than 55,000 amateurs met for this meeting"
+    "summary_en": "More than 55,000 amateurs met for this meeting",
+    "resumen": "América goleó a Pumas y selló su pase a la Final de la Liga Femenil, donde buscará el bicampeonato frente a Rayadas. Más de 55 mil aficionados se dieron cita para presenciar el encuentro que definió al equipo finalista y dejó a las Águilas a un paso del título."
   },
   {
     "title": "Desafíos de economía grande con mercado accionario chico",
@@ -465,7 +503,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:22",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/25/6b07a3b3f1cec.jpeg",
     "title_en": "challenges of big economy with small stock market",
-    "summary_en": "In Mexico there are insufficient options for capital market investment for demand that's emerging."
+    "summary_en": "In Mexico there are insufficient options for capital market investment for demand that's emerging.",
+    "resumen": "México presume una economía de gran tamaño, pero su mercado de valores se queda corto ante el interés creciente por invertir. La falta de opciones suficientes en la Bolsa deja a muchos inversionistas sin alternativas, un contraste que pone en evidencia el rezago accionario del país."
   },
   {
     "title": "Cómo quedó la semifinal América vs Pumas de la Liga MX Femenil",
@@ -489,7 +528,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:17",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Py0NgoYb7cZEZ6y5qqKuTRKTE0Y=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/QWVXOJN7WJC2XBKWDYYO5JF4FM.jpg",
     "title_en": "Gas and oil refiner's subsidy was high to pemex, according to Banamex: how much money did she lose?",
-    "summary_en": "Banamex indicates that Mexico has been experiencing million dollars for prioritizing national oil refiner over export."
+    "summary_en": "Banamex indicates that Mexico has been experiencing million dollars for prioritizing national oil refiner over export.",
+    "resumen": "Priorizar la refinación nacional y subsidiar las gasolinas le ha costado muy caro a Pemex, advierte Banamex. La apuesta por procesar el petróleo en casa, en lugar de exportarlo, ha dejado pérdidas millonarias para México y reaviva el debate sobre si esa estrategia realmente conviene."
   },
   {
     "title": "Guadalupe Silva Oliver, un perfil con legitimidad y trayectoria para la nueva etapa del IPN",
@@ -500,7 +540,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:17",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b20b0404fa13.jpeg",
     "title_en": "Guadeloupe Silva Oliver, a profile with legitimacy and trajectory for the new phase of the IPN",
-    "summary_en": "The new incumbent of the National Polytechnic Institute is a doctor in Chemical Engineering and holds a 27-year course in teaching, management and applied research and was elected from among the three most voted women at first consultation with the Polytechnic community, President Claudia Sheinbaum emphasized as she announced his appointment."
+    "summary_en": "The new incumbent of the National Polytechnic Institute is a doctor in Chemical Engineering and holds a 27-year course in teaching, management and applied research and was elected from among the three most voted women at first consultation with the Polytechnic community, President Claudia Sheinbaum emphasized as she announced his appointment.",
+    "resumen": "Guadalupe Silva Oliver llega al frente del IPN con una trayectoria de 27 años en docencia, gestión e investigación aplicada. Doctora en Ingeniería Química, fue una de las tres mujeres más votadas en la primera consulta politécnica, un respaldo que le da legitimidad a esta nueva etapa."
   },
   {
     "title": "Tribunal de Justicia Administrativa de CDMX presenta plataforma para juicios digitales; demanda se ingresa en 10 minutos",
@@ -511,7 +552,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:14",
     "image": "https://www.eluniversal.com.mx/resizer/v2/UCURS555S5DXVPDHMB426PEOVA.jpg?auth=af6e9c50e32537f4b64e9688e335757ed3442c6a3df92545f9d604f26365698b&smart=true&width=500",
     "title_en": "CDMX Court of Administrative Justice lays out a platform for digital trials and proceedings are filed in 10 minutes",
-    "summary_en": "The TJACDMX Digital Justice Portal was presented and a demonstration with a demand entered in less than 10 minutes."
+    "summary_en": "The TJACDMX Digital Justice Portal was presented and a demonstration with a demand entered in less than 10 minutes.",
+    "resumen": "Presentar una demanda ante el Tribunal de Justicia Administrativa de la Ciudad de México ya podrá hacerse en línea y en minutos. Su nuevo Portal de Justicia Digital fue mostrado ante medios con una demostración que ingresó un caso en menos de 10 minutos."
   },
   {
     "title": "Hoteleros de Tulum piden regular eventos masivos en zona costera; incendio refuerza alerta por seguridad",
@@ -522,7 +564,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:14",
     "image": "https://www.eluniversal.com.mx/resizer/v2/RSH6HGX75FATBKHAK76Q5GI7JY.jpg?auth=86df12fd48ff63e348587a85d581a6ee58c5c1d535f28264b8410ab789f85010&smart=true&width=500",
     "title_en": "Tulum hotels demand regular mass events in coastal area and fire strengthens security alert",
-    "summary_en": "The Association explained that the simultaneous conduct of several events can generate concentrations of assistants that exceed the operational capacity of the area"
+    "summary_en": "The Association explained that the simultaneous conduct of several events can generate concentrations of assistants that exceed the operational capacity of the area",
+    "resumen": "Los hoteleros de Tulum piden poner orden a los eventos masivos en la zona costera, ante el riesgo de que varios actos simultáneos rebasen la capacidad operativa del área. Un incendio reciente reforzó la alerta por la seguridad de asistentes y visitantes en el destino."
   },
   {
     "title": "Confirman al menos 79 mexicanos reclutados para la guerra de Rusia en Ucrania",
@@ -533,7 +576,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:13",
     "image": "",
     "title_en": "At least 79 Mexicans recruited for Russian War in Ukraine confirmed",
-    "summary_en": "- Mexico announced on Monday that at least 79 connationals were recruited by private agencies to fight in the Russian war in Ukraine, leading to concern among Mexican authorities, who requested information about the cases from their embassies. Amidst the dispute that resulted from [...]"
+    "summary_en": "- Mexico announced on Monday that at least 79 connationals were recruited by private agencies to fight in the Russian war in Ukraine, leading to concern among Mexican authorities, who requested information about the cases from their embassies. Amidst the dispute that resulted from [...]",
+    "resumen": "Al menos 79 mexicanos fueron reclutados por agencias privadas para combatir en la guerra de Rusia en Ucrania, confirmó México. El caso encendió la preocupación de las autoridades, que ya pidieron información a las embajadas de ambos países sobre la situación de los connacionales."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy lunes 14 de diciembre: liberan el Ángel de la Independencia luego de los festejos del Cruz Azul",
@@ -557,7 +601,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:10",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b20ae9b5c3dd.jpeg",
     "title_en": "SEP introduces Guadeloupe Silva Oliver as new general director of IPN",
-    "summary_en": "The Secretary of Public Education, Mario Delgado Carrillo, emphasized as priorities of the new incumbent of the National Polytechnic Institute an increase in enrollment, a strengthening of free education at the Polytechnic and an update of educational offer."
+    "summary_en": "The Secretary of Public Education, Mario Delgado Carrillo, emphasized as priorities of the new incumbent of the National Polytechnic Institute an increase in enrollment, a strengthening of free education at the Polytechnic and an update of educational offer.",
+    "resumen": "La SEP presentó a Guadalupe Silva Oliver como nueva directora general del IPN, con una agenda clara para su gestión. Entre sus prioridades estarán aumentar la matrícula, fortalecer la gratuidad de la educación politécnica y actualizar la oferta educativa, subrayó el secretario Mario Delgado Carrillo."
   },
   {
     "title": "Samuel García niega cuentas congeladas y dice que su dinero sigue activo: acusa maniobras por elección de 2027",
@@ -568,7 +613,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:08",
     "image": "https://www.infobae.com/resizer/v2/LMQMKPLKGBDWJPPKQKMOXMVNCA.png?auth=81f632d1cdfbbcb19c478a6ba9942743aca8fd23660a9b523c480acd98b2e0c3&smart=true&width=1280&height=960",
     "title_en": "Samuel García denies frozen accounts and says his money remains active: He accuses 2027 election maneuvers",
-    "summary_en": "The Governor stated that his banking resources are still valid and are no longer part of his office under review by the Federation's Supreme Audit"
+    "summary_en": "The Governor stated that his banking resources are still valid and are no longer part of his office under review by the Federation's Supreme Audit",
+    "resumen": "Samuel García negó que le hayan congelado las cuentas y aseguró que su dinero sigue activo. El gobernador sostuvo que ya no forma parte del despacho jurídico bajo revisión de la Auditoría Superior de la Federación y acusó maniobras relacionadas con la elección de 2027."
   },
   {
     "title": "Una mujer acumula 12 procesos penales por vender terrenos en suelo protegido de Tláhuac e Iztapalapa",
@@ -579,7 +625,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:05",
     "image": "https://www.infobae.com/resizer/v2/WV3W5QUSY5AMZEO4MAHIILROOE.jpg?auth=d33a67901260133a60931253dcde9d19c7ff352d6e68478f34a76d66f9025442&smart=true&width=1920&height=1080",
     "title_en": "A woman accumulates 12 criminal proceedings for selling land on protected ground from Tláhuac and Iztapalapa",
-    "summary_en": "The Public Prosecutor's Office notified the inmate of 3 more charges at the Santa Martha Acatitla prison"
+    "summary_en": "The Public Prosecutor's Office notified the inmate of 3 more charges at the Santa Martha Acatitla prison",
+    "resumen": "Una mujer suma ya 12 procesos penales por vender terrenos en suelo protegido de Tláhuac e Iztapalapa. El Ministerio Público le notificó tres acusaciones más dentro del penal de Santa Martha Acatitla, donde permanece interna mientras avanzan las investigaciones en su contra."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy lunes 14 de diciembre: Frente Frío 12 congela el país con heladas de 0 a 5 °C y rachas de viento",
@@ -603,7 +650,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 21:04",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b20acf493ecb.jpeg",
     "title_en": "Tricampeonato, stadium and assistance, the map of Cruz Azul in 2027",
-    "summary_en": "Not everything's made for cemeteries after the bicampeate. A year after his centennial, his outstanding accounts start to awaken inside and outside his court."
+    "summary_en": "Not everything's made for cemeteries after the bicampeate. A year after his centennial, his outstanding accounts start to awaken inside and outside his court.",
+    "resumen": "Tras el bicampeonato, Cruz Azul no puede dormirse en sus laureles rumbo a 2027, el año de su centenario. El tricampeonato, el estadio y la asistencia aparecen como las grandes cuentas pendientes de los cementeros, dentro y fuera de la cancha, en su mapa inmediato."
   },
   {
     "title": "Alcalde de Tapilula, Chiapas, entrega a su hermano tras denuncia por agresión y daños a una vivienda; Fiscalía investiga",
@@ -614,7 +662,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 20:50",
     "image": "https://www.eluniversal.com.mx/resizer/v2/FNWWVKYQNRGGPL2EYLE62BTXMA.png?auth=3366f3778ffb50e6035ece234da8ab1a6e27de25a7430045fe0a195eb883013f&smart=true&width=500",
     "title_en": "Mayor of Tapilula, Chiapas, surrender his brother after his report of assault and damage to a house; Prosecutor's Office investigates",
-    "summary_en": "Rosemberg Diaz Utrilla expressed his confidence that the Public Prosecutor's Office will \"conduct his conduct and conduct his personal integrity.\""
+    "summary_en": "Rosemberg Diaz Utrilla expressed his confidence that the Public Prosecutor's Office will \"conduct his conduct and conduct his personal integrity.\"",
+    "resumen": "El alcalde de Tapilula, Chiapas, entregó a su hermano tras una denuncia por agresión y daños a una vivienda. Rosemberg Díaz Utrilla dijo confiar en que la Fiscalía General del Estado hará lo conducente, mientras la dependencia investiga los hechos y se encarga de su integridad."
   },
   {
     "title": "América Femenil celebra 10 años de historia; Emilio Azcárraga devela placa en el Estadio Banorte",
@@ -625,7 +674,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 20:46",
     "image": "https://www.eluniversal.com.mx/resizer/v2/6ATMSER5AZARVFRCXITQVUPTLA.jpg?auth=732bd5034278ec95feb19709981a1f4c287c88f6552a4613824e193c07c0303b&smart=true&width=500",
     "title_en": "Women's America celebrates 10 years of history and Emilio Azcárraga devils plaque at Banorte Stadium",
-    "summary_en": "The owner of the Eagles was accompanied by historic and currently planted players during the ceremony"
+    "summary_en": "The owner of the Eagles was accompanied by historic and currently planted players during the ceremony",
+    "resumen": "Las Águilas femeniles cumplen una década de historia y lo celebraron con una ceremonia en el Estadio Banorte, donde Emilio Azcárraga develó una placa conmemorativa acompañado por jugadoras históricas y por integrantes del plantel actual, en un reconocimiento al camino recorrido por el equipo."
   },
   {
     "title": "Morena aprueba registros a coordinaciones municipales en Jalisco; designa a 5 mujeres",
@@ -636,7 +686,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 20:40",
     "image": "https://www.eluniversal.com.mx/resizer/v2/6HSQ7GGUVNGSLCNRRGQR4Y5G3M.jpg?auth=d9fd993fc2b02dbc71b023832f93da92f9500201ed60b4e62fda3f248f0b95f8&smart=true&width=500",
     "title_en": "Brunette approves searches of municipal co-ordinations in Jalisco and appoints 5 women",
-    "summary_en": "The appointments are from Ameca, Guadalajara, San Martín Hidalgo, San Pedro Tlaquebala and Zapotlán El Grande"
+    "summary_en": "The appointments are from Ameca, Guadalajara, San Martín Hidalgo, San Pedro Tlaquebala and Zapotlán El Grande",
+    "resumen": "Morena aprobó los registros para coordinaciones municipales en Jalisco y designó a cinco mujeres al frente de esos encargos en Ameca, Guadalajara, San Martín Hidalgo, San Pedro Tlaquepaque y Zapotlán El Grande, en una decisión que pone nombres femeninos en municipios clave del estado."
   },
   {
     "title": "Sheinbaum asiste a cena en Mar-A-Lago ofrecida por Trump; la acompaña el canciller Velasco",
@@ -647,7 +698,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 20:37",
     "image": "https://www.eluniversal.com.mx/resizer/v2/6NQC7JCBPNFX3BRETQCM4MT3RM.jpg?auth=a4609f05af5c5308f01ed21e35aeaec9b1f03e50a52bc392697bc29ee0e530b4&smart=true&width=500",
     "title_en": "Sheinbaum attends dinner at Mar-A-Lake offered by Trump and accompanied by chancellor Velasco",
-    "summary_en": "The President attended the meeting convened by Trump, where leaders and representatives of participating countries paraded with a red carpet"
+    "summary_en": "The President attended the meeting convened by Trump, where leaders and representatives of participating countries paraded with a red carpet",
+    "resumen": "La presidenta Sheinbaum asistió a una cena en Mar-A-Lago ofrecida por Trump, acompañada por el canciller Velasco, en un encuentro donde líderes y representantes de los países participantes desfilaron por una alfombra roja antes de reunirse en la mesa convocada por el anfitrión de la velada."
   },
   {
     "title": "Elecciones 2027 en CDMX: ¿Cuántas alcaldías se llevarían Morena y el PAN?",
@@ -918,7 +970,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 19:55",
     "image": "https://cdn-3.expansion.mx/dims4/default/57ec486/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fec%2F45%2F0a7004144432985f38f081d7165e%2Fcomprando-reloj.jpg",
     "title_en": "What's the cash limit for buying watches and jewelry in Mexico?",
-    "summary_en": "The restrictions under the Anti-Willing Act also cover payments in foreign currency and sales operations of several parts."
+    "summary_en": "The restrictions under the Anti-Willing Act also cover payments in foreign currency and sales operations of several parts.",
+    "resumen": "Comprar relojes y joyas con efectivo en México tiene un límite legal que conviene conocer antes de pagar: las restricciones de la Ley Antilavado también abarcan los pagos en moneda extranjera y las operaciones de compraventa que involucran varias piezas en una misma transacción."
   },
   {
     "title": "Choque entre motocicleta y camioneta deja una mujer muerta en Iztapalapa; policías aseguran al automovilista",
@@ -1137,7 +1190,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 16:19",
     "image": "https://cdn-3.expansion.mx/dims4/default/ce40010/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fe0%2F4c%2Fdaae56ac4cbd995ba59334a036a6%2Fley-rentas-cdmx.jpg",
     "title_en": "CDMX's income law puts under pressure 68,000 homes with mortgage, warns the bench",
-    "summary_en": "ABM believes that access to decent and affordable housing should be a shared goal among authorities, society and the private sector."
+    "summary_en": "ABM believes that access to decent and affordable housing should be a shared goal among authorities, society and the private sector.",
+    "resumen": "La banca advirtió que la ley de rentas de la Ciudad de México pone bajo presión a 68,000 viviendas con hipoteca, mientras la ABM sostiene que el acceso a una vivienda digna y asequible debe ser un objetivo compartido entre autoridades, sociedad y sector privado."
   },
   {
     "title": "La BMV y Wall Street caen antes de la decisión de Banxico",
@@ -1148,7 +1202,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 16:09",
     "image": "https://cdn-3.expansion.mx/dims4/default/b762502/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F56%2Fa5%2F1e5702174f2e82707641609a51d8%2Fbolsa-mexicana-de-valores.jpeg",
     "title_en": "BMV and Wall Street fall before Banxico's decision",
-    "summary_en": "The IPC closed at 68,462.61 points with Peñoles among the highest casualties and Inbursa at the head of the profits. The weight ended about 19.82 dollars."
+    "summary_en": "The IPC closed at 68,462.61 points with Peñoles among the highest casualties and Inbursa at the head of the profits. The weight ended about 19.82 dollars.",
+    "resumen": "La Bolsa Mexicana de Valores y Wall Street cerraron a la baja antes de la decisión de Banxico: el IPC terminó en 68,462.61 puntos, con Peñoles entre las mayores bajas e Inbursa al frente de las ganancias, mientras el peso concluyó cerca de 19.82 por dólar."
   },
   {
     "title": "Amazon está rematando el reloj inteligente ideal para los intercambios de Navidad: Xiaomi Redmi Watch 5 Active",
@@ -1185,7 +1240,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 15:03",
     "image": "https://cdn-3.expansion.mx/dims4/default/6712b4f/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fd9%2F3a%2Fd45a7de54350823745ebb2a88898%2Fdsc03209.jpg",
     "title_en": "Coppel inaugurates the 2,000 tent and traces its expansion plan",
-    "summary_en": "The opening at San Andrés Cholula, Puebla, adds to the 14.3 billion pesos investment plan of 2026 and precedes the goal of opening about 100 new shops next year."
+    "summary_en": "The opening at San Andrés Cholula, Puebla, adds to the 14.3 billion pesos investment plan of 2026 and precedes the goal of opening about 100 new shops next year.",
+    "resumen": "Coppel inauguró su tienda número 2,000 en San Andrés Cholula, Puebla, dentro de un plan de inversión de 14,300 millones de pesos para 2026, y ya traza la siguiente etapa de su expansión: abrir unas 100 tiendas nuevas durante el próximo año."
   },
   {
     "title": "Las transferencias SPEI cambian desde hoy en México y ahora podrás enviar dinero en cuatro pasos",
@@ -1209,7 +1265,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 14:56",
     "image": "https://cdn-3.expansion.mx/dims4/default/0bb72a3/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F1a%2F21%2F5c20a185449e838cc7a13ea76824%2Fefc91d1d-1645-4766-ab67-fe678ac01178.png",
     "title_en": "\"That they do not weaken us to conquer us,\" Mexico and Canada uphold their automotive industry from the demand of the US",
-    "summary_en": "The two economies seek to preserve their car industry against an American policy that prioritizes national production, although their strategies to face trade pressures are different."
+    "summary_en": "The two economies seek to preserve their car industry against an American policy that prioritizes national production, although their strategies to face trade pressures are different.",
+    "resumen": "“Que no nos debiliten para conquistarnos”: México y Canadá defienden su industria automotriz frente a las exigencias de Estados Unidos y a una política que privilegia la producción nacional, aunque cada economía sigue una estrategia distinta para enfrentar las presiones comerciales que vienen del norte."
   },
   {
     "title": "Los primeros 100 días de Claudia Sheinbaum",
@@ -1272,7 +1329,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-14 13:26",
     "image": "https://cdn-3.expansion.mx/dims4/default/3bb7716/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F73%2F48%2Fe85605df4595a4db26d27c90e071%2Faumento-renta-2027.jpg",
     "title_en": "How can you calculate up to the last weight that can increase your income at CDMX, prior to the Just Income Act",
-    "summary_en": "Owners of housing in the capital have a legal limit to adjust their rental prices, regardless of what was agreed in the contract."
+    "summary_en": "Owners of housing in the capital have a legal limit to adjust their rental prices, regardless of what was agreed in the contract.",
+    "resumen": "Si rentas en la Ciudad de México, puedes calcular hasta el último peso que puede aumentar tu alquiler previo a la Ley de Rentas Justas: los propietarios tienen un límite legal para ajustar el precio, independientemente de lo que se haya pactado en el contrato."
   },
   {
     "title": "AMIS llevó su \"artillería\" al Senado para descafeinar reforma a seguros médicos",
