@@ -8,7 +8,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 06:30",
   "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/01_CI1HX35LQxRt8VO5wVvkMNK4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/HVAXB6IRCZD4XA34DII6TMP66U.jpg",
   "title_en": "Claudia Sheinbaum's' morning 'conference today, December 15th: Follow her here live",
-  "summary_en": "These were the most important themes of Claudia Sheinbaum's live morning."
+  "summary_en": "These were the most important themes of Claudia Sheinbaum's live morning.",
+  "resumen": "La presidenta Claudia Sheinbaum encabezó su conferencia matutina de este 15 de diciembre, en una transmisión en vivo que reunió los temas más importantes abordados durante la jornada."
  },
  {
   "title": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy martes de 15 diciembre",
@@ -19,7 +20,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 06:30",
   "image": "https://www.infobae.com/resizer/v2/CVDIX32ZQJBHHHOTNXUNQ7ZIDE.JPG?auth=4bac5d0ab26647bb3b8fa675b3821ed3c2e66abceed4f9c6f17e09e25bd98de7&smart=true&width=5327&height=3551",
   "title_en": "_",
-  "summary_en": "The most pitiful news about drug trafficking and security in Infantae Mexico remains real-time"
+  "summary_en": "The most pitiful news about drug trafficking and security in Infantae Mexico remains real-time",
+  "resumen": "La jornada de este martes sigue marcada por los hechos de seguridad, crimen y narcotráfico en México, con actualizaciones en tiempo real sobre los casos más destacados del día."
  },
  {
   "title": "Contrastes turísticos en Yucatán: hay arribo de más cruceristas; pero bajan las visitas a Chichén Itzá",
@@ -30,7 +32,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 06:30",
   "image": "",
   "title_en": "Yucatan tourist contrasts: more cruises have arrived but visits to Chichén Itzá have been reduced",
-  "summary_en": "The arrival of more cruises and to the lower Chichén Itza"
+  "summary_en": "The arrival of more cruises and to the lower Chichén Itza",
+  "resumen": "Yucatán cierra 2026 con una foto turística de contrastes: mientras los cruceros llegan en cifras récord al puerto de Progreso, las zonas arqueológicas —con Chichén Itzá a la cabeza— siguen perdiendo visitantes. La Secretaría de Fomento Turístico espera concluir el año con alrededor de 4.7 millones de visitantes, entre 1% y 2% más que en 2025, una recuperación gradual tras un año de altibajos que, según su titular, Darío Flota Ocampo, debe leerse en tres indicadores: la ocupación hotelera, la llegada de cruceristas y la afluencia a los sitios arqueológicos.\n\nEn hospedaje, los datos más recientes, correspondientes a octubre, muestran una ocupación medio punto porcentual arriba de 2025, con la expectativa de que los congresos de noviembre y la actividad de diciembre fortalezcan el cierre. El funcionario reconoció que 2026 fue un año complicado para el sector, pero confía en que el último trimestre mejore los indicadores y permita arrancar 2027 con mejores perspectivas. El segmento que sí despegó fue el de cruceros: después de recibir unos 470,000 pasajeros en 2025, Yucatán espera superar los 520,000 este año, y la semana pasada se celebró la llegada del pasajero número 500,000.\n\nEl futuro inmediato apunta todavía más alto. El próximo año Carnival comenzará a operar en Progreso con barcos de su categoría Excel, los más grandes de su flota, y las dos nuevas posiciones de atraque de la ampliación de la terminal permitirán incrementar 30% la capacidad de recepción. A largo plazo, si se suma una nueva terminal, la capacidad podría duplicarse o triplicarse, con una meta de alrededor de 1.5 millones de cruceristas anuales en un plazo de dos a tres años. Ese crecimiento, sin embargo, exige ampliar opciones de visita, mejorar servicios y repartir a los pasajeros entre los atractivos del estado.\n\nEl contraste está en las zonas arqueológicas, que mantienen tendencia a la baja: Chichén Itzá registra alrededor de 11% menos visitantes que el año pasado, algo que el secretario relacionó con la disminución de turistas procedentes de Quintana Roo, su principal mercado. Aun así, hay señales de recuperación y apuestas para reactivar el interior: la reapertura de las grutas de Loltún, programada para el jueves 17, y el regreso de los espectáculos de videomapping en Loltún y Uxmal a principios de 2027, con los que se busca que los visitantes del sur se queden a pernoctar. También se negocia, de manera informal, la reapertura de Mayapán, uno de los sitios más visitados por los cruceristas por su cercanía con Progreso.\n\nEl balance incluye otros movimientos: hasta octubre, el mercado europeo ya superaba al estadounidense entre los visitantes internacionales, con España a la cabeza, y la conectividad aérea sumará rutas desde Calgary y Toronto con seis vuelos semanales desde Canadá. Yucatán, además, figura entre las entidades que más visitantes nacionales generan para sí misma, y su gastronomía recibió reconocimientos de la Guía Michelin, entre ellos una estrella y una estrella verde. El reto para 2027, en palabras del secretario, será convertir el aumento de visitantes en estancias más largas y en beneficios mejor repartidos en todo el territorio."
  },
  {
   "title": "Predicción del estado del tiempo en el puerto de Veracruz para este 15 de diciembre",
@@ -41,7 +44,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 06:15",
   "image": "https://www.infobae.com/resizer/v2/3XMEOJE67RCBNFMBZQXQEUOZOU.png?auth=dc9ac459b76944c3a1d9e6182e2c46d3adb30e161938b86baf85989b031e3cf8&smart=true&width=1920&height=1080",
   "title_en": "Projection of the state of time at the port of Veracruz for this 15th of December",
-  "summary_en": "The port town is known for its tropical and humid climate widely related to the weather events of the Gulf of Mexico"
+  "summary_en": "The port town is known for its tropical and humid climate widely related to the weather events of the Gulf of Mexico",
+  "resumen": "El puerto de Veracruz tendrá este 15 de diciembre las condiciones propias de su clima tropical y húmedo, muy ligado a los fenómenos meteorológicos que se forman en el golfo de México."
  },
  {
   "title": "Metrobús CDMX: estaciones sin servicio en esta última hora del 15 de diciembre",
@@ -52,7 +56,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 06:15",
   "image": "https://www.infobae.com/resizer/v2/ICLLSC4X6VDCNO2LMA2BP322SY.jpg?auth=fc1e2769765964d0a4199c0342a93bd011db32ad6a5305d16a6ba551bd9b7d37&smart=true&width=1920&height=1080",
   "title_en": "CDMX Meter: stations without service at this last hour of December 15th",
-  "summary_en": "That means of transport includes more than 22 million users a year and moves them through its seven lines"
+  "summary_en": "That means of transport includes more than 22 million users a year and moves them through its seven lines",
+  "resumen": "Varias estaciones del Metrobús de la Ciudad de México reportaron afectaciones al servicio en la última hora de este 15 de diciembre, en un sistema que mueve a más de 22 millones de usuarios al año en sus siete líneas."
  },
  {
   "title": "La colonia Roma estrenará hotel de lujo",
@@ -63,7 +68,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 06:14",
   "image": "https://www.eluniversal.com.mx/resizer/v2/F6JTWUCIWVC5FN3HBRNRJVRZJQ.jpg?auth=739440fb13b100bafa129564f737ae69cba27e9ad2f64a3002071c7d0289f31f&smart=true&width=500",
   "title_en": "The Rome colony will premiere luxury hotel",
-  "summary_en": "The luxury will have a new expression in the capital with the arrival of Pendry Mexico City. Know what this hotel prepares"
+  "summary_en": "The luxury will have a new expression in the capital with the arrival of Pendry Mexico City. Know what this hotel prepares",
+  "resumen": "La colonia Roma sumará un nuevo hotel de lujo con la llegada de Pendry Mexico City, una propuesta que busca darle una nueva expresión a la hospitalidad de alto nivel en la capital."
  },
  {
   "title": "Hugo Aguilar pone fecha a su salida de la SCJN: ‘Mi periodo tiene vigencia’",
@@ -74,7 +80,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 06:11",
   "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/bogOcj3ujE_r71BzRMUHCljXEh4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/SGUUEHIOXJE3TMKZMNF6K526RE.jpg",
   "title_en": "Hugo Aguilar puts date at his exit from SCJN: 'My period has been valid'",
-  "summary_en": "The two-year term of office is short, Aguilar recognizes."
+  "summary_en": "The two-year term of office is short, Aguilar recognizes.",
+  "resumen": "Hugo Aguilar Ortiz puso fecha a su salida de la presidencia de la Suprema Corte de Justicia de la Nación y, de paso, esquivó la polémica sobre si podría quedarse más tiempo. El ministro presidente descartó pronunciarse sobre una posible ampliación de su periodo de dos a cuatro años y sostuvo que su gestión concluirá en agosto de 2027. Consultado sobre la iniciativa de reforma constitucional presentada por los diputados de Morena Alfonso Ramírez Cuéllar y Olga Sánchez Cordero, respondió con una frase que busca cerrar el debate: tiene claro que su periodo al frente de la Corte tiene vigencia hasta el último día de agosto del siguiente año.\n\nCuando se le preguntó si estaría dispuesto a un segundo periodo, Aguilar Ortiz evitó comprometerse y llevó la respuesta al terreno institucional: como lo dijo al presentar su Segundo Informe, una prioridad es fortalecer los procesos de la Corte para que permanezcan más allá del tiempo que dure una persona en la presidencia. La evasiva tiene contexto, porque Ramírez Cuéllar, uno de los promoventes de la iniciativa, había comentado días antes que la propuesta abre la posibilidad de que el actual presidente compita por un segundo encargo. Aguilar reconoció, eso sí, que los periodos de dos años establecidos para presidir el máximo tribunal son cortos, aunque planteó que el reto de quienes encabecen la institución será dar continuidad al trabajo y fortalecer sus procesos internos.\n\nDetrás de la discusión está la sucesión, que ya genera controversia a menos de un año del relevo. Desde varios sectores se ha deslizado una oposición general a que la ministra Lenia Batres, quien obtuvo la segunda mayor votación en la elección judicial de 2025, asuma la presidencia conforme al mecanismo de rotación previsto en el artículo 94 constitucional. A esa tensión se suma una contradicción entre los artículos 94 y 97 de la Constitución tras la reforma judicial: el primero establece que la presidencia se renovará cada dos años, de manera rotatoria y según los votos obtenidos, mientras el artículo 97 conserva la disposición de que cada cuatro años el pleno elegirá entre sus integrantes a quien presida la Corte.\n\nLa iniciativa de Ramírez Cuéllar y Sánchez Cordero, presentada en la Cámara de Diputados y publicada en la Gaceta Parlamentaria el 8 de diciembre, propone modificar los artículos 94, 97, 99 y 100 para que los ministros elijan a la persona titular de la Presidencia por un periodo de cuatro años. Una versión modificada de la propuesta permitiría además que Aguilar Ortiz participe en esa elección interna y, si obtiene el respaldo de sus compañeros, permanezca dos años más hasta completar cuatro en el cargo. Por ahora, el ministro presidente se aferra al calendario vigente: agosto de 2027 es, según sus propias palabras, el límite de su encargo."
  },
  {
   "title": "Francia y México enfrentan el cambio climático",
@@ -85,7 +92,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 06:00",
   "image": "https://www.eluniversal.com.mx/resizer/v2/4ZAH7H4IMJAL5G65723JJCBQTM.jpg?auth=ae8924fcd4edee48c0f7eb697cb10bc3bf43ee031572322e562030376b0ce752&smart=true&width=500",
   "title_en": "France and Mexico face climate change",
-  "summary_en": "The Centre for Scientific Research of France interested a seaport in Baja California"
+  "summary_en": "The Centre for Scientific Research of France interested a seaport in Baja California",
+  "resumen": "Francia y México refuerzan su cooperación frente al cambio climático, con el interés de un centro de investigación científica francés en instalar una estación marina en Baja California."
  },
  {
   "title": "México y Canadá desafían a Trump con un mayor déficit comercial que los aleja de un nuevo acuerdo",
@@ -96,7 +104,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 05:55",
   "image": "https://cdn-3.expansion.mx/dims4/default/6154161/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F90%2F8c%2Fc0d98b4e42cf84aff5afec79a756%2Fnota-t-mec-eleva-deficit-1.jpg",
   "title_en": "Mexico and Canada challenges Trump with a bigger trade deficit that keeps them from a new agreement",
-  "summary_en": "Technology increased its deficit with Mexico as the car balance declined. Without a pact at G20 between Sheinbaum and Trump, companies are still awaiting a tariff discount."
+  "summary_en": "Technology increased its deficit with Mexico as the car balance declined. Without a pact at G20 between Sheinbaum and Trump, companies are still awaiting a tariff discount.",
+  "resumen": "La cifra que Donald Trump quiere reducir ya es casi cinco veces la que Estados Unidos tiene con Canadá, y ese desequilibrio se ha convertido en el principal obstáculo para que México consiga una rebaja de aranceles. Entre enero y octubre de 2026, Estados Unidos compró a México 214,407 millones de dólares más en bienes de lo que le vendió, mientras que con Canadá la diferencia fue de 43,838 millones, de acuerdo con la Oficina del Censo. Ambos saldos crecieron frente al mismo periodo de 2025, pero el de México aumentó 30%, más del doble del ritmo canadiense, y Trump justifica sus gravámenes con la exigencia de corregir ese desequilibrio mientras sus dos socios del T-MEC le piden alivio.\n\nLa presidenta Claudia Sheinbaum resumió lo que busca su gobierno en dos puntos: que no haya más aranceles y que disminuyan los que ya existen. Trump, en cambio, tiene como objetivo la disminución del déficit, y al primer ministro canadiense, Mark Carney, le pidió algo todavía más tajante: llevarlo a cero. La cumbre del G20 en Florida se perfilaba como la oportunidad para anunciar una rebaja, pero Sheinbaum ya descartó cerrar el acuerdo ahí. Las conversaciones siguen abiertas y las empresas mexicanas presionan por una doble vía: reducir los gravámenes al acero, el aluminio y los vehículos, y evitar otra ronda de aranceles bajo la Sección 301 por supuesta sobrecapacidad industrial.\n\nLos números explican la magnitud del intercambio. Estados Unidos compró a México 548,630 millones de dólares en los primeros diez meses del año, 22.6% más que en 2025, y México se mantuvo como su principal proveedor, con 17.4% de las importaciones estadounidenses de bienes. Canadá ocupó el segundo lugar, con 10.8% del total y ventas por 339,611 millones. Para las empresas, la urgencia es concreta: el presidente de Coparmex, Juan José Sierra, contó que visitó una planta automotriz en Chihuahua que debería trabajar a plena capacidad y hoy está cancelando alguna línea de producción, y señaló que el golpe se siente sobre todo en el acero y la industria automotriz. Los gravámenes de la Sección 232 llegan a 50% para acero, aluminio y cobre, y en autos y camionetas ligeras la tasa es de 25%, aplicable solo al contenido no estadounidense en vehículos que califican bajo el T-MEC.\n\nEl sector empresarial mexicano también disputa el argumento de fondo. La oficina comercial estadounidense usa el crecimiento del déficit —de 63,300 millones de dólares en 2016 a 197,000 millones en 2025— como parte de su investigación por sobrecapacidad, pero organismos como el COMCE y el Consejo Coordinador Empresarial responden que el saldo refleja ventajas comparativas y decisiones de inversión de las propias empresas estadounidenses, de donde proviene cerca del 45% de la inversión extranjera directa que recibe México. Buena parte del salto reciente, además, viene de la tecnología: Estados Unidos compró 73% más productos de tecnología avanzada a México, impulsado por el auge de centros de datos e inteligencia artificial, mientras el déficit en vehículos y autopartes bajó 6.4%.\n\nCon ese panorama, México sigue en la mesa buscando qué más comprarle a su principal socio —Sheinbaum ha planteado adquirir a proveedores estadounidenses productos que hoy se compran en otros países— mientras Canadá apuesta por depender menos y duplicar para 2035 sus exportaciones fuera de Estados Unidos. El presidente del CCE, José Medina Mora, considera que el alivio arancelario es la prioridad inmediata, y el exnegociador Ildefonso Guajardo se mostró cauto: estimó en 60% la probabilidad de que no haya un arreglo transitorio este año. La negociación, en suma, sigue abierta, pero el déficit que Trump quiere corregir crece más rápido que los acuerdos."
  },
  {
   "title": "Así está la calidad del aire de la CDMX y Edomex este 15 de diciembre",
@@ -107,7 +116,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 05:45",
   "image": "https://www.infobae.com/resizer/v2/2ZLCAQRXMBHPHHZ52JC5CDGFAA.jpg?auth=9d3dc963e5da4e9dd53926cf66038cc4607dc7e9223ced1ae64f09f4e979d2b9&smart=true&width=1456&height=816",
   "title_en": "Thus is the air quality of the CDMX and Edomex this December 15th",
-  "summary_en": "The report of air quality is published every hour and daily by the Atmospheric Monitoring Unit of the capital of the country"
+  "summary_en": "The report of air quality is published every hour and daily by the Atmospheric Monitoring Unit of the capital of the country",
+  "resumen": "La calidad del aire en la Ciudad de México y el Estado de México se reporta este 15 de diciembre con base en el monitoreo atmosférico que la capital publica cada hora."
  },
  {
   "title": "¿Qué está pasando en el Metro y Metrobús hoy 15 de diciembre?",
@@ -118,7 +128,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 05:35",
   "image": "https://www.infobae.com/resizer/v2/2QKETBARV5B3TGIW7XBVHAATHE.jpg?auth=abe5512f03532f48de857229690057b7934bd67eb6a5121bae0e794562824ce4&smart=true&width=1920&height=1279",
   "title_en": "What's going on at Metro and Metrobus today, December 15th?",
-  "summary_en": "Information and update of public transport service in the capital this Tuesday live minute by minute"
+  "summary_en": "Information and update of public transport service in the capital this Tuesday live minute by minute",
+  "resumen": "El Metro y el Metrobús de la capital registran este martes 15 de diciembre las novedades habituales del transporte público, con información actualizada minuto a minuto para los usuarios."
  },
  {
   "title": "Tiendas de autoservicio, sin impulso de El Buen Fin",
@@ -129,7 +140,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 05:20",
   "image": "https://www.eluniversal.com.mx/resizer/v2/6KEKY5IUFZAZZCAJK37S5MJ7FM.jpg?auth=d2b896bcd245917b735c5e0ce96d14e12f4c04bcf8cfdc0c30d4bd5404c395c9&smart=true&width=500",
   "title_en": "Self-service tents with no The Good End impulse",
-  "summary_en": "The good end was held from November 13th to 17th and a sale of 241 billion pesos was reached, according to the Ministry of Economics"
+  "summary_en": "The good end was held from November 13th to 17th and a sale of 241 billion pesos was reached, according to the Ministry of Economics",
+  "resumen": "Las tiendas de autoservicio no lograron capitalizar El Buen Fin, pese a que la jornada comercial del 13 al 17 de noviembre alcanzó ventas por 241 mil millones de pesos, según la Secretaría de Economía."
  },
  {
   "title": "Los traidores a la democracia",
@@ -140,7 +152,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 05:20",
   "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/USXQ9ywiZoAEDN1WViwJsXbxSM8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/PCAYR4C5BFDVREJN7YV6XMM3FU.jpg",
   "title_en": "The traitors to democracy",
-  "summary_en": "Senator Miguel Ángel Yunes Márquez betrayed the citizens who voted for him at Veracruz and turned his back on them to join Morena, in exchange for his and his family's cancellation of the judicial proceedings with which they were threatened by the government."
+  "summary_en": "Senator Miguel Ángel Yunes Márquez betrayed the citizens who voted for him at Veracruz and turned his back on them to join Morena, in exchange for his and his family's cancellation of the judicial proceedings with which they were threatened by the government.",
+  "resumen": "En su columna, el autor señala al senador Miguel Ángel Yunes Márquez de haber dado la espalda a los votantes veracruzanos que lo eligieron por el PAN para sumarse a Morena, en medio de señalamientos sobre expedientes judiciales de su familia."
  },
  {
   "title": "Cuestionada proveedora de Salud asomó en Yucatán con los cambios de gobierno",
@@ -151,7 +164,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 05:20",
   "image": "",
   "title_en": "Questioning Health Provider Asked at Yucatan with Government Changes",
-  "summary_en": "The presence of Santek Health, S.A. de C.V., in the health sector of Yucatan goes back to September 2024, with a few hours to get back to the federal and state administrations. According to documents held by Central 9, Media Research Unit of Megamedia Group, September 30 [...]"
+  "summary_en": "The presence of Santek Health, S.A. de C.V., in the health sector of Yucatan goes back to September 2024, with a few hours to get back to the federal and state administrations. According to documents held by Central 9, Media Research Unit of Megamedia Group, September 30 [...]",
+  "resumen": "La presencia de Santek Health en el sector salud de Yucatán se remonta a septiembre de 2024, justo en la víspera del relevo de las administraciones federal y estatal, y hoy su papel genera cuestionamientos."
  },
  {
   "title": "Nuevo León: así quedó el precio de la gasolina hoy martes 15 de diciembre",
@@ -162,7 +176,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 05:17",
   "image": "https://www.infobae.com/resizer/v2/HAGRJXU5YJFRHJTUKOO3SXEUAU.jpg?auth=611deb3d672514101c91b67ee35d380161841759da01a480cf7cbcee3431172d&smart=true&width=1920&height=1080",
   "title_en": "New Lion: That's how the price of petrol remained today Tuesday, December 15th",
-  "summary_en": "The value of fuel in the country can change as a result of many factors, such as the exchange rate relative to the dollar, taxes and logistics for transport"
+  "summary_en": "The value of fuel in the country can change as a result of many factors, such as the exchange rate relative to the dollar, taxes and logistics for transport",
+  "resumen": "El precio de la gasolina en Nuevo León para este martes 15 de diciembre refleja los factores que mueven los carburantes en el país, como el tipo de cambio, los impuestos y la logística de traslado."
  },
  {
   "title": "Puebla: este es el precio de la gasolina este 15 de diciembre",
@@ -173,7 +188,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 05:17",
   "image": "https://www.infobae.com/resizer/v2/NGOMXOHEH5HFPLLVMJCWBF63QM.jpg?auth=3d9dd252e303d70a3c49fa8ad0ad8103dc5fae4895167e03b01a722ced2290f1&smart=true&width=1920&height=1080",
   "title_en": "Puebla: That's the price of gasoline this December 15th",
-  "summary_en": "The price of gasoline in Mexico can change as a result of multiple factors such as the exchange rate versus the dollar, taxes and even logistics for the move"
+  "summary_en": "The price of gasoline in Mexico can change as a result of multiple factors such as the exchange rate versus the dollar, taxes and even logistics for the move",
+  "resumen": "En Puebla, el precio de la gasolina de este 15 de diciembre se mueve por factores como el tipo de cambio frente al dólar, los impuestos y la logística para llevar el combustible a las estaciones."
  },
  {
   "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy martes 15 de diciembre",
@@ -184,7 +200,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 05:16",
   "image": "https://www.infobae.com/resizer/v2/G3JI6KS23NGNTDPIUBLWKYAIQQ.png?auth=62988efd1a24865ff25f7d4e1e457f47536b6ba88a4c421a0c85999f729d13de&smart=true&width=825&height=439",
   "title_en": "EN VIVO) 124; Blocks, accidents and demonstrations today Tuesday, December 15th",
-  "summary_en": "Keep up with real-time information about occurring in the Valle de México"
+  "summary_en": "Keep up with real-time information about occurring in the Valle de México",
+  "resumen": "Bloqueos, accidentes y manifestaciones marcan la jornada de este martes 15 de diciembre en el Valle de México, con afectaciones que se actualizan en tiempo real."
  },
  {
   "title": "El turismo aéreo cayó 1.8% en octubre: Inegi",
@@ -195,7 +212,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 05:15",
   "image": "https://www.eluniversal.com.mx/resizer/v2/HWGUSDXSMNGM7BAZ4YRXGU7RQ4.jpg?auth=075469dbabcc78de799d01b782547197b0430592aa654557584b69ccef9f9bee&smart=true&width=500",
   "title_en": "Air tourism fell 1.8% in October: Inegi",
-  "summary_en": "Section anticipates that 1.44 million foreign travellers will get this vacation"
+  "summary_en": "Section anticipates that 1.44 million foreign travellers will get this vacation",
+  "resumen": "El turismo aéreo en México cayó 1.8% en octubre, según el Inegi, mientras la Secretaría de Turismo prevé la llegada de 1.44 millones de viajeros extranjeros en estas vacaciones."
  },
  {
   "title": "Carta para Santa de las Mipymes mexicanas",
@@ -206,7 +224,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 05:12",
   "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/NoSOr0c1tf1di1aG6-aVgMOECo0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/TYZ2V4I3TJBGNAEYIZ4QN4MQAI.jpg",
   "title_en": "Letter to Santa de las MiSMEs Mexicas",
-  "summary_en": "The fundamental problem is that we are grouping completely different business and operational realities within the same statistical conversation and then we are surprised that public policies, fiscal incentives and support programs do not meet the real needs of those we generate formal employment and added value."
+  "summary_en": "The fundamental problem is that we are grouping completely different business and operational realities within the same statistical conversation and then we are surprised that public policies, fiscal incentives and support programs do not meet the real needs of those we generate formal employment and added value.",
+  "resumen": "Las mipymes mexicanas enfrentan realidades empresariales y operativas muy distintas que hoy se agrupan en una misma conversación estadística, lo que dificulta que las políticas públicas y los apoyos respondan a sus necesidades reales."
  },
  {
   "title": "Se acelera la venta de gasolinas de Pemex",
@@ -217,7 +236,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 05:04",
   "image": "https://www.eluniversal.com.mx/resizer/v2/ALMDWWH74ZEKDA3TGVHFJYUVFI.jpg?auth=338a61295a8af550f3b6440cf7802d414473cf16c846e1eeca9a982548af076b&smart=true&width=500",
   "title_en": "The sale of pemex petrol stations accelerating",
-  "summary_en": "Between January and October it commercialised a million 69 thousand barrels a day, 14% up from 2025. The growing car park and more service stations, among the motif, say analysts"
+  "summary_en": "Between January and October it commercialised a million 69 thousand barrels a day, 14% up from 2025. The growing car park and more service stations, among the motif, say analysts",
+  "resumen": "Pemex aceleró la venta de gasolinas: entre enero y octubre comercializó un millón 69 mil barriles diarios, 14% más que en 2025, impulsada por el crecimiento del parque vehicular y de las estaciones de servicio."
  },
  {
   "title": "Calendario oficial de pago Beca Rita Cetina diciembre 2026: fechas por letra",
@@ -228,7 +248,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 05:02",
   "image": "https://www.infobae.com/resizer/v2/47XWNJKGKNFGFCTNF6NSOOTMQM.jpg?auth=fadba0135ecc63663de646abafb28d6b7336d3d895d0e7ec61cf55dd49147880&smart=true&width=1920&height=1080",
   "title_en": "Official payment schedule Grant Rita Cetin December 2026: dates by letter",
-  "summary_en": "The second payment of the 2026-2027 school cycle delivers 1.900 pesos per family in secondary and an additional 700 pesos for each extra student at the same level of education"
+  "summary_en": "The second payment of the 2026-2027 school cycle delivers 1.900 pesos per family in secondary and an additional 700 pesos for each extra student at the same level of education",
+  "resumen": "El segundo pago de la Beca Rita Cetina del ciclo 2026-2027 ya tiene calendario por letra en diciembre: son 1,900 pesos por familia en secundaria y 700 pesos adicionales por cada estudiante extra del mismo nivel."
  },
  {
   "title": "Artritis reumatoide en Yucatán: ¿por qué hay tantos casos y qué factores la agravan?",
@@ -239,7 +260,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 05:00",
   "image": "",
   "title_en": "Rheumatoid arthritis in Yucatan: why are there so many cases and what factors make them worse?",
-  "summary_en": "\"We don't know why there's a high prevalence of arthritis in Yucatan, but we could consider that a genetic factor may be affecting them. To have this genetic predisposition generates a much more aggressive innate immune response,\" says Ángel Castillo Ortiz, a general doctor at Anahuac Mayab University and rheumatologists at UNAM. \"At the..."
+  "summary_en": "\"We don't know why there's a high prevalence of arthritis in Yucatan, but we could consider that a genetic factor may be affecting them. To have this genetic predisposition generates a much more aggressive innate immune response,\" says Ángel Castillo Ortiz, a general doctor at Anahuac Mayab University and rheumatologists at UNAM. \"At the...",
+  "resumen": "Yucatán registra una prevalencia alta de artritis reumatoide y los especialistas exploran si una predisposición genética podría estar detrás de una respuesta inmune más agresiva en la población."
  },
  {
   "title": "La tregua decembrina y los fantasmas de 2027",
@@ -250,7 +272,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 04:59",
   "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ZXU7L9YDbvjrKjwEOPLKH6wvK9A=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OGQBIYIFH5EGDNDVWOCYX4CFPE.jpg",
   "title_en": "The Decebrine truce and 2027 Ghosts",
-  "summary_en": "The absence of a formal bilateral meeting between Claudia Sheinbaum and his American counterpart at the G20 summit in Florida leaves outstanding issues of great importance to both nations, particularly trade negotiations."
+  "summary_en": "The absence of a formal bilateral meeting between Claudia Sheinbaum and his American counterpart at the G20 summit in Florida leaves outstanding issues of great importance to both nations, particularly trade negotiations.",
+  "resumen": "Sin una reunión bilateral formal entre Claudia Sheinbaum y su contraparte estadounidense en la cumbre del G20 en Florida, quedan pendientes asuntos de gran peso para ambos países, sobre todo las negociaciones comerciales."
  },
  {
   "title": "ASF revela mapas de triangulación de recursos en casos de Samuel García, Rubén Rocha Moya y contratación de UNAM a Territorium Life",
@@ -261,7 +284,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 04:59",
   "image": "https://www.infobae.com/resizer/v2/HTPTMTQP6ZHMBHA2AALMQF5Z3A.jpg?auth=bf9809ffd95e48590a407ebcb1243d7e85dcdf8518736dd209db204974e8b106&smart=true&width=1920&height=1080",
   "title_en": "ASF reveals resource triangulation maps for Samuel García, Rubén Rocha Moya and UNAM recruitment to Territorial Life",
-  "summary_en": "The monitoring body omitted the file from the former INN Councillor"
+  "summary_en": "The monitoring body omitted the file from the former INN Councillor",
+  "resumen": "La Auditoría Superior de la Federación reveló mapas de triangulación de recursos en casos que involucran a Samuel García, Rubén Rocha Moya y la contratación de la UNAM a Territorium Life, aunque omitió el expediente de la exconsejera del INE."
  },
  {
   "title": "Encuentran pipa conectada a toma ilegal en Ecatepec",
@@ -272,7 +296,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 04:52",
   "image": "https://www.eluniversal.com.mx/resizer/v2/MYOQNFEJYJAF3LJBQQMMA63PBE.jpg?auth=3f96c01876f708a567b8c2c17cc0ed78257903d4285ba0254857dd0337258907&smart=true&width=500",
   "title_en": "They find pipe connected to illegal take at Ecatepec",
-  "summary_en": "The unit, about 20,000 litres, had only a thousand litres of fuel and pemex's personnel closed up."
+  "summary_en": "The unit, about 20,000 litres, had only a thousand litres of fuel and pemex's personnel closed up.",
+  "resumen": "Una pipa de 20 mil litros fue encontrada conectada a una toma ilegal en Ecatepec con apenas mil litros de combustible, por lo que personal de Pemex cerró la conexión clandestina."
  },
  {
   "title": "Reto del alza salarial en Yucatán",
@@ -283,7 +308,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 04:45",
   "image": "",
   "title_en": "Retirement of Yucatan wage rise",
-  "summary_en": "Labour pressures to microenterprises from 2027 onwards"
+  "summary_en": "Labour pressures to microenterprises from 2027 onwards",
+  "resumen": "El alza salarial prevista a partir de 2027 pondrá presión sobre las microempresas de Yucatán, que deberán absorber el aumento en sus costos laborales."
  },
  {
   "title": "Plaza Grande: Rumores sobre una Taddei yucateca llegan a una secretaría",
@@ -294,7 +320,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 04:45",
   "image": "",
   "title_en": "Plaza Grande: Rumors about a Yucateca Taddei reach a secretariat",
-  "summary_en": "The Women's Secretariat at Yucatan does not only face the highest number of quits as far as Joaquín Díaz Mena's government goes. There are also suspicions of \"ghost courses\" that have been channelled with a high level of public resources for training and strengthening of women. Personnel [...]"
+  "summary_en": "The Women's Secretariat at Yucatan does not only face the highest number of quits as far as Joaquín Díaz Mena's government goes. There are also suspicions of \"ghost courses\" that have been channelled with a high level of public resources for training and strengthening of women. Personnel [...]",
+  "resumen": "La Secretaría de las Mujeres en Yucatán enfrenta el mayor número de renuncias del gobierno de Joaquín Díaz Mena y sospechas de cursos fantasma financiados con recursos públicos de formación."
  },
  {
   "title": "Proteger a la primera infancia mexicana es nuestra prioridad",
@@ -422,7 +449,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "The whereabouts of 79 countries enlisted in the Russian war are reported - Ukraine: SG",
-  "summary_en": "Following an approach by the Ministry of Foreign Affairs (SRE) with the ambassadors to Mexico of Russia and Ukraine to find out about 79 Mexicans who have been enlisted in the armies of both countries that have been held at war, the Governor's office, Rosa Icela Rodriguez, said that there was a good reception to requests that they have been..."
+  "summary_en": "Following an approach by the Ministry of Foreign Affairs (SRE) with the ambassadors to Mexico of Russia and Ukraine to find out about 79 Mexicans who have been enlisted in the armies of both countries that have been held at war, the Governor's office, Rosa Icela Rodriguez, said that there was a good reception to requests that they have been...",
+  "resumen": "El gobierno federal indaga el paradero de 79 mexicanos enrolados en la guerra entre Rusia y Ucrania, tras el acercamiento de la Cancillería con los embajadores de ambos países, informó la secretaria de Gobernación, Rosa Icela Rodríguez."
  },
  {
   "title": "Alsea venderá tiendas Burger King en Chile",
@@ -433,7 +461,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "Alsea will sell Burger King stores in Chile",
-  "summary_en": "The Mexican chain of restaurants and cafes Alsea said Monday that it entered into an agreement for the sale of its Burger King restaurants in Chile as part of its strategy to \"simplify\" its brand portfolio, but did not reveal the name of the company to which the establishments would sell and the potential amount of the operation. Alsea added that the..."
+  "summary_en": "The Mexican chain of restaurants and cafes Alsea said Monday that it entered into an agreement for the sale of its Burger King restaurants in Chile as part of its strategy to \"simplify\" its brand portfolio, but did not reveal the name of the company to which the establishments would sell and the potential amount of the operation. Alsea added that the...",
+  "resumen": "Alsea acordó vender sus restaurantes Burger King en Chile como parte de su estrategia para simplificar su portafolio de marcas, aunque no reveló el nombre de la empresa compradora."
  },
  {
   "title": "En enero y febrero abrirán 600 estaciones de salud y bienestar; ofrecerán tres servicios",
@@ -444,7 +473,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "In January and February they will open 600 health and welfare stations and offer 3 services",
-  "summary_en": "With an investment of 400 million pesos, the 600 health and well-being stations that will open up at the beginning of next year in Mexico City will offer general medicine, psychological care, medicines and free clinical studies with the aim of expanding public health care coverage, reported the head of Government,..."
+  "summary_en": "With an investment of 400 million pesos, the 600 health and well-being stations that will open up at the beginning of next year in Mexico City will offer general medicine, psychological care, medicines and free clinical studies with the aim of expanding public health care coverage, reported the head of Government,...",
+  "resumen": "En enero y febrero abrirán en la Ciudad de México 600 estaciones de salud y bienestar con una inversión de 400 millones de pesos, que ofrecerán consultas, atención psicológica, medicamentos y estudios clínicos gratuitos."
  },
  {
   "title": "Guadalupe Silva Oliver, nueva directora del IPN; segunda mujer en el cargo",
@@ -455,7 +485,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "Guadeloupe Silva Oliver, new director of IPN and second woman in office",
-  "summary_en": "Following his unprecedented conduct of a consultation with the Polytechnical community, President Claudia Sheinbaum Pardo made public on his social networks that she appointed Guadalupe Silva Oliver as new director of the National Polytechnical Institute (IPN) for the period 2026-2029. The engineering doctor became the second woman to preside over this house of..."
+  "summary_en": "Following his unprecedented conduct of a consultation with the Polytechnical community, President Claudia Sheinbaum Pardo made public on his social networks that she appointed Guadalupe Silva Oliver as new director of the National Polytechnical Institute (IPN) for the period 2026-2029. The engineering doctor became the second woman to preside over this house of...",
+  "resumen": "Guadalupe Silva Oliver fue designada nueva directora del Instituto Politécnico Nacional para el periodo 2026-2029, tras una consulta inédita a la comunidad politécnica, y será la segunda mujer en el cargo."
  },
  {
   "title": "Otro lunes de caos vial por movilizaciones de protesta y festejo por el triunfo azul",
@@ -466,7 +497,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "Another Monday of road chaos for protests and celebrations about the blue triumph",
-  "summary_en": "With saturated roads, motorists trapped in road congestions and rows of Metrobus units that have been unable to advance, a day of at least nine mergers and blockades led by neighbours, oil workers, searching mothers, Blue Cross amateurs and several collective communities happened yesterday in the capital."
+  "summary_en": "With saturated roads, motorists trapped in road congestions and rows of Metrobus units that have been unable to advance, a day of at least nine mergers and blockades led by neighbours, oil workers, searching mothers, Blue Cross amateurs and several collective communities happened yesterday in the capital.",
+  "resumen": "La capital vivió otro lunes de caos vial con al menos nueve concentraciones y bloqueos de vecinos, trabajadores petroleros, madres buscadoras y aficionados que celebraban el triunfo azul."
  },
  {
   "title": "Defiende soberanía y migración",
@@ -477,7 +509,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "Defend sovereignty and migration",
-  "summary_en": "Miami. In her first speech at the summit of the Group of 20 (G-20) most important countries of the Orb and in front of the host president, Donald Trump - with a harsh migration policy - President Claudia Sheinbaum Pardo gave special recognition to Mexicans in this country and defended sovereignty, \"convinced that we can..."
+  "summary_en": "Miami. In her first speech at the summit of the Group of 20 (G-20) most important countries of the Orb and in front of the host president, Donald Trump - with a harsh migration policy - President Claudia Sheinbaum Pardo gave special recognition to Mexicans in this country and defended sovereignty, \"convinced that we can...",
+  "resumen": "En su primera intervención en la cumbre del G20, frente a Donald Trump, la presidenta Claudia Sheinbaum reconoció a los mexicanos en Estados Unidos y defendió la soberanía y la migración."
  },
  {
   "title": "UIF promueve bloqueo de cuentas de Samuel García",
@@ -488,7 +521,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "UIF promotes Samuel García's account blockade",
-  "summary_en": "The Financial Intelligence Unit (FIU) of the Treasury and Public Credit Secretariat advanced an agreement for the preventive blockade of the accounts of Nuevo León Governor Samuel García, as requested at first by the Federation's Supreme Audit (FSA), independently confirmed sources from the public and financial sector."
+  "summary_en": "The Financial Intelligence Unit (FIU) of the Treasury and Public Credit Secretariat advanced an agreement for the preventive blockade of the accounts of Nuevo León Governor Samuel García, as requested at first by the Federation's Supreme Audit (FSA), independently confirmed sources from the public and financial sector.",
+  "resumen": "La Unidad de Inteligencia Financiera promovió el bloqueo preventivo de las cuentas del gobernador de Nuevo León, Samuel García, tal como lo había solicitado la Auditoría Superior de la Federación."
  },
  {
   "title": "Progreso económico no garantiza menor inequidad: Gómez Urrutia",
@@ -499,7 +533,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "Economic progress does not guarantee minor inequity: Gomez Urrutia",
-  "summary_en": "Economic growth by itself does not guarantee better living conditions and a fairer distribution of wealth. In Mexico, economic and political elites have benefitted from a model that keeps broad sections of the population in poverty and desiccity, remarked Napoleon Gómez Urrutia, who propose to build a new form of..."
+  "summary_en": "Economic growth by itself does not guarantee better living conditions and a fairer distribution of wealth. In Mexico, economic and political elites have benefitted from a model that keeps broad sections of the population in poverty and desiccity, remarked Napoleon Gómez Urrutia, who propose to build a new form of...",
+  "resumen": "El crecimiento económico no garantiza por sí mismo mejores condiciones de vida ni una distribución más justa de la riqueza, advirtió Napoleón Gómez Urrutia al señalar que las élites se han beneficiado de un modelo que mantiene a amplios sectores en pobreza."
  },
  {
   "title": "Golean al Génova de Johan Vásquez",
@@ -510,7 +545,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "They hit the Genoa of Johan Vásquez",
-  "summary_en": "The Genoa of the Mexican Johan Vásquez was hit 3-0 by the Atalanta on date 15 of the Italian Series A. The tricolor dreger played the whole meeting but was unable to prevent his club's defeat that after this day remained at place 11. In other results, the Juventus fell by 2-1 to the Monza, placing La Vecchia Signora at seventh step of the..."
+  "summary_en": "The Genoa of the Mexican Johan Vásquez was hit 3-0 by the Atalanta on date 15 of the Italian Series A. The tricolor dreger played the whole meeting but was unable to prevent his club's defeat that after this day remained at place 11. In other results, the Juventus fell by 2-1 to the Monza, placing La Vecchia Signora at seventh step of the...",
+  "resumen": "El Génova del mexicano Johan Vásquez fue goleado 3-0 por el Atalanta en la fecha 15 de la Serie A italiana; el zaguero tricolor jugó todo el encuentro y su club quedó en el puesto 11."
  },
  {
   "title": "Busca IMPI que sello de denominación de origen sea lucrativo para los productores",
@@ -521,7 +557,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "Find IMI that name stamp of origin is lucrative for producers",
-  "summary_en": "The Mexican Institute of Industrial Property (IMI) aims to have its names and geographical indications generate income to those who manufacture their products and to that end aims to open them up and link them with commercial chains, said Vidal Llerenas, director of the body."
+  "summary_en": "The Mexican Institute of Industrial Property (IMI) aims to have its names and geographical indications generate income to those who manufacture their products and to that end aims to open them up and link them with commercial chains, said Vidal Llerenas, director of the body.",
+  "resumen": "El Instituto Mexicano de la Propiedad Industrial busca que las denominaciones de origen y las indicaciones geográficas generen ingresos a sus productores, abriéndoles canales de venta y vinculándolos con cadenas comerciales."
  },
  {
   "title": "Promueven frenar partida de 65 mil mdp para ahorradores y deudores",
@@ -532,7 +569,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "Promises to stop 65 million mdp for savers and debtors",
-  "summary_en": "Civil and public organisations promote an amparo against the 65 billion pesos that the Federation's Performance Budget (FEP) 2027 devotes to programs to support banks' savers and debtors, considering that these are public resources to cover commitments between individuals and their allocation lacks support..."
+  "summary_en": "Civil and public organisations promote an amparo against the 65 billion pesos that the Federation's Performance Budget (FEP) 2027 devotes to programs to support banks' savers and debtors, considering that these are public resources to cover commitments between individuals and their allocation lacks support...",
+  "resumen": "Organizaciones civiles y ciudadanos promueven un amparo contra los 65 mil 906 millones de pesos que el Presupuesto de Egresos 2027 destina a programas de apoyo a ahorradores y deudores de la banca."
  },
  {
   "title": "Claudio Albertani*: Verdades incómodas",
@@ -543,7 +581,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "Claudio Albertani *: Uncomfortable truths",
-  "summary_en": "In his recent visit to Mexico, Francesca Albanese, a UN Special Rapporteur for the occupied Palestinian territories, reported that from October 8, 2023 to date, Israel has killed 74 thousand Palestinians, including 21 thousand children. To face these figures, she requested President Claudia Sheinbaum to break up with the Jewish state or so..."
+  "summary_en": "In his recent visit to Mexico, Francesca Albanese, a UN Special Rapporteur for the occupied Palestinian territories, reported that from October 8, 2023 to date, Israel has killed 74 thousand Palestinians, including 21 thousand children. To face these figures, she requested President Claudia Sheinbaum to break up with the Jewish state or so...",
+  "resumen": "En su reciente visita a México, Francesca Albanese, relatora especial de la ONU, denunció que desde el 8 de octubre de 2023 Israel ha asesinado a 74 mil palestinos, incluidos 21 mil niños, y pidió una postura a la presidenta Sheinbaum."
  },
  {
   "title": "En jornada volátil, el peso gana terreno",
@@ -554,7 +593,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "On a volatile day, weight gain ground",
-  "summary_en": "Although demand for dollars retreated yesterday, the Mexican peso was able to get back to face with the dollar, presenting a daily appraisal of 0.25 percent to his similar statehood, to close at 19,8111 units per dollar spot."
+  "summary_en": "Although demand for dollars retreated yesterday, the Mexican peso was able to get back to face with the dollar, presenting a daily appraisal of 0.25 percent to his similar statehood, to close at 19,8111 units per dollar spot.",
+  "resumen": "En una jornada volátil, el peso mexicano se apreció 0.25 por ciento frente al dólar y cerró en 19.8111 unidades por dólar spot, pese al repunte en la demanda de divisas."
  },
  {
   "title": "Ecologistas exigen detener labores de fracking en el pozo Xikau-1, en Coahuila",
@@ -565,7 +605,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "Ecological demand to stop fracking jobs at the Xikau-1 well at Coahuila",
-  "summary_en": "Environmental organisations demand an immediate suspension of jobs at the Xikau-1 well at Hidalgo, Coahuila, where Mexican Oil (pemex) machinery was established to drill with fracking."
+  "summary_en": "Environmental organisations demand an immediate suspension of jobs at the Xikau-1 well at Hidalgo, Coahuila, where Mexican Oil (pemex) machinery was established to drill with fracking.",
+  "resumen": "Organizaciones ambientales exigieron suspender de inmediato los trabajos de fracking en el pozo Xikau-1, en Hidalgo, Coahuila, donde Pemex instaló maquinaria para perforar con esa técnica."
  },
  {
   "title": "Capitales buscarían otros mercados con mejores condiciones y certeza jurídica: AMPI",
@@ -576,7 +617,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "Captors will seek other markets with better conditions and legal certainty: AMPI",
-  "summary_en": "The law with which the Government of Mexico City purports to regulate the income market can cause distortions in the financial sector, as people will stop paying their mortgages while at the same time changing their investments in the real estate sector, private sector agencies have been warned."
+  "summary_en": "The law with which the Government of Mexico City purports to regulate the income market can cause distortions in the financial sector, as people will stop paying their mortgages while at the same time changing their investments in the real estate sector, private sector agencies have been warned.",
+  "resumen": "La ley con la que el Gobierno capitalino pretende regular el mercado de rentas puede distorsionar el sector financiero y afectar el pago de hipotecas, advirtió la Asociación Mexicana de Profesionales Inmobiliarios."
  },
  {
   "title": "México y Canadá analizan los resultados del programa de jornaleros agrícolas",
@@ -587,7 +629,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "Mexico and Canada discuss the results of the agricultural day care programme",
-  "summary_en": "The Governments of Mexico and Canada reviewed, with a view to strengthening bilateral cooperation with regard to labour mobility, the results of the 2026 Temporary Agricultural Workers Programme (PTAT), with 25 thousand 28 Mexicans participating in the 10 Canadian provinces, the Secretariat of Foreign Affairs reported yesterday."
+  "summary_en": "The Governments of Mexico and Canada reviewed, with a view to strengthening bilateral cooperation with regard to labour mobility, the results of the 2026 Temporary Agricultural Workers Programme (PTAT), with 25 thousand 28 Mexicans participating in the 10 Canadian provinces, the Secretariat of Foreign Affairs reported yesterday.",
+  "resumen": "México y Canadá revisaron los resultados del Programa de Trabajadores Agrícolas Temporales de 2026, en el que participaron 25 mil 28 mexicanos en las diez provincias canadienses."
  },
  {
   "title": "El Brent, West Texas y la mezcla mexicana tienen mínima alza",
@@ -598,7 +641,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "The Brent, West Texas and the Mexican mix have minimum rise",
-  "summary_en": "The prices of oil yesterday have shown a volatile performance, as they have been retipated after Friday they have set their lowest level at four months but have later slowed their rise."
+  "summary_en": "The prices of oil yesterday have shown a volatile performance, as they have been retipated after Friday they have set their lowest level at four months but have later slowed their rise.",
+  "resumen": "Los precios del petróleo, incluido el Brent, el West Texas y la mezcla mexicana, mostraron una mínima alza en una jornada volátil, tras haber tocado su nivel más bajo en cuatro meses el viernes anterior."
  },
  {
   "title": "Trabajadores de Pemex protestan ante SHCP por rezago salarial",
@@ -609,7 +653,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "Workers at pemex Protest to SHCP for Wage Retirement",
-  "summary_en": "Retirees and trust workers from Mexican Petróleos (pemex) protested yesterday outside the Ministry of Finance and Public Credit (SHCP) to demand an answer to the demand that the state company have submitted to authorize resources to care for the wage lag of technicians and professionals, who accumulate..."
+  "summary_en": "Retirees and trust workers from Mexican Petróleos (pemex) protested yesterday outside the Ministry of Finance and Public Credit (SHCP) to demand an answer to the demand that the state company have submitted to authorize resources to care for the wage lag of technicians and professionals, who accumulate...",
+  "resumen": "Jubilados y trabajadores de confianza de Pemex protestaron frente a la Secretaría de Hacienda para exigir respuesta sobre los recursos solicitados para atender el rezago salarial."
  },
  {
   "title": "Caen acciones INCA en su debut en la bolsa mexicana",
@@ -620,7 +665,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "INCA actions fall at his debut in the Mexican stock market",
-  "summary_en": "The actions of INCA Capital Investment, controlled by Carlos Slim and his family, descended on Monday at his debut in the Mexican stock market after his split from Inbursa Financial Group. INCA's bonds, which group investments and nonfinancial assets that Inbursa separated from its banking, insurance and retirement businesses, listed at 17.20 pesos, 3.5 pesos for..."
+  "summary_en": "The actions of INCA Capital Investment, controlled by Carlos Slim and his family, descended on Monday at his debut in the Mexican stock market after his split from Inbursa Financial Group. INCA's bonds, which group investments and nonfinancial assets that Inbursa separated from its banking, insurance and retirement businesses, listed at 17.20 pesos, 3.5 pesos for...",
+  "resumen": "Las acciones de Inversiones de Capitales INCA, controlada por Carlos Slim y su familia, cayeron en su debut en la bolsa mexicana tras escindirse de Grupo Financiero Inbursa."
  },
  {
   "title": "México, llamado a ser protagonista económico en América del Norte, sostiene Banamex",
@@ -631,7 +677,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "Mexico, called to be an economic player in North America, says Banamex",
-  "summary_en": "Due to the economic reconfiguration that lives in North America, Mexico goes through an exceptional moment at which it's called to be a protagonist and to attract as much capital as possible, Banamex's general director Edgardo del Rincón put forward yesterday."
+  "summary_en": "Due to the economic reconfiguration that lives in North America, Mexico goes through an exceptional moment at which it's called to be a protagonist and to attract as much capital as possible, Banamex's general director Edgardo del Rincón put forward yesterday.",
+  "resumen": "México atraviesa un momento excepcional y está llamado a ser protagonista económico en América del Norte y atraer la mayor cantidad de capital posible, sostuvo el director general de Banamex, Edgardo del Rincón."
  },
  {
   "title": "Detienen en Circuito Interior a El Lucas, capo de La Fuerza Anti-Unión",
@@ -642,7 +689,8 @@ window.MEXICO_INFORMA_NEWS = [
   "date": "2026-12-15 03:43",
   "image": "",
   "title_en": "Inner Circuit to El Lucas, Captain of The anti-union force",
-  "summary_en": "Mexican City authorities and federal forces arrested Edwin Adrian N, known as El Lucas, as founder and alleged leader of The Anti-Union Forces, for the second time at mayor's office Gustavo A. Madero."
+  "summary_en": "Mexican City authorities and federal forces arrested Edwin Adrian N, known as El Lucas, as founder and alleged leader of The Anti-Union Forces, for the second time at mayor's office Gustavo A. Madero.",
+  "resumen": "Autoridades capitalinas y federales detuvieron por segunda ocasión en Gustavo A. Madero a Edwin Adrián N, conocido como El Lucas, señalado como fundador y presunto líder de La Fuerza Anti-Unión."
  },
  {
   "title": "Sheinbaum pide esperar por la amenaza de aranceles",
