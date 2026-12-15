@@ -7,7 +7,7 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-14 20:34",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/09P1M_YOi9hdAeSoEZWSalyfRNI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3BOWTHMNYJAMNPGK5XB5R7FG3M.png",
-    "resumen": "Rumbo a 2027, una encuesta dibuja el mapa capitalino: el PAN llevaría ventaja en las alcaldías que ya gobierna frente a Morena.",
+    "resumen": "La Ciudad de México ya empezó a calentar motores rumbo a 2027, aunque todavía falte tiempo para que las y los capitalinos vuelvan a las urnas a renovar sus alcaldías. Mientras los partidos acomodan precandidaturas y miden a sus posibles abanderados, una encuesta realizada entre octubre y diciembre ofrece una primera fotografía del ánimo ciudadano en ocho de las 16 demarcaciones. El retrato es claro en casi todas: en siete de esos territorios, la intención de voto favorece al partido que ya gobierna. Es decir, por ahora no se perfila una sacudida general, sino una capital partida en bloques donde cada fuerza defiende su terreno y la competencia se concentra en los márgenes. El sondeo se publicó el 14 de diciembre y se levantó antes de que Morena nombrara a las y los coordinadores que buscarán encabezar algunas de esas contiendas, un detalle importante porque los nombres propios suelen mover las preferencias cuando la campaña deja de ser abstracta.\n\nAl preguntar por qué partido votarían hoy para la alcaldía, Morena y sus aliados aparecen con ventajas amplias en tres demarcaciones. En Tlalpan registran 45 por ciento frente a 20 por ciento del PAN; en Azcapotzalco, 41 por ciento contra 19 por ciento, y en Álvaro Obregón, 36 por ciento frente a 17 por ciento. En los tres casos, la diferencia es de 19 puntos o más, y en dos supera los 20. Del otro lado, el PAN conserva la delantera en cuatro alcaldías que actualmente gobierna: Benito Juárez, donde marca 52 por ciento contra 16 por ciento de Morena; Coyoacán, con 40 por ciento frente a 26 por ciento; Cuajimalpa, con 39 por ciento contra 28 por ciento, y Miguel Hidalgo, con 36 por ciento frente a 26 por ciento. Las demás opciones opositoras se mueven, según la demarcación, entre 8 y 17 por ciento, un rango que puede volverse decisivo si esos votos se concentran o si parte del electorado cambia de opinión durante la contienda. La excepción al dominio de quien gobierna es Cuauhtémoc, donde ambos partidos empatan con 28 por ciento.\n\nEse empate convierte a Cuauhtémoc en el foco más cerrado de la medición. La alcaldía es gobernada por Alessandra Rojo de la Vega, quien la ganó en 2024 como candidata de la alianza Va por CDMX, integrada por PRI, PAN y PRD. Cuando la pregunta ya no es solo por partido, sino por personas, Rojo de la Vega y Arturo Ávila, precandidato de la alianza morenista, obtienen 35 por ciento cada uno. La alcaldesa llega con 47 por ciento de aprobación ciudadana y 41 por ciento de opinión negativa, mientras Ávila suma 44 por ciento de menciones positivas y 30 por ciento negativas. Son cifras que dibujan una reelección complicada, pero también una disputa abierta: ninguno de los dos arranca con una ventaja que le permita confiarse, y cualquier error, alianza o tema local puede inclinar la balanza. En Miguel Hidalgo, el sondeo también perfila nombres como Diana Sánchez Barrios, por Morena, y Gibrán Ramírez Reyes, antes morenista y ahora en Movimiento Ciudadano. Ella registra 37 por ciento de aprobación y 40 por ciento de opiniones negativas; él, 24 por ciento de menciones positivas y 43 por ciento negativas.\n\nEl fin de semana, Morena presentó a sus llamados corcholatas para las alcaldías capitalinas. Entre los perfiles mencionados están Gabriela Osorio, que buscaría un segundo mandato en Tlalpan; Nancy Núñez, en Azcapotzalco, y Javier López Casarín, en Álvaro Obregón. Esos anuncios llegan después del levantamiento, así que las próximas mediciones servirán para saber si los nombres refuerzan las ventajas partidistas o abren grietas donde hoy todo parece definido. Por lo pronto, la lectura política es sencilla: Morena se ve fuerte en el sur y en parte del norte y poniente medidos, el PAN resiste en sus bastiones tradicionales y Cuauhtémoc se perfila como la batalla que todos mirarán. En una ciudad donde las alcaldías resuelven asuntos tan cotidianos como servicios, seguridad de proximidad, mercados, vialidades y espacios públicos, la cercanía del gobernante pesa tanto como la marca partidista. Por eso, aunque la foto actual favorezca a quienes ya gobiernan en siete de ocho casos, 2027 todavía tiene mucho camino por recorrer.",
     "title_en": "2027 elections at CDMX: how many mayors would Brunette and pAN get?",
     "summary_en": "The Financier's survey indicates that the NAP has an advantage in mayors that already governs, leading to the 2027 elections.",
     "resumen_en": "At 2027, a survey draws the capital's map: The PAN would have an advantage in the mayors that already rule against Brunette."
@@ -19,7 +19,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/deportes/2026/12/15/david-faitelson-habria-entrado-al-vestidor-de-cruz-azul-durante-festejos-del-bicampeonato-vetaron-al-periodista-de-tudn/",
     "category": "Deportes",
     "date": "2026-12-14 20:31",
-    "image": "https://www.infobae.com/resizer/v2/I3T5VESLXBFCZNWFVDP6KAS3SY.jpg?auth=be487cb87df645d6028441334639fc7cbaf07f15a437baebcf745ac4854c82aa&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/I3T5VESLXBFCZNWFVDP6KAS3SY.jpg?auth=be487cb87df645d6028441334639fc7cbaf07f15a437baebcf745ac4854c82aa&smart=true&width=1920&height=1080",
+    "resumen": "La final entre Chivas y Cruz Azul del Apertura 2026 no solo se jugó en la cancha. También tuvo un capítulo ruidoso fuera de ella, con David Faitelson otra vez en el centro de la conversación. Antes del partido de vuelta, el comentarista denunció un presunto veto que le impidió participar en la cobertura especial para la que había sido invitado. Según su versión, Chivas no quiso que formara parte de esa transmisión desde el estadio, después de que él cuestionara que un encuentro que define el campeonato quedara disponible únicamente en una plataforma de streaming. La polémica parecía, hasta ahí, una discusión sobre televisión, acceso de los aficionados y libertad para criticar. Pero horas después apareció otra versión que cambió el tono de la historia y puso el foco en lo que habría ocurrido en las entrañas del Estadio Akron durante los festejos del bicampeonato celeste.\n\nDe acuerdo con información compartida en redes sociales por Odin Ciani, Faitelson habría ingresado a los vestidores de Cruz Azul sin contar con acreditación para hacerlo. El reporte sostiene que habría burlado los filtros de seguridad para meterse, a escondidas, en la intimidad del equipo campeón, y que al ser descubierto fue expulsado por personal de seguridad. La misma versión señala que también lo habrían sacado de la sala de prensa, donde se esperaba a los bicampeones para las declaraciones posteriores al título, y que fue escoltado hasta la salida como persona no grata. Ciani lo resumió con ironía al preguntar a quién creían que habían sacado del vestidor y de la sala de prensa con seguridad, y al afirmar que ni disculpas pudo dar. Es importante subrayar el condicional: se trata de una versión difundida por otro periodista, no de una confirmación oficial incluida en la nota, y el propio Faitelson había ofrecido antes una explicación distinta para su ausencia en la cobertura.\n\nLa postura del comentarista se centró en el modelo de transmisión de la Liga MX. Faitelson cuestionó que la final quedara restringida a quienes pagan una suscripción y señaló la falta de acuerdos entre los dueños de los clubes para ampliar el alcance de los partidos. También apuntó a la ausencia de un contrato colectivo que fije condiciones comunes para difundir los encuentros. En sus mensajes, aseguró que lo invitaron a participar en una transmisión especial desde el estadio, pero que el Club Chivas decidió que no era bienvenido, sin que él supiera la razón. Añadió que una crítica puede ser desmedida o estar equivocada, pero que eso no justifica vetar a nadie en pleno siglo XXI. Así, mientras una versión habla de una sanción por entrar sin permiso a zonas restringidas, la otra presenta el episodio como una represalia por opinar contra la televisión restringida y contra las decisiones de los propietarios.\n\nEl club rojiblanco no fijó una postura pública sobre el señalamiento ni explicó si intervino en la decisión de excluirlo, por lo que el caso quedó atrapado entre versiones contrapuestas. La controversia, además, se sumó a los reclamos de aficionados por la cantidad de anuncios comerciales durante la transmisión del primer partido, que Cruz Azul ganó 2-1. En medio de ese ambiente, Faitelson también defendió a su colega Antonio Nelli, cuestionado por comentarios sobre Willer Ditta y el fallecimiento de su padre. Nelli admitió que cruzó un límite con sus palabras, mientras Faitelson sostuvo que el planteamiento no fue entendido como su compañero pretendía. En términos generales, los vestidores y las salas de prensa son espacios controlados por acreditaciones precisamente para proteger la privacidad de los equipos y ordenar el trabajo de los medios, sobre todo en una final. Por eso, si la versión de la entrada sin permiso se confirma, el asunto sería de seguridad y protocolo; si prevalece la del comentarista, la discusión sería sobre límites a la crítica. Por ahora, lo único claro es que el bicampeonato celeste compartió reflectores con una polémica que siguió mucho después del silbatazo final."
   },
   {
     "title": "CDMX prevé vender más de 23 mil árboles de Navidad del Suelo de Conservación; hay 11 plantaciones certificadas",
@@ -28,7 +29,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/metropoli/cdmx-preve-vender-mas-de-23-mil-arboles-de-navidad-del-suelo-de-conservacion-hay-11-plantaciones-certificadas/",
     "category": "Estados",
     "date": "2026-12-14 20:30",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/P77O237QUNFA7BSED7T3HAU7FQ.jpg?auth=7508e5cd3180e102b4ed3351f111c045f6dc706854950da9e831adb8a5882911&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/P77O237QUNFA7BSED7T3HAU7FQ.jpg?auth=7508e5cd3180e102b4ed3351f111c045f6dc706854950da9e831adb8a5882911&smart=true&width=500",
+    "resumen": "La Navidad en la Ciudad de México también se siembra, se cuida durante años y, llegado diciembre, se corta para entrar a las casas. Esa es la idea que quedó al centro del encuentro realizado en el Rancho “Cofrecito”, donde se habló de los árboles navideños producidos en el Suelo de Conservación de la capital. La previsión para esta temporada supera los 23 mil árboles a la venta, una cifra que ayuda a dimensionar que no se trata de una actividad pequeña ni improvisada, sino de un trabajo forestal organizado que cada año encuentra compradores en la propia ciudad. Detrás de cada árbol que termina adornado con luces y esferas hay un ciclo largo de cultivo, poda y espera, muy distinto a la compra rápida de un producto importado o de plástico que se guarda en una caja el resto del año.\n\nEn ese encuentro, la titular de la Sedema, Julia Álvarez Icaza, indicó que estas plantaciones forestales comerciales contribuyen a la captura de carbono. El dato no es menor, porque suele pensarse que cortar un árbol es, en automático, lo contrario a cuidar el ambiente. En una plantación comercial, en cambio, la lógica es otra: los árboles se cultivan precisamente para ser cosechados, mientras el terreno sigue cumpliendo funciones ambientales durante su crecimiento. En términos generales, los bosques y las plantaciones forestales absorben dióxido de carbono mientras crecen, ayudan a proteger el suelo frente a la erosión y forman parte de los paisajes que rodean y sostienen a la ciudad, algo especialmente valioso en una urbe tan grande y tan necesitada de áreas verdes que sigan vivas y productivas.\n\nLa nota también subraya que hay 11 plantaciones certificadas. Esa certificación es la señal que permite distinguir una producción regulada de una extracción sin control, una diferencia clave cuando se habla del Suelo de Conservación. En general, certificar una plantación implica que su manejo puede revisarse y que el origen de los árboles puede rastrearse, lo que da más confianza a quien compra y más orden a quien produce. Para las familias que cada diciembre dudan entre un árbol natural, uno artificial o de plano no poner ninguno, ese origen certificado se vuelve parte de la decisión: no solo importa el tamaño, el precio o que huela a pino al entrar a la sala, sino también saber de dónde viene y bajo qué reglas fue cultivado antes de llegar al punto de venta. Comprar con ese origen conocido también permite a cada familia participar, aunque sea desde su sala, en el cuidado de los paisajes que rodean a la capital y que tantas veces se dan por sentados hasta que se pierden o se deterioran por abandono, presión urbana o falta de ingresos para quienes los trabajan y los protegen todos los días del año.\n\nAl final, los más de 23 mil árboles previstos cuentan una historia que va más allá de la temporada decembrina. Hablan de comunidades y productores que encuentran en el bosque una forma de ingreso, de una ciudad que intenta que su Suelo de Conservación no sea solo una franja en un mapa, sino un territorio cuidado porque también produce, y de una celebración que puede conectarse con ese entorno en lugar de darle la espalda. Cuando un árbol de estas plantaciones llega a una casa, no llega solo: trae consigo años de crecimiento, trabajo en el campo y la idea de que la Navidad capitalina también puede nacer en sus propias montañas, con reglas claras y con un beneficio ambiental que empieza mucho antes de que se enciendan las luces."
   },
   {
     "title": "Coparmex alerta que Ley de Rentas Justas reduciría oferta de vivienda en CDMX; pide revisar tres artículos",
@@ -37,7 +39,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/metropoli/coparmex-alerta-que-ley-de-rentas-justas-reduciria-oferta-de-vivienda-en-cdmx-pide-revisar-tres-articulos/",
     "category": "Estados",
     "date": "2026-12-14 20:30",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/TV6YMLLXTRE4PGQBE22247I3ZQ.jpg?auth=1e3753c114b0d81546a2e2c2e69e70c366f190ea84188f13eb2f7e4a4ac85f54&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/TV6YMLLXTRE4PGQBE22247I3ZQ.jpg?auth=1e3753c114b0d81546a2e2c2e69e70c366f190ea84188f13eb2f7e4a4ac85f54&smart=true&width=500",
+    "resumen": "Rentando en la Ciudad de México, casi todo el mundo conoce la misma angustia: encontrar un lugar habitable, que no se coma el sueldo completo y que no quede a horas del trabajo, se ha vuelto una de las búsquedas más difíciles de la vida diaria. Por eso cualquier propuesta que toque las reglas de la renta despierta reacciones inmediatas, tanto entre quienes buscan casa como entre quienes la ofrecen. En ese debate entró la Coparmex, que alertó que la Ley de Rentas Justas reduciría la oferta de vivienda en la capital y pidió revisar tres artículos de la propuesta. No se trata de una queja menor ni de un comentario al paso: el planteamiento quedó asentado en un comunicado, la forma en que una confederación empresarial fija postura pública cuando considera que una norma puede cambiar el comportamiento de todo un mercado.\n\nLa advertencia central es que, si las reglas se perciben como demasiado rígidas o riesgosas para quien renta su inmueble, parte de esa oferta podría simplemente retirarse. Es un argumento que suele aparecer en las discusiones sobre vivienda en las grandes ciudades: quien tiene un departamento vacío decide si lo pone en renta, lo vende, lo deja para un familiar o lo mantiene fuera del mercado, y esa decisión depende de la confianza que le den las reglas. Si la oferta se reduce mientras la demanda sigue siendo enorme, la competencia por los lugares disponibles se intensifica, y eso puede terminar afectando justo a las personas que se busca proteger, porque habrá menos opciones para elegir y más presión sobre los precios y las condiciones de los inmuebles que sí salgan a rentarse.\n\nEn su comunicado, la Confederación advirtió además que estas disposiciones también podrían desalentar el mantenimiento y el mejoramiento de los inmuebles. Ese punto toca una fibra muy práctica de la vida en renta: una vivienda no se conserva sola. Hay que reparar fugas, pintar, dar mantenimiento a instalaciones y, de vez en cuando, hacer mejoras para que el lugar siga siendo seguro y cómodo. En términos generales, cuando un propietario siente que invertir en su inmueble ya no se refleja en un ingreso justo o predecible, la tentación es posponer esos gastos, y quien termina viviendo las consecuencias es el inquilino, que habita un espacio cada vez más deteriorado. La calidad de la vivienda, al final, también forma parte de lo que significa una renta justa, y no solo el monto que se paga cada mes.\n\nPor eso el pedido de revisar tres artículos es el corazón político de la postura: no se plantea en el comunicado como un rechazo abstracto a hablar de rentas, sino como una solicitud de ajustar puntos concretos antes de que produzcan efectos contrarios a los buscados. El equilibrio que se discute es delicado y conocido en cualquier ciudad con alta demanda de vivienda: proteger a quien renta sin espantar a quien ofrece, cuidar el bolsillo de las familias sin deteriorar las casas en las que viven y dar certidumbre a ambas partes para que los acuerdos se cumplan. Mientras esa revisión se discute, miles de capitalinos siguen haciendo cuentas cada mes frente a su recibo de renta, esperando que las reglas que finalmente queden les dejen algo más que buenas intenciones: un lugar digno, disponible y posible de pagar."
   },
   {
     "title": "América vs Pumas Femenil EN VIVO semifinal del Apertura 2026: se juega la segunda parte",
@@ -46,7 +49,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/deportes/2026/12/15/america-vs-pumas-femenil-en-vivo-sigue-la-semifinal-del-apertura-2026/",
     "category": "Deportes",
     "date": "2026-12-14 20:30",
-    "image": "https://www.infobae.com/resizer/v2/MZZHQKPO5BD3LBOKVDLSRJ4MUM.JPG?auth=0e77e1299265ce0157e6515bd38f2adda0662a083b9087336e9171807cef77e8&smart=true&width=3419&height=2362"
+    "image": "https://www.infobae.com/resizer/v2/MZZHQKPO5BD3LBOKVDLSRJ4MUM.JPG?auth=0e77e1299265ce0157e6515bd38f2adda0662a083b9087336e9171807cef77e8&smart=true&width=3419&height=2362",
+    "resumen": "El Estadio Azteca vivió una noche de esas que se quedan grabadas en la memoria de una afición. América, el equipo que llegaba como campeón defensor, derrotó 4-0 a Pumas en el partido de vuelta de la semifinal del Apertura 2026 de la Liga MX Femenil y se metió a la final, donde buscará el bicampeonato frente a Rayadas de Monterrey. El marcador global terminó 6-2 a favor de las azulcremas, que resolvieron la eliminatoria en el segundo tiempo ante 55,457 personas reunidas en el Coloso de Santa Úrsula. Para el conjunto dirigido por Ángel Villacampa será su novena final en la historia del club, una cifra que habla de una presencia constante en los partidos que definen títulos, aunque esta vez el camino no fue tan sencillo como lo sugiere la goleada final: durante más de una hora, Pumas resistió, incomodó y mantuvo viva la esperanza de dar la sorpresa como visitante.\n\nEl arranque ya avisaba que sería un duelo de alta tensión. América buscó espacios por las bandas y trató de aprovechar los recorridos de sus jugadoras ofensivas, mientras Pumas sostuvo el orden defensivo y evitó que las locales encontraran claridad dentro del área. Muy temprano, Wendy Toledo frenó un disparo de Montserrat Saldívar y Ana Mendoza apareció para cortar ataques americanistas, pero la defensora universitaria tuvo que salir de cambio al minuto 17 por una dolencia muscular, entre lágrimas, y su lugar lo ocupó Julissa Dávila. Ese golpe obligó a reajustar el plan auriazul en un partido recién comenzado. Aun así, las visitantes no se encerraron por completo: Priscila Chinchilla protagonizó contragolpes, tuvo oportunidades de cara al arco y al minuto 42 generó una acción en la que Stephanie Ribeiro intentó una chilena y el balón quedó a centímetros de la línea de gol, sin que nadie alcanzara a empujarlo. Del otro lado, Scarlett Camberos y compañía insistían, pero el primer tiempo terminó sin goles y con la serie todavía abierta.\n\nLa historia cambió después del descanso, cuando América apretó y Pumas empezó a quedarse sin aire para sostener el empate. Hubo avisos, como un remate de Saldívar que se fue por encima del travesaño al 52 y un disparo de Camberos desviado por Irene Guerrero al 62, hasta que al minuto 67 llegó la jugada que rompió el partido: Nancy Antonio cobró una falta fuera del área, mandó el balón por encima de la barrera y, aunque Toledo se lanzó, no alcanzó a desviarlo. El 1-0 amplió la diferencia global a 3-2 y obligó a las universitarias a adelantar líneas, porque necesitaban dos anotaciones para revertir la serie. Ese movimiento dejó espacios y América los aprovechó con frialdad. Al 73, Geyse Ferreira recibió por la banda izquierda y sacó un disparo pegado al poste; Toledo tocó la pelota con el puño, pero el desvío no bastó y el balón terminó en la red para el 2-0, con un 4-2 acumulado que ya dejaba a Pumas sin margen real de reacción.\n\nEl cierre fue una demostración de contundencia. Al minuto 80, América reclamó un penal por una salida de Toledo sobre Camberos, pero la árbitra revisó la jugada en el VAR y determinó que existió un fuera de lugar previo, así que no se señaló la pena máxima. La polémica, de todos modos, no alteró el rumbo: al 89, Isa Haas conectó de cabeza en un tiro de esquina, aprovechó un descuido defensivo y marcó el 3-0 que liquidó la eliminatoria. Ya en el tiempo agregado, al 91, Ferreira recibió un pase cruzado, remató de primera intención y firmó su doblete para el 4-0 definitivo, antes de que el silbatazo llegara al 93. Pumas, que llegó con la obligación de ganar como visitante y compitió con orden durante buena parte del encuentro, se quedó en el camino; América, en cambio, convirtió una semifinal cerrada en una goleada en menos de media hora y ahora se prepara para medirse con Rayadas de Monterrey en la final, con el bicampeonato como premio mayor y con la confianza de un equipo que sabe esperar su momento para golpear."
   },
   {
     "title": "Caso Alexa y Karla Hernández: Fiscalía confirma investigación de posible participación del crimen organizado en su desaparición",
@@ -55,7 +59,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/mexico/2026/12/14/caso-alexa-y-karla-hernandez-fiscalia-confirma-investigacion-de-posible-participacion-del-crimen-organizado-en-su-desaparicion.html",
     "category": "Seguridad",
     "date": "2026-12-14 20:28",
-    "image": ""
+    "image": "",
+    "resumen": "El caso de Alexa Guadalupe y Karla Jissel Hernández Talavera sumó este lunes una confirmación que dimensiona la gravedad de lo ocurrido en Ciudad Juárez. La Fiscalía General del Estado de Chihuahua informó que investiga la posible participación del crimen organizado en la desaparición y el asesinato de las dos hermanas, cuyos cuerpos fueron localizados el pasado 11 de diciembre. La declaración la hizo Gilberto Loya Chávez, encargado del despacho de la dependencia, durante una conferencia de prensa en la que también habló de los operativos que continúan en la zona. Según sus palabras, las autoridades saben que hay delincuencia organizada en ambos casos, en referencia a una de las carpetas de investigación abiertas por el doble feminicidio. Es una línea de investigación confirmada públicamente, no una conclusión cerrada, y el caso sigue en etapa de indagatoria.\n\nLas hermanas tenían 26 y 19 años. De acuerdo con la fiscalía, su desaparición fue reportada el 5 de diciembre y los reportes indican que fueron vistas por última vez el 4 de diciembre, cuando realizaban un recorrido en vehículos todoterreno por Samalayuca, al sur de Ciudad Juárez, la ciudad fronteriza con Estados Unidos. Sus cuerpos fueron localizados la madrugada del 11 de diciembre en el cauce de un arroyo cercano a Ciudad Universitaria. Loya Chávez descartó que el caso constituya un secuestro en términos de la modalidad legal de ese delito, porque nunca hubo una solicitud de dinero ni comunicación con los familiares para exigir su liberación. En cambio, sostuvo que fueron desapariciones forzadas ambas y afirmó que existen varias líneas de investigación por explorar. También negó que los cuerpos presentaran rasgos de tortura, luego de que en medios mexicanos se informara sobre posibles huellas de ese tipo tras la localización.\n\nEl mismo lunes en que se hizo esa confirmación, el Ministerio Público formuló una nueva imputación por feminicidio agravado contra Jorge Luis M.G., pareja de una de las hermanas, así como el delito de encubrimiento por favorecimiento contra su madre, Erika G.P. Ambos quedaron en prisión preventiva después de una audiencia inicial en la que se manifestaron los hechos vinculados al caso. La prisión preventiva no equivale a una sentencia: falta conocer cómo se sostienen esas acusaciones y qué defensa presentarán los señalados. Al mismo tiempo, la confirmación de que se investiga una posible participación del crimen organizado abre preguntas que las autoridades aún no han respondido en público: qué elementos llevaron a abrir esa línea, si se relaciona con los operativos mencionados en la zona y cómo se conecta, si es que se conecta, con las imputaciones ya formuladas. Por ahora, lo confirmado es la existencia de esa investigación y de varias líneas por explorar, no el resultado final de ninguna de ellas.\n\nEl dolor de este caso también se entiende en el contexto de una ciudad marcada desde la década de los noventa como símbolo de la violencia feminicida en México, con miles de mujeres asesinadas y desaparecidas a lo largo de los años. Esa historia no explica por sí sola lo que les ocurrió a Alexa Guadalupe y Karla Jissel, pero sí explica por qué cada nueva desaparición en Ciudad Juárez despierta alarma, exigencias de búsqueda inmediata y desconfianza hacia las respuestas oficiales. Según el Observatorio Ciudadano de Red Mesa de Mujeres, de enero a octubre de 2026 la ciudad registró 6,861 víctimas de delitos relacionados con la violencia contra las mujeres, una cifra que dimensiona el entorno en el que las familias buscan a sus hijas, hermanas y madres. Para la familia Hernández Talavera, lo urgente ahora es que la investigación avance con pruebas sólidas y sin filtraciones que contaminen el proceso: que se esclarezca qué pasó entre el recorrido del 4 de diciembre y la localización del 11, quiénes participaron y bajo qué circunstancias. Mientras la fiscalía mantiene operativos en la zona y el caso entra a los tribunales con dos personas en prisión preventiva, la exigencia central sigue siendo la misma que en tantos otros casos de la frontera: verdad completa, justicia y que ninguna línea de investigación se cierre antes de tiempo."
   },
   {
     "title": "Maíz nativo de Yucatán: avanza ley para proteger las semillas y fomentar su cultivo",
@@ -64,7 +69,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/merida/2026/12/14/maiz-nativo-de-yucatan-avanza-ley-para-proteger-las-semillas-y-fomentar-su-cultivo.html",
     "category": "Estados",
     "date": "2026-12-14 20:28",
-    "image": ""
+    "image": "",
+    "resumen": "Hay semillas que guardan mucho más que la próxima cosecha: guardan la memoria de quienes las sembraron antes, los sabores de una cocina y la forma de entender la tierra. Algo de eso estuvo presente en Yucatán, donde después de casi dos años en la congeladora legislativa, la Comisión de Desarrollo Agropecuario del Congreso del Estado aprobó por unanimidad la Ley de Fomento y Protección del Maíz Nativo. La iniciativa había sido presentada en marzo de 2025 por el diputado Wilmer Monforte Marfil, de Morena, y en octubre pasado se distribuyó para su estudio, pero fue hasta ahora cuando las y los diputados de la comisión presentaron el proyecto de dictamen ya aprobado. El siguiente paso será llevarlo a una próxima sesión plenaria, donde se someterá a análisis y votación, con la previsión de que entre en vigor en enero de 2028.\n\nLa propuesta no se queda en una declaración de buenas intenciones. Prevé reformas a la Ley de Desarrollo Rural Sustentable y la integración de un Consejo Yucateco del Maíz Nativo, además del impulso a bancos de semillas y centros de acopio. También plantea un programa estatal de fomento del cultivo del maíz nativo, con asistencia, investigación y conservación, así como un inventario y un padrón de productores. Detrás de esas medidas está una idea que Monforte Marfil subrayó al defender la iniciativa: proteger y fomentar las variedades locales de maíz, cuidarlas frente a los cultivos transgénicos y evitar que se pierdan las semillas regionales, para que su cultivo se siga promoviendo en Yucatán.\n\nLa sesión, según lo relatado, no tuvo discusión, sino un amplio respaldo de la fracción parlamentaria del PAN, de Movimiento Ciudadano y de la diputada sin partido Rosana Couoh Chan, presidenta de la comisión. Y ese respaldo vino acompañado de recuerdos muy personales de la vida en el campo. La diputada panista Ana Cristina Polanco Bautista, oriunda de Tizimín, municipio que destaca por la producción de granos y su ganadería de alto valor, contó que quienes provienen del campo vivieron la época de cosecha del maíz ancestral, y rememoró a los niños brincando en los sacos de maíz, con la pelusita de la planta causando comezón en la piel, en una vivencia que, dijo, nadie les quitaba. Ella ofreció el respaldo de su bancada, informó que los panistas hicieron algunas observaciones para enriquecer la ley y adelantó que su partido vigilará su cumplimiento cabal cuando entre en vigor, para que el maíz vuelva a trascender y beneficie a la gente que trabaja el campo. Por su parte, Abigail Uc Canché, de Movimiento Ciudadano, recordó que desyerbaba entre los cultivos de maíz, espelón y frijol, y que desgranaba las mazorcas de elote para las tortillas y el atole, además de sancochar el elote para alimentarse. Para ella, el cultivo nativo es la mejor riqueza que dejaron los ancestros, y por eso consideró importante conservar las semillas y enseñar a los niños a amar lo propio.\n\nRosana Couoh Chan, oriunda de la comisaría de Popolá, en Valladolid, llevó esa misma idea al terreno de la identidad: recalcó que el maíz es parte de quiénes son, una herencia de los abuelos y de los campesinos de la vieja guardia. Subrayó que los productores ancestrales no necesitaban químicos para lograr buenas cosechas, porque tenían mucho conocimiento del cultivo, y definió al maíz como un producto de primera necesidad para quienes viven en el campo, en los pueblitos maya hablantes. Su frase resume el espíritu de la jornada: no se puede permitir que las semillas se pierdan ni que el campo se quede atrás, porque el maíz es cultura, vida y alimento para la gente del campo. En paralelo, en comisiones unidas también se repartió una iniciativa de la diputada panista Manuela Cocom Bolio para que el 3 de noviembre de cada año se conmemore el Día de la Milpa Maya. Así, Yucatán dio un paso para que su maíz nativo siga sembrándose y no quede solo en la memoria."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy 14 de diciembre?: afectaciones a la Línea 1 del MB por manifestaciones",
@@ -86,7 +92,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/estados/iglesia-impulsa-voto-libre-rumbo-a-elecciones-de-2027-en-morelos-advierte-riesgo-de-amenazas-del-crimen-organizado/",
     "category": "Estados",
     "date": "2026-12-14 20:22",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/4B32VXJ7BVESRJ35ZVEU7TK6YM.jpg?auth=97d11016809c16d8eaf592e59c96c5af101c440ff990996a63ba8a6ca8eef6f7&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/4B32VXJ7BVESRJ35ZVEU7TK6YM.jpg?auth=97d11016809c16d8eaf592e59c96c5af101c440ff990996a63ba8a6ca8eef6f7&smart=true&width=500",
+    "resumen": "Votar parece un acto sencillo: llegar, marcar una boleta y salir. Pero para que ese gesto tenga sentido, tiene que hacerse sin miedo, sin presiones y sin que nadie decida por otra persona. Ese es el fondo del mensaje que la Iglesia está impulsando en Morelos rumbo a las elecciones de 2027: promover el voto libre y, al mismo tiempo, advertir sobre el riesgo de amenazas del crimen organizado. El planteamiento viene acompañado de un reconocimiento que también importa: el obispo de la Diócesis de Cuernavaca reconoció los esfuerzos de las autoridades para atender la inseguridad. Es decir, no se trata solo de señalar un problema, sino de poner sobre la mesa dos cosas a la vez: hay trabajo institucional frente a la inseguridad y, aun así, persiste una preocupación de cara al proceso electoral que viene. En una entidad donde la vida cotidiana y la participación ciudadana se cruzan con la seguridad pública, ese equilibrio entre reconocimiento y advertencia marca el tono del llamado.\n\nEn términos generales, el voto libre es uno de los pilares de cualquier elección democrática. Significa que cada persona puede elegir según su conciencia, sin coacción, sin compra de voluntades y sin temor a represalias por el sentido de su decisión. Cuando ese principio se debilita, el daño no se limita a una casilla o a una jornada: se erosiona la confianza en las instituciones, crece la abstención por miedo o por desencanto y se abre espacio para que intereses ajenos a la ciudadanía influyan en quién gobierna. Por eso, en México es frecuente que distintos actores sociales, incluidas las iglesias, hagan llamados a la participación pacífica y responsable en los procesos electorales. Esos mensajes suelen apelar a valores como la dignidad de la persona, el bien común y la responsabilidad cívica, sin sustituir el papel de las autoridades electorales, a las que corresponde organizar los comicios y garantizar las reglas del juego. Entendido así, impulsar el voto libre no es solo invitar a acudir a las urnas, sino defender las condiciones que hacen que acudir valga la pena.\n\nLa advertencia sobre posibles amenazas del crimen organizado toca justamente esas condiciones. En general, cuando grupos delictivos intentan intimidar a una comunidad, el efecto buscado no siempre es visible de inmediato: puede traducirse en silencio, en candidaturas que se retiran, en personas que evitan participar como funcionarias de casilla, en campañas que dejan de recorrer ciertos lugares o en votantes que prefieren quedarse en casa. Nada de eso necesita ocurrir en un solo día para afectar una elección; basta con que el miedo se instale antes y condicione las decisiones de mucha gente. Por eso, hablar del riesgo con anticipación, rumbo a 2027, tiene una lógica preventiva: permite que autoridades, partidos, candidaturas y ciudadanía piensen desde ahora en cómo proteger la participación, cómo reportar presiones y cómo cuidar a quienes participan en la organización del proceso. También recuerda que la seguridad electoral no depende únicamente de operativos el día de la votación, sino de un ambiente previo en el que la gente pueda informarse, reunirse, expresar preferencias y organizarse sin sentirse vigilada o amenazada.\n\nQue el obispo de Cuernavaca haya reconocido los esfuerzos de las autoridades para atender la inseguridad añade un matiz importante a ese panorama. Reconocer un esfuerzo no equivale a dar por resuelto un problema, y advertir un riesgo no significa desconocer lo que se está haciendo. Más bien, el mensaje deja ver una preocupación pastoral y ciudadana: que las elecciones de 2027 en Morelos se vivan como una fiesta cívica y no bajo la sombra del temor. Para la población, el reto será doble: informarse y participar, pero también exigir que existan garantías reales para hacerlo en libertad. Para las instituciones, el desafío será sostener la atención a la seguridad y traducirla en confianza, porque sin confianza la participación se enfría. Y para la sociedad en su conjunto, la lección de fondo es clara: defender el voto libre es defender la posibilidad de decidir el rumbo de la propia comunidad. Si ese derecho se ejerce sin amenazas, gana Morelos, gane quien gane en las urnas."
   },
   {
     "title": "Metrobús Línea 1 alista incorporación de al menos 16 autobuses eléctricos; busca atender demanda de más de 500 mil usuarios",
@@ -95,7 +102,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/metropoli/metrobus-linea-1-alista-incorporacion-de-al-menos-16-autobuses-electricos-busca-atender-demanda-de-mas-de-500-mil-usuarios/",
     "category": "Nación",
     "date": "2026-12-14 20:22",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/PJVSDOSRXNFZVEUEFANH6XR4XQ.jpg?auth=441eee7c72f72b5f4047c4f75ef03d53a0cfce60afbb1756b12a6141a0384b84&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/PJVSDOSRXNFZVEUEFANH6XR4XQ.jpg?auth=441eee7c72f72b5f4047c4f75ef03d53a0cfce60afbb1756b12a6141a0384b84&smart=true&width=500",
+    "resumen": "La Línea 1 del Metrobús se prepara para sumar al menos 16 autobuses eléctricos, una incorporación pensada para responder a una demanda que supera los 500 mil usuarios. La cifra ayuda a dimensionar el reto: no se trata de una ruta menor ni de un servicio ocasional, sino de uno de los corredores más exigidos de la Ciudad de México, donde cada unidad adicional puede marcar diferencia en los tiempos de espera, en la comodidad a bordo y en la capacidad de mover a miles de personas durante las horas de mayor afluencia. Cuando un sistema transporta a tanta gente, incluso mejoras aparentemente pequeñas en la flota terminan sintiéndose en andenes, estaciones y trayectos completos. Las nuevas unidades deberán ser biarticuladas y tener dimensiones considerables: al menos 25 metros de longitud, alrededor de 2.5 metros de ancho y unos 3.8 metros de altura. Esas medidas no son un detalle menor. En el transporte público, el tamaño del autobús está directamente relacionado con cuántas personas puede llevar en cada viaje y con la manera en que se organiza el servicio. Un vehículo más largo permite atender a más pasajeros por salida, algo especialmente valioso en corredores saturados, aunque también exige que la operación esté bien planeada: estaciones, vueltas, patios, mantenimiento y circulación deben estar a la altura de unidades de ese tamaño para que la capacidad extra se traduzca en un servicio realmente más ágil y no en nuevos cuellos de botella.\n\nQue sean eléctricos añade otra capa a la noticia. En términos generales, los autobuses eléctricos se asocian con una operación más silenciosa y con la ausencia de emisiones directas del escape mientras circulan, dos cualidades muy apreciadas en avenidas densas donde conviven peatones, ciclistas, comercios, viviendas y miles de pasajeros. Para quienes viajan a diario, el cambio también puede percibirse en la experiencia misma del trayecto, con arranques y marcha distintos a los de un motor de combustión. Al mismo tiempo, electrificar una flota implica pensar más allá del vehículo: la recarga, la disponibilidad de energía, la capacitación del personal y el mantenimiento especializado forman parte del engranaje que sostiene el servicio todos los días.\n\nEl fondo del anuncio es la presión constante sobre la movilidad capitalina. Más de 500 mil usuarios representan historias muy distintas que coinciden en la misma necesidad: llegar a tiempo al trabajo, a la escuela, a una cita médica o de regreso a casa. Cuando la demanda crece o se mantiene en niveles tan altos, la pregunta deja de ser solo cuántos autobuses hay, y pasa a ser qué tan bien responde el sistema en los momentos críticos, cómo se reparten las unidades a lo largo del día y qué tanto se reduce la espera de quienes hacen fila en las estaciones. Incorporar unidades grandes y eléctricas apunta precisamente a ese punto: aumentar la capacidad sin perder de vista una movilidad urbana menos contaminante y más amable con el entorno.\n\nTodavía habrá que seguir de cerca cómo se concreta esta incorporación y qué efectos reales tiene para las personas usuarias una vez que las unidades estén en circulación. Por ahora, el mensaje central es claro: la Línea 1 busca reforzarse con al menos 16 autobuses eléctricos biarticulados de gran tamaño para atender a una demanda enorme. En una ciudad donde moverse puede definir el ritmo completo del día, cualquier refuerzo de esta escala merece atención, porque su verdadero impacto no se medirá solo en metros de longitud o en tecnología, sino en viajes menos apretados, esperas más llevaderas y trayectos más dignos para cientos de miles de personas."
   },
   {
     "title": "Talleres navideños gratis en CDMX: aprende a crear envolturas reutilizables y adornos con materiales reciclados",
@@ -104,7 +112,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/15/talleres-navidenos-gratis-en-cdmx-aprende-a-crear-envolturas-reutilizables-y-adornos-con-materiales-reciclados/",
     "category": "Estados",
     "date": "2026-12-14 20:15",
-    "image": "https://www.infobae.com/resizer/v2/UTEJB7EA25F4BKZMC7RZO4MZVU.png?auth=d08eafe728ef95b9f6f330d4bb7597257f0278d066169293e5f84db080ab42a0&smart=true&width=2752&height=1536"
+    "image": "https://www.infobae.com/resizer/v2/UTEJB7EA25F4BKZMC7RZO4MZVU.png?auth=d08eafe728ef95b9f6f330d4bb7597257f0278d066169293e5f84db080ab42a0&smart=true&width=2752&height=1536",
+    "resumen": "La Navidad en la Ciudad de México también puede vivirse con tijeras, papel recuperado, telas guardadas y mucha imaginación. La Secretaría del Medio Ambiente capitalina difundió una cartelera decembrina centrada en reutilizar materiales, consumir con más cuidado y mirar la naturaleza incluso en medio de las fiestas. La propuesta incluye talleres para hacer envolturas sustentables y adornos con objetos reutilizados, además de actividades familiares, intercambio de plantas y un recorrido de invierno. Eso sí, conviene revisar los carteles antes de lanzarse: la información difundida no precisa si se requiere registro previo, si hay algún costo o qué materiales debe llevar cada asistente, y la programación puede cambiar sin previo aviso. Una de las citas más llamativas es “Envolturas sustentables”, programada para el 22 de diciembre, de 11 a 13 horas, en la UTOPÍA La Heroica, en avenida Ingeniero Eduardo Molina s/n, colonia 20 de Noviembre, en Venustiano Carranza. Ahí la idea es elaborar envolturas reutilizables con papel y textiles recuperados, como alternativa al papel de regalo de un solo uso que suele terminar en la basura minutos después de abrir los presentes. Es un taller práctico: quienes participen podrán crear sus propias envolturas y conocer formas de reducir desechables en temporada, convirtiendo materiales que parecían destinados al olvido en parte del regalo mismo.\n\nAntes, el 14 de diciembre, de 11 a 13 horas, el Centro de Cultura Ambiental Ecoguardas, en Carretera Picacho Ajusco kilómetro 5.5, s/n, colonia Ampliación Miguel Hidalgo, en Tlalpan, recibirá “Navidad sustentable”, dedicado a crear adornos con materiales reutilizados y a reflexionar sobre los residuos que dejan las celebraciones. La lógica es sencilla y poderosa: antes de comprar decoración nueva o tirar lo que ya existe en casa, vale la pena preguntarse qué puede transformarse. Un objeto guardado, un retazo o un material disponible pueden convertirse en una pieza decorativa con historia, y de paso abrir conversación sobre las decisiones cotidianas de consumo que, sumadas, llenan o alivian los basureros de la ciudad.\n\nLa agenda sigue el 16 de diciembre, de 11 a 13 horas, en la UTOPÍA Tenochitlán, en Calzada México-Tacuba 235, Un Hogar Para Nosotros, en Miguel Hidalgo, con “Una Navidad sin residuos”, una activación informativa sobre consumo responsable, separación de residuos y reducción de plásticos de un solo uso. No será un taller de manualidades, sino un espacio de recomendaciones para comprar, usar y desechar con más conciencia. Después, el 18 de diciembre, también de 11 a 13 horas, el Centro de Cultura Ambiental Yautlica, en avenida de las Torres s/n, colonia Ampliación Emiliano Zapata, en Iztapalapa, albergará “Intercambio verde”, para compartir semillas, esquejes y plantas, con consejos de propagación y cuidado. Y el 20 de diciembre, de 11 a 12:30 horas, habrá un recorrido interpretativo de invierno en el Centro de Cultura Ambiental Acuexcomatl, en avenida Año de Juárez 1900, San Luis Tlaxialtemalco, Xochimilco, enfocado en reconocer la biodiversidad local y promover su conservación.\n\nEl cierre del mes también viene cargado: el 27 de diciembre, de 11 a 13 horas, Ecoguardas recibirá “Guardianes ambientales de las fiestas”, actividad lúdica para niñas, niños y familias sobre ahorro de agua y energía, consumo responsable y cuidado de la naturaleza. El 29 de diciembre, en el mismo horario, la UTOPÍA Centli, en Gaviota 72, San Miguel Topilejo, Tlalpan, tendrá el “Árbol de los compromisos ambientales”, una instalación participativa para compartir acciones a favor del ambiente en 2027. Con sedes en Miguel Hidalgo, Venustiano Carranza, Tlalpan, Iztapalapa y Xochimilco, la cartelera invita a celebrar sin perder de vista el planeta: envolver distinto, adornar con lo que ya hay, intercambiar plantas y empezar el año con compromisos que sí se puedan cumplir."
   },
   {
     "title": "“La Rana”, presunto operador del CJNG, se queda en prisión preventiva en Jalisco",
@@ -113,7 +122,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/mexico/2026/12/14/la-rana-presunto-operador-del-cjng-se-queda-en-prision-preventiva-en-jalisco.html",
     "category": "Seguridad",
     "date": "2026-12-14 20:15",
-    "image": ""
+    "image": "",
+    "resumen": "Jonathan Alexis, conocido como “La Rana” y señalado como presunto líder de una célula del CJNG, fue vinculado a proceso tras su detención en cateos en Ocotlán. Un juez federal ordenó que permanezca en prisión preventiva en Jalisco mientras continúan las investigaciones de la FGR."
   },
   {
     "title": "\"Soy incorruptible\", Samuel García niega congelamiento de sus cuentas bancarias; acusa trasfondo electoral",
@@ -122,7 +132,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/estados/soy-incorruptible-samuel-garcia-niega-congelamiento-de-sus-cuentas-bancarias-acusa-trasfondo-electoral/",
     "category": "Política",
     "date": "2026-12-14 20:12",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/SITDKFUNVJFZBA3MHU6DK7E7MI.jpg?auth=4e8afbc7ed25522f0535380115b8d164692063338bc682012d9cc92add0aaa67&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/SITDKFUNVJFZBA3MHU6DK7E7MI.jpg?auth=4e8afbc7ed25522f0535380115b8d164692063338bc682012d9cc92add0aaa67&smart=true&width=500",
+    "resumen": "Samuel García negó que sus cuentas bancarias hayan sido congeladas, se declaró incorruptible y acusó un trasfondo electoral. Esto ocurre después de que la ASF pidiera a la UIF incorporar a personas físicas y morales a la lista de bloqueadas por presuntas irregularidades con recursos públicos."
   },
   {
     "title": "Jalisco revisará recomendación de CNDH por manifestación ciudadana para exigir agua limpia",
@@ -131,7 +142,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/estados/jalisco-revisara-recomendacion-cndh-manifestacion-ciudadana-exigir-agua-limpia-20261214-848974.html",
     "category": "Estados",
     "date": "2026-12-14 20:10",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/18/6ad54e946e11e.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/18/6ad54e946e11e.jpeg",
+    "resumen": "La exigencia ciudadana de agua limpia llegó hasta la CNDH y ahora Jalisco tendrá que responder. La Consejería Jurídica estatal revisará las observaciones del organismo nacional y contestará dentro de los plazos que marca la ley, en un caso que mantiene la presión sobre las autoridades."
   },
   {
     "title": "Joel Huiqui, el técnico que menos partidos necesitó para ser bicampeón de la Liga MX; también es el más joven en lograrlo",
@@ -140,7 +152,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/deportes/joel-huiqui-el-tecnico-que-menos-partidos-necesito-para-ser-bicampeon-de-la-liga-mx-tambien-es-el-mas-joven-en-lograrlo/",
     "category": "Deportes",
     "date": "2026-12-14 20:09",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/5ZKOJ35AORCAJOHARXNI4ELGAM.jpg?auth=2063aede3865141b107393810d1638a1b5c814a61d091d1fee43e7806ac22783&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/5ZKOJ35AORCAJOHARXNI4ELGAM.jpg?auth=2063aede3865141b107393810d1638a1b5c814a61d091d1fee43e7806ac22783&smart=true&width=500",
+    "resumen": "Joel Huiqui hizo historia con Cruz Azul al convertirse en bicampeón de la Liga MX necesitando menos partidos que ningún otro técnico. Además, el estratega es el más joven en lograrlo, dos marcas que ya lo colocan en un lugar especial del futbol mexicano."
   },
   {
     "title": "Amaury Vergara se pronuncia tras la derrota de Chivas ante Cruz Azul en la Liga MX",
@@ -149,7 +162,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/deportes/2026/12/14/amaury-vergara-se-pronuncia-tras-la-derrota-de-chivas-ante-cruz-azul-en-la-liga-mx.html",
     "category": "Deportes",
     "date": "2026-12-14 20:06",
-    "image": ""
+    "image": "",
+    "resumen": "Amaury Vergara dio la cara después de que Chivas perdiera la Gran Final del Apertura 2026 ante Cruz Azul en penales, por 4-5. Desde el Estadio Akron, el propietario del Rebaño se dirigió a la afición rojiblanca a través de su cuenta de X."
   },
   {
     "title": "Congreso de CDMX aprueba que Jefatura de Gobierno coordine reinserción social; crean hogares para mujeres liberadas",
@@ -158,7 +172,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/metropoli/congreso-de-cdmx-aprueba-que-jefatura-de-gobierno-coordine-reinsercion-social-crean-hogares-para-mujeres-liberadas/",
     "category": "Estados",
     "date": "2026-12-14 20:05",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/LWTJ6IDIMBC63AMGXFV72HTXTI.jpg?auth=3012fddf53eac5d8f2b1216511db8485e1c93c2a692da8948ec60ef463d525ba&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/LWTJ6IDIMBC63AMGXFV72HTXTI.jpg?auth=3012fddf53eac5d8f2b1216511db8485e1c93c2a692da8948ec60ef463d525ba&smart=true&width=500",
+    "resumen": "El Congreso de la Ciudad de México aprobó que la Jefatura de Gobierno coordine la reinserción social y que se creen hogares para mujeres liberadas. El dictamen incluyó una iniciativa de la diputada Rebeca Peralta para modificar la Ley Orgánica del Poder Ejecutivo capitalino."
   },
   {
     "title": "¿Por qué el precio del jitomate se disparó hasta los 100 pesos por kilo? Banxico explica las causas",
@@ -180,7 +195,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.xataka.com.mx/banca-digital/banco-plata-hace-temblar-a-nu-mexico-apenas-tres-anos-roza-ocho-millones-tarjetas-credito",
     "category": "Tecnología",
     "date": "2026-12-14 20:01",
-    "image": ""
+    "image": "",
+    "resumen": "En solo tres años, Banco Plata se acercó peligrosamente a Nu en tarjetas de crédito y ya roza los ocho millones. Aunque Nu conserva casi el doble de clientes en México, la brecha entre ambos neobancos se estrecha cada vez más, según un análisis de UBS."
   },
   {
     "title": "Antes de investigar los disturbios por el agua en Jalisco, el secretario de la CNDH enfrentó un escándalo por una firma falsa en el Senado",
@@ -189,7 +205,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/15/antes-de-investigar-los-disturbios-por-el-agua-en-jalisco-el-secretario-de-la-cndh-enfrento-un-escandalo-por-una-firma-falsa-en-el-senado/",
     "category": "Estados",
     "date": "2026-12-14 19:56",
-    "image": "https://www.infobae.com/resizer/v2/L5BLLZCNO5CJPBAQJX3EPLMFYE.jpg?auth=e0c2cbbb5ab7740a1824d58f3b0e045fb633c1fc920ef26d279ca9b8cc42799b&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/L5BLLZCNO5CJPBAQJX3EPLMFYE.jpg?auth=e0c2cbbb5ab7740a1824d58f3b0e045fb633c1fc920ef26d279ca9b8cc42799b&smart=true&width=1920&height=1080",
+    "resumen": "Antes de investigar los disturbios por el agua en Jalisco, el secretario de la CNDH ya cargaba un escándalo. Francisco Estrada Correa enfrentó señalamientos por ingresar al Senado una carta con una firma falsa, un antecedente que ahora vuelve a ponerse bajo la lupa pública."
   },
   {
     "title": "Vecinos de Santa Cruz Atoyac exigen suspender obra en Benito Juárez; Secretaría de Gobierno CDMX ofrece mesa de diálogo",
@@ -198,7 +215,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/metropoli/vecinos-de-santa-cruz-atoyac-exigen-suspender-obra-en-benito-juarez-secretaria-de-gobierno-cdmx-ofrece-mesa-de-dialogo/",
     "category": "Estados",
     "date": "2026-12-14 19:55",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/TPYB5BTVC5BL7FT5GLHAXVEBKE.jpg?auth=885b751341f015bb3fa23a7e2797f95b85f0c4b57d0c4a18efc05b84a43e7fae&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/TPYB5BTVC5BL7FT5GLHAXVEBKE.jpg?auth=885b751341f015bb3fa23a7e2797f95b85f0c4b57d0c4a18efc05b84a43e7fae&smart=true&width=500",
+    "resumen": "Vecinos de Santa Cruz Atoyac pidieron suspender una obra en la alcaldía Benito Juárez y el Gobierno de la Ciudad de México respondió ofreciendo una mesa de diálogo. Personal de Concertación Política acudió al lugar para hablar con integrantes del Consejo del Pueblo."
   },
   {
     "title": "Choque entre motocicleta y camioneta deja una mujer muerta en Iztapalapa; policías aseguran al automovilista",
@@ -207,7 +225,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/metropoli/choque-entre-motocicleta-y-camioneta-deja-una-mujer-muerta-en-iztapalapa-policias-aseguran-al-automovilista/",
     "category": "Nación",
     "date": "2026-12-14 19:48",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/OTA5JEX6PRARZJE22H3MFOI6JU.jpg?auth=27ac384b2013892c8e0c6e132b0376cdb5c4b71d6fc7433cb00233634f5255a0&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/OTA5JEX6PRARZJE22H3MFOI6JU.jpg?auth=27ac384b2013892c8e0c6e132b0376cdb5c4b71d6fc7433cb00233634f5255a0&smart=true&width=500",
+    "resumen": "Una mujer murió tras el choque entre una motocicleta y una camioneta en Iztapalapa, y policías aseguraron al automovilista. Paramédicos que acudieron al lugar confirmaron que ya no tenía signos vitales a causa de un traumatismo craneoencefálico severo provocado por el impacto."
   },
   {
     "title": "Morena aprueba registros de cinco mujeres para coordinaciones municipales en Jalisco",
@@ -216,7 +235,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/15/morena-aprueba-registros-de-cinco-mujeres-para-coordinaciones-municipales-en-jalisco/",
     "category": "Estados",
     "date": "2026-12-14 19:46",
-    "image": "https://www.infobae.com/resizer/v2/2FIJYC6VMZEHJDT75JZEA2EZFE.jpg?auth=ede30ca19120969828803bdfefc8bbda0cc03640799502f59f78b85941b4a960&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/2FIJYC6VMZEHJDT75JZEA2EZFE.jpg?auth=ede30ca19120969828803bdfefc8bbda0cc03640799502f59f78b85941b4a960&smart=true&width=1920&height=1080",
+    "resumen": "Morena dio luz verde a cinco mujeres que buscarán las coordinaciones municipales en Jalisco. La Comisión Nacional de Elecciones dio a conocer a las aspirantes registradas para Ameca, Guadalajara, San Martín Hidalgo, San Pedro Tlaquepaque y Zapotlán el Grande, rumbo a la contienda que viene."
   },
   {
     "title": "La presidenta Sheinbaum emite alerta a la población por lluvias fuertes a causa del frente frío número 12",
@@ -225,7 +245,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/15/la-presidenta-sheinbaum-emite-alerta-a-la-poblacion-por-lluvias-fuertes-a-causa-del-frente-frio-numero-12/",
     "category": "Nación",
     "date": "2026-12-14 19:44",
-    "image": "https://www.infobae.com/resizer/v2/BJSNMS7GU5ADHJXFWNIVXYFV2U.jpg?auth=89bae40186fbd9716da3b176255ec47121b863651eed5a06c1ecadaffbc6ec74&smart=true&width=1564&height=880"
+    "image": "https://www.infobae.com/resizer/v2/BJSNMS7GU5ADHJXFWNIVXYFV2U.jpg?auth=89bae40186fbd9716da3b176255ec47121b863651eed5a06c1ecadaffbc6ec74&smart=true&width=1564&height=880",
+    "resumen": "La presidenta Claudia Sheinbaum alertó a la población por las lluvias fuertes que traerá el frente frío número 12. La mandataria pidió extremar precauciones y mantenerse atenta a los avisos oficiales, ante un fenómeno que podría afectar a varias regiones del país en las próximas horas."
   },
   {
     "title": "Con mariscos y carne: Este es el menú de la comida de Trump con Sheinbaum y líderes del G20",
@@ -234,7 +255,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.elfinanciero.com.mx/food-and-drink/2026/12/14/asi-es-el-menu-que-donald-trump-ofrecio-a-los-lideres-del-g20/",
     "category": "Política",
     "date": "2026-12-14 19:42",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/RSmJBkpBKKLhLKV-NnPppH0TkGc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/GZUH5O32EFCR3BKZPXYK33WXL4.jpg"
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/RSmJBkpBKKLhLKV-NnPppH0TkGc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/GZUH5O32EFCR3BKZPXYK33WXL4.jpg",
+    "resumen": "Mariscos y carne formaron parte del menú ofrecido por Donald Trump a Claudia Sheinbaum y a otros líderes durante la reunión del G20. La imagen del menú fue compartida por un periodista, dejando ver qué se sirvió en ese encuentro de mandatarios."
   },
   {
     "title": "Niegan amparo a Hernán ‘N’; exsecretario de Seguridad de Tabasco seguirá proceso por desaparición forzada",
@@ -243,7 +265,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.elfinanciero.com.mx/estados/2026/12/14/niegan-amparo-a-hernan-n-exsecretario-de-seguridad-de-tabasco-seguira-proceso-por-desaparicion-forzada/",
     "category": "Estados",
     "date": "2026-12-14 19:40",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/pAbXuExJ509x1g2cBLXRjRPrUpc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/Q3DJCYDAZVGZJKU5ZS6SET5RYQ.jpg"
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/pAbXuExJ509x1g2cBLXRjRPrUpc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/Q3DJCYDAZVGZJKU5ZS6SET5RYQ.jpg",
+    "resumen": "Hernán Bermúdez Requena, exsecretario de Seguridad de Tabasco, seguirá vinculado a proceso por desaparición forzada. Un juez federal le negó el amparo que buscaba, por lo que el exfuncionario deberá enfrentar el procedimiento penal que se sigue en su contra."
   },
   {
     "title": "Cumbre del G20: Sheinbaum acude a cena de gala en Mar-a-Lago",
@@ -252,7 +275,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/internacionales/cumbre-g20-sheinbaum-acude-cena-gala-mar-lago-20261214-848972.html",
     "category": "Política",
     "date": "2026-12-14 19:37",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b20991e29f17.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b20991e29f17.jpeg",
+    "resumen": "Después de los trabajos de la Cumbre de Líderes del G20, Claudia Sheinbaum acudió a la cena de gala en Mar-a-Lago. Los representantes de las principales economías del mundo se reunieron en la residencia privada de Donald Trump, en Palm Beach, Florida, para cerrar la jornada."
   },
   {
     "title": "Feria de la Muñeca Lele regresa a CDMX: fechas, horarios y sede para comprar artesanías esta Navidad",
@@ -261,7 +285,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/15/feria-de-la-muneca-lele-regresa-a-cdmx-fechas-horarios-y-sede-para-comprar-artesanias-esta-navidad/",
     "category": "Estados",
     "date": "2026-12-14 19:30",
-    "image": "https://www.infobae.com/resizer/v2/LXKICYDXO5DSPBAGQAUTBFHBGM.jpg?auth=98c3653726ddde41b2245c341603ad8c4923015711ed63781af574489c95dd66&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/LXKICYDXO5DSPBAGQAUTBFHBGM.jpg?auth=98c3653726ddde41b2245c341603ad8c4923015711ed63781af574489c95dd66&smart=true&width=1920&height=1080",
+    "resumen": "La Feria de la Muñeca Lele regresa a la Ciudad de México justo para las compras navideñas. En su séptima edición reunirá piezas tradicionales y versiones inspiradas en distintas profesiones, una oportunidad para llevarse artesanías mexicanas y conocer fechas, horarios y sede del encuentro."
   },
   {
     "title": "Coparmex rechaza propuesta de rentas justas en CDMX; alerta sobre efectos en el mercado inmobiliario",
@@ -270,7 +295,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/cartera/coparmex-rechaza-propuesta-de-rentas-justas-en-cdmx-alerta-sobre-efectos-en-el-mercado-inmobiliario/",
     "category": "Estados",
     "date": "2026-12-14 19:28",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/WQQGPL3EWRG5BBAZEW7KQSICYM.jpg?auth=c01b557e75a9af69692c3904a22201042096bd4b3499ce5508a39d8ea88463ff&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/WQQGPL3EWRG5BBAZEW7KQSICYM.jpg?auth=c01b557e75a9af69692c3904a22201042096bd4b3499ce5508a39d8ea88463ff&smart=true&width=500",
+    "resumen": "Coparmex rechazó la propuesta de rentas justas en la Ciudad de México y advirtió posibles efectos en el mercado inmobiliario. Según el organismo, limitar el arrendamiento podría golpear a pequeños propietarios y dificultar que jóvenes y familias de menores ingresos accedan a una vivienda."
   },
   {
     "title": "Rellenan humedal en Campeche y construyen en duna costera: FGR asegura inmueble",
@@ -279,7 +305,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/mexico/2026/12/14/rellenan-humedal-campeche-construyen-duna-costera-fgr-asegura-inmueble.html",
     "category": "Estados",
     "date": "2026-12-14 19:27",
-    "image": ""
+    "image": "",
+    "resumen": "La FGR aseguró un inmueble en Campeche tras verificar tala ilegal y construcción en más de 5,000 metros cuadrados de humedal y duna costera. El predio, ubicado en el kilómetro 117+900 de la carretera federal 180, tramo Carmen-Champotón, también tenía seis posibles nidos."
   },
   {
     "title": "Temblor hoy 14 de diciembre en México: Epicentros y magnitudes de los 34 sismos registrados este lunes",
@@ -301,7 +328,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.elfinanciero.com.mx/estados/2026/12/14/asesinato-de-alexa-y-karla-en-ciudad-juarez-fiscalia-senala-participacion-del-crimen-organizado/",
     "category": "Seguridad",
     "date": "2026-12-14 19:21",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/npUKd8BCLx-l_43VqDuKnWP53dg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/VJGM7FB4PFC5VMQ22P54A66FE4.jpeg"
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/npUKd8BCLx-l_43VqDuKnWP53dg=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/VJGM7FB4PFC5VMQ22P54A66FE4.jpeg",
+    "resumen": "El asesinato de las hermanas Alexa y Karla en Ciudad Juárez apunta a la participación del crimen organizado, según la Fiscalía de Chihuahua. Aunque esa línea ya se señala oficialmente, las autoridades todavía no determinan cuál fue el móvil detrás del crimen que conmocionó a la frontera."
   },
   {
     "title": "Gobierno de Delfina Gómez concluye trabajos de repavimentación y bacheo en cuatro grandes vialidades del Valle de Toluca",
@@ -310,7 +338,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/politica/gobierno-delfina-gomez-concluye-trabajos-repavimentacion-bacheo-cuatro-grandes-vialidades-valle-toluca-20261214-848967.html",
     "category": "Estados",
     "date": "2026-12-14 19:19",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b20930e989a0.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b20930e989a0.jpeg",
+    "resumen": "El gobierno de Delfina Gómez concluyó la repavimentación y el bacheo en cuatro grandes vialidades del Valle de Toluca. Los trabajos abarcaron Paseo Tollocan, Alfredo del Mazo, Leona Vicario y La Marquesa-Tenango, como parte de las obras viales realizadas durante 2026 en la región."
   },
   {
     "title": "Sheinbaum llega a la cena de gala del G20 en la residencia privada de Donald Trump",
@@ -319,7 +348,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/15/el-exquisito-menu-que-ofrecio-donald-trump-a-claudia-sheinbaum-y-todos-los-lideres-en-la-cena-del-g20/",
     "category": "Política",
     "date": "2026-12-14 19:18",
-    "image": "https://www.infobae.com/resizer/v2/ERLRLQKVXND65NPKGMCIXLRBGU.png?auth=89e9f0d71ef0f3034363c7affbde065fc2acfbed7dcf8185ca321cc08c7d7f27&smart=true&width=1362&height=711"
+    "image": "https://www.infobae.com/resizer/v2/ERLRLQKVXND65NPKGMCIXLRBGU.png?auth=89e9f0d71ef0f3034363c7affbde065fc2acfbed7dcf8185ca321cc08c7d7f27&smart=true&width=1362&height=711",
+    "resumen": "Claudia Sheinbaum llegó a la cena de gala del G20 realizada en Mar-a-Lago, la residencia privada de Donald Trump. La presidenta mexicana asistió al evento en el marco del encuentro de líderes, donde también estuvieron los demás mandatarios participantes de la cumbre."
   },
   {
     "title": "¿Y dónde está la alcaldesa? Detienen a Alejandro ‘N’, jefe policial de Malinalco, y a otro funcionario",
@@ -340,7 +370,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/mexico/2026/12/14/alcalde-en-chiapas-entrega-a-su-hermano-ante-las-autoridades-tras-ser-senalado-de-encabezar-un-ataque-contra-un-ciudadano.html",
     "category": "Tecnología",
     "date": "2026-12-14 19:12",
-    "image": ""
+    "image": "",
+    "resumen": "El alcalde de Tapilula, Chiapas, Rosember Díaz Utrilla, entregó a su hermano Felipe Díaz Utrilla al Ministerio Público. Felipe fue señalado de encabezar el domingo un ataque armado contra un ciudadano, quien denunció los hechos en redes sociales y apuntó directamente contra él."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy lunes 14 de diciembre: Frente Frío 12 congela el país con heladas de 0 a 5 °C y rachas de viento",
@@ -362,7 +393,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/opinion/casa-blanca-invencibles-agricultores-20261214-848965.html",
     "category": "Política",
     "date": "2026-12-14 19:08",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/06/18/685303d58f033.r_d.258-236-0.png"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/06/18/685303d58f033.r_d.258-236-0.png",
+    "resumen": "En Estados Unidos, los agricultores volvieron a ganar el respaldo del gobierno. La semana pasada, la Cámara de Representantes aprobó una iniciativa apoyada por demócratas y muchos republicanos que ratifica ese apoyo, una muestra del peso político que el campo mantiene en la Casa Blanca."
   },
   {
     "title": "Así será el Paseo Nocturno Navideño de Muévete en Bici por Reforma, Chapultepec y el Centro de la CDMX",
@@ -371,7 +403,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/15/asi-sera-el-paseo-nocturno-navideno-de-muevete-en-bici-por-reforma-chapultepec-y-el-centro-de-la-cdmx/",
     "category": "Estados",
     "date": "2026-12-14 19:06",
-    "image": "https://www.infobae.com/resizer/v2/ZK5PCXFUE5GJFIOM7KRWIPUUIA.jpg?auth=14cd4822215f422587df9ee0e534e08b9527c0ff3dffdf34c7c2a50d1a651ff1&smart=true&width=1920&height=1280"
+    "image": "https://www.infobae.com/resizer/v2/ZK5PCXFUE5GJFIOM7KRWIPUUIA.jpg?auth=14cd4822215f422587df9ee0e534e08b9527c0ff3dffdf34c7c2a50d1a651ff1&smart=true&width=1920&height=1280",
+    "resumen": "Reforma, Chapultepec y el Centro se llenarán de bicicletas con el Paseo Nocturno Navideño de Muévete en Bici. El último paseo del año tendrá una ruta de 22 kilómetros, módulos de asistencia para ciclistas y actividades de aprendizaje en la Glorieta de la Diana Cazadora."
   },
   {
     "title": "¿Quién es Guadalupe Silva Oliver?; Claudia Sheinbaum la nombra como nueva directora general del IPN",
@@ -380,7 +413,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/tendencias/quien-es-guadalupe-silva-oliver-claudia-sheinbaum-la-nombra-como-nueva-directora-general-del-ipn/",
     "category": "Ciencia",
     "date": "2026-12-14 18:56",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/YOLQFOITURBDRMXTCSTPMR545I.png?auth=7e01728fa73eab7361f2ae552dd4f4a5b7b01d86e4da6ea1c58859f278837379&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/YOLQFOITURBDRMXTCSTPMR545I.png?auth=7e01728fa73eab7361f2ae552dd4f4a5b7b01d86e4da6ea1c58859f278837379&smart=true&width=500",
+    "resumen": "Guadalupe Silva Oliver, doctora en Ingeniería Química, fue nombrada por Claudia Sheinbaum como nueva directora general del IPN para el periodo 2026 a 2029. Su propuesta pone el acento en la transparencia financiera, resolver adeudos laborales y fortalecer la infraestructura científica de la institución."
   },
   {
     "title": "Posadas 2026: suben costos en México",
@@ -389,7 +423,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/videos/posadas-2026-suben-costos-mexico-20261214-848963.html",
     "category": "Economía",
     "date": "2026-12-14 18:53",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b208f6549a16.webp"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b208f6549a16.webp",
+    "resumen": "Organizar una posada en México costará más este 2026, con la cena, las bebidas y las botanas entre los gastos principales. Las celebraciones decembrinas pondrán a prueba el bolsillo de quienes preparan estos encuentros tradicionales para reunirse con familia, amigos o compañeros."
   },
   {
     "title": "Hidalgo habilita 444 refugios ante bajas temperaturas; cuenta con seis albergues permanentes",
@@ -398,7 +433,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/estados/hidalgo-habilita-444-refugios-ante-bajas-temperaturas-cuenta-con-seis-albergues-permanentes/",
     "category": "Estados",
     "date": "2026-12-14 18:51",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/GQWILWFLTBBBPJUCL4BEB3T3GY.jpg?auth=a379af3c027c7cf239d70be91d4ecd5dd768cb5c553029e3929d0e00bced0b03&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/GQWILWFLTBBBPJUCL4BEB3T3GY.jpg?auth=a379af3c027c7cf239d70be91d4ecd5dd768cb5c553029e3929d0e00bced0b03&smart=true&width=500",
+    "resumen": "Ante las bajas temperaturas, Hidalgo habilitó 444 refugios y cuenta además con seis albergues permanentes. Protección Civil estatal explicó que la apertura de esos espacios dependerá de los riesgos identificados y de las necesidades de atención que presente la población durante la temporada de frío."
   },
   {
     "title": "Comunidades mayas de Yucatán organizan encuentro para defender sus tierras; buscan fortalecer su autogobierno",
@@ -407,7 +443,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/estados/comunidades-mayas-de-yucatan-organizan-encuentro-para-defender-sus-tierras-buscan-fortalecer-su-autogobierno/",
     "category": "Estados",
     "date": "2026-12-14 18:51",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/IHUDXLL2L5BXVFTPICWZEEC42M.jpg?auth=57a148d71d191d9ca1598ce04504ecb0a8f467aace16c1832f63af61329242cf&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/IHUDXLL2L5BXVFTPICWZEEC42M.jpg?auth=57a148d71d191d9ca1598ce04504ecb0a8f467aace16c1832f63af61329242cf&smart=true&width=500",
+    "resumen": "Comunidades mayas de Yucatán se reunirán para defender sus tierras y fortalecer su autogobierno. El encuentro pondrá el acento en impulsar las asambleas comunitarias y en formar o consolidar consejos comunitarios mayas que funcionen como figuras de representación legal frente a las autoridades."
   },
   {
     "title": "Sheinbaum en el G20: reuniones clave en Miami",
@@ -417,7 +454,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-14 18:51",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/14/6b208f0675361.webp",
-    "summary_en": "The first mandataria will explain at the G20 Summit the results of the Mexican moral economy and humanism."
+    "summary_en": "The first mandataria will explain at the G20 Summit the results of the Mexican moral economy and humanism.",
+    "resumen": "En Miami, Claudia Sheinbaum participa en reuniones clave durante la Cumbre del G20. La presidenta mexicana expondrá ante los demás líderes los resultados de la economía moral y el humanismo mexicano, dos ejes que su gobierno ha colocado en el centro de su discurso."
   },
   {
     "title": "Pérdida de 1,300 empleos en Volkswagen impacta cuatro veces más a proveedores: Canacintra",
@@ -426,7 +464,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/estados/perdida-1-300-empleos-volkswagen-impacta-cuatro-veces-proveedores-canacintra-20261214-848960.html",
     "category": "Estados",
     "date": "2026-12-14 18:49",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2022/09/12/66e4aba3b4c53.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2022/09/12/66e4aba3b4c53.jpeg",
+    "resumen": "La pérdida de 1,300 empleos en Volkswagen impactaría cuatro veces más a sus proveedores, advirtió Canacintra. Al sector automotriz local le preocupa que el personal despedido de la armadora alemana busque trabajo en otra empresa fuera de Puebla y se pierda esa mano de obra."
   },
   {
     "title": "Cierre de la mezcla mexicana de petróleo de este lunes 14 de diciembre",
@@ -436,7 +475,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-14 18:46",
     "image": "https://www.infobae.com/resizer/v2/33YTBUE3OBBPVLFWGLPV32LPWE.jpg?auth=3889e84da0417e29dec70095ad833c155ddf73f4af64314531229c0aae47fc2f&smart=true&width=1920&height=1080",
-    "summary_en": "Prices of Mexican oil mix are updated daily by pemex's website"
+    "summary_en": "Prices of Mexican oil mix are updated daily by pemex's website",
+    "resumen": "Así cerró este lunes 14 de diciembre la mezcla mexicana de petróleo, uno de los indicadores que se siguen a diario en el país. Los precios del crudo mexicano son actualizados cada día en la página web de Pemex, donde puede consultarse la cotización oficial."
   },
   {
     "title": "Motos saturan las calles de Quintana Roo",
@@ -445,7 +485,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/estados/motos-saturan-calles-quintana-roo-20261214-848956.html",
     "category": "Estados",
     "date": "2026-12-14 18:36",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/09/15/66edb81d0eccd.png"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/09/15/66edb81d0eccd.png",
+    "resumen": "Las motocicletas ya saturan las calles de Quintana Roo y su expansión no se detiene. El fenómeno también refleja un cambio en la estructura del gasto de los hogares y de las empresas de servicios, que cada vez dependen más de estos vehículos para moverse."
   },
   {
     "title": "Sheinbaum alerta por frente frío número 12; pronostican lluvias intensas en al menos siete estados",
@@ -1117,7 +1158,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://expansion.mx/empresas/2026/12/14/stellantis-suspendera-actividades-plantas-mexico-despidos",
     "category": "Economía",
     "date": "2026-12-14 13:49",
-    "image": "https://cdn-3.expansion.mx/dims4/default/b445a15/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fd7%2Fd0%2F080b0d6e4898864e07bfabaa94d8%2Fistock-2233417813.jpg"
+    "image": "https://cdn-3.expansion.mx/dims4/default/b445a15/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fd7%2Fd0%2F080b0d6e4898864e07bfabaa94d8%2Fistock-2233417813.jpg",
+    "resumen": "Stellantis suspenderá durante semanas las actividades en fábricas de México, Estados Unidos y Canadá a partir del tercer trimestre del próximo año. La automotriz busca reducir sus inventarios y la medida contempla también la aplicación de despidos temporales en sus plantas."
   },
   {
     "title": "Amazon está rematando el monitor ideal para trabajar y jugar videojuegos: Xiaomi A27i con 144 Hz",
@@ -1139,7 +1181,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://expansion.mx/economia/2026/12/14/amis-llevo-su-artilleria-al-senado-para-descafeinar-reforma-a-seguros-medicos",
     "category": "Salud",
     "date": "2026-12-14 13:02",
-    "image": "https://cdn-3.expansion.mx/dims4/default/332f8df/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F4e%2F72%2Fa9e1ca7446ed96ef87bf1094d6f0%2Fcabildeo-amis-reforma-seguros.jpeg"
+    "image": "https://cdn-3.expansion.mx/dims4/default/332f8df/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F4e%2F72%2Fa9e1ca7446ed96ef87bf1094d6f0%2Fcabildeo-amis-reforma-seguros.jpeg",
+    "resumen": "La AMIS llevó a sus representantes al Senado para buscar suavizar la reforma a los seguros médicos. Entre ellos estuvo Norma Alicia Rosas, extitular de la CNSF, quien sostuvo reuniones con Miguel Ángel Yunes Márquez, Ignacio Mier y líderes de otras bancadas."
   },
   {
     "title": "Banxico cambia las transferencias: podrás recibir dinero con tu celular y hacer pagos con QR desde este 14 de diciembre",
@@ -1148,7 +1191,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://expansion.mx/finanzas-personales/2026/12/14/banxico-cambia-transferencias-bancarias-asi-funcionaran",
     "category": "Economía",
     "date": "2026-12-14 12:36",
-    "image": "https://cdn-3.expansion.mx/dims4/default/97ab90a/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fb7%2Faf%2Fb3385b744cb8b760433150c58ee3%2Fbanxico-da-nuevas-reglas-y-facilidades-para-que-puedas-transferir-dinero-por-tu-app-del-banco.jpg"
+    "image": "https://cdn-3.expansion.mx/dims4/default/97ab90a/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fb7%2Faf%2Fb3385b744cb8b760433150c58ee3%2Fbanxico-da-nuevas-reglas-y-facilidades-para-que-puedas-transferir-dinero-por-tu-app-del-banco.jpg",
+    "resumen": "Transferir dinero está a punto de cambiar en México: desde este 14 de diciembre podrás recibirlo con tu número de celular y pagar con código QR. Banxico obligará a las instituciones financieras a cumplir nuevos requisitos en sus aplicaciones, incluidas claves para rastrear cada envío realizado."
   },
   {
     "title": "Reforma de 40 horas, más salario y nuevas reglas laborales: lo que cambia para trabajadores a partir de enero 2027",
@@ -1157,7 +1201,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://expansion.mx/finanzas-personales/2026/12/14/aumento-salario-reduccion-laboral-cambios-trabajo-en-2027",
     "category": "Economía",
     "date": "2026-12-14 12:20",
-    "image": "https://cdn-3.expansion.mx/dims4/default/a452d68/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fa5%2Fa5%2F3304c45e441ebbb1566f81ad413d%2Freformas-laborales-mexico-2027.jpg"
+    "image": "https://cdn-3.expansion.mx/dims4/default/a452d68/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fa5%2Fa5%2F3304c45e441ebbb1566f81ad413d%2Freformas-laborales-mexico-2027.jpg",
+    "resumen": "Jornada de 40 horas, más salario y nuevas reglas laborales marcarán el arranque de 2027 para los trabajadores formales. El año nuevo llegará con una serie de modificaciones aprobadas durante 2026 en la Ley Federal del Trabajo, cambios que conviene conocer antes de que entren en vigor."
   },
   {
     "title": "Los negocios de Cruz Azul que pocos conocen: tiene farmacias y hospitales además de cemento y futbol",
@@ -1166,7 +1211,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://expansion.mx/empresas/2026/12/14/cruz-azul-negocios-hospitales-farmacias-hoteles",
     "category": "Deportes",
     "date": "2026-12-14 11:29",
-    "image": "https://cdn-3.expansion.mx/dims4/default/fa2d459/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F94%2Fe9%2Fffcd62f84d0fb7ddc2b40ad2f905%2F6-cruz-azul-530651-ildelfonso-guajardo-puebla-impreso.jpeg"
+    "image": "https://cdn-3.expansion.mx/dims4/default/fa2d459/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F94%2Fe9%2Fffcd62f84d0fb7ddc2b40ad2f905%2F6-cruz-azul-530651-ildelfonso-guajardo-puebla-impreso.jpeg",
+    "resumen": "Más allá del cemento y el futbol, la Cooperativa La Cruz Azul tiene farmacias y hospitales y ahora busca consolidar sus negocios de salud. La empresa planea ampliar sus hospitales, explorar la hotelería y realizar una inversión de 300 millones de pesos."
   },
   {
     "title": "Creemos en la política, pero desconfiamos de los políticos",
