@@ -1,5 +1,167 @@
 window.MEXICO_INFORMA_NEWS = [
  {
+  "title": "EU ve pacto en autos y acero, pero amago arancelario sigue",
+  "summary": "La Casa Blanca va por un arancel como represalia a México por su supuesta sobrecapacidad productiva, pero también ve cercano un acuerdo sobre los aranceles de la Sección 232, dijo este miércoles Jamieson Greer.",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/empresas/eu-ve-pacto-autos-acero-amago-arancelario-sigue-20261216-849261.html",
+  "category": "Economía",
+  "date": "2026-12-16 02:17",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/16/6b2247c6de541.jpeg"
+ },
+ {
+  "title": "México no alcanza acuerdo comercial con EU; se alía con Canadá y Brasil",
+  "summary": "Tras la reunión del G20, la Presidenta indica que espera alcanzar pronto un convenio con el país vecino; México, Canadá y Brasil forman eje contra el narcotráfico",
+  "source": "El Universal",
+  "url": "https://www.eluniversal.com.mx/nacion/mexico-no-alcanza-acuerdo-comercial-con-eu-se-alia-con-canada-y-brasil/",
+  "category": "Nación",
+  "date": "2026-12-16 02:11",
+  "image": "https://www.eluniversal.com.mx/resizer/v2/2E24RKXDSVE37DCKILRJMEZGVY.jpg?auth=ec9b394006fd46fd44cc04a9e1bc4792fdac5a449da5d5fa9e3e3a38d13a1dcd&smart=true&width=500"
+ },
+ {
+  "title": "Opera “Cártel de los Azules” en policía de Michoacán; suman más de 100 expedientes abiertos",
+  "summary": "Corporaciones de la Secretaría de Seguridad Pública estatal suman 20 denuncias y más de 100 expedientes abiertos contra mandos y elementos por extorsión, robo y abuso de autoridad",
+  "source": "El Universal",
+  "url": "https://www.eluniversal.com.mx/estados/opera-cartel-de-los-azules-en-policia-de-michoacan-suman-mas-de-100-expedientes-abiertos/",
+  "category": "Seguridad",
+  "date": "2026-12-16 02:00",
+  "image": "https://www.eluniversal.com.mx/resizer/v2/55ALAOOMHJATFO5AHEL7FIF7WU.jpg?auth=d13d4f8e563e7ab6d0996f3f1ade88de71ed9fc62be5256968741d6e7fa7196f&smart=true&width=500"
+ },
+ {
+  "title": "ASF exhibe rutas de triangulación en Nuevo León",
+  "summary": "Samuel García se presentó ante la ASF por iniciativa propia ara conocer los procedimientos abiertos en su contra y asegurar que no tiene \"nada que esconder\". Asimismo, cuestionó que su caso se vincule mediáticamente con los de Rubén Rocha.",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/politica/asf-exhibe-rutas-triangulacion-nuevo-leon-20261216-849255.html",
+  "category": "Estados",
+  "date": "2026-12-16 02:00",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/16/6b22436d2291c.jpeg"
+ },
+ {
+  "title": "México, el invitado de honor",
+  "summary": "Delegación irá a la Feria del Libro de Guatemala",
+  "source": "Diario de Yucatán",
+  "url": "https://www.yucatan.com.mx/imagen/2026/12/16/mexico-el-invitado-de-honor.html",
+  "category": "Cultura",
+  "date": "2026-12-16 02:00",
+  "image": ""
+ },
+ {
+  "title": "Carlos Loret de Mola: Es imposible no pensar mal",
+  "summary": "Es imposible creerles eso de que el gobierno no actúa con fines electorales en la ráfaga de congeladas de cuentas que pidió la Auditoría Superior de la Federación (ASF). Todas las irregularidades que motivaron el congelamiento de cuentas vienen de meses, incluso años anteriores. Pero la ASF, que encabeza el hijo del que era secretario […]",
+  "source": "Diario de Yucatán",
+  "url": "https://www.yucatan.com.mx/editorial/2026/12/16/carlos-loret-de-mola-es-imposible-no-pensar-mal.html",
+  "category": "Política",
+  "date": "2026-12-16 02:00",
+  "image": ""
+ },
+ {
+  "title": "Edil de Malinalco se entrega ante fiscalía mexiquense por presunta extorsión",
+  "summary": "Marlen Nieto Vázquez, presidenta municipal con licencia de Malinalco, Estado de México, fue detenida por el delito de extorsión, luego de que manifestó a la Fiscalía General de Justicia estatal (FGJEM) su intención de presentarse voluntariamente ante las autoridades para enfrentar la orden de aprehensión en su contra.",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/politica/edil-malinalco-entrega-fiscalia-mexiquense-presunta-extorsion-20261216-849254.html",
+  "category": "Seguridad",
+  "date": "2026-12-16 01:58",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/28/6ae19f6c0d7fa.jpeg"
+ },
+ {
+  "title": "Alianza firme del oficialismo, en cinco estados",
+  "summary": "Morena, el Partido del Trabajo (PT) y el Partido Verde Ecologista de México (PVEM) han formalizado convenios de coalición en cinco estados y buscan competir juntos en 16 de las 17 entidades que renovarán gubernatura en 2027, informó Ariadna Montiel Reyes, presidenta nacional de Morena.",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/politica/alianza-firme-oficialismo-cinco-estados-20261216-849253.html",
+  "category": "Economía",
+  "date": "2026-12-16 01:54",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/09/15/6aa9f367a2b98.jpeg"
+ },
+ {
+  "title": "Reducir la pobreza no basta para acabar con el rezago social",
+  "summary": "Poco más de uno de cada cuatro mexicanos no tiene derechohabiencia a servicios de salud y uno de cada cuatro de quienes tienen 15 años o más no terminó la educación básica. Estos son dos de los datos que difundió el lunes el Inegi al presentar su Índice de Rezago Social 2025. Elaborado cada cinco años desde 2000, el índice permite comparar las condiciones…",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/opinion/reducir-pobreza-basta-acabar-rezago-social-20261216-849252.html",
+  "category": "Salud",
+  "date": "2026-12-16 01:52",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/05/14/6825576ea5d28.r_d.267-195-0.png"
+ },
+ {
+  "title": "Esperarán hasta que TEPJF obligue a convocatoria del INE",
+  "summary": "Reginaldo Sandoval Flores consideró que existe la posibilidad de que el INE mantenga la presidencia interina hasta 2027.",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/politica/esperaran-tepjf-obligue-convocatoria-ine-20261216-849249.html",
+  "category": "Economía",
+  "date": "2026-12-16 01:47",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/16/6b224167ca8dd.jpeg"
+ },
+ {
+  "title": "Sheinbaum logra traer el G20 a México",
+  "summary": "La presidenta anuncia una alianza comercial y contra el crimen organizado con Canadá y Brasil; le recuerda a Trump que estudió un doctorado.",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/internacionales/sheinbaum-logra-traer-g20-mexico-20261216-849248.html",
+  "category": "Política",
+  "date": "2026-12-16 01:38",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/16/6b223bb8d1d20.jpeg"
+ },
+ {
+  "title": "Niño de Chiapas, de apenas 10 años, crea prótesis robótica económica que podría transformar vidas",
+  "summary": "César Gabriel Estrada Valdiviezo desarrolló una mano funcional con impresión 3D que podría comercializarse por 8 mil pesos",
+  "source": "Infobae México",
+  "url": "https://www.infobae.com/mexico/2026/12/16/nino-de-chiapas-de-apenas-10-anos-crea-protesis-robotica-economica-que-podria-transformar-vidas/",
+  "category": "Estados",
+  "date": "2026-12-16 01:12",
+  "image": "https://www.infobae.com/resizer/v2/XGKQOKWNG5BVFJEDBLOLPP56SA.jpg?auth=d07ba6dea8fd8392258b36cfaf13e9f3cd801a46948cdcbe4e743d8cce50844d&smart=true&width=1920&height=1080"
+ },
+ {
+  "title": "AICM genera retrasos por obras de repavimentación en plena temporada vacacional: usuarios critican trabajos",
+  "summary": "Los trabajos de mantenimiento en la carpeta asfáltica frente a la Terminal 1 del Aeropuerto Internacional de la Ciudad de México provocan retrasos y complicaciones viales",
+  "source": "Infobae México",
+  "url": "https://www.infobae.com/mexico/2026/12/16/aicm-genera-retrasos-por-obras-de-repavimentacion-en-plena-temporada-vacacional-usuarios-critican-trabajos/",
+  "category": "Estados",
+  "date": "2026-12-16 01:08",
+  "image": "https://www.infobae.com/resizer/v2/4JSLLUSLYZF4DDFM7U74IRW75U.jpg?auth=4a728d709cc6b957dccfbf2449d3b9bcf2388cd68aaccd7abe4c07f15226132d&smart=true&width=1920&height=1199"
+ },
+ {
+  "title": "Inmobiliarias ‘olvidan’ a adultos mayores en desarrollo de vivienda, pese a envejecimiento de los mexicanos",
+  "summary": "Grupos como Pegasus y desarrollos para retirados extranjeros impulsan el nicho.",
+  "source": "El Financiero",
+  "url": "https://www.elfinanciero.com.mx/empresas/2026/12/16/inmobiliarias-olvidan-a-adultos-mayores-en-desarrollo-de-vivienda-pese-a-envejecimiento-de-los-mexicanos/",
+  "category": "Economía",
+  "date": "2026-12-16 01:06",
+  "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/JzZs-3ar0_Yz8a2zyhAyzTXQ6Qs=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/RE77MJDLA5CX7CD6AKFOQEAHOA.jpeg"
+ },
+ {
+  "title": "Tomate verde y jitomate, a la vanguardia en el alza de precios en México",
+  "summary": "Durante noviembre pasado, el denominado “oro rojo” registró la mayor inflación anual en 21 entidades federativas. La inflación general en México se ubicó en 3.88% a tasa anual en el penúltimo mes del 2026, hilando cuatro meses con una tendencia de aceleración",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/estados/tomate-verde-jitomate-vanguardia-alza-precios-mexico-20261216-849243.html",
+  "category": "Economía",
+  "date": "2026-12-16 01:05",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/16/6b22373007349.jpeg"
+ },
+ {
+  "title": "Ejecutan a balazos a Oswaldo Castañeda, precandidato de Somos en Morelos; responsables se dan a la fuga",
+  "summary": "​La escena del crimen quedó bajo resguardo de las fuerzas de seguridad en espera de los peritos y agentes de investigación de la Fiscalía General del Estado",
+  "source": "El Universal",
+  "url": "https://www.eluniversal.com.mx/estados/ejecutan-a-balazos-a-oswaldo-castaneda-precandidato-de-somos-en-morelos-responsables-se-dan-a-la-fuga/",
+  "category": "Seguridad",
+  "date": "2026-12-16 00:44",
+  "image": "https://www.eluniversal.com.mx/resizer/v2/EWRIWWYKDZHG3MQ6DRLDCLQ6WI.jpg?auth=899cdb666b16c5263e00c48a02e5f99f890afbe72154e3574042d8c642ea923c&smart=true&width=500"
+ },
+ {
+  "title": "Entre disfraces y funciones agotadas, así se vivió el estreno de \"Avengers: Doomsday\" en la CDMX",
+  "summary": "Fans gastaron más de mil pesos en confeccionar sus mejores atuendos para el evento",
+  "source": "El Universal",
+  "url": "https://www.eluniversal.com.mx/espectaculos/entre-disfraces-y-funciones-agotadas-asi-se-vivio-el-estreno-de-avengers-doomsday-en-la-cdmx/",
+  "category": "Estados",
+  "date": "2026-12-16 00:42",
+  "image": "https://www.eluniversal.com.mx/resizer/v2/F7JV35HNJREBZFZVB75K7DJBFQ.jpg?auth=fbd06687f2df52bbf33c46a76438eabb74b7b75af64767ebe6a7c53408cae64a&smart=true&width=500"
+ },
+ {
+  "title": "Crudo: Pemex casi triplica a octubre la producción cuyo destino no aclara",
+  "summary": "La diferencia entre los hidrocarburos producidos y lo que se refinó y vendió pasó de 46,119 a 118,353 barriles diarios durante los primeros 10 meses del año; de acuerdo con el Observatorio Ciudadano de la Energía la divergencia es reflejo de una medición deficiente de la producción y/o de robo de producto.",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/empresas/crudo-pemex-triplica-octubre-produccion-cuyo-destino-aclara-20261216-849241.html",
+  "category": "Economía",
+  "date": "2026-12-16 00:35",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/16/6b2230339966c.jpeg"
+ },
+ {
   "title": "Asesinan a balazos a Oswaldo Castañeda, precandidato de Somos a la alcaldía de Puente de Ixtla, Morelos",
   "summary": "En el 2019 protagonizó un escándalo luego de que una de sus propiedades fuera relacionada con la organización criminal de Los Rojos",
   "source": "Infobae México",
@@ -7,21 +169,30 @@ window.MEXICO_INFORMA_NEWS = [
   "category": "Estados",
   "date": "2026-12-16 00:34",
   "image": "https://www.infobae.com/resizer/v2/YBUQY7MPTZEU3MJTK62K7VEZCU.jpg?auth=89ad5d49783aba151eb82d0f74334b3e81d6ddf28207edbf27c7669c1355409c&smart=true&width=1920&height=1080",
+  "resumen": "La noche del martes 15 de diciembre terminó en tragedia en Tilzapotla, al surponiente de Morelos. Oswaldo Castañeda Barrera, coordinador del partido Somos en Puente de Ixtla y aspirante a la candidatura a la presidencia municipal, fue asesinado a balazos cuando salía de un partido de futbol. Había asistido a la final de un torneo femenil en el campo de la colonia Santana y, según reportes de medios locales, los agresores dispararon desde motocicletas y huyeron. No se reportaron otras personas heridas. El contraste es brutal: apenas horas antes, Castañeda había anunciado en sus redes sociales que este miércoles rifaría una motocicleta como parte de sus actividades proselitistas. Una jornada de campaña en una cancha se convirtió así en una escena del crimen.\n\nLa Fiscalía General del Estado de Morelos confirmó el homicidio e informó que personal del Ministerio Público de la Fiscalía Regional Sur Poniente, de la Agencia de Investigación Criminal y de la Coordinación de Servicios Periciales realizó las primeras intervenciones y el levantamiento legal del cuerpo en la colonia Santana. La institución señaló que se llevan a cabo las indagatorias iniciales para esclarecer los hechos y deslindar responsabilidades, y reiteró su compromiso de agotar todas las líneas de investigación hasta dar con los responsables. Hasta el momento no se ha informado oficialmente sobre el posible móvil; sin embargo, información extraoficial apunta a que presuntamente ya había recibido amenazas para que se retirara de la contienda, un dato que, de confirmarse, pondría el asesinato directamente en el terreno de la violencia política. El Comité Nacional de Somos expresó su más enérgica condena, exigió a la presidenta Claudia Sheinbaum Pardo el esclarecimiento del caso y garantías para que cualquier persona, en cualquier lugar del país y desde cualquier partido, pueda ejercer sus derechos políticos con libertad. También demandó acciones inmediatas, una investigación seria y cero impunidad, con un mensaje que resumió el hartazgo: basta ya de tanta violencia política. Al cierre, manifestó su solidaridad y pésame a familiares, amigos y compañeros.\n\nDetrás del aspirante había una trayectoria pública larga y polémica. Castañeda Barrera fue delegado de la Secretaría de Desarrollo Social en Morelos entre 2006 y 2012, durante la administración del entonces gobernador Marco Adame Castillo y la presidencia de Felipe Calderón, ambos del Partido Acción Nacional. Esa etapa no quedó libre de controversias: en 2011, la Secretaría de la Contraloría lo inhabilitó por cinco años del servicio público tras detectar transferencias no autorizadas a una empresa de construcción para el programa de pisos firmes durante su gestión. Las obras carecían de actas de entrega y, en algunos casos, los domicilios señalados ni siquiera existían. Él reconoció fallas administrativas, pero rechazó que la sanción obedeciera a corrupción.\n\nEl episodio más delicado llegó en febrero de 2019, cuando la Fiscalía de Morelos cateó a las 3:30 de la madrugada el rancho La Palma, de su propiedad, en la carretera Mazatepec-Puente de Ixtla. La diligencia se derivó de labores de inteligencia que vinculaban el inmueble con reuniones de autoridades municipales con Santiago Mazarí, conocido como El Carrete, líder de la célula criminal Los Rojos y principal operador del trasiego de drogas en la región sur del estado. En el operativo se hallaron 150 gramos de marihuana. Castañeda aseguró entonces que la droga había sido sembrada, denunció que los elementos nunca mostraron la orden de cateo, negó cualquier nexo con organizaciones criminales y presentó una queja ante la Comisión de Derechos Humanos de Morelos. En junio de 2021 reapareció como coordinador de campaña del candidato de Movimiento Ciudadano a la presidencia municipal de Puente de Ixtla, Rubén Morales Ozaeta, y tras la derrota ante la candidata de Morena encabezó la impugnación de los resultados. En los días previos a su muerte también había interpuesto quejas ante autoridades federales, en representación de ciudadanos, por las tarifas y el servicio de Pullman de Morelos. Su asesinato deja preguntas abiertas sobre el móvil y los responsables, y vuelve a poner sobre la mesa una exigencia elemental: que competir por un cargo de elección popular no cueste la vida.",
   "title_en": "Oswaldo Castañeda, Repository of We to the mayor's office of Puente de Ixtla, Morelos",
-  "summary_en": "In 2019 she starved a scandal after one of her properties was related to the crime organisation of Los Rojos",
-  "resumen": "La noche del martes 15 de diciembre terminó en tragedia en Tilzapotla, al surponiente de Morelos. Oswaldo Castañeda Barrera, coordinador del partido Somos en Puente de Ixtla y aspirante a la candidatura a la presidencia municipal, fue asesinado a balazos cuando salía de un partido de futbol. Había asistido a la final de un torneo femenil en el campo de la colonia Santana y, según reportes de medios locales, los agresores dispararon desde motocicletas y huyeron. No se reportaron otras personas heridas. El contraste es brutal: apenas horas antes, Castañeda había anunciado en sus redes sociales que este miércoles rifaría una motocicleta como parte de sus actividades proselitistas. Una jornada de campaña en una cancha se convirtió así en una escena del crimen.\n\nLa Fiscalía General del Estado de Morelos confirmó el homicidio e informó que personal del Ministerio Público de la Fiscalía Regional Sur Poniente, de la Agencia de Investigación Criminal y de la Coordinación de Servicios Periciales realizó las primeras intervenciones y el levantamiento legal del cuerpo en la colonia Santana. La institución señaló que se llevan a cabo las indagatorias iniciales para esclarecer los hechos y deslindar responsabilidades, y reiteró su compromiso de agotar todas las líneas de investigación hasta dar con los responsables. Hasta el momento no se ha informado oficialmente sobre el posible móvil; sin embargo, información extraoficial apunta a que presuntamente ya había recibido amenazas para que se retirara de la contienda, un dato que, de confirmarse, pondría el asesinato directamente en el terreno de la violencia política. El Comité Nacional de Somos expresó su más enérgica condena, exigió a la presidenta Claudia Sheinbaum Pardo el esclarecimiento del caso y garantías para que cualquier persona, en cualquier lugar del país y desde cualquier partido, pueda ejercer sus derechos políticos con libertad. También demandó acciones inmediatas, una investigación seria y cero impunidad, con un mensaje que resumió el hartazgo: basta ya de tanta violencia política. Al cierre, manifestó su solidaridad y pésame a familiares, amigos y compañeros.\n\nDetrás del aspirante había una trayectoria pública larga y polémica. Castañeda Barrera fue delegado de la Secretaría de Desarrollo Social en Morelos entre 2006 y 2012, durante la administración del entonces gobernador Marco Adame Castillo y la presidencia de Felipe Calderón, ambos del Partido Acción Nacional. Esa etapa no quedó libre de controversias: en 2011, la Secretaría de la Contraloría lo inhabilitó por cinco años del servicio público tras detectar transferencias no autorizadas a una empresa de construcción para el programa de pisos firmes durante su gestión. Las obras carecían de actas de entrega y, en algunos casos, los domicilios señalados ni siquiera existían. Él reconoció fallas administrativas, pero rechazó que la sanción obedeciera a corrupción.\n\nEl episodio más delicado llegó en febrero de 2019, cuando la Fiscalía de Morelos cateó a las 3:30 de la madrugada el rancho La Palma, de su propiedad, en la carretera Mazatepec-Puente de Ixtla. La diligencia se derivó de labores de inteligencia que vinculaban el inmueble con reuniones de autoridades municipales con Santiago Mazarí, conocido como El Carrete, líder de la célula criminal Los Rojos y principal operador del trasiego de drogas en la región sur del estado. En el operativo se hallaron 150 gramos de marihuana. Castañeda aseguró entonces que la droga había sido sembrada, denunció que los elementos nunca mostraron la orden de cateo, negó cualquier nexo con organizaciones criminales y presentó una queja ante la Comisión de Derechos Humanos de Morelos. En junio de 2021 reapareció como coordinador de campaña del candidato de Movimiento Ciudadano a la presidencia municipal de Puente de Ixtla, Rubén Morales Ozaeta, y tras la derrota ante la candidata de Morena encabezó la impugnación de los resultados. En los días previos a su muerte también había interpuesto quejas ante autoridades federales, en representación de ciudadanos, por las tarifas y el servicio de Pullman de Morelos. Su asesinato deja preguntas abiertas sobre el móvil y los responsables, y vuelve a poner sobre la mesa una exigencia elemental: que competir por un cargo de elección popular no cueste la vida."
+  "summary_en": "In 2019 she starved a scandal after one of her properties was related to the crime organisation of Los Rojos"
  },
  {
-  "title": "Congreso de CDMX aprueba Presupuesto de Egresos 2027; gasto neto asciende a 325 mil 920 mdp",
+  "title": "Ley de rentas, CDMX; golpe a propiedad privada",
+  "summary": "Hasta la tarde de este 15 de diciembre, todo apuntaba a que inexorablemente sería aprobada la polémica Ley de Rentas para la Ciudad de México.",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/opinion/ley-rentas-cdmx-golpe-propiedad-privada-20261216-849240.html",
+  "category": "Estados",
+  "date": "2026-12-16 00:33",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/05/15/6825868672b6c.png"
+ },
+ {
+  "title": "Por mayoría, Congreso de CDMX aprueba el Presupuesto 2027; gasto asciende a 325 mil 920 mdp",
   "summary": "La presidenta de la Comisión de Presupuesto, Valentina Batres, detalló que se invertirán más de 150 mil mdp para el desarrollo social",
   "source": "El Universal",
   "url": "https://www.eluniversal.com.mx/metropoli/congreso-de-cdmx-aprueba-presupuesto-de-egresos-2027-gasto-neto-asciende-a-325-mil-920-mdp/",
   "category": "Estados",
   "date": "2026-12-16 00:32",
   "image": "https://www.eluniversal.com.mx/resizer/v2/K6Z6SNJIRBHD5IGW2D5SBIZB4E.jpg?auth=8cdcd79b77d06fa423b15b08496f7f75a5ecad6790c25b1b68281fdb069b63c8&smart=true&width=500",
+  "resumen": "La Ciudad de México ya tiene definido, al menos en el papel, cuánto podrá gastar durante 2027. El Congreso capitalino aprobó el Presupuesto de Egresos para ese año, con un gasto neto que asciende a 325 mil 920 millones de pesos, una cifra que marca el tamaño de la apuesta pública para atender las necesidades de una de las ciudades más grandes y complejas del país. No se trata de un trámite menor ni de un número abstracto para especialistas: detrás de ese monto están, en términos generales, los servicios que la gente usa todos los días, las obras que se prometen, los programas que se sostienen y también las prioridades que quedan fuera cuando el dinero no alcanza para todo. Cada peso aprobado representa una decisión sobre qué se atiende primero, qué puede esperar y qué rumbo quiere tomar el gobierno de la capital en el año que viene.\n\nUno de los datos que más llamó la atención durante la discusión fue el peso del desarrollo social. La presidenta de la Comisión de Presupuesto, Valentina Batres, detalló que se invertirán más de 150 mil millones de pesos en ese rubro. Puesto en perspectiva, hablamos de más de 46 de cada 100 pesos del gasto neto total, es decir, casi la mitad del presupuesto. Es una proporción que, por sí sola, envía un mensaje político claro sobre dónde se quiere poner el acento. En términos generales, el desarrollo social suele agrupar acciones orientadas a mejorar las condiciones de vida de la población, especialmente de quienes enfrentan mayores carencias, aunque el alcance concreto de cada programa, sus reglas y sus beneficiarios dependen de cómo se ejerza finalmente el recurso y de la información que las autoridades hagan pública durante el año.\n\nPara entender por qué una aprobación así importa, conviene recordar qué es un presupuesto de egresos. En general, es el instrumento legal que autoriza cuánto puede gastar un gobierno, en qué grandes rubros y bajo qué reglas. No es dinero que aparezca de la nada: normalmente se sostiene con los ingresos que la ciudad espera recaudar y recibir, y su discusión en un congreso local forma parte del equilibrio entre el poder ejecutivo, que propone y ejerce, y el legislativo, que revisa, debate y aprueba. La Comisión de Presupuesto cumple, en ese proceso, un papel central de análisis y dictamen antes de que el pleno tome la decisión final. Por eso, cuando se anuncia una cifra como los 325 mil 920 millones de pesos, lo relevante no es solo el total, sino también la distribución interna, los criterios que la justifican y los mecanismos de seguimiento que permitirán saber si lo aprobado se convierte en resultados visibles para la ciudadanía.\n\nLa capital enfrenta, como contexto general, desafíos cotidianos que cualquier presupuesto debe mirar de frente: movilidad, agua, seguridad, salud, educación, mantenimiento urbano y atención a las alcaldías, entre muchos otros frentes que compiten por recursos limitados. No todos pueden recibir lo mismo ni al mismo tiempo, y ahí está el corazón de la discusión presupuestal: priorizar. Un énfasis fuerte en desarrollo social puede leerse como una apuesta por atender primero a las personas y reducir desigualdades, pero también abre preguntas legítimas sobre el equilibrio con la infraestructura, los servicios públicos y la capacidad operativa de las instituciones encargadas de gastar bien y a tiempo. Aprobar el presupuesto es solo el primer paso; el verdadero examen llega con la ejecución, la transparencia y la rendición de cuentas. Será durante 2027 cuando se pueda comprobar si los más de 150 mil millones destinados al desarrollo social y el resto del gasto neto se traducen en mejoras concretas en la vida diaria de quienes habitan la ciudad, o si se quedan en una cifra grande anunciada entre debates legislativos.",
   "title_en": "CDMX Congress approves Performance Budget 2027, net expenditure amounting to 325 thousand 920 mdp",
-  "summary_en": "The president of the Budget Committee, Valentina Batres, detailed that more than 150 million mdp will be invested for social development",
-  "resumen": "La Ciudad de México ya tiene definido, al menos en el papel, cuánto podrá gastar durante 2027. El Congreso capitalino aprobó el Presupuesto de Egresos para ese año, con un gasto neto que asciende a 325 mil 920 millones de pesos, una cifra que marca el tamaño de la apuesta pública para atender las necesidades de una de las ciudades más grandes y complejas del país. No se trata de un trámite menor ni de un número abstracto para especialistas: detrás de ese monto están, en términos generales, los servicios que la gente usa todos los días, las obras que se prometen, los programas que se sostienen y también las prioridades que quedan fuera cuando el dinero no alcanza para todo. Cada peso aprobado representa una decisión sobre qué se atiende primero, qué puede esperar y qué rumbo quiere tomar el gobierno de la capital en el año que viene.\n\nUno de los datos que más llamó la atención durante la discusión fue el peso del desarrollo social. La presidenta de la Comisión de Presupuesto, Valentina Batres, detalló que se invertirán más de 150 mil millones de pesos en ese rubro. Puesto en perspectiva, hablamos de más de 46 de cada 100 pesos del gasto neto total, es decir, casi la mitad del presupuesto. Es una proporción que, por sí sola, envía un mensaje político claro sobre dónde se quiere poner el acento. En términos generales, el desarrollo social suele agrupar acciones orientadas a mejorar las condiciones de vida de la población, especialmente de quienes enfrentan mayores carencias, aunque el alcance concreto de cada programa, sus reglas y sus beneficiarios dependen de cómo se ejerza finalmente el recurso y de la información que las autoridades hagan pública durante el año.\n\nPara entender por qué una aprobación así importa, conviene recordar qué es un presupuesto de egresos. En general, es el instrumento legal que autoriza cuánto puede gastar un gobierno, en qué grandes rubros y bajo qué reglas. No es dinero que aparezca de la nada: normalmente se sostiene con los ingresos que la ciudad espera recaudar y recibir, y su discusión en un congreso local forma parte del equilibrio entre el poder ejecutivo, que propone y ejerce, y el legislativo, que revisa, debate y aprueba. La Comisión de Presupuesto cumple, en ese proceso, un papel central de análisis y dictamen antes de que el pleno tome la decisión final. Por eso, cuando se anuncia una cifra como los 325 mil 920 millones de pesos, lo relevante no es solo el total, sino también la distribución interna, los criterios que la justifican y los mecanismos de seguimiento que permitirán saber si lo aprobado se convierte en resultados visibles para la ciudadanía.\n\nLa capital enfrenta, como contexto general, desafíos cotidianos que cualquier presupuesto debe mirar de frente: movilidad, agua, seguridad, salud, educación, mantenimiento urbano y atención a las alcaldías, entre muchos otros frentes que compiten por recursos limitados. No todos pueden recibir lo mismo ni al mismo tiempo, y ahí está el corazón de la discusión presupuestal: priorizar. Un énfasis fuerte en desarrollo social puede leerse como una apuesta por atender primero a las personas y reducir desigualdades, pero también abre preguntas legítimas sobre el equilibrio con la infraestructura, los servicios públicos y la capacidad operativa de las instituciones encargadas de gastar bien y a tiempo. Aprobar el presupuesto es solo el primer paso; el verdadero examen llega con la ejecución, la transparencia y la rendición de cuentas. Será durante 2027 cuando se pueda comprobar si los más de 150 mil millones destinados al desarrollo social y el resto del gasto neto se traducen en mejoras concretas en la vida diaria de quienes habitan la ciudad, o si se quedan en una cifra grande anunciada entre debates legislativos."
+  "summary_en": "The president of the Budget Committee, Valentina Batres, detailed that more than 150 million mdp will be invested for social development"
  },
  {
   "title": "Chiapas registra sismo de 5.3 de intensidad en Pijijiapan",
@@ -31,9 +202,27 @@ window.MEXICO_INFORMA_NEWS = [
   "category": "Estados",
   "date": "2026-12-16 00:31",
   "image": "https://www.infobae.com/resizer/v2/FRALXZ6MDFAQZBY4IKR3FB6TBY.jpg?auth=aaed1e58cab45d918e75e9c68d26d5d0d989f04b6e71d2cc696a2ff6195049fa&smart=true&width=1920&height=1080",
+  "resumen": "La tierra se movió en Chiapas: un sismo de magnitud 5.3 se registró en Pijijiapan y el Servicio Sismológico Nacional difundió en tiempo real los datos del movimiento telúrico para que la población siga la información oficial.",
   "title_en": "Chiapas Record Retirement of 5.3 Intensified at Pijiapan",
-  "summary_en": "The National Sismological Service reported in real time all information related to this movement",
-  "resumen": "La tierra se movió en Chiapas: un sismo de magnitud 5.3 se registró en Pijijiapan y el Servicio Sismológico Nacional difundió en tiempo real los datos del movimiento telúrico para que la población siga la información oficial."
+  "summary_en": "The National Sismological Service reported in real time all information related to this movement"
+ },
+ {
+  "title": "Morena propone reformas al comercio electrónico",
+  "summary": "La semana pasada, el diputado de Morena, Ricardo Monreal, presentó una iniciativa para adicionar diversas disposiciones a la Ley Federal de Protección al Consumidor (LFPC), en materia de transparencia de precios en plataformas digitales. A diferencia de muchas de las iniciativas que suelen presentar los legisladores de Morena, en esta ocasión, y para mi…",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/opinion/morena-propone-reformas-comercio-electronico-20261216-849237.html",
+  "category": "Economía",
+  "date": "2026-12-16 00:30",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/06/10/68489d6353f38.png"
+ },
+ {
+  "title": "Atención: está cayendo el valor de los bancos",
+  "summary": "Los bancos están en una situación delicada y no me refiero solamente a los de Estados Unidos, sino también a los de México.",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/opinion/atencion-cayendo-valor-bancos-20261216-849236.html",
+  "category": "Economía",
+  "date": "2026-12-16 00:28",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/02/23/699caac9a63a2.png"
  },
  {
   "title": "Detienen a Silem ‘N’, exvocero de La Luz del Mundo ligado a Naasón Joaquín, en Veracruz: Es buscado por EU",
@@ -43,9 +232,9 @@ window.MEXICO_INFORMA_NEWS = [
   "category": "Estados",
   "date": "2026-12-16 00:20",
   "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/nLxNnslXxY_dW7JzzVM2Af_kjuk=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/RGPYYMAGGVHPLCF7MPJJNOQ4X4.jpeg",
+  "resumen": "Durante años fue una de las voces que salían a dar la cara cuando La Luz del Mundo quedaba bajo el escrutinio público, el hombre que defendía en público a Naasón Joaquín García y que negaba las acusaciones de explotación que pesaban sobre el líder religioso. Esa etapa de vocero y apoderado legal de la iglesia, y también de exregidor de Xalapa, quedó ahora en segundo plano frente a una escena muy distinta: Silem ‘N’ fue detenido en Xalapa, Veracruz, porque sobre él pesa una orden de aprehensión internacional por crimen organizado y una ficha roja de Interpol, el mecanismo con el que se le buscaba fuera de México. La captura no es un episodio aislado ni una simple diligencia local, porque detrás de ella aparece el nombre que ha marcado buena parte de su trayectoria pública, el de Naasón Joaquín, con quien se le señala estrechamente ligado. Ya no se trata solo de declaraciones y negativas, sino de un operativo policial y de una posible extradición que él ha buscado evitar desde hace meses.\n\nDe acuerdo con el informe de la detención, todo ocurrió a las 16:15 horas del martes 15 de diciembre en la colonia Rubí Ánimas, en Xalapa. El operativo fue encabezado por elementos de la Policía Estatal de Veracruz y, por ahora, se desconoce qué pasará con él. Esa incertidumbre tiene una explicación concreta: desde septiembre del año pasado, Silem ‘N’ promovió un amparo contra una posible extradición a Estados Unidos, de modo que su situación no se resuelve únicamente con la aprehensión. La ficha roja y la orden internacional explican por qué era buscado, pero el amparo abre un frente jurídico que puede influir en los tiempos y en el destino inmediato del detenido. Se espera que en los próximos días se celebre su audiencia y que ahí se le impute o se den instrucciones para su extradición, un paso que definirá si el proceso sigue en México o si avanza hacia el reclamo de Estados Unidos.\n\nEl fondo de las acusaciones es grave y conviene leerlo con precisión, sin convertir señalamientos en sentencias. Documentos de la Corte del Distrito Sur de Nueva York apuntan a que Silem ‘N’, como abogado de La Luz del Mundo y defensor de Naasón Joaquín, está señalado por conspiración de crimen organizado. También estaría señalado de destruir pruebas e impedir que víctimas de abusos sexuales de apóstoles de La Luz del Mundo hablaran con las autoridades, además de presionar a las víctimas para que firmaran declaraciones falsas en las que se negaban los abusos y se afirmaba que las personas que sufrieron abuso sexual mentían. Ese punto es especialmente delicado, porque habla de una presunta intervención directa sobre testimonios. En la lógica de la acusación, su papel como jefe de relaciones públicas de la iglesia no habría sido únicamente comunicativo, sino parte de una estructura orientada a proteger a la organización y a su líder frente a investigaciones y denuncias.\n\nSegún la acusación de Estados Unidos, él, junto con Naasón Joaquín García y otros integrantes de La Luz del Mundo, se dedicaban, entre otras actividades, al tráfico sexual, a incitar a niños y adultos a viajar y participar en actos sexuales ilícitos, a la producción, recepción, distribución y posesión de pornografía infantil, al trabajo forzoso, a la estructuración de dinero, al contrabando de grandes cantidades de dinero y a la obstrucción de la justicia. Son cargos descritos como de máxima gravedad y que colocan a Silem ‘N’ en una posición muy distinta a la del portavoz que durante años rechazó las acusaciones contra Naasón. Ahora importa qué decidirá la audiencia próxima y qué peso tendrá el amparo. Por lo pronto, el defensor público ya no habla desde un micrófono: enfrenta, detenido, el reclamo internacional que buscaba frenar.",
   "title_en": "They stop Silem 'N', an Exvocer of The Light of the World linked to Naason Joaquín, at Veracruz: It's sought by the US",
-  "summary_en": "Silem 'N' was an advocate of the accusations against Naason Joaquín, leader of The light of the world. He's been under detention and for months his aim has been to avoid his extradition to the US.",
-  "resumen": "Durante años fue una de las voces que salían a dar la cara cuando La Luz del Mundo quedaba bajo el escrutinio público, el hombre que defendía en público a Naasón Joaquín García y que negaba las acusaciones de explotación que pesaban sobre el líder religioso. Esa etapa de vocero y apoderado legal de la iglesia, y también de exregidor de Xalapa, quedó ahora en segundo plano frente a una escena muy distinta: Silem ‘N’ fue detenido en Xalapa, Veracruz, porque sobre él pesa una orden de aprehensión internacional por crimen organizado y una ficha roja de Interpol, el mecanismo con el que se le buscaba fuera de México. La captura no es un episodio aislado ni una simple diligencia local, porque detrás de ella aparece el nombre que ha marcado buena parte de su trayectoria pública, el de Naasón Joaquín, con quien se le señala estrechamente ligado. Ya no se trata solo de declaraciones y negativas, sino de un operativo policial y de una posible extradición que él ha buscado evitar desde hace meses.\n\nDe acuerdo con el informe de la detención, todo ocurrió a las 16:15 horas del martes 15 de diciembre en la colonia Rubí Ánimas, en Xalapa. El operativo fue encabezado por elementos de la Policía Estatal de Veracruz y, por ahora, se desconoce qué pasará con él. Esa incertidumbre tiene una explicación concreta: desde septiembre del año pasado, Silem ‘N’ promovió un amparo contra una posible extradición a Estados Unidos, de modo que su situación no se resuelve únicamente con la aprehensión. La ficha roja y la orden internacional explican por qué era buscado, pero el amparo abre un frente jurídico que puede influir en los tiempos y en el destino inmediato del detenido. Se espera que en los próximos días se celebre su audiencia y que ahí se le impute o se den instrucciones para su extradición, un paso que definirá si el proceso sigue en México o si avanza hacia el reclamo de Estados Unidos.\n\nEl fondo de las acusaciones es grave y conviene leerlo con precisión, sin convertir señalamientos en sentencias. Documentos de la Corte del Distrito Sur de Nueva York apuntan a que Silem ‘N’, como abogado de La Luz del Mundo y defensor de Naasón Joaquín, está señalado por conspiración de crimen organizado. También estaría señalado de destruir pruebas e impedir que víctimas de abusos sexuales de apóstoles de La Luz del Mundo hablaran con las autoridades, además de presionar a las víctimas para que firmaran declaraciones falsas en las que se negaban los abusos y se afirmaba que las personas que sufrieron abuso sexual mentían. Ese punto es especialmente delicado, porque habla de una presunta intervención directa sobre testimonios. En la lógica de la acusación, su papel como jefe de relaciones públicas de la iglesia no habría sido únicamente comunicativo, sino parte de una estructura orientada a proteger a la organización y a su líder frente a investigaciones y denuncias.\n\nSegún la acusación de Estados Unidos, él, junto con Naasón Joaquín García y otros integrantes de La Luz del Mundo, se dedicaban, entre otras actividades, al tráfico sexual, a incitar a niños y adultos a viajar y participar en actos sexuales ilícitos, a la producción, recepción, distribución y posesión de pornografía infantil, al trabajo forzoso, a la estructuración de dinero, al contrabando de grandes cantidades de dinero y a la obstrucción de la justicia. Son cargos descritos como de máxima gravedad y que colocan a Silem ‘N’ en una posición muy distinta a la del portavoz que durante años rechazó las acusaciones contra Naasón. Ahora importa qué decidirá la audiencia próxima y qué peso tendrá el amparo. Por lo pronto, el defensor público ya no habla desde un micrófono: enfrenta, detenido, el reclamo internacional que buscaba frenar."
+  "summary_en": "Silem 'N' was an advocate of the accusations against Naason Joaquín, leader of The light of the world. He's been under detention and for months his aim has been to avoid his extradition to the US."
  },
  {
   "title": "Edomex registra más de 4 mil casos de neumonía en menores de 10 años: 83% son niños de menos de cinco",
@@ -55,9 +244,9 @@ window.MEXICO_INFORMA_NEWS = [
   "category": "Salud",
   "date": "2026-12-16 00:17",
   "image": "https://www.infobae.com/resizer/v2/VQWIXIYWIFD5LIY4TNAQZR2BWA.jpg?auth=4d347f8b1351d757078ae88ae501c6978825c8c4bf187caefbfcbde7b868fae8&smart=true&width=1920&height=1080",
+  "resumen": "El frío de diciembre también se refleja en la preocupación de madres, padres y cuidadores ante una tos o una fiebre en un niño pequeño. En el Estado de México se registraron 4 mil 257 casos de neumonía y bronconeumonía en menores de 10 años, una cifra que por sí sola ya obliga a poner atención, pero que se vuelve todavía más elocuente al mirar la edad de los pacientes: 3 mil 557 corresponden a niñas y niños menores de cinco años, es decir, el 83.6 por ciento del total. Prácticamente ocho de cada 10 diagnósticos están en el grupo más chico, donde una infección puede avanzar hacia complicaciones si no recibe atención oportuna. Ante el incremento de los riesgos durante la temporada invernal, las autoridades estatales hicieron un llamado a reforzar la prevención y a llevar a los menores a revisiones médicas, no solo cuando ya están enfermos, sino también como parte del cuidado cotidiano.\n\nLos datos provienen del Sistema Único de Información para la Vigilancia Epidemiológica, con corte a la semana epidemiológica 47 de 2026, y fueron compartidos por la Secretaría de Salud del Estado de México para reducir la morbilidad y la mortalidad infantil en los meses de bajas temperaturas. La concentración en menores de cinco años es un foco principal, porque en esa etapa las infecciones pueden evolucionar si se dejan pasar. La recomendación central es aprovechar el servicio gratuito de control del niño sano, disponible en las unidades médicas de primer nivel de atención del sector salud estatal, donde se puede vigilar el crecimiento y el desarrollo, evaluar el estado general de salud, identificar factores de riesgo y verificar que las vacunas estén completas conforme a la edad. El mensaje fue difundido en el marco del sexto Coloquio Estatal de la Estrategia en Salud para Abatir la Morbilidad y la Mortalidad Infantil, denominado “Que nunca les falte el aire, que la neumonía no apague sus sueños”.\n\nEspecialistas en pediatría subrayaron que la prevención comienza desde el nacimiento, con vigilancia periódica y vacunación. Advirtieron que el nacimiento prematuro, la desnutrición, la exposición al humo del tabaco y algunas enfermedades que afectan las defensas pueden aumentar las complicaciones. Pidieron buscar atención inmediata si el menor se deteriora, deja de beber líquidos o alimentarse, tiene fiebre persistente por más de tres días o de difícil control, registra salida de líquido por el oído o no mejora. También insistieron en evitar la automedicación y los remedios caseros que retrasen una valoración profesional. Completar el esquema de vacunación es una barrera clave: la neumocócica conjugada se aplica a los dos, cuatro y 12 meses; la hexavalente acelular corresponde a los dos, cuatro, seis y 18 meses; y también están las vacunas contra influenza, COVID-19, difteria, tos ferina y tétanos, así como la triple viral, conforme a la edad y al esquema nacional. A ello se suma la vacunación materna contra el virus sincicial respiratorio, recomendada entre las semanas 32 y 36 de gestación para proteger a los bebés en sus primeros meses de vida.\n\nLa ruta práctica quedó detallada: al menos cuatro consultas en los primeros 28 días de vida, seis revisiones adicionales en el primer año, consultas semestrales entre los dos y cuatro años y una valoración adicional a los cinco, aunque la frecuencia puede aumentar según cada paciente. El control del niño sano es gratuito en unidades de primer nivel, según su cartera de servicios y criterios de atención; en vacaciones decembrinas conviene consultar días y horarios en cada centro de salud y llevar la Cartilla Nacional de Salud. Ante cualquier signo de alarma, hay que trasladar de inmediato al menor a urgencias de hospitales del IMSS-Bienestar o de la institución correspondiente, con atención las 24 horas, sin esperar a que empeore. Con más de 4 mil casos, la vigilancia, la vacunación y la atención temprana son las herramientas principales para que el invierno no se traduzca en más niños luchando por respirar.",
   "title_en": "Edomex has more than 4 000 cases of pneumonia with children under 10: 83% are children under 5",
-  "summary_en": "Health authorities call for complete vaccination schemes and free medical checks with low temperatures",
-  "resumen": "El frío de diciembre también se refleja en la preocupación de madres, padres y cuidadores ante una tos o una fiebre en un niño pequeño. En el Estado de México se registraron 4 mil 257 casos de neumonía y bronconeumonía en menores de 10 años, una cifra que por sí sola ya obliga a poner atención, pero que se vuelve todavía más elocuente al mirar la edad de los pacientes: 3 mil 557 corresponden a niñas y niños menores de cinco años, es decir, el 83.6 por ciento del total. Prácticamente ocho de cada 10 diagnósticos están en el grupo más chico, donde una infección puede avanzar hacia complicaciones si no recibe atención oportuna. Ante el incremento de los riesgos durante la temporada invernal, las autoridades estatales hicieron un llamado a reforzar la prevención y a llevar a los menores a revisiones médicas, no solo cuando ya están enfermos, sino también como parte del cuidado cotidiano.\n\nLos datos provienen del Sistema Único de Información para la Vigilancia Epidemiológica, con corte a la semana epidemiológica 47 de 2026, y fueron compartidos por la Secretaría de Salud del Estado de México para reducir la morbilidad y la mortalidad infantil en los meses de bajas temperaturas. La concentración en menores de cinco años es un foco principal, porque en esa etapa las infecciones pueden evolucionar si se dejan pasar. La recomendación central es aprovechar el servicio gratuito de control del niño sano, disponible en las unidades médicas de primer nivel de atención del sector salud estatal, donde se puede vigilar el crecimiento y el desarrollo, evaluar el estado general de salud, identificar factores de riesgo y verificar que las vacunas estén completas conforme a la edad. El mensaje fue difundido en el marco del sexto Coloquio Estatal de la Estrategia en Salud para Abatir la Morbilidad y la Mortalidad Infantil, denominado “Que nunca les falte el aire, que la neumonía no apague sus sueños”.\n\nEspecialistas en pediatría subrayaron que la prevención comienza desde el nacimiento, con vigilancia periódica y vacunación. Advirtieron que el nacimiento prematuro, la desnutrición, la exposición al humo del tabaco y algunas enfermedades que afectan las defensas pueden aumentar las complicaciones. Pidieron buscar atención inmediata si el menor se deteriora, deja de beber líquidos o alimentarse, tiene fiebre persistente por más de tres días o de difícil control, registra salida de líquido por el oído o no mejora. También insistieron en evitar la automedicación y los remedios caseros que retrasen una valoración profesional. Completar el esquema de vacunación es una barrera clave: la neumocócica conjugada se aplica a los dos, cuatro y 12 meses; la hexavalente acelular corresponde a los dos, cuatro, seis y 18 meses; y también están las vacunas contra influenza, COVID-19, difteria, tos ferina y tétanos, así como la triple viral, conforme a la edad y al esquema nacional. A ello se suma la vacunación materna contra el virus sincicial respiratorio, recomendada entre las semanas 32 y 36 de gestación para proteger a los bebés en sus primeros meses de vida.\n\nLa ruta práctica quedó detallada: al menos cuatro consultas en los primeros 28 días de vida, seis revisiones adicionales en el primer año, consultas semestrales entre los dos y cuatro años y una valoración adicional a los cinco, aunque la frecuencia puede aumentar según cada paciente. El control del niño sano es gratuito en unidades de primer nivel, según su cartera de servicios y criterios de atención; en vacaciones decembrinas conviene consultar días y horarios en cada centro de salud y llevar la Cartilla Nacional de Salud. Ante cualquier signo de alarma, hay que trasladar de inmediato al menor a urgencias de hospitales del IMSS-Bienestar o de la institución correspondiente, con atención las 24 horas, sin esperar a que empeore. Con más de 4 mil casos, la vigilancia, la vacunación y la atención temprana son las herramientas principales para que el invierno no se traduzca en más niños luchando por respirar."
+  "summary_en": "Health authorities call for complete vaccination schemes and free medical checks with low temperatures"
  },
  {
   "title": "EN VIVO | Clima México hoy miércoles 16 de diciembre: frente frío 12 desata lluvias torrenciales heladas",
@@ -67,9 +256,9 @@ window.MEXICO_INFORMA_NEWS = [
   "category": "Medio Ambiente",
   "date": "2026-12-16 00:11",
   "image": "https://www.infobae.com/resizer/v2/PQEE3P2OHNDJLOIWIUPB2YYGVE.jpg?auth=533dadf245f11611118ee9c48475d30ea8fa8fc0dbee2c49443c8d1ed6135335&smart=true&width=1920&height=1080",
+  "resumen": "Prepárate para un miércoles pasado por agua y frío: el frente frío 12 trae lluvias torrenciales heladas a México, con actualizaciones, alertas y reportes en tiempo real sobre cómo evoluciona el clima en todo el país durante la jornada.",
   "title_en": "_",
-  "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country",
-  "resumen": "Prepárate para un miércoles pasado por agua y frío: el frente frío 12 trae lluvias torrenciales heladas a México, con actualizaciones, alertas y reportes en tiempo real sobre cómo evoluciona el clima en todo el país durante la jornada."
+  "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country"
  },
  {
   "title": "Temblor hoy en México: noticias actividad sísmica 16 de diciembre de 2026",
@@ -79,9 +268,9 @@ window.MEXICO_INFORMA_NEWS = [
   "category": "Nación",
   "date": "2026-12-16 00:05",
   "image": "https://www.infobae.com/resizer/v2/STQDGTFSXNETTP7W7OC5CLVX7M.png?auth=b6b9a3cb36fae2363555e5cfd82e9a79ee976627aa2a90b8ec97320dcf8394ab&smart=true&width=1408&height=768",
+  "resumen": "La actividad sísmica en México se sigue minuto a minuto este 16 de diciembre de 2026, con actualizaciones en vivo sobre los temblores registrados a lo largo y ancho del país para mantenerte informado oportunamente.",
   "title_en": "Today's earthquake in Mexico: news seismic activity December 16, 2026",
-  "summary_en": "Keep up with all updates about telepast movements throughout the country",
-  "resumen": "La actividad sísmica en México se sigue minuto a minuto este 16 de diciembre de 2026, con actualizaciones en vivo sobre los temblores registrados a lo largo y ancho del país para mantenerte informado oportunamente."
+  "summary_en": "Keep up with all updates about telepast movements throughout the country"
  },
  {
   "title": "Quién es Samuel Orlando García Mascorro, el padre del gobernador de Nuevo León, señalado por triangulación",
@@ -91,21 +280,9 @@ window.MEXICO_INFORMA_NEWS = [
   "category": "Estados",
   "date": "2026-12-15 23:58",
   "image": "https://www.infobae.com/resizer/v2/RXD5MSW7FJFIDJSO67V5VAMPCE.jpg?auth=4b87f5711b6645b9ea667f572dbfe60f116ae62413f095266ac66bf8b986b77f&smart=true&width=1920&height=1080",
+  "resumen": "El padre del gobernador de Nuevo León quedó bajo la lupa por presunta triangulación: la Auditoría Superior de la Federación rastreó 728 millones de pesos del erario estatal que habrían llegado a una de sus empresas.",
   "title_en": "Who is Samuel Orlando García Mascorro, the father of the Governor of Nuevo León, noted by triangulation",
-  "summary_en": "The Federation's Supreme Audit has found that 728 million pesos from the state's treasury reached one of its companies",
-  "resumen": "El padre del gobernador de Nuevo León quedó bajo la lupa por presunta triangulación: la Auditoría Superior de la Federación rastreó 728 millones de pesos del erario estatal que habrían llegado a una de sus empresas."
- },
- {
-  "title": "Piden ampliar licencias de maternidad y paternidad en México",
-  "summary": "El actual periodo para los padres es insuficiente",
-  "source": "Diario de Yucatán",
-  "url": "https://www.yucatan.com.mx/mexico/2026/12/15/piden-ampliar-licencias-de-maternidad-y-paternidad-en-mexico.html",
-  "category": "Estados",
-  "date": "2026-12-15 23:53",
-  "image": "",
-  "title_en": "They demand to extend maternity and paternity leave in Mexico",
-  "summary_en": "The current period for parents is insufficient",
-  "resumen": "En México crece el llamado a ampliar las licencias de maternidad y paternidad, porque el tiempo actual que tienen los padres se considera insuficiente para acompañar los primeros días de vida de sus hijas e hijos."
+  "summary_en": "The Federation's Supreme Audit has found that 728 million pesos from the state's treasury reached one of its companies"
  },
  {
   "title": "Colombia: aumentará 10.1% el salario mínimo",
@@ -115,9 +292,9 @@ window.MEXICO_INFORMA_NEWS = [
   "category": "Economía",
   "date": "2026-12-15 23:39",
   "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b22233b60bcc.jpeg",
+  "resumen": "Colombia ya acordó cuánto subirá su salario mínimo en 2027: el aumento será de 10.10 por ciento tras la mesa de concertación. Con ello, el ingreso básico mensual quedará en $1,927,746, equivalentes a 550.4 dólares.",
   "title_en": "Colombia: 10.1% increase minimum wage",
-  "summary_en": "Colombia currently has a 2027 minimum wage increase. Following an agreement reached at the meeting table, the increase will be 10.10%, bringing the monthly base salary to $1,927,746 ($550.4).",
-  "resumen": "Colombia ya acordó cuánto subirá su salario mínimo en 2027: el aumento será de 10.10 por ciento tras la mesa de concertación. Con ello, el ingreso básico mensual quedará en $1,927,746, equivalentes a 550.4 dólares."
+  "summary_en": "Colombia currently has a 2027 minimum wage increase. Following an agreement reached at the meeting table, the increase will be 10.10%, bringing the monthly base salary to $1,927,746 ($550.4)."
  },
  {
   "title": "Menores rendimientos moderarán flujos de capital hacia México: IIF",
@@ -127,9 +304,9 @@ window.MEXICO_INFORMA_NEWS = [
   "category": "Economía",
   "date": "2026-12-15 23:32",
   "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/09/30/6abde5f56e358.jpeg",
+  "resumen": "El dinero extranjero podría llegar con menos fuerza a México, advierte el IIF: menores rendimientos, la incertidumbre comercial con Estados Unidos y la fragilidad de las finanzas públicas encarecen atraer inversionistas al país.",
   "title_en": "Decreased returns will moderate capital flows to Mexico: IIF",
-  "summary_en": "Uncertainty related to trade negotiations with the US and the fragility of public finances, which also increase the cost of attracting investors.",
-  "resumen": "El dinero extranjero podría llegar con menos fuerza a México, advierte el IIF: menores rendimientos, la incertidumbre comercial con Estados Unidos y la fragilidad de las finanzas públicas encarecen atraer inversionistas al país."
+  "summary_en": "Uncertainty related to trade negotiations with the US and the fragility of public finances, which also increase the cost of attracting investors."
  },
  {
   "title": "Levantan bloqueo en Insurgentes tras más de 33 horas de protesta contra el Plan General de Desarrollo de CDMX",
@@ -139,9 +316,9 @@ window.MEXICO_INFORMA_NEWS = [
   "category": "Estados",
   "date": "2026-12-15 23:30",
   "image": "https://www.infobae.com/resizer/v2/4A2MXIFTIRGJXHFX5SBZJ64PTY.jpg?auth=855be5f52cdabce3549659a08832e461f47429fcf46161c23dfacd939effed28&smart=true&width=1920&height=1080",
+  "resumen": "Después de más de 33 horas, vecinos de Benito Juárez liberaron Insurgentes y Ángel Urraza, donde protestaban desde el lunes 14 de diciembre para exigir que se repita la consulta del Plan General de Desarrollo 2027-2047.",
   "title_en": "Insurgent blockade after more than 33 hours of protest against CDMX's General Development Plan",
-  "summary_en": "Neighbors of Benito Juárez released Insurgentes Avenue and Ángel Urraza Street after holding a blockade from Monday, December 14 to demand that a public consultation be repeated about the General Development Plan 2027-2047",
-  "resumen": "Después de más de 33 horas, vecinos de Benito Juárez liberaron Insurgentes y Ángel Urraza, donde protestaban desde el lunes 14 de diciembre para exigir que se repita la consulta del Plan General de Desarrollo 2027-2047."
+  "summary_en": "Neighbors of Benito Juárez released Insurgentes Avenue and Ángel Urraza Street after holding a blockade from Monday, December 14 to demand that a public consultation be repeated about the General Development Plan 2027-2047"
  },
  {
   "title": "La gobernanza pesa más que el ruido externo",
@@ -151,9 +328,9 @@ window.MEXICO_INFORMA_NEWS = [
   "category": "Economía",
   "date": "2026-12-15 23:26",
   "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/05/14/682563b603f23.png",
+  "resumen": "La encuesta de expertos consultada por el Banco de México, esta vez quincenal en diciembre, reunió el balance de 41 grupos de análisis. Su lectura sugiere que la gobernanza interna pesa más que el ruido externo.",
   "title_en": "Governance weighs more than external noise",
-  "summary_en": "The monthly expert survey that the Bank of Mexico consults was biweekly this December, because at this stage what remains of 2026 is pure party - of course, always with space for surprises. Even with today's ponche and carpinteres and starboard with its first Posada, the balance of 41 analysis groups leave a...",
-  "resumen": "La encuesta de expertos consultada por el Banco de México, esta vez quincenal en diciembre, reunió el balance de 41 grupos de análisis. Su lectura sugiere que la gobernanza interna pesa más que el ruido externo."
+  "summary_en": "The monthly expert survey that the Bank of Mexico consults was biweekly this December, because at this stage what remains of 2026 is pure party - of course, always with space for surprises. Even with today's ponche and carpinteres and starboard with its first Posada, the balance of 41 analysis groups leave a..."
  },
  {
   "title": "Ley de Economía Digital marcará tendencias de pagos en México durante el 2027",
@@ -163,21 +340,9 @@ window.MEXICO_INFORMA_NEWS = [
   "category": "Tecnología",
   "date": "2026-12-15 23:24",
   "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/17/6afd237624d52.jpeg",
+  "resumen": "Los pagos en México se preparan para un cambio de reglas en 2027: la Ley de Economía Digital elevará las exigencias de conectividad, disponibilidad e infraestructura para procesar operaciones en todo el sistema.",
   "title_en": "Digital Economics Act will mark payment trends in Mexico during 2027",
-  "summary_en": "The new arrangements will increase the demand for connectivity, availability and infrastructure to conduct operations.",
-  "resumen": "Los pagos en México se preparan para un cambio de reglas en 2027: la Ley de Economía Digital elevará las exigencias de conectividad, disponibilidad e infraestructura para procesar operaciones en todo el sistema."
- },
- {
-  "title": "Sorteo Mayor No. 4040 de la Lotería Nacional: Resultados del martes 15 de diciembre, ganadores y premios",
-  "summary": "El Sorteo Mayor 4040 de la Lotería Nacional, que tuvo lugar el martes 15 de diciembre de 2026, repartió un premio principal de 21 millones de pesos, así como otros premios importantes. El sorteo estuvo integrado por tres series, por lo que cada una representa una tercera parte del monto total anunciado. A continuación, te […]",
-  "source": "Diario de Yucatán",
-  "url": "https://www.yucatan.com.mx/mexico/2026/12/15/sorteo-mayor-no-4040-de-la-loteria-nacional-resultados-del-martes-15-de-diciembre-ganadores-y-premios.html",
-  "category": "Estados",
-  "date": "2026-12-15 23:12",
-  "image": "",
-  "title_en": "Highest Sorting No. 4040 of the National Lottery: Results of Tuesday December 15th, winners and prizes",
-  "summary_en": "The Highest Sorting 4040 of the National Lottery, held on Tuesday, December 15, 2026, awarded a main prize of 21 million pesos as well as other important prizes. The draw was composed of three series and each represents one third of the total amount announced. Then you [...]",
-  "resumen": "Ya hay ganadores del Sorteo Mayor número 4040 de la Lotería Nacional, celebrado el martes 15 de diciembre con un premio principal de 21 millones de pesos repartido en tres series, además de otros premios importantes."
+  "summary_en": "The new arrangements will increase the demand for connectivity, availability and infrastructure to conduct operations."
  },
  {
   "title": "México se queda fuera de los Premios Oscar 2026: La Academia publica ‘shortlist’ de prenominados",
@@ -187,9 +352,9 @@ window.MEXICO_INFORMA_NEWS = [
   "category": "Cultura",
   "date": "2026-12-15 23:10",
   "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/kB5HRvFAnd3RSC5EJ8Z9tPR37BY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/LWHRG4EAOVD7JOGQRCF6YYMV7U.jpeg",
+  "resumen": "México se quedó fuera de la lista de prenominados a los Premios Oscar, luego de que la Academia diera a conocer su ‘shortlist’. La lista completa de películas preseleccionadas ya puede consultarse, así como la fecha de nominaciones oficiales.",
   "title_en": "Mexico States Out Of The Oscar 2026 Awards: The Public Academy's shortlist of presomines",
-  "summary_en": "Check out the complete list of preselected films for the Oscar 2027 Awards and know when official nominations are advertised.",
-  "resumen": "México se quedó fuera de la lista de prenominados a los Premios Oscar, luego de que la Academia diera a conocer su ‘shortlist’. La lista completa de películas preseleccionadas ya puede consultarse, así como la fecha de nominaciones oficiales."
+  "summary_en": "Check out the complete list of preselected films for the Oscar 2027 Awards and know when official nominations are advertised."
  },
  {
   "title": "PRI aprueba alianza electoral con PAN rumbo a elecciones de 2027; Morena no se enfrenta en el aislamiento, asegura Alito Moreno",
@@ -199,9 +364,9 @@ window.MEXICO_INFORMA_NEWS = [
   "category": "Política",
   "date": "2026-12-15 23:08",
   "image": "https://www.eluniversal.com.mx/resizer/v2/JMVKNJYC2ZDCNNYSCOZYQLGKQI.jpg?auth=ca3fac5a896933bd5e4984724a0a1c94de324f9f3e9f5c00a305d6c18287da41&smart=true&width=500",
+  "resumen": "PRI y PAN irán juntos rumbo a 2027 tras aprobarse su alianza electoral. Alejandro Moreno defendió la unión en la Comisión Política Permanente y sostuvo que a Morena no se le enfrenta desde la división ni el aislamiento.",
   "title_en": "PRI approves electoral partnership with PAN leading to 2027 elections; Brunette doesn't face isolation, says Alito Moreno",
-  "summary_en": "At a meeting of the Standing Political Commission, Alejandro Moreno stated that whoever thinks that Morena faces from the division doesn't understand anything",
-  "resumen": "PRI y PAN irán juntos rumbo a 2027 tras aprobarse su alianza electoral. Alejandro Moreno defendió la unión en la Comisión Política Permanente y sostuvo que a Morena no se le enfrenta desde la división ni el aislamiento."
+  "summary_en": "At a meeting of the Standing Political Commission, Alejandro Moreno stated that whoever thinks that Morena faces from the division doesn't understand anything"
  },
  {
   "title": "Así es el mural de Leonardo Aguilar que pintaron en Zacatecas",
@@ -237,9 +402,9 @@ window.MEXICO_INFORMA_NEWS = [
   "category": "Deportes",
   "date": "2026-12-15 22:51",
   "image": "https://www.infobae.com/resizer/v2/HIIK2DCGPZHUDMX75WDA5GDAZE.png?auth=4ae8d1812e0e55ab778e4bc805259069c2ac39dd764d5b57eb7fe143c8f3604f&smart=true&width=1920&height=1080",
+  "resumen": "Alan Pulido y La Chofis López, campeones alguna vez con Chivas, reaparecen juntos en la talacha del futbol mexicano: competirán en Durango por el Torneo Nacional de Campeones de Año Nuevo, con 500 mil pesos en juego.",
   "title_en": "From champs with Chivas to partners at the talacha: Alan Pulido and La Chofis López reappear in Mexican football",
-  "summary_en": "Rebel's former players will compete at Durango for the New Year's National Champions Tournament with a 500 million pesos bag at play",
-  "resumen": "Alan Pulido y La Chofis López, campeones alguna vez con Chivas, reaparecen juntos en la talacha del futbol mexicano: competirán en Durango por el Torneo Nacional de Campeones de Año Nuevo, con 500 mil pesos en juego."
+  "summary_en": "Rebel's former players will compete at Durango for the New Year's National Champions Tournament with a 500 million pesos bag at play"
  },
  {
   "title": "Capitanes de la Ciudad de México hace pesar la localía; vence al Hustle de Memphis por segunda noche al hilo",
@@ -249,9 +414,9 @@ window.MEXICO_INFORMA_NEWS = [
   "category": "Estados",
   "date": "2026-12-15 22:48",
   "image": "https://www.eluniversal.com.mx/resizer/v2/J4K656JTZBHBHGT7QJ6CEU47EI.jpg?auth=e5012e36f8c9eae6eb27b891cbc18ab187ebe54f1b570caab88a5eb6283b8116&smart=true&width=500",
+  "resumen": "Capitanes de la Ciudad de México hizo valer su casa y venció al Hustle de Memphis por segunda noche consecutiva. El triunfo llegó en una jornada marcada también porque Karim López no pudo viajar a la capital.",
   "title_en": "Captains of Mexico City mourns his place and challenges Memphis's Hustle for his second night at his height",
-  "summary_en": "Karim López was unable to travel to Mexico City",
-  "resumen": "Capitanes de la Ciudad de México hizo valer su casa y venció al Hustle de Memphis por segunda noche consecutiva. El triunfo llegó en una jornada marcada también porque Karim López no pudo viajar a la capital."
+  "summary_en": "Karim López was unable to travel to Mexico City"
  },
  {
   "title": "Rock Christmas Fest llega a CDMX con tributo a The Beatles, Queen y Guns N’ Roses: fecha, sede, precios y cómo llegar",
@@ -488,19 +653,6 @@ window.MEXICO_INFORMA_NEWS = [
   "resumen_en": "Silem García Peña, an esvocer and legal agent of La Luz del Mundo, was captured in Mexico while being sought by the U.S.. The Xalapa exregador had been with Interpol's Red Sheet since September 2025 for an organized crime charge in New York."
  },
  {
-  "title": "Teatro Peón Contreras registra 90 por ciento de avance",
-  "summary": "MÉRIDA.- Los trabajos de restauración del Teatro José Peón Contreras de Mérida registran más del 90 por ciento de avance y se prevé que concluyan en enero de 2027, informó el antropólogo Víctor Martínez Rojas, director del Centro INAH Yucatán. El funcionario explicó que las labores encabezadas por el Instituto Nacional de Antropología e Historia […]",
-  "source": "Diario de Yucatán",
-  "url": "https://www.yucatan.com.mx/merida/2026/12/15/teatro-peon-contreras-registra-90-por-ciento-de-avance.html",
-  "category": "Estados",
-  "date": "2026-12-15 21:46",
-  "image": "",
-  "resumen": "El emblemático Teatro José Peón Contreras de Mérida está cada vez más cerca de concluir su restauración: los trabajos ya superan el 90 por ciento de avance y se prevé que terminen en enero de 2027.",
-  "title_en": "Peón Contreras Theater record 90 percent advance",
-  "summary_en": "MÉRID.- The restoration work at José Peón Contreas de Mérida's Theater has been more than 90% advanced and is scheduled to be completed in January 2027, reported anthropologist Víctor Martínez Rojas, director of INAH Yucatan Center. He explained that his work was headed by the National Institute of Anthropology and History [...]",
-  "resumen_en": "The iconic Teatro José Peón Contreras de Mérida is increasingly close to its restoration: jobs have been advanced by 90% and are scheduled to end by January 2027."
- },
- {
   "title": "Samuel García se hace publicidad con acusaciones de ASF por triangulación con despachos familiares",
   "summary": "El gobernador de Nuevo León ha negado las acusaciones de la Auditoría Superior de la Federación y asegura tener sus cuentas bancarias activas",
   "source": "Infobae México",
@@ -527,19 +679,6 @@ window.MEXICO_INFORMA_NEWS = [
   "resumen_en": "At the MX League, repeating title became a matching bet inside and outside the court. In five years, there have been four bicampaeons, and directives have an advantage in maintaining the base of the seedling rather than dismantling it."
  },
  {
-  "title": "Gorillaz regresa a México con House of Kong: fechas, sede, precios y en qué consistirá la experiencia inmersiva en CDMX",
-  "summary": "Tras su paso por Londres, Los Ángeles y Nueva York, la capital mexicana recibirá nuevamente a 2-D, Murdoc, Noodle y Russel con un recorrido por los 25 años de la banda",
-  "source": "Infobae México",
-  "url": "https://www.infobae.com/mexico/2026/12/16/gorillaz-regresa-a-mexico-con-house-of-kong-fechas-sede-precios-y-en-que-consistira-la-experiencia-inmersiva-en-cdmx/",
-  "category": "Estados",
-  "date": "2026-12-15 21:42",
-  "image": "https://www.infobae.com/resizer/v2/5QS5GFUSNFF4NKV5OA5V2TWHZM.png?auth=9cd6c028cc5e0a6f9a0eab7c2ae91ba0d15c1ad22c6f0de9020b9fbcc3b7004b&smart=true&width=1920&height=1080",
-  "resumen": "Gorillaz vuelve a la Ciudad de México con House of Kong, una experiencia inmersiva que, tras pasar por Londres, Los Ángeles y Nueva York, recorrerá los 25 años de 2-D, Murdoc, Noodle y Russel.",
-  "title_en": "Gorillaz returns to Mexico with House of Kong: dates, headquarters, prices and what will be the immersive experience at CDMX",
-  "summary_en": "Following his passing through London, Los Angeles and New York, Mexico's capital will once again get to 2-D, Murdoc, Noodle and Russel with a 25-year tour of the band",
-  "resumen_en": "Gorillazo returns to Mexico City with House of Kong, an immersive experience that, after passing through London, Los Angeles and New York, will be 25 years old from 2-D, Murdoc, Noodle and Russel."
- },
- {
   "title": "Marco Antonio Vargas queda al frente de la Secretaría de Seguridad de Michoacán; fue titular antisecuestro",
   "summary": "Vargas González es licenciado en Ciencias Políticas y Administración Pública por la Universidad Iberoamericana y maestro en Gestión Pública Aplicada por el Tecnológico de Monterrey",
   "source": "El Universal",
@@ -551,19 +690,6 @@ window.MEXICO_INFORMA_NEWS = [
   "title_en": "Marco Antonio Varga remains at the head of Michoacan's Security Secretariat and was an anti-kidnapping incumbent",
   "summary_en": "Varga González holds a degree in Political Science and Public Administration from Ibero-American University and a teacher in Public Management from Monterrey Technology",
   "resumen_en": "Marco Antonio Varga González assumed Michoacan's Security Secretariat after his anti-kidnapping title and his degree in Political Science by Ibero-American and his master in Public Management by Monterrey's Technology."
- },
- {
-  "title": "Mariana Rodríguez rechaza nepotismo y asegura que nadie le regalará la candidatura de Nuevo León",
-  "summary": "La esposa del gobernador Samuel García defendió su participación en la contienda interna de Movimiento Ciudadano, donde compite con otros cuatro aspirantes por la postulación para 2027",
-  "source": "Infobae México",
-  "url": "https://www.infobae.com/mexico/2026/12/16/mariana-rodriguez-rechaza-nepotismo-y-asegura-que-nadie-le-regalara-la-candidatura-de-nuevo-leon/",
-  "category": "Estados",
-  "date": "2026-12-15 21:38",
-  "image": "https://www.infobae.com/resizer/v2/YLDTL65ECFBFHN6J3ZGFHHR47I.png?auth=75428182b45fb3319434757ce5318edd7903cf8934509a7b2902fa678ec94834&smart=true&width=1917&height=1078",
-  "resumen": "Mariana Rodríguez rechazó que haya nepotismo en su aspiración y aseguró que nadie le regalará la candidatura de Nuevo León. La esposa de Samuel García compite con otros cuatro aspirantes en la contienda interna de Movimiento Ciudadano rumbo a 2027.",
-  "title_en": "Mariana Rodriguez rejects nepotism and claims that nobody will give her Nuevo León's candidacy",
-  "summary_en": "Governor Samuel García's wife defended his participation in the internal contest of Civil Movement, where she competes with four other candidates for his nomination by 2027",
-  "resumen_en": "Mariana Rodriguez refused to have nepotism in his aspiration and stated that no one will give him Nuevo León's candidacy. Samuel Garcia's wife competes with four other applicants at the internal contest of Civil Movement to 2027."
  },
  {
   "title": "Prevén Navidad helada en México: Alertan por baja de temperatura a partir del 22 de diciembre",
@@ -590,19 +716,6 @@ window.MEXICO_INFORMA_NEWS = [
   "title_en": "Lack of gasoline leaves closed stations at Michoacan and they have no known cause of production",
   "summary_en": "Despite the magnitude of the problem, entrepreneur Mauricio Prieto ruled out a serious crisis",
   "resumen_en": "The lack of gasoline already left closed stations at Michoacan and the petrol stations say they have been unaware of the cause of the damage, but the entrepreneur Mauricio Prieto ruled out a serious crisis from this problem."
- },
- {
-  "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy martes 15 de diciembre: Continúa cerrada la circulación en ambos sentidos de Reforma",
-  "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
-  "source": "Infobae México",
-  "url": "https://www.infobae.com/mexico/2026/12/15/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-martes-15-de-diciembre/",
-  "category": "Nación",
-  "date": "2026-12-15 21:28",
-  "image": "https://www.infobae.com/resizer/v2/TFDHPJ6HOBH6FLQPE5DNNQKTJ4.jpg?auth=aad1a98657d2efc9251ffc55e7c8a14fe4c7ee43292efcf17cef86f0817748c1&smart=true&width=1920&height=1080",
-  "resumen": "Bloqueos, accidentes y manifestaciones marcan la jornada de este martes 15 de diciembre en el Valle de México, con afectaciones que se actualizan en tiempo real.",
-  "title_en": "EN VIVO) 124; Blocks, accidents and demonstrations today Tuesday, December 15th",
-  "summary_en": "Keep up with real-time information about occurring in the Valle de México",
-  "resumen_en": "Blocks, accidents and events mark the day of this Tuesday, December 15th, at the Valle de México, with conditions that are updated in real time."
  },
  {
   "title": "Morena aprueba 12 coordinaciones municipales en Sinaloa y Jalisco; designa a siete hombres y cinco mujeres",
@@ -657,19 +770,6 @@ window.MEXICO_INFORMA_NEWS = [
   "resumen_en": "Emilio Lozoya will continue to be charged with money-laundering in the Agronitrogenates case: they denied him his amparo with whom he sought to tighten his prosecution and close his criminal case."
  },
  {
-  "title": "Reforma a Ley de Monumentos apunta para ser letra muerta",
-  "summary": "La reforma aprobada en el Senado confiere cargas operativas inviables para el INBAL y el INAH; es un “albazo lesgistivo” y una “tautología jurídica” en materia de cobro de derechos; “es producto de un trauma ideológico”, señalan especialistas.",
-  "source": "El Economista",
-  "url": "https://www.eleconomista.com.mx/arteseideas/reforma-ley-monumentos-apunta-letra-muerta-20261215-849210.html",
-  "category": "Economía",
-  "date": "2026-12-15 21:01",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21fdfbdcf42.jpeg",
-  "resumen": "Especialistas advierten que la reforma a la Ley de Monumentos, aprobada en el Senado, podría quedar en letra muerta por imponer cargas operativas inviables al INBAL y al INAH en materia de cobro de derechos.",
-  "title_en": "Reforms to Monuments Act aim to be dead letter",
-  "summary_en": "The reform passed at the Senate puts an unworkable operational burden on INBAL and INAH. It's a \"bad face\" and a \"legal tautology\" with respect to collection of rights. \"It's an ideological trauma,\" say specialists.",
-  "resumen_en": "Specialists warn that the reform of the Monuments Act, passed by the Senate, could be put into dead letter by imposing unenforceable operational burdens on INBAL and INAH with respect to collection of rights."
- },
- {
   "title": "Juan Manuel Márquez reconoce el legado de Canelo Álvarez; \"Está abriendo camino\"",
   "summary": "El exboxeador reconoció el papel de Álvarez Barragán en la actualidad",
   "source": "El Universal",
@@ -681,32 +781,6 @@ window.MEXICO_INFORMA_NEWS = [
   "title_en": "Juan Manuel Márquez recognizes Canelo Alvarez's legacy and \"He's opening his way\"",
   "summary_en": "The exboxer recognized the role of Alvarez Barragan today",
   "resumen_en": "Juan Manuel Márquez recognized the legacy of Canelo Alvarez and emphasized that he's paving his way in today's boxing. The exboxer valued his role today as a sport."
- },
- {
-  "title": "Dow Jones cayó por quinta sesión consecutiva",
-  "summary": "Las dos bolsas que operan en México también extendieron su racha negativa sumando cuatro sesiones.",
-  "source": "El Economista",
-  "url": "https://www.eleconomista.com.mx/mercados/dow-jones-cayo-quinta-sesion-consecutiva-20261215-849205.html",
-  "category": "Economía",
-  "date": "2026-12-15 20:52",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/26/6a66ba6246344.jpeg",
-  "resumen": "El Dow Jones cayó por quinta sesión consecutiva y el ánimo negativo también alcanzó a México, donde las dos bolsas que operan en el país extendieron su racha adversa sumando ya cuatro sesiones seguidas.",
-  "title_en": "Dow Jones fell for fifth consecutive session",
-  "summary_en": "The two bags that operate in Mexico also spread their negative streak by adding up to four sessions.",
-  "resumen_en": "The Dow Jones fell for his fifth consecutive session and his negative mood also reached Mexico, where the two bags that operate in the country spread their adverse streak by adding up to four consecutive sessions."
- },
- {
-  "title": "Rafa Márquez tendrá doble examen antes de Nations League",
-  "summary": "La Selección Mexicana enfrentará a Uruguay y Guatemala fuera de Fecha FIFA con la mira puesta en vencer a Estados Unidos en la primera cita oficial de 2027.",
-  "source": "El Economista",
-  "url": "https://www.eleconomista.com.mx/deportes/rafa-marquez-tendra-doble-examen-nations-league-20261215-849206.html",
-  "category": "Deportes",
-  "date": "2026-12-15 20:50",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21fc0708ec9.jpeg",
-  "resumen": "Rafa Márquez tendrá dos pruebas con la Selección Mexicana antes de la Nations League, ante Uruguay y Guatemala fuera de Fecha FIFA. El objetivo apunta a llegar listo para vencer a Estados Unidos en la primera cita oficial de 2027.",
-  "title_en": "Rafa Márquez will have a double examination before Nations League",
-  "summary_en": "The Mexican Team will face Uruguay and Guatemala outside FIFA date with an aim to defeat the U.S. at its first official date of 2027.",
-  "resumen_en": "Rafa Márquez will have two tests with the Mexican Team before the Nations League, before Uruguay and Guatemala outside FIFA date. The goal aims to get ready to beat the U.S. at the first official date of 2027."
  },
  {
   "title": "Organismo Público Electoral de Veracruz dispone de 905 mdp para 2027; presupuesto cae 35% frente a lo solicitado",
@@ -748,19 +822,6 @@ window.MEXICO_INFORMA_NEWS = [
   "resumen_en": "Silem García Peña, spokesperson for La Luz del Mundo, was arrested at Veracruz and put at his disposal by the State police. The information is entered in the National Register of Detentions consulted about his capture."
  },
  {
-  "title": "Dos embarcaciones quedan a la deriva en Cozumel: rescatan con vida a 12 tripulantes",
-  "summary": "En medio del mal tiempo por el paso del frente frío número 2 en la Península de Yucatán, autoridades de Quintana Roo realizaron este martes dos operativos de búsqueda y rescate de sendas embarcaciones en aguas de Cozumel. De acuerdo con información oficial, seis personas de una embarcación que se hundió y otros seis tripulantes […]",
-  "source": "Diario de Yucatán",
-  "url": "https://www.yucatan.com.mx/mexico/2026/12/15/rescatan-12-tripulantes-dos-embarcaciones-deriva-cozumel.html",
-  "category": "Estados",
-  "date": "2026-12-15 20:36",
-  "image": "",
-  "resumen": "Doce personas volvieron a tierra con vida después de una jornada en la que el mar de Cozumel se puso en contra de dos embarcaciones casi al mismo tiempo. El mal tiempo asociado al paso del frente frío número 2 por la Península de Yucatán convirtió lo que debía ser una salida más en dos emergencias que obligaron a desplegar operativos de búsqueda y rescate en distintos puntos de la isla. La Secretaría de Seguridad Ciudadana de Quintana Roo informó que, al final, los doce tripulantes fueron localizados y rescatados con vida, en un trabajo en el que participaron corporaciones de seguridad, personal de rescate y otras dependencias. Detrás de ese saldo favorable hay dos historias de riesgo que se desarrollaron con horas de diferencia y que pusieron a prueba la coordinación de las autoridades en condiciones marítimas complicadas.\n\nEl primer incidente ocurrió a 20 millas náuticas de Punta Molas, al sur de Cozumel, donde una embarcación tipo ballenera en la que viajaban seis personas dedicadas a actividades de pesca y buceo se pantoqueó y terminó hundiéndose. Según la información oficial, una ola de gran tamaño golpeó la nave en medio de las condiciones adversas que prevalecían en la zona, y el desenlace pudo haber sido mucho peor si uno de los tripulantes no hubiera conseguido llegar a la orilla para pedir ayuda. Ese aviso permitió activar los protocolos de búsqueda y rescate, aunque las labores se realizaron con el mar revuelto por la presencia de un evento de norte en la isla, un escenario que complica tanto la localización de personas en el agua como la maniobra de las embarcaciones de auxilio.\n\nEn ese operativo participaron elementos de la Policía Estatal, la Secretaría de Marina, la Policía Municipal, personal de Búsqueda y Rescate, servicios médicos de emergencia y Protección Civil. La coordinación entre dependencias permitió ubicar a los seis ocupantes y rescatarlos con vida; todos recibieron atención y, de acuerdo con la información oficial, se encontraban bien. Horas después, sin embargo, la jornada volvió a encender las alarmas: la embarcación Mariam, también con seis tripulantes, tuvo una emergencia en aguas de la zona oriental de Cozumel, a la altura de Chen Río. Tras el reporte se activaron de nuevo los protocolos de atención y búsqueda, esta vez con la participación de la Marina, la Guardia Nacional, la Policía Estatal y personal de Búsqueda y Rescate, y las autoridades reportaron que los seis integrantes quedaron a salvo, entre ellos Gilberto Cavar, Antonio Chi y Cristian May, mencionados en el boletín oficial.\n\nLos dos rescates ocurrieron en una misma jornada de condiciones meteorológicas adversas en las costas de Quintana Roo, asociadas a la llegada del frente frío número 2 a la Península de Yucatán. Ese tipo de sistemas suele traer consigo vientos fuertes y oleaje elevado en la región, un recordatorio de lo rápido que puede cambiar el panorama para quienes salen al mar en embarcaciones menores, ya sea para pescar, bucear o trabajar. Esta vez, el balance fue el mejor posible: doce personas que enfrentaron situaciones de emergencia en aguas de Cozumel fueron rescatadas con vida gracias a la respuesta coordinada de varias corporaciones. La historia deja, eso sí, una advertencia clara para los días de norte: el mar no perdona descuidos, y atender los avisos meteorológicos puede marcar la diferencia entre una anécdota de susto y una tragedia.",
-  "title_en": "Two ships are leapt at Cozumel: they rescue 12 crew members alive",
-  "summary_en": "Amidst bad time through cold front number 2 at Yucatan Peninsula, authorities at Quintana Roo conducted two search and rescue operations for ships in Cozumel waters this Tuesday. According to official information, 6 people from a ship that sank and 6 other crew members [...]",
-  "resumen_en": "Twelve people returned to the ground alive after a day at which the sea of Cozumel was put against two ships at about the same time. The bad weather associated with cold front crossing number 2 through Yucatan Peninsula turned what had to be an exit more into two emergencies that forced them to deploy search and rescue operations at different points of the island. The Civil Security Secretariat of Quintana Roo reported that, at the end, the twelve crew members were found and rescued with their lives at a job involving security corporations, rescue personnel and other dependencies. Behind that favourable balance are two risk stories that have been developed with hours of difference and that have tested the co-ordination of authorities under complicated maritime conditions.\n\nThe first incident occurred at 20 nautical miles from Punta Molas, south of Cozumel, where a whale boat with 6 people travelling to fishing and diving was pitcher and eventually sink. According to official information, a large wave hit the ship amidst the adverse conditions prevailing in the area, and the outcome could have been far worse if one of the crew had been unable to reach the shore to get help. That notice allowed to activate the search and rescue protocols, although the jobs were performed with the sea stirred by the presence of an event from north onto the island, a stage that complicates both the location of people in water and the manoeuvre of relief ships.\n\nThe operations involved elements of the State police, the Maritime Secretariat, the Municipal police, search and rescue personnel, emergency medical and civil protection. The inter-unit co-ordination allowed for the location and rescue of the six occupants with their lives and they all received care and, according to official information, were well. A few hours later, however, the day re-ignited the alarms: the ship with 6 crew members and Mariam had an emergency in waters from the eastern area of Cozumel at Chen Rio. Following the report, care and search protocols have been activated again, this time with the participation of the Navy, the National Guard, the State police and search and rescue personnel, and the authorities have reported that the six members have been saved, including Gilberto Cavar, Antonio Chi and Cristian May, mentioned in the official newsletter.\n\nThe two bailout occurred at the same day as adverse weather conditions at the coast of Quintana Roo, associated with the arrival of cold front number 2 to the Yucatan Peninsula. That type of system usually brings with it strong winds and high waves in the region, a reminder of how quickly the landscape can change for those who leave at sea on minor ships, whether to fish, dive or work. This time, the balance was best possible: 12 people who faced emergency situations in Cozumel waters were rescued alive with a coordinated response from several corporations. History leaves a clear warning to the North: the sea does not forgive carelessly and listening to weather warnings can make a difference between an anecdota of fear and a tragedy."
- },
- {
   "title": "“Avengers: Doomsday”debuta con calificación reprobatoria en Rotten Tomatoes; obtiene un 50% de aprobación",
   "summary": "La cinta dirigida por los hermanos Russo y protagonizada por Robert Downey Jr. como Dr. Doom recibe sus primeras reseñas críticas a horas de su llegada a los cines de México",
   "source": "El Universal",
@@ -772,19 +833,6 @@ window.MEXICO_INFORMA_NEWS = [
   "title_en": "\"Avengers: Doomsday\" debuts with reprobatory rating at Rotten Tomatoes and gets 50% approval",
   "summary_en": "The film directed by the Russo brothers and starring Robert Downey Jr. as Dr. Doom receives his first critical reviews at his arrival at Mexico's cinemas",
   "resumen_en": "The first sign was the one that the fans had been expecting: \"Avengers: Doomsday,\" the new surrender of the Avengers directed by the Russo brothers and with Robert Downey Jr. in the role of Dr. Doom, debuted with a reprobatory rating at Rotten Tomatoes, where she obtained only 50% approval at his first critical reviews, at his arrival at the cinemas of Mexico. For a franchise used to leading with a leading and generally favorable reception, starting with half the opposition's criticism is a blow of reality that already ignited the debate between those who were expecting a triumphal return and those who were afraid that the formula would start to show wear.\n\nIt was useful to understand how that percentage was measured so as to avoid reading it as a final decision. At Rotten Tomatoes, the main rating reflects the proportion of reviews considered positive to negative ones, and 50% mean, in simple terms, that the review was broken into two: for every favorable review there is another that isn't. It's not the same as an average note of five out of ten, nor does it equal the public's verdict, which usually comes after and sometimes moves in an opposite direction to that of specialists. Even so, the data matter as it works as an early thermometer: it sets the tone of the conversation in the hours leading up to the premiere, influences the expectations of those who have not yet bought their ticket and usually become the first feature with which a film of this size appears before the world.\n\nThe context makes the number even worse. The Russo brothers are associated with some of the most celebrated moments of Marvel's film universe, and the return of Robert Downey Jr., now with villains as Dr. Doom, was one of the most anticipated announcements that generated among his followers. That combination increased the bar: it was not just an amusing film but an event that was capable of reactivating the enthusiasm for the Avengers. When expectations are so high, a tibia reception felt as disappointment, although the tape still had ahead of it the most important judgment for its commercial future, that's about the hearings that filled the rooms at its first weekend.\n\nIt should also be remembered that first ratings can be moved as more reviews are added, so that the initial 50% will not necessarily be the figure with which the film will be recorded in public memory. What makes this debut clear is that \"Avengers: Doomsday\" arrives at Mexico's cinemas with divided critique and an open conversation: for some it will be an opportunity to check if the return of the Russo and Downey Jr. works on screen and for others, the confirmation that even the best names guarantee a unanimous applause. In the end, as with every great superhero premiere, the last word will have a percentage but the experience of viewers who, with their palomites, decide if this new battle of the Avengers was valid."
- },
- {
-  "title": "“Sí fui bailarina”, responde Claudia Sheinbaum a comentarios de Trump en el G20",
-  "summary": "MIAMI.- Durante su participación en la segunda plenaria “Abundancia Energética” en el G20, Claudia Sheinbaum aprovechó el intercambio con Donald Trump para hablar de su trayectoria académica y profesional. Cabe señalar que la mandataria federal recordó que el pasado lunes el mandatario estadounidense comentó que ella había estudiado ballet. “Ayer mencionó,…",
-  "source": "Diario de Yucatán",
-  "url": "https://www.yucatan.com.mx/mundo/2026/12/15/si-fui-bailarina-responde-claudia-sheinbaum-a-comentarios-de-trump-en-el-g20.html",
-  "category": "Política",
-  "date": "2026-12-15 20:17",
-  "image": "",
-  "resumen": "«Sí fui bailarina», le respondió Claudia Sheinbaum a Donald Trump durante el G20, donde aprovechó el intercambio para hablar de su trayectoria académica y profesional tras el comentario del mandatario sobre su pasado en el ballet.",
-  "title_en": "\"I was a dancer,\" Claudia Sheinbaum responded to Trump's comments at G20",
-  "summary_en": "MIMI.- During his participation in the second plenary \"Abundance Energetics\" at G20, Claudia Sheinbaum seduced his exchange with Donald Trump to discuss his academic and professional career. It should be noted that the federal mandataria recalled that last Monday the U.S. president commented that she had studied ballet. \"Yesterday she mentioned,",
-  "resumen_en": "\"I did be a dancer,\" Claudia Sheinbaum responded to Donald Trump during the G20, where she had been interested to discuss his academic and professional career after the president's comment about his past at his ballet."
  },
  {
   "title": "Carambola en Circuito Exterior Mexiquense provoca intensa carga vehicular en Tultepec; tráfico afecta rumbo a Toluca",
@@ -878,97 +926,6 @@ window.MEXICO_INFORMA_NEWS = [
   "resumen_en": "A woman gave birth at a hospital parking lot in Mérida, though she had been valued after she arrived at Agustín O'Horan Hospital on the night of Friday, 11 December. Several workers have been separated from their jobs while an investigation was under way."
  },
  {
-  "title": "Congreso de Veracruz aprueba presupuesto de 185 mil millones para 2027; contempla alza de 4.6%",
-  "summary": "Con 42 votos a favor y ocho en contra, los legisladores locales aprobaron el proyecto de Presupuesto de Egresos",
-  "source": "El Universal",
-  "url": "https://www.eluniversal.com.mx/estados/congreso-de-veracruz-aprueba-presupuesto-de-185-mil-millones-para-2027-contempla-alza-de-46/",
-  "category": "Estados",
-  "date": "2026-12-15 19:54",
-  "image": "https://www.eluniversal.com.mx/resizer/v2/RDAB2B5J75HGZG5AJIWB2KD7EE.jpg?auth=f94a2e45370ca58c16a33104848671c9cc7b6eb736b948ecb3cc7359c778a858&smart=true&width=500",
-  "resumen": "Con 42 votos a favor y ocho en contra, el Congreso de Veracruz aprobó un presupuesto de 185 mil millones para 2027, que contempla un alza de 4.6%.",
-  "title_en": "Congress of Veracruz approves budget of 185 billion by 2027 with an increase of 4.6%",
-  "summary_en": "With 42 votes for and eight against, local lawmakers adopted the draft Progress Budget",
-  "resumen_en": "With 42 votes in favour and eight against, the Congress of Veracruz adopted a budget of 185 billion by 2027, with an increase of 4.6%."
- },
- {
-  "title": "Enzo Fittipaldi reconoce el apoyo de Carlos Slim Domit y Escudería TELMEX: “Sin ellos no estaría donde estoy”",
-  "summary": "El piloto de Lola Cars mostró su agradecimiento al programa mexicano de desarrollo del automovilismo y aseguró que sin ellos no estaría donde está actualmente",
-  "source": "El Universal",
-  "url": "https://www.eluniversal.com.mx/deportes/enzo-fittipaldi-reconoce-el-apoyo-de-carlos-slim-domit-y-escuderia-telmex-sin-ellos-no-estaria-donde-estoy/",
-  "category": "Nación",
-  "date": "2026-12-15 19:43",
-  "image": "https://www.eluniversal.com.mx/resizer/v2/YPHFY3SK4VAB3K3QHR24HRU6MQ.jpg?auth=0aa377ac27e2e03a4f66502621d2a4cb28edcd01deef3eef62f50f82686d0422&smart=true&width=500",
-  "resumen": "Enzo Fittipaldi no escatimó en gratitud: el piloto de Lola Cars reconoció que el respaldo de Carlos Slim Domit y de Escudería TELMEX, el programa mexicano de desarrollo del automovilismo, ha sido clave para llegar hasta donde está.",
-  "title_en": "Enzo Fitipaldi recognizes the support of Carlos Slim Domite and TELMEX's Escataria: \"Without them I wouldn't be where I'm at.\"",
-  "summary_en": "The Lola Cars pilot expressed his gratitude to the Mexican car development program and stated that without them she would be nowhere currently",
-  "resumen_en": "Enzo Fitipaldi did not spare his gratitude: Lola Cars's pilot acknowledged that the support of Carlos Slim Domit and Escumaria TELMEX, the Mexican car development program, have been key to get to his place."
- },
- {
-  "title": "Marina despliega búsqueda de \"El Casco 81\" en Sinaloa; lanza volantes para pedir apoyo ciudadano",
-  "summary": "En el documento que fue lanzado desde un helicóptero se da un número telefónico para que reporte la sociedad la posible presencia del generador de violencia",
-  "source": "El Universal",
-  "url": "https://www.eluniversal.com.mx/estados/marina-despliega-busqueda-de-el-casco-81-en-sinaloa-lanza-volantes-para-pedir-apoyo-ciudadano/",
-  "category": "Seguridad",
-  "date": "2026-12-15 19:43",
-  "image": "https://www.eluniversal.com.mx/resizer/v2/JB7TBHTUBRHAPPSDRLG7YKO5GM.jpg?auth=5188083ce308a9fad8e9028e4b6d635de61e4f3cd0daf79ca2375879223122e2&smart=true&width=500",
-  "resumen": "La Marina busca en Sinaloa a “El Casco 81” y lanzó volantes desde un helicóptero para pedir apoyo ciudadano. En el documento se incluye un número telefónico para reportar su posible presencia.",
-  "title_en": "Marina Realizes Search for \"El Casco 81\" in Sinaloa and Flyers to demand citizen support",
-  "summary_en": "The document that was launched from a helicopter gives a phone number for society to report the potential presence of the violence generator",
-  "resumen_en": "The Navy searches Sinaloa for \"El Casco 81\" and flew from a helicopter to demand citizen support. The document includes a phone number to report their potential presence."
- },
- {
-  "title": "Julián Quiñones, el mexicano titular del gol en Arabia",
-  "summary": "El delantero del Al-Qadsiah firmó su quinto triplete en el futbol saudí en la goleada 6-1 sobre Al-Hazm y llego a 47 goles oficiales en 2026, cuatro más que los 43 que Hugo Sanchez marcó en 1989.",
-  "source": "El Economista",
-  "url": "https://www.eleconomista.com.mx/deportes/julian-quinones-mexicano-titular-gol-arabia-20261215-849195.html",
-  "category": "Deportes",
-  "date": "2026-12-15 19:41",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21eb5db1eab.jpeg",
-  "resumen": "Julián Quiñones sigue encendido en Arabia Saudita: firmó su quinto triplete con el Al-Qadsiah en la goleada 6-1 sobre Al-Hazm y llegó a 47 goles oficiales en 2026, cuatro más que los 43 que Hugo Sánchez marcó en 1989.",
-  "title_en": "Julián Quiñones, the Mexican goal holder in Arabia",
-  "summary_en": "The front man at Al-Qadsiah signed his fifth triple at Saudi football at the 6-1 hit at Al-Hazm and reached 47 official goals in 2026, four more than the 43 that Hugo Sanchez marked in 1989.",
-  "resumen_en": "Julian Quiñones continues to light up in Saudi Arabia: she signed his fifth triple with Al-Qadsiah at pounding 6-1 at Al-Hazm and reached 47 official goals in 2026, four more than the 43 that Hugo Sanchez marked in 1989."
- },
- {
-  "title": "Retienen a 39 agentes en Nuevo Zirosto, Michoacán, para impedir detención de exjefe de tenencia",
-  "summary": "MICHOACÁN.- La retención de elementos de seguridad mantiene la tensión en Nuevo Zirosto, comunidad del municipio de Uruapan, Michoacán, donde habitantes impidieron que las autoridades cumplimentaran una orden de aprehensión. La Fiscalía estatal confirmó que 39 agentes de la Guardia Civil y de Investigación permanecen retenidos, mientras las corporaciones…",
-  "source": "Diario de Yucatán",
-  "url": "https://www.yucatan.com.mx/mexico/2026/12/15/retienen-a-39-agentes-en-nuevo-zirosto-michoacan-para-impedir-detencion-de-exjefe-de-tenencia.html",
-  "category": "Seguridad",
-  "date": "2026-12-15 19:40",
-  "image": "",
-  "resumen": "La tensión se mantiene en Nuevo Zirosto, en Uruapan, Michoacán, donde habitantes retuvieron a 39 agentes para impedir la detención de un exjefe de tenencia. La Fiscalía estatal confirmó que los elementos de la Guardia Civil y de Investigación siguen retenidos.",
-  "title_en": "39 police officers are held at Nuevo Zirosto, Michoacan, to prevent their detention",
-  "summary_en": "MICHUNGARY The retention of security elements keeps the tension at Nuevo Zirosto, a community of Uruapan municipality, Michoacan, where inhabitants prevented authorities from complying with an arrest warrant. The State Prosecutor's Office confirmed that 39 Civil and Investigation Guard officers are held while corporations...",
-  "resumen_en": "The tension remains in Nuevo Zirosto, Uruapan, Michoacan, where 39 police officers were held to prevent the detention of a former tenancy manager. The State Prosecutor's Office confirmed that Civil and Investigation Guard elements are still held."
- },
- {
-  "title": "Alejandro Magallanes y el arte de cuestionar el valor de los objetos",
-  "summary": "Con Miscelánea, el artista mexicano pone sobre la mesa las contradicciones de un mercado que establece jerarquías entre la obra de arte, el diseño y los objetos de uso cotidiano.",
-  "source": "El Economista",
-  "url": "https://www.eleconomista.com.mx/opinion/alejandro-magallanes-arte-cuestionar-valor-objetos-20261215-849190.html",
-  "category": "Economía",
-  "date": "2026-12-15 19:19",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/05/15/68263e152671c.r_d.319-246-0.png",
-  "resumen": "Con Miscelánea, Alejandro Magallanes cuestiona el valor de los objetos y pone sobre la mesa las contradicciones de un mercado que establece jerarquías entre el arte, el diseño y lo cotidiano.",
-  "title_en": "Alejandro Magallanes and the art of questioning the value of objects",
-  "summary_en": "With Miscelanea, the Mexican artist puts on the table the contradictions of a market that lays down hierarchies between the work of art, design and objects of daily use.",
-  "resumen_en": "With Angelanea, Alejandro Magallanes challenges the value of objects and puts on the table the contradictions of a market that lays down hierarchies between art, design and everyday."
- },
- {
-  "title": "Congreso aprueba Paquete Fiscal 2027 para Quintana Roo",
-  "summary": "Se contempla un aumento de 1.5% respecto al 2026, además de 2,757 millones para inversión pública, sin nuevos impuestos.",
-  "source": "El Economista",
-  "url": "https://www.eleconomista.com.mx/estados/congreso-aprueba-paquete-fiscal-2027-quintana-roo-20261215-849188.html",
-  "category": "Estados",
-  "date": "2026-12-15 19:12",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/10/15/670f4a8e2a992.jpeg",
-  "resumen": "El Congreso aprobó el Paquete Fiscal 2027 para Quintana Roo, con un aumento de 1.5% respecto a 2026 y 2,757 millones para inversión pública, sin nuevos impuestos.",
-  "title_en": "Congress approves fiscal package 2027 for Quintana Roo",
-  "summary_en": "A 1.5% increase from 2026 and an figure of 2.757 million for public investment with no new taxes.",
-  "resumen_en": "The Congress approved fiscal package 2027 for quintana Roo with an increase of 1.5% from 2026 and 2.757 million for public investment with no new taxes."
- },
- {
   "title": "Atacan a pedradas el autobús de Bronco en Monterrey: Así quedaron las ventanas y el parabrisas",
   "summary": "Grupo Bronco denunció un ataque a pedradas contra su autobús en Nuevo León y recordó que no es la primera vez que enfrenta un incidente similar.",
   "source": "El Financiero",
@@ -995,19 +952,6 @@ window.MEXICO_INFORMA_NEWS = [
   "resumen_en": "Michelle 'N', former mayor of Valle de Bravo, habría renunciado a Morena tras su detención, de acuerdo con Ariadna Montiel. His departure marks a new chapter in the case that keeps her at the centre of the dispute."
  },
  {
-  "title": "Frente frío 12 dejará lluvias puntuales torrenciales en el sureste y heladas en gran parte del país",
-  "summary": "Para la noche de este martes y la madrugada del miércoles, el Servicio Meteorológico Nacional advirtió que el frente frío número 12 mantendrá lluvias puntuales torrenciales en el norte y oriente de Chiapas y el sur y occidente de Tabasco.",
-  "source": "El Economista",
-  "url": "https://www.eleconomista.com.mx/politica/frente-frio-12-dejara-lluvias-puntuales-torrenciales-sureste-heladas-gran-parte-pais-20261215-849184.html",
-  "category": "Estados",
-  "date": "2026-12-15 18:57",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/02/08/69893b6bccb71.jpeg",
-  "resumen": "Prepárate para una noche complicada: el frente frío 12 mantendrá lluvias puntuales torrenciales en el norte y oriente de Chiapas y el sur y occidente de Tabasco, además de heladas en gran parte del país.",
-  "title_en": "Cold Front 12 will leave tidal tidal rain in the south-east and frost in much of the country",
-  "summary_en": "For the night of this Tuesday and the morning of Wednesday, the National Meteorological Service warned that cold front number 12 will maintain tidal tidal rain in the north and east of Chiapas and South and West of Tabasco.",
-  "resumen_en": "Prepare for a complicated night: cold front 12 will maintain tidal tidal rain in the north and east of Chiapas and South and West of Tabasco as well as frost in much of the country."
- },
- {
   "title": "K-Swiss pisa fuerte en México: estrena tienda en Masaryk y prepara su expansión",
   "summary": "",
   "source": "El Financiero",
@@ -1031,19 +975,6 @@ window.MEXICO_INFORMA_NEWS = [
   "title_en": "Trump anticipates trade with Mexico and Canada but claims: 'We don't need anything' from them",
   "summary_en": "Donald Trump stated that Washington could reach a commercial agreement with his two partners from North America, but stated that his products are not necessary.",
   "resumen_en": "Trump sees a trade agreement with Mexico and Canada as possible but launched a phrase that ignited the controversy: The U.S., she said, doesn't need anything from its two American partners."
- },
- {
-  "title": "ANPACT cuestiona determinación de EU ante esfuerzos de integración automotriz bajo el T-MEC",
-  "summary": "Rogelio Arzate, presidente de la Asociación Nacional de Productores de Autobuses, Camiones y Tractocamiones (ANPACT), manifestó preocupación por la determinación de la Oficina del Representante Comercial de Estados Unidos (USTR), en el marco de la Sección 301 de la Ley de Comercio de 1974, respecto de un supuesto exceso de capacidad industrial en México.",
-  "source": "El Economista",
-  "url": "https://www.eleconomista.com.mx/empresas/anpact-cuestiona-determinacion-eu-esfuerzos-integracion-automotriz-t-mec-20261215-849182.html",
-  "category": "Economía",
-  "date": "2026-12-15 18:48",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/08/28/68aff7f49ada0.r_d.1323-635-0.jpeg",
-  "resumen": "La ANPACT cuestionó una determinación de Estados Unidos sobre un supuesto exceso de capacidad industrial en México, al considerar que choca con los esfuerzos de integración automotriz bajo el T-MEC.",
-  "title_en": "ANPACT challenges EU's determination to car integration efforts under T-MEC",
-  "summary_en": "Rogelio Arzate, president of the National Association of Bus, Truck and Trackocamion Producers (ANPACT), expressed concern about the determination of the Office of the U.S. Commercial Representative (ICTR) under Section 301 of the 1974 Trade Act with respect to an alleged excess of industrial capacity in Mexico.",
-  "resumen_en": "The ANPACT called into question a U.S. decision about an alleged excess of industrial capacity in Mexico, considering that it confronts with car integration efforts under the T-MEC."
  },
  {
   "title": "Abogados piden a Congreso de CDMX revisar Ley de Rentas Justas; advierten riesgos para la propiedad privada",
@@ -1330,19 +1261,6 @@ window.MEXICO_INFORMA_NEWS = [
   "title_en": "Farewell to the 'Indian Bravo': Fies Gran Cochisse, star of Mexican free fight at age 74",
   "summary_en": "Gran Cochisse, a historic Mexican fighter and CMLL figure master, died at age 74.",
   "resumen_en": "Gran Cochisse, a historic Mexican fighter known as the \"Indian Bravo\" and CMLL's master of figure, died at age 74."
- },
- {
-  "title": "Peso ‘se gasta la quincena’: Cierra con depreciación frente al dólar",
-  "summary": "El estrecho diferencial de tasas de interés entre México y Estados Unidos mantiene cautelosos a los inversionistas, mientras el dólar se vende en 20.40 pesos en bancos.",
-  "source": "El Financiero",
-  "url": "https://www.elfinanciero.com.mx/mercados/2026/12/15/peso-dolar-precio-hoy-15-de-diciembre-de-2026/",
-  "category": "Economía",
-  "date": "2026-12-15 15:26",
-  "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/12_xhPVRSnND0KsW5pu_V_uSFW8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/5UP5BE7TWBEMDKVKNIYPFCQYIQ.png",
-  "resumen": "El peso no tuvo un buen martes de quincena frente al dólar, que se vende en 20.34 pesos en bancos. La cautela de los inversionistas se explica por el estrecho diferencial de tasas entre México y Estados Unidos.",
-  "title_en": "'fortnight's Tuesday 'doesn't suit the weight: how much do you lose to the HOY dollar?",
-  "summary_en": "The narrow interest rate differential between Mexico and the U.S. keeps investors cautious while the dollar's sale at 2034 pesos at banks.",
-  "resumen_en": "The weight did not have a good fortnight's Tuesday versus the dollar, which is sold at 2034 pesos at banks. The caution of investors is explain by the narrow differential of prices between Mexico and the US."
  },
  {
   "title": "iOS 27.3 con Siri AI más inteligente llega a tu iPhone en México: lista completa de novedades",
@@ -1930,6 +1848,289 @@ window.MEXICO_INFORMA_NEWS = [
   "resumen_en": "\"Don't let them weaken us to conquer us\": Mexico and Canada fight their car industry against U.S. demand and a policy that favours national production, though each economy follows a different strategy to face trade pressures from the north."
  },
  {
+  "title": "Congreso de CDMX aprueba Presupuesto de Egresos 2027; gasto neto asciende a 325 mil 920 mdp",
+  "summary": "La presidenta de la Comisión de Presupuesto, Valentina Batres, detalló que se invertirán más de 150 mil mdp para el desarrollo social",
+  "source": "El Universal",
+  "url": "https://www.eluniversal.com.mx/metropoli/congreso-de-cdmx-aprueba-presupuesto-de-egresos-2027-gasto-neto-asciende-a-325-mil-920-mdp/",
+  "category": "Estados",
+  "date": "2026-12-16 00:32",
+  "image": "https://www.eluniversal.com.mx/resizer/v2/K6Z6SNJIRBHD5IGW2D5SBIZB4E.jpg?auth=8cdcd79b77d06fa423b15b08496f7f75a5ecad6790c25b1b68281fdb069b63c8&smart=true&width=500",
+  "title_en": "CDMX Congress approves Performance Budget 2027, net expenditure amounting to 325 thousand 920 mdp",
+  "summary_en": "The president of the Budget Committee, Valentina Batres, detailed that more than 150 million mdp will be invested for social development",
+  "resumen": "La Ciudad de México ya tiene definido, al menos en el papel, cuánto podrá gastar durante 2027. El Congreso capitalino aprobó el Presupuesto de Egresos para ese año, con un gasto neto que asciende a 325 mil 920 millones de pesos, una cifra que marca el tamaño de la apuesta pública para atender las necesidades de una de las ciudades más grandes y complejas del país. No se trata de un trámite menor ni de un número abstracto para especialistas: detrás de ese monto están, en términos generales, los servicios que la gente usa todos los días, las obras que se prometen, los programas que se sostienen y también las prioridades que quedan fuera cuando el dinero no alcanza para todo. Cada peso aprobado representa una decisión sobre qué se atiende primero, qué puede esperar y qué rumbo quiere tomar el gobierno de la capital en el año que viene.\n\nUno de los datos que más llamó la atención durante la discusión fue el peso del desarrollo social. La presidenta de la Comisión de Presupuesto, Valentina Batres, detalló que se invertirán más de 150 mil millones de pesos en ese rubro. Puesto en perspectiva, hablamos de más de 46 de cada 100 pesos del gasto neto total, es decir, casi la mitad del presupuesto. Es una proporción que, por sí sola, envía un mensaje político claro sobre dónde se quiere poner el acento. En términos generales, el desarrollo social suele agrupar acciones orientadas a mejorar las condiciones de vida de la población, especialmente de quienes enfrentan mayores carencias, aunque el alcance concreto de cada programa, sus reglas y sus beneficiarios dependen de cómo se ejerza finalmente el recurso y de la información que las autoridades hagan pública durante el año.\n\nPara entender por qué una aprobación así importa, conviene recordar qué es un presupuesto de egresos. En general, es el instrumento legal que autoriza cuánto puede gastar un gobierno, en qué grandes rubros y bajo qué reglas. No es dinero que aparezca de la nada: normalmente se sostiene con los ingresos que la ciudad espera recaudar y recibir, y su discusión en un congreso local forma parte del equilibrio entre el poder ejecutivo, que propone y ejerce, y el legislativo, que revisa, debate y aprueba. La Comisión de Presupuesto cumple, en ese proceso, un papel central de análisis y dictamen antes de que el pleno tome la decisión final. Por eso, cuando se anuncia una cifra como los 325 mil 920 millones de pesos, lo relevante no es solo el total, sino también la distribución interna, los criterios que la justifican y los mecanismos de seguimiento que permitirán saber si lo aprobado se convierte en resultados visibles para la ciudadanía.\n\nLa capital enfrenta, como contexto general, desafíos cotidianos que cualquier presupuesto debe mirar de frente: movilidad, agua, seguridad, salud, educación, mantenimiento urbano y atención a las alcaldías, entre muchos otros frentes que compiten por recursos limitados. No todos pueden recibir lo mismo ni al mismo tiempo, y ahí está el corazón de la discusión presupuestal: priorizar. Un énfasis fuerte en desarrollo social puede leerse como una apuesta por atender primero a las personas y reducir desigualdades, pero también abre preguntas legítimas sobre el equilibrio con la infraestructura, los servicios públicos y la capacidad operativa de las instituciones encargadas de gastar bien y a tiempo. Aprobar el presupuesto es solo el primer paso; el verdadero examen llega con la ejecución, la transparencia y la rendición de cuentas. Será durante 2027 cuando se pueda comprobar si los más de 150 mil millones destinados al desarrollo social y el resto del gasto neto se traducen en mejoras concretas en la vida diaria de quienes habitan la ciudad, o si se quedan en una cifra grande anunciada entre debates legislativos."
+ },
+ {
+  "title": "Piden ampliar licencias de maternidad y paternidad en México",
+  "summary": "El actual periodo para los padres es insuficiente",
+  "source": "Diario de Yucatán",
+  "url": "https://www.yucatan.com.mx/mexico/2026/12/15/piden-ampliar-licencias-de-maternidad-y-paternidad-en-mexico.html",
+  "category": "Estados",
+  "date": "2026-12-15 23:53",
+  "image": "",
+  "title_en": "They demand to extend maternity and paternity leave in Mexico",
+  "summary_en": "The current period for parents is insufficient",
+  "resumen": "En México crece el llamado a ampliar las licencias de maternidad y paternidad, porque el tiempo actual que tienen los padres se considera insuficiente para acompañar los primeros días de vida de sus hijas e hijos."
+ },
+ {
+  "title": "Sorteo Mayor No. 4040 de la Lotería Nacional: Resultados del martes 15 de diciembre, ganadores y premios",
+  "summary": "El Sorteo Mayor 4040 de la Lotería Nacional, que tuvo lugar el martes 15 de diciembre de 2026, repartió un premio principal de 21 millones de pesos, así como otros premios importantes. El sorteo estuvo integrado por tres series, por lo que cada una representa una tercera parte del monto total anunciado. A continuación, te […]",
+  "source": "Diario de Yucatán",
+  "url": "https://www.yucatan.com.mx/mexico/2026/12/15/sorteo-mayor-no-4040-de-la-loteria-nacional-resultados-del-martes-15-de-diciembre-ganadores-y-premios.html",
+  "category": "Estados",
+  "date": "2026-12-15 23:12",
+  "image": "",
+  "title_en": "Highest Sorting No. 4040 of the National Lottery: Results of Tuesday December 15th, winners and prizes",
+  "summary_en": "The Highest Sorting 4040 of the National Lottery, held on Tuesday, December 15, 2026, awarded a main prize of 21 million pesos as well as other important prizes. The draw was composed of three series and each represents one third of the total amount announced. Then you [...]",
+  "resumen": "Ya hay ganadores del Sorteo Mayor número 4040 de la Lotería Nacional, celebrado el martes 15 de diciembre con un premio principal de 21 millones de pesos repartido en tres series, además de otros premios importantes."
+ },
+ {
+  "title": "Teatro Peón Contreras registra 90 por ciento de avance",
+  "summary": "MÉRIDA.- Los trabajos de restauración del Teatro José Peón Contreras de Mérida registran más del 90 por ciento de avance y se prevé que concluyan en enero de 2027, informó el antropólogo Víctor Martínez Rojas, director del Centro INAH Yucatán. El funcionario explicó que las labores encabezadas por el Instituto Nacional de Antropología e Historia […]",
+  "source": "Diario de Yucatán",
+  "url": "https://www.yucatan.com.mx/merida/2026/12/15/teatro-peon-contreras-registra-90-por-ciento-de-avance.html",
+  "category": "Estados",
+  "date": "2026-12-15 21:46",
+  "image": "",
+  "resumen": "El emblemático Teatro José Peón Contreras de Mérida está cada vez más cerca de concluir su restauración: los trabajos ya superan el 90 por ciento de avance y se prevé que terminen en enero de 2027.",
+  "title_en": "Peón Contreras Theater record 90 percent advance",
+  "summary_en": "MÉRID.- The restoration work at José Peón Contreas de Mérida's Theater has been more than 90% advanced and is scheduled to be completed in January 2027, reported anthropologist Víctor Martínez Rojas, director of INAH Yucatan Center. He explained that his work was headed by the National Institute of Anthropology and History [...]",
+  "resumen_en": "The iconic Teatro José Peón Contreras de Mérida is increasingly close to its restoration: jobs have been advanced by 90% and are scheduled to end by January 2027."
+ },
+ {
+  "title": "Gorillaz regresa a México con House of Kong: fechas, sede, precios y en qué consistirá la experiencia inmersiva en CDMX",
+  "summary": "Tras su paso por Londres, Los Ángeles y Nueva York, la capital mexicana recibirá nuevamente a 2-D, Murdoc, Noodle y Russel con un recorrido por los 25 años de la banda",
+  "source": "Infobae México",
+  "url": "https://www.infobae.com/mexico/2026/12/16/gorillaz-regresa-a-mexico-con-house-of-kong-fechas-sede-precios-y-en-que-consistira-la-experiencia-inmersiva-en-cdmx/",
+  "category": "Estados",
+  "date": "2026-12-15 21:42",
+  "image": "https://www.infobae.com/resizer/v2/5QS5GFUSNFF4NKV5OA5V2TWHZM.png?auth=9cd6c028cc5e0a6f9a0eab7c2ae91ba0d15c1ad22c6f0de9020b9fbcc3b7004b&smart=true&width=1920&height=1080",
+  "resumen": "Gorillaz vuelve a la Ciudad de México con House of Kong, una experiencia inmersiva que, tras pasar por Londres, Los Ángeles y Nueva York, recorrerá los 25 años de 2-D, Murdoc, Noodle y Russel.",
+  "title_en": "Gorillaz returns to Mexico with House of Kong: dates, headquarters, prices and what will be the immersive experience at CDMX",
+  "summary_en": "Following his passing through London, Los Angeles and New York, Mexico's capital will once again get to 2-D, Murdoc, Noodle and Russel with a 25-year tour of the band",
+  "resumen_en": "Gorillazo returns to Mexico City with House of Kong, an immersive experience that, after passing through London, Los Angeles and New York, will be 25 years old from 2-D, Murdoc, Noodle and Russel."
+ },
+ {
+  "title": "Mariana Rodríguez rechaza nepotismo y asegura que nadie le regalará la candidatura de Nuevo León",
+  "summary": "La esposa del gobernador Samuel García defendió su participación en la contienda interna de Movimiento Ciudadano, donde compite con otros cuatro aspirantes por la postulación para 2027",
+  "source": "Infobae México",
+  "url": "https://www.infobae.com/mexico/2026/12/16/mariana-rodriguez-rechaza-nepotismo-y-asegura-que-nadie-le-regalara-la-candidatura-de-nuevo-leon/",
+  "category": "Estados",
+  "date": "2026-12-15 21:38",
+  "image": "https://www.infobae.com/resizer/v2/YLDTL65ECFBFHN6J3ZGFHHR47I.png?auth=75428182b45fb3319434757ce5318edd7903cf8934509a7b2902fa678ec94834&smart=true&width=1917&height=1078",
+  "resumen": "Mariana Rodríguez rechazó que haya nepotismo en su aspiración y aseguró que nadie le regalará la candidatura de Nuevo León. La esposa de Samuel García compite con otros cuatro aspirantes en la contienda interna de Movimiento Ciudadano rumbo a 2027.",
+  "title_en": "Mariana Rodriguez rejects nepotism and claims that nobody will give her Nuevo León's candidacy",
+  "summary_en": "Governor Samuel García's wife defended his participation in the internal contest of Civil Movement, where she competes with four other candidates for his nomination by 2027",
+  "resumen_en": "Mariana Rodriguez refused to have nepotism in his aspiration and stated that no one will give him Nuevo León's candidacy. Samuel Garcia's wife competes with four other applicants at the internal contest of Civil Movement to 2027."
+ },
+ {
+  "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy martes 15 de diciembre: Continúa cerrada la circulación en ambos sentidos de Reforma",
+  "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
+  "source": "Infobae México",
+  "url": "https://www.infobae.com/mexico/2026/12/15/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-martes-15-de-diciembre/",
+  "category": "Nación",
+  "date": "2026-12-15 21:28",
+  "image": "https://www.infobae.com/resizer/v2/TFDHPJ6HOBH6FLQPE5DNNQKTJ4.jpg?auth=aad1a98657d2efc9251ffc55e7c8a14fe4c7ee43292efcf17cef86f0817748c1&smart=true&width=1920&height=1080",
+  "resumen": "Bloqueos, accidentes y manifestaciones marcan la jornada de este martes 15 de diciembre en el Valle de México, con afectaciones que se actualizan en tiempo real.",
+  "title_en": "EN VIVO) 124; Blocks, accidents and demonstrations today Tuesday, December 15th",
+  "summary_en": "Keep up with real-time information about occurring in the Valle de México",
+  "resumen_en": "Blocks, accidents and events mark the day of this Tuesday, December 15th, at the Valle de México, with conditions that are updated in real time."
+ },
+ {
+  "title": "Reforma a Ley de Monumentos apunta para ser letra muerta",
+  "summary": "La reforma aprobada en el Senado confiere cargas operativas inviables para el INBAL y el INAH; es un “albazo lesgistivo” y una “tautología jurídica” en materia de cobro de derechos; “es producto de un trauma ideológico”, señalan especialistas.",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/arteseideas/reforma-ley-monumentos-apunta-letra-muerta-20261215-849210.html",
+  "category": "Economía",
+  "date": "2026-12-15 21:01",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21fdfbdcf42.jpeg",
+  "resumen": "Especialistas advierten que la reforma a la Ley de Monumentos, aprobada en el Senado, podría quedar en letra muerta por imponer cargas operativas inviables al INBAL y al INAH en materia de cobro de derechos.",
+  "title_en": "Reforms to Monuments Act aim to be dead letter",
+  "summary_en": "The reform passed at the Senate puts an unworkable operational burden on INBAL and INAH. It's a \"bad face\" and a \"legal tautology\" with respect to collection of rights. \"It's an ideological trauma,\" say specialists.",
+  "resumen_en": "Specialists warn that the reform of the Monuments Act, passed by the Senate, could be put into dead letter by imposing unenforceable operational burdens on INBAL and INAH with respect to collection of rights."
+ },
+ {
+  "title": "Dow Jones cayó por quinta sesión consecutiva",
+  "summary": "Las dos bolsas que operan en México también extendieron su racha negativa sumando cuatro sesiones.",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/mercados/dow-jones-cayo-quinta-sesion-consecutiva-20261215-849205.html",
+  "category": "Economía",
+  "date": "2026-12-15 20:52",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/26/6a66ba6246344.jpeg",
+  "resumen": "El Dow Jones cayó por quinta sesión consecutiva y el ánimo negativo también alcanzó a México, donde las dos bolsas que operan en el país extendieron su racha adversa sumando ya cuatro sesiones seguidas.",
+  "title_en": "Dow Jones fell for fifth consecutive session",
+  "summary_en": "The two bags that operate in Mexico also spread their negative streak by adding up to four sessions.",
+  "resumen_en": "The Dow Jones fell for his fifth consecutive session and his negative mood also reached Mexico, where the two bags that operate in the country spread their adverse streak by adding up to four consecutive sessions."
+ },
+ {
+  "title": "Rafa Márquez tendrá doble examen antes de Nations League",
+  "summary": "La Selección Mexicana enfrentará a Uruguay y Guatemala fuera de Fecha FIFA con la mira puesta en vencer a Estados Unidos en la primera cita oficial de 2027.",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/deportes/rafa-marquez-tendra-doble-examen-nations-league-20261215-849206.html",
+  "category": "Deportes",
+  "date": "2026-12-15 20:50",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21fc0708ec9.jpeg",
+  "resumen": "Rafa Márquez tendrá dos pruebas con la Selección Mexicana antes de la Nations League, ante Uruguay y Guatemala fuera de Fecha FIFA. El objetivo apunta a llegar listo para vencer a Estados Unidos en la primera cita oficial de 2027.",
+  "title_en": "Rafa Márquez will have a double examination before Nations League",
+  "summary_en": "The Mexican Team will face Uruguay and Guatemala outside FIFA date with an aim to defeat the U.S. at its first official date of 2027.",
+  "resumen_en": "Rafa Márquez will have two tests with the Mexican Team before the Nations League, before Uruguay and Guatemala outside FIFA date. The goal aims to get ready to beat the U.S. at the first official date of 2027."
+ },
+ {
+  "title": "Dos embarcaciones quedan a la deriva en Cozumel: rescatan con vida a 12 tripulantes",
+  "summary": "En medio del mal tiempo por el paso del frente frío número 2 en la Península de Yucatán, autoridades de Quintana Roo realizaron este martes dos operativos de búsqueda y rescate de sendas embarcaciones en aguas de Cozumel. De acuerdo con información oficial, seis personas de una embarcación que se hundió y otros seis tripulantes […]",
+  "source": "Diario de Yucatán",
+  "url": "https://www.yucatan.com.mx/mexico/2026/12/15/rescatan-12-tripulantes-dos-embarcaciones-deriva-cozumel.html",
+  "category": "Estados",
+  "date": "2026-12-15 20:36",
+  "image": "",
+  "resumen": "Doce personas volvieron a tierra con vida después de una jornada en la que el mar de Cozumel se puso en contra de dos embarcaciones casi al mismo tiempo. El mal tiempo asociado al paso del frente frío número 2 por la Península de Yucatán convirtió lo que debía ser una salida más en dos emergencias que obligaron a desplegar operativos de búsqueda y rescate en distintos puntos de la isla. La Secretaría de Seguridad Ciudadana de Quintana Roo informó que, al final, los doce tripulantes fueron localizados y rescatados con vida, en un trabajo en el que participaron corporaciones de seguridad, personal de rescate y otras dependencias. Detrás de ese saldo favorable hay dos historias de riesgo que se desarrollaron con horas de diferencia y que pusieron a prueba la coordinación de las autoridades en condiciones marítimas complicadas.\n\nEl primer incidente ocurrió a 20 millas náuticas de Punta Molas, al sur de Cozumel, donde una embarcación tipo ballenera en la que viajaban seis personas dedicadas a actividades de pesca y buceo se pantoqueó y terminó hundiéndose. Según la información oficial, una ola de gran tamaño golpeó la nave en medio de las condiciones adversas que prevalecían en la zona, y el desenlace pudo haber sido mucho peor si uno de los tripulantes no hubiera conseguido llegar a la orilla para pedir ayuda. Ese aviso permitió activar los protocolos de búsqueda y rescate, aunque las labores se realizaron con el mar revuelto por la presencia de un evento de norte en la isla, un escenario que complica tanto la localización de personas en el agua como la maniobra de las embarcaciones de auxilio.\n\nEn ese operativo participaron elementos de la Policía Estatal, la Secretaría de Marina, la Policía Municipal, personal de Búsqueda y Rescate, servicios médicos de emergencia y Protección Civil. La coordinación entre dependencias permitió ubicar a los seis ocupantes y rescatarlos con vida; todos recibieron atención y, de acuerdo con la información oficial, se encontraban bien. Horas después, sin embargo, la jornada volvió a encender las alarmas: la embarcación Mariam, también con seis tripulantes, tuvo una emergencia en aguas de la zona oriental de Cozumel, a la altura de Chen Río. Tras el reporte se activaron de nuevo los protocolos de atención y búsqueda, esta vez con la participación de la Marina, la Guardia Nacional, la Policía Estatal y personal de Búsqueda y Rescate, y las autoridades reportaron que los seis integrantes quedaron a salvo, entre ellos Gilberto Cavar, Antonio Chi y Cristian May, mencionados en el boletín oficial.\n\nLos dos rescates ocurrieron en una misma jornada de condiciones meteorológicas adversas en las costas de Quintana Roo, asociadas a la llegada del frente frío número 2 a la Península de Yucatán. Ese tipo de sistemas suele traer consigo vientos fuertes y oleaje elevado en la región, un recordatorio de lo rápido que puede cambiar el panorama para quienes salen al mar en embarcaciones menores, ya sea para pescar, bucear o trabajar. Esta vez, el balance fue el mejor posible: doce personas que enfrentaron situaciones de emergencia en aguas de Cozumel fueron rescatadas con vida gracias a la respuesta coordinada de varias corporaciones. La historia deja, eso sí, una advertencia clara para los días de norte: el mar no perdona descuidos, y atender los avisos meteorológicos puede marcar la diferencia entre una anécdota de susto y una tragedia.",
+  "title_en": "Two ships are leapt at Cozumel: they rescue 12 crew members alive",
+  "summary_en": "Amidst bad time through cold front number 2 at Yucatan Peninsula, authorities at Quintana Roo conducted two search and rescue operations for ships in Cozumel waters this Tuesday. According to official information, 6 people from a ship that sank and 6 other crew members [...]",
+  "resumen_en": "Twelve people returned to the ground alive after a day at which the sea of Cozumel was put against two ships at about the same time. The bad weather associated with cold front crossing number 2 through Yucatan Peninsula turned what had to be an exit more into two emergencies that forced them to deploy search and rescue operations at different points of the island. The Civil Security Secretariat of Quintana Roo reported that, at the end, the twelve crew members were found and rescued with their lives at a job involving security corporations, rescue personnel and other dependencies. Behind that favourable balance are two risk stories that have been developed with hours of difference and that have tested the co-ordination of authorities under complicated maritime conditions.\n\nThe first incident occurred at 20 nautical miles from Punta Molas, south of Cozumel, where a whale boat with 6 people travelling to fishing and diving was pitcher and eventually sink. According to official information, a large wave hit the ship amidst the adverse conditions prevailing in the area, and the outcome could have been far worse if one of the crew had been unable to reach the shore to get help. That notice allowed to activate the search and rescue protocols, although the jobs were performed with the sea stirred by the presence of an event from north onto the island, a stage that complicates both the location of people in water and the manoeuvre of relief ships.\n\nThe operations involved elements of the State police, the Maritime Secretariat, the Municipal police, search and rescue personnel, emergency medical and civil protection. The inter-unit co-ordination allowed for the location and rescue of the six occupants with their lives and they all received care and, according to official information, were well. A few hours later, however, the day re-ignited the alarms: the ship with 6 crew members and Mariam had an emergency in waters from the eastern area of Cozumel at Chen Rio. Following the report, care and search protocols have been activated again, this time with the participation of the Navy, the National Guard, the State police and search and rescue personnel, and the authorities have reported that the six members have been saved, including Gilberto Cavar, Antonio Chi and Cristian May, mentioned in the official newsletter.\n\nThe two bailout occurred at the same day as adverse weather conditions at the coast of Quintana Roo, associated with the arrival of cold front number 2 to the Yucatan Peninsula. That type of system usually brings with it strong winds and high waves in the region, a reminder of how quickly the landscape can change for those who leave at sea on minor ships, whether to fish, dive or work. This time, the balance was best possible: 12 people who faced emergency situations in Cozumel waters were rescued alive with a coordinated response from several corporations. History leaves a clear warning to the North: the sea does not forgive carelessly and listening to weather warnings can make a difference between an anecdota of fear and a tragedy."
+ },
+ {
+  "title": "“Sí fui bailarina”, responde Claudia Sheinbaum a comentarios de Trump en el G20",
+  "summary": "MIAMI.- Durante su participación en la segunda plenaria “Abundancia Energética” en el G20, Claudia Sheinbaum aprovechó el intercambio con Donald Trump para hablar de su trayectoria académica y profesional. Cabe señalar que la mandataria federal recordó que el pasado lunes el mandatario estadounidense comentó que ella había estudiado ballet. “Ayer mencionó,…",
+  "source": "Diario de Yucatán",
+  "url": "https://www.yucatan.com.mx/mundo/2026/12/15/si-fui-bailarina-responde-claudia-sheinbaum-a-comentarios-de-trump-en-el-g20.html",
+  "category": "Política",
+  "date": "2026-12-15 20:17",
+  "image": "",
+  "resumen": "«Sí fui bailarina», le respondió Claudia Sheinbaum a Donald Trump durante el G20, donde aprovechó el intercambio para hablar de su trayectoria académica y profesional tras el comentario del mandatario sobre su pasado en el ballet.",
+  "title_en": "\"I was a dancer,\" Claudia Sheinbaum responded to Trump's comments at G20",
+  "summary_en": "MIMI.- During his participation in the second plenary \"Abundance Energetics\" at G20, Claudia Sheinbaum seduced his exchange with Donald Trump to discuss his academic and professional career. It should be noted that the federal mandataria recalled that last Monday the U.S. president commented that she had studied ballet. \"Yesterday she mentioned,",
+  "resumen_en": "\"I did be a dancer,\" Claudia Sheinbaum responded to Donald Trump during the G20, where she had been interested to discuss his academic and professional career after the president's comment about his past at his ballet."
+ },
+ {
+  "title": "Congreso de Veracruz aprueba presupuesto de 185 mil millones para 2027; contempla alza de 4.6%",
+  "summary": "Con 42 votos a favor y ocho en contra, los legisladores locales aprobaron el proyecto de Presupuesto de Egresos",
+  "source": "El Universal",
+  "url": "https://www.eluniversal.com.mx/estados/congreso-de-veracruz-aprueba-presupuesto-de-185-mil-millones-para-2027-contempla-alza-de-46/",
+  "category": "Estados",
+  "date": "2026-12-15 19:54",
+  "image": "https://www.eluniversal.com.mx/resizer/v2/RDAB2B5J75HGZG5AJIWB2KD7EE.jpg?auth=f94a2e45370ca58c16a33104848671c9cc7b6eb736b948ecb3cc7359c778a858&smart=true&width=500",
+  "resumen": "Con 42 votos a favor y ocho en contra, el Congreso de Veracruz aprobó un presupuesto de 185 mil millones para 2027, que contempla un alza de 4.6%.",
+  "title_en": "Congress of Veracruz approves budget of 185 billion by 2027 with an increase of 4.6%",
+  "summary_en": "With 42 votes for and eight against, local lawmakers adopted the draft Progress Budget",
+  "resumen_en": "With 42 votes in favour and eight against, the Congress of Veracruz adopted a budget of 185 billion by 2027, with an increase of 4.6%."
+ },
+ {
+  "title": "Enzo Fittipaldi reconoce el apoyo de Carlos Slim Domit y Escudería TELMEX: “Sin ellos no estaría donde estoy”",
+  "summary": "El piloto de Lola Cars mostró su agradecimiento al programa mexicano de desarrollo del automovilismo y aseguró que sin ellos no estaría donde está actualmente",
+  "source": "El Universal",
+  "url": "https://www.eluniversal.com.mx/deportes/enzo-fittipaldi-reconoce-el-apoyo-de-carlos-slim-domit-y-escuderia-telmex-sin-ellos-no-estaria-donde-estoy/",
+  "category": "Nación",
+  "date": "2026-12-15 19:43",
+  "image": "https://www.eluniversal.com.mx/resizer/v2/YPHFY3SK4VAB3K3QHR24HRU6MQ.jpg?auth=0aa377ac27e2e03a4f66502621d2a4cb28edcd01deef3eef62f50f82686d0422&smart=true&width=500",
+  "resumen": "Enzo Fittipaldi no escatimó en gratitud: el piloto de Lola Cars reconoció que el respaldo de Carlos Slim Domit y de Escudería TELMEX, el programa mexicano de desarrollo del automovilismo, ha sido clave para llegar hasta donde está.",
+  "title_en": "Enzo Fitipaldi recognizes the support of Carlos Slim Domite and TELMEX's Escataria: \"Without them I wouldn't be where I'm at.\"",
+  "summary_en": "The Lola Cars pilot expressed his gratitude to the Mexican car development program and stated that without them she would be nowhere currently",
+  "resumen_en": "Enzo Fitipaldi did not spare his gratitude: Lola Cars's pilot acknowledged that the support of Carlos Slim Domit and Escumaria TELMEX, the Mexican car development program, have been key to get to his place."
+ },
+ {
+  "title": "Marina despliega búsqueda de \"El Casco 81\" en Sinaloa; lanza volantes para pedir apoyo ciudadano",
+  "summary": "En el documento que fue lanzado desde un helicóptero se da un número telefónico para que reporte la sociedad la posible presencia del generador de violencia",
+  "source": "El Universal",
+  "url": "https://www.eluniversal.com.mx/estados/marina-despliega-busqueda-de-el-casco-81-en-sinaloa-lanza-volantes-para-pedir-apoyo-ciudadano/",
+  "category": "Seguridad",
+  "date": "2026-12-15 19:43",
+  "image": "https://www.eluniversal.com.mx/resizer/v2/JB7TBHTUBRHAPPSDRLG7YKO5GM.jpg?auth=5188083ce308a9fad8e9028e4b6d635de61e4f3cd0daf79ca2375879223122e2&smart=true&width=500",
+  "resumen": "La Marina busca en Sinaloa a “El Casco 81” y lanzó volantes desde un helicóptero para pedir apoyo ciudadano. En el documento se incluye un número telefónico para reportar su posible presencia.",
+  "title_en": "Marina Realizes Search for \"El Casco 81\" in Sinaloa and Flyers to demand citizen support",
+  "summary_en": "The document that was launched from a helicopter gives a phone number for society to report the potential presence of the violence generator",
+  "resumen_en": "The Navy searches Sinaloa for \"El Casco 81\" and flew from a helicopter to demand citizen support. The document includes a phone number to report their potential presence."
+ },
+ {
+  "title": "Julián Quiñones, el mexicano titular del gol en Arabia",
+  "summary": "El delantero del Al-Qadsiah firmó su quinto triplete en el futbol saudí en la goleada 6-1 sobre Al-Hazm y llego a 47 goles oficiales en 2026, cuatro más que los 43 que Hugo Sanchez marcó en 1989.",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/deportes/julian-quinones-mexicano-titular-gol-arabia-20261215-849195.html",
+  "category": "Deportes",
+  "date": "2026-12-15 19:41",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21eb5db1eab.jpeg",
+  "resumen": "Julián Quiñones sigue encendido en Arabia Saudita: firmó su quinto triplete con el Al-Qadsiah en la goleada 6-1 sobre Al-Hazm y llegó a 47 goles oficiales en 2026, cuatro más que los 43 que Hugo Sánchez marcó en 1989.",
+  "title_en": "Julián Quiñones, the Mexican goal holder in Arabia",
+  "summary_en": "The front man at Al-Qadsiah signed his fifth triple at Saudi football at the 6-1 hit at Al-Hazm and reached 47 official goals in 2026, four more than the 43 that Hugo Sanchez marked in 1989.",
+  "resumen_en": "Julian Quiñones continues to light up in Saudi Arabia: she signed his fifth triple with Al-Qadsiah at pounding 6-1 at Al-Hazm and reached 47 official goals in 2026, four more than the 43 that Hugo Sanchez marked in 1989."
+ },
+ {
+  "title": "Retienen a 39 agentes en Nuevo Zirosto, Michoacán, para impedir detención de exjefe de tenencia",
+  "summary": "MICHOACÁN.- La retención de elementos de seguridad mantiene la tensión en Nuevo Zirosto, comunidad del municipio de Uruapan, Michoacán, donde habitantes impidieron que las autoridades cumplimentaran una orden de aprehensión. La Fiscalía estatal confirmó que 39 agentes de la Guardia Civil y de Investigación permanecen retenidos, mientras las corporaciones…",
+  "source": "Diario de Yucatán",
+  "url": "https://www.yucatan.com.mx/mexico/2026/12/15/retienen-a-39-agentes-en-nuevo-zirosto-michoacan-para-impedir-detencion-de-exjefe-de-tenencia.html",
+  "category": "Seguridad",
+  "date": "2026-12-15 19:40",
+  "image": "",
+  "resumen": "La tensión se mantiene en Nuevo Zirosto, en Uruapan, Michoacán, donde habitantes retuvieron a 39 agentes para impedir la detención de un exjefe de tenencia. La Fiscalía estatal confirmó que los elementos de la Guardia Civil y de Investigación siguen retenidos.",
+  "title_en": "39 police officers are held at Nuevo Zirosto, Michoacan, to prevent their detention",
+  "summary_en": "MICHUNGARY The retention of security elements keeps the tension at Nuevo Zirosto, a community of Uruapan municipality, Michoacan, where inhabitants prevented authorities from complying with an arrest warrant. The State Prosecutor's Office confirmed that 39 Civil and Investigation Guard officers are held while corporations...",
+  "resumen_en": "The tension remains in Nuevo Zirosto, Uruapan, Michoacan, where 39 police officers were held to prevent the detention of a former tenancy manager. The State Prosecutor's Office confirmed that Civil and Investigation Guard elements are still held."
+ },
+ {
+  "title": "Alejandro Magallanes y el arte de cuestionar el valor de los objetos",
+  "summary": "Con Miscelánea, el artista mexicano pone sobre la mesa las contradicciones de un mercado que establece jerarquías entre la obra de arte, el diseño y los objetos de uso cotidiano.",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/opinion/alejandro-magallanes-arte-cuestionar-valor-objetos-20261215-849190.html",
+  "category": "Economía",
+  "date": "2026-12-15 19:19",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/05/15/68263e152671c.r_d.319-246-0.png",
+  "resumen": "Con Miscelánea, Alejandro Magallanes cuestiona el valor de los objetos y pone sobre la mesa las contradicciones de un mercado que establece jerarquías entre el arte, el diseño y lo cotidiano.",
+  "title_en": "Alejandro Magallanes and the art of questioning the value of objects",
+  "summary_en": "With Miscelanea, the Mexican artist puts on the table the contradictions of a market that lays down hierarchies between the work of art, design and objects of daily use.",
+  "resumen_en": "With Angelanea, Alejandro Magallanes challenges the value of objects and puts on the table the contradictions of a market that lays down hierarchies between art, design and everyday."
+ },
+ {
+  "title": "Congreso aprueba Paquete Fiscal 2027 para Quintana Roo",
+  "summary": "Se contempla un aumento de 1.5% respecto al 2026, además de 2,757 millones para inversión pública, sin nuevos impuestos.",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/estados/congreso-aprueba-paquete-fiscal-2027-quintana-roo-20261215-849188.html",
+  "category": "Estados",
+  "date": "2026-12-15 19:12",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/10/15/670f4a8e2a992.jpeg",
+  "resumen": "El Congreso aprobó el Paquete Fiscal 2027 para Quintana Roo, con un aumento de 1.5% respecto a 2026 y 2,757 millones para inversión pública, sin nuevos impuestos.",
+  "title_en": "Congress approves fiscal package 2027 for Quintana Roo",
+  "summary_en": "A 1.5% increase from 2026 and an figure of 2.757 million for public investment with no new taxes.",
+  "resumen_en": "The Congress approved fiscal package 2027 for quintana Roo with an increase of 1.5% from 2026 and 2.757 million for public investment with no new taxes."
+ },
+ {
+  "title": "Frente frío 12 dejará lluvias puntuales torrenciales en el sureste y heladas en gran parte del país",
+  "summary": "Para la noche de este martes y la madrugada del miércoles, el Servicio Meteorológico Nacional advirtió que el frente frío número 12 mantendrá lluvias puntuales torrenciales en el norte y oriente de Chiapas y el sur y occidente de Tabasco.",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/politica/frente-frio-12-dejara-lluvias-puntuales-torrenciales-sureste-heladas-gran-parte-pais-20261215-849184.html",
+  "category": "Estados",
+  "date": "2026-12-15 18:57",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/02/08/69893b6bccb71.jpeg",
+  "resumen": "Prepárate para una noche complicada: el frente frío 12 mantendrá lluvias puntuales torrenciales en el norte y oriente de Chiapas y el sur y occidente de Tabasco, además de heladas en gran parte del país.",
+  "title_en": "Cold Front 12 will leave tidal tidal rain in the south-east and frost in much of the country",
+  "summary_en": "For the night of this Tuesday and the morning of Wednesday, the National Meteorological Service warned that cold front number 12 will maintain tidal tidal rain in the north and east of Chiapas and South and West of Tabasco.",
+  "resumen_en": "Prepare for a complicated night: cold front 12 will maintain tidal tidal rain in the north and east of Chiapas and South and West of Tabasco as well as frost in much of the country."
+ },
+ {
+  "title": "ANPACT cuestiona determinación de EU ante esfuerzos de integración automotriz bajo el T-MEC",
+  "summary": "Rogelio Arzate, presidente de la Asociación Nacional de Productores de Autobuses, Camiones y Tractocamiones (ANPACT), manifestó preocupación por la determinación de la Oficina del Representante Comercial de Estados Unidos (USTR), en el marco de la Sección 301 de la Ley de Comercio de 1974, respecto de un supuesto exceso de capacidad industrial en México.",
+  "source": "El Economista",
+  "url": "https://www.eleconomista.com.mx/empresas/anpact-cuestiona-determinacion-eu-esfuerzos-integracion-automotriz-t-mec-20261215-849182.html",
+  "category": "Economía",
+  "date": "2026-12-15 18:48",
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/08/28/68aff7f49ada0.r_d.1323-635-0.jpeg",
+  "resumen": "La ANPACT cuestionó una determinación de Estados Unidos sobre un supuesto exceso de capacidad industrial en México, al considerar que choca con los esfuerzos de integración automotriz bajo el T-MEC.",
+  "title_en": "ANPACT challenges EU's determination to car integration efforts under T-MEC",
+  "summary_en": "Rogelio Arzate, president of the National Association of Bus, Truck and Trackocamion Producers (ANPACT), expressed concern about the determination of the Office of the U.S. Commercial Representative (ICTR) under Section 301 of the 1974 Trade Act with respect to an alleged excess of industrial capacity in Mexico.",
+  "resumen_en": "The ANPACT called into question a U.S. decision about an alleged excess of industrial capacity in Mexico, considering that it confronts with car integration efforts under the T-MEC."
+ },
+ {
+  "title": "Peso ‘se gasta la quincena’: Cierra con depreciación frente al dólar",
+  "summary": "El estrecho diferencial de tasas de interés entre México y Estados Unidos mantiene cautelosos a los inversionistas, mientras el dólar se vende en 20.40 pesos en bancos.",
+  "source": "El Financiero",
+  "url": "https://www.elfinanciero.com.mx/mercados/2026/12/15/peso-dolar-precio-hoy-15-de-diciembre-de-2026/",
+  "category": "Economía",
+  "date": "2026-12-15 15:26",
+  "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/12_xhPVRSnND0KsW5pu_V_uSFW8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/5UP5BE7TWBEMDKVKNIYPFCQYIQ.png",
+  "resumen": "El peso no tuvo un buen martes de quincena frente al dólar, que se vende en 20.34 pesos en bancos. La cautela de los inversionistas se explica por el estrecho diferencial de tasas entre México y Estados Unidos.",
+  "title_en": "'fortnight's Tuesday 'doesn't suit the weight: how much do you lose to the HOY dollar?",
+  "summary_en": "The narrow interest rate differential between Mexico and the U.S. keeps investors cautious while the dollar's sale at 2034 pesos at banks.",
+  "resumen_en": "The weight did not have a good fortnight's Tuesday versus the dollar, which is sold at 2034 pesos at banks. The caution of investors is explain by the narrow differential of prices between Mexico and the US."
+ },
+ {
   "title": "Cámara de Diputados lanza advertencia a Samuel García: deberá aclarar cuentas sobre el dinero de NL",
   "summary": "Raúl Bolaños descartó reunirse con el gobernador de Nuevo León y señaló que deberá aclarar ante las autoridades las observaciones de la ASF sobre el manejo de recursos públicos",
   "source": "Infobae México",
@@ -2291,291 +2492,5 @@ window.MEXICO_INFORMA_NEWS = [
   "summary_en": "The Governor of Nuevo León should not only fight with his account blockade but also have an outstanding matter with the state Congress",
   "resumen": "Samuel García sumó otro frente abierto: un ministro de la Suprema Corte rechazó frenar uno de los juicios políticos en su contra, que se suma al bloqueo de sus cuentas y al asunto pendiente con el Congreso de Nuevo León.",
   "resumen_en": "Samuel García added another open front: a Supreme Court Minister refused to put an end to one of his political trials, and his bills and his outstanding issue with the Nuevo León Congress."
- },
- {
-  "title": "Abre el Palacio de los Deseos en CDMX: así puedes enviar tu carta a Santa y los Reyes Magos este 2026",
-  "summary": "El Palacio Postal, una de las joyas arquitectónicas del Centro Histórico, abre sus puertas cada diciembre para que niños envíen sus cartas al Polo Norte y a la Estrella de Belén",
-  "source": "Infobae México",
-  "url": "https://www.infobae.com/mexico/2026/12/16/abre-el-palacio-de-los-deseos-en-cdmx-asi-puedes-enviar-tu-carta-a-santa-y-los-reyes-magos-este-2026/",
-  "category": "Estados",
-  "date": "2026-12-15 19:15",
-  "image": "https://www.infobae.com/resizer/v2/QYDF647ECJBRLAZHBG4Z7EXMBA.png?auth=e0cd8813a56aa343a9a89a5532698d0c6c4802c7df3e5e1dfb15818a6d040c47&smart=true&width=2752&height=1536",
-  "title_en": "Open the Palace of Wand at CDMX: so you can send your letter to Santa and the Kings this 2026",
-  "summary_en": "The Postal Palace, an architectural jewel of the historic centre, opens its doors every December so that children send their letters to the North Pole and to the Star of Bethlehem",
-  "resumen": "El Palacio de los Deseos ya abrió en la CDMX para que niñas y niños envíen su carta a Santa y a los Reyes Magos este 2026. Como cada diciembre, el Palacio Postal recibe esos mensajes rumbo al Polo Norte y a la Estrella de Belén.",
-  "resumen_en": "The Palace of Wraith has been opened at the CDMX for girls and boys to send their letter to Santa and to the Mages this 2026. Like every December, the Post Palace receives these messages to the North Pole and the Star of Bethlehem."
- },
- {
-  "title": "De Rafa Wayne a El Seras: los influencers asesinados durante transmisiones en vivo en México",
-  "summary": "Al menos cuatro creadores de contenido fueron asesinados frente a sus seguidores en México entre 2023 y 2026",
-  "source": "Infobae México",
-  "url": "https://www.infobae.com/mexico/2026/12/16/de-rafa-wayne-a-el-seras-los-influencers-asesinados-durante-transmisiones-en-vivo-en-mexico/",
-  "category": "Nación",
-  "date": "2026-12-15 19:12",
-  "image": "https://www.infobae.com/resizer/v2/HOZQBHBS35EC5O6HRJV46F3EAA.png?auth=3e5b9442e15a1383571d8bb193e17f86f864885aeebe1108a11c0cbe943893c6&smart=true&width=1920&height=1080",
-  "title_en": "From Rafa Wayne to El Seras: Influencers killed during live broadcast in Mexico",
-  "summary_en": "At least four content creators were killed in front of their followers in Mexico between 2023 and 2026",
-  "resumen": "De Rafa Wayne a El Seras, al menos cuatro creadores de contenido fueron asesinados en México mientras transmitían en vivo frente a sus seguidores, entre 2023 y 2026, en casos que encendieron las alarmas.",
-  "resumen_en": "From Rafa Wayne to El Seras, at least four content creators were killed in Mexico while they broadcast live in front of their followers, between 2023 and 2026, in cases that light their alarms."
- },
- {
-  "title": "En febrero empezará la remodelación de la Línea 3 del Metro CDMX: revelan posibles cierres y el tiempo de obras",
-  "summary": "El director del STC informó que se coordinarán medidas de transporte alternativo con autobuses de RTP ante la posible suspensión del servicio en algunas estaciones",
-  "source": "Infobae México",
-  "url": "https://www.infobae.com/mexico/2026/12/16/en-febrero-empezara-la-remodelacion-de-la-linea-3-del-metro-cdmx-revelan-posibles-cierres-y-el-tiempo-de-obras/",
-  "category": "Estados",
-  "date": "2026-12-15 19:07",
-  "image": "https://www.infobae.com/resizer/v2/435JKX3HANB37C56QDYW5ICEMI.jpg?auth=2b9f2aea22c2425f86bf480be3a278dced05d7bb08fb1e13946129de21661477&smart=true&width=1920&height=1281",
-  "title_en": "The refurbishment of line 3 of the CDMX Metro will start in February: they reveal potential closures and construction time",
-  "summary_en": "The ETC Director reported that alternative transport measures with RTP buses will be coordinated with potential service suspension at some stations",
-  "resumen": "En febrero comenzará la remodelación de la Línea 3 del Metro de la CDMX, con posibles cierres que ya fueron revelados. El director del STC adelantó que habrá transporte alternativo con autobuses de RTP si se suspende el servicio en algunas estaciones.",
-  "resumen_en": "The refurbishment of line 3 of the CDMX Metro will start in February with potential closures that have been revealed. The ETC director advanced that there will be alternative transport with RTP buses if service at some stations is suspended."
- },
- {
-  "title": "Él es Boris García Ildefonso, el artesano detrás del vestido de Sheinbaum en el G20; conoce su trayectoria",
-  "summary": "El arte textil mazateco capturó los reflectores durante la cena de gala en Mar-A-Lago",
-  "source": "El Universal",
-  "url": "https://www.eluniversal.com.mx/tendencias/el-es-boris-garcia-ildefonso-el-artesano-detras-del-vestido-de-sheinbaum-en-el-g20-conoce-su-trayectoria/",
-  "category": "Cultura",
-  "date": "2026-12-15 19:06",
-  "image": "https://www.eluniversal.com.mx/resizer/v2/STDHJ3KLQNDPZLTOHWRZTDT3XE.jpg?auth=a87189d73f744d9487fe39d9260a152932fff2bc36b8128aa4096f58d14729c2&smart=true&width=500",
-  "title_en": "He's Boris García Ildefonso, the artisan behind Sheinbaum's dress at G20. He knows his path.",
-  "summary_en": "The mazateco textile art captured the reflectors at the gala dinner at Mar-A-Lake",
-  "resumen": "Boris García Ildefonso es el artesano detrás del vestido de Sheinbaum en el G20, una pieza con la que el arte textil mazateco capturó los reflectores durante la cena de gala en Mar-A-Lago.",
-  "resumen_en": "Boris García Ildephonso is the artisan behind Sheinbaum's G20 dress, a piece with which mazateco textile art captured reflectors at the gala dinner at Mar-A-Lake."
- },
- {
-  "title": "PAN explota contra Sheinbaum por el G20 y exige la renuncia del canciller Roberto Velasco",
-  "summary": "Diputados panistas calificaron como un fracaso la participación de la presidenta en Miami, al señalar que no consiguió una reunión bilateral con Donald Trump ni avances comerciales",
-  "source": "Infobae México",
-  "url": "https://www.infobae.com/mexico/2026/12/16/pan-explota-contra-sheinbaum-por-el-g20-y-exige-la-renuncia-del-canciller-roberto-velasco/",
-  "category": "Política",
-  "date": "2026-12-15 19:05",
-  "image": "https://www.infobae.com/resizer/v2/7VUEULCLUFDJFHPGAOBZ32NCMM.JPG?auth=f1e5d63cb3ec159297914ef04197d8240b4069f5b5fe490d950a1ed7da286ec5&smart=true&width=3651&height=2434",
-  "title_en": "PAN exploits against Sheinbaum by G20 and demand the resignation of Chancellor Roberto Velasco",
-  "summary_en": "Panist deputies called the president's participation in Miami a failure to achieve a bilateral meeting with Donald Trump and commercial advances",
-  "resumen": "El PAN arremetió contra Sheinbaum por su participación en el G20 y exigió la renuncia del canciller Roberto Velasco. Diputados panistas la calificaron como un fracaso al señalar que no hubo reunión bilateral con Donald Trump ni avances comerciales.",
-  "resumen_en": "The PAN attested Sheinbaum for his participation in the G20 and demanded the resignation of Chancellor Roberto Velasco. Panist deputies referred to her as a failure to note that there was no bilateral meeting with Donald Trump or trade advances."
- },
- {
-  "title": "Sismo de 4.0 de magnitud se registra en Oaxaca",
-  "summary": "El movimiento sísmico sucedió a las 18:14 horas, a una distancia de 16 km de Río Grande y tuvo una profundidad de 11.6 km",
-  "source": "Infobae México",
-  "url": "https://www.infobae.com/mexico/2026/12/16/sismo-de-40-de-magnitud-se-registra-en-oaxaca/",
-  "category": "Estados",
-  "date": "2026-12-15 19:01",
-  "image": "https://www.infobae.com/resizer/v2/IVAV5TIJM5FS3JVFJ2YGPI2FEQ.jpg?auth=cc126fd72c9b26bf7cab7aa7113d1512c68c51b58e8e2731c2a95f2c6a8cfe6e&smart=true&width=1920&height=1080",
-  "title_en": "The magnitude of an earthquake of 4.0 is recorded in Oaxaca",
-  "summary_en": "The seismic movement happened at 18: 14 hours, at a distance of 16 km from Rio Grande and had a depth of 11.6 km",
-  "resumen": "Un sismo de magnitud 4.0 se registró en Oaxaca a las 18:14 horas, a 16 km de Río Grande y con una profundidad de 11.6 km.",
-  "resumen_en": "A magnitude 4.0 earthquake was registered at 6: 14 a.m. in Oaxaca, 16 km from Rio Grande and with a depth of 11.6 km."
- },
- {
-  "title": "Partidos políticos de Morelos definen primeras coaliciones para 2027; 12 partidos competirán por alcaldías y diputaciones",
-  "summary": "El organismo electoral tendrá hasta el próximo 24 de diciembre para concluir la revisión y, en caso de encontrar inconsistencias, solicitar las aclaraciones correspondientes",
-  "source": "El Universal",
-  "url": "https://www.eluniversal.com.mx/estados/partidos-politicos-de-morelos-definen-primeras-coaliciones-para-2027-12-partidos-competiran-por-alcaldias-y-diputaciones/",
-  "category": "Estados",
-  "date": "2026-12-15 18:58",
-  "image": "https://www.eluniversal.com.mx/resizer/v2/GXNC2JP6OFGYVH6STK7PTD433E.jpg?auth=dd0d8041f7eb8419fa46b7582b2435a5865b1ae4fb558e1853159a2fc74c6944&smart=true&width=500",
-  "title_en": "Political parties of Morelos define first coalitions by 2027 and 12 parties will compete by mayors and deputies",
-  "summary_en": "The electoral body will have until 24 December to complete the review and, if inconstrictions have been found, to seek appropriate clarification",
-  "resumen": "Morelos ya calienta motores rumbo a 2027: los partidos definieron sus primeras coaliciones y serán 12 los que compitan por alcaldías y diputaciones, mientras el organismo electoral revisará los acuerdos hasta el 24 de diciembre.",
-  "resumen_en": "Morelos already heats engines to 2027: the parties have defined their first coalitions and 12 will compete for mayors and deputies while the electoral body will review the agreements until 24 December."
- },
- {
-  "title": "México se juega la firma del acuerdo comercial con EEUU entre presión por importaciones de China y Vietnam",
-  "summary": "La administración de Trump ha advertido sobre la imposición de aranceles por sobreproducción en el sector manufacturero",
-  "source": "Infobae México",
-  "url": "https://www.infobae.com/mexico/2026/12/16/mexico-se-juega-la-firma-del-acuerdo-comercial-con-eeuu-bajo-presion-por-importaciones-de-china-y-vietnam/",
-  "category": "Economía",
-  "date": "2026-12-15 18:58",
-  "image": "https://www.infobae.com/resizer/v2/VDEP6FIK3NFS7CP4QNEACSDOS4.JPG?auth=61cc67ebde21480dcb3cb61c40989485a99616be4c2aed706b77e5b7e9217a69&smart=true&width=4753&height=3169",
-  "title_en": "Mexico challenges the signing of trade agreement with the US between pressure for imports from China and Vietnam",
-  "summary_en": "Trump's administration has been warning about high production tariffs in manufacturing",
-  "resumen": "México se juega la firma del acuerdo comercial con Estados Unidos entre la presión por las importaciones de China y Vietnam y las advertencias de la administración de Trump sobre aranceles por sobreproducción manufacturera.",
-  "resumen_en": "Mexico's trade agreement with the US between pressure from China and Vietnam and warnings from Trump's administration about tariffs for manufacturing overproduction are currently under way."
- },
- {
-  "title": "Profeco logra reducción de 41% en contratos de adhesión con ocho empresas de telecomunicaciones; serán más accesibles, afirma",
-  "summary": "Explicó que, durante casi un año, la institución realizó mesas de trabajo para revisar estos documentos que otorgan seguridad jurídica tanto a empresas como a personas consumidoras",
-  "source": "El Universal",
-  "url": "https://www.eluniversal.com.mx/cartera/profeco-logra-reduccion-de-41-en-contratos-de-adhesion-con-ocho-empresas-de-telecomunicaciones-seran-mas-accesibles-afirma/",
-  "category": "Economía",
-  "date": "2026-12-15 18:55",
-  "image": "https://www.eluniversal.com.mx/resizer/v2/4OL34TOFTZFCVOOC4LSEHZHAQY.jpg?auth=6130a8a030042d4602c409582d2a57552115af8dd06aa119ed44a1f278efd455&smart=true&width=500",
-  "title_en": "The production achieved a 41% reduction in accession contracts with eight telecommunications companies and will be more accessible, she says.",
-  "summary_en": "He explained that for about a year, the institution held work tables to review these documents that give legal certainty to both businesses and consumers",
-  "resumen": "La Profeco logró reducir 41% los contratos de adhesión con ocho empresas de telecomunicaciones para hacerlos más accesibles. El ajuste salió de casi un año de mesas de trabajo para revisar documentos que dan seguridad jurídica a empresas y consumidores.",
-  "resumen_en": "The production achieved a reduction of 41% with eight telecommunications companies to make them more accessible. The adjustment came from about a year of work tables to review documents that give legal certainty to businesses and consumers."
- },
- {
-  "title": "Ciudadano obtiene registro como aspirante independiente en Puebla; deberá reunir 3% de firmas",
-  "summary": "En las elecciones locales de Puebla del 6 de junio de 2027, estarán en disputa 217 presidencias municipales y 41 diputaciones locales",
-  "source": "El Universal",
-  "url": "https://www.eluniversal.com.mx/estados/ciudadano-obtiene-registro-como-aspirante-independiente-en-puebla-debera-reunir-3-de-firmas/",
-  "category": "Estados",
-  "date": "2026-12-15 18:47",
-  "image": "https://www.eluniversal.com.mx/resizer/v2/BQQ7ITFF4RCGBKEX6EDHB5RRI4.jpg?auth=0c7552e2538d0c66812502ac977c16889ef28400784b3651e308dbc7c17f09be&smart=true&width=500",
-  "title_en": "Citizen gets registration as an independent seeker in Puebla and will have to gather 3% of signatures",
-  "summary_en": "At local elections in Puebla on June 6, 2027, 217 local and 41 local mayors will be at issue.",
-  "resumen": "Un ciudadano logró registrarse como aspirante independiente en Puebla y ahora deberá reunir el 3% de firmas rumbo a las elecciones locales del 6 de junio de 2027, donde estarán en juego 217 presidencias municipales y 41 diputaciones locales.",
-  "resumen_en": "A citizen had been registered as an independent asylum seeker in Puebla and currently had to have 3% of his or her signatures to the local elections of June 6, 2027, with 217 local and 41 local presidencies at play."
- },
- {
-  "title": "Precio de la mezcla mexicana de petróleo de este martes 15 de diciembre",
-  "summary": "El precio de la mezcla mexicana de petróleo se estima utilizando las fórmulas de precio por región geográfica con el cierre diario de las cotizaciones correspondientes",
-  "source": "Infobae México",
-  "url": "https://www.infobae.com/mexico/2026/12/16/precio-de-la-mezcla-mexicana-de-petroleo-de-este-martes-15-de-diciembre/",
-  "category": "Economía",
-  "date": "2026-12-15 18:46",
-  "image": "https://www.infobae.com/resizer/v2/33YTBUE3OBBPVLFWGLPV32LPWE.jpg?auth=3889e84da0417e29dec70095ad833c155ddf73f4af64314531229c0aae47fc2f&smart=true&width=1920&height=1080",
-  "title_en": "Mexican oil mix price for this Tuesday, December 15th",
-  "summary_en": "The price of the Mexican oil mix is estimated using price formulas by geographical region with daily closure of the corresponding prices",
-  "resumen": "Este es el precio de la mezcla mexicana de petróleo de este martes 15 de diciembre, estimado con las fórmulas por región geográfica y el cierre diario de las cotizaciones.",
-  "resumen_en": "That's the price of the Mexican oil mix from Tuesday, December 15th, with the formulas by geographical region and the daily closure of prices."
- },
- {
-  "title": "Detienen a médico en Guaymas, Sonora, por presunta negligencia en cirugía de cataratas; paciente perdió la visión",
-  "summary": "La orden judicial fue ejecutada el 14 de diciembre de 2026 en la calle 9, de la colonia Centro, en Guaymas",
-  "source": "El Universal",
-  "url": "https://www.eluniversal.com.mx/estados/detienen-a-medico-en-guaymas-sonora-por-presunta-negligencia-en-cirugia-de-cataratas-paciente-perdio-la-vision/",
-  "category": "Salud",
-  "date": "2026-12-15 18:40",
-  "image": "https://www.eluniversal.com.mx/resizer/v2/JNO5GZMXR5HARNHVNUC5Z4TFCQ.jpg?auth=5dc1b021b25a211ea24b4a3e2e6cc0a4d79644bea7eb96e29fd9e98059ca78bf&smart=true&width=500",
-  "title_en": "Medical care at Guaymas, Sonora, arrested for alleged negligence in cataract surgery and lost vision",
-  "summary_en": "The court order was put into effect on 14 December 2026 at 9 Street, Centre colony, Guaymas",
-  "resumen": "Un médico fue detenido en Guaymas, Sonora, acusado de presunta negligencia en una cirugía de cataratas tras la cual su paciente perdió la visión; la orden judicial se ejecutó el 14 de diciembre de 2026 en la colonia Centro.",
-  "resumen_en": "A doctor was arrested at Guaymas, Sonora, accused of alleged negligence in cataract surgery after which his patient lost his vision and his court order was put into effect on 14 December 2026 at the Center colony."
- },
- {
-  "title": "¿Qué está pasando en el Metro y Metrobús hoy 15 de diciembre? tránsito lento en la lína B por retiro de un tren",
-  "summary": "Información y actualización del servicio de transporte público en la capital este martes en vivo minuto a minuto",
-  "source": "Infobae México",
-  "url": "https://www.infobae.com/mexico/2026/12/15/que-esta-pasando-en-el-metro-y-metrobus-hoy-15-de-diciembre/",
-  "category": "Nación",
-  "date": "2026-12-15 18:39",
-  "image": "https://www.infobae.com/resizer/v2/2QKETBARV5B3TGIW7XBVHAATHE.jpg?auth=abe5512f03532f48de857229690057b7934bd67eb6a5121bae0e794562824ce4&smart=true&width=1920&height=1279",
-  "resumen": "Moverse por la Ciudad de México este martes 15 de diciembre se convirtió, para miles de pasajeros, en una prueba de paciencia. Desde las primeras horas del día, los reportes de usuarios y los avisos oficiales fueron acumulando retrasos, estaciones saturadas y tramos suspendidos tanto en el Metro como en el Metrobús, en una jornada marcada sobre todo por las movilizaciones sociales que afectaron varias rutas del transporte de superficie. El seguimiento minuto a minuto dejó una imagen clara: no fue un problema aislado en una sola estación, sino una cadena de afectaciones que se fue moviendo por distintos puntos de la capital conforme avanzaba el día.\n\nEn el Metro, la molestia empezó temprano. Hacia el mediodía, usuarios de las líneas 3 y 7 ya denunciaban esperas de más de diez minutos por estación, con trayectos que se alargaban de manera considerable y trenes que tardaban en pasar. Pasajeros de la Línea 7, que recorre el poniente de la ciudad, describieron escenas de caos en varias estaciones durante la hora pico y pidieron más unidades para atender la demanda, pues aseguraban que los retrasos superaban los quince minutos por estación. Más tarde, alrededor de las 16:05 horas, continuaba la alta afluencia en las líneas 3, 7, 12 y B, con trenes que tardaban más de diez minutos en salir desde las terminales, lo que hacía crecer las filas y saturaba los andenes. Ya por la tarde-noche, cerca de las 19:44 horas, usuarios reportaron que la Línea 9 se encontraba detenida en dirección a Pantitlán, y exigieron a las autoridades reanudar la marcha de los trenes para evitar que los retrasos se hicieran todavía mayores.\n\nEl Metrobús, por su parte, cargó con la parte más complicada de la jornada, porque las movilizaciones obligaron a operar con circuitos provisionales y a cerrar tramos completos. En la Línea 1, el servicio quedó suspendido entre Ciudad de los Deportes y Félix Cuevas, y solo funcionó de Indios Verdes a Colonia del Valle y de Río Churubusco a El Caminero. Detrás de ese corte estaba el bloqueo que vecinos de la alcaldía Benito Juárez mantienen desde el 14 de diciembre en avenida Insurgentes Sur y Eje 6 Sur, en rechazo al Plan General de Desarrollo presentado por el gobierno capitalino; la protesta obstruye los carriles del Metrobús y afecta el tramo entre Río Churubusco y Colonia del Valle, mientras que desde el gobierno de la ciudad se ha señalado que entre los manifestantes hay priistas y panistas con intereses políticos. La Línea 3 también resintió las protestas, con la estación Mina sin servicio en ambos sentidos, y la Línea 7 operó únicamente de Indios Verdes y Hospital Infantil La Villa hacia El Caballito, y de Campo Marte y Alameda-Tacubaya hacia El Ángel, dejando sin operación el segmento entre Amajac y El Ahuehuete.\n\nLa Línea 2 vivió su propio episodio: se suspendieron las rutas de Tepalcates hacia Colonia del Valle y de Rojo Gómez hacia Dr. Gálvez, hasta que por la noche, hacia las 20:33 horas, el servicio fue liberado tras las movilizaciones, aunque todavía con retrasos. Y cuando parecía que la jornada empezaba a normalizarse, a las 21:15 horas se reportó un nuevo retraso en toda la Línea 4 del Metrobús, esta vez por congestionamiento vial. La recomendación oficial durante todo el día fue la misma: tomar previsiones, salir con tiempo y buscar vías alternas. Para una ciudad donde el transporte público es la única opción de millones de personas para llegar al trabajo, a la escuela o a casa, una tarde así no es solo una anécdota de tráfico: es tiempo perdido, citas que se mueven y cansancio acumulado, y deja abierta la pregunta de cuánto más durarán las afectaciones si las protestas continúan.",
-  "title_en": "What's going on at Metro and Metrobus today, December 15th?",
-  "summary_en": "Information and update of public transport service in the capital this Tuesday live minute by minute",
-  "resumen_en": "The Metro and Metrobus of the capital record their regular public transport news on Tuesday, December 15th with an update minute by minute for users."
- },
- {
-  "title": "La ruta del dinero en empresas familiares de Samuel García y Rocha; firma jurídica y constructora Chocosa, en la mira de la ASF",
-  "summary": "La Auditoría Superior de la Federación compartió tres esquemas donde detalló a los involucrados y su forma de operar",
-  "source": "El Universal",
-  "url": "https://www.eluniversal.com.mx/nacion/comida-construccion-y-examenes-la-triangulacion-de-recursos-senalada-por-la-asf-claves-en-los-casos-samuel-garcia-rocha-y-la-unam/",
-  "category": "Economía",
-  "date": "2026-12-15 18:29",
-  "image": "https://www.eluniversal.com.mx/resizer/v2/UP6WSOHL5BDFRAXRQ57DXPVSXU.jpg?auth=8988ad73f70bbead781d34814e45866136893f3ad7568bcf4c5bfd301b4cc5b4&smart=true&width=500",
-  "resumen": "Hay palabras que en México ya suenan a alarma cuando aparecen en un informe oficial, y una de ellas es triangulación. La Auditoría Superior de la Federación compartió tres esquemas en los que detalló quiénes estarían involucrados y cómo operaría cada mecanismo, en casos que tocan nombres y temas muy distintos entre sí: Samuel García, Rocha y la UNAM. Que los asuntos se presenten juntos no significa que sean iguales, pero sí que comparten una lógica que la auditoría considera preocupante: recursos públicos que, en lugar de seguir una ruta clara y comprobable hasta su destino final, habrían pasado por intermediarios, empresas o movimientos que dificultan seguirles la pista. Alimentos, construcción y exámenes son los rubros que dan título a esta historia, y esa mezcla ya dice mucho sobre lo amplio que puede ser el problema cuando el dinero público se mueve sin controles sólidos.\n\nPara entender por qué importa, conviene recordar qué hace la Auditoría Superior de la Federación. En términos generales, es el órgano encargado de revisar cómo se gasta el dinero público federal y de señalar irregularidades cuando las cuentas no cuadran o los procedimientos no se cumplen. Sus informes no son sentencias: son observaciones y señalamientos que pueden derivar en aclaraciones, sanciones administrativas o investigaciones de otras autoridades, según el caso. Por eso, cuando la auditoría describe un esquema, lo relevante no es solo el monto o el nombre que aparece en el encabezado, sino la cadena completa: quién autorizó, quién recibió, qué se entregó a cambio, qué documentos lo respaldan y dónde se rompe la trazabilidad. La triangulación, como concepto general, preocupa porque cada paso intermedio puede servir para ocultar al beneficiario final o para simular servicios y compras.\n\nLos tres casos mencionados abarcan mundos que la ciudadanía conoce bien: la comida que debería llegar a quien la necesita, las obras de construcción que se anuncian como progreso y los exámenes que deciden oportunidades educativas. Cuando en cualquiera de esos terrenos aparecen dudas sobre el manejo de recursos, el daño no es únicamente contable. Se erosiona la confianza en las instituciones, se pone en sospecha a servidores públicos y particulares, y se abre la pregunta de si los servicios llegaron completos, a tiempo y con la calidad prometida. También hay que decirlo con claridad: un señalamiento auditor debe investigarse y los involucrados tienen derecho a responder y aclarar. La rendición de cuentas seria no consiste en condenar en titulares, sino en exigir documentos, explicaciones y consecuencias cuando las explicaciones no alcancen.\n\nLo que sigue, como en otros episodios de fiscalización en México, será ver si las observaciones se solventan, si alguna autoridad abre procedimientos y si los esquemas descritos se traducen en responsabilidades concretas o quedan como un capítulo más del archivo. Para el lector, la clave está en no perder de vista el patrón: el dinero público tiene un origen, que son los impuestos de la gente, y un destino que debe poder comprobarse peso por peso. Cuando esa ruta se vuelve opaca, la obligación de aclararla no es un favor político, es el mínimo que merece cualquier ciudadano. Alimentos, construcción y exámenes parecen temas lejanos entre sí, pero unidos por la misma pregunta se vuelven un espejo incómodo: ¿quién cuidó el dinero y quién puede demostrarlo? Seguir estos casos con atención, sin prejuicios pero sin ingenuidad, es una forma de ejercer ciudadanía: pedir que cada peso tenga un destino demostrable y que cada señalamiento tenga una respuesta documentada. Al final, la confianza en las instituciones no se recupera con discursos, se recupera cuando las cuentas cuadran y cuando quien maneja recursos ajenos puede explicar, con papeles en la mano, exactamente qué hizo con ellos.",
-  "title_en": "The money route in family companies of Samuel García and Rocha, a legal and construction firm Chocosa, at the face of ASF",
-  "summary_en": "The Federation's Supreme Audit shared three schemes with details and how to operate",
-  "resumen_en": "There are words that have been an alarm in Mexico when they appear in an official report and one of them is triangulation. The Federation's Supreme Audit shared three schemes in which they detailed who would be involved and how each mechanism would operate, in cases that play names and issues quite different from each other: Samuel García, Rocha and UNAM. That matters come together doesn't mean they are equal but they share a logic that the audit considers to be worrying: public resources that, rather than following a clear and verifiable path to their final destination, would have passed through intermediaries, companies or movements that make them difficult to track. Food, construction and exams are the items that give title to this story, and that mix already says a lot about how broad the problem can be as public money moves without solid controls.\n\nTo understand why it matters, we have to remember what the Federation's Supreme Audit does. Overall, it's the body with the responsibility to review how federal public money is spent and to report irregularities if accounts are bad or proceedings are bad. His reports are not judgements: they are comments and statements that may result from clarifications, administrative sanctions or inquiries from other authorities as appropriate. That's why, when an audit describes an outline, what's important isn't just the amount or name that appears in the header, but the complete string: who authorized, who received, what was delivered in return, what document they back and where the traceability breaks. Triangulation as a general concept concerns how every intermediate step can be used to cover up the final recipient or to simulate services and purchases.\n\nThe three mentioned cases cover worlds that citizens know well: food that should get to those who need them, construction works that are announced as progress and exams that decide educational opportunities. When any of these grounds have been dubious about the management of resources, the damage isn't just accounting. Trust in the institutions was eroded, public and private servants were suspected and the question was raised as to whether the services had been complete and with the required quality. It should also be clear: an auditor's statement should be investigated and those involved have the right to answer and clear up. Serious accountability does not consist of conviction of headlines but rather of requiring documentation, explanations and consequences if explanations do not reach them.\n\nWhat follows, as with other monitoring episodes in Mexico, will be to see if observations are solved, if some authority opens up procedures and if the schemes described are translated into concrete responsibilities or remains an additional chapter of the archives. To the reader, the key is to keep an eye on the pattern: public money has an origin, that are people's taxes, and a destination that should be shown weight by weight. When that path became opaque, the obligation to clear it was not a political favor and was the minimum that every citizen deserved. Food, construction and exams seem far from them but united by the same question they become an uncomfortable mirror: who cared for money and who can prove it? Following these cases with care, without prejudice but with naïbility, is a way of exercising citizenship: to demand that every weight have a demonstrable destination and that every signage have a documented response. At the end of the day, confidence in the institutions doesn't come back with speeches, but they get back when the accounts are broken and when those who manage other resources can explain, with roles in their hands, exactly what they did with them."
- },
- {
-  "title": "Cosméticos surcoreanos más baratos: presidente de Corea del Sur pide a Sheinbaum eliminar aranceles",
-  "summary": "Durante las conversaciones entre ambos mandatarios en la Cumbre del G20, el surcoreano le hizo una petición muy particular a la presidenta",
-  "source": "Infobae México",
-  "url": "https://www.infobae.com/mexico/2026/12/16/cosmeticos-surcoreanos-mas-baratos-presidente-de-corea-del-sur-pide-a-sheinbaum-eliminar-aranceles/",
-  "category": "Economía",
-  "date": "2026-12-15 18:28",
-  "image": "https://www.infobae.com/resizer/v2/FAAOZ5RS25BGZERTKQ76TIIKME.png?auth=240cc30d1bc6bb2d59eb03ba0a1e0db96642c062d7c48be5189777e5533cdc41&smart=true&width=1457&height=880",
-  "resumen": "Entre los grandes temas que suelen dominar una cumbre de líderes mundiales, hubo una petición que llamó la atención por lo específica y por lo cercana que resulta para miles de consumidores en México: los cosméticos coreanos. Durante la Cumbre de Líderes del G20, celebrada en Miami, Florida, el presidente de Corea del Sur, Lee Jae-myung, le pidió a la presidenta Claudia Sheinbaum que México exima de aranceles a los productos de belleza de su país, conocidos en todo el mundo como K-beauty, o que al menos les conceda una cuota libre de impuestos. No fue un comentario al pasar en una conferencia, sino un planteamiento que el propio mandatario surcoreano contó después en su cuenta de X, donde explicó que aprovechó el encuentro con su homóloga mexicana para poner sobre la mesa una queja antigua de la industria cosmética de su país.\n\nEl argumento de Lee es, en esencia, de competencia pareja. Sostiene que los cosméticos de otros países entran a México exentos de aranceles mientras los surcoreanos sí deben pagarlos, una situación que calificó de injusta aunque reconoció que puede haber razones detrás. También señaló un efecto colateral que cualquier consumidor entiende: según le han contado, hay mexicanos que traen estos productos de contrabando desde países vecinos donde no están gravados, lo que sugiere que la demanda existe y que el impuesto termina empujando parte del comercio hacia la informalidad. Por eso pidió una excepción para las marcas surcoreanas. De acuerdo con su propio relato, Sheinbaum se mostró dispuesta a estudiar la petición y prometió de buen grado que lo intentaría, una respuesta que el presidente surcoreano celebró como señal de que el asunto podría resolverse satisfactoriamente después de años de reclamo.\n\nEl contexto ayuda a entender por qué el tema surgió ahora. Desde enero pasado, México elevó los aranceles a determinadas importaciones procedentes de países sin tratados de libre comercio vigentes, entre ellos Corea del Sur, en una reforma amplia que abarcó mil 463 categorías de productos de sectores como automóviles, autopartes, acero, textiles y también cosméticos. Es decir, la crema, el sérum o la mascarilla que una persona compra en una tienda o por internet pueden cargar un costo extra que no depende de la marca ni del vendedor, sino de la política comercial. Para la industria coreana, que ha convertido la belleza en uno de sus productos culturales y comerciales más exitosos a nivel global, quedar en desventaja frente a competidores exentos es un golpe directo a su presencia en un mercado atractivo como el mexicano.\n\nPor ahora no hay una decisión tomada, y conviene no dar por hecho que los precios bajarán de inmediato. Lee anunció que dará instrucciones a su gabinete para dar seguimiento a la solicitud, lo que significa que el tema pasará del gesto diplomático a las mesas técnicas donde se revisan listas de productos, cuotas y reglas. Del lado mexicano, cualquier exención deberá sopesarse con la política arancelaria general y con los intereses de otros sectores. Mientras tanto, la escena deja una imagen curiosa de la diplomacia contemporánea: en la misma cumbre donde se acordó que México encabezará el G20 en 2029, con una agenda de prosperidad compartida, también hubo espacio para hablar de cosméticos. Y no es un tema menor, porque detrás de cada producto de K-beauty hay comercio, empleo, consumidores y una pregunta sencilla: cuánto de lo que pagamos por vernos bien es producto y cuánto es impuesto. Para las consumidoras y consumidores mexicanos que ya hicieron de las rutinas coreanas parte de su cuidado diario, la respuesta que dé México se sentirá directamente en el bolsillo, ya sea en el precio del anaquel o en la facilidad para conseguir sus productos favoritos sin recurrir a canales informales. Por eso, aunque parezca un detalle menor dentro de una cumbre global, esta petición tiene destinatarios muy concretos esperando el desenlace.",
-  "title_en": "Cheapest South Korean Cosmetics: South Korea President Asks Sheinbaum to Eliminate Tariffs",
-  "summary_en": "During the talks between the two G20 leaders, South Korea made a special request to the president",
-  "resumen_en": "Among the great issues that usually dominate a summit of world leaders, there was a demand that drew attention to how specific and how close that results for thousands of consumers in Mexico: Korean cosmetics. At the G20 Leaders' Summit, held in Miami, Florida, South Korea's President Lee Jae-myung asked President Claudia Sheinbaum to exempt her country's beauty products, known worldwide as K-beauty, from tariffs or at least to give them a tax-free share. It was not a comment while passing at a conference but an approach that South Korea's own president later counted on his X's account, where he explained that he had been using his Mexican counterpart to put an old complaint from his country's cosmetic industry on the table.\n\nLee's argument is, in essence, an equal competition. He argues that cosmetics from other countries come into Mexico free of tariffs while South Koreans have to pay them, a situation that he described as unfair while recognizing that there may be reasons behind. He also noted a collateral effect that every consumer understands: as they have been told, there are Mexicans bringing these smuggled products from neighbouring countries where they are unencumbered, suggesting that demand exists and that tax ends up pushing some of the trade into information. That's why she requested an exception for South Korean brands. According to his own account, Sheinbaum expressed his willingness to study his request and greatly pledged his intention, a response that his South Korean president welcomed as a sign that the matter could be resolved successfully after years of demand.\n\nThe context helps to understand why the issue came up now. Since January, Mexico has increased tariffs to some imports from countries with no free trade treaties currently in place, including South Korea, with a comprehensive reform covering a thousand and 463 categories of products from sectors such as cars, autoparts, steel, textiles and also cosmetics. That is, the cream, seum or mascarilla that a person buys at a tent or online can have an extra cost that does not depend on the brand or the seller but rather on commercial policy. For the Korean industry, that has turned beauty into one of its most successful cultural and commercial products at a global level, to be at a disadvantage with exempt competition is a direct blow to its presence in an attractive market as Mexican.\n\nAt this stage there is no decision and prices have to be put down at once. Lee announced that his office will be instructed to follow up his request, meaning that the topic will move from diplomatic gesture to technical tables where lists of products, quotas and rules are reviewed. On the Mexican side, any exemption should be weighed with general tariff policy and with the interests of other sectors. Meanwhile, the scene leaves a curious picture of contemporary diplomacy: at the same summit where it was agreed that Mexico will lead G20 in 2029 with a shared prosperity agenda, there was also space to discuss cosmetics. And this isn't a minor issue, because after every K-beauty product there's trade, jobs, consumers and a simple question: how much of what we pay to look good is product and how much it's tax. For Mexican consumers and consumers who have already made the Korean routines part of their daily care, Mexico's response will be felt directly in his pocket, whether at the price of the anaquel or at the ease to get their favorite products without using informal channels. That's why, while it looks a minor detail at a global summit, this call has a very concrete target and looks forward to an outcome."
- },
- {
-  "title": "Congreso autoriza que el gobierno de Yucatán “regale” antiguo O’Horán al IMSS y 2 predios en Ucú",
-  "summary": "En su última sesión, antes de entrar en receso, este martes 15 de diciembre de 2026, el Congreso del Estado aprobó por mayoría de votos la donación del antiguo Hospital O’Horán al Instituto Mexicano del Seguro Social (IMSS), así como dos terrenos del patrimonio estatal al Instituto Nacional del Suelo Sustentable (Insus) para la construcción […]",
-  "source": "Diario de Yucatán",
-  "url": "https://www.yucatan.com.mx/merida/2026/12/15/congreso-autoriza-gobierno-yucatan-done-antiguo-ohoran-imss-dos-predios-ucu.html",
-  "category": "Salud",
-  "date": "2026-12-15 18:28",
-  "image": "",
-  "resumen": "El Congreso de Yucatán cerró su última sesión antes del receso con una decisión que promete seguir dando de qué hablar: por mayoría de votos, autorizó que el gobierno estatal done el antiguo Hospital O'Horán al Instituto Mexicano del Seguro Social y que entregue dos terrenos de la reserva territorial de Ucú al Instituto Nacional del Suelo Sustentable para construir vivienda social. En el papel, los argumentos suenan nobles y urgentes: fortalecer la infraestructura hospitalaria para más de un millón 600 mil derechohabientes en el estado y abrir camino a casas accesibles para familias de menores ingresos. En la tribuna, sin embargo, la sesión se convirtió en un choque frontal entre quienes ven en estas donaciones una oportunidad de colaboración con la Federación y quienes advierten que Yucatán está renunciando a su patrimonio sin garantías suficientes.\n\nLa discusión más encendida giró en torno al viejo O'Horán, un hospital con décadas de servicio a la población yucateca. El diputado morenista Eric Quijano González defendió la entrega al IMSS como el inicio de una nueva etapa para aprovechar las instalaciones y ampliar la capacidad de atención, subrayando que el número de derechohabientes supera el millón 600 mil y seguirá creciendo. En contra, la panista María Teresa Boehm Calero cuestionó que se entregue otro hospital a la Federación sin certezas sobre la operación de los servicios, recordó que en julio pasado ya se autorizó donar el Hospital Materno Infantil y que el 3 de noviembre sus servicios se trasladaron al nuevo O'Horán, y puso sobre la mesa el caso de la niña que nació hace unos días en el estacionamiento de ese nuevo hospital, episodio ante el cual el propio secretario de Salud reconoció que eso no debió pasar. Su bancada y la diputada de Movimiento Ciudadano Abigail Uc Canché coincidieron en una idea: mejorar la atención médica no debería significar desprenderse del patrimonio estatal ni renunciar a la responsabilidad de garantizar el servicio.\n\nEl segundo frente fue el de los terrenos de Ucú, unas 15 hectáreas destinadas, según la propuesta, a vivienda social. La panista Sayda Rodríguez Gómez aclaró que su bancada apoya la vivienda digna, pero no votar a ciegas, y enumeró cinco motivos de rechazo: los predios respaldan compromisos financieros con el Instituto de Seguridad Social de los Trabajadores del Estado de Yucatán, no hay un avalúo actualizado, el expediente menciona a la Comisión Nacional de Vivienda mientras el decreto habla del Insus, no existen servicios básicos ni plan de urbanización, y falta transparencia sobre la reserva territorial, cuyo valor de referencia superaría los cinco mil 700 millones de pesos frente a una deuda mayor a dos mil millones. Del otro lado, el morenista Mario Alejandro Cuevas Mena acusó a gobiernos anteriores de poner en riesgo el patrimonio de los trabajadores y aseguró que, con la aportación de los tres órdenes de gobierno, personas con ingresos de uno a 2.8 salarios mínimos podrían acceder a una vivienda de alrededor de 650 mil pesos, en un estado donde ya se construyen más de 40 mil casas.\n\nLa sesión también dejó acuerdos de otro tono, como la aprobación unánime de la Ley de Fomento y Protección al Maíz Nativo, con su consejo estatal, bancos comunitarios de semillas y centros de acopio, además de reconocimientos a figuras de la cultura y la historia yucatecas. Pero el fondo del día quedó marcado por las dos donaciones. A partir de ahora, la pregunta ya no es solo legislativa, sino práctica: si el antiguo O'Horán en manos del IMSS se traduce en más y mejor atención para los derechohabientes, y si los terrenos de Ucú se convierten en viviendas reales, con servicios y precios alcanzables, sin dejar un hueco en las finanzas del estado. La mayoría ya votó; lo que falta es que los resultados, con el tiempo, le den la razón a alguien.",
-  "title_en": "Congress authorizes Yucatan's government to \"regale\" old O'Horan to the IMSS and 2 lands at Ucú",
-  "summary_en": "At its final session, before recess, on Tuesday, December 15, 2026, the State Congress approved by a majority of votes the donation of the old O'Horan hospital to the Mexican Social Security Institute (IMSS) as well as two lands of state heritage to the National Institute of Sustainable Ground (Insus) for construction [...]",
-  "resumen_en": "The Yucatan Congress closed its final session before the recess with a decision that promise to continue giving what to talk about: by a majority of votes, authorized the state government to give the old O'Horan hospital to the Mexican Social Security Institute and to give two lands from the Ucú territorial reserve to the National Institute of Sustainable Ground to build social housing. On paper, arguments sound noble and urgent: strengthening hospital infrastructure for more than a million 600 000 right-wing people in the state and opening up a path to affordable homes for lower-income families. At the rostrum, however, the session became a frontal clash between those who see these donations as an opportunity for collaboration with the Federation and those who warn that Yucatan is giving up his heritage without sufficient guarantees.\n\nThe most focused discussion revolved around old O'Horan, a hospital with decades of service to the Yucateca population. Morenist MEP Eric Quijano González defended the surrender to the IMSS as the start of a new stage to take advantage of the facilities and expand care capacity, stressing that the number of right-bearers more than 600 million and will continue to grow. The panist María Teresa Boehm Calero questioned how another hospital was to be given to the Federation with no certainty about the operation of the services and recalled that last July she had been authorized to donate the Mother Children's Hospital and that on 3 November her services had been moved to the new O'Horan and put on the table the case of the girl who had been born a few days ago at the parking place of that new hospital, an episode to which the Health Secretary himself recognized that this should have happened. Her bench and citizen movement deputy Abigail Uc Canché agreed with an idea: improving health care should not mean giving up the state's heritage or giving up the responsibility to guarantee service.\n\nThe second front was that of the lands of Ucú, about 15 hectares intended for social housing. Panist Sayda Rodriguez Gómez clarified that his bench supports decent housing but does not vote with a blind vote and listed five reasons for rejection: the grounds support financial commitments with the Institute of Social Security of Yucatan State Workers, with no up-to-date avalano, the file mentions the National Housing Commission while the Decree talks about Insus, there are no basic services or urbanization plans and lack of transparency about the territorial reserve, whose reference value would exceed five billion pesos relative to a debt of more than two billion pesos. On the other hand, the morenist Mario Alejandro Cuevas Mena accused previous governments of risking the workers' heritage and stated that with the contribution of the three government orders, people with income from one to 2.8 minimum wages could have access to a housing of about 650 thousand pesos, in a state where more than 40,000 houses have been built.\n\nThe session also left agreements with a different tone, such as the unanimous adoption of the Act for the Promotion and Protection of Native Maize with its state council, seedling community banks and collection centers and recognition of figures from Yucateca culture and history. But the bottom of the day was marked by both donations. From now on, the question isn't just legislative but practice: whether old O'Horan into the hands of the IMSS translates into more and better care for the right-bearers and whether Ucú's lands become real housing with affordable services and prices without leaving a hole in the state's finances. Most have already voted and what's missing is that the results, with time, give an answer to someone."
- },
- {
-  "title": "Gorillaz cierra su gira “The Mountain” en México: Damon Albarn expresa su amor por el país",
-  "summary": "La banda británica reunió a casi 20 mil fans en el Palacio de los Deportes, donde Damon Albarn sorprendió con invitados especiales y una máscara de Kemonito",
-  "source": "Infobae México",
-  "url": "https://www.infobae.com/mexico/2026/12/12/gorillaz-cierra-su-gira-the-mountain-en-mexico-damon-albarn-expresa-su-amor-por-el-pais/",
-  "category": "Nación",
-  "date": "2026-12-15 18:20",
-  "image": "https://www.infobae.com/resizer/v2/226GSZWMXJCMZPIRBWJO2CHX5Q.jpg?auth=f7361a3d0e0f0db00871e201c61aafa4f8db65116f3faccf1994ebbef85baec9&smart=true&width=4096&height=2304",
-  "resumen": "Gorillaz se despidió de México con un Palacio de los Deportes lleno de casi 20 mil fans. Damon Albarn no ocultó su cariño por el país y sorprendió con invitados especiales y hasta una máscara de Kemonito.",
-  "title_en": "Gorillazo closes his \"The Mountain\" tour in Mexico: Damon Albaren expresses his love for his country",
-  "summary_en": "The British band brought together about 20,000 fans at the Sport Palace, where Damon Albaren surprised with special guests and a Kemonito mask",
-  "resumen_en": "Gorillazo fired from Mexico with a sports palace filled with nearly 20,000 fans. Damon Albaren did not hide his affection for his country and surprised with special guests and even a Kemonito mask."
- },
- {
-  "title": "Dónde tomarse una foto con Santa Claus y los Reyes Magos gratis en CDMX",
-  "summary": "En esta temporada, distintos puntos de la CDMX ofrecen escenarios para guardar este bello recuerdo",
-  "source": "Infobae México",
-  "url": "https://www.infobae.com/mexico/2026/12/16/donde-tomarse-una-foto-con-santa-claus-y-los-reyes-magos-gratis-en-cdmx/",
-  "category": "Estados",
-  "date": "2026-12-15 18:19",
-  "image": "https://www.infobae.com/resizer/v2/NRDQ3UERZVBNBFTGFZCDVM2GDU.png?auth=4f06584e41d99b6e2514eede66a907b499d0c1b213c4b12cbbf05cea6ad7558d&smart=true&width=2752&height=1536",
-  "resumen": "Si buscas la foto navideña sin gastar, en la CDMX hay varios rincones donde Santa Claus y los Reyes Magos esperan gratis para la cámara. Una guía para guardar ese recuerdo de temporada sin abrir la cartera.",
-  "title_en": "Where to take a photo with Santa Claus and the Free Wand Kings at CDMX",
-  "summary_en": "In this season, different points from the CDMX offer scenarios to save this beautiful memory",
-  "resumen_en": "If you are looking for an unspent Christmas photo, at the CDMX there are several corners where Santa Claus and the Mages are free for the camera. A guide to saving that season memory without opening his wallet."
- },
- {
-  "title": "Policías capturan a sujeto que robó a una automovilista en la colonia Centro de la CDMX: el crimen duró impune solo 30 minutos",
-  "summary": "Las cámaras de videovigilancia permitieron ubicar al agresor después del despojo ocurrido sobre el Eje 1 Norte",
-  "source": "Infobae México",
-  "url": "https://www.infobae.com/mexico/2026/12/16/policias-capturan-a-sujeto-que-robo-a-una-automovilista-en-la-colonia-centro-de-la-cdmx-el-crimen-duro-impune-solo-30-minutos/",
-  "category": "Estados",
-  "date": "2026-12-15 18:14",
-  "image": "https://www.infobae.com/resizer/v2/U33G2UVH75DDBDD7RORZYKBOSE.jpg?auth=0a2d69f0ff8cf5d78080cdc422246a88c51fe42dcd219bb8494036fb9f286d7f&smart=true&width=1920&height=1080",
-  "resumen": "Le bastaron 30 minutos de impunidad: el sujeto que despojó a una automovilista en la colonia Centro ya fue capturado. Las cámaras de videovigilancia lo ubicaron tras el robo sobre el Eje 1 Norte.",
-  "title_en": "Police capture man who stole a car at CDMX Center colony: crime lasted with impunity only 30 minutes",
-  "summary_en": "The video surveillance cameras allowed to place the aggressor after the offal that occurred at Axis 1 North",
-  "resumen_en": "He had been put to 30 minutes of impunity: the guy who stripped a car at the Center colony had been caught. The video surveillance cameras put him after his heist at Reg 1 North."
- },
- {
-  "title": "PAN propone que los seguros de gastos médicos mayores cubran urgencias fuera de la red hospitalaria",
-  "summary": "El diputado Héctor Saúl Téllez Hernández presentó la iniciativa ante la Comisión Permanente para restituir protecciones que, según Acción Nacional, el Senado modificó",
-  "source": "Infobae México",
-  "url": "https://www.infobae.com/mexico/2026/12/16/pan-propone-que-los-seguros-de-gastos-medicos-mayores-cubran-urgencias-fuera-de-la-red-hospitalaria/",
-  "category": "Salud",
-  "date": "2026-12-15 18:12",
-  "image": "https://www.infobae.com/resizer/v2/Q3ZQWBLT4FB3TP6DEZH7QCYVXM.jpg?auth=a9dc3f0a642bb25fd132b3ada2519a5f984c19c15d627132fbb270958995515f&smart=true&width=3450&height=2250",
-  "resumen": "¿Urgencia médica fuera de tu red? El PAN quiere que tu seguro de gastos médicos mayores también la cubra. Héctor Saúl Téllez Hernández presentó la iniciativa para recuperar protecciones que, según su partido, el Senado modificó.",
-  "title_en": "NAP propose that higher health care insurance cover emergencies outside the hospital network",
-  "summary_en": "Congressman Héctor Saúl Téllez Hernández presented his initiative to the Standing Commission to restore protections that, according to National Action, the Senate amended",
-  "resumen_en": "Medical emergency outside your network? The NAP wants your high-end health care insurance to cover her as well. Héctor Saúl Téllez Hernández put forward his initiative to recover protections that his party had amended."
- },
- {
-  "title": "Cablebús en Milpa Alta podría contar con dos líneas: analizan ruta desde San Salvador Cuauhtenco hasta Xochimilco",
-  "summary": "Clara Brugada explicó que junto con la Secretaría de Movilidad avanzan en proyectos para dotar de transporte público a las zonas periferias de la capital",
-  "source": "Infobae México",
-  "url": "https://www.infobae.com/mexico/2026/12/15/cablebus-en-milpa-alta-podria-contar-con-dos-lineas-analizan-ruta-desde-san-salvador-cuauhtenco-hasta-xochimilco/",
-  "category": "Nación",
-  "date": "2026-12-15 18:09",
-  "image": "https://www.infobae.com/resizer/v2/GGMBCBREMBAS3APCS7SGSZ2NLA.jpg?auth=ff1f388194c8cd4a2df87fc9874519975641708264fcddfedc128acb25474c9f&smart=true&width=1920&height=1080",
-  "resumen": "Milpa Alta podría estrenar no una, sino dos líneas de Cablebús. Clara Brugada y la Secretaría de Movilidad ya analizan una ruta de San Salvador Cuauhtenco hasta Xochimilco para llevar transporte a la periferia capitalina.",
-  "title_en": "The cablebus at Milpa Alta could have two lines: they analyze their route from San Salvador Cuauhtenco to Xochymilco",
-  "summary_en": "Clara Brugada explained that with the Secretariat of Mobility they advance projects to provide public transport to the periphery of the capital",
-  "resumen_en": "Mills Alta could start up with not one but two lines of cablebus. Clara Brugada and the Secretariat of Mobility have already analysed a route from San Salvador Cuauhtenco to Xochymilco to transport to the capital periphery."
- },
- {
-  "title": "Dua Lipa confiesa cuál es el su platillo mexicano favorito por el que siempre reserva en el mismo restaurante",
-  "summary": "La artista británica revela el plato de la Ciudad de México que no puede olvidar y que la obliga a hacer siempre la misma reservación",
-  "source": "Infobae México",
-  "url": "https://www.infobae.com/mexico/2026/12/16/dua-lipa-confiesa-cual-es-el-su-platillo-mexicano-favorito-por-el-que-siempre-reserva-en-el-mismo-restaurante/",
-  "category": "Estados",
-  "date": "2026-12-15 18:07",
-  "image": "https://www.infobae.com/resizer/v2/QOJTVRSQZNAEDKQD3TSHV6HZEM.jpg?auth=3f8dffafc52ab626c1e93d0e7102c678899d8499f85511f9f0f3f05d92fd8234&smart=true&width=4823&height=2713",
-  "resumen": "Hay un platillo mexicano que Dua Lipa no puede sacar de la cabeza. La cantante británica confesó cuál es y por qué cada vez que viene reserva siempre en el mismo restaurante de la Ciudad de México.",
-  "title_en": "Dua Lipa confesses his favorite Mexican dish for which she always reserves at the same restaurant",
-  "summary_en": "The British artist reveals the plate of Mexico City that she cannot forget and that forces her to always make the same reservation",
-  "resumen_en": "There's a Mexican dish Dua Lipa can't get out of his head. The British singer confessed to what she's and why every time she's been booked at the same restaurant in Mexico City."
  }
 ];
