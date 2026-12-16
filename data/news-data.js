@@ -6,7 +6,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.eleconomista.com.mx/empresas/eu-ve-pacto-autos-acero-amago-arancelario-sigue-20261216-849261.html",
   "category": "Economía",
   "date": "2026-12-16 02:17",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/16/6b2247c6de541.jpeg"
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/16/6b2247c6de541.jpeg",
+  "resumen": "Washington manda dos señales al mismo tiempo y México tiene que leerlas juntas. Por un lado, la Casa Blanca prepara un arancel como represalia por la supuesta sobrecapacidad productiva mexicana; por el otro, ve cercano un acuerdo para aliviar los gravámenes que ya pesan sobre autos, acero y aluminio. El titular de la Representación Comercial de Estados Unidos, Jamieson Greer, anticipó ambos movimientos este miércoles: la aplicación de medidas por el llamado exceso estructural de capacidad y producción, en el marco de la Sección 301, y un pacto sobre la Sección 232 enfocado en reducir los aranceles a los automóviles. El viernes por la noche, su oficina ya había propuesto aplicar medidas en una fecha futura, tras concluir en una investigación que México fomenta la sobreproducción de bienes en detrimento de Estados Unidos. El mensaje, en síntesis, es que el alivio en un frente no cancela la presión en el otro.\n\nEl argumento de fondo es conocido y apunta directo al modelo exportador mexicano. Greer sostuvo, en entrevista con Bloomberg TV desde Doral, Florida, donde se realiza la Cumbre de Líderes del G20, que México tiene prácticas que lo convierten en un centro de importación de productos de China y Vietnam, que luego se fabrican ahí y se envían al mercado estadounidense. En su informe, la representación comercial reconoció que México ha elevado algunos aranceles a las importaciones, incluidos los del acero, los vehículos, los textiles y los electrodomésticos, pero concluyó que el país sigue importando volúmenes muy considerables desde fuentes con exceso de capacidad. Eso, dijo Greer, no es aceptable ni bueno para el mercado estadounidense ni para los mercados en conjunto, por lo que en algún momento presentarán una propuesta arancelaria ligada a ese informe. La investigación califica las políticas mexicanas de irrazonables porque apuntan a las exportaciones, distorsionan la competencia, no promueven en proporción la demanda interna y, según esa lectura, afectan a los trabajadores de ambos países. Como telón de fondo aparece un dato que Washington repite: México registró un déficit comercial con China de 123,300 millones de dólares en 2025, además de déficits con Japón, Corea y Alemania.\n\nLa otra cara de la moneda es la negociación que podría dar un respiro a sectores clave. Greer afirmó que Estados Unidos está muy cerca de firmar un acuerdo comercial con México y Canadá sobre la Sección 232, en cuyas conversaciones ambos países han pedido una reducción de los aranceles al acero, el aluminio y los automóviles. Anunció más reuniones con México durante esta semana y una nueva conversación con sus homólogos canadienses, donde, dijo, se prioriza el contenido sobre el plazo, aunque insistió en que están muy cerca de llegar a un acuerdo en ambos casos. En paralelo, expresó su intención de impulsar un acuerdo comercial con México durante las dos últimas semanas del año y, en el programa America Reports de Fox News, aclaró que no habría anuncio arancelario este martes, aunque las conversaciones recientes han sido constructivas. El presidente Donald Trump, al finalizar la cumbre, reiteró que probablemente habrá acuerdo con México y Canadá, pero advirtió que pasa por reducir el déficit comercial estadounidense hasta una cifra muy baja, tal vez incluso hasta lograr un superávit.\n\nMéxico respondió defendiendo su política industrial. La Secretaría de Economía expuso en un comunicado difundido el sábado que el país trabaja desde hace varios meses, de manera estrecha y constructiva, con el Departamento de Comercio y con la representación comercial estadounidense, pero que no comparte los señalamientos ni la interpretación sobre su política industrial. México, sostuvo, tiene derecho a impulsar su desarrollo, fortalecer sus capacidades productivas y definir sus políticas económicas y laborales en ejercicio de su soberanía y conforme a sus compromisos internacionales. También recordó que ambas economías están profundamente integradas y que su manufactura forma parte de una misma plataforma productiva que genera empleos e inversión en los dos países, por lo que cualquier diferencia debe atenderse con diálogo, información objetiva y argumentos técnicos, sin renunciar a defender sus derechos y a sus empresas y trabajadores. No es un detalle menor que, desde 2023 y más recientemente en abril de 2026, México ya elevó aranceles a más de 1,400 productos de países sin tratado de libre comercio, incluida China, en sectores como el acero y el aluminio. La pregunta que queda flotando es si el acuerdo cercano en autos y acero llegará antes de que el nuevo amago se convierta en arancel efectivo."
  },
  {
   "title": "México no alcanza acuerdo comercial con EU; se alía con Canadá y Brasil",
@@ -15,7 +16,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.eluniversal.com.mx/nacion/mexico-no-alcanza-acuerdo-comercial-con-eu-se-alia-con-canada-y-brasil/",
   "category": "Nación",
   "date": "2026-12-16 02:11",
-  "image": "https://www.eluniversal.com.mx/resizer/v2/2E24RKXDSVE37DCKILRJMEZGVY.jpg?auth=ec9b394006fd46fd44cc04a9e1bc4792fdac5a449da5d5fa9e3e3a38d13a1dcd&smart=true&width=500"
+  "image": "https://www.eluniversal.com.mx/resizer/v2/2E24RKXDSVE37DCKILRJMEZGVY.jpg?auth=ec9b394006fd46fd44cc04a9e1bc4792fdac5a449da5d5fa9e3e3a38d13a1dcd&smart=true&width=500",
+  "resumen": "México salió de la Cumbre de Líderes del G20 sin el acuerdo comercial con Estados Unidos que buscaba cerrar, pero con un nuevo eje político bajo el brazo. Desde Miami, la presidenta Claudia Sheinbaum afirmó que la negociación con Washington continúa y que, aunque persisten temas sin consenso, espera avances próximos; también contó que habló brevemente con Donald Trump sobre la continuidad de esos trabajos. La frase resume el momento: no hay ruptura, pero tampoco hay firma, y el reloj corre en un contexto en el que los aranceles estadounidenses ya golpearon a México, Canadá y Brasil, y en el que el T-MEC enfrenta su revisión con la amenaza de Trump de terminarlo o sustituirlo por pactos bilaterales. En ese tablero, México no se quedó esperando: junto con Canadá y Brasil presentó un marco trilateral de cooperación en crimen organizado transnacional, comercio y democracia que, según la presidenta, no debe leerse como una contraposición a Trump, aunque el contexto haga inevitable la comparación.\n\nEl entendimiento tiene varias capas. Canadá y Brasil avanzan hacia un acuerdo de libre comercio, mientras México busca planes de acción y una mayor complementariedad comercial con ambos, además de coordinación en ciencia y cultura. La declaración conjunta habla de fortalecer la resiliencia interamericana, las cadenas de suministro seguras y sostenibles y la prosperidad inclusiva frente a cambios geopolíticos, económicos, tecnológicos y ambientales. El acuerdo abarca seis ámbitos, entre ellos el comercio, los minerales críticos y el combate a la delincuencia organizada transnacional, tres temas que hoy definen buena parte de la agenda hemisférica: quién controla las cadenas de suministro, quién accede a los minerales que exige la transición energética y quién pone freno a las redes criminales que operan sin respetar fronteras. Según Bloomberg, citado a partir de dos personas enteradas de las negociaciones, el entendimiento busca contrarrestar los intentos de Trump de ejercer control sobre las Américas, una lectura que Sheinbaum negó en su versión oficial, pero que explica por qué el anuncio llamó tanto la atención.\n\nEl presidente brasileño, Luiz Inácio Lula da Silva, puso en palabras el trasfondo económico: los aranceles de Trump sacudieron el comercio mundial y llevaron a los países a buscar nuevas conversaciones y oportunidades. No es un dato menor que ni Lula, ni el primer ministro canadiense Mark Carney, ni Sheinbaum hayan tenido encuentros bilaterales con Trump durante el G20; la señal política es que los tres gobiernos prefirieron mostrarse juntos que negociar cada uno por su lado en esta ocasión. Para México, la jugada tiene una lógica doble: diversificar socios y mercados mientras sigue negociando con Washington, y llegar a la revisión del T-MEC con aliados y alternativas sobre la mesa en lugar de depender de una sola relación. Para Canadá, que comparte con México la incertidumbre sobre el futuro del tratado norteamericano, y para Brasil, que también enfrentó los aranceles, el marco trilateral ofrece una plataforma común sin necesidad de crear un bloque formal.\n\nEl capítulo de seguridad es quizá el más ambicioso. Los tres gobiernos reconocieron que ningún país puede enfrentar solo la delincuencia organizada transnacional y acordaron reforzar la cooperación policial, privar a las organizaciones criminales de sus ganancias y desarticular sus cadenas. El compromiso incluye combatir la fabricación y el tráfico ilícito de armas de fuego, piezas, componentes y municiones, un punto especialmente sensible para México, así como los delitos ambientales, y coordinarse en foros interamericanos, en particular la Organización de los Estados Americanos. También contempla intercambio de información sobre nuevas sustancias psicoactivas, el desvío y tráfico de precursores químicos y la interceptación y desarticulación de redes de narcotráfico. A ello se suma una reafirmación del compromiso con la democracia, el Estado de derecho, los derechos humanos y las libertades fundamentales. Queda por verse cuánto de este marco se traducirá en acciones concretas y si el acuerdo comercial con Estados Unidos llegará pronto, como espera la presidenta; por lo pronto, México dejó claro que, mientras negocia con su vecino del norte, también está tejiendo alianzas hacia el norte y hacia el sur."
  },
  {
   "title": "Opera “Cártel de los Azules” en policía de Michoacán; suman más de 100 expedientes abiertos",
@@ -24,7 +26,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.eluniversal.com.mx/estados/opera-cartel-de-los-azules-en-policia-de-michoacan-suman-mas-de-100-expedientes-abiertos/",
   "category": "Seguridad",
   "date": "2026-12-16 02:00",
-  "image": "https://www.eluniversal.com.mx/resizer/v2/55ALAOOMHJATFO5AHEL7FIF7WU.jpg?auth=d13d4f8e563e7ab6d0996f3f1ade88de71ed9fc62be5256968741d6e7fa7196f&smart=true&width=500"
+  "image": "https://www.eluniversal.com.mx/resizer/v2/55ALAOOMHJATFO5AHEL7FIF7WU.jpg?auth=d13d4f8e563e7ab6d0996f3f1ade88de71ed9fc62be5256968741d6e7fa7196f&smart=true&width=500",
+  "resumen": "En Michoacán, la sospecha no apunta a un grupo criminal que opera contra la policía, sino a una presunta red que operaría desde dentro de ella. El gobierno estatal investiga a un entramado de corrupción dentro de la Secretaría de Seguridad Pública al que ya se le conoce como el Cártel de los Azules, integrado por mandos señalados por extorsión, robo, privación ilegal de la libertad y abuso de autoridad. Las cifras dan la dimensión del problema: el grupo acumula al menos 20 denuncias, cinco ante la Fiscalía General del Estado y 15 en Asuntos Internos y Derechos Humanos de la propia dependencia, y a ello se suman más de 100 expedientes abiertos por la secretaría contra mandos y elementos por presunta corrupción o actos de molestia, según autoridades estatales. No se trata, entonces, de un caso aislado ni de un solo elemento deshonesto, sino de una estructura que, de confirmarse, habría usado el uniforme, las patrullas y la autoridad para obtener dinero de los ciudadanos a los que debía proteger.\n\nEntre los señalados aparece Eduardo Aguilera González, encargado del Grupo de Reacción Inmediata Motorizado, conocido como GRIM, además de comandantes de la Guardia Civil y del área de Operación Policial. Aguilera y su agrupamiento son investigados por la fiscalía estatal y por la Unidad de Asuntos Internos por presunta extorsión, falsificación de licencias de conducir, tarjetas de circulación y placas vehiculares, además de abuso de autoridad, robo y privación de la libertad. El catálogo de delitos que se les atribuye dibuja un negocio completo: detener personas, presionarlas económicamente y, en paralelo, producir documentos falsos que tienen mercado asegurado. Funcionarios estatales que hablaron bajo anonimato indicaron que en muchos casos se habría llegado a acuerdos económicos con las víctimas para que no continuaran los procedimientos, un mecanismo que, de ser cierto, explicaría por qué una red así puede operar durante tiempo sin acumular consecuencias: cada denuncia que se apaga con dinero es una investigación que no avanza y una víctima que aprende que quejarse no sirve.\n\nUna de las denuncias permite ver el presunto modus operandi con detalle. Una pareja acusó ante la fiscalía a Aguilera de abuso de autoridad, detención arbitraria y extorsión en Morelia, en una queja difundida en redes sociales y ratificada ante el Ministerio Público. Según su relato, circulaban por la calzada La Huerta cuando un hombre de civil, en una camioneta blanca con placas foráneas, les marcó el alto; el conductor, que afirma tener permiso vigente, siguió su camino, pero fue interceptado por una patrulla de la Guardia Civil, y la víctima identifica a Aguilera como quien ordenó detenerlos. Antes de trasladarlos a barandillas, presuntamente les exigieron 8 mil 500 pesos por persona para liberarlos, cantidad que no pagaron. Después fueron presentados ante una jueza cívica bajo el argumento de consumo de bebidas alcohólicas y alteración del orden público, versión que ellos cuestionan, y dijeron haber pagado 5 mil 500 pesos por corralón y multa. La secretaría cuenta, según la información disponible, con registros de radiocomunicación, bitácoras, geolocalización de patrullas, informes policiales, registros de detención y documentación de juzgados cívicos para esclarecer casos como este, es decir, con las herramientas para reconstruir qué pasó minuto a minuto si existe la voluntad de hacerlo.\n\nLa investigación también alcanza al área de Operación Policial, encabezada por el subsecretario Ramsés Adalid Vega Sayabedra, relacionada en denuncias con presunta falsificación de documentos oficiales. Fue el propio Vega Sayabedra quien en agosto de este año reveló que había más de 100 denuncias contra mandos y elementos de la secretaría procesadas en Asuntos Internos, un dato que ahora se lee distinto: la magnitud del problema ya era conocida dentro de la institución. Lo que está en juego va más allá de los nombres propios. Cuando la ciudadanía percibe que quien la detiene puede extorsionarla, la confianza en toda la corporación se erosiona y cada operativo legítimo queda bajo sospecha. Por eso el desenlace importa tanto: si los más de 100 expedientes terminan en sanciones y procesos penales, Michoacán habrá dado un paso para limpiar su policía; si se quedan en archivo, el apodo de Cártel de los Azules seguirá describiendo, para muchos, una realidad que nadie quiso desmantelar."
  },
  {
   "title": "ASF exhibe rutas de triangulación en Nuevo León",
@@ -33,7 +36,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.eleconomista.com.mx/politica/asf-exhibe-rutas-triangulacion-nuevo-leon-20261216-849255.html",
   "category": "Estados",
   "date": "2026-12-16 02:00",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/16/6b22436d2291c.jpeg"
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/16/6b22436d2291c.jpeg",
+  "resumen": "La Auditoría Superior de la Federación puso el mapa sobre la mesa, y el mapa tiene rutas, montos y un destino que se repite. El organismo difundió tres esquemas que explican su investigación sobre presuntas triangulaciones de recursos en el gobierno de Nuevo León, encabezado por Samuel García; en el de Sinaloa, durante la administración de Rubén Rocha Moya, y en la contratación de la plataforma utilizada para el examen de admisión fallido de la UNAM. No se trata de un señalamiento genérico: estas investigaciones derivaron en solicitudes de la propia ASF para que la Unidad de Inteligencia Financiera bloqueara las cuentas bancarias de los involucrados, una medida que eleva el caso del terreno de la observación administrativa al de las consecuencias financieras inmediatas. Para Nuevo León, el esquema describe cuatro rutas por las que el dinero público habría salido del gobierno estatal hacia distintas empresas y, tras pasar por intermediarios, terminado beneficiando a un despacho jurídico relacionado con familiares del gobernador.\n\nLa primera ruta parte de una transferencia de 964 millones de pesos del gobierno de Nuevo León a una comercializadora, que después envió 237 millones a una empresa de alimentos, la cual a su vez mandó 202.9 millones de pesos al despacho jurídico. La segunda es la de mayor escala: 5,851 millones de pesos entregados a una constructora, que transfirió 5,154.6 millones a otra empresa, y esa segunda firma envió 385.3 millones al mismo despacho. La tercera ruta marca un desembolso gubernamental de 243 millones de pesos a una empresa de servicios, que transfirió 65.5 millones a una consultoría, y de ahí salieron 62.9 millones hacia el despacho. La cuarta completa el cuadro con una transferencia de 154.2 millones de pesos del gobierno de Samuel García a una empresa, que dio 144.4 millones a una firma de equipamiento, la cual finalmente envió 77.03 millones de pesos al despacho. Vistas en conjunto, las rutas dibujan un patrón: contratos y pagos públicos que se mueven entre empresas de giros muy distintos, comercializadora, alimentos, constructora, servicios, consultoría y equipamiento, para converger en un mismo destino jurídico vinculado con la familia del mandatario estatal.\n\nLas cifras totales ayudan a dimensionar lo que la ASF está señalando. El organismo estima una triangulación de recursos por unos 7,212.2 millones de pesos provenientes del gobierno estatal y pagos por 728.13 millones de pesos que habrían llegado al despacho jurídico propiedad del padre de Samuel García. Es decir, no todo el dinero que salió por las rutas habría terminado en el despacho, pero la porción que sí llegó suma cientos de millones y es el centro de la sospecha. Frente a ello, el gobernador se presentó ante la ASF por iniciativa propia para conocer los procedimientos abiertos en su contra y aseguró que no tiene nada que esconder; además, cuestionó que su caso se vincule mediáticamente con el de Rubén Rocha. Esa defensa, sin embargo, ahora tendrá que medirse contra un documento público que detalla paso a paso cómo se habrían movido los recursos, empresa por empresa y transferencia por transferencia.\n\nLos otros dos mapas muestran que la investigación no se limita a un solo estado ni a un solo tipo de contratación. En Sinaloa, la ASF detalló una triangulación a través de adjudicaciones de contratos de obra pública a una constructora constituida por dos familiares de un funcionario del Ejecutivo estatal, identificado como Rubén Rocha Moya. En el caso de la UNAM, el esquema señala solo a dos funcionarios universitarios involucrados, además de otros servidores públicos presuntamente relacionados con el procedimiento, por posibles irregularidades en la contratación y administración de la plataforma empleada para aplicar la evaluación de ingreso. Son tres frentes distintos con un hilo común: el uso de intermediarios y contrataciones para mover recursos públicos de formas que la auditoría considera irregulares. Lo que sigue dependerá de lo que las autoridades competentes hagan con estos mapas, de las respuestas de los señalados y de si el bloqueo de cuentas solicitado se traduce en investigaciones que confirmen o desmientan, con pruebas, cada una de las rutas exhibidas."
  },
  {
   "title": "México, el invitado de honor",
@@ -42,7 +46,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.yucatan.com.mx/imagen/2026/12/16/mexico-el-invitado-de-honor.html",
   "category": "Cultura",
   "date": "2026-12-16 02:00",
-  "image": ""
+  "image": "",
+  "resumen": "México tendrá un lugar protagónico como invitado de honor y una delegación viajará a la Feria del Libro de Guatemala, una vitrina para llevar sus letras más allá de la frontera."
  },
  {
   "title": "Carlos Loret de Mola: Es imposible no pensar mal",
@@ -51,7 +56,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.yucatan.com.mx/editorial/2026/12/16/carlos-loret-de-mola-es-imposible-no-pensar-mal.html",
   "category": "Política",
   "date": "2026-12-16 02:00",
-  "image": ""
+  "image": "",
+  "resumen": "En su columna, Carlos Loret de Mola cuestiona que el congelamiento de cuentas pedido por la ASF sea casual: sostiene que las irregularidades vienen de meses o años atrás y que cuesta creer que no haya un cálculo electoral detrás."
  },
  {
   "title": "Edil de Malinalco se entrega ante fiscalía mexiquense por presunta extorsión",
@@ -60,7 +66,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.eleconomista.com.mx/politica/edil-malinalco-entrega-fiscalia-mexiquense-presunta-extorsion-20261216-849254.html",
   "category": "Seguridad",
   "date": "2026-12-16 01:58",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/28/6ae19f6c0d7fa.jpeg"
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/28/6ae19f6c0d7fa.jpeg",
+  "resumen": "Marlen Nieto Vázquez, alcaldesa con licencia de Malinalco, se presentó por su voluntad ante la fiscalía mexiquense para enfrentar la orden de aprehensión en su contra y quedó detenida por el delito de extorsión."
  },
  {
   "title": "Alianza firme del oficialismo, en cinco estados",
@@ -69,7 +76,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.eleconomista.com.mx/politica/alianza-firme-oficialismo-cinco-estados-20261216-849253.html",
   "category": "Economía",
   "date": "2026-12-16 01:54",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/09/15/6aa9f367a2b98.jpeg"
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/09/15/6aa9f367a2b98.jpeg",
+  "resumen": "Morena, el PT y el Verde ya formalizaron su coalición en cinco estados y buscan competir juntos en 16 de las 17 entidades que renovarán gubernatura en 2027, según anunció la dirigencia morenista."
  },
  {
   "title": "Reducir la pobreza no basta para acabar con el rezago social",
@@ -78,7 +86,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.eleconomista.com.mx/opinion/reducir-pobreza-basta-acabar-rezago-social-20261216-849252.html",
   "category": "Salud",
   "date": "2026-12-16 01:52",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/05/14/6825576ea5d28.r_d.267-195-0.png"
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/05/14/6825576ea5d28.r_d.267-195-0.png",
+  "resumen": "Que baje la pobreza no alcanza: más de uno de cada cuatro mexicanos carece de derechohabiencia en salud y uno de cada cuatro mayores de 15 años no terminó la educación básica, según el Índice de Rezago Social 2025 del Inegi."
  },
  {
   "title": "Esperarán hasta que TEPJF obligue a convocatoria del INE",
@@ -87,7 +96,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.eleconomista.com.mx/politica/esperaran-tepjf-obligue-convocatoria-ine-20261216-849249.html",
   "category": "Economía",
   "date": "2026-12-16 01:47",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/16/6b224167ca8dd.jpeg"
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/16/6b224167ca8dd.jpeg",
+  "resumen": "La presidencia interina del INE podría prolongarse hasta 2027 si nadie mueve ficha: en el oficialismo esperan a que sea el TEPJF quien obligue a lanzar la convocatoria, anticipó Reginaldo Sandoval Flores."
  },
  {
   "title": "Sheinbaum logra traer el G20 a México",
@@ -96,7 +106,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.eleconomista.com.mx/internacionales/sheinbaum-logra-traer-g20-mexico-20261216-849248.html",
   "category": "Política",
   "date": "2026-12-16 01:38",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/16/6b223bb8d1d20.jpeg"
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/16/6b223bb8d1d20.jpeg",
+  "resumen": "La presidenta anunció que México recibirá una cumbre del G20 y, de paso, una alianza comercial y contra el crimen organizado con Canadá y Brasil; también le recordó a Trump que ella estudió un doctorado."
  },
  {
   "title": "Niño de Chiapas, de apenas 10 años, crea prótesis robótica económica que podría transformar vidas",
@@ -105,7 +116,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.infobae.com/mexico/2026/12/16/nino-de-chiapas-de-apenas-10-anos-crea-protesis-robotica-economica-que-podria-transformar-vidas/",
   "category": "Estados",
   "date": "2026-12-16 01:12",
-  "image": "https://www.infobae.com/resizer/v2/XGKQOKWNG5BVFJEDBLOLPP56SA.jpg?auth=d07ba6dea8fd8392258b36cfaf13e9f3cd801a46948cdcbe4e743d8cce50844d&smart=true&width=1920&height=1080"
+  "image": "https://www.infobae.com/resizer/v2/XGKQOKWNG5BVFJEDBLOLPP56SA.jpg?auth=d07ba6dea8fd8392258b36cfaf13e9f3cd801a46948cdcbe4e743d8cce50844d&smart=true&width=1920&height=1080",
+  "resumen": "César Gabriel Estrada Valdiviezo, un niño chiapaneco de 10 años, creó una mano robótica funcional con impresión 3D que podría venderse en unos 8 mil pesos y abrir una puerta enorme a quienes necesitan una prótesis accesible."
  },
  {
   "title": "AICM genera retrasos por obras de repavimentación en plena temporada vacacional: usuarios critican trabajos",
@@ -114,7 +126,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.infobae.com/mexico/2026/12/16/aicm-genera-retrasos-por-obras-de-repavimentacion-en-plena-temporada-vacacional-usuarios-critican-trabajos/",
   "category": "Estados",
   "date": "2026-12-16 01:08",
-  "image": "https://www.infobae.com/resizer/v2/4JSLLUSLYZF4DDFM7U74IRW75U.jpg?auth=4a728d709cc6b957dccfbf2449d3b9bcf2388cd68aaccd7abe4c07f15226132d&smart=true&width=1920&height=1199"
+  "image": "https://www.infobae.com/resizer/v2/4JSLLUSLYZF4DDFM7U74IRW75U.jpg?auth=4a728d709cc6b957dccfbf2449d3b9bcf2388cd68aaccd7abe4c07f15226132d&smart=true&width=1920&height=1199",
+  "resumen": "Las obras de repavimentación frente a la Terminal 1 del AICM están provocando retrasos y caos vial justo en plena temporada vacacional, y los usuarios ya alzaron la voz contra el momento elegido para los trabajos."
  },
  {
   "title": "Inmobiliarias ‘olvidan’ a adultos mayores en desarrollo de vivienda, pese a envejecimiento de los mexicanos",
@@ -123,7 +136,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.elfinanciero.com.mx/empresas/2026/12/16/inmobiliarias-olvidan-a-adultos-mayores-en-desarrollo-de-vivienda-pese-a-envejecimiento-de-los-mexicanos/",
   "category": "Economía",
   "date": "2026-12-16 01:06",
-  "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/JzZs-3ar0_Yz8a2zyhAyzTXQ6Qs=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/RE77MJDLA5CX7CD6AKFOQEAHOA.jpeg"
+  "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/JzZs-3ar0_Yz8a2zyhAyzTXQ6Qs=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/RE77MJDLA5CX7CD6AKFOQEAHOA.jpeg",
+  "resumen": "Aunque México envejece, buena parte de la vivienda nueva sigue pensada para otros: grupos como Pegasus y los desarrollos para retirados extranjeros empujan un nicho que las inmobiliarias apenas empiezan a atender."
  },
  {
   "title": "Tomate verde y jitomate, a la vanguardia en el alza de precios en México",
@@ -132,7 +146,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.eleconomista.com.mx/estados/tomate-verde-jitomate-vanguardia-alza-precios-mexico-20261216-849243.html",
   "category": "Economía",
   "date": "2026-12-16 01:05",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/16/6b22373007349.jpeg"
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/16/6b22373007349.jpeg",
+  "resumen": "El tomate verde y el jitomate encabezaron el alza de precios en noviembre: el llamado oro rojo registró la mayor inflación anual en 21 entidades, mientras la inflación general llegó a 3.88% anual y sumó cuatro meses acelerando."
  },
  {
   "title": "Ejecutan a balazos a Oswaldo Castañeda, precandidato de Somos en Morelos; responsables se dan a la fuga",
@@ -141,7 +156,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.eluniversal.com.mx/estados/ejecutan-a-balazos-a-oswaldo-castaneda-precandidato-de-somos-en-morelos-responsables-se-dan-a-la-fuga/",
   "category": "Seguridad",
   "date": "2026-12-16 00:44",
-  "image": "https://www.eluniversal.com.mx/resizer/v2/EWRIWWYKDZHG3MQ6DRLDCLQ6WI.jpg?auth=899cdb666b16c5263e00c48a02e5f99f890afbe72154e3574042d8c642ea923c&smart=true&width=500"
+  "image": "https://www.eluniversal.com.mx/resizer/v2/EWRIWWYKDZHG3MQ6DRLDCLQ6WI.jpg?auth=899cdb666b16c5263e00c48a02e5f99f890afbe72154e3574042d8c642ea923c&smart=true&width=500",
+  "resumen": "Oswaldo Castañeda, precandidato de Somos en Morelos, fue asesinado a balazos y los responsables huyeron; la escena quedó resguardada por fuerzas de seguridad en espera de peritos e investigadores de la fiscalía estatal."
  },
  {
   "title": "Entre disfraces y funciones agotadas, así se vivió el estreno de \"Avengers: Doomsday\" en la CDMX",
@@ -150,7 +166,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.eluniversal.com.mx/espectaculos/entre-disfraces-y-funciones-agotadas-asi-se-vivio-el-estreno-de-avengers-doomsday-en-la-cdmx/",
   "category": "Estados",
   "date": "2026-12-16 00:42",
-  "image": "https://www.eluniversal.com.mx/resizer/v2/F7JV35HNJREBZFZVB75K7DJBFQ.jpg?auth=fbd06687f2df52bbf33c46a76438eabb74b7b75af64767ebe6a7c53408cae64a&smart=true&width=500"
+  "image": "https://www.eluniversal.com.mx/resizer/v2/F7JV35HNJREBZFZVB75K7DJBFQ.jpg?auth=fbd06687f2df52bbf33c46a76438eabb74b7b75af64767ebe6a7c53408cae64a&smart=true&width=500",
+  "resumen": "Disfraces elaborados, funciones agotadas y fans que gastaron más de mil pesos en su atuendo: así se vivió en la CDMX el estreno de Avengers: Doomsday, convertido en todo un ritual para los seguidores."
  },
  {
   "title": "Crudo: Pemex casi triplica a octubre la producción cuyo destino no aclara",
@@ -159,7 +176,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.eleconomista.com.mx/empresas/crudo-pemex-triplica-octubre-produccion-cuyo-destino-aclara-20261216-849241.html",
   "category": "Economía",
   "date": "2026-12-16 00:35",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/16/6b2230339966c.jpeg"
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/16/6b2230339966c.jpeg",
+  "resumen": "Hay una brecha que nadie explica: entre el crudo que Pemex produce y el que refina y vende la diferencia pasó de 46,119 a 118,353 barriles diarios en los primeros diez meses del año, lo que apunta a medición deficiente o robo de producto, según el Observatorio Ciudadano de la Energía."
  },
  {
   "title": "Asesinan a balazos a Oswaldo Castañeda, precandidato de Somos a la alcaldía de Puente de Ixtla, Morelos",
@@ -180,7 +198,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.eleconomista.com.mx/opinion/ley-rentas-cdmx-golpe-propiedad-privada-20261216-849240.html",
   "category": "Estados",
   "date": "2026-12-16 00:33",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/05/15/6825868672b6c.png"
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/05/15/6825868672b6c.png",
+  "resumen": "Todo apuntaba a que la polémica Ley de Rentas de la Ciudad de México sería aprobada este 15 de diciembre, en medio de críticas que la señalan como un golpe a la propiedad privada."
  },
  {
   "title": "Por mayoría, Congreso de CDMX aprueba el Presupuesto 2027; gasto asciende a 325 mil 920 mdp",
@@ -213,7 +232,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.eleconomista.com.mx/opinion/morena-propone-reformas-comercio-electronico-20261216-849237.html",
   "category": "Economía",
   "date": "2026-12-16 00:30",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/06/10/68489d6353f38.png"
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/06/10/68489d6353f38.png",
+  "resumen": "Ricardo Monreal presentó una iniciativa para reformar la Ley Federal de Protección al Consumidor en materia de transparencia de precios en plataformas digitales, una propuesta que busca poner reglas claras al comercio electrónico."
  },
  {
   "title": "Atención: está cayendo el valor de los bancos",
@@ -222,7 +242,8 @@ window.MEXICO_INFORMA_NEWS = [
   "url": "https://www.eleconomista.com.mx/opinion/atencion-cayendo-valor-bancos-20261216-849236.html",
   "category": "Economía",
   "date": "2026-12-16 00:28",
-  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/02/23/699caac9a63a2.png"
+  "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/02/23/699caac9a63a2.png",
+  "resumen": "Los bancos atraviesan un momento delicado y su valor está cayendo, una advertencia que no se limita a Estados Unidos: también alcanza a las instituciones financieras de México."
  },
  {
   "title": "Detienen a Silem ‘N’, exvocero de La Luz del Mundo ligado a Naasón Joaquín, en Veracruz: Es buscado por EU",
