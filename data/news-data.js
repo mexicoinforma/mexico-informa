@@ -6,7 +6,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.xataka.com.mx/territorio-samsung-mexico/que-samsung-galaxy-comprar-esta-navidad-mexico-estos-modelos-descuentos-meses-intereses",
     "category": "Tecnología",
     "date": "2026-12-15 18:32",
-    "image": ""
+    "image": "",
+    "resumen": "Diciembre tiene una lógica propia para quien quiere estrenar celular: se juntan el aguinaldo, los regalos, las reuniones familiares y esa sensación de que el año se cierra mejor con un aparato nuevo en el bolsillo. En ese ambiente, las ofertas navideñas de teléfonos Samsung Galaxy en México aparecen como una tentación difícil de ignorar, porque combinan dos ganchos muy conocidos por el comprador mexicano: descuentos de temporada y meses sin intereses. La pregunta importante, sin embargo, no es solo cuánto baja el precio en el anuncio, sino qué modelo conviene según el uso real de cada persona, cuánto se pagará al final y qué condiciones acompañan la promoción. Un autorregalo puede ser una gran compra o un gasto que se arrastra durante meses, y la diferencia suele estar en leer la letra chica antes de dejarse llevar por el espíritu festivo.\n\nEl primer filtro debería ser el uso diario. No necesita lo mismo quien vive tomando fotos y grabando video que quien solo quiere mensajería, redes sociales, banca móvil y una batería que aguante la jornada. En términos generales, las gamas más altas suelen apostar por mejores cámaras, pantallas más brillantes y procesadores más potentes, mientras que los modelos intermedios buscan equilibrio entre precio y rendimiento, y los de entrada priorizan lo esencial. Pensarlo así ayuda a no pagar de más por funciones que nunca se usarán, pero también a no quedarse corto si el teléfono será la herramienta principal de trabajo, estudio o creación de contenido. Antes de comparar ofertas conviene revisar almacenamiento, memoria, resistencia al agua, carga rápida y años de actualizaciones, porque esos detalles pesan más con el tiempo que un descuento llamativo de una sola semana.\n\nEl segundo filtro es el dinero, y aquí los meses sin intereses merecen una mirada fría. Pagar a plazos puede ser útil si el precio final es realmente el mismo que de contado y si la mensualidad cabe sin apretar el presupuesto de enero, ese mes en el que la cuesta se siente en todos lados. También importa qué tarjeta o banco participa, cuántos meses se ofrecen, si hay bonificaciones condicionadas y si la promoción exige comprar en una tienda específica o en línea. Un descuento grande sobre un precio inflado no siempre es una ganga, así que comparar el costo total entre tiendas, revisar el precio habitual del modelo y confirmar que el equipo sea nuevo, con garantía válida en México y compatible con las redes del país, son pasos básicos. Guardar comprobantes y capturar las condiciones de la oferta puede evitar dolores de cabeza si algo sale mal.\n\nAl final, la mejor compra navideña no es necesariamente el Galaxy más caro ni el que tenga el letrero de rebaja más grande, sino el que resuelve lo que su dueño necesita sin convertir el regalo en deuda incómoda. Si el teléfono actual todavía funciona, esperar también es una opción válida, porque las promociones vuelven y la tecnología no se detiene. Pero si ya toca renovar, esta temporada puede ser un buen momento para hacerlo con calma: definir un presupuesto máximo, elegir dos o tres modelos candidatos, comparar precio final y condiciones, y decidir sin prisa. Estrenar en Navidad se disfruta más cuando, además de la caja nueva, queda la tranquilidad de haber comprado bien. También vale la pena pensar en los accesorios que casi siempre acompañan el estreno, como funda, mica y cargador, porque esos gastos pequeños se suman al total y a veces borran buena parte del supuesto ahorro. Y si el regalo es para otra persona, conviene confirmar antes la capacidad, el color y la política de cambios, para que la sorpresa no termine en una devolución complicada durante las fiestas."
   },
   {
     "title": "Alimentos, construcción y exámenes: la triangulación de recursos señalada por la ASF; claves en los casos Samuel García, Rocha y la UNAM",
@@ -15,7 +16,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/comida-construccion-y-examenes-la-triangulacion-de-recursos-senalada-por-la-asf-claves-en-los-casos-samuel-garcia-rocha-y-la-unam/",
     "category": "Nación",
     "date": "2026-12-15 18:29",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/UP6WSOHL5BDFRAXRQ57DXPVSXU.jpg?auth=8988ad73f70bbead781d34814e45866136893f3ad7568bcf4c5bfd301b4cc5b4&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/UP6WSOHL5BDFRAXRQ57DXPVSXU.jpg?auth=8988ad73f70bbead781d34814e45866136893f3ad7568bcf4c5bfd301b4cc5b4&smart=true&width=500",
+    "resumen": "Hay palabras que en México ya suenan a alarma cuando aparecen en un informe oficial, y una de ellas es triangulación. La Auditoría Superior de la Federación compartió tres esquemas en los que detalló quiénes estarían involucrados y cómo operaría cada mecanismo, en casos que tocan nombres y temas muy distintos entre sí: Samuel García, Rocha y la UNAM. Que los asuntos se presenten juntos no significa que sean iguales, pero sí que comparten una lógica que la auditoría considera preocupante: recursos públicos que, en lugar de seguir una ruta clara y comprobable hasta su destino final, habrían pasado por intermediarios, empresas o movimientos que dificultan seguirles la pista. Alimentos, construcción y exámenes son los rubros que dan título a esta historia, y esa mezcla ya dice mucho sobre lo amplio que puede ser el problema cuando el dinero público se mueve sin controles sólidos.\n\nPara entender por qué importa, conviene recordar qué hace la Auditoría Superior de la Federación. En términos generales, es el órgano encargado de revisar cómo se gasta el dinero público federal y de señalar irregularidades cuando las cuentas no cuadran o los procedimientos no se cumplen. Sus informes no son sentencias: son observaciones y señalamientos que pueden derivar en aclaraciones, sanciones administrativas o investigaciones de otras autoridades, según el caso. Por eso, cuando la auditoría describe un esquema, lo relevante no es solo el monto o el nombre que aparece en el encabezado, sino la cadena completa: quién autorizó, quién recibió, qué se entregó a cambio, qué documentos lo respaldan y dónde se rompe la trazabilidad. La triangulación, como concepto general, preocupa porque cada paso intermedio puede servir para ocultar al beneficiario final o para simular servicios y compras.\n\nLos tres casos mencionados abarcan mundos que la ciudadanía conoce bien: la comida que debería llegar a quien la necesita, las obras de construcción que se anuncian como progreso y los exámenes que deciden oportunidades educativas. Cuando en cualquiera de esos terrenos aparecen dudas sobre el manejo de recursos, el daño no es únicamente contable. Se erosiona la confianza en las instituciones, se pone en sospecha a servidores públicos y particulares, y se abre la pregunta de si los servicios llegaron completos, a tiempo y con la calidad prometida. También hay que decirlo con claridad: un señalamiento auditor debe investigarse y los involucrados tienen derecho a responder y aclarar. La rendición de cuentas seria no consiste en condenar en titulares, sino en exigir documentos, explicaciones y consecuencias cuando las explicaciones no alcancen.\n\nLo que sigue, como en otros episodios de fiscalización en México, será ver si las observaciones se solventan, si alguna autoridad abre procedimientos y si los esquemas descritos se traducen en responsabilidades concretas o quedan como un capítulo más del archivo. Para el lector, la clave está en no perder de vista el patrón: el dinero público tiene un origen, que son los impuestos de la gente, y un destino que debe poder comprobarse peso por peso. Cuando esa ruta se vuelve opaca, la obligación de aclararla no es un favor político, es el mínimo que merece cualquier ciudadano. Alimentos, construcción y exámenes parecen temas lejanos entre sí, pero unidos por la misma pregunta se vuelven un espejo incómodo: ¿quién cuidó el dinero y quién puede demostrarlo? Seguir estos casos con atención, sin prejuicios pero sin ingenuidad, es una forma de ejercer ciudadanía: pedir que cada peso tenga un destino demostrable y que cada señalamiento tenga una respuesta documentada. Al final, la confianza en las instituciones no se recupera con discursos, se recupera cuando las cuentas cuadran y cuando quien maneja recursos ajenos puede explicar, con papeles en la mano, exactamente qué hizo con ellos."
   },
   {
     "title": "Cosméticos surcoreanos más baratos: presidente de Corea del Sur pide a Sheinbaum eliminar aranceles",
@@ -24,7 +26,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/16/cosmeticos-surcoreanos-mas-baratos-presidente-de-corea-del-sur-pide-a-sheinbaum-eliminar-aranceles/",
     "category": "Economía",
     "date": "2026-12-15 18:28",
-    "image": "https://www.infobae.com/resizer/v2/FAAOZ5RS25BGZERTKQ76TIIKME.png?auth=240cc30d1bc6bb2d59eb03ba0a1e0db96642c062d7c48be5189777e5533cdc41&smart=true&width=1457&height=880"
+    "image": "https://www.infobae.com/resizer/v2/FAAOZ5RS25BGZERTKQ76TIIKME.png?auth=240cc30d1bc6bb2d59eb03ba0a1e0db96642c062d7c48be5189777e5533cdc41&smart=true&width=1457&height=880",
+    "resumen": "Entre los grandes temas que suelen dominar una cumbre de líderes mundiales, hubo una petición que llamó la atención por lo específica y por lo cercana que resulta para miles de consumidores en México: los cosméticos coreanos. Durante la Cumbre de Líderes del G20, celebrada en Miami, Florida, el presidente de Corea del Sur, Lee Jae-myung, le pidió a la presidenta Claudia Sheinbaum que México exima de aranceles a los productos de belleza de su país, conocidos en todo el mundo como K-beauty, o que al menos les conceda una cuota libre de impuestos. No fue un comentario al pasar en una conferencia, sino un planteamiento que el propio mandatario surcoreano contó después en su cuenta de X, donde explicó que aprovechó el encuentro con su homóloga mexicana para poner sobre la mesa una queja antigua de la industria cosmética de su país.\n\nEl argumento de Lee es, en esencia, de competencia pareja. Sostiene que los cosméticos de otros países entran a México exentos de aranceles mientras los surcoreanos sí deben pagarlos, una situación que calificó de injusta aunque reconoció que puede haber razones detrás. También señaló un efecto colateral que cualquier consumidor entiende: según le han contado, hay mexicanos que traen estos productos de contrabando desde países vecinos donde no están gravados, lo que sugiere que la demanda existe y que el impuesto termina empujando parte del comercio hacia la informalidad. Por eso pidió una excepción para las marcas surcoreanas. De acuerdo con su propio relato, Sheinbaum se mostró dispuesta a estudiar la petición y prometió de buen grado que lo intentaría, una respuesta que el presidente surcoreano celebró como señal de que el asunto podría resolverse satisfactoriamente después de años de reclamo.\n\nEl contexto ayuda a entender por qué el tema surgió ahora. Desde enero pasado, México elevó los aranceles a determinadas importaciones procedentes de países sin tratados de libre comercio vigentes, entre ellos Corea del Sur, en una reforma amplia que abarcó mil 463 categorías de productos de sectores como automóviles, autopartes, acero, textiles y también cosméticos. Es decir, la crema, el sérum o la mascarilla que una persona compra en una tienda o por internet pueden cargar un costo extra que no depende de la marca ni del vendedor, sino de la política comercial. Para la industria coreana, que ha convertido la belleza en uno de sus productos culturales y comerciales más exitosos a nivel global, quedar en desventaja frente a competidores exentos es un golpe directo a su presencia en un mercado atractivo como el mexicano.\n\nPor ahora no hay una decisión tomada, y conviene no dar por hecho que los precios bajarán de inmediato. Lee anunció que dará instrucciones a su gabinete para dar seguimiento a la solicitud, lo que significa que el tema pasará del gesto diplomático a las mesas técnicas donde se revisan listas de productos, cuotas y reglas. Del lado mexicano, cualquier exención deberá sopesarse con la política arancelaria general y con los intereses de otros sectores. Mientras tanto, la escena deja una imagen curiosa de la diplomacia contemporánea: en la misma cumbre donde se acordó que México encabezará el G20 en 2029, con una agenda de prosperidad compartida, también hubo espacio para hablar de cosméticos. Y no es un tema menor, porque detrás de cada producto de K-beauty hay comercio, empleo, consumidores y una pregunta sencilla: cuánto de lo que pagamos por vernos bien es producto y cuánto es impuesto. Para las consumidoras y consumidores mexicanos que ya hicieron de las rutinas coreanas parte de su cuidado diario, la respuesta que dé México se sentirá directamente en el bolsillo, ya sea en el precio del anaquel o en la facilidad para conseguir sus productos favoritos sin recurrir a canales informales. Por eso, aunque parezca un detalle menor dentro de una cumbre global, esta petición tiene destinatarios muy concretos esperando el desenlace."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy martes 15 de diciembre: Frente frío 12 continúa con lluvias intensas en cinco estados",
@@ -46,7 +49,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/merida/2026/12/15/congreso-autoriza-gobierno-yucatan-done-antiguo-ohoran-imss-dos-predios-ucu.html",
     "category": "Salud",
     "date": "2026-12-15 18:28",
-    "image": ""
+    "image": "",
+    "resumen": "El Congreso de Yucatán cerró su última sesión antes del receso con una decisión que promete seguir dando de qué hablar: por mayoría de votos, autorizó que el gobierno estatal done el antiguo Hospital O'Horán al Instituto Mexicano del Seguro Social y que entregue dos terrenos de la reserva territorial de Ucú al Instituto Nacional del Suelo Sustentable para construir vivienda social. En el papel, los argumentos suenan nobles y urgentes: fortalecer la infraestructura hospitalaria para más de un millón 600 mil derechohabientes en el estado y abrir camino a casas accesibles para familias de menores ingresos. En la tribuna, sin embargo, la sesión se convirtió en un choque frontal entre quienes ven en estas donaciones una oportunidad de colaboración con la Federación y quienes advierten que Yucatán está renunciando a su patrimonio sin garantías suficientes.\n\nLa discusión más encendida giró en torno al viejo O'Horán, un hospital con décadas de servicio a la población yucateca. El diputado morenista Eric Quijano González defendió la entrega al IMSS como el inicio de una nueva etapa para aprovechar las instalaciones y ampliar la capacidad de atención, subrayando que el número de derechohabientes supera el millón 600 mil y seguirá creciendo. En contra, la panista María Teresa Boehm Calero cuestionó que se entregue otro hospital a la Federación sin certezas sobre la operación de los servicios, recordó que en julio pasado ya se autorizó donar el Hospital Materno Infantil y que el 3 de noviembre sus servicios se trasladaron al nuevo O'Horán, y puso sobre la mesa el caso de la niña que nació hace unos días en el estacionamiento de ese nuevo hospital, episodio ante el cual el propio secretario de Salud reconoció que eso no debió pasar. Su bancada y la diputada de Movimiento Ciudadano Abigail Uc Canché coincidieron en una idea: mejorar la atención médica no debería significar desprenderse del patrimonio estatal ni renunciar a la responsabilidad de garantizar el servicio.\n\nEl segundo frente fue el de los terrenos de Ucú, unas 15 hectáreas destinadas, según la propuesta, a vivienda social. La panista Sayda Rodríguez Gómez aclaró que su bancada apoya la vivienda digna, pero no votar a ciegas, y enumeró cinco motivos de rechazo: los predios respaldan compromisos financieros con el Instituto de Seguridad Social de los Trabajadores del Estado de Yucatán, no hay un avalúo actualizado, el expediente menciona a la Comisión Nacional de Vivienda mientras el decreto habla del Insus, no existen servicios básicos ni plan de urbanización, y falta transparencia sobre la reserva territorial, cuyo valor de referencia superaría los cinco mil 700 millones de pesos frente a una deuda mayor a dos mil millones. Del otro lado, el morenista Mario Alejandro Cuevas Mena acusó a gobiernos anteriores de poner en riesgo el patrimonio de los trabajadores y aseguró que, con la aportación de los tres órdenes de gobierno, personas con ingresos de uno a 2.8 salarios mínimos podrían acceder a una vivienda de alrededor de 650 mil pesos, en un estado donde ya se construyen más de 40 mil casas.\n\nLa sesión también dejó acuerdos de otro tono, como la aprobación unánime de la Ley de Fomento y Protección al Maíz Nativo, con su consejo estatal, bancos comunitarios de semillas y centros de acopio, además de reconocimientos a figuras de la cultura y la historia yucatecas. Pero el fondo del día quedó marcado por las dos donaciones. A partir de ahora, la pregunta ya no es solo legislativa, sino práctica: si el antiguo O'Horán en manos del IMSS se traduce en más y mejor atención para los derechohabientes, y si los terrenos de Ucú se convierten en viviendas reales, con servicios y precios alcanzables, sin dejar un hueco en las finanzas del estado. La mayoría ya votó; lo que falta es que los resultados, con el tiempo, le den la razón a alguien."
   },
   {
     "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy martes 15 de diciembre: Continúa cerrada la circulación en Reforma",
@@ -68,7 +72,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/12/gorillaz-cierra-su-gira-the-mountain-en-mexico-damon-albarn-expresa-su-amor-por-el-pais/",
     "category": "Nación",
     "date": "2026-12-15 18:20",
-    "image": "https://www.infobae.com/resizer/v2/226GSZWMXJCMZPIRBWJO2CHX5Q.jpg?auth=f7361a3d0e0f0db00871e201c61aafa4f8db65116f3faccf1994ebbef85baec9&smart=true&width=4096&height=2304"
+    "image": "https://www.infobae.com/resizer/v2/226GSZWMXJCMZPIRBWJO2CHX5Q.jpg?auth=f7361a3d0e0f0db00871e201c61aafa4f8db65116f3faccf1994ebbef85baec9&smart=true&width=4096&height=2304",
+    "resumen": "Gorillaz se despidió de México con un Palacio de los Deportes lleno de casi 20 mil fans. Damon Albarn no ocultó su cariño por el país y sorprendió con invitados especiales y hasta una máscara de Kemonito."
   },
   {
     "title": "Dónde tomarse una foto con Santa Claus y los Reyes Magos gratis en CDMX",
@@ -77,7 +82,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/16/donde-tomarse-una-foto-con-santa-claus-y-los-reyes-magos-gratis-en-cdmx/",
     "category": "Estados",
     "date": "2026-12-15 18:19",
-    "image": "https://www.infobae.com/resizer/v2/NRDQ3UERZVBNBFTGFZCDVM2GDU.png?auth=4f06584e41d99b6e2514eede66a907b499d0c1b213c4b12cbbf05cea6ad7558d&smart=true&width=2752&height=1536"
+    "image": "https://www.infobae.com/resizer/v2/NRDQ3UERZVBNBFTGFZCDVM2GDU.png?auth=4f06584e41d99b6e2514eede66a907b499d0c1b213c4b12cbbf05cea6ad7558d&smart=true&width=2752&height=1536",
+    "resumen": "Si buscas la foto navideña sin gastar, en la CDMX hay varios rincones donde Santa Claus y los Reyes Magos esperan gratis para la cámara. Una guía para guardar ese recuerdo de temporada sin abrir la cartera."
   },
   {
     "title": "Vinculan a proceso a pareja por maltrato infantil en Cajeme, Sonora; permanecerán en prisión preventiva",
@@ -86,7 +92,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/estados/vinculan-a-proceso-a-pareja-por-maltrato-infantil-en-cajeme-sonora-permaneceran-en-prision-preventiva/",
     "category": "Estados",
     "date": "2026-12-15 18:18",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/DQWRBBPUPZGFZJ2YL3NKNMMQ6I.jpg?auth=c8b5c603687ead89012bf312f60da4b5e0a3d156eae0398c715d6fa626ede3af&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/DQWRBBPUPZGFZJ2YL3NKNMMQ6I.jpg?auth=c8b5c603687ead89012bf312f60da4b5e0a3d156eae0398c715d6fa626ede3af&smart=true&width=500",
+    "resumen": "Una pareja de Cajeme fue vinculada a proceso por maltrato infantil y seguirá en prisión preventiva. La Fiscalía presentó datos de prueba sobre hechos ocurridos el 8 de octubre de 2026, alrededor de las 18:21 horas."
   },
   {
     "title": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy martes de 15 diciembre: EEUU otorga otros 60 días a “El Viceroy” para negociar acuerdo de culpabilidad",
@@ -107,7 +114,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/16/policias-capturan-a-sujeto-que-robo-a-una-automovilista-en-la-colonia-centro-de-la-cdmx-el-crimen-duro-impune-solo-30-minutos/",
     "category": "Estados",
     "date": "2026-12-15 18:14",
-    "image": "https://www.infobae.com/resizer/v2/U33G2UVH75DDBDD7RORZYKBOSE.jpg?auth=0a2d69f0ff8cf5d78080cdc422246a88c51fe42dcd219bb8494036fb9f286d7f&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/U33G2UVH75DDBDD7RORZYKBOSE.jpg?auth=0a2d69f0ff8cf5d78080cdc422246a88c51fe42dcd219bb8494036fb9f286d7f&smart=true&width=1920&height=1080",
+    "resumen": "Le bastaron 30 minutos de impunidad: el sujeto que despojó a una automovilista en la colonia Centro ya fue capturado. Las cámaras de videovigilancia lo ubicaron tras el robo sobre el Eje 1 Norte."
   },
   {
     "title": "Temblor hoy 15 de diciembre en México: se registró un sismo de magnitud 4.2 en Oaxaca",
@@ -129,7 +137,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/internacionales/corea-sur-pide-mexico-exencion-aranceles-k-beauty-20261215-849177.html",
     "category": "Economía",
     "date": "2026-12-15 18:13",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21d653e0a52.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21d653e0a52.jpeg",
+    "resumen": "El K-Beauty quiere entrar a México sin aranceles, y Corea del Sur ya hizo la petición formal. Según el presidente Lee Jae-myung, Claudia Sheinbaum aceptó revisar el tema."
   },
   {
     "title": "PAN propone que los seguros de gastos médicos mayores cubran urgencias fuera de la red hospitalaria",
@@ -138,7 +147,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/16/pan-propone-que-los-seguros-de-gastos-medicos-mayores-cubran-urgencias-fuera-de-la-red-hospitalaria/",
     "category": "Salud",
     "date": "2026-12-15 18:12",
-    "image": "https://www.infobae.com/resizer/v2/Q3ZQWBLT4FB3TP6DEZH7QCYVXM.jpg?auth=a9dc3f0a642bb25fd132b3ada2519a5f984c19c15d627132fbb270958995515f&smart=true&width=3450&height=2250"
+    "image": "https://www.infobae.com/resizer/v2/Q3ZQWBLT4FB3TP6DEZH7QCYVXM.jpg?auth=a9dc3f0a642bb25fd132b3ada2519a5f984c19c15d627132fbb270958995515f&smart=true&width=3450&height=2250",
+    "resumen": "¿Urgencia médica fuera de tu red? El PAN quiere que tu seguro de gastos médicos mayores también la cubra. Héctor Saúl Téllez Hernández presentó la iniciativa para recuperar protecciones que, según su partido, el Senado modificó."
   },
   {
     "title": "Cablebús en Milpa Alta podría contar con dos líneas: analizan ruta desde San Salvador Cuauhtenco hasta Xochimilco",
@@ -147,7 +157,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/15/cablebus-en-milpa-alta-podria-contar-con-dos-lineas-analizan-ruta-desde-san-salvador-cuauhtenco-hasta-xochimilco/",
     "category": "Nación",
     "date": "2026-12-15 18:09",
-    "image": "https://www.infobae.com/resizer/v2/GGMBCBREMBAS3APCS7SGSZ2NLA.jpg?auth=ff1f388194c8cd4a2df87fc9874519975641708264fcddfedc128acb25474c9f&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/GGMBCBREMBAS3APCS7SGSZ2NLA.jpg?auth=ff1f388194c8cd4a2df87fc9874519975641708264fcddfedc128acb25474c9f&smart=true&width=1920&height=1080",
+    "resumen": "Milpa Alta podría estrenar no una, sino dos líneas de Cablebús. Clara Brugada y la Secretaría de Movilidad ya analizan una ruta de San Salvador Cuauhtenco hasta Xochimilco para llevar transporte a la periferia capitalina."
   },
   {
     "title": "La USTR alista 2 anuncios sobre México",
@@ -157,7 +168,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-15 18:08",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21d633a553e.webp",
-    "summary_en": "The RTR) includes two spots related to Mexico: applying tariffs for \"structural excess capacity and production\" under Section 301 and an agreement on Section 232 focused on reducing car tariffs."
+    "summary_en": "The RTR) includes two spots related to Mexico: applying tariffs for \"structural excess capacity and production\" under Section 301 and an agreement on Section 232 focused on reducing car tariffs.",
+    "resumen": "Estados Unidos prepara dos movimientos sobre México en materia comercial. La USTR alista aranceles por el “exceso estructural de capacidad y producción” bajo la Sección 301 y un acuerdo de la Sección 232 para reducir los gravámenes a los autos."
   },
   {
     "title": "Compras navideñas en el centro de Mérida bajo el agua; lluvias reducen afluencia",
@@ -166,7 +178,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/merida/2026/12/15/compras-navidenas-en-el-centro-de-merida-bajo-el-agua-lluvias-reducen-afluencia.html",
     "category": "Estados",
     "date": "2026-12-15 18:08",
-    "image": ""
+    "image": "",
+    "resumen": "Ni la lluvia del frente frío 12 detuvo las compras navideñas en el centro de Mérida. Con el agua hasta el mediodía y menos gente en las calles, los yucatecos salieron igual a preparar la Navidad y el Año Nuevo."
   },
   {
     "title": "Dua Lipa confiesa cuál es el su platillo mexicano favorito por el que siempre reserva en el mismo restaurante",
@@ -175,7 +188,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/16/dua-lipa-confiesa-cual-es-el-su-platillo-mexicano-favorito-por-el-que-siempre-reserva-en-el-mismo-restaurante/",
     "category": "Estados",
     "date": "2026-12-15 18:07",
-    "image": "https://www.infobae.com/resizer/v2/QOJTVRSQZNAEDKQD3TSHV6HZEM.jpg?auth=3f8dffafc52ab626c1e93d0e7102c678899d8499f85511f9f0f3f05d92fd8234&smart=true&width=4823&height=2713"
+    "image": "https://www.infobae.com/resizer/v2/QOJTVRSQZNAEDKQD3TSHV6HZEM.jpg?auth=3f8dffafc52ab626c1e93d0e7102c678899d8499f85511f9f0f3f05d92fd8234&smart=true&width=4823&height=2713",
+    "resumen": "Hay un platillo mexicano que Dua Lipa no puede sacar de la cabeza. La cantante británica confesó cuál es y por qué cada vez que viene reserva siempre en el mismo restaurante de la Ciudad de México."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy 15 de diciembre? L9 del STC detenida",
@@ -197,7 +211,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.xataka.com.mx/robotica-e-ia/nino-10-anos-chiapas-invento-protesis-robotica-costo-para-ayudar-a-personas-que-perdieron-medio-brazo",
     "category": "Estados",
     "date": "2026-12-15 18:04",
-    "image": ""
+    "image": "",
+    "resumen": "Con solo 10 años y una impresora 3D, César Gabriel Estrada Valdiviezo creó en San Cristóbal de las Casas una prótesis robótica de bajo costo para personas sin medio brazo. Todo empezó con una mano de cartón para una tarea escolar."
   },
   {
     "title": "Estos objetos navideños de tu casa pueden hacer más lento tu internet",
@@ -206,7 +221,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.xataka.com.mx/home/estos-objetos-navidenos-tu-casa-pueden-hacer-lento-tu-internet",
     "category": "Tecnología",
     "date": "2026-12-15 18:04",
-    "image": ""
+    "image": "",
+    "resumen": "Tu decoración navideña podría ser la culpable de que el internet vaya lentísimo en casa. Algunos objetos típicos de la temporada interfieren con la señal y arruinan hasta una partida en línea."
   },
   {
     "title": "Sonora prevé reanudar exportación de ganado este jueves; descartan gusano barrenador en Agua Prieta",
@@ -215,7 +231,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/estados/sonora-preve-reanudar-exportacion-de-ganado-este-jueves-descartan-gusano-barrenador-en-agua-prieta/",
     "category": "Salud",
     "date": "2026-12-15 18:01",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/5J4KDVDSIRHIJDQ2PMLF3XS46Q.jpg?auth=a9b650ea4af3dcd1936047842435c913c82f8cb35dd42847aaf882879670fed2&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/5J4KDVDSIRHIJDQ2PMLF3XS46Q.jpg?auth=a9b650ea4af3dcd1936047842435c913c82f8cb35dd42847aaf882879670fed2&smart=true&width=500",
+    "resumen": "Sonora se prepara para reanudar este jueves la exportación de ganado, tras descartarse el gusano barrenador en Agua Prieta. El gobernador llamó a reforzar la prevención sanitaria en un momento de precios históricos para el sector."
   },
   {
     "title": "Congreso de Querétaro avala presupuesto estatal por 67,035 millones de pesos para 2027",
@@ -224,7 +241,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/estados/congreso-queretaro-avala-presupuesto-estatal-67-035-millones-pesos-20261215-849174.html",
     "category": "Estados",
     "date": "2026-12-15 18:01",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/18/694473d86738e.png"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/18/694473d86738e.png",
+    "resumen": "Querétaro ya tiene presupuesto para 2027: el Congreso estatal avaló 67,035 millones de pesos. El gasto público del próximo año crecerá 3.7% respecto a 2026."
   },
   {
     "title": "Sistema de cuidados y equidad, metas de la Secretaría de las Mujeres para 2027; busca impulsar cambio cultural",
@@ -233,7 +251,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/sistema-de-cuidados-y-equidad-metas-de-la-secretaria-de-las-mujeres-para-2027-busca-impulsar-cambio-cultural/",
     "category": "Cultura",
     "date": "2026-12-15 17:59",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/HS6YMKTDE5CMHJ4ZCHTJXTHBWY.png?auth=ca0f42548a1ccf3a78d0e3cd32973c9adc32390a9b9f320fbe7449bfe2ee676d&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/HS6YMKTDE5CMHJ4ZCHTJXTHBWY.png?auth=ca0f42548a1ccf3a78d0e3cd32973c9adc32390a9b9f320fbe7449bfe2ee676d&smart=true&width=500",
+    "resumen": "Un sistema de cuidados y más equidad son las metas que la Secretaría de las Mujeres se puso para 2027. La dependencia quiere fortalecer las Unidades de Igualdad de Género y llevar los 12 Compromisos de los Hombres por la Transformación, sobre todo a los jóvenes."
   },
   {
     "title": "Congreso de Sinaloa reforma requisitos para gubernatura; aspirantes no podrán tener otra nacionalidad",
@@ -242,7 +261,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/estados/congreso-de-sinaloa-reforma-requisitos-para-gubernatura-aspirantes-no-podran-tener-otra-nacionalidad/",
     "category": "Estados",
     "date": "2026-12-15 17:59",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/T6OPV4ZRKNCKNMLCJ4ZO4D5AW4.jpg?auth=ab76133045207c40b85d844747209084e558ecab3f7bd792c65b321b38d42720&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/T6OPV4ZRKNCKNMLCJ4ZO4D5AW4.jpg?auth=ab76133045207c40b85d844747209084e558ecab3f7bd792c65b321b38d42720&smart=true&width=500",
+    "resumen": "Quien aspire a gobernar Sinaloa ya no podrá tener otra nacionalidad. El Congreso reformó los requisitos e incluyó entre las prohibiciones usar pasaporte o documento de identidad de otro país."
   },
   {
     "title": "México asumirá liderazgo del G20 en 2029 bajo la presidencia de Sheinbaum",
@@ -251,7 +271,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/15/mexico-asumira-liderazgo-del-g20-en-2029-bajo-la-presidencia-de-sheinbaum/",
     "category": "Nación",
     "date": "2026-12-15 17:57",
-    "image": "https://www.infobae.com/resizer/v2/WVMGM64HBZBJXCZLWLQYO7ESJ4.png?auth=993911739a55646feb7a7c9494850b2bef78f2312153a9ef95832dde0ce3de82&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/WVMGM64HBZBJXCZLWLQYO7ESJ4.png?auth=993911739a55646feb7a7c9494850b2bef78f2312153a9ef95832dde0ce3de82&smart=true&width=1920&height=1080",
+    "resumen": "México tomará las riendas del G20 en 2029, con Claudia Sheinbaum en la presidencia. La decisión contó con el respaldo de Australia, Indonesia, Corea, Türkiye, Canadá y Brasil."
   },
   {
     "title": "Detección oportuna y tecnología: el doble desafío contra el cáncer de próstata en México",
@@ -260,7 +281,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/arteseideas/deteccion-oportuna-tecnologia-doble-desafio-cancer-prostata-mexico-20261215-849171.html",
     "category": "Tecnología",
     "date": "2026-12-15 17:55",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21d2c469abd.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21d2c469abd.jpeg",
+    "resumen": "Detectar a tiempo el cáncer de próstata sigue siendo el gran reto en México, aunque la tecnología avance hacia tratamientos menos invasivos y más personalizados. A diez años del programa OPUS y 80 del INCan, el miedo y el silencio todavía retrasan el diagnóstico."
   },
   {
     "title": "Sheinbaum evita contrariar a Trump y aclara por qué México estrecha lazos con Canadá y Brasil",
@@ -269,7 +291,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/15/sheinbaum-evita-contrariar-a-trump-y-aclara-por-que-mexico-estrecha-lazos-con-canada-y-brasil/",
     "category": "Economía",
     "date": "2026-12-15 17:53",
-    "image": "https://www.infobae.com/resizer/v2/MHL7EZLVJJBSHII4FMB5GFCCQI.JPG?auth=0e0f1100da3001e07bdd6c5051c398538abfec6baa6ad1a82381eaf7627fb225&smart=true&width=5559&height=3706"
+    "image": "https://www.infobae.com/resizer/v2/MHL7EZLVJJBSHII4FMB5GFCCQI.JPG?auth=0e0f1100da3001e07bdd6c5051c398538abfec6baa6ad1a82381eaf7627fb225&smart=true&width=5559&height=3706",
+    "resumen": "Sheinbaum estrecha lazos con Canadá y Brasil, pero sin buscar pleito con Trump. Tras reunirse con Lula da Silva y Mark Carney en el G20, la presidenta aclaró que México busca más comercio y colaboración con ambos países, sin confrontarse con Washington."
   },
   {
     "title": "Arrecife artificial en Yucatán: MIA advierte daños al fondo marino",
@@ -278,7 +301,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/yucatan/2026/12/15/arrecife-artificial-en-yucatan-mia-advierte-danos-al-fondo-marino.html",
     "category": "Estados",
     "date": "2026-12-15 17:52",
-    "image": ""
+    "image": "",
+    "resumen": "Hundir dos embarcaciones frente a San Felipe para crear un arrecife artificial costaría 23.6 millones de pesos y dejaría al menos una docena de impactos adversos. Así lo advierte la Manifestación de Impacto Ambiental presentada ante la Semarnat."
   },
   {
     "title": "Confirman segundo caso de estomatitis bovina en Sonora; exportaciones se reanudan el 17 de diciembre",
@@ -287,7 +311,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/confirman-segundo-caso-de-estomatitis-bovina-en-sonora-exportaciones-se-reanudan-el-17-de-diciembre/",
     "category": "Estados",
     "date": "2026-12-15 17:51",
-    "image": ""
+    "image": "",
+    "resumen": "Sonora confirmó un segundo caso de estomatitis bovina, en medio de la expectativa por el ganado. Aun así, las exportaciones se reanudarán el 17 de diciembre."
   },
   {
     "title": "Congreso CDMX regulación de rentas",
@@ -297,7 +322,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-15 17:51",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21d27d1c457.webp",
-    "summary_en": "The opinion lays down a limit on an annual increase, even if the tenant changes and also lays down an obligatory registration of contracts."
+    "summary_en": "The opinion lays down a limit on an annual increase, even if the tenant changes and also lays down an obligatory registration of contracts.",
+    "resumen": "La CDMX pone freno a los aumentos de renta: el dictamen limita las subidas anuales incluso cuando cambie el inquilino. Además, creará un registro obligatorio de contratos de arrendamiento."
   },
   {
     "title": "El peso se debilita a 19.91 por dólar y el Dow Jones borra sus ganancias de 2026",
@@ -306,7 +332,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://expansion.mx/mercados/2026/12/15/peso-debilita-19-91-dolar-dow-jones-borra-sus-ganancias-2026",
     "category": "Economía",
     "date": "2026-12-15 17:51",
-    "image": "https://cdn-3.expansion.mx/dims4/default/ff2b141/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fcd%2F33%2F8ffb0c264fa7a4fdc555d13fc5fe%2Fel-dolar-se-vende-en-19.90%20pesos%20por%20unidad%20y%20el%20dow%20jones%20cae%20y%20borra%20su%20avance%20de%202026.jpeg"
+    "image": "https://cdn-3.expansion.mx/dims4/default/ff2b141/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fcd%2F33%2F8ffb0c264fa7a4fdc555d13fc5fe%2Fel-dolar-se-vende-en-19.90%20pesos%20por%20unidad%20y%20el%20dow%20jones%20cae%20y%20borra%20su%20avance%20de%202026.jpeg",
+    "resumen": "Jornada complicada para los mercados: el peso se debilitó a 19.91 por dólar y el Dow Jones borró sus ganancias de 2026. La Bolsa Mexicana también cerró a la baja, pese al repunte de Oracle en Wall Street."
   },
   {
     "title": "Cómo hacer una torta tradicional mexicana: receta casera con telera",
@@ -315,7 +342,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/15/como-hacer-una-torta-tradicional-mexicana-receta-casera-con-telera/",
     "category": "Nación",
     "date": "2026-12-15 17:50",
-    "image": "https://www.infobae.com/resizer/v2/YZ5WZAM56NDI5NPZVWIUB3J5KY.png?auth=80bd551c1fbd49cb7f230ed417017e4bae1b3318a6e71175162bd3d8de795501&smart=true&width=2752&height=1536"
+    "image": "https://www.infobae.com/resizer/v2/YZ5WZAM56NDI5NPZVWIUB3J5KY.png?auth=80bd551c1fbd49cb7f230ed417017e4bae1b3318a6e71175162bd3d8de795501&smart=true&width=2752&height=1536",
+    "resumen": "Una telera dorada con mantequilla es el inicio de la torta mexicana de toda la vida. Frijoles, queso derretido, jitomate, cebolla y chile en vinagre completan esta receta casera para el almuerzo diario."
   },
   {
     "title": "La defensa de Alfredo Olivas al 'Piojo' Alvarado; “Nada que reprocharle”, mencionó en un concierto",
@@ -324,7 +352,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/deportes/la-defensa-de-alfredo-olivas-al-piojo-alvarado-nada-que-reprocharle-menciono-en-un-concierto/",
     "category": "Cultura",
     "date": "2026-12-15 17:49",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/7WSUZDI7EBFHBLPYYNEFMGYW3Q.jpg?auth=a6c9a0f83162172b461378ce4af8bc8a8c034112e4048c14afbb58db1bfbd53f&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/7WSUZDI7EBFHBLPYYNEFMGYW3Q.jpg?auth=a6c9a0f83162172b461378ce4af8bc8a8c034112e4048c14afbb58db1bfbd53f&smart=true&width=500",
+    "resumen": "Alfredo Olivas salió en defensa del ‘Piojo’ Alvarado en pleno concierto: “Nada que reprocharle”. El cantante respaldó al extremo tras fallar el único penalti del Rebaño en la final ante Cruz Azul."
   },
   {
     "title": "La Generación del 27, a un siglo de transformar la poesía en español",
@@ -333,7 +362,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/arteseideas/generacion-27-siglo-transformar-poesia-espanol-20261215-849169.html",
     "category": "Cultura",
     "date": "2026-12-15 17:48",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21d05e47e3a.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21d05e47e3a.jpeg",
+    "resumen": "A un siglo de que la Generación del 27 sacudiera la poesía en español, una colección de 27 volúmenes curada por José María Espinasa invita a repensar sus límites estéticos y geográficos. La propuesta también recupera a sus creadoras y rastrea su huella en la cultura mexicana."
   },
   {
     "title": "Presidente de Corea del Sur pide a Sheinbaum eximir de aranceles a los cosméticos coreanos; otros países están exentos, dice",
@@ -342,7 +372,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/mundo/presidente-surcoreano-pide-a-sheinbaum-eximir-de-aranceles-a-los-cosmeticos-coreanos-otros-paises-estan-exentos-dice/",
     "category": "Economía",
     "date": "2026-12-15 17:47",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/KCM4MP5KTVETDP6ZUGEPP6ZPT4.jpg?auth=4ff561fa3919d8e534470a9fa3fc679fa3b76c77e8875b1289028d23bdadaa5d&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/KCM4MP5KTVETDP6ZUGEPP6ZPT4.jpg?auth=4ff561fa3919d8e534470a9fa3fc679fa3b76c77e8875b1289028d23bdadaa5d&smart=true&width=500",
+    "resumen": "El presidente de Corea del Sur aprovechó su encuentro con Sheinbaum para pedir que los cosméticos coreanos, los famosos productos K-beauty, queden libres de aranceles. Según dijo, otros países ya gozan de esa exención y la presidenta mostró disponibilidad."
   },
   {
     "title": "Felipe Cazals y su película, basada en hechos reales, por la que Chimalistac Producciones fue demandada por millones de pesos",
@@ -351,7 +382,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/espectaculos/felipe-cazals-y-su-pelicula-basada-en-hechos-reales-por-la-que-chimalistac-producciones-fue-demandada-por-millones-de-pesos/",
     "category": "Cultura",
     "date": "2026-12-15 17:42",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/ES6MSUESQRAPPKG3AKBFGQEXUI.png?auth=952ccfe0928a160c5ccfd71eb19eb978b1028256daf74b41d7d904717be88907&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/ES6MSUESQRAPPKG3AKBFGQEXUI.png?auth=952ccfe0928a160c5ccfd71eb19eb978b1028256daf74b41d7d904717be88907&smart=true&width=500",
+    "resumen": "Una película de Felipe Cazals basada en hechos reales terminó en una demanda millonaria contra Chimalistac Producciones. Se trata de “El motivo de Luz”, cinta reconocida con un Ariel y la Concha de Plata en San Sebastián."
   },
   {
     "title": "Trump prevé acuerdo comercial con México y Canadá, pero asegura: ‘No necesitamos nada’ de ellos",
@@ -360,7 +392,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.elfinanciero.com.mx/mundo/2026/12/15/trump-preve-acuerdo-comercial-con-mexico-y-canada-pero-asegura-no-necesitamos-nada-de-ellos/",
     "category": "Política",
     "date": "2026-12-15 17:34",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/x39toTaswKhE_WJ20vKJxewBOBE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/TYPQVHTYZBBQXEPODNA3KDTI44.jpg"
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/x39toTaswKhE_WJ20vKJxewBOBE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/TYPQVHTYZBBQXEPODNA3KDTI44.jpg",
+    "resumen": "Trump ve posible un acuerdo comercial con México y Canadá, pero lanzó una frase que encendió la polémica: Estados Unidos, aseguró, no necesita nada de sus dos socios norteamericanos."
   },
   {
     "title": "Cumbre del G20: Sheinbaum se muestra optimista y adelantó que continuará dialogando con Trump para llegar a mejores acuerdos",
@@ -369,7 +402,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/15/cumbre-del-g20-sheinbaum-se-muestra-optimista-y-adelanto-que-continuara-dialogando-con-trump-para-llegar-a-mejores-acuerdos/",
     "category": "Política",
     "date": "2026-12-15 17:34",
-    "image": "https://www.infobae.com/resizer/v2/WAN3PBTQ6FABDL2KBQHWZTFZM4.jpg?auth=fdd8bae3069737c03b980eacce7911c0aa40fd51fdfef355f4951896fcf22834&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/WAN3PBTQ6FABDL2KBQHWZTFZM4.jpg?auth=fdd8bae3069737c03b980eacce7911c0aa40fd51fdfef355f4951896fcf22834&smart=true&width=1920&height=1080",
+    "resumen": "Desde la cumbre del G20, Sheinbaum se mostró optimista y adelantó que seguirá dialogando con Trump en busca de mejores acuerdos. Eso sí, no hubo un encuentro formal con el presidente estadounidense."
   },
   {
     "title": "Regalos de Navidad 2026: mini bocina karaoke infantil con dos micrófonos y pantalla portátil ya cuesta solo 400 pesos en Mercado Libre",
@@ -378,7 +412,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.xataka.com.mx/seleccion/regalos-navidad-2026-mini-bocina-karaoke-infantil-dos-microfonos-pantalla-portatil-cuesta-solo-400-pesos-mercado-libre",
     "category": "Economía",
     "date": "2026-12-15 17:33",
-    "image": ""
+    "image": "",
+    "resumen": "Para los pequeños cantantes de la casa, una mini bocina karaoke infantil con dos micrófonos y pantalla portátil bajó a solo 400 pesos en Mercado Libre. Una idea de regalo navideño pensada para quienes no sueltan el micrófono."
   },
   {
     "title": "Exportadora de sal en Baja California Sur enfrenta nuevas protestas por crisis financiera y operativa",
@@ -387,7 +422,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/mexico/2026/12/15/exportadora-de-sal-en-baja-california-sur-enfrenta-nuevas-protestas-por-crisis-financiera-y-operativa.html",
     "category": "Estados",
     "date": "2026-12-15 17:31",
-    "image": ""
+    "image": "",
+    "resumen": "La Exportadora de Sal en Baja California Sur vuelve a enfrentar protestas por su crisis financiera y operativa. Sus trabajadores piden cambios en la dirección e inversión para recuperar competitividad, ante la falta de acuerdos favorables con autoridades federales."
   },
   {
     "title": "Congreso de Michoacán designa a José Antonio Cruz como fiscal; ocupará el cargo hasta por nueve años",
@@ -396,7 +432,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/estados/congreso-de-michoacan-designa-a-jose-antonio-cruz-como-fiscal-ocupara-el-cargo-hasta-por-nueve-anos/",
     "category": "Seguridad",
     "date": "2026-12-15 17:29",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/A2S7LFKUE5GCHBTISVAG2VGTO4.jpg?auth=341150c650b3e1c67b18c00051e9ca3ea5685451279ea32419b1eab5552098aa&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/A2S7LFKUE5GCHBTISVAG2VGTO4.jpg?auth=341150c650b3e1c67b18c00051e9ca3ea5685451279ea32419b1eab5552098aa&smart=true&width=500",
+    "resumen": "El Congreso de Michoacán designó a José Antonio Cruz Medina como fiscal del estado, cargo que ocupará hasta por nueve años. Llega en un momento crítico, con la presión de grupos criminales en Tierra Caliente, la Sierra-Costa y Apatzingán."
   },
   {
     "title": "Plusvalías de las Afores cayeron en noviembre de 2026; crisis en Nvidia afectó los rendimientos",
@@ -405,7 +442,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/sectorfinanciero/plusvalias-afores-cayeron-noviembre-2026-crisis-nvidia-afecto-rendimientos-20261215-849168.html",
     "category": "Economía",
     "date": "2026-12-15 17:28",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/01/15/6969849c74fc1.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/01/15/6969849c74fc1.jpeg",
+    "resumen": "Las plusvalías de las Afores bajaron en noviembre de 2026 y la crisis en Nvidia golpeó los rendimientos. Aun así, los ahorros de los trabajadores sumaron plusvalías por 17,965 millones de pesos, informó la Consar."
   },
   {
     "title": "Trump prevé acuerdo comercial con México y Canadá pese a acusaciones al cierre del G20",
@@ -424,7 +462,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/cartera/blindaje-automotriz-puede-crecer-hasta-20-en-2027-condiciones-de-inseguridad-en-mexico-impulsan-medidas-de-proteccion-cnb/",
     "category": "Política",
     "date": "2026-12-15 17:23",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/HWUOZOBLPBHM3M257SDE4ZGC3U.jpg?auth=5527be5e13457e6af9bce07b9a41ed1f700da5cd3ceaab3cfd3c098fa891c9f0&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/HWUOZOBLPBHM3M257SDE4ZGC3U.jpg?auth=5527be5e13457e6af9bce07b9a41ed1f700da5cd3ceaab3cfd3c098fa891c9f0&smart=true&width=500",
+    "resumen": "La inseguridad en México está empujando la demanda de protección: el blindaje automotriz podría crecer hasta 20% en 2027, según el Consejo Nacional de la Industria de la Balística. Su presidente aseguró que buscará fortalecer la competitividad del sector."
   },
   {
     "title": "Confirma gobierno que Stellantis México harán paros técnicos; frenan actividades en plantas de Saltillo y Toluca",
@@ -433,7 +472,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/cartera/confirma-gobierno-que-stellantis-mexico-haran-paros-tecnicos-frenan-actividades-en-plantas-de-saltillo-y-toluca/",
     "category": "Economía",
     "date": "2026-12-15 17:21",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/LXV5R6EVPNCLPMBDQLBQ3OYHIU.jpg?auth=b272cb1e8e6fdb6eeda940c6198938dc1ce6f11d044a9c0da1bf9a12270b613d&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/LXV5R6EVPNCLPMBDQLBQ3OYHIU.jpg?auth=b272cb1e8e6fdb6eeda940c6198938dc1ce6f11d044a9c0da1bf9a12270b613d&smart=true&width=500",
+    "resumen": "El gobierno confirmó que Stellantis México hará paros técnicos en sus plantas de Saltillo y Toluca. La medida busca reducir inventarios y equilibrar la oferta con la demanda, explicó la Secretaría de Economía."
   },
   {
     "title": "Desaparecen cuatro indígenas tzotziles en Chiapas; entre ellos hay una mujer y un adolescente",
@@ -442,7 +482,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/estados/desaparecen-cuatro-indigenas-tzotziles-en-chiapas-entre-ellos-hay-una-mujer-y-un-adolescente/",
     "category": "Estados",
     "date": "2026-12-15 17:19",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/3TAZFE44BREKZE7CZLC66NTH64.jpg?auth=a30122418f5a53fdce90fc21ca4832fac8a2c0ac537c78a3f2b40f808dff61d2&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/3TAZFE44BREKZE7CZLC66NTH64.jpg?auth=a30122418f5a53fdce90fc21ca4832fac8a2c0ac537c78a3f2b40f808dff61d2&smart=true&width=500",
+    "resumen": "Cuatro indígenas tzotziles, entre ellos una mujer y un adolescente, desaparecieron en Chiapas. Fueron vistos por última vez en el barrio de Guadalupe, en Pueblo Nuevo Solistahuacán."
   },
   {
     "title": "Tras cinco horas y media de discusión, Congreso de CDMX aprueba Código Fiscal 2027; habrá 2% de descuento adicional en el pago anual de predial",
@@ -451,7 +492,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/metropoli/aprueba-congreso-de-la-cdmx-modificaciones-al-codigo-fiscal-habra-2-de-descuento-adicional-en-el-pago-anual-de-predial/",
     "category": "Estados",
     "date": "2026-12-15 17:16",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/3ATZWFNVKZGVBDCQNA6GA5XOGY.jpg?auth=2aa000bd0f5db7e62f2e1da8d64c074ca5edce9f9717856fc838e2b5159b1192&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/3ATZWFNVKZGVBDCQNA6GA5XOGY.jpg?auth=2aa000bd0f5db7e62f2e1da8d64c074ca5edce9f9717856fc838e2b5159b1192&smart=true&width=500",
+    "resumen": "Tras cinco horas y media de discusión, el Congreso de la CDMX aprobó el Código Fiscal 2027, con 2% de descuento adicional en el pago anual del predial. La Comisión de Hacienda aseguró que no se crearán nuevos impuestos."
   },
   {
     "title": "Dr. Simi abre su primera tienda Wellness en Los Ángeles",
@@ -460,7 +502,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/empresas/dr-simi-abre-primera-tienda-wellness-angeles-20261215-849167.html",
     "category": "Salud",
     "date": "2026-12-15 17:15",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21c9b1ee14f.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21c9b1ee14f.jpeg",
+    "resumen": "Dr. Simi cruzó la frontera con un nuevo concepto: abrió su primera tienda Wellness en Los Ángeles. El espacio busca atender el autocuidado y la salud de la comunidad mexicana y latina que vive en la zona."
   },
   {
     "title": "Tenoch Huerta emociona en el estreno mundial de Avengers Doomsday: los secretos de su personaje",
@@ -469,7 +512,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/15/tenoch-huerta-emociona-en-el-estreno-mundial-de-avengers-doomsday-los-secretos-de-su-personaje/",
     "category": "Deportes",
     "date": "2026-12-15 17:15",
-    "image": "https://www.infobae.com/resizer/v2/HUK5TNZRIBFTLHUYKK4HXGOOXM.jpg?auth=2e03921ebf7fdad78e8729a845f608572ce9164b1c3a9e2662a6f99395bacdb3&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/HUK5TNZRIBFTLHUYKK4HXGOOXM.jpg?auth=2e03921ebf7fdad78e8729a845f608572ce9164b1c3a9e2662a6f99395bacdb3&smart=true&width=1920&height=1080",
+    "resumen": "Tenoch Huerta emocionó en la premiere mundial de Avengers Doomsday y compartió detalles de su personaje y de la cinta. El actor mexicano fue parte de los momentos más comentados del estreno."
   },
   {
     "title": "La extraña muerte de adultos mayores en la CDMX: cuerpos hallados dentro de cisternas suman nueve casos en 2026",
@@ -478,7 +522,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/15/la-extrana-muerte-de-adultos-mayores-en-la-cdmx-cuerpos-hallados-dentro-de-cisternas-suman-nueve-casos-en-2026/",
     "category": "Estados",
     "date": "2026-12-15 17:13",
-    "image": "https://www.infobae.com/resizer/v2/YKR7GKIMOFA5BIUG6Z227P4Z2U.jpg?auth=2f07555eb7a409c3f3ed4caa4cac1c504e73e3bc46c4fed5ac389c44289d7605&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/YKR7GKIMOFA5BIUG6Z227P4Z2U.jpg?auth=2f07555eb7a409c3f3ed4caa4cac1c504e73e3bc46c4fed5ac389c44289d7605&smart=true&width=1920&height=1080",
+    "resumen": "Una cifra que inquieta: en 2026 suman nueve los casos de adultos mayores hallados sin vida dentro de cisternas en la CDMX. Tlalpan, Iztapalapa, Benito Juárez y Gustavo A. Madero concentran los casos documentados entre marzo y diciembre."
   },
   {
     "title": "Cae el \"Zorro\", operador financiero y logístico de “Los Chapitos” en Sinaloa; detienen al \"Gordo\" y a la \"Mari\"",
@@ -487,7 +532,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/cae-el-zorro-operador-financiero-y-logistico-de-los-chapitos-en-sinaloa-detienen-al-gordo-y-a-la-mari/",
     "category": "Estados",
     "date": "2026-12-15 17:12",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/OZNS7K2WRVE4XNFROCIWBORZIM.jpeg?auth=7ac505b5b14e43cf4a278cd4bb9c79cd8ba855e0fcdb735048d240cffe3555b0&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/OZNS7K2WRVE4XNFROCIWBORZIM.jpeg?auth=7ac505b5b14e43cf4a278cd4bb9c79cd8ba855e0fcdb735048d240cffe3555b0&smart=true&width=500",
+    "resumen": "Cayó el “Zorro”, señalado como operador financiero y logístico de “Los Chapitos” en Sinaloa, junto con el “Gordo” y la “Mari”. A los detenidos les aseguraron armas de fuego, un lanzagranadas, una granada, cargadores y cartuchos."
   },
   {
     "title": "Estalla protesta frente al Congreso de CDMX por la Ley de Rentas Justas: “¡Desalojo no!”",
@@ -496,7 +542,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/15/estalla-protesta-frente-al-congreso-de-cdmx-por-la-ley-de-rentas-justas-desalojo-no/",
     "category": "Estados",
     "date": "2026-12-15 17:11",
-    "image": "https://www.infobae.com/resizer/v2/YHTMJW5MPVHNVJA4FVNEPGBQYI.jpg?auth=57908f879aea89aaf298dad736b8d4ba21744abb283ae15a5df2fd19a6af74ea&smart=true&width=1920&height=1080"
+    "image": "https://www.infobae.com/resizer/v2/YHTMJW5MPVHNVJA4FVNEPGBQYI.jpg?auth=57908f879aea89aaf298dad736b8d4ba21744abb283ae15a5df2fd19a6af74ea&smart=true&width=1920&height=1080",
+    "resumen": "Al grito de “¡Desalojo no!”, estalló una protesta frente al Congreso de la CDMX por la Ley de Rentas Justas. La iniciativa de Clara Brugada plantea limitar los aumentos de alquiler y fijar nuevas obligaciones para propietarios e inquilinos."
   },
   {
     "title": "El 64% de los mexicanos busca información sobre salud en internet; advierten sobre desinformación",
@@ -505,7 +552,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/arteseideas/64-mexicanos-busca-informacion-sobre-salud-internet-advierten-sobre-desinformacion-20261215-849166.html",
     "category": "Tecnología",
     "date": "2026-12-15 17:10",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/06/01/66e8f4984de22.png"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/06/01/66e8f4984de22.png",
+    "resumen": "El 64% de los mexicanos busca información sobre salud en internet, y ahí está el riesgo: la desinformación y los mitos pueden influir en sus decisiones y poner en peligro su salud, advirtió Mariana Lucena, de Haleon."
   },
   {
     "title": "El dinero del pueblo no es propiedad de los funcionarios: Ariadna Montiel; pide investigar a fondo a Samuel García",
@@ -514,7 +562,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/el-dinero-del-pueblo-no-es-propiedad-de-los-funcionarios-ariadna-montiel-pide-investigar-a-fondo-a-samuel-garcia/",
     "category": "Estados",
     "date": "2026-12-15 17:06",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/A7P26F7KMZFMXIDRNJ3CDUTS5Q.jpg?auth=982c15c67c79ffb9ea3c413c3fd0fb01ab2955400aacb84a4a4ad1417f154a8e&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/A7P26F7KMZFMXIDRNJ3CDUTS5Q.jpg?auth=982c15c67c79ffb9ea3c413c3fd0fb01ab2955400aacb84a4a4ad1417f154a8e&smart=true&width=500",
+    "resumen": "“El dinero del pueblo no es propiedad de los funcionarios”, lanzó Ariadna Montiel al pedir que se investigue a fondo a Samuel García. La dirigente nacional de Morena recordó que en mayo denunciaron al gobernador de Nuevo León por peculado."
   },
   {
     "title": "Aseguran 14 armas y 5 mil cartuchos en aduana de Nuevo León; detienen a dos personas",
@@ -523,7 +572,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/aseguran-14-armas-y-mas-de-5-mil-cartuchos-en-aduana-de-nuevo-leon-detienen-a-dos-personas/",
     "category": "Estados",
     "date": "2026-12-15 17:05",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/QDOOAIE2GZFRPI3XLWQCYCSDHY.jpg?auth=7f9318f618a92c754b82f712a968b4d25f60623489965a343b4a0a2a2c5154b1&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/QDOOAIE2GZFRPI3XLWQCYCSDHY.jpg?auth=7f9318f618a92c754b82f712a968b4d25f60623489965a343b4a0a2a2c5154b1&smart=true&width=500",
+    "resumen": "En una aduana de Nuevo León aseguraron 14 armas y 5 mil cartuchos, y detuvieron a dos personas. El armamento iba escondido en una maleta y dentro de una bocina, y fue localizado con rayos X y un binomio canino."
   },
   {
     "title": "Mario Marín es condenado a seis años de prisión por caso Lydia Cacho: ¿Qué pasó y qué sigue?",
@@ -532,7 +582,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/politica/mario-marin-condenado-seis-anos-prision-caso-lydia-cacho-paso-sigue-20261215-849148.html",
     "category": "Estados",
     "date": "2026-12-15 17:03",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2010/05/28/66e478501a67f.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2010/05/28/66e478501a67f.jpeg",
+    "resumen": "Tras 21 años de litigio, Mario Marín, exgobernador de Puebla, fue condenado a seis años de prisión por el caso Lydia Cacho. La defensa de la periodista apelará para exigir una pena mayor."
   },
   {
     "title": "De la inflación a los pagos digitales: las claves financieras de México en 2026",
@@ -541,7 +592,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/podcasts/inflacion-pagos-digitales-claves-financieras-mexico-20261215-849165.html",
     "category": "Economía",
     "date": "2026-12-15 17:03",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21c3f938762.png"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21c3f938762.png",
+    "resumen": "Del costo de la vida a los pagos digitales: un recuento de las claves financieras que marcaron a México en 2026. La inflación, la política monetaria y los cambios regulatorios tocaron tanto el bolsillo de los hogares como la economía del país."
   },
   {
     "title": "Jalisco anticipa aumentos de precios de hasta el 10% en su industria alimenticia",
@@ -550,7 +602,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/estados/jalisco-anticipa-aumentos-precios-10-industria-alimenticia-20261215-849164.html",
     "category": "Estados",
     "date": "2026-12-15 17:02",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/02/21/67b81dd64578f.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/02/21/67b81dd64578f.jpeg",
+    "resumen": "Jalisco anticipa aumentos de precios de hasta 10% en su industria alimenticia. La Cámara Alimenticia estatal advirtió que materias primas, empaques, combustibles y el alza al salario mínimo encarecerán la producción."
   },
   {
     "title": "Hacienda defiende contrato de 13 mil 712 millones de pesos con Broxel para vales de despensa 2026",
@@ -559,7 +612,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/15/hacienda-defiende-contrato-de-13-mil-712-millones-de-pesos-con-broxel-para-vales-de-despensa-2026/",
     "category": "Nación",
     "date": "2026-12-15 17:02",
-    "image": "https://www.infobae.com/resizer/v2/UXUWAVRGRBBCRKSYIUUO4VC53I.jpeg?auth=f897af385ee4b7515427b80e0eaf067aa1c1205dcf9b8f0ebb09a088906579ea&smart=true&width=1536&height=1049"
+    "image": "https://www.infobae.com/resizer/v2/UXUWAVRGRBBCRKSYIUUO4VC53I.jpeg?auth=f897af385ee4b7515427b80e0eaf067aa1c1205dcf9b8f0ebb09a088906579ea&smart=true&width=1536&height=1049",
+    "resumen": "Hacienda salió a defender el contrato de 13 mil 712 millones de pesos con Broxel para los vales de despensa 2026. La dependencia sostuvo que los vales electrónicos de fin de año se adjudicaron tras una licitación pública."
   },
   {
     "title": "México será sede de la cumbre de líderes del G20 en 2029",
@@ -568,7 +622,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.yucatan.com.mx/mexico/2026/12/15/mexico-sera-sede-de-la-cumbre-de-lideres-del-g20-en-2029.html",
     "category": "Estados",
     "date": "2026-12-15 17:02",
-    "image": ""
+    "image": "",
+    "resumen": "México ya tiene fecha para recibir a los líderes de las mayores economías del mundo: será anfitrión de la cumbre del G20 en 2029. La confirmación quedó en la declaración final de la reunión de este año en Doral, Estados Unidos, después de los turnos del Reino Unido y Corea."
   },
   {
     "title": "El negocio millonario de La Mansión VIP: supera los 50 millones de pesos en donaciones durante su segunda temporada",
@@ -577,7 +632,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.infobae.com/mexico/2026/12/15/el-negocio-millonario-de-la-mansion-vip-supera-los-50-millones-de-pesos-en-donaciones-durante-su-segunda-temporada/",
     "category": "Nación",
     "date": "2026-12-15 16:57",
-    "image": "https://www.infobae.com/resizer/v2/R7IKNBNG3JE7JBFGHZCPR76GTA.png?auth=329817a37db1a26b04c8f3de51757a30d2b8e01684a1c94a14ff412289defcae&smart=true&width=2752&height=1536"
+    "image": "https://www.infobae.com/resizer/v2/R7IKNBNG3JE7JBFGHZCPR76GTA.png?auth=329817a37db1a26b04c8f3de51757a30d2b8e01684a1c94a14ff412289defcae&smart=true&width=2752&height=1536",
+    "resumen": "La segunda temporada de La Mansión VIP, el reality de HotSpanish, movió una fortuna en donaciones digitales: más de 50 millones de pesos para definir al ganador."
   },
   {
     "title": "¿Fernando Tatis Jr. jugará con Diablos Rojos? LMB autoriza fichajes de peloteros de MLB",
@@ -586,7 +642,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.elfinanciero.com.mx/deportes/2026/12/15/lmb-autoriza-fichajes-de-peloteros-de-mlb-tras-para-pratonal-de-las-grandes-ligas/",
     "category": "Economía",
     "date": "2026-12-15 16:54",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/3bdVxji4u2od8gd7Op_Q1d0K3xk=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/VTRGUQGZ5ZFXNAW7QYIMYBWXFA.png"
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/3bdVxji4u2od8gd7Op_Q1d0K3xk=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/VTRGUQGZ5ZFXNAW7QYIMYBWXFA.png",
+    "resumen": "¿Podría Fernando Tatis Jr. vestir el uniforme de los Diablos Rojos? La LMB autorizó fichar peloteros de Grandes Ligas ante el paro patronal, y ahora la duda es bajo qué condiciones y quiénes podrían llegar a México."
   },
   {
     "title": "El Buen Fin 2026 deja ventas en línea por 51,800 millones de pesos",
@@ -595,7 +652,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/el-empresario/buen-2026-deja-ventas-linea-51-800-millones-pesos-20261215-849161.html",
     "category": "Tecnología",
     "date": "2026-12-15 16:53",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/13/6af76e41a3ba4.webp"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/13/6af76e41a3ba4.webp",
+    "resumen": "El Buen Fin 2026 también se jugó en pantalla: las ventas en línea sumaron 51,800 millones de pesos, el 21.5% del total, con seis de cada 10 internautas comprando algo."
   },
   {
     "title": "Puentes y días de asueto oficiales 2027; ¿cuáles son las fechas de descanso obligatorio y qué fines de semana largos habrá?",
@@ -604,7 +662,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/tendencias/puentes-y-dias-de-asueto-oficiales-2027-cuales-son-las-fechas-de-descanso-obligatorio-y-que-fines-de-semana-largos-habra/",
     "category": "Nación",
     "date": "2026-12-15 16:52",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/YAQNATNHAZBWJOVJXTVFF6OLXI.png?auth=c4a1683f2e2059e7b9fa3afce22bfe888ec956e1eb97a0948f937b328f61e666&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/YAQNATNHAZBWJOVJXTVFF6OLXI.png?auth=c4a1683f2e2059e7b9fa3afce22bfe888ec956e1eb97a0948f937b328f61e666&smart=true&width=500",
+    "resumen": "¿Ya estás planeando tus descansos de 2027? El calendario laboral en México contempla ocho días de descanso obligatorio por ley, y con ellos vienen los puentes y fines de semana largos del año."
   },
   {
     "title": "Autorizan la venta de cinco delfinarios de Quintana Roo",
@@ -613,7 +672,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/estados/autorizan-venta-cinco-delfinarios-quintana-roo-20261215-849162.html",
     "category": "Estados",
     "date": "2026-12-15 16:52",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2013/02/07/66e9cd07846d0.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2013/02/07/66e9cd07846d0.jpeg",
+    "resumen": "Cinco delfinarios de Quintana Roo podrán cambiar de manos: la venta autorizada incluye 117 especímenes, entre ellos 87 delfines, ocho manatíes, seis lobos marinos, cinco tiburones y 11 rayas."
   },
   {
     "title": "Retiros por desempleo en Afores crecen 26% entre enero y noviembre, informó Consar",
@@ -622,7 +682,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://expansion.mx/economia/2026/12/15/retiros-por-desempleo-en-afores-crecen-26-entre-enero-y-noviembre-informo-consar",
     "category": "Economía",
     "date": "2026-12-15 16:52",
-    "image": "https://cdn-3.expansion.mx/dims4/default/e01fb00/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F5e%2F18%2Fffab862a4e369dadd54ecd549779%2Fretiros-por-desempleo-consar.jpeg"
+    "image": "https://cdn-3.expansion.mx/dims4/default/e01fb00/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F5e%2F18%2Fffab862a4e369dadd54ecd549779%2Fretiros-por-desempleo-consar.jpeg",
+    "resumen": "Cada vez más personas echaron mano de su Afore por desempleo: esos retiros crecieron 26% entre enero y noviembre, según informó la Consar. Aun así, las plusvalías se mantuvieron en 718,349 millones de pesos pese a la volatilidad de los mercados."
   },
   {
     "title": "México asumirá la presidencia del G20 en 2029; Sheinbaum recibe respaldo de miembros del foro",
@@ -631,7 +692,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/mexico-asumira-la-presidencia-del-g20-en-2029-sheinbaum-recibe-respaldo-de-miembros-del-foro/",
     "category": "Nación",
     "date": "2026-12-15 16:50",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/A4L4KGVORJHOROPIV2UHXHH4JI.jpg?auth=6884831ba6ac20baf82055abfad112af92f9858c168f11c1bdfa7bb7cce6ecc7&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/A4L4KGVORJHOROPIV2UHXHH4JI.jpg?auth=6884831ba6ac20baf82055abfad112af92f9858c168f11c1bdfa7bb7cce6ecc7&smart=true&width=500",
+    "resumen": "México asumirá la presidencia del G20 en 2029 con el respaldo de los miembros del foro a Sheinbaum. La decisión quedó asentada en la Declaración de Doral, adoptada durante la Cumbre de Líderes en Miami."
   },
   {
     "title": "Trabaja en condiciones críticas, 40.1% de la población ocupada en Querétaro",
@@ -640,7 +702,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/estados/gobierno-edomex-restituye-2-mil-propiedades-operativos-despojo-20261215-849157.html",
     "category": "Estados",
     "date": "2026-12-15 16:49",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2019/10/22/66e8c56426a5b.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2019/10/22/66e8c56426a5b.jpeg",
+    "resumen": "En Querétaro, el 40.1% de la población ocupada trabaja en condiciones críticas. Al mismo tiempo, la tasa de trabajo asalariado llegó a 71.5% de la población ocupada, dos puntos porcentuales más que el año anterior."
   },
   {
     "title": "Trump: probablemente llegaremos a un acuerdo comercial con México y Canadá; busca un superávit",
@@ -649,7 +712,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/mundo/trump-probablemente-llegaremos-a-un-acuerdo-comercial-con-mexico-y-canada-busca-un-superavit/",
     "category": "Política",
     "date": "2026-12-15 16:47",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/KJLMEU6QG5E2VDKE7XOG4FROLI.jpg?auth=6375ffec67291a1fd94f946d6a1da962049f72f3577dae37ee6752f84c13a2fb&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/KJLMEU6QG5E2VDKE7XOG4FROLI.jpg?auth=6375ffec67291a1fd94f946d6a1da962049f72f3577dae37ee6752f84c13a2fb&smart=true&width=500",
+    "resumen": "Trump ve probable un acuerdo comercial con México y Canadá, aunque busca que Estados Unidos salga con superávit. El mandatario aseguró que tiene una muy buena relación con Mark y con Sheinbaum."
   },
   {
     "title": "Sigue negociación de T-MEC con EU, asegura Sheinbaum; concluye participación en cumbre del G20",
@@ -658,7 +722,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/sigue-negociacion-de-t-mec-con-eu-asegura-sheinbaum-concluye-participacion-en-cumbre-del-g20/",
     "category": "Nación",
     "date": "2026-12-15 16:44",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/JFV5CVU6VNE4ZM5JNEGY2WTRME.jpg?auth=37f5ed8f3069e47aeb1af9d7548ef0a243bbc4bb1326d801d085e60a6a703b0b&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/JFV5CVU6VNE4ZM5JNEGY2WTRME.jpg?auth=37f5ed8f3069e47aeb1af9d7548ef0a243bbc4bb1326d801d085e60a6a703b0b&smart=true&width=500",
+    "resumen": "Sheinbaum cerró su participación en la cumbre del G20 asegurando que la negociación del T-MEC con Estados Unidos sigue en pie. Al llegar al Aeropuerto Internacional de Miami se dijo optimista y afirmó que siempre le va bien a México."
   },
   {
     "title": "México asumirá la presidencia del G20 en 2029 con una agenda centrada en la prosperidad compartida",
@@ -667,7 +732,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/internacionales/mexico-asumira-presidencia-g20-2029-agenda-centrada-prosperidad-compartida-20261215-849159.html",
     "category": "Economía",
     "date": "2026-12-15 16:40",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21c1814f2e1.jpeg"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21c1814f2e1.jpeg",
+    "resumen": "México conducirá los trabajos del G20 en 2029 con una agenda centrada en la prosperidad compartida. El compromiso se selló en la Declaración de Doral, tras las presidencias del Reino Unido y Corea del Sur."
   },
   {
     "title": "Instalan Comisión Permanente y se van de receso; legisladores regresan hasta el 7 de enero",
@@ -676,7 +742,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eluniversal.com.mx/nacion/instalan-comision-permanente-legisladores-regresan-hasta-el-7-de-enero/",
     "category": "Política",
     "date": "2026-12-15 16:34",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/C7U5XVWOQRG5LFLPFYRUA5X5FU.jpg?auth=a7cafdbfe1aac915d7d7ffd8f240a2def63e0d3dce1c633efa3a58be0e3fb7bd&smart=true&width=500"
+    "image": "https://www.eluniversal.com.mx/resizer/v2/C7U5XVWOQRG5LFLPFYRUA5X5FU.jpg?auth=a7cafdbfe1aac915d7d7ffd8f240a2def63e0d3dce1c633efa3a58be0e3fb7bd&smart=true&width=500",
+    "resumen": "El Congreso instaló la Comisión Permanente y entró en receso: los legisladores regresan hasta el 7 de enero. El presidente de la Mesa Directiva de la Cámara de Diputados explicó que algo depende del fallo del Tribunal Electoral del Poder Judicial de la Federación."
   },
   {
     "title": "Detienen a “El Tata”, presunto líder criminal ligado a masacre en Salamanca, Guanajuato",
@@ -695,7 +762,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://www.eleconomista.com.mx/mercados/bolsa-mexicana-retrocede-cuarta-jornada-consecutiva-inca-extiende-descenso-20261215-849155.html",
     "category": "Deportes",
     "date": "2026-12-15 16:28",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/09/6a50345905d4a.webp"
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/09/6a50345905d4a.webp",
+    "resumen": "La bolsa mexicana sumó su cuarta jornada consecutiva a la baja y el INCA extendió su descenso. Los índices locales borraron los avances de la apertura a la espera de la decisión de política monetaria del Banxico, el jueves."
   },
   {
     "title": "Sheinbaum aboga por Cuba: Pide ante Trump acciones humanitarias por la crisis energética",
@@ -874,7 +942,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://expansion.mx/carrera/2026/12/15/edadismo-laboral-ascensos-despues-50-cdmx",
     "category": "Estados",
     "date": "2026-12-15 15:53",
-    "image": "https://cdn-3.expansion.mx/dims4/default/9d85937/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Ffd%2F25%2F9ca3ac4d43fc840c2a2700b6a29b%2Fadultos-mayores.jpeg"
+    "image": "https://cdn-3.expansion.mx/dims4/default/9d85937/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Ffd%2F25%2F9ca3ac4d43fc840c2a2700b6a29b%2Fadultos-mayores.jpeg",
+    "resumen": "Cumplir 50 no debería frenar una carrera, pero el 73% de los profesionistas mayores de esa edad siente que su edad ha limitado sus ascensos. Por eso la CDMX lleva el edadismo laboral a su ley contra la discriminación."
   },
   {
     "title": "Alcaldesa de Malinalco se entrega a Fiscalía; la relacionan con la Nueva Familia Michoacana",
@@ -893,7 +962,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://expansion.mx/empresas/2026/12/15/flo-networks-aumenta-oferta-axtel-tomas-milmo",
     "category": "Economía",
     "date": "2026-12-15 15:39",
-    "image": "https://cdn-3.expansion.mx/dims4/default/aad3728/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fd8%2F7a%2F47efca084030b0f3dcba052b0a66%2Foferta-de-axtel-en-el-horizonte-telecomunicaciones.png"
+    "image": "https://cdn-3.expansion.mx/dims4/default/aad3728/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fd8%2F7a%2F47efca084030b0f3dcba052b0a66%2Foferta-de-axtel-en-el-horizonte-telecomunicaciones.png",
+    "resumen": "Flō Networks subió la apuesta por Axtel a dos días del vencimiento de la OPA de Tomás Milmo: aumentó 700 millones de pesos su oferta y elevó a 4.25 pesos el precio por CPO, ampliando a 10.1% su ventaja frente a 4 TechPlus."
   },
   {
     "title": "Casi 30 años después, muchos aún no descubren que una de sus series animadas favoritas de la infancia era, en realidad, un anime",
@@ -996,7 +1066,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://expansion.mx/economia/2026/12/15/greer-acuerdo-arancelario-mexico-posible-nuevo-arancel",
     "category": "Economía",
     "date": "2026-12-15 15:12",
-    "image": "https://cdn-3.expansion.mx/dims4/default/48d6a7c/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F64%2Ff2%2F9cce5a804b45b5a48ba9949556ec%2Fjamieson-greer-aranceles-mexico-acero-autos.jpeg"
+    "image": "https://cdn-3.expansion.mx/dims4/default/48d6a7c/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F64%2Ff2%2F9cce5a804b45b5a48ba9949556ec%2Fjamieson-greer-aranceles-mexico-acero-autos.jpeg",
+    "resumen": "Greer ve cerca un pacto sobre acero y autos con México, aunque también perfila otro arancel. El representante comercial de Estados Unidos adelantó más reuniones esta semana, después de que el G20 cerrara sin un anuncio arancelario."
   },
   {
     "title": "Aranceles de Trump a bienes del T-MEC afectan a 7 de cada 10 fabricantes de EU",
@@ -1005,7 +1076,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://expansion.mx/economia/2026/12/15/aranceles-trump-t-mec-impacto-fabricantes-eu",
     "category": "Economía",
     "date": "2026-12-15 15:10",
-    "image": "https://cdn-3.expansion.mx/dims4/default/b62ee10/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F35%2Fc3%2F8f4725b64500872401f01e4b8654%2Fdonald-trump-aranceles-t-mec-fabricantes-eu.jpeg"
+    "image": "https://cdn-3.expansion.mx/dims4/default/b62ee10/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F35%2Fc3%2F8f4725b64500872401f01e4b8654%2Fdonald-trump-aranceles-t-mec-fabricantes-eu.jpeg",
+    "resumen": "Los aranceles de Trump a bienes del T-MEC ya pesan en casa: afectan a 7 de cada 10 fabricantes de Estados Unidos. Los cobros a productos de México y Canadá que cumplen el tratado encarecen insumos y frenan decisiones de inversión."
   },
   {
     "title": "¡México se coloca entre los siete mayores exportadores de productos del mundo!",
@@ -1054,7 +1126,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://expansion.mx/finanzas-personales/2026/12/15/credito-automotriz-mexico-tasas-de-interes-condusef",
     "category": "Economía",
     "date": "2026-12-15 14:55",
-    "image": "https://cdn-3.expansion.mx/dims4/default/adb48c9/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F51%2Ffc%2F78458b1046b19cacb87a587d9e35%2Fcomprar-carro-financiado.png"
+    "image": "https://cdn-3.expansion.mx/dims4/default/adb48c9/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F51%2Ffc%2F78458b1046b19cacb87a587d9e35%2Fcomprar-carro-financiado.png",
+    "resumen": "Financiar un auto nuevo puede salir muy distinto según el banco: las tasas comparadas van del 13.99% al 35%. El enganche, las mensualidades y cómo se paga el seguro también cambian mucho el costo final del crédito."
   },
   {
     "title": "Exportaciones mexicanas hacia EU suben 22.6% de enero a octubre de 2026",
@@ -1083,7 +1156,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://expansion.mx/empresas/2026/12/15/stellantis-paros-tecnicos-sin-despidos-mexico",
     "category": "Economía",
     "date": "2026-12-15 14:27",
-    "image": "https://cdn-3.expansion.mx/dims4/default/78970ad/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F9c%2F09%2F0758ece7410b8ee4c3e8669a1daa%2Fstellantis-toluca-000-393b7te.jpeg"
+    "image": "https://cdn-3.expansion.mx/dims4/default/78970ad/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F9c%2F09%2F0758ece7410b8ee4c3e8669a1daa%2Fstellantis-toluca-000-393b7te.jpeg",
+    "resumen": "Los paros de Stellantis no se traducirán en pérdida de empleos en México, aclaró la Secretaría de Economía. Aunque habrá despidos temporales de sindicalizados por ajustes de producción en Norteamérica, en el país no habrá recortes."
   },
   {
     "title": "Reforma a gastos médicos puede provocar cierre de aseguradoras en México, advierte el IMEF",
@@ -1092,7 +1166,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://expansion.mx/economia/2026/12/15/reforma-a-gastos-medicos-puede-provocar-cierre-de-aseguradoras-en-mexico-advierte-el-imef",
     "category": "Salud",
     "date": "2026-12-15 14:27",
-    "image": "https://cdn-3.expansion.mx/dims4/default/2391e78/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F95%2F1f%2F8d36595e4e448538d88bd3f80260%2Fseguro-de-gastos-medicos-imef.jpeg"
+    "image": "https://cdn-3.expansion.mx/dims4/default/2391e78/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F95%2F1f%2F8d36595e4e448538d88bd3f80260%2Fseguro-de-gastos-medicos-imef.jpeg",
+    "resumen": "La reforma a gastos médicos podría provocar el cierre de aseguradoras en México, advierte el IMEF. El instituto señala que los legisladores no han analizado el impacto financiero, en medio de la inflación médica y el estado del sistema de salud público."
   },
   {
     "title": "¿Las compras más caras? Por internet: Así gastaron los mexicanos en el Buen Fin 2026",
@@ -1163,7 +1238,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://expansion.mx/economia/2026/12/15/comce-g20-negociacion-arancelaria-mexico-eu",
     "category": "Economía",
     "date": "2026-12-15 13:19",
-    "image": "https://cdn-3.expansion.mx/dims4/default/4519e3f/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fcb%2F92%2F5661c9f0413aa09f6f13d7716f79%2Fsergio-contreras-comce-g20-arancel-autos-mexico.jpeg"
+    "image": "https://cdn-3.expansion.mx/dims4/default/4519e3f/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fcb%2F92%2F5661c9f0413aa09f6f13d7716f79%2Fsergio-contreras-comce-g20-arancel-autos-mexico.jpeg",
+    "resumen": "El COMCE descarta un revés en el G20, pero advierte que el arancel a los autos sigue sobre la mesa. Su presidente, Sergio Contreras, citó una brecha de 10 puntos frente a lo que pagan algunos competidores asiáticos para entrar a Estados Unidos."
   },
   {
     "title": "CDMX y Edomex prevén modificar el Hoy No Circula: Las 11 nuevas medidas contra contingencias ambientales",
@@ -1184,7 +1260,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://expansion.mx/empresas/2026/12/15/televisaunivision-exfinanciero-pemex-sanear-finanzas",
     "category": "Economía",
     "date": "2026-12-15 13:05",
-    "image": "https://cdn-3.expansion.mx/dims4/default/c7afb24/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F59%2F6f%2F25207ec74e90bafe23d0f23e725f%2Fc55c6d45-a46b-45fd-8b47-008307b786de.png"
+    "image": "https://cdn-3.expansion.mx/dims4/default/c7afb24/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F59%2F6f%2F25207ec74e90bafe23d0f23e725f%2Fc55c6d45-a46b-45fd-8b47-008307b786de.png",
+    "resumen": "TelevisaUnivision pone sus finanzas en manos de un exfinanciero de Pemex como nuevo director general. Hereda una deuda neta cercana a 8,900 millones de dólares y el reto de mejorar márgenes y fortalecer a ViX frente a Netflix y Disney+."
   },
   {
     "title": "Pemex asegura que no ha iniciado perforación de pozos de fracking en Coahuila",
@@ -1193,7 +1270,8 @@ window.MEXICO_INFORMA_NEWS = [
     "url": "https://expansion.mx/empresas/2026/12/15/pemex-asegura-no-ha-iniciado-perforacion-fracking-coahuila",
     "category": "Estados",
     "date": "2026-12-15 12:54",
-    "image": "https://cdn-3.expansion.mx/dims4/default/2d203ef/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F10%2Fdc%2Fafe26e1f47fb9e8b39a5799acf64%2Fafp-20260411-a7fq44t-v1-highres-mexicoeconomyenvironmentoilgas.jpeg"
+    "image": "https://cdn-3.expansion.mx/dims4/default/2d203ef/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F10%2Fdc%2Fafe26e1f47fb9e8b39a5799acf64%2Fafp-20260411-a7fq44t-v1-highres-mexicoeconomyenvironmentoilgas.jpeg",
+    "resumen": "Pemex asegura que aún no ha iniciado la perforación de pozos de fracking en Coahuila. El pozo exploratorio contemplado en una primera etapa para evaluar la producción de gas natural sigue esperando las autorizaciones necesarias."
   },
   {
     "title": "América vs. Rayadas Monterrey: Horarios OFICIALES de la final de la Liga MX Femenil",
