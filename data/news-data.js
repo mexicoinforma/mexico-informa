@@ -21,7 +21,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 20:36",
     "image": "",
     "title_en": "Two ships are leapt at Cozumel: they rescue 12 crew members alive",
-    "summary_en": "Amidst bad time through cold front number 2 at Yucatan Peninsula, authorities at Quintana Roo conducted two search and rescue operations for ships in Cozumel waters this Tuesday. According to official information, 6 people from a ship that sank and 6 other crew members [...]"
+    "summary_en": "Amidst bad time through cold front number 2 at Yucatan Peninsula, authorities at Quintana Roo conducted two search and rescue operations for ships in Cozumel waters this Tuesday. According to official information, 6 people from a ship that sank and 6 other crew members [...]",
+    "resumen": "Doce personas volvieron a tierra con vida después de una jornada en la que el mar de Cozumel se puso en contra de dos embarcaciones casi al mismo tiempo. El mal tiempo asociado al paso del frente frío número 2 por la Península de Yucatán convirtió lo que debía ser una salida más en dos emergencias que obligaron a desplegar operativos de búsqueda y rescate en distintos puntos de la isla. La Secretaría de Seguridad Ciudadana de Quintana Roo informó que, al final, los doce tripulantes fueron localizados y rescatados con vida, en un trabajo en el que participaron corporaciones de seguridad, personal de rescate y otras dependencias. Detrás de ese saldo favorable hay dos historias de riesgo que se desarrollaron con horas de diferencia y que pusieron a prueba la coordinación de las autoridades en condiciones marítimas complicadas.\n\nEl primer incidente ocurrió a 20 millas náuticas de Punta Molas, al sur de Cozumel, donde una embarcación tipo ballenera en la que viajaban seis personas dedicadas a actividades de pesca y buceo se pantoqueó y terminó hundiéndose. Según la información oficial, una ola de gran tamaño golpeó la nave en medio de las condiciones adversas que prevalecían en la zona, y el desenlace pudo haber sido mucho peor si uno de los tripulantes no hubiera conseguido llegar a la orilla para pedir ayuda. Ese aviso permitió activar los protocolos de búsqueda y rescate, aunque las labores se realizaron con el mar revuelto por la presencia de un evento de norte en la isla, un escenario que complica tanto la localización de personas en el agua como la maniobra de las embarcaciones de auxilio.\n\nEn ese operativo participaron elementos de la Policía Estatal, la Secretaría de Marina, la Policía Municipal, personal de Búsqueda y Rescate, servicios médicos de emergencia y Protección Civil. La coordinación entre dependencias permitió ubicar a los seis ocupantes y rescatarlos con vida; todos recibieron atención y, de acuerdo con la información oficial, se encontraban bien. Horas después, sin embargo, la jornada volvió a encender las alarmas: la embarcación Mariam, también con seis tripulantes, tuvo una emergencia en aguas de la zona oriental de Cozumel, a la altura de Chen Río. Tras el reporte se activaron de nuevo los protocolos de atención y búsqueda, esta vez con la participación de la Marina, la Guardia Nacional, la Policía Estatal y personal de Búsqueda y Rescate, y las autoridades reportaron que los seis integrantes quedaron a salvo, entre ellos Gilberto Cavar, Antonio Chi y Cristian May, mencionados en el boletín oficial.\n\nLos dos rescates ocurrieron en una misma jornada de condiciones meteorológicas adversas en las costas de Quintana Roo, asociadas a la llegada del frente frío número 2 a la Península de Yucatán. Ese tipo de sistemas suele traer consigo vientos fuertes y oleaje elevado en la región, un recordatorio de lo rápido que puede cambiar el panorama para quienes salen al mar en embarcaciones menores, ya sea para pescar, bucear o trabajar. Esta vez, el balance fue el mejor posible: doce personas que enfrentaron situaciones de emergencia en aguas de Cozumel fueron rescatadas con vida gracias a la respuesta coordinada de varias corporaciones. La historia deja, eso sí, una advertencia clara para los días de norte: el mar no perdona descuidos, y atender los avisos meteorológicos puede marcar la diferencia entre una anécdota de susto y una tragedia."
   },
   {
     "title": "“Avengers: Doomsday”debuta con calificación reprobatoria en Rotten Tomatoes; obtiene un 50% de aprobación",
@@ -32,7 +33,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 20:34",
     "image": "https://www.eluniversal.com.mx/resizer/v2/I2TX24S4QBA2FH2FLC752LCSKE.png?auth=e3814c28deb6c21cc1e59dec4c02837594d2880f7fe5dddcb3d40a1db9a0c0c9&smart=true&width=500",
     "title_en": "\"Avengers: Doomsday\" debuts with reprobatory rating at Rotten Tomatoes and gets 50% approval",
-    "summary_en": "The film directed by the Russo brothers and starring Robert Downey Jr. as Dr. Doom receives his first critical reviews at his arrival at Mexico's cinemas"
+    "summary_en": "The film directed by the Russo brothers and starring Robert Downey Jr. as Dr. Doom receives his first critical reviews at his arrival at Mexico's cinemas",
+    "resumen": "La primera señal no fue la que esperaban los fans: “Avengers: Doomsday”, la nueva entrega de los Vengadores dirigida por los hermanos Russo y con Robert Downey Jr. en el papel de Dr. Doom, debutó con una calificación reprobatoria en Rotten Tomatoes, donde obtuvo apenas un 50% de aprobación en sus primeras reseñas críticas, a horas de su llegada a los cines de México. Para una franquicia acostumbrada a estrenos que dominan la conversación y a una recepción generalmente favorable, arrancar con la mitad de las críticas en contra es un golpe de realidad que ya encendió el debate entre quienes esperaban un regreso triunfal y quienes temían que la fórmula empezara a mostrar desgaste.\n\nConviene entender qué mide ese porcentaje para no leerlo como una sentencia definitiva. En Rotten Tomatoes, la calificación principal refleja la proporción de reseñas consideradas positivas frente a las negativas; un 50% significa, en términos simples, que la crítica quedó partida en dos: por cada reseña favorable hay otra que no lo es. No es lo mismo que una nota promedio de cinco sobre diez, ni tampoco equivale al veredicto del público, que suele llegar después y a veces se mueve en dirección contraria a la de los especialistas. Aun así, el dato importa porque funciona como termómetro temprano: marca el tono de la conversación en las horas previas al estreno, influye en la expectativa de quienes aún no compran su boleto y suele convertirse en el primer titular con el que una película de este tamaño se presenta ante el mundo.\n\nEl contexto hace que el número pese todavía más. Los hermanos Russo están asociados a algunos de los momentos más celebrados del universo cinematográfico de Marvel, y el regreso de Robert Downey Jr., ahora del lado de los villanos como Dr. Doom, fue uno de los anuncios que más expectativa generó entre los seguidores de la saga. Esa combinación elevó el listón: no se esperaba simplemente una película entretenida, sino un acontecimiento capaz de reactivar el entusiasmo por los Vengadores. Cuando la expectativa es tan alta, una recepción tibia se siente como decepción, aunque la cinta todavía tenga por delante el juicio más importante para su futuro comercial, que es el de las audiencias que llenan las salas en su primer fin de semana.\n\nTambién hay que recordar que las primeras calificaciones pueden moverse conforme se suman más reseñas, de modo que el 50% inicial no necesariamente será la cifra con la que la película quede registrada en la memoria del público. Lo que sí deja claro este debut es que “Avengers: Doomsday” llega a los cines de México con la crítica dividida y con una conversación abierta: para unos será la oportunidad de comprobar si el regreso de los Russo y de Downey Jr. funciona en pantalla; para otros, la confirmación de que ni los nombres más queridos garantizan un aplauso unánime. Al final, como ocurre con cada gran estreno de superhéroes, la última palabra no la tendrá un porcentaje, sino la experiencia de los espectadores que, palomitas en mano, decidan si esta nueva batalla de los Vengadores valió la espera."
   },
   {
     "title": "Congreso de CDMX aprueba paquete fiscal 2027: Gobierno de Brugada tendrá más de 325 mil mdp",
@@ -43,7 +45,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 20:32",
     "image": "https://www.infobae.com/resizer/v2/LB2SW2IXFJEFHBUTW3FTPGN3TU.png?auth=cbb4e38cad23ddf9b6c82bd9811321a684731c6676d18459a56e4dbe368d6328&smart=true&width=1235&height=886",
     "title_en": "CDMX Congress approves fiscal package 2027: Brugada's government will have more than 325 mdp",
-    "summary_en": "The income budget includes an additional 12 billion pesos as compared with 2026, without creating new taxes or increasing real prices"
+    "summary_en": "The income budget includes an additional 12 billion pesos as compared with 2026, without creating new taxes or increasing real prices",
+    "resumen": "La Ciudad de México ya tiene definidos los ingresos con los que operará en 2027, y la cifra es histórica en tamaño: el Congreso capitalino aprobó la Ley de Ingresos para el próximo ejercicio fiscal por 325 mil 920.8 millones de pesos, es decir, 12 mil 535.4 millones más que lo aprobado para 2026. Con ese monto, el gobierno encabezado por Clara Brugada podrá financiar sus programas, servicios y proyectos de inversión pública durante el año entrante. El dictamen fue avalado en lo general y en lo particular con 49 votos a favor y 17 en contra en la sesión legislativa del 15 de diciembre, y la proyección representa un crecimiento nominal de cuatro por ciento frente al ejercicio anterior, un aumento que, según se explicó en el Pleno, no dependerá de crear nuevos impuestos ni de subir en términos reales las contribuciones vigentes.\n\nLa composición del ingreso también dice mucho de cómo se sostiene la capital. De acuerdo con las estimaciones presentadas, el 50.8 por ciento de los recursos proyectados para 2027 corresponderá a ingresos propios de la Ciudad de México, mientras que el 49.2 por ciento restante provendrá de participaciones y aportaciones federales. En números, la administración capitalina calcula obtener 143 mil 877 millones de pesos por impuestos, derechos, productos y aprovechamientos, a los que se sumarán más de 18 mil 38 millones provenientes de organismos y empresas de la ciudad por conceptos como aportaciones de seguridad social, venta de bienes y prestación de servicios. En conjunto, los ingresos propios superarían los 161 mil 915 millones de pesos, una cantidad mayor que los 160 mil 505 millones estimados por transferencias federales, un dato que suele destacarse como señal de la capacidad recaudatoria propia de la capital.\n\nEntre los conceptos que más aportarán están el Impuesto sobre Nóminas, con 54 mil 870.6 millones de pesos; el impuesto predial, con 29 mil 194.4 millones; el Impuesto sobre Adquisición de Inmuebles, con 10 mil 129.4 millones; los derechos por suministro de agua, con 9 mil 987.2 millones, y la tenencia vehicular, con 4 mil 582.4 millones, además de 17 mil 489.2 millones por derechos y 16 mil 93.5 millones por productos. El presidente de la Comisión de Hacienda, Pablo Trejo Pérez, aseguró que no habrá incrementos al predial en términos reales y que la estrategia pasa por ampliar la base de contribuyentes y facilitar el cumplimiento. Se mantienen, además, los descuentos por pago anticipado del predial —ocho por ciento en enero y entre cinco y siete por ciento en febrero— y el subsidio de 100 por ciento a la tenencia para quienes cumplan los requisitos, mientras que cuotas y tarifas se actualizarán 3.77 por ciento, correspondiente al ajuste inflacionario.\n\nEl paquete también autoriza un endeudamiento neto de hasta 3 mil 500 millones de pesos, el mismo techo del ejercicio anterior, con la condición de que se destine exclusivamente a inversión pública productiva, en particular a infraestructura. Entre las obras contempladas figuran proyectos de movilidad y la expansión del Cablebús, incluidas las líneas 5 y 6, así como el Bono Rosa, orientado a movilidad segura e infraestructura comunitaria; también se mantiene el impuesto ambiental por emisiones contaminantes, cuyos recursos van a reforestación, calidad del aire y bienestar animal. En el debate, Morena defendió que las estimaciones fortalecen las finanzas sin aumentar impuestos en términos reales, y legisladores del PVEM y de asociaciones parlamentarias respaldaron el dictamen por su impulso a infraestructura sostenible, movilidad, agua, vivienda y seguridad. En contra, el diputado panista Federico Chávez Semerena cuestionó la transparencia y advirtió que en 15 de los últimos 16 ejercicios la recaudación habría superado las estimaciones iniciales, por lo que pidió claridad sobre el destino de los excedentes. Las reservas de la oposición fueron rechazadas y la Ley de Ingresos 2027 quedó aprobada, con lo que la capital entra al nuevo año con más recursos y con la discusión abierta sobre cómo se gastarán."
   },
   {
     "title": "Caso Agronitrogenados: tribunal niega amparo a Emilio Lozoya y confirma el proceso en su contra",
@@ -54,7 +57,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 20:28",
     "image": "https://www.infobae.com/resizer/v2/HCZ4FN6D6FCJZBPGKMAMPEAHTU.jpg?auth=069746706e28e9fdb0b397c5fba33eab498344e6d18688205af1303a11a1d10f&smart=true&width=2880&height=1920",
     "title_en": "Agronitrogenates case: court denies amparo to Emilio Lozoya and confirms proceedings against him",
-    "summary_en": "Federal magistrates unanimously rejected the demand of the former director of Mexican Oil"
+    "summary_en": "Federal magistrates unanimously rejected the demand of the former director of Mexican Oil",
+    "resumen": "Emilio Lozoya Austin perdió otra batalla en los tribunales y seguirá sujeto al proceso penal por el caso Agronitrogenados. El Tercer Tribunal Colegiado en Materia Penal del Primer Circuito negó por unanimidad el amparo con el que el exdirector de Petróleos Mexicanos buscaba frenar el juicio oral derivado de la compra de la planta de fertilizantes en Veracruz, operación por la que la Fiscalía General de la República lo acusa de haber recibido 3.4 millones de dólares del empresario Alonso Ancira Elizondo, expresidente de Altos Hornos de México. La resolución se suma a una serie de reveses que Lozoya acumuló durante el año, incluido el de julio, cuando el mismo tribunal le negó beneficiarse del acuerdo reparatorio que Ancira firmó con Pemex.\n\nEl fondo de la decisión fue una regla procesal: los magistrados determinaron que el artículo 327 del Código Nacional de Procedimientos Penales no permite adelantar, por la vía del sobreseimiento, el análisis de pruebas que corresponden al juicio oral, y que una causa solo puede cerrarse de forma anticipada cuando los datos demuestran que el delito no existió, algo que la defensa no logró acreditar. La documentación presentada sobre las empresas involucradas generó controversia entre las partes, pero no resultó concluyente, de modo que la discusión sobre la validez de esas pruebas deberá resolverse ante el juez del proceso penal y no mediante un amparo. El litigio venía desde mayo de 2026, cuando un juez federal sobreseyó una primera demanda sin entrar al fondo, y Lozoya respondió con un recurso de revisión en el que también pidió modificar los hechos de la acusación planteados desde una audiencia de junio de 2024. Entre los argumentos que no prosperaron estuvieron el cuestionamiento a la información bancaria obtenida de Suiza, que la defensa calificó de ilegal por falta de control judicial previo; la alegación de que la Fiscalía integró pruebas nuevas después de su vinculación a proceso, el 28 de julio de 2020, y la afirmación de que parte de los depósitos se realizaron antes de que asumiera la dirección de Pemex.\n\nEl origen del caso se remonta a diciembre de 2013, cuando Pemex pagó 257 millones de dólares por una planta de fertilizantes en el complejo Pajaritos, Veracruz, valuada oficialmente en 58 millones y que llevaba años fuera de operación, lo que las investigaciones señalaron como una compra sin utilidad funcional real para la petrolera. Según la indagatoria de la FGR, un año antes Ancira habría entregado a Lozoya cerca de 3.4 millones de dólares para asegurar contratos al inicio de su gestión. Las irregularidades salieron a la luz en agosto de 2018 con reportes periodísticos; Pemex denunció ante la FGR el 5 de marzo de 2019 y la Unidad de Inteligencia Financiera presentó otra denuncia el 23 de mayo de ese año, lo que derivó en órdenes de aprehensión contra ambos en mayo de 2019. Ancira fue detenido el 28 de mayo de 2019 en Palma de Mallorca y extraditado a México el 3 de febrero de 2021, mientras que Lozoya fue detenido el 12 de febrero de 2020 en Málaga y extraditado meses después.\n\nEl antecedente que reactivó el proceso fue la resolución del 23 de julio de 2026, cuando el tribunal determinó que el acuerdo reparatorio de Ancira no podía extender sus efectos a Lozoya, porque la obligación pactada era mancomunada y no solidaria: cada imputado responde solo por su parte del daño. Eso revirtió el criterio de agosto de 2023 que había suspendido el proceso contra Lozoya al considerar que el pago de Ancira lo beneficiaba automáticamente. El acuerdo, firmado en abril de 2021, pactaba 216 millones 664 mil dólares en tres exhibiciones; se pagaron las dos primeras, por 104 millones, en 2021 y 2022, pero la tercera, de 112 millones, prevista para el 30 de noviembre de 2023, no se concretó porque AHMSA ya estaba en concurso mercantil. La presidenta Claudia Sheinbaum confirmó el 6 de julio de 2026 que por ese incumplimiento se reactivó la orden de aprehensión contra Ancira, vigente desde enero de 2024 y presuntamente residente en San Antonio, Texas. En paralelo, su hermana Gilda Susana Lozoya enfrenta su propio proceso por el mismo expediente, con medidas cautelares como brazalete electrónico y prohibición de salir del país. Con el amparo negado, el caso Agronitrogenados sigue su curso hacia el juicio oral, y Lozoya deberá defenderse en esa instancia de una de las acusaciones más emblemáticas de corrupción en la petrolera estatal."
   },
   {
     "title": "EN VIVO | Clima CDMX y resto de México hoy martes 15 de diciembre: Frente frío 12 continúa con lluvias intensas en cinco estados",
@@ -78,7 +82,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 20:21",
     "image": "https://www.infobae.com/resizer/v2/OAAMHT6Q2NDSXA5IY5CA7ISNSA.png?auth=3b6da0ef9e00d6c3a7e280bdc7a386925809cd2f6933b768a1b2597104f201fa&smart=true&width=2752&height=1536",
     "title_en": "Sister of octavio ocpaña claims with nostalgia that the actor would have cried for Cruz Azul bicampeon",
-    "summary_en": "Bertha ocaña reminded his brother with an emotional message after attesting to the machine's bicampeatoning at the Mexican League"
+    "summary_en": "Bertha ocaña reminded his brother with an emotional message after attesting to the machine's bicampeatoning at the Mexican League",
+    "resumen": "El bicampeonato de Cruz Azul removió un recuerdo muy personal: Bertha Ocaña dedicó un mensaje cargado de nostalgia a su hermano Octavio, convencida de que el actor habría derramado lágrimas de alegría por la Máquina."
   },
   {
     "title": "Diputados podrían pasar Navidad o Año Nuevo en San Lázaro si Tribunal Electoral resuelve denuncia del PAN por convocatoria del INE",
@@ -89,7 +94,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 20:19",
     "image": "https://www.infobae.com/resizer/v2/LAE6P2FA2JCRFL3Q5IWX4HYADQ.jpg?auth=3cac367cd6f483cd3205e41b65e92937ce9c6693033f9692881b414a20e60b66&smart=true&width=1920&height=1080",
     "title_en": "Deputies could spend Christmas or New Year at San Lazaro if Electoral Tribunal resolves pan's denunciation by call from INE",
-    "summary_en": "The dispute would be settled at an extraordinary sitting in the Chamber of Deputies"
+    "summary_en": "The dispute would be settled at an extraordinary sitting in the Chamber of Deputies",
+    "resumen": "La Navidad o el Año Nuevo podrían sorprender a los diputados trabajando en San Lázaro. Si el Tribunal Electoral resuelve la denuncia del PAN contra la convocatoria del INE, la disputa se definiría en una sesión extraordinaria en la Cámara."
   },
   {
     "title": "Temblor hoy 15 de diciembre en México: se registró un sismo de magnitud 4.0 en Oaxaca",
@@ -113,7 +119,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 20:17",
     "image": "",
     "title_en": "\"I was a dancer,\" Claudia Sheinbaum responded to Trump's comments at G20",
-    "summary_en": "MIMI.- During his participation in the second plenary \"Abundance Energetics\" at G20, Claudia Sheinbaum seduced his exchange with Donald Trump to discuss his academic and professional career. It should be noted that the federal mandataria recalled that last Monday the U.S. president commented that she had studied ballet. \"Yesterday she mentioned,"
+    "summary_en": "MIMI.- During his participation in the second plenary \"Abundance Energetics\" at G20, Claudia Sheinbaum seduced his exchange with Donald Trump to discuss his academic and professional career. It should be noted that the federal mandataria recalled that last Monday the U.S. president commented that she had studied ballet. \"Yesterday she mentioned,",
+    "resumen": "«Sí fui bailarina», le respondió Claudia Sheinbaum a Donald Trump durante el G20, donde aprovechó el intercambio para hablar de su trayectoria académica y profesional tras el comentario del mandatario sobre su pasado en el ballet."
   },
   {
     "title": "Carambola en Circuito Exterior Mexiquense provoca intensa carga vehicular en Tultepec; tráfico afecta rumbo a Toluca",
@@ -124,7 +131,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 20:16",
     "image": "https://www.eluniversal.com.mx/resizer/v2/IRMSNN4555GZBLFZ6REVG5L6AA.jpg?auth=de07806271e45397deb6014d31a70cd1ebe82618862b99285095d052e95323f3&smart=true&width=500",
     "title_en": "Carambola at Exterior Circuito Mexiquense causes intense car load at Tultepec and traffic affects direction to Toluca",
-    "summary_en": "The events occurred at about 6: 00 p.m., as two sedan vehicles and two cargo units crashed"
+    "summary_en": "The events occurred at about 6: 00 p.m., as two sedan vehicles and two cargo units crashed",
+    "resumen": "Una carambola entre dos sedanes y dos unidades de carga, ocurrida cerca de las seis de la tarde en Tultepec, desató una intensa carga vehicular en el Circuito Exterior Mexiquense, con el tráfico afectado rumbo a Toluca."
   },
   {
     "title": "Platabús inicia operaciones con viajes gratis en Zacatecas y Guadalupe: cómo identificar sus rutas",
@@ -135,7 +143,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 20:15",
     "image": "https://www.infobae.com/resizer/v2/7ITROZN36FA5PJNKTD7HRIW2WY.jpeg?auth=597a7de397a0a4ee7ff66b462833df250cbe9377e42fb7f5d156d0feedf1b58a&smart=true&width=1280&height=853",
     "title_en": "Platabus starts operations with free trips in Zacatecas and Guadeloupe: how to identify your routes",
-    "summary_en": "The inhabitants of Zacatecas and Guadeloupe will be free to use the Platabus during December while they know about the tours of the new transport network"
+    "summary_en": "The inhabitants of Zacatecas and Guadeloupe will be free to use the Platabus during December while they know about the tours of the new transport network",
+    "resumen": "El Platabús ya rueda en Zacatecas y Guadalupe, y durante diciembre los viajes serán gratis. La idea es que los habitantes conozcan los recorridos de la nueva red de transporte mientras aprenden a identificar sus rutas."
   },
   {
     "title": "De los foros de televisión al ring: Marcela Mistral enfrentará a Ferka en Ring Royale 2",
@@ -146,7 +155,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 20:11",
     "image": "https://www.infobae.com/resizer/v2/OUN5GXL5RJD4FHL7FIKNAONVDQ.png?auth=3dec0e6366c0ad3c15e97a835dcb43878271109828f55d2517a1d7c0f82b31dc&smart=true&width=1920&height=1080",
     "title_en": "From television forums to the ring: Marcela Mistral will face Ferka at Ring Royale 2",
-    "summary_en": "Marcela Mistral and Ferka will get up to the Monterrey Arena Quadrilateral in March 2027, the fight relives its dregs that have arisen on television"
+    "summary_en": "Marcela Mistral and Ferka will get up to the Monterrey Arena Quadrilateral in March 2027, the fight relives its dregs that have arisen on television",
+    "resumen": "Marcela Mistral y Ferka dejarán los foros de televisión para enfrentarse en el ring de la Arena Monterrey en marzo de 2027, en un combate que revive sus roces surgidos en pantalla."
   },
   {
     "title": "Congreso de CDMX aprueba Ley de Ingresos 2027; prevén recaudar más de 325 mil millones de pesos",
@@ -157,7 +167,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 20:04",
     "image": "https://www.eluniversal.com.mx/resizer/v2/XKNZFIJTBJEXBFO7NNLWPPVNAI.jpg?auth=44600cd92da29b32f88a4a9c66495283024640393e788ee44731c820e1fa9f39&smart=true&width=500",
     "title_en": "CDMX Congress approves Income Act 2027 and plans to raise more than 325 billion pesos",
-    "summary_en": "The president of the Finance Commission stated that there will be no new taxes or increases in currently"
+    "summary_en": "The president of the Finance Commission stated that there will be no new taxes or increases in currently",
+    "resumen": "El Congreso capitalino dio luz verde a la Ley de Ingresos 2027, con la que se espera recaudar más de 325 mil millones de pesos. Desde la Comisión de Hacienda aseguraron que no habrá impuestos nuevos ni aumentos a los que ya existen."
   },
   {
     "title": "ASF exhibe triangulación en Nuevo León: 728 mdp terminaron en despacho ligado a familia de Samuel García",
@@ -181,7 +192,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 20:02",
     "image": "https://www.eluniversal.com.mx/resizer/v2/A3WFP7XPFBEMBDHNEMUPSH56NM.jpg?auth=a2142fef7b29bfc2aeb5298c5a0e9ff5d57763c1b96063bbc20b0426df047de7&smart=true&width=500",
     "title_en": "The Metro's second line works have been audited and are currently under way.",
-    "summary_en": "At a media meeting, Metro's Director General explained that ASF conduct revisions to companies and providers"
+    "summary_en": "At a media meeting, Metro's Director General explained that ASF conduct revisions to companies and providers",
+    "resumen": "Las auditorías a las obras de la Línea 2 del Metro siguen en marcha y, según Rubalcava, hasta ahora no han recibido ninguna observación. El director general explicó ante medios que la ASF revisa a empresas y proveedores."
   },
   {
     "title": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy martes de 15 diciembre: EEUU otorga otros 60 días a “El Viceroy” para negociar acuerdo de culpabilidad",
@@ -205,7 +217,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:57",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/lLaWchoGzX4UzKIUdbRQZTveSn8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/IRIUIGZALZFUNEHUTGJFSNGE2E.jpg",
     "title_en": "Stellantis stops its plants at Saltillo and Toluca: When does unemployment start and what cars do they produce?",
-    "summary_en": "Stellantis will adjust its operations in North America during the first quarter of 2027 amidst its efforts to reduce inventories and recover its profitability."
+    "summary_en": "Stellantis will adjust its operations in North America during the first quarter of 2027 amidst its efforts to reduce inventories and recover its profitability.",
+    "resumen": "Stellantis detendrá sus plantas en Saltillo y Toluca como parte de un ajuste de operaciones en Norteamérica durante el primer trimestre de 2027, en medio de sus esfuerzos por reducir inventarios y recuperar rentabilidad."
   },
   {
     "title": "Conflicto de aguacateros y autoridades crece en Uruapan: Hay 39 policías retenidos y desconocen su paradero",
@@ -216,7 +229,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:57",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/nd-tEaesptt9hWuKI006LDJEOnI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/5TCR3PXYVZGF3LM7SUQYHJVVVA.jpeg",
     "title_en": "Conflict of avocado and authorities growing in Uruapan: 39 police have been held and their whereabouts are unknown",
-    "summary_en": "Michoacan authorities have reported that they do not know where 39 Civil Guard officials are and have been held by Nuevo Zirosto settlers."
+    "summary_en": "Michoacan authorities have reported that they do not know where 39 Civil Guard officials are and have been held by Nuevo Zirosto settlers.",
+    "resumen": "La tensión en Uruapan escaló: autoridades de Michoacán admitieron que desconocen el paradero de 39 policías de la Guardia Civil retenidos por pobladores de Nuevo Zirosto, en medio del conflicto con aguacateros."
   },
   {
     "title": "Mujer da a luz en estacionamiento de hospital en Mérida; separan de funciones a trabajadores mientras investigan el caso",
@@ -227,7 +241,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:56",
     "image": "https://www.eluniversal.com.mx/resizer/v2/VCDER5CBZFHQDDUHY3L4SEOULA.jpg?auth=3bb9e0337cc681304b0081ac024c927aafd78be220a1fc96ae9150ce4b4ae770&smart=true&width=500",
     "title_en": "Women give birth in hospital parking at Mérida and they separate workers from their jobs while investigating the case",
-    "summary_en": "According to the facts, the woman arrived at Agustín O'Horan Hospital at about 9: 30 p.m. on Friday 11 December, where she was evaluated by medical personnel"
+    "summary_en": "According to the facts, the woman arrived at Agustín O'Horan Hospital at about 9: 30 p.m. on Friday 11 December, where she was evaluated by medical personnel",
+    "resumen": "Una mujer dio a luz en el estacionamiento de un hospital en Mérida, pese a haber sido valorada tras llegar al Hospital Agustín O’Horán la noche del viernes 11 de diciembre. Mientras se investiga el caso, varios trabajadores fueron separados de sus funciones."
   },
   {
     "title": "Congreso de Veracruz aprueba presupuesto de 185 mil millones para 2027; contempla alza de 4.6%",
@@ -238,7 +253,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:54",
     "image": "https://www.eluniversal.com.mx/resizer/v2/RDAB2B5J75HGZG5AJIWB2KD7EE.jpg?auth=f94a2e45370ca58c16a33104848671c9cc7b6eb736b948ecb3cc7359c778a858&smart=true&width=500",
     "title_en": "Congress of Veracruz approves budget of 185 billion by 2027 with an increase of 4.6%",
-    "summary_en": "With 42 votes for and eight against, local lawmakers adopted the draft Progress Budget"
+    "summary_en": "With 42 votes for and eight against, local lawmakers adopted the draft Progress Budget",
+    "resumen": "Con 42 votos a favor y ocho en contra, el Congreso de Veracruz aprobó un presupuesto de 185 mil millones para 2027, que contempla un alza de 4.6%."
   },
   {
     "title": "Enzo Fittipaldi reconoce el apoyo de Carlos Slim Domit y Escudería TELMEX: “Sin ellos no estaría donde estoy”",
@@ -249,7 +265,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:43",
     "image": "https://www.eluniversal.com.mx/resizer/v2/YPHFY3SK4VAB3K3QHR24HRU6MQ.jpg?auth=0aa377ac27e2e03a4f66502621d2a4cb28edcd01deef3eef62f50f82686d0422&smart=true&width=500",
     "title_en": "Enzo Fitipaldi recognizes the support of Carlos Slim Domite and TELMEX's Escataria: \"Without them I wouldn't be where I'm at.\"",
-    "summary_en": "The Lola Cars pilot expressed his gratitude to the Mexican car development program and stated that without them she would be nowhere currently"
+    "summary_en": "The Lola Cars pilot expressed his gratitude to the Mexican car development program and stated that without them she would be nowhere currently",
+    "resumen": "Enzo Fittipaldi no escatimó en gratitud: el piloto de Lola Cars reconoció que el respaldo de Carlos Slim Domit y de Escudería TELMEX, el programa mexicano de desarrollo del automovilismo, ha sido clave para llegar hasta donde está."
   },
   {
     "title": "Marina despliega búsqueda de \"El Casco 81\" en Sinaloa; lanza volantes para pedir apoyo ciudadano",
@@ -260,7 +277,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:43",
     "image": "https://www.eluniversal.com.mx/resizer/v2/JB7TBHTUBRHAPPSDRLG7YKO5GM.jpg?auth=5188083ce308a9fad8e9028e4b6d635de61e4f3cd0daf79ca2375879223122e2&smart=true&width=500",
     "title_en": "Marina Realizes Search for \"El Casco 81\" in Sinaloa and Flyers to demand citizen support",
-    "summary_en": "The document that was launched from a helicopter gives a phone number for society to report the potential presence of the violence generator"
+    "summary_en": "The document that was launched from a helicopter gives a phone number for society to report the potential presence of the violence generator",
+    "resumen": "La Marina busca en Sinaloa a “El Casco 81” y lanzó volantes desde un helicóptero para pedir apoyo ciudadano. En el documento se incluye un número telefónico para reportar su posible presencia."
   },
   {
     "title": "¿Qué es el Sheva Center en Cozumel?; manifestantes protestan contra el proyecto y la llegada de fuerzas israelíes",
@@ -271,7 +289,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:42",
     "image": "https://www.eluniversal.com.mx/resizer/v2/XM6D3OCJXVBRTDHIQS242UP6MI.png?auth=8f1070d6319996e83ef6629efbb51a0142bc91d89bb09c2f7d0aaa14f5d502d9&smart=true&width=500",
     "title_en": "What's the Shea Center at Cozumel? Retirees Protest the Project and Reach of Israeli Forces",
-    "summary_en": "Inhabitants and communities of the island are mobilized to demand that the local government deny the construction permits to the complex proposed by Chabad Cozumel"
+    "summary_en": "Inhabitants and communities of the island are mobilized to demand that the local government deny the construction permits to the complex proposed by Chabad Cozumel",
+    "resumen": "Habitantes y colectivos de Cozumel protestan contra el Sheva Center y exigen al gobierno municipal negar los permisos de construcción al complejo propuesto por la organización Chabad Cozumel."
   },
   {
     "title": "Julián Quiñones, el mexicano titular del gol en Arabia",
@@ -282,7 +301,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:41",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/15/6b21eb5db1eab.jpeg",
     "title_en": "Julián Quiñones, the Mexican goal holder in Arabia",
-    "summary_en": "The front man at Al-Qadsiah signed his fifth triple at Saudi football at the 6-1 hit at Al-Hazm and reached 47 official goals in 2026, four more than the 43 that Hugo Sanchez marked in 1989."
+    "summary_en": "The front man at Al-Qadsiah signed his fifth triple at Saudi football at the 6-1 hit at Al-Hazm and reached 47 official goals in 2026, four more than the 43 that Hugo Sanchez marked in 1989.",
+    "resumen": "Julián Quiñones sigue encendido en Arabia Saudita: firmó su quinto triplete con el Al-Qadsiah en la goleada 6-1 sobre Al-Hazm y llegó a 47 goles oficiales en 2026, cuatro más que los 43 que Hugo Sánchez marcó en 1989."
   },
   {
     "title": "Retienen a 39 agentes en Nuevo Zirosto, Michoacán, para impedir detención de exjefe de tenencia",
@@ -293,7 +313,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:40",
     "image": "",
     "title_en": "39 police officers are held at Nuevo Zirosto, Michoacan, to prevent their detention",
-    "summary_en": "MICHUNGARY The retention of security elements keeps the tension at Nuevo Zirosto, a community of Uruapan municipality, Michoacan, where inhabitants prevented authorities from complying with an arrest warrant. The State Prosecutor's Office confirmed that 39 Civil and Investigation Guard officers are held while corporations..."
+    "summary_en": "MICHUNGARY The retention of security elements keeps the tension at Nuevo Zirosto, a community of Uruapan municipality, Michoacan, where inhabitants prevented authorities from complying with an arrest warrant. The State Prosecutor's Office confirmed that 39 Civil and Investigation Guard officers are held while corporations...",
+    "resumen": "La tensión se mantiene en Nuevo Zirosto, en Uruapan, Michoacán, donde habitantes retuvieron a 39 agentes para impedir la detención de un exjefe de tenencia. La Fiscalía estatal confirmó que los elementos de la Guardia Civil y de Investigación siguen retenidos."
   },
   {
     "title": "Plantón contra el Plan General de Desarrollo afecta al Metrobús; usuarios deben caminar largas distancias",
@@ -304,7 +325,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:38",
     "image": "https://www.eluniversal.com.mx/resizer/v2/WBC5KH2DXVHUPMIEDPJHJEEWCY.jpg?auth=42ea711380c10ae6fb8671a6e7e031676a25a00a2453f55abb6b1a91022b9342&smart=true&width=500",
     "title_en": "Plantation against the General Development Plan affects Metrobus and users have to walk long distances",
-    "summary_en": "Public transport passengers interviewing them expressed their regret about their"
+    "summary_en": "Public transport passengers interviewing them expressed their regret about their",
+    "resumen": "Un plantón contra el Plan General de Desarrollo está afectando al Metrobús y obligando a los usuarios a caminar largas distancias, entre lamentos de los pasajeros por las afectaciones."
   },
   {
     "title": "Edomex recupera 2 mil 48 inmuebles; asegura más de 3 mil por despojo",
@@ -314,7 +336,8 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Nación",
     "date": "2026-12-15 19:36",
     "image": "https://www.eluniversal.com.mx/resizer/v2/C2XGZOBBKBEZTDAPBHU7I54NCY.jpg?auth=6be5cd9ecdc7896a190105cab2798644bec00f3f5f3b291ce95acd87bde6fe0f&smart=true&width=500",
-    "title_en": "Edomex recovers 2,000 48 properties and guarantees more than 3,000 per pounding"
+    "title_en": "Edomex recovers 2,000 48 properties and guarantees more than 3,000 per pounding",
+    "resumen": "El Estado de México reportó la recuperación de 2 mil 48 inmuebles y el aseguramiento de más de 3 mil relacionados con despojo, en un golpe contra quienes se apoderan ilegalmente de propiedades ajenas."
   },
   {
     "title": "Teatro Peón Contreras de Mérida alcanza 90% de restauración; prevén reabrirlo en enero de 2027",
@@ -325,7 +348,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:34",
     "image": "https://www.eluniversal.com.mx/resizer/v2/3PO2FGF66REDDPZP2YXXHUEMEQ.jpg?auth=7420cfb7380f00c4b5359ddb8417976dec104713944027975c4baa30442ad565&smart=true&width=500",
     "title_en": "Teatro Peón Contreas de Mérida reached 90% restoration and planned to re-open in January 2027",
-    "summary_en": "Governor Joaquín Díaz Mena presented his diagnosis and his plan to rescue his theater, closed since his 2022 fire"
+    "summary_en": "Governor Joaquín Díaz Mena presented his diagnosis and his plan to rescue his theater, closed since his 2022 fire",
+    "resumen": "El Teatro Peón Contreras de Mérida ya alcanzó 90% de restauración y podría reabrir en enero de 2027. El gobernador Joaquín Díaz Mena presentó el diagnóstico y el plan para rescatar el recinto, cerrado desde el incendio de 2022."
   },
   {
     "title": "Michoacán tiene nuevo fiscal: José Antonio Cruz Medina asume la Fiscalía Estatal tras casi seis meses sin cabeza",
@@ -336,7 +360,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:31",
     "image": "https://www.infobae.com/resizer/v2/XSGGFIV3RVBONMBUWZAAZ6NWR4.jpg?auth=b3b0f6a8bcc53904e94247c279a5f00e1dd44bf719a7d084afc7608facc18708&smart=true&width=1920&height=1080",
     "title_en": "Michoacan has new public prosecutor: José Antonio Cruz Medina takes office after nearly six months without his head",
-    "summary_en": "The local congress unanimously elected him from a number of candidates to lead the body for the next nine years"
+    "summary_en": "The local congress unanimously elected him from a number of candidates to lead the body for the next nine years",
+    "resumen": "Michoacán ya tiene nuevo fiscal: José Antonio Cruz Medina asumirá la Fiscalía Estatal tras casi seis meses sin cabeza, luego de ser elegido por unanimidad en el Congreso local para un periodo de nueve años."
   },
   {
     "title": "¿Cómo hacer una transferencia bancaria con número de celular y QR? PASO A PASO",
@@ -347,7 +372,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:26",
     "image": "",
     "title_en": "How do we get a phone and QR phone phone transfer? _",
-    "summary_en": "The Bank of Mexico (Banxico) announced in June 2026 the new modifications with regard to bank transfers through mobile applications of financial institutions with a view to facilitating money sending and offering an electronic process more accessible and manageable to its customers. The measure aims to simplify operations undertaken..."
+    "summary_en": "The Bank of Mexico (Banxico) announced in June 2026 the new modifications with regard to bank transfers through mobile applications of financial institutions with a view to facilitating money sending and offering an electronic process more accessible and manageable to its customers. The measure aims to simplify operations undertaken...",
+    "resumen": "Enviar dinero desde el celular será más sencillo: Banxico anunció en junio de 2026 cambios a las transferencias por aplicaciones móviles para que puedas hacerlas con número de celular y código QR, paso a paso."
   },
   {
     "title": "Desaparecen cuatro indígenas tzotziles, entre ellos un menor de 15 años, en Pueblo Nuevo Solistahuicán",
@@ -358,7 +384,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:25",
     "image": "",
     "title_en": "Four tzotziles have been missing, including a minor under the age of 15, in Nuevo Solistahuican",
-    "summary_en": "SAN CRISTÓBAL DE LA CASAS.- Four tzotziles indigenous people, including a 26-year-old woman and a 15-year-old teenager, were reported missing in the municipality of Pueblo Nuevo Solistahiacan, in the northern region of Chiapas. The missing are: Ericka Gómez Bautista, 26, from San Juan Chamula. [...]"
+    "summary_en": "SAN CRISTÓBAL DE LA CASAS.- Four tzotziles indigenous people, including a 26-year-old woman and a 15-year-old teenager, were reported missing in the municipality of Pueblo Nuevo Solistahiacan, in the northern region of Chiapas. The missing are: Ericka Gómez Bautista, 26, from San Juan Chamula. [...]",
+    "resumen": "Cuatro indígenas tzotziles, entre ellos una mujer de 26 años y un adolescente de 15, fueron reportados como desaparecidos en Pueblo Nuevo Solistahuicán, en el norte de Chiapas. Entre las personas buscadas está Ericka Gómez Bautista, de San Juan Chamula."
   },
   {
     "title": "Alejandro Magallanes y el arte de cuestionar el valor de los objetos",
@@ -369,7 +396,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:19",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/05/15/68263e152671c.r_d.319-246-0.png",
     "title_en": "Alejandro Magallanes and the art of questioning the value of objects",
-    "summary_en": "With Miscelanea, the Mexican artist puts on the table the contradictions of a market that lays down hierarchies between the work of art, design and objects of daily use."
+    "summary_en": "With Miscelanea, the Mexican artist puts on the table the contradictions of a market that lays down hierarchies between the work of art, design and objects of daily use.",
+    "resumen": "Con Miscelánea, Alejandro Magallanes cuestiona el valor de los objetos y pone sobre la mesa las contradicciones de un mercado que establece jerarquías entre el arte, el diseño y lo cotidiano."
   },
   {
     "title": "Ministro de la Suprema Corte rechaza frenar uno de los juicios políticos contra Samuel García",
@@ -380,7 +408,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:18",
     "image": "https://www.infobae.com/resizer/v2/JCPALESZCBBQLKJVBAL2EP7RZE.jpg?auth=eeec245413f08776fe616da00950a719d39fdfa1d72ee2db0a3f2becbd543c57&smart=true&width=1920&height=1080",
     "title_en": "Supreme Court Minister Rejects Retiring One Political Trial Against Samuel Garcia",
-    "summary_en": "The Governor of Nuevo León should not only fight with his account blockade but also have an outstanding matter with the state Congress"
+    "summary_en": "The Governor of Nuevo León should not only fight with his account blockade but also have an outstanding matter with the state Congress",
+    "resumen": "Samuel García sumó otro frente abierto: un ministro de la Suprema Corte rechazó frenar uno de los juicios políticos en su contra, que se suma al bloqueo de sus cuentas y al asunto pendiente con el Congreso de Nuevo León."
   },
   {
     "title": "Abre el Palacio de los Deseos en CDMX: así puedes enviar tu carta a Santa y los Reyes Magos este 2026",
@@ -391,7 +420,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:15",
     "image": "https://www.infobae.com/resizer/v2/QYDF647ECJBRLAZHBG4Z7EXMBA.png?auth=e0cd8813a56aa343a9a89a5532698d0c6c4802c7df3e5e1dfb15818a6d040c47&smart=true&width=2752&height=1536",
     "title_en": "Open the Palace of Wand at CDMX: so you can send your letter to Santa and the Kings this 2026",
-    "summary_en": "The Postal Palace, an architectural jewel of the historic centre, opens its doors every December so that children send their letters to the North Pole and to the Star of Bethlehem"
+    "summary_en": "The Postal Palace, an architectural jewel of the historic centre, opens its doors every December so that children send their letters to the North Pole and to the Star of Bethlehem",
+    "resumen": "El Palacio de los Deseos ya abrió en la CDMX para que niñas y niños envíen su carta a Santa y a los Reyes Magos este 2026. Como cada diciembre, el Palacio Postal recibe esos mensajes rumbo al Polo Norte y a la Estrella de Belén."
   },
   {
     "title": "Congreso aprueba Paquete Fiscal 2027 para Quintana Roo",
@@ -402,7 +432,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:12",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/10/15/670f4a8e2a992.jpeg",
     "title_en": "Congress approves fiscal package 2027 for Quintana Roo",
-    "summary_en": "A 1.5% increase from 2026 and an figure of 2.757 million for public investment with no new taxes."
+    "summary_en": "A 1.5% increase from 2026 and an figure of 2.757 million for public investment with no new taxes.",
+    "resumen": "El Congreso aprobó el Paquete Fiscal 2027 para Quintana Roo, con un aumento de 1.5% respecto a 2026 y 2,757 millones para inversión pública, sin nuevos impuestos."
   },
   {
     "title": "De Rafa Wayne a El Seras: los influencers asesinados durante transmisiones en vivo en México",
@@ -413,7 +444,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:12",
     "image": "https://www.infobae.com/resizer/v2/HOZQBHBS35EC5O6HRJV46F3EAA.png?auth=3e5b9442e15a1383571d8bb193e17f86f864885aeebe1108a11c0cbe943893c6&smart=true&width=1920&height=1080",
     "title_en": "From Rafa Wayne to El Seras: Influencers killed during live broadcast in Mexico",
-    "summary_en": "At least four content creators were killed in front of their followers in Mexico between 2023 and 2026"
+    "summary_en": "At least four content creators were killed in front of their followers in Mexico between 2023 and 2026",
+    "resumen": "De Rafa Wayne a El Seras, al menos cuatro creadores de contenido fueron asesinados en México mientras transmitían en vivo frente a sus seguidores, entre 2023 y 2026, en casos que encendieron las alarmas."
   },
   {
     "title": "En febrero empezará la remodelación de la Línea 3 del Metro CDMX: revelan posibles cierres y el tiempo de obras",
@@ -424,7 +456,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:07",
     "image": "https://www.infobae.com/resizer/v2/435JKX3HANB37C56QDYW5ICEMI.jpg?auth=2b9f2aea22c2425f86bf480be3a278dced05d7bb08fb1e13946129de21661477&smart=true&width=1920&height=1281",
     "title_en": "The refurbishment of line 3 of the CDMX Metro will start in February: they reveal potential closures and construction time",
-    "summary_en": "The ETC Director reported that alternative transport measures with RTP buses will be coordinated with potential service suspension at some stations"
+    "summary_en": "The ETC Director reported that alternative transport measures with RTP buses will be coordinated with potential service suspension at some stations",
+    "resumen": "En febrero comenzará la remodelación de la Línea 3 del Metro de la CDMX, con posibles cierres que ya fueron revelados. El director del STC adelantó que habrá transporte alternativo con autobuses de RTP si se suspende el servicio en algunas estaciones."
   },
   {
     "title": "Luto en la Lucha Libre Mexicana: muere Gran Cochisse, leyenda del CMLL, a los 74 años",
@@ -448,7 +481,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:06",
     "image": "https://www.eluniversal.com.mx/resizer/v2/STDHJ3KLQNDPZLTOHWRZTDT3XE.jpg?auth=a87189d73f744d9487fe39d9260a152932fff2bc36b8128aa4096f58d14729c2&smart=true&width=500",
     "title_en": "He's Boris García Ildefonso, the artisan behind Sheinbaum's dress at G20. He knows his path.",
-    "summary_en": "The mazateco textile art captured the reflectors at the gala dinner at Mar-A-Lake"
+    "summary_en": "The mazateco textile art captured the reflectors at the gala dinner at Mar-A-Lake",
+    "resumen": "Boris García Ildefonso es el artesano detrás del vestido de Sheinbaum en el G20, una pieza con la que el arte textil mazateco capturó los reflectores durante la cena de gala en Mar-A-Lago."
   },
   {
     "title": "Atacan a pedradas el autobús de Bronco en Monterrey: Así quedaron las ventanas y el parabrisas",
@@ -459,7 +493,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:06",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/sn0FX9uFFRIRzY4O096Ao5KDH5Y=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/Y5KD4PS3RZGZFJTZBHVSWL5F2I.jpg",
     "title_en": "Bronco's bus at Monterrey was stoned at: Thus remained the windows and windshield",
-    "summary_en": "Grupo Bronco reported a stoning attack on his bus in Nuevo León and recalled that this isn't the first time she's been face with a similar incident."
+    "summary_en": "Grupo Bronco reported a stoning attack on his bus in Nuevo León and recalled that this isn't the first time she's been face with a similar incident.",
+    "resumen": "Grupo Bronco denunció que su autobús fue atacado a pedradas en Monterrey, con ventanas y parabrisas dañados, y advirtió que no es la primera vez que enfrentan un incidente así en Nuevo León."
   },
   {
     "title": "PAN explota contra Sheinbaum por el G20 y exige la renuncia del canciller Roberto Velasco",
@@ -470,7 +505,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:05",
     "image": "https://www.infobae.com/resizer/v2/7VUEULCLUFDJFHPGAOBZ32NCMM.JPG?auth=f1e5d63cb3ec159297914ef04197d8240b4069f5b5fe490d950a1ed7da286ec5&smart=true&width=3651&height=2434",
     "title_en": "PAN exploits against Sheinbaum by G20 and demand the resignation of Chancellor Roberto Velasco",
-    "summary_en": "Panist deputies called the president's participation in Miami a failure to achieve a bilateral meeting with Donald Trump and commercial advances"
+    "summary_en": "Panist deputies called the president's participation in Miami a failure to achieve a bilateral meeting with Donald Trump and commercial advances",
+    "resumen": "El PAN arremetió contra Sheinbaum por su participación en el G20 y exigió la renuncia del canciller Roberto Velasco. Diputados panistas la calificaron como un fracaso al señalar que no hubo reunión bilateral con Donald Trump ni avances comerciales."
   },
   {
     "title": "Sismo de 4.0 de magnitud se registra en Oaxaca",
@@ -481,7 +517,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 19:01",
     "image": "https://www.infobae.com/resizer/v2/IVAV5TIJM5FS3JVFJ2YGPI2FEQ.jpg?auth=cc126fd72c9b26bf7cab7aa7113d1512c68c51b58e8e2731c2a95f2c6a8cfe6e&smart=true&width=1920&height=1080",
     "title_en": "The magnitude of an earthquake of 4.0 is recorded in Oaxaca",
-    "summary_en": "The seismic movement happened at 18: 14 hours, at a distance of 16 km from Rio Grande and had a depth of 11.6 km"
+    "summary_en": "The seismic movement happened at 18: 14 hours, at a distance of 16 km from Rio Grande and had a depth of 11.6 km",
+    "resumen": "Un sismo de magnitud 4.0 se registró en Oaxaca a las 18:14 horas, a 16 km de Río Grande y con una profundidad de 11.6 km."
   },
   {
     "title": "Partidos políticos de Morelos definen primeras coaliciones para 2027; 12 partidos competirán por alcaldías y diputaciones",
@@ -492,7 +529,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 18:58",
     "image": "https://www.eluniversal.com.mx/resizer/v2/GXNC2JP6OFGYVH6STK7PTD433E.jpg?auth=dd0d8041f7eb8419fa46b7582b2435a5865b1ae4fb558e1853159a2fc74c6944&smart=true&width=500",
     "title_en": "Political parties of Morelos define first coalitions by 2027 and 12 parties will compete by mayors and deputies",
-    "summary_en": "The electoral body will have until 24 December to complete the review and, if inconstrictions have been found, to seek appropriate clarification"
+    "summary_en": "The electoral body will have until 24 December to complete the review and, if inconstrictions have been found, to seek appropriate clarification",
+    "resumen": "Morelos ya calienta motores rumbo a 2027: los partidos definieron sus primeras coaliciones y serán 12 los que compitan por alcaldías y diputaciones, mientras el organismo electoral revisará los acuerdos hasta el 24 de diciembre."
   },
   {
     "title": "Se ‘autocorre’ de la 4T: Michelle ‘N’, exalcaldesa de Valle de Bravo, renuncia a Morena",
@@ -503,7 +541,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 18:58",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/sByBGF1Ber_ImCo_oh1ON3Mp66w=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/TCV2ZOGFTNHVTPC3WPBBXT56ZI.jpeg",
     "title_en": "The 4T's' autorun ': Michelle' N ', former mayor of Valle de Bravo, renounces Brunette",
-    "summary_en": "Michelle 'N' would have renounced Morena after his arrest, according to Ariadna Montiel."
+    "summary_en": "Michelle 'N' would have renounced Morena after his arrest, according to Ariadna Montiel.",
+    "resumen": "Michelle ‘N’, exalcaldesa de Valle de Bravo, habría renunciado a Morena tras su detención, de acuerdo con Ariadna Montiel. Su salida marca un nuevo capítulo en el caso que la mantiene en el centro de la polémica."
   },
   {
     "title": "México se juega la firma del acuerdo comercial con EEUU entre presión por importaciones de China y Vietnam",
@@ -514,7 +553,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 18:58",
     "image": "https://www.infobae.com/resizer/v2/VDEP6FIK3NFS7CP4QNEACSDOS4.JPG?auth=61cc67ebde21480dcb3cb61c40989485a99616be4c2aed706b77e5b7e9217a69&smart=true&width=4753&height=3169",
     "title_en": "Mexico challenges the signing of trade agreement with the US between pressure for imports from China and Vietnam",
-    "summary_en": "Trump's administration has been warning about high production tariffs in manufacturing"
+    "summary_en": "Trump's administration has been warning about high production tariffs in manufacturing",
+    "resumen": "México se juega la firma del acuerdo comercial con Estados Unidos entre la presión por las importaciones de China y Vietnam y las advertencias de la administración de Trump sobre aranceles por sobreproducción manufacturera."
   },
   {
     "title": "Frente frío 12 dejará lluvias puntuales torrenciales en el sureste y heladas en gran parte del país",
@@ -525,7 +565,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 18:57",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/02/08/69893b6bccb71.jpeg",
     "title_en": "Cold Front 12 will leave tidal tidal rain in the south-east and frost in much of the country",
-    "summary_en": "For the night of this Tuesday and the morning of Wednesday, the National Meteorological Service warned that cold front number 12 will maintain tidal tidal rain in the north and east of Chiapas and South and West of Tabasco."
+    "summary_en": "For the night of this Tuesday and the morning of Wednesday, the National Meteorological Service warned that cold front number 12 will maintain tidal tidal rain in the north and east of Chiapas and South and West of Tabasco.",
+    "resumen": "Prepárate para una noche complicada: el frente frío 12 mantendrá lluvias puntuales torrenciales en el norte y oriente de Chiapas y el sur y occidente de Tabasco, además de heladas en gran parte del país."
   },
   {
     "title": "Profeco logra reducción de 41% en contratos de adhesión con ocho empresas de telecomunicaciones; serán más accesibles, afirma",
@@ -536,7 +577,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 18:55",
     "image": "https://www.eluniversal.com.mx/resizer/v2/4OL34TOFTZFCVOOC4LSEHZHAQY.jpg?auth=6130a8a030042d4602c409582d2a57552115af8dd06aa119ed44a1f278efd455&smart=true&width=500",
     "title_en": "The production achieved a 41% reduction in accession contracts with eight telecommunications companies and will be more accessible, she says.",
-    "summary_en": "He explained that for about a year, the institution held work tables to review these documents that give legal certainty to both businesses and consumers"
+    "summary_en": "He explained that for about a year, the institution held work tables to review these documents that give legal certainty to both businesses and consumers",
+    "resumen": "La Profeco logró reducir 41% los contratos de adhesión con ocho empresas de telecomunicaciones para hacerlos más accesibles. El ajuste salió de casi un año de mesas de trabajo para revisar documentos que dan seguridad jurídica a empresas y consumidores."
   },
   {
     "title": "K-Swiss pisa fuerte en México: estrena tienda en Masaryk y prepara su expansión",
@@ -572,7 +614,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 18:48",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/08/28/68aff7f49ada0.r_d.1323-635-0.jpeg",
     "title_en": "ANPACT challenges EU's determination to car integration efforts under T-MEC",
-    "summary_en": "Rogelio Arzate, president of the National Association of Bus, Truck and Trackocamion Producers (ANPACT), expressed concern about the determination of the Office of the U.S. Commercial Representative (ICTR) under Section 301 of the 1974 Trade Act with respect to an alleged excess of industrial capacity in Mexico."
+    "summary_en": "Rogelio Arzate, president of the National Association of Bus, Truck and Trackocamion Producers (ANPACT), expressed concern about the determination of the Office of the U.S. Commercial Representative (ICTR) under Section 301 of the 1974 Trade Act with respect to an alleged excess of industrial capacity in Mexico.",
+    "resumen": "La ANPACT cuestionó una determinación de Estados Unidos sobre un supuesto exceso de capacidad industrial en México, al considerar que choca con los esfuerzos de integración automotriz bajo el T-MEC."
   },
   {
     "title": "Ciudadano obtiene registro como aspirante independiente en Puebla; deberá reunir 3% de firmas",
@@ -583,7 +626,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 18:47",
     "image": "https://www.eluniversal.com.mx/resizer/v2/BQQ7ITFF4RCGBKEX6EDHB5RRI4.jpg?auth=0c7552e2538d0c66812502ac977c16889ef28400784b3651e308dbc7c17f09be&smart=true&width=500",
     "title_en": "Citizen gets registration as an independent seeker in Puebla and will have to gather 3% of signatures",
-    "summary_en": "At local elections in Puebla on June 6, 2027, 217 local and 41 local mayors will be at issue."
+    "summary_en": "At local elections in Puebla on June 6, 2027, 217 local and 41 local mayors will be at issue.",
+    "resumen": "Un ciudadano logró registrarse como aspirante independiente en Puebla y ahora deberá reunir el 3% de firmas rumbo a las elecciones locales del 6 de junio de 2027, donde estarán en juego 217 presidencias municipales y 41 diputaciones locales."
   },
   {
     "title": "Abogados piden a Congreso de CDMX revisar Ley de Rentas Justas; advierten riesgos para la propiedad privada",
@@ -594,7 +638,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 18:46",
     "image": "https://www.eluniversal.com.mx/resizer/v2/JUWGFGHX75HPHMH3EVUHFNOWAQ.jpg?auth=cec1b363da5b1f26c3e128efdc125271c2f990a06bdd80f0ce59560fb513a72d&smart=true&width=500",
     "title_en": "Lawyers require CDMX Congress to review Just Income Act and warn risks to private property",
-    "summary_en": "A decision by lawyers indicates that housing will be reduced"
+    "summary_en": "A decision by lawyers indicates that housing will be reduced",
+    "resumen": "Abogados pidieron al Congreso de la CDMX revisar la Ley de Rentas Justas por los riesgos que advierten para la propiedad privada. En su pronunciamiento, los juristas sostienen que la medida reducirá la oferta de vivienda."
   },
   {
     "title": "Precio de la mezcla mexicana de petróleo de este martes 15 de diciembre",
@@ -605,7 +650,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 18:46",
     "image": "https://www.infobae.com/resizer/v2/33YTBUE3OBBPVLFWGLPV32LPWE.jpg?auth=3889e84da0417e29dec70095ad833c155ddf73f4af64314531229c0aae47fc2f&smart=true&width=1920&height=1080",
     "title_en": "Mexican oil mix price for this Tuesday, December 15th",
-    "summary_en": "The price of the Mexican oil mix is estimated using price formulas by geographical region with daily closure of the corresponding prices"
+    "summary_en": "The price of the Mexican oil mix is estimated using price formulas by geographical region with daily closure of the corresponding prices",
+    "resumen": "Este es el precio de la mezcla mexicana de petróleo de este martes 15 de diciembre, estimado con las fórmulas por región geográfica y el cierre diario de las cotizaciones."
   },
   {
     "title": "Detienen a médico en Guaymas, Sonora, por presunta negligencia en cirugía de cataratas; paciente perdió la visión",
@@ -616,7 +662,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 18:40",
     "image": "https://www.eluniversal.com.mx/resizer/v2/JNO5GZMXR5HARNHVNUC5Z4TFCQ.jpg?auth=5dc1b021b25a211ea24b4a3e2e6cc0a4d79644bea7eb96e29fd9e98059ca78bf&smart=true&width=500",
     "title_en": "Medical care at Guaymas, Sonora, arrested for alleged negligence in cataract surgery and lost vision",
-    "summary_en": "The court order was put into effect on 14 December 2026 at 9 Street, Centre colony, Guaymas"
+    "summary_en": "The court order was put into effect on 14 December 2026 at 9 Street, Centre colony, Guaymas",
+    "resumen": "Un médico fue detenido en Guaymas, Sonora, acusado de presunta negligencia en una cirugía de cataratas tras la cual su paciente perdió la visión; la orden judicial se ejecutó el 14 de diciembre de 2026 en la colonia Centro."
   },
   {
     "title": "¿Qué está pasando en el Metro y Metrobús hoy 15 de diciembre? tránsito lento en la lína B por retiro de un tren",
@@ -640,7 +687,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 18:35",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/6aMOfsuxYC1ggsXLXv1U2z7i2B4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/OMKVIYG4C5DN7NMFIHLCNPG7LE.jpg",
     "title_en": "Sheinbaum responded to Trump after emphasizing that she was a dancer: \"I studied a doctorate in my free time.\"",
-    "summary_en": "Sheinbaum responded to Trump during the G20: she recognized that she was a dancer and reminded the entrepreneur that she studied a doctoral and taught for 20 years."
+    "summary_en": "Sheinbaum responded to Trump during the G20: she recognized that she was a dancer and reminded the entrepreneur that she studied a doctoral and taught for 20 years.",
+    "resumen": "Sheinbaum respondió a Trump tras destacar que fue bailarina y le recordó que en sus tiempos libres estudió un doctorado. Durante el G20, también señaló que dio clases durante 20 años."
   },
   {
     "title": "Qué Samsung Galaxy comprar esta Navidad en México: estos son los modelos con descuentos y meses sin intereses",
@@ -664,7 +712,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 18:31",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2022/03/10/66e4570807fcd.jpeg",
     "title_en": "Puebla's Private Initiative Asks The State Government To Attract Foreign Medical Tourism",
-    "summary_en": "César Bonilla Yunes, president of the Board of Business Bodies, emphasized that this is an area of opportunity for the growth that has been held in these sectors during last sexenium."
+    "summary_en": "César Bonilla Yunes, president of the Board of Business Bodies, emphasized that this is an area of opportunity for the growth that has been held in these sectors during last sexenium.",
+    "resumen": "La iniciativa privada de Puebla pidió al gobierno estatal atraer turismo médico extranjero, al verlo como un área de oportunidad por el crecimiento de esos sectores durante el sexenio pasado."
   },
   {
     "title": "La ruta del dinero en empresas familiares de Samuel García y Rocha; firma jurídica y constructora Chocosa, en la mira de la ASF",
@@ -714,7 +763,8 @@ window.MEXICO_INFORMA_NEWS = [
     "date": "2026-12-15 18:25",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2023/10/31/66e48ef2b84b4.png",
     "title_en": "Realty centre alert about \"cartel del despacio\" in Puebla and demand research",
-    "summary_en": "Carolina León Soriano, president of the Association for the Defence and Support of the Real Estate, commented that there are documented complaints about an organization that operates through a network with individuals, entrepreneurs, social organisations and registration and judicial officials."
+    "summary_en": "Carolina León Soriano, president of the Association for the Defence and Support of the Real Estate, commented that there are documented complaints about an organization that operates through a network with individuals, entrepreneurs, social organisations and registration and judicial officials.",
+    "resumen": "El gremio inmobiliario encendió las alertas en Puebla al denunciar un presunto “cártel del despojo” que operaría mediante una red de particulares, empresarios, organizaciones sociales y funcionarios registrales y judiciales, y pidió que se investigue."
   },
   {
     "title": "Gorillaz cierra su gira “The Mountain” en México: Damon Albarn expresa su amor por el país",
