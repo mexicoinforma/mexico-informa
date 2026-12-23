@@ -1,5 +1,983 @@
 window.MEXICO_INFORMA_NEWS = [
   {
+    "title": "Fiscalía de Jalisco solicita cerrar proceso por apología del delito contra escritor Sergio Jesús Rodríguez",
+    "summary": "MÉXICO.- La Fiscalía del Estado de Jalisco ha pedido cerrar el proceso penal por apología del delito en contra el escritor, Sergio Jesús Rodríguez Méndez, autor de la novela Expediente Is 34:14. “El fiscal del estado, después de revisar personalmente con su equipo de trabajo los antecedentes de la investigación y su fundamento jurídico, determinó […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/12/23/fiscalia-de-jalisco-solicita-cerrar-proceso-por-apologia-del-delito-contra-escritor-sergio-jesus-rodriguez.html",
+    "category": "Seguridad",
+    "date": "2026-12-23 11:19",
+    "image": ""
+  },
+  {
+    "title": "Exsuegra de Carolina Flores es vinculada a proceso; Erika “N” ya se encuentra en Santa Martha Acatitla",
+    "summary": "CIUDAD DE MÉXICO.— A tan solo un día de que Erika María Guadalupe Herrera Coriand, fue extraditada de Venezuela (país en el que fue localizada y arrestada el 27 de abril pasado) la suegra y presunta feminicida de la exreina de belleza Carolina Flores, fue vinculada a proceso. Mediante un comunicado, la Fiscalía General de […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/12/23/suegra-de-carolina-flores-exreina-de-belleza-fue-vinculada-a-proceso-erika-n-acusada-de-feminicio-ya-se-encuentra-en-el-penal-de-santa-martha-acatitla.html",
+    "category": "Seguridad",
+    "date": "2026-12-23 11:18",
+    "image": ""
+  },
+  {
+    "title": "Desaparecen cuatro indígenas tzotziles en Chiapas; familiares denuncian presuntas irregularidades durante la búsqueda",
+    "summary": "Ericka Gómez, José Valentín Hernández, José Trinidad Hernández y Federico Jiménez fueron vistos por última vez el 13 de diciembre en Pueblo Nuevo Solistahuacán",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/desaparecen-cuatro-indigenas-tzotziles-en-chiapas-familiares-denuncian-presuntas-irregularidades-durante-la-busqueda/",
+    "category": "Estados",
+    "date": "2026-12-23 11:16",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/FH7GYI2QYZB2ND25AXLHRWKGFY.png?auth=658d31c4a1a4a4c70f40cab65c61fe459804c9a32eddb5c1a35613a7ae0031fe&smart=true&width=500"
+  },
+  {
+    "title": "EN VIVO | Bloqueos, accidentes y manifestaciones hoy miércoles 23 de diciembre: se registra un choque entre autobuses en la carretera Xalapa-Veracruz",
+    "summary": "Mantente informado en tiempo real sobre el acontecer en el Valle de México",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/en-vivo-bloqueos-accidentes-y-manifestaciones-hoy-miercoles-23-de-diciembre/",
+    "category": "Estados",
+    "date": "2026-12-23 11:16",
+    "image": "https://www.infobae.com/resizer/v2/HDMOYILQ3JBA5HERJL55LBVOWY.jpg?auth=34cea349940326c43264bbace8688473fe606f542d2ba4a87d2cbe7ac98fe535&smart=true&width=1920&height=1080",
+    "summary_en": "Keep up with real-time information about occurring in the Valle de México"
+  },
+  {
+    "title": "31 minutos tendrá mega maratón navideño este 24 y 25 de diciembre: horario, canal y cómo ver en línea desde México",
+    "summary": "Canal Once emitirá un maratón navideño de 31 Minutos el 24 y 25 de diciembre. La programación especial coincide con el renovado impulso del proyecto chileno, que cerró 2026 con una gira internacional y prepara nuevos planes para 2027",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/31-minutos-tendra-mega-maraton-navideno-este-24-y-25-de-diciembre-horario-canal-y-como-ver-en-linea-desde-mexico/",
+    "category": "Nación",
+    "date": "2026-12-23 11:16",
+    "image": "https://www.infobae.com/resizer/v2/IOXDY2UJBFE6RICLS53PDQZUWI.jpg?auth=ce4f06309a422d68cc7b851e334db963e1ff17010c9cbac7ec59b090df457743&smart=true&width=1920&height=1080"
+  },
+  {
+    "title": "Conasami ve efecto acotado en aumento al salario mínimo; prevé impacto de solo 0.52% en costos totales de empresas",
+    "summary": "La Comisión Nacional de los Salarios Mínimos (Conasami) estimó que el aumento representa 1.61 por ciento de la masa salarial",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/conasami-ve-efecto-acotado-en-aumento-al-salario-minimo-preve-impacto-de-solo-052-en-costos-totales-de-empresas/",
+    "category": "Economía",
+    "date": "2026-12-23 11:15",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/QCY7SCJGVZARRNCVXHPYGQYJKY.jpg?auth=4c838d15657a3c97ca7a0567566d2347fd8529f9a4dfbf9bffd69cb3e76d1904&smart=true&width=500"
+  },
+  {
+    "title": "Secretaría de Cultura crea Atlas del Arte Textil con 144 técnicas de México",
+    "summary": "CIUDAD DE MÉXICO.- La Secretaría de Cultura anunció la creación del Atlas del Arte Textil en México, una herramienta digital que busca documentar, reconocer y visibilizar la diversidad de técnicas y saberes textiles de las comunidades artesanas del país. Durante la conferencia matutina de la presidenta Claudia Sheinbaum, la subsecretaria de Desarrollo…",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/12/23/secretaria-de-cultura-crea-atlas-del-arte-textil-con-144-tecnicas-de-mexico.html",
+    "category": "Tecnología",
+    "date": "2026-12-23 11:15",
+    "image": ""
+  },
+  {
+    "title": "Academia Mexicana de Cine respalda a Abril Schmucler, Katina Medina Mora y Lucía Contreras tras testimonios de abuso",
+    "summary": "",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/espectaculos/academia-mexicana-de-cine-respalda-a-abril-schmucler-katina-medina-mora-y-lucia-contreras-tras-testimonios-de-abuso/",
+    "category": "Cultura",
+    "date": "2026-12-23 11:14",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/Q62YN74HGVDNDLUYVANG3RQPZU.jpg?auth=a0d08c89af4a87cc1361fdaf29d61d60aacd0d945548081cbc0a38994b1ddf45&smart=true&width=500"
+  },
+  {
+    "title": "Sheinbaum contempla propuesta para mejorar funcionamiento del Poder Judicial; destaca cambios en la justicia en México",
+    "summary": "La Mandataria federal consideró que \"la gente tiene que hacer la evaluación\" del nuevo Poder Judicial en el país",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-contempla-propuesta-para-mejorar-funcionamiento-del-poder-judicial-destaca-cambios-en-la-justicia-en-mexico/",
+    "category": "Nación",
+    "date": "2026-12-23 11:11",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/QE7XAXQUWVCUHHPAGJ3CDNJJWM.jpg?auth=9fdef0ce72c029ec54e4ba6139b85f8521aa7e263d18c06f1472a67d5c1ed3c0&smart=true&width=500"
+  },
+  {
+    "title": "Sheinbaum reporta 79 casos de mexicanos reclutados con engaños para la guerra en Rusia; SRE da seguimiento",
+    "summary": "La titular del Ejecutivo recordó que se mantiene contacto con la madre de Salvador Hernández Téllez, una de las víctimas",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-reporta-79-casos-de-mexicanos-reclutados-con-enganos-para-la-guerra-en-rusia-sre-da-seguimiento/",
+    "category": "Nación",
+    "date": "2026-12-23 11:10",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/QVHRVXRN4BHJZHS2QNRAGZIUZU.jpg?auth=3fdfc24e55e7e7c4bab10101e1029e2749d9fa7d2d012f5270496f028a8aaf27&smart=true&width=500"
+  },
+  {
+    "title": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 23 de diciembre: cierran caso contra el escritor Sergio Jesús Rodríguez por supuesta apología del delito",
+    "summary": "Sigue las noticias más importantes sobre los acontecimientos violentos que ocurren en el país con Infobae México",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-23-de-diciembre/",
+    "category": "Nación",
+    "date": "2026-12-23 11:10",
+    "image": "https://www.infobae.com/resizer/v2/VR7PTGT3F5CNRMHOZDLROFYOSQ.jpg?auth=d60a37f2f91354a241bf9c6cd5a3ce9e04653d26978f04c8ffb94a52462ffb86&smart=true&width=1920&height=1077",
+    "summary_en": "Following the most important news about violent events occurring with Infantae Mexico"
+  },
+  {
+    "title": "¿Qué está pasando en el Metro y Metrobús hoy 23 de diciembre? Línea 7 del MB cerrada en varios puntos",
+    "summary": "Información y actualización del servicio de transporte público en la capital este miércoles en vivo minuto a minuto",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/que-esta-pasando-en-el-metro-y-metrobus-hoy-23-de-diciembre/",
+    "category": "Nación",
+    "date": "2026-12-23 11:09",
+    "image": "https://www.infobae.com/resizer/v2/WYICJHMSENDATJ4FK72CJTRYCE.jpg?auth=67b833d7ccf914566413210c93f726fb069d1dd246ea7beb8294ca3605b7b463&smart=true&width=1920&height=1080",
+    "summary_en": "Information and update of public transport service in the capital this Wednesday live minute to minute"
+  },
+  {
+    "title": "Sheinbaum perfila reapertura del Tren Interoceánico para pasajeros en 2027; tiene que mejorarse la vía, afirma",
+    "summary": "La Presidenta indicó que una consultora alemana hizo una revisión y sugerencias que se van a tomar en cuenta",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-perfila-reapertura-del-tren-interoceanico-para-pasajeros-en-2027-tiene-que-mejorarse-la-via-afirma/",
+    "category": "Nación",
+    "date": "2026-12-23 11:08",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/GZS22GOJK5EEHPSTI3YMA4XKGM.jpg?auth=be730f586226a4a6316f02f0a90c4be1a60131470babf70fbb30f58e86f37601&smart=true&width=500"
+  },
+  {
+    "title": "EN VIVO | Clima México hoy miércoles 23 de diciembre: frente frío 14 y tormenta invernal provocarán heladas y fuertes vientos",
+    "summary": "Consulta en tiempo real actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en el país",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/en-vivo-clima-mexico-hoy-miercoles-23-de-diciembre-frente-frio-14-y-tormenta-invernal-provocaran-heladas-y-fuertes-vientos/",
+    "category": "Medio Ambiente",
+    "date": "2026-12-23 11:07",
+    "image": "https://www.infobae.com/resizer/v2/DBIZH7H5HZDAHEWC5IP3RNH3QA.jpg?auth=33d18606f8f803ec93eaa8aa791736c5557767ba419e189f713768b1d85e98df&smart=true&width=1920&height=1080",
+    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country"
+  },
+  {
+    "title": "Sheinbaum niega que EEUU solicite acciones fuera de la Constitución en materia de seguridad durante negociaciones del T-MEC",
+    "summary": "La presidenta no quiso dar más información sobre las solicitudes que se han realizado al Gobierno de México durante las conversaciones para el acuerdo comercial",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/sheinbaum-niega-que-eeuu-solicite-acciones-fuera-de-la-constitucion-en-materia-de-seguridad-durante-negociaciones-del-t-mec/",
+    "category": "Política",
+    "date": "2026-12-23 11:06",
+    "image": "https://www.infobae.com/resizer/v2/JA44IAUZPNCPDHEW7QWBADFXW4.jpg?auth=337913adef9f3a57de49aa34ceae904383e99699b874614ada9dd1649165c316&smart=true&width=1920&height=1080"
+  },
+  {
+    "title": "Espacio, tecnología y seguridad: las claves para la nueva generación de SUV en México",
+    "summary": "El segmento de los SUV compactos incorpora configuraciones que buscan responder a las exigencias de movilidad urbana, capacidad de carga y recursos de asistencia para la conducción",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/america/inhouse/2026/12/23/espacio-tecnologia-y-seguridad-las-claves-para-la-nueva-generacion-de-suv-en-mexico/",
+    "category": "Tecnología",
+    "date": "2026-12-23 11:02",
+    "image": "https://www.infobae.com/resizer/v2/SYXZVQMNOJCMPB2IH7HUP7PLOA.png?auth=8bc08514b1b28e2250bc92681c4e40cb544be085f8e39182c8770dbc51d4800f&smart=true&width=1920&height=1080"
+  },
+  {
+    "title": "La inflación anual en México alcanza el 4.68 % en la primera quincena de diciembre de 2026",
+    "summary": "CIUDAD DE MÉXICO.— La inflación mexicana repuntó al 4.68% anual en la primera quincena de diciembre, impulsada por el encarecimiento de las frutas y verduras, mientras los precios al consumidor registraron su mayor incremento quincenal de 2026, informó este miércoles el Instituto Nacional de Estadística y Geografía (Inegi). El Índice Nacional de Precios al…",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/economia-2/2026/12/23/la-inflacion-anual-en-mexico-alcanza-el-4-68-en-la-primera-quincena-de-diciembre-de-2026.html",
+    "category": "Estados",
+    "date": "2026-12-23 10:59",
+    "image": ""
+  },
+  {
+    "title": "Dan 27 años de prisión a ocho personas vinculadas al Cártel de Santa Rosa de Lima por matar a un guardia nacional",
+    "summary": "La FGR informó que un tribunal impuso 27 años de prisión a cada uno de ocho sentenciados por homicidio calificado y tentativa de homicidio",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/dan-27-anos-de-prision-a-ocho-personas-vinculadas-al-cartel-de-santa-rosa-de-lima-por-matar-a-un-guardia-nacional/",
+    "category": "Seguridad",
+    "date": "2026-12-23 10:58",
+    "image": "https://www.infobae.com/resizer/v2/4LJYX2AVGFFO7PXTDYNTP5HCGM.png?auth=4a9c1c57b00f92a95ce01b4c298f23c9f0ac3975e49008157bc82a6c6bcaa249&smart=true&width=2752&height=1536"
+  },
+  {
+    "title": "Familia mexicana pasará triste Navidad en EU: Fueron separados por detenciones de ICE",
+    "summary": "Nelson Leal contó que su esposa, Erika Flores, fue detenida y está en un centro migratorio de Arizona; su familia pasará las fiestas separada.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/mundo/2026/12/23/familia-mexicana-pasara-triste-navidad-en-eu-fueron-separados-por-detenciones-de-ice/",
+    "category": "Economía",
+    "date": "2026-12-23 10:56",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/jILN8tETs4oSh_icUXhAqzOEekM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/TQGCZ43QXNHT3NSRS7LMZ3NVDE.jpg"
+  },
+  {
+    "title": "De Luis Miguel a Los Bukis: las canciones navideñas mexicanas más entrañables de la temporada",
+    "summary": "De la nostalgia grupera al villancico pop, estas son las canciones que no faltan en ninguna posada, cena o bailable escolar de diciembre en México",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/de-luis-miguel-a-los-bukis-las-canciones-navidenas-mexicanas-mas-entranables-de-la-temporada/",
+    "category": "Nación",
+    "date": "2026-12-23 10:56",
+    "image": "https://www.infobae.com/resizer/v2/GVVC3L3X75AKXLKIG7QBYWVPGY.jpg?auth=76fd7cf566debee427485254b2f3c8cb75b9653fc551f7b27f674c80a6631e36&smart=true&width=1920&height=1080"
+  },
+  {
+    "title": "La derecha mexicana nos critica porque apoyamos al pueblo cubano: Sheinbaum sostiene apoyo a la isla ante rumores de acciones de EEUU",
+    "summary": "El presidente Donald Trump volvió amenazar a la isla caribeña sobre el uso de la fuerza militar estadounidense en su territorio",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/la-derecha-mexicana-nos-critica-porque-apoyamos-al-pueblo-cubano-sheinbaum-sostiene-apoyo-a-la-isla-ante-rumores-de-acciones-de-eeuu/",
+    "category": "Política",
+    "date": "2026-12-23 10:40",
+    "image": "https://www.infobae.com/resizer/v2/MJVY2M7GUNAZBAD43O5EB3MIOU.jpg?auth=7c17203f5c8463cd2a346c9d5c6dd4415890032471e30e95387dc61f6b7edb50&smart=true&width=1920&height=1080"
+  },
+  {
+    "title": "¿Qué adornos navideños en el auto sí causan multa en CDMX, Edomex y otros estados?",
+    "summary": "Revisa qué accesorios exteriores e interiores sí te cuestan infracción en temporada decembrina.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/autos/adornos-navidenos-auto-causan-multa-cdmx-edomex-otros-estados-20261223-850449.html",
+    "category": "Estados",
+    "date": "2026-12-23 10:36",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/23/6b2bf840e8fb5.jpeg"
+  },
+  {
+    "title": "Amazon tiene a precio de remate la pantalla perfecta para empezar el año: Xiaomi TV A Pro 4K QLED de 65 pulgadas",
+    "summary": "Si estabas esperando el momento ideal para renovar tu vieja televisión , entonces deberías echarle un ojo a esta pantalla Xiaomi TV A Pro de 65 pulgada s que no solo tiene un gran tamaño, sino que también tiene un panel 4K QLED con hasta 120 Hz que hace que todo se vea increíblemente detallado y fluido. La encuentras en Amazon México por 8,297 pesos , se…",
+    "source": "Xataka México",
+    "url": "https://www.xataka.com.mx/seleccion/amazon-tiene-a-precio-remate-pantalla-perfecta-para-empezar-ano-xiaomi-tv-a-pro-4k-qled-65-pulgadas",
+    "category": "Economía",
+    "date": "2026-12-23 10:36",
+    "image": ""
+  },
+  {
+    "title": "Tras bloqueo carretero, hallan con vida a repartidor de comida; estaba ebrio en una bodega de Hidalgo",
+    "summary": "MÉXICO.- Héctor Hugo Hernández Hernández de 28 años de edad, reportado como desaparecido el pasado 21 de diciembre en Tulancingo, fue localizado con vida por agentes de la Procuraduría General de Justicia del Estado de Hidalgo (PGJEH) en una bodega de ropa en supuesto estado de ebriedad. Después de realizar las diligencias correspondientes, la PGJEH […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/12/23/tras-bloqueo-carretero-hallan-con-vida-a-repartidor-de-comida-estaba-ebrio-en-una-bodega-de-hidalgo.html",
+    "category": "Seguridad",
+    "date": "2026-12-23 10:36",
+    "image": ""
+  },
+  {
+    "title": "Temblor hoy 23 de diciembre en México: se registró un sismo de magnitud 4.1 en Chiapas",
+    "summary": "Sigue en vivo todas las actualizaciones sobre movimientos telúricos a lo largo y ancho del país",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/temblor-hoy-en-mexico-noticias-actividad-sismica-23-de-diciembre-de-2026/",
+    "category": "Estados",
+    "date": "2026-12-23 10:34",
+    "image": "https://www.infobae.com/resizer/v2/STQDGTFSXNETTP7W7OC5CLVX7M.png?auth=b6b9a3cb36fae2363555e5cfd82e9a79ee976627aa2a90b8ec97320dcf8394ab&smart=true&width=1408&height=768",
+    "summary_en": "Keep up with all updates about telepast movements throughout the country"
+  },
+  {
+    "title": "“Nos pudieron sacar de la camioneta”: Ciclón Ramírez Jr. narra el accidente de luchadores y dice quiénes estaban",
+    "summary": "El gladiador mexicano compartió su testimonio luego del choque ocurrido cuando un grupo regresaba a la Ciudad de México tras una función.",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/deportes/2026/12/23/nos-pudieron-sacar-de-la-camioneta-ciclon-ramirez-jr-narra-el-accidente-de-luchadores-y-dice-quienes-estaban/",
+    "category": "Estados",
+    "date": "2026-12-23 10:33",
+    "image": "https://www.infobae.com/resizer/v2/SD3GCOXKRRGBBLXLHTTHHMRLQ4.jpg?auth=5dc3fe73050e0b9e8f3db6592e5b22aeb6296202f52615297b823673ad050297&smart=true&width=1920&height=1080"
+  },
+  {
+    "title": "Enfrentamiento entre Marina y grupo armado deja dos civiles muertos en El Rosario, Sinaloa; aseguran armas y equipo táctico",
+    "summary": "La agresión contra elementos navales ocurrió durante un recorrido de vigilancia en el ejido Ponce, como parte del operativo Sable; autoridades aseguraron fusiles, más de 4 mil cartuchos, cargadores y equipo balístico",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/estados/enfrentamiento-entre-marina-y-grupo-armado-deja-dos-civiles-muertos-en-el-rosario-sinaloa-aseguran-armas-y-equipo-tactico/",
+    "category": "Estados",
+    "date": "2026-12-23 10:32",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/E7MI6WYUTBCBNAM5FEPIXHQEV4.jpg?auth=e0247d49b315850a36844afcf5485fb0c4cc3c1a6290d45e25387e5c5e605121&smart=true&width=500"
+  },
+  {
+    "title": "Tipo de cambio anda bien ‘tuki tuki tuki tuki’: ¿Cuánto gana el peso al dólar previo a pausa navideña?",
+    "summary": "El peso mexicano se aprecia ante el dólar pese a que la inflación se disparó a 4.68 por ciento en diciembre, un dato que reaviva las críticas a la política monetaria del Banxico.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/mercados/2026/12/23/peso-dolar-precio-hoy-23-de-diciembre-de-2026/",
+    "category": "Economía",
+    "date": "2026-12-23 10:32",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/rjbTrv2THuxLX7QoY7WGrmDqeYc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/PMUCD2CERJFP7EECEH2CSXHG34.png"
+  },
+  {
+    "title": "Marina repele ataque en Rosario, Sinaloa, y abate a dos agresores: decomisan armas largas y chalecos tácticos",
+    "summary": "Los hechos ocurrieon en el municipio de Rosario, donde los Marinos repelieron el ataque, dejando un saldo de dos presuntos delincuentes sin vida",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/marina-repele-ataque-en-rosario-sinaloa-y-abate-a-dos-agresores-decomisan-armas-largas-y-chalecos-tacticos/",
+    "category": "Estados",
+    "date": "2026-12-23 10:32",
+    "image": "https://www.infobae.com/resizer/v2/7G23K3QWIJFM5LX3HWOWQFNUC4.jpg?auth=57beda48eb9977b5f165a2989a85b86ca7eb1fdd08798b5be12ea86330a51814&smart=true&width=1280&height=816"
+  },
+  {
+    "title": "México registra superávit comercial de 10 mil 810 millones de dólares de enero a noviembre de 2026",
+    "summary": "CIUDAD DE MÉXICO.– México registró un superávit comercial de 10 mil 810.4 millones de dólares durante los primeros once meses de 2026, frente al déficit de 2 mil 258 millones de dólares del mismo periodo de 2025, luego de que sus exportaciones se dispararan un 44.3 % interanual en noviembre, informó este miércoles el Instituto […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/economia-2/2026/12/23/mexico-registra-superavit-comercial-de-10-mil-810-millones-de-dolares-de-enero-a-noviembre-de-2026.html",
+    "category": "Estados",
+    "date": "2026-12-23 10:32",
+    "image": ""
+  },
+  {
+    "title": "Claudia Sheinbaum adelanta mensaje de Navidad y revelá cómo pasará las fiestas: ‘descansará’ cuatro días",
+    "summary": "La presidenta reiteró que el jueves 24 y el viernes 25 de diciembre no habrá conferencia mañanera",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/claudia-sheinbaum-adelanta-mensaje-de-navidad-y-revela-como-pasara-las-fiestas-descansara-cuatro-dias/",
+    "category": "Nación",
+    "date": "2026-12-23 10:28",
+    "image": "https://www.infobae.com/resizer/v2/CY7DTD7IQFEA5DY5RGWF6UOK2U.jpg?auth=7b086f6c717eabac8bd6cdc4cf476c9120779ddb78d96bcf8d49180bb35d94fa&smart=true&width=1908&height=1080"
+  },
+  {
+    "title": "Fiscalía de Jalisco pide cerrar proceso contra escritor de ‘Expediente Is 34:14’ por apología del delito",
+    "summary": "La Fiscalía solicitó el sobreseimiento contra Sergio Jesús Rodríguez tras considerar criterios de la SCJN; un juez deberá resolver la petición.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/fiscalia-jalisco-pide-cerrar-proceso-escritor-expediente-is-34-14-apologia-delito-20261223-850447.html",
+    "category": "Seguridad",
+    "date": "2026-12-23 10:27",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/23/6b2bf4bc9a342.webp"
+  },
+  {
+    "title": "Lauren Jauregui en CDMX: fecha, lugar y precios de los boletos para su concierto en 2027",
+    "summary": "La exintegrante de Fifth Harmony prepara un reencuentro con el público mexicano en una noche que incluirá experiencias exclusivas y música de su etapa como solista",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/lauren-jauregui-en-cdmx-fecha-lugar-y-precios-de-los-boletos-para-su-concierto-en-2027/",
+    "category": "Estados",
+    "date": "2026-12-23 10:27",
+    "image": "https://www.infobae.com/resizer/v2/DX2R44ST6BACPMZHCBBDNACLAI.jpg?auth=8f46f951a401f2cf5b8def9f139f954ef6ef99f724ad23771d7d4cf71b74d0f7&smart=true&width=1920&height=1080"
+  },
+  {
+    "title": "BMV sube por segunda jornada consecutiva; acciones de Inbursa y Alpek encabezan las ganancias",
+    "summary": "La Bolsa Mexicana de Valores avanzaba este miércoles por segunda jornada consecutiva, en una sesión que se anticipaba con un menor volumen de operaciones ante la proximidad de las festividades navideñas.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/mercados/bmv-sube-segunda-jornada-consecutiva-acciones-inbursa-alpek-encabezan-ganancias-20261223-850448.html",
+    "category": "Deportes",
+    "date": "2026-12-23 10:26",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/24/6b062eb01a756.png"
+  },
+  {
+    "title": "Profeco verifica kilos completos en La Nueva Viga; instala báscula por temporada decembrina",
+    "summary": "",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/cartera/profeco-verifica-kilos-completos-en-la-nueva-viga-instala-bascula-por-temporada-decembrina/",
+    "category": "Nación",
+    "date": "2026-12-23 10:22",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/LPAG5N6ISJACNJXEZ7LLFVKETQ.jpg?auth=770440a206742d69b88e2b8478a0cbec360312e8f86f0419f4641e0bc9d5af9d&smart=true&width=500"
+  },
+  {
+    "title": "“No hubo oportunidad” de hablar con Elon Musk sobre basura espacial de SpaceX en México, confirma presidenta tras reunión en G20",
+    "summary": "Activistas han denunciado contaminación en el Golfo de México a causa de la basura espacial que ha ocasionado la base del empresario estadounidense",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/no-hubo-oportunidad-de-hablar-con-elon-musk-sobre-basura-espacial-de-spacex-en-mexico-confirma-presidenta-tras-reunion-en-g20/",
+    "category": "Medio Ambiente",
+    "date": "2026-12-23 10:19",
+    "image": "https://www.infobae.com/resizer/v2/DRAWXLOSGRBJNEKIIGEGCT6OZ4.png?auth=7d3a8dfd5720e89b3722dedb05b63fab1b86c1d1c2b156ab9d00aa3a472d9d68&smart=true&width=1920&height=1080"
+  },
+  {
+    "title": "Transformación Sindical multiplica contratos colectivos en Querétaro y proyecta expansión al Bajío",
+    "summary": "La empresa MEXIPC, dedicada a la manufactura de electrodomésticos en Querétaro y con una plantilla de entre 201 y 500 empleados, es la última compañía de este año en sumarse a la representación de Transformación Sindical, con lo cual la organización cierra su crecimiento en la entidad durante el presente ciclo.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/empresas/transformacion-sindical-multiplica-contratos-colectivos-queretaro-proyecta-expansion-bajio-20261223-850446.html",
+    "category": "Estados",
+    "date": "2026-12-23 10:17",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/13/6b1f831f7312f.jpeg"
+  },
+  {
+    "title": "Licitación para construir seis nuevos centros penitenciarios iniciarán en febrero de 2027, anuncia Claudia Sheinbaum",
+    "summary": "Estado de México, Chiapas, Nayarit, Sinaloa, Sonora y Veracruz son los estados donde construirán",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/licitacion-para-construir-seis-nuevos-centros-penitenciarios-iniciaran-en-febrero-de-2027-anuncia-claudia-sheinbaum/",
+    "category": "Estados",
+    "date": "2026-12-23 10:15",
+    "image": "https://www.infobae.com/resizer/v2/ZPETXAZJ7NCL3IAP5PJM4SFLQ4.jpeg?auth=b30d490544a81e1e87afa39edab3f99996a8184554ebef721df66787affb7912&smart=true&width=1280&height=849"
+  },
+  {
+    "title": "Fátima Herrera hace historia en el boxeo mexicano: conquistó tres medallas en la Copa Mundial 2026",
+    "summary": "La pugilista potosina firmó una temporada histórica al subir al podio en las tres etapas del circuito internacional y convertirse en la primera mexicana en conseguirlo",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/deportes/2026/12/23/fatima-herrera-hace-historia-en-el-boxeo-mexicano-conquisto-tres-medallas-en-la-copa-mundial-2026/",
+    "category": "Deportes",
+    "date": "2026-12-23 10:14",
+    "image": "https://www.infobae.com/resizer/v2/2UJSJHQKY5GWBDBBIPZQKZBZDQ.jpeg?auth=14930ef263b9ff838225ad49071c060113bec4d8e3d30281365fc5bd78d18429&smart=true&width=1280&height=852"
+  },
+  {
+    "title": "Receta de buñuelos caseros fáciles: El secreto para que queden crujientes en Navidad",
+    "summary": "Con harina de trigo, huevo, azúcar y canela puedes preparar uno de los postres más representativos de las fiestas decembrinas en México. La clave está en el reposo de la masa y la temperatura del aceite.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/bistronomie/receta-bunuelos-caseros-faciles-secreto-queden-crujientes-navidad-20261223-850443.html",
+    "category": "Economía",
+    "date": "2026-12-23 10:13",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/23/6b2bf2efd50c6.png"
+  },
+  {
+    "title": "Fiscal pide frenar la vinculación a proceso del escritor Sergio Rodríguez, acusado de apología del delito",
+    "summary": "La Fiscalía de Jalisco también trabaja en devolver los ejemplares y demás materiales editoriales asegurados al escritor Sergio Jesús Rodríguez.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/23/fiscalia-pide-frenar-la-vinculacion-a-proceso-del-escritor-sergio-rodriguez-acusado-de-apologia-del-delito/",
+    "category": "Seguridad",
+    "date": "2026-12-23 10:11",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/5EO5qLHfw-otQ4Qw_dLeH-ZWnTo=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/AJ5THFMY75EE7OGWYDLQ4G4PZQ.jpg"
+  },
+  {
+    "title": "Detienen a expareja de Livia Brito por robo a casas en CDMX",
+    "summary": "CIUDAD DE MÉXICO.— En horas recientes el nombre de Livia Brito se convirtió en tema de conversación en redes sociales, esto a partir del reporte de un periodista de nota roja, quien informó sobre la detención de la expareja sentimental de la actriz. Posteriormente, la SSC de la Ciudad de México no solo confirmó la […]",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/espectaculos/farandula/2026/12/23/detienen-a-presunto-exnovio-de-livia-brito-mariano-martinez-por-robo-a-casas-en-cdmx.html",
+    "category": "Tecnología",
+    "date": "2026-12-23 10:11",
+    "image": ""
+  },
+  {
+    "title": "El actor Mauricio Martínez respalda a Mane de la Parra ante acusaciones contra su padre: “Ningún lazo de sangre debe estar por encima de las víctimas”",
+    "summary": "El actor mexicano reaccionó al posicionamiento del cantante sobre los señalamientos contra su padre y compartió un mensaje de solidaridad desde su experiencia como sobreviviente",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/el-actor-mauricio-martinez-respalda-a-mane-de-la-parra-ante-acusaciones-contra-su-padre-ningun-lazo-de-sangre-debe-estar-por-encima-de-las-victimas/",
+    "category": "Cultura",
+    "date": "2026-12-23 10:10",
+    "image": "https://www.infobae.com/resizer/v2/4IXDFQ3NCNFS5NYBMJGMXXVRWE.jpg?auth=656022ca603139621c4d6f1adb4ae966c2b5b3f6a16c1916cadb0ec7187b4b30&smart=true&width=3840&height=2160"
+  },
+  {
+    "title": "Cruz Azul y América Femenil: los eternos subcampeones que rompieron su mala racha de perder finales y fueron bicampeones en 2026",
+    "summary": "La Máquina había acumulado 12 subcampeonatos en la Liga MX antes de acabar con esa racha, mientras las Águilas consiguieron su segundo campeonato consecutivo",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/deportes/2026/12/23/cruz-azul-y-america-femenil-los-eternos-subcampeones-que-rompieron-su-mala-racha-de-perder-finales-y-fueron-bicampeones-en-2026/",
+    "category": "Deportes",
+    "date": "2026-12-23 10:09",
+    "image": "https://www.infobae.com/resizer/v2/L67NQ46XG5EWXLEZ5U4N5LLATA.png?auth=8d6e43befe826ced6890c41c46fc13e04efe6e5f711e1e510e043b4b5f6ac696&smart=true&width=1672&height=941"
+  },
+  {
+    "title": "Presionan por romería navideña en la Alameda",
+    "summary": "Comerciantes mantienen cerrada avenida Hidalgo para exigir que les permitan instalarse en el lugar como ocurrió el año pasado; piden, además, que no los junten con otras organizaciones",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/presionan-por-romeria-navidena-en-la-alameda/",
+    "category": "Estados",
+    "date": "2026-12-23 10:05",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/CFYG2FIE7JH3XEVE43AE2JWDGQ.jpg?auth=a065d4ae4f7e5e525a78b9d2122b5a061e9b5d7716664f8280c512eedac7afeb&smart=true&width=500"
+  },
+  {
+    "title": "Sheinbaum reitera respaldo a Cuba ante ejercicios militares de EU; señala a la derecha por falta de humanismo",
+    "summary": "La Presidenta recordó que México no está de acuerdo con que no llegue energía ni alimentación a la isla",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-reitera-respaldo-a-cuba-ante-ejercicios-militares-de-eu-senala-a-la-derecha-por-falta-de-humanismo/",
+    "category": "Nación",
+    "date": "2026-12-23 10:01",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/A4H4WQTLUNDX7HD2Y4YT4H2DUU.jpg?auth=8064ded30405e99fda1eeaefc4be39a7cb961f2ed90db5b6bf9badb5082fbebb&smart=true&width=500"
+  },
+  {
+    "title": "Artesanos mexicanos podrán registrar sus obras en el Atlas del Arte Textil para protegerlas del plagio",
+    "summary": "La plataforma digital reunirá técnicas, materiales y fotografías aportadas por comunidades creadoras para una consulta pública especializada nacional",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/artesanos-mexicanos-podran-registrar-sus-obras-en-el-atlas-del-arte-textil-para-protegerlas-del-plagio/",
+    "category": "Tecnología",
+    "date": "2026-12-23 10:01",
+    "image": "https://www.infobae.com/resizer/v2/J6NSIM2XAJFIPLHCA27CWCMIWQ.jpg?auth=6b583ac6a21a79e00a033549ecdba93eb7117dab927a9a761c5c08aa49954774&smart=true&width=1920&height=1080"
+  },
+  {
+    "title": "Exportaciones de equipo eléctrico y electrónico de México crecieron 119.9% en noviembre",
+    "summary": "Chihuahua y Jalisco concentraron 82.5% de las exportaciones de la industria electrónica mexicana en el tercer trimestre de 2026 y explicaron alrededor de 91% de su crecimiento anual, según el Inegi.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/tecnologia/exportaciones-equipo-electrico-electronico-mexico-crecieron-119-9-noviembre-20261223-850433.html",
+    "category": "Estados",
+    "date": "2026-12-23 10:00",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/06/17/68510d414c8a7.jpeg"
+  },
+  {
+    "title": "¿Habrá \"tormenta negra\" en México esta Navidad? Esto pronostica el SMN del 23 al 25 de diciembre",
+    "summary": "Seguramente has visto titulares en internet anunciando que se acerca una \" tormenta negra \" al país , la cual azotará a México durante los festejos navideños. Sin embargo, dicho término no forma parte de los tipos de alertas del Servicios Meteorológico Nacional. Como explica Meteored , la expresión, que se popularizó en redes sociales en 2025, pertenece al…",
+    "source": "Xataka México",
+    "url": "https://www.xataka.com.mx/ecologia-y-naturaleza/habra-tormenta-negra-mexico-esta-navidad-esto-pronostica-smn-23-al-25-diciembre",
+    "category": "Medio Ambiente",
+    "date": "2026-12-23 10:00",
+    "image": ""
+  },
+  {
+    "title": "Desde grabaciones en Morelos hasta referencias al Cártel de Sinaloa: así construyó Clint Eastwood una relación de décadas con México",
+    "summary": "El cineasta filmó en tierras mexicanas, colaboró con Gabriel Figueroa y protagonizó una cinta inspirada en un caso real de narcotráfico",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/desde-grabaciones-multitudinarias-en-morelos-hasta-referencias-al-cartel-de-sinaloa-asi-construyo-clint-eastwood-una-relacion-de-decadas-con-mexico/",
+    "category": "Seguridad",
+    "date": "2026-12-23 09:58",
+    "image": "https://www.infobae.com/resizer/v2/STIKEQXNORHDNBHIYIQ474IAM4.png?auth=b26b966122b985c871788102034ffd5783e037c54644dc2ba4db2770478d7b57&smart=true&width=1920&height=1080"
+  },
+  {
+    "title": "Exhiben a hombre que arrojaba agua contaminada en canal de Zapopan desde una camioneta: uno de los implicados fue detenido",
+    "summary": "En redes sociales fue compartido un video en el que se observa a los tripulantes del vehículo arrojando agua contaminada",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/exhiben-a-hombre-que-arrojaba-agua-contaminada-en-canal-de-zapopan-desde-una-camioneta-uno-de-los-implicados-fue-detenido/",
+    "category": "Tecnología",
+    "date": "2026-12-23 09:58",
+    "image": "https://www.infobae.com/resizer/v2/MUB32E77UVAIVJSTCMDQPYJQVI.jpg?auth=bc211a732093c9af5674b51c305d78c4520944e1cbe994fc2b355545b19118ea&smart=true&width=1920&height=1080"
+  },
+  {
+    "title": "El abuso sexual infantil es deleznable: Sheinbaum buscará a Ximena Santaolalla y a mujeres que denunciaron a Manelick de la Parra",
+    "summary": "La presidenta indicó que ha dialogado con la FGR y la Secretaría de las Mujeres para apoyar a todas las víctimas de abuso sexual",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/el-abuso-sexual-infantil-es-deleznable-sheinbaum-buscara-a-ximena-santaolalla-y-a-mujeres-que-denunciaron-a-manelick-de-la-parra/",
+    "category": "Nación",
+    "date": "2026-12-23 09:56",
+    "image": "https://www.infobae.com/resizer/v2/4PVR6KZUCZHB7E7PNLNZNWIRFY.jpg?auth=4d501954aba9906996b7864f27c2b5bcd2fe80d81331a22273ce133e9aacc91d&smart=true&width=1908&height=1080"
+  },
+  {
+    "title": "Relaciones Exteriores revisará caso del joven de Tlaxcala reclutado por Rusia para participar en la guerra contra Ucrania, afirma Sheinbaum",
+    "summary": "La mandataria nacional confirmó que hasta el momento hay 79 denuncias de familias que acusan que sus hijos fueron reclutados para la guerra en Rusia",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/relaciones-exteriores-revisara-caso-del-joven-de-tlaxcala-reclutado-por-rusia-para-participar-en-la-guerra-contra-ucrania-afirma-sheinbaum/",
+    "category": "Estados",
+    "date": "2026-12-23 09:53",
+    "image": "https://www.infobae.com/resizer/v2/KSGZKBDX7FC5VKACXUUMZVGIQU.jpg?auth=9cbc7904c5138e4f33f826bd54973913c9c2fc0ed3e445b090ed32f9e89c10e2&smart=true&width=955&height=573"
+  },
+  {
+    "title": "Así estará el clima hoy en CDMX; pronostican ambiente caluroso",
+    "summary": "La dependencia emitió un pronóstico de tiempo severo por vientos con rachas fuertes en toda la capital",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/metropoli/asi-estara-el-clima-hoy-en-cdmx-pronostican-ambiente-caluroso-2/",
+    "category": "Medio Ambiente",
+    "date": "2026-12-23 09:51",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/FY6BRN4YH5CKNEOE7TE2NF2VYA.jpg?auth=cec6b70ffaea1eee26a180c04767810a698dcbc65883a52fe8462d580f820e4a&smart=true&width=500"
+  },
+  {
+    "title": "Claudia Sheinbaum respalda a mujeres que acusan de abuso sexual al escritor Manelick de la Parra",
+    "summary": "MÉXICO.- Este miércoles la presidenta de México, Claudia Sheinbaum, anunció que buscará contactar a las tres mujeres que denunciaron públicamente presuntos abusos sexuales durante su infancia por parte del escritor y empresario editorial mexicano Manelick de la Parra Vargas, a quiénes ofreció acompañamiento si deciden presentar una denuncia penal. “El abuso…",
+    "source": "Diario de Yucatán",
+    "url": "https://www.yucatan.com.mx/mexico/2026/12/23/claudia-sheinbaum-respalda-a-mujeres-que-acusan-de-abuso-sexual-al-escritor-manelick-de-la-parra.html",
+    "category": "Estados",
+    "date": "2026-12-23 09:46",
+    "image": ""
+  },
+  {
+    "title": "A un año de accidente en Tren Interoceánico, Sheinbaum prevé apertura a mitad de 2027, avanzan revisiones en seguridad",
+    "summary": "El tramo que conecta Oaxaca y Chiapas concluirá obras este año para someterse de inmediato a la misma revisión técnica internacional",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/a-un-ano-de-accidente-en-tren-interoceanico-sheinbaum-preve-apertura-a-mitad-de-2027-avanzan-revisiones-en-seguridad/",
+    "category": "Estados",
+    "date": "2026-12-23 09:37",
+    "image": "https://www.infobae.com/resizer/v2/ZUT7AXU3RBFCNMQDFCHHK4IGCM.jpg?auth=801d9773ea56700f41629b04aec779b50ef53e3b9829f088ad2abad7c5860a71&smart=true&width=1920&height=1080"
+  },
+  {
+    "title": "Exportaciones mexicanas crecen 44.3% en noviembre, su mayor alza desde mayo de 2021",
+    "summary": "Las exportaciones de productos de México crecieron a una tasa interanual de 44.3% en noviembre, a 81,321.3 millones de dólares, su mayor alza desde mayo de 2021, informó este miércoles el Instituto Nacional de Estadística y Geografía (INEGI).",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/empresas/exportaciones-mexicanas-crecen-44-3-noviembre-mayor-alza-mayo-20261223-850441.html",
+    "category": "Economía",
+    "date": "2026-12-23 09:36",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/09/28/6abae5daa1842.webp"
+  },
+  {
+    "title": "Dólar supera nuevamente los 20 pesos ante disparo de inflación en primera quincena de diciembre",
+    "summary": "La Bolsa Mexicana de Valores inició las operaciones con un avance de 0.2%. El S&P/BMV IPC registró un puntaje de 70,810.57 en las primeras operaciones del día.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/12/23/dolar-supera-nuevamente-los-20-pesos-ante-disparo-de-inflacion-en-primera-quincena-de-diciembre",
+    "category": "Economía",
+    "date": "2026-12-23 09:33",
+    "image": "https://cdn-3.expansion.mx/dims4/default/ec49e08/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F0c%2F07%2F310e4379413f97efab321ccb6a46%2Ftipo-de-cambio-peso-dolar.jpeg"
+  },
+  {
+    "title": "Claudia Sheinbaum analiza nueva reforma dentro del Poder Judicial: justicia familiar entre los pendientes para 2027",
+    "summary": "El Tribunal de Disciplina reportó 79 sanciones en su primer año, mientras diputados retiraron en diciembre un dictamen sobre divorcios y adopciones para revisarlo antes de volver a debatirlo",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/a-un-ano-del-nuevo-poder-judicial-analizan-nuevos-cambios-confirma-sheinbaum-justicia-familiar-entre-los-pendientes-para-2027/",
+    "category": "Nación",
+    "date": "2026-12-23 09:33",
+    "image": "https://www.infobae.com/resizer/v2/QFAFOBNRURBU7CT24Y4AFTYBVE.png?auth=588362f9d6771f134435eb2c921b2c8b516c44458adf3f2c379688c6d42eecdd&smart=true&width=3600&height=2025"
+  },
+  {
+    "title": "Con respaldo de Claudia Sheinbaum, Mara Lezama pone en operación la totalidad de los carriles del histórico Distribuidor Vial Kukulcán",
+    "summary": "Con la apertura del carril que va del Aeropuerto Internacional de Cancún hacia el centro de la ciudad, quedan habilitados ambos sentidos de circulación.La obra, construida con una inversión federal de 484 millones de pesos, beneficiará a más de un millón 320 mil habitantes y a 20 millones de turistas al año.Con 1.92 kilómetros de longitud, esta…",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/respaldo-claudia-sheinbaum-mara-lezama-pone-operacion-totalidad-carriles-historico-distribuidor-vial-kukulcan-20261223-850440.html",
+    "category": "Economía",
+    "date": "2026-12-23 09:28",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/23/6b2be89b193f9.jpeg"
+  },
+  {
+    "title": "María Isabel salió con su exnovio y luego fue hallada muerta atrás de un panteón en San José del Progreso, Oaxaca",
+    "summary": "La joven de 19 años fue hallada con golpes y sin ropa en San José La Garzona",
+    "source": "Infobae México",
+    "url": "https://www.infobae.com/mexico/2026/12/23/maria-isabel-salio-con-su-exnovio-y-luego-fue-hallada-muerta-atras-de-un-panteon-en-san-jose-del-progreso-oaxaca/",
+    "category": "Estados",
+    "date": "2026-12-23 09:26",
+    "image": "https://www.infobae.com/resizer/v2/7KNOJVJJTFASPFZ7CAUMKVPCKU.png?auth=6713601dc9fcd762f18e358d08372c62218c4b1956a389a96f50ce4e0b2cb67b&smart=true&width=2752&height=1536"
+  },
+  {
+    "title": "Fiscalía de Jalisco solicitará sobreseimiento proceso contra escritor",
+    "summary": "Mientras tanto, Marco Alexander “N”, presunto feminicida, seguirá enfrentando su proceso penal",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/cultura/fiscalia-de-jalisco-solicitara-sobreseer-proceso-contra-escritor/",
+    "category": "Seguridad",
+    "date": "2026-12-23 09:15",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/DSWKLPRYBVBJXOL7DCPFDJSVYQ.jpg?auth=1c79c75c65ef89cfbaf50555f18e16320ed1f3487ab205edff34277441861ecf&smart=true&width=500"
+  },
+  {
+    "title": "Sheinbaum descarta peticiones en seguridad por parte de EU ante acuerdo comercial; evita dar detalles",
+    "summary": "La Presidenta pidió esperar a lograr el acuerdo antes de compartir más detalles de la negociación",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-descarta-peticiones-en-seguridad-por-parte-de-eu-ante-acuerdo-comercial-evita-dar-detalles/",
+    "category": "Nación",
+    "date": "2026-12-23 09:15",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/KURBBPN3H5AOFG7LTLY2MEK5ZI.jpg?auth=f69f283733d8d5cbee695b5ed076970dc6307b1df43a59c48963dd80258a706a&smart=true&width=500"
+  },
+  {
+    "title": "Festival de Luces: la Navidad ilumina las calles de Zacatecas",
+    "summary": "Recorre su centro histórico Patrimonio de la Humanidad para ver la de decoración navideña, probar su gastronomía y acudir a sus presentaciones culturales",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/destinos/decoraciones-navidenas-en-el-festival-de-luces-de-zacatecas/",
+    "category": "Estados",
+    "date": "2026-12-23 09:11",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/EVM6T4WK4NGAFNN24WUTTSFAII.jpeg?auth=c1f8dcc8c7f4acf01c2d86fb2ed02c8a1b2d16e311933d3ffc56b9822ef6fb18&smart=true&width=500"
+  },
+  {
+    "title": "Mucha gente usa musgo para adornar su nacimiento, pero su extracción ilegal afecta a los bosques de México",
+    "summary": "Durante la temporada navideña, muchos mexicanos utilizan musgo para adornar sus nacimientos sin saber que la extracción de esta planta se considera ilegal en México. Y es que, según la Procuraduría Federal de Protección al Ambiente , esta práctica afecta al equilibrio de los ecosistemas forestales del país. La dependencia es clara al respecto de las…",
+    "source": "Xataka México",
+    "url": "https://www.xataka.com.mx/ecologia-y-naturaleza/mucha-gente-usa-musgo-para-adornar-su-nacimiento-su-extraccion-ilegal-afecta-a-bosques-mexico",
+    "category": "Tecnología",
+    "date": "2026-12-23 09:02",
+    "image": ""
+  },
+  {
+    "title": "Empresas chinas podrían impulsar la demanda de espacios industriales en México",
+    "summary": "El acercamiento entre ambos gobiernos contempla la posibilidad de trasladar producción al país, en un mercado donde la absorción bruta creció 12% durante los primeros 11 meses del 2026",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/econohabitat/empresas-chinas-impulsar-demanda-espacios-industriales-mexico-20261223-850360.html",
+    "category": "Economía",
+    "date": "2026-12-23 09:00",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2014/06/25/66e4b2aa72321.jpeg"
+  },
+  {
+    "title": "¿Airbnb presiona los precios de la vivienda en CDMX?",
+    "summary": "El efecto es mayor en las zonas con más alojamientos temporales y puede desplazar la demanda hacia áreas con costos más accesibles",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/econohabitat/airbnb-presiona-precios-vivienda-cdmx-20261223-850242.html",
+    "category": "Estados",
+    "date": "2026-12-23 09:00",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/10/04/67001d51de9ab.png"
+  },
+  {
+    "title": "Inflación en México, el ‘grinch’ de Navidad: Se dispara a 4.68% en diciembre por jitomate carísimo",
+    "summary": "El índice de precios al consumidor subió 1.02% con respecto a la quincena anterior, y se ubicó arriba del 4%.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/economia/2026/12/23/inflacion-en-mexico-el-grinch-de-navidad-se-dispara-a-468-en-diciembre-por-jitomate-carisimo/",
+    "category": "Economía",
+    "date": "2026-12-23 08:57",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/JUNAmNHyZnQL9qCpa6nHAetQ8TY=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/C7TSWY2G3VGGZNJKGW4ILJUIKE.png"
+  },
+  {
+    "title": "Sheinbaum envía mensaje de Navidad a los mexicanos: ¿Qué dijo sobre las fiestas decembrinas?",
+    "summary": "Claudia Sheinbaum deseó amor, felicidad y fraternidad a las familias mexicanas; confirmó que pasará Nochebuena y Navidad en Palacio Nacional.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/sheinbaum-envia-mensaje-navidad-mexicanos-dijo-sobre-fiestas-decembrinas-20261223-850431.html",
+    "category": "Economía",
+    "date": "2026-12-23 08:57",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/07/6b164c7fe1ba0.jpeg"
+  },
+  {
+    "title": "‘Abuso infantil es deleznable’: Sheinbaum reacciona a acusaciones contra el escritor Manelick de la Parra",
+    "summary": "Sheinbaum reconoció la valentía de Alondra de la Parra por respaldar a las mujeres que denunciaron presuntos abusos sexuales por parte de su padre.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/23/conferencia-claudia-sheinbaum-23-de-diciembre-de-2026-ultimas-noticias-en-vivo/",
+    "category": "Economía",
+    "date": "2026-12-23 08:56",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/gyeg2HXnkB0qKyjSTaWS_Ck7vMU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/HPHKET6PZZG6BA42BAY4CBVRFM.png"
+  },
+  {
+    "title": "Sheinbaum ofrece apoyo a mujeres que señalaron a Manelick de la Parra por abuso sexual infantil",
+    "summary": "La presidenta Claudia Sheinbaum expresó su respaldo a las tres mujeres que señalaron públicamente al escritor y empresario Manelick de la Parra Vargas por presuntos abusos sexuales durante su infancia y adolescencia.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/sheinbaum-ofrece-apoyo-mujeres-senalaron-manelick-parra-abuso-sexual-infantil-20261223-850432.html",
+    "category": "Economía",
+    "date": "2026-12-23 08:56",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/23/6b2be0f30b61f.png"
+  },
+  {
+    "title": "Desaparición de Paola Santoy: Familia señala a Fiscalía de NL por omisiones y pide investigar a pareja",
+    "summary": "La familia de Paola Santoy, fotógrafa desaparecida en Nuevo León, señaló que agentes de la Fiscalía cuestionaron la estabilidad emocional de la víctima y tomaron la versión de la pareja.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/estados/2026/12/23/desaparicion-de-paola-santoy-familia-senala-a-fiscalia-de-nl-por-omisiones-y-pide-investigar-a-pareja/",
+    "category": "Seguridad",
+    "date": "2026-12-23 08:48",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/hXEpw8BBnq-5b6--SGQ3KakTDik=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/LIEUGAYPMVBYDJJ73I25HX6BEY.png"
+  },
+  {
+    "title": "Tamaulipas se consolida en 2026 como uno de los motores del crecimiento económico de México",
+    "summary": "Tamaulipas llega al cierre de 2026 entre las entidades con mayor dinamismo económico del país, con diez trimestres consecutivos de crecimiento y una expansión de 4.7 por ciento en el primer semestre, que lo ubicó en el tercer lugar nacional.El gobierno de Américo Villarreal Anaya impulsa una estrategia de desarrollo económico orientada a fortalecer la…",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/tamaulipas-consolida-2026-motores-crecimiento-economico-mexico-20261223-850428.html",
+    "category": "Estados",
+    "date": "2026-12-23 08:47",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/23/6b2bde72c647c.jpeg"
+  },
+  {
+    "title": "Peso mexicano cae frente al dólar mientras mercados digieren datos de inflación en México y EU",
+    "summary": "El peso mexicano se depreciaba el miércoles ante un fortalecimiento global del dólar, mientras los inversionistas evaluaban una serie de datos económicos clave de México y Estados Unidos, entre los últimos que se publicarán este año.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/mercados/peso-mexicano-cae-frente-dolar-mercados-digieren-datos-inflacion-mexico-eu-20261223-850427.html",
+    "category": "Economía",
+    "date": "2026-12-23 08:24",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/30/6b0e115511a7a.png"
+  },
+  {
+    "title": "Cultura presenta Atlas del Arte Textil de México; identifica 144 técnicas artesanales en 29 estados",
+    "summary": "La Secretaría de Cultura presentó el Atlas del Arte Textil de México, una plataforma digital de registro colaborativo que busca documentar, preservar y visibilizar la diversidad de técnicas textiles que existen en el país, así como avanzar en la construcción de un Inventario Textil Nacional.",
+    "source": "El Economista",
+    "url": "https://www.eleconomista.com.mx/politica/cultura-presenta-atlas-arte-textil-mexico-identifica-144-tecnicas-artesanales-29-estados-20261223-850425.html",
+    "category": "Tecnología",
+    "date": "2026-12-23 08:07",
+    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/23/6b2bd5a35ef80.png"
+  },
+  {
+    "title": "Taiwán duda del plan de México para declarar envíos de chips; podría no cumplir las normas de EU",
+    "summary": "Una nueva propuesta de México indica que se deben registrar las piezas y chips como importaciones estadounidenses procedentes de Taiwán, incluso si llegan en equipos ensamblados.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/mundo/2026/12/23/taiwan-duda-del-plan-de-mexico-para-declarar-envios-de-chips-podria-no-cumplir-las-normas-de-eu/",
+    "category": "Economía",
+    "date": "2026-12-23 07:39",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/iRSb3erKB45ZMcwLKq1xY6-87xI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/LQPCA7IY2NDKBPBFKNCPXTDVRE.jpeg"
+  },
+  {
+    "title": "Washington cierra el año con la puerta entreabierta para México",
+    "summary": "La Oficina del Representante Comercial (USTR) determinó el 11 de diciembre que las prácticas de México en materia de “exceso de capacidad estructural” en la manufactura son irrazonables, restringen el comercio estadounidense y, por lo tanto, son sancionables bajo la Sección 301.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/23/washington-cierra-el-ano-con-la-puerta-entreabierta-para-mexico/",
+    "category": "Economía",
+    "date": "2026-12-23 07:14",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/xDzfMVGX4PUAldy3cbKYyi3Y_OU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/PJEQJ4N4TFBNRP3JYLT3JVDDSM.jpg"
+  },
+  {
+    "title": "México y Francia, una mirada compartida",
+    "summary": "El pasado 17 de diciembre, en la Residencia Oficial de México en Francia, concluimos las actividades conmemorativas del bicentenario con una mesa redonda en la que participaron la embajadora de Francia en México, Delphine Borione, y los embajadores Carlos de Icaza y Daniel Parfait.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/23/mexico-y-francia-una-mirada-compartida/",
+    "category": "Economía",
+    "date": "2026-12-23 07:07",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/n1s-BeWE5lSZad0FEg-XW8Y20P4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/7IW4KBRFMVDZTNYUUY6EU6757E.jpg"
+  },
+  {
+    "title": "Crecer exige algo más que vender: entender hacia dónde va el consumidor",
+    "summary": "El consumidor mexicano no necesariamente toma las mismas decisiones que el colombiano, el peruano o el ecuatoriano. Sus prioridades, su capacidad de compra, sus expectativas y la manera en que se relaciona con las marcas pueden ser muy diferentes.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/opinion/colaborador-invitado/2026/12/23/crecer-exige-algo-mas-que-vender-entender-hacia-donde-va-el-consumidor/",
+    "category": "Economía",
+    "date": "2026-12-23 06:56",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/0mnwvbd5MJZJk-FsCRcU1ttCJSM=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/QFBN7W3GMRCX3MPRNWARKEI6J4.jpg"
+  },
+  {
+    "title": "El jitomate y el transporte aéreo disparan la inflación a 4.68% en la primera quincena de diciembre",
+    "summary": "Los precios subieron 1.02% en los primeros 15 días de diciembre, el mayor incremento desde enero de 2017, y llevaron a la inflación anual nuevamente por encima del umbral de 4% que tiene por objetivo Banxico.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/12/23/inflacion-mexico-se-dispara-diciembre-jitomate-y-vuelos",
+    "category": "Economía",
+    "date": "2026-12-23 06:54",
+    "image": "https://cdn-3.expansion.mx/dims4/default/394216f/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F8c%2F46%2F1b45b618422989ff89d20279a987%2Falza-en-el-precio-del-jitomate-diciembre.jpeg"
+  },
+  {
+    "title": "Seguridad energética e interdependencia: el precio geopolítico del gas barato",
+    "summary": "México obtiene 75% del gas natural que consume de Estados Unidos. La dependencia reduce costos, pero también expone a la industria a tensiones comerciales y riesgos de suministros.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/opinion/2026/12/23/seguridad-energetica-e-interdependencia-el-precio-geopolitico-del-gas-barato",
+    "category": "Economía",
+    "date": "2026-12-23 06:10",
+    "image": "https://cdn-3.expansion.mx/dims4/default/8e6e9fb/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F28%2F14%2Fabb070fd4e2599b0ca0e6d1da89d%2Fmexico-depende-70-del-gas-de-eu-y-casi-no-tiene-reservas-propias-el-riesgo-que-puede-dejar-al-pais-sin-luz.jpg"
+  },
+  {
+    "title": "México 2027: el reto de recuperar la capacidad de construir el futuro",
+    "summary": "La estrategia económica de México para 2027 debe fortalecer la industria, atraer inversión productiva y reducir las desigualdades regionales.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/opinion/clemente-ruiz-duran1/2026/12/23/mexico-2027-el-reto-de-recuperar-la-capacidad-de-construir-el-futuro/",
+    "category": "Economía",
+    "date": "2026-12-23 06:00",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/B53NOZi0WwPqqCz6QwjbKHsyR1g=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/UF67EWALENB6XOIIW6HT22MZWQ.jpeg"
+  },
+  {
+    "title": "Los seguros de gastos médicos seguirán elevados por IVA y tipo de cambio en 2027",
+    "summary": "La inflación médica en México supera el doble dígito desde 2023 y seguirá así el próximo año, de acuerdo con la firma WTW; pese a la reforma a gastos médicos mayores, las pólizas en el país se mantendrán altas.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/12/23/contratar-seguro-gastos-medicos-seguira-caro-2027-dolar",
+    "category": "Salud",
+    "date": "2026-12-23 05:55",
+    "image": "https://cdn-3.expansion.mx/dims4/default/f0f7c91/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fdf%2Fce%2F0e9f2d384dd3b491da30aefb92b6%2Fseguros-de-gastos-medicos-inflacion-medica.jpg"
+  },
+  {
+    "title": "México, la IA y Coatlicue un año después",
+    "summary": "A un año de su anuncio, Coatlicue sigue sin avances públicos claros y México permanece rezagado en investigación y desarrollo de IA.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/opinion/leon-palafox1/2026/12/23/mexico-la-ia-y-coatlicue-un-ano-despues/",
+    "category": "Ciencia",
+    "date": "2026-12-23 05:00",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/GtoelwLErTC9lao3V6rxzz4Y0nA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/44J4KBINIFGZDA77OFOJSSLEJU.jpg"
+  },
+  {
+    "title": "Taddei sigue en México, afirma la mandataria",
+    "summary": "La presidenta Claudia Sheinbaum aseguró que la ex consejera presidenta del INE, Guadalupe Taddei, no ha salido del país, al responder una pregunta sobre la posibilidad de que la ex funcionaria hubiera abandonado territorio mexicano. El tema se planteó durante la mañanera de ayer, en la que estuvo presente el titular del Instituto Nacional de Migración,…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/politica/005n2pol?partner=rss",
+    "category": "Nación",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "Deceso de paisano bajo custodia del ICE es “muy indignante”: Sheinbaum",
+    "summary": "La muerte de Ricardo Rojas-Morales, mexicano de 37 años que estaba bajo custodia del Servicio de Inmigración y Control de Aduanas (ICE) de Estados Unidos, es “muy indignante”, afirmó ayer la presidenta Claudia Sheinbaum Pardo, quien aseguró que ahora hay más fallecimientos de connacionales en esas circunstancias que en administraciones anteriores, y que la…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/politica/008n1pol?partner=rss",
+    "category": "Nación",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "Retienen a 20 taxistas en Coatepec Harinas; los ligan con criminales",
+    "summary": "Coatepec Harinas, Méx. El intento de secuestro del hijo de un comerciante de este municipio del sur del estado de México desató la ira de los pobladores de las comunidades de Teocotitla y Piedras Anchas, que desde anoche retuvieron a una veintena de taxistas a quienes acusan de colaborar con el grupo delictivo La familia michoacana como halcones…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/estados/025n1est?partner=rss",
+    "category": "Seguridad",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "Denuncia la Profepa ante la FGR daños a humedal en BC",
+    "summary": "La Procuraduría Federal de Protección al Ambiente (Profepa) presentó una denuncia penal ante la Fiscalía General de la República (FGR) contra los posibles responsables por afectaciones al humedal costero conocido como La Lagunita, en Ensenada, Baja California, luego de detectarse presuntos movimientos de tierra con maquinaria pesada para modificar la salida…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/estados/026n3est?partner=rss",
+    "category": "Seguridad",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "La diputada ultraderechista Cayetana Álvarez presidirá el Congreso español",
+    "summary": "Madrid. Cayetana Álvarez de Toledo, la diputada ultraderechista que piensa que América Latina sólo debe gratitud a España porque ayudó a “derrocar la tiranía del canibalismo hace 500 años”, o porque construyó “universidades en el páramo y hospitales en la selva”, será la futura presidenta del Congreso de los Diputados. Eso significa que será la tercera…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/mundo/022n1mun?partner=rss",
+    "category": "Política",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "Tlaxcala: supervisa la Presidenta el IMSS-Bienestar y construcción de plantel del IPN",
+    "summary": "Apetatitlán, Tlax., La presidenta Claudia Sheinbaum Pardo sostuvo ayer en el estado de Tlaxcala reuniones privadas de trabajo sobre el funcionamiento y avances del IMSS-Bienestar y el Sistema Universal de Salud (SUS); además, supervisó los trabajos de construcción de la Unidad Profesional Interdisciplinaria de Ingeniería (UPIIT) del Instituto Politécnico…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/politica/014n1pol?partner=rss",
+    "category": "Salud",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "Afinan las estructuras de certeza del PREP",
+    "summary": "Considerado un elemento para dar certidumbre la noche de la elección –pues el sistema electoral mexicano ofrece cifras definitivas tres días después de la votación–, el Programa de Resultados Electorales Preliminares (PREP), junto con los conteos rápidos, volverá a ser protagonista el próximo domingo 6 de junio de 2027.",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/politica/005n4pol?partner=rss",
+    "category": "Política",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "Condena unánime a la criminalización del escritor",
+    "summary": "Guadalajara, Jal., Una reacción unánime de condena y cuestionamientos hacia la Fiscalía de Jalisco y la jueza Norma Angélica Lomelí Barajas ha provocado en el gremio literario y universitario la detención y vinculación a proceso del escritor Sergio Jesús Rodríguez Méndez, comenzando por la Feria Internacional del Libro (FIL) de Guadalajara, que expresó su…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/politica/010n2pol?partner=rss",
+    "category": "Seguridad",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "Inhabilita la Defensa 15 depósitos de precursores de Los Mayos en Sinaloa",
+    "summary": "La Secretaría de la Defensa Nacional informó ayer que, durante la última semana localizó e inhabilitó en Sinaloa 15 áreas de concentración de precursores químicos utilizados para elaborar drogas sintéticas, presuntamente vinculadas con la facción de Los Mayos, del cártel de Sinaloa. La propia dependencia valuó en más de 411.7 millones de pesos el material…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/politica/012n1pol?partner=rss",
+    "category": "Seguridad",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "Enrique Galván Ochoa: Dinero",
+    "summary": "Aunque las bolsas de valores que operan en México alcanzaron máximos históricos, los inversionistas extranjeros retiraron 278 millones de dólares en noviembre, lo que sumó seis meses consecutivos de salidas. En lo que va de 2026, los retiros sumaron mil 83 millones de dólares. En contrapartida, los inversionistas compraron bonos del gobierno mexicano por…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/opinion/006o1eco?partner=rss",
+    "category": "Política",
+    "date": "2026-12-23 04:35",
+    "image": "",
+    "title_en": "Enrique Galvan Ochoa: Money"
+  },
+  {
+    "title": "Plantean diputados trato fiscal especial a gaseras y distribuidoras de autos",
+    "summary": "La Comisión de Hacienda de la Cámara de Diputados propuso a las secretarías de Hacienda y de Economía instalar una mesa técnica con gaseras y distribuidoras de automóviles, que pretenden que también se les aplique la exención de los límites de deducción del impuesto sobre la renta (ISR), como lo aprobó el Congreso en noviembre pasado para la industria…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/economia/020n1eco?partner=rss",
+    "category": "Economía",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "Entregó Fonacot $71.9 mil mdp en créditos entre enero y noviembre",
+    "summary": "El Instituto del Fondo Nacional para el Consumo de los Trabajadores (Fonacot) otorgó, de enero a noviembre de este año, 71 mil 932 millones de pesos en financiamiento mediante el otorgamiento de 2 millones 419 mil 537 créditos a trabajadores del sector formal. Lo anterior, informó a través de un comunicado, representa un crecimiento de 17.85 por ciento en…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/politica/012n3pol?partner=rss",
+    "category": "Nación",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "Juan Becerra Acosta: “Una Presidenta ante el mundo, una oposición ante sus fantasmas”",
+    "summary": "Parte de la oposición mexicana convirtió en su discurso la llegada de Donald Trump a la Casa Blanca en una especie de cuenta regresiva para el gobierno de Claudia Sheinbaum. Aseguraban que la Presidenta sería rebasada, que México terminaría sometido a los caprichos de Washington y que la economía pagaría inevitablemente las consecuencias. Algunos parecían…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/politica/016a2pol?partner=rss",
+    "category": "Economía",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "Dictan sentencias hasta de 384 años de prisión a tres integrantes de los Petriciolet",
+    "summary": "Un juez federal impuso sentencias hasta de 384 años de prisión a tres integrantes de la extinta organización criminal de los Petriciolet, dedicada al secuestro desde al menos 1999, en el entonces Distrito Federal y estado de México. A este grupo se le atribuye también el secuestro y asesinato de Fernando Martí, hijo del fallecido empresario y activista…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/politica/009n2pol?partner=rss",
+    "category": "Seguridad",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "AMFpro cuestiona sanciones a jugadores por amaños",
+    "summary": "La Asociación Mexicana de Futbolistas Profesionales (AMFpro) se mostró en desacuerdo por la insólita sanción acumulada de 100 años a 10 jugadores por posible manipulación de partidos, impuesta el lunes por la Comisión Disciplinaria de la Federación Mexicana de Futbol, y pidió que también se investigue a los clubes involucrados por probable incumplimiento de…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/deportes/a11n2dep?partner=rss",
+    "category": "Deportes",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "EU exige a México pasar sobre la ley para ratificar el T-MEC",
+    "summary": "En las negociaciones comerciales, Estados Unidos exige a México acciones que rebasan lo que permiten la Constitución y las leyes nacionales, lo que el gobierno federal no acepta, reveló ayer la presidenta Claudia Sheinbaum Pardo.",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/economia/017n2eco?partner=rss",
+    "category": "Política",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "Lobos de la GN arrestan en Querétaro a 5 integrantes del cártel de los Beltrán Leyva",
+    "summary": "Agentes de la Fuerza Especial de Reacción e Intervención de la Guardia Nacional (GN), conocidos como Lobos, detuvieron a cinco presuntos integrantes del cártel de los Beltrán Leyva en un inmueble ubicado en la localidad de Tlacote el Bajo, municipio de Querétaro, informó ayer la Secretaría de la Defensa Nacional.",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/politica/009n3pol?partner=rss",
+    "category": "Seguridad",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "Turismo extranjero récord",
+    "summary": "México recibió 83.3 millones de viajeros internacionales entre enero y octubre, la cifra más alta desde que existe el registro y 5.1 por ciento superior a la del mismo periodo de 2025, informó ayer la secretaria de Turismo, Josefina Rodríguez Zamora.",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/economia/019n3eco?partner=rss",
+    "category": "Nación",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "Confirman servicio 80% de guarderías subrogadas, indica el Seguro Social",
+    "summary": "Ocho de cada 10 guarderías subrogadas por el Instituto Mexicano del Seguro Social (IMSS) continuarán brindando servicio al arrancar 2027, aseguró la institución, luego de que ayer integrantes de la Asamblea Nacional de Trabajadores del IMSS en Resistencia alertaron de que debido a que no todas formalizaron sus contratos para el periodo 2027-2029, se…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/politica/014n2pol?partner=rss",
+    "category": "Nación",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "Mantendrán cierre de 9 pozos en Puebla, advierten pobladores de 2 comunidades",
+    "summary": "Puebla, Pue., Comunidades de Acuexcomac y Nealtican, en las faldas del Popocatépetl, en asamblea comunitaria acordaron no levantar el bloqueo que mantienen desde hace una semana a nueve pozos que surten agua al sur de la capital de Puebla y abastecen a más de 50 mil familias.",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/estados/026n2est?partner=rss",
+    "category": "Estados",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "PRI y PAN deben explicar su traición a la promesa de no volver a aliarse: Sheinbaum",
+    "summary": "Luego de que el PAN prometiera que no volvería a competir en alianza con otro partido y de que, apenas hace unos días, anunciara junto con el PRI que contenderá en coalición en 2027, la presidenta Claudia Sheinbaum Pardo consideró que las dirigencias de ambos institutos políticos deben explicar por qué dieron marcha atrás en su decisión.",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/politica/005n3pol?partner=rss",
+    "category": "Nación",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "Morena y PVEM pactan coalición en Zacatecas para comicios de 2027",
+    "summary": "Morena y el Partido Verde Ecologista de México (PVEM) formalizaron ayer un acuerdo de coalición en Zacatecas rumbo a las elecciones de 2027, con lo que avanzaron en la definición de la alianza electoral de la Cuarta Transformación en esa entidad, mientras sigue pendiente la incorporación del Partido del Trabajo (PT), que impulsa para la gubernatura a la…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/estados/027n2est?partner=rss",
+    "category": "Estados",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "Joven que dijo inspirarse en novela lleva 15 meses en prisión preventiva",
+    "summary": "Guadalajara, Jal., Marcos Alexander N, el joven de 18 años detenido el 30 de septiembre de 2025 acusado de haber asesinado en Zapopan a Daniela Julieth Ríos Grajeda, en sus declaraciones ante el juez señaló que realizó el homicidio inspirado en la novela de vampiros Expediente Is 34:14 de Sergio Jesús Rodríguez Méndez –quien fue vinculado a proceso por…",
+    "source": "La Jornada",
+    "url": "https://www.jornada.com.mx/2026/12/23/politica/010n1pol?partner=rss",
+    "category": "Seguridad",
+    "date": "2026-12-23 04:35",
+    "image": ""
+  },
+  {
+    "title": "Estabilizan túneles de pirámide de Tenayuca",
+    "summary": "El INAH informó que se atendieron estructuras internas que presentaban filtraciones de lluvia",
+    "source": "El Universal",
+    "url": "https://www.eluniversal.com.mx/cultura/estabilizan-tuneles-de-piramide-de-tenayuca/",
+    "category": "Nación",
+    "date": "2026-12-23 04:23",
+    "image": "https://www.eluniversal.com.mx/resizer/v2/5UMYIMIL7ZAN7C3GJTXDURV6I4.jpg?auth=53b22fc35b9fdf588b4b1ac2870bc609b7bfcc1816b34a70370036cd24b1f1fe&smart=true&width=500"
+  },
+  {
     "title": "Oposición acusa a la 4T de abandonar a mexicanos en Estados Unidos tras muertes bajo custodia del ICE",
     "summary": "“El gobierno da la espalda (a los migrantes) y utiliza los consulados para operación política”.",
     "source": "El Financiero",
@@ -16,6 +994,258 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-23 03:05",
     "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ZQdjAwKgOWUAEkaCNBXEGtJePNI=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/PJRXYBS42JBIPC5WCYKPHKQIJA.jpeg"
+  },
+  {
+    "title": "Mejora la inversión, pero incumple metas de 2026",
+    "summary": "México cierra el 2026 con un crecimiento significativo de las importaciones y exportaciones de bienes y servicios, según los indicadores trimestrales de la oferta y demanda global del INEGI.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/opinion/victor-piz/2026/12/23/mejora-la-inversion-pero-incumple-metas-de-2026/",
+    "category": "Economía",
+    "date": "2026-12-23 00:11",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/c8mX1cw9kM_2k4QKDKZeT17Hw10=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3NDIWK3ECJDGJGCPANUCY4UTWY.jpg"
+  },
+  {
+    "title": "¡Bicampeonato de infarto! América frena remontada de Rayadas y logra su cuarta estrella en la Liga MX Femenil",
+    "summary": "América conquistó el bicampeonato de la Liga MX Femenil tras empatar 3-3 con Rayadas. Scarlett Camberos y Priscila marcaron los goles decisivos.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/deportes/2026/12/22/rayadas-vs-america-quienes-son-las-campeonas-del-apertura-2026-liga-mx-femenil/",
+    "category": "Deportes",
+    "date": "2026-12-22 23:29",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/P_3JeNaPO8qr3cnyaH-SxNVs4lA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/FWYRWPTFNJHAJKYKXKZJVSJBNM.jpg"
+  },
+  {
+    "title": "CAMINOS DE SUEÑOS: Historias de lucha, identidad y talento que se encuentran a través del arte",
+    "summary": "La exposición CAMINOS DE SUEÑOS reúne a jóvenes deportistas con discapacidad y artesanas indígenas de Yucatán en una muestra fotográfica sobre inclusión, identidad y talento en Texcoco.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/culturas/2026/12/22/caminos-de-suenos-historias-de-lucha-identidad-y-talento-que-se-encuentran-a-traves-del-arte/",
+    "category": "Estados",
+    "date": "2026-12-22 23:07",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/v0tdMYNK9Ev9Z5LzGuFoBanKgJ4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XIGZVVS5KZCN5OJKZEG2K4VTUE.jpeg"
+  },
+  {
+    "title": "Caso Manelick de la Parra: Secretaría de las Mujeres pide investigar acusaciones de abuso sexual infantil",
+    "summary": "La Secretaría de las Mujeres pidió investigar las acusaciones de abuso sexual infantil contra Manelick de la Parra Vargas.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/espectaculos/2026/12/22/secretaria-de-las-mujeres-pide-investigar-acusaciones-de-abuso-sexual-de-manelick-de-la-parra/",
+    "category": "Economía",
+    "date": "2026-12-22 22:49",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Kd10JOGgvs-3-gWOoyZpc-ndNmA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XNVKPFU2UJDWXO7Q3KXPURARYE.jpg"
+  },
+  {
+    "title": "‘Un carro no define a una persona’: ‘El Tecmol’ se pasea en un ‘vochito’ tras presumir su McLaren en SLP",
+    "summary": "'El Tecmol', empresario mexicano y aspirante político, usó su 'vocho' y su McLaren para reflexionar sobre la importancia de ser buena persona antes que las pertenencias.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/estados/2026/12/22/un-carro-no-define-a-una-persona-el-tecmol-se-pasea-en-un-vochito-tras-presumir-su-mclaren-en-slp/",
+    "category": "Política",
+    "date": "2026-12-22 22:35",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/G3KyGlFujC-aHwd5XxD4-oo_zbQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/WTTOUAFR6VF2PHEI62DAERF4YI.jpeg"
+  },
+  {
+    "title": "Vinculan a proceso a operador financiero de ‘Los Rugrats’ del Cártel de Sinaloa",
+    "summary": "Navor coordinaba las operaciones financieras y logísticas.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/estados/2026/12/22/vinculan-a-proceso-a-operador-financiero-de-los-rugrats-del-cartel-de-sinaloa/",
+    "category": "Seguridad",
+    "date": "2026-12-22 21:31",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/9xXfJ6JW6r9I-k147pqzl23DPY4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/VH2TGRSBT5HANNCKJBN2IP3PQU.jpeg"
+  },
+  {
+    "title": "Muere la luchadora ‘Centella’ en choque en Michoacán; Octagón y Máscara Sagrada están lesionados",
+    "summary": "Katia Tlatelpa Becerra, ‘Centella’, murió a los 25 años tras sufrir un accidente automovilístico. AAA confirmó su fallecimiento.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/deportes/2026/12/22/muere-centella-luchadora-de-aaa-tras-choque-en-michoacan/",
+    "category": "Estados",
+    "date": "2026-12-22 21:09",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/9SUqL3i3joThdP1lMM5noFy9lX0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/RXBY7SR5BJBY7J7CNPJOW4TUWU.jpg"
+  },
+  {
+    "title": "¿Cena de Año Nuevo saldrá más cara? Acapulco cobra 3 mil 500 a restaurantes que ofrezcan ese servicio",
+    "summary": "Autoridades de Acapulco justificaron el cobro de 3 mil 500 pesos para organizar fiestas de Navidad y Año Nuevo como parte de la legislación vigente.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/estados/2026/12/22/reclaman-cobro-de-3-mil-500-pesos-a-restaurantes-y-hoteles-de-acapulco-por-organizar-cenas-de-ano-nuevo/",
+    "category": "Economía",
+    "date": "2026-12-22 20:50",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/neENraMmyOz7lG7D2lHVbUZu1JE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/UKO67Y43NZCVRPAJOWXQIG4IAY.jpeg"
+  },
+  {
+    "title": "Hoteles para vivir más años: Larry Ellison vende su marca Sensei a Montage International",
+    "summary": "Un spa Sensei ubicado en un hotel Ritz-Carlton Reserve en Los Cabos, México, comenzará a cesar sus operaciones en enero.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/empresas/2026/12/22/hoteles-para-vivir-mas-anos-larry-ellison-vende-su-marca-sensei-a-montage-international/",
+    "category": "Economía",
+    "date": "2026-12-22 20:18",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/E0pCw15J1sVz8DHFFQQItgyJ_uA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/7X2MZXMV2NDPJEFU3DB3X5F23U.jpeg"
+  },
+  {
+    "title": "México se congela antes de Nochebuena: ¿Qué estados tendrán temperaturas de hasta a -15 grados?",
+    "summary": "Conagua prevé temperaturas de hasta -15 grados en zonas serranas de cuatro estados durante la madrugada del 24 de diciembre.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/22/mexico-se-congela-antes-de-nochebuena-que-estados-tendran-temperaturas-de-hasta-a-15-grados/",
+    "category": "Economía",
+    "date": "2026-12-22 20:03",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/3GyZN-6bWyXNvEJzO1_rHBq-81U=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/TQGU6NO63NGHLKYJKCCX24HT3A.jpg"
+  },
+  {
+    "title": "Indignación en Puebla: Titular de Búsqueda causa polémica por presumir pastel alusivo a desaparecidos",
+    "summary": "Un pastel relacionado con la Comisión de Búsqueda de Personas de Puebla provocó indignación, a lo que el titular de la institución salió a justificar los hechos.",
+    "source": "El Financiero",
+    "url": "https://www.elfinanciero.com.mx/estados/2026/12/22/indignacion-en-puebla-titular-de-busqueda-causa-polemica-por-presumir-pastel-alusivo-a-desaparecidos/",
+    "category": "Seguridad",
+    "date": "2026-12-22 19:48",
+    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/FfwAxXTslZHqD_ooqunJtX9r8B0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/BVUVHMRJ6JCFVMKCG5X7IQKGPM.jpg"
+  },
+  {
+    "title": "De 2,499 a solo 839 pesos: hermosos audífonos Samsung Galaxy Buds Core con Google Gemini ya tienen precio de remate en México",
+    "summary": "La tendencia e influencia tecnológica de Samsung es indiscutible. Ya sea con electrodomésticos, celulares o pantallas, la marca coreana ha sabido seguir entre los productos tecnológicos más vanguardistas año tras año. Por ello, a continuación te hablaremos un poco acerca de los maravillosos audífonos Samsung Galaxy Buds Core , especialmente porque Amazon…",
+    "source": "Xataka México",
+    "url": "https://www.xataka.com.mx/seleccion/2-499-a-solo-839-pesos-hermosos-audifonos-samsung-galaxy-buds-core-google-gemini-tienen-precio-remate-mexico",
+    "category": "Economía",
+    "date": "2026-12-22 18:33",
+    "image": ""
+  },
+  {
+    "title": "Hidalgo multará en 2027 a automovilistas de 25 estados sin Pase Turístico ni verificación local, aunque solo vayan de paso",
+    "summary": "A partir de 2027, el gobierno de Hidalgo , comenzará a multar a los automovilistas de 25 estados de México que circulen sin Pase Turístico ni verificación vehicular reconocida por la entidad. La disposición abarca los 84 municipios del estado y afecta incluso a quienes únicamente atraviesen su territorio para llegar a otro destino. La medida deja fuera a…",
+    "source": "Xataka México",
+    "url": "https://www.xataka.com.mx/automovil/hidalgo-multara-2027-a-automovilistas-25-estados-pase-turistico-verificacion-local-solo-vayan-paso",
+    "category": "Estados",
+    "date": "2026-12-22 18:05",
+    "image": ""
+  },
+  {
+    "title": "La inflación y el jitomate amenazan la cena de Navidad y Año Nuevo con otro golpe al bolsillo familiar",
+    "summary": "Los mexicanos tendrán que desembolsar 17% más dinero que en 2025 si quieren pasar estas fechas entre la cena, bebidas, regalos, postres y adornos, revela la Anpec.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/finanzas-personales/2026/12/22/cuanto-costara-cena-de-navidad-ano-nuevo-bolsillo-familiar",
+    "category": "Economía",
+    "date": "2026-12-22 16:21",
+    "image": "https://cdn-3.expansion.mx/dims4/default/84af98c/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fc8%2F6b%2F6bb7fb054f58858c37f0c54ad577%2Fcostos-festejos-navidad-ano-nuevo-2026.jpg"
+  },
+  {
+    "title": "Dulce Navidad 2026 gracias a Hershey’s: kit navideño con dulces, peluches y llaveros disponibles en Amazon México",
+    "summary": "La Navidad 2026 ya se respira en el aire. Esos momentos donde festejar y celebrar con amigos, familiares y seres queridos se convierten en magia pura. Ante esto, siempre es bueno dar un implemento acorde a la época, y por esta razón, Hershey's presenta nuevos kits navideños con Kisses que ya puedes comprar en Amazon México por 550 pesos . Hershey's -…",
+    "source": "Xataka México",
+    "url": "https://www.xataka.com.mx/seleccion/dulce-navidad-2026-gracias-a-hershey-s-kit-navideno-dulces-peluches-llaveros-disponibles-amazon-mexico",
+    "category": "Tecnología",
+    "date": "2026-12-22 15:31",
+    "image": ""
+  },
+  {
+    "title": "Flō Networks se retira de la puja por Axtel ante falta de respaldo corporativo",
+    "summary": "La empresa aumentó su oferta por Axtel 10%, cerca de 12,900 millones de pesos; sin embargo, la falta de apoyo de los órganos corporativos y de personas clave llevaron a que la empresa busque nuevas opciones para crecer.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/empresas/2026/12/22/flo-networks-retira-oferta-compra-axtel",
+    "category": "Economía",
+    "date": "2026-12-22 15:26",
+    "image": "https://cdn-3.expansion.mx/dims4/default/786fc5f/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F8a%2Fa9%2Fa56272014209a2b3fadb44256f0e%2Fsenales-corporativas-flo-networks-y-axtel.png"
+  },
+  {
+    "title": "Estas 14 playas de México tienen bacterias fecales: Cofepris pide evitar el agua este invierno",
+    "summary": "Las vacaciones de invierno llegan con una advertencia para quienes planean meterse al mar: 14 playas de México fueron clasificadas como no aptas para actividades recreativas por rebasar los niveles permitidos de bacterias asociadas con contaminación fecal . La Comisión Federal para la Protección contra Riesgos Sanitarios ( Cofepris ) detectó los puntos de…",
+    "source": "Xataka México",
+    "url": "https://www.xataka.com.mx/ecologia-y-naturaleza/estas-14-playas-mexico-tienen-bacterias-fecales-cofepris-pide-evitar-agua-este-invierno",
+    "category": "Medio Ambiente",
+    "date": "2026-12-22 15:01",
+    "image": ""
+  },
+  {
+    "title": "La esencia de Velas Resorts llega a la mesa de Grill de Origen",
+    "summary": "La colaboración entre la firma hotelera y el proyecto gastronómico Grill de Origen convirtió los sabores del Pacífico, el Caribe y Baja California en un menú de cuatro tiempos.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/tendencias/2026/12/22/la-esencia-de-velas-resorts-llega-a-la-mesa",
+    "category": "Estados",
+    "date": "2026-12-22 14:54",
+    "image": "https://cdn-3.expansion.mx/dims4/default/0a0aa8f/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fd8%2Ff7%2F3368e5a44cf1b37b6d51193e385e%2Fvelas-resorts.png"
+  },
+  {
+    "title": "Del origen a la aduana: cómo QIMA y NYCE blindan las importaciones hacia México",
+    "summary": "La alianza entre QIMA y NYCE integra servicios de inspección, pruebas y certificación para acompañar a las empresas en el cumplimiento con las regulaciones del mercado mexicano.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/empresas/2026/12/22/qima-y-nyce-blindan-las-importaciones-hacia-mexico",
+    "category": "Economía",
+    "date": "2026-12-22 14:33",
+    "image": "https://cdn-3.expansion.mx/dims4/default/0ec1bed/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F8e%2F4c%2Fbaa444c04a58902de419720e858f%2Fqima-y-nyce.jpg"
+  },
+  {
+    "title": "Un ciberataque con Claude expuso 195 millones de registros del SAT y un año después el gobierno aún no muestra mejoras",
+    "summary": "Este caso demuestra cómo la IA está acelerando la velocidad de los ataques, al tiempo que “nadie puede afirmar con evidencia pública que las dependencias estén mejor protegidas”.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/tecnologia/2026/12/22/un-ano-ciberataque-sat-claude-sin-evidencia-mejor-proteccion",
+    "category": "Política",
+    "date": "2026-12-22 14:00",
+    "image": "https://cdn-3.expansion.mx/dims4/default/2929326/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F30%2F94%2F149c4ca044c79fe69863977e0c5b%2Fun-ano-ciberataque-sat-claude-ciberseguridad-gobierno-mexico.jpg"
+  },
+  {
+    "title": "México registra menos crédito bancario por habitante que Guatemala y Colombia",
+    "summary": "En una década, el saldo de crédito bancario aumentó 87.3%, al pasar de 1,834 dólares en 2015 a 3,435 dólares por persona en 2025. Sin embargo, otras economías de AL registraron un mayor dinamismo.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/12/22/mexico-registra-menos-credito-bancario-por-habitante-que-guatemala-y-colombia",
+    "category": "Economía",
+    "date": "2026-12-22 14:00",
+    "image": "https://cdn-3.expansion.mx/dims4/default/7505e04/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fd2%2F6f%2F2293948942869ba0ab8f19c2d9e9%2Femilio-romano-abm.jpeg"
+  },
+  {
+    "title": "Mientras en México adelantamos la Navidad con el árbol desde principios de mes, en Alemania esperan hasta Nochebuena para colocarlo",
+    "summary": "En México, diciembre puede comenzar con luces, esferas y un árbol de Navidad instalado en la sala. En Alemania, algunas familias prefieren esperar hasta los días cercanos a Nochebuena para sacar las decoraciones y montar el pino. La diferencia aparece en una encuesta de Statista Consumer Insights. De acuerdo con la encuesta recopilada por Real Estate Market…",
+    "source": "Xataka México",
+    "url": "https://www.xataka.com.mx/otros-1/mexico-ponemos-arbol-navidad-principios-diciembre-alemania-muchas-familias-esperan-nochebuena",
+    "category": "Tecnología",
+    "date": "2026-12-22 14:00",
+    "image": ""
+  },
+  {
+    "title": "Multiva fomenta la colaboración intersectorial para el desarrollo de México",
+    "summary": "Desde la perspectiva de la institución, la coordinación entre las autoridades, empresas y la banca será determinante para llevar a cabo los proyectos para el progreso en el país.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/economia/2026/12/22/multiva-fomenta-la-colaboracion-intersectorial-para-el-desarrollo-de-mexico",
+    "category": "Economía",
+    "date": "2026-12-22 08:20",
+    "image": "https://cdn-3.expansion.mx/dims4/default/e8fcc79/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fad%2F7d%2Fb226ef154d9cbf7fcdae668a2cbe%2F2-juan-gabriel-sanchez-alvarez-luis-de-la-fuente-joaquin-diaz-mena-jorge-ermilo-barrera-novelo-esteban-roche-rivero-1.jpg"
+  },
+  {
+    "title": "Warner reduce su oferta en televisión de paga y apuesta por concentrar contenidos en streaming",
+    "summary": "Warner retirará cuatro señales de México a partir de enero de 2027, una decisión que acentúa la reducción de contenidos lineales para la TV de paga frente al crecimiento del streaming.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/empresas/2026/12/22/fusion-paramount-warner-apaga-canales-tv-paga-mexico",
+    "category": "Economía",
+    "date": "2026-12-22 05:55",
+    "image": "https://cdn-3.expansion.mx/dims4/default/33606b9/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fb2%2Fb7%2Ff42e9fd646f5a49f690ff60b7bcc%2Fwarner-bros-historia.jpg"
+  },
+  {
+    "title": "Pemex reconoce retrasos en la distribución de combustibles, pero descarta desabasto",
+    "summary": "La petrolera atribuyó las demoras a trabajos programados y al cierre temporal de puertos, pero aseguró que cuenta con gasolina y diésel suficientes para atender el mercado nacional.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/empresas/2026/12/21/pemex-reconoce-retrasos-distribucion-combustibles",
+    "category": "Economía",
+    "date": "2026-12-21 20:44",
+    "image": "https://cdn-3.expansion.mx/dims4/default/021f6a8/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fb6%2F1b%2Fae180c644849a66809d28f53a2d4%2Fistock-2252097250.jpg"
+  },
+  {
+    "title": "Benavides lanza oferta para comprar sus acciones y concretar su salida de la Bolsa",
+    "summary": "La oferta contempla hasta 14.05 millones de títulos a un precio de 21.06 pesos por acción y estará vigente hasta el 19 de enero de 2027, mientras Farmacias del Ahorro espera LA autorización para adquirir la cadena.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/empresas/2026/12/21/farmacias-benavides-compra-acciones-salida-bolsa",
+    "category": "Economía",
+    "date": "2026-12-21 16:37",
+    "image": "https://cdn-3.expansion.mx/dims4/default/72993d6/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F2d%2F7f%2F29f4ad594954827887b36d3006f5%2Ffarmacias-benavides-salida-bolsa.png"
+  },
+  {
+    "title": "Dólar cierra en 19.93 pesos; moneda mexicana tiene su mejor jornada desde el 4 de noviembre",
+    "summary": "La Bolsa Mexicana de Valores arrancó la penúltima semana de 2026 con ligeras pérdidas mientras que en EU se registró una jornada positiva.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/mercados/2026/12/21/dolar-cierra-en-19-93-pesos-moneda-mexicana-tiene-su-mejor-jornada-desde-el-4-de-noviembre",
+    "category": "Deportes",
+    "date": "2026-12-21 16:29",
+    "image": "https://cdn-3.expansion.mx/dims4/default/1aa34da/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F8e%2F76%2F4c6dac1f4226b81b2da15b2bef3c%2Fpeso-dolar-tipo-de-cambio.jpeg"
+  },
+  {
+    "title": "Navidad y Reyes concentran 65% de las ventas de juguetes, pero los adultos sostienen el mercado",
+    "summary": "La industria juguetera mexicana moviliza cerca de 2,000 millones de dólares en un mes y contrata a 7,000 trabajadores adicionales para atender la demanda.",
+    "source": "Expansión",
+    "url": "https://expansion.mx/empresas/2026/12/21/ventas-juguetes-navidad-reyes-mexico",
+    "category": "Economía",
+    "date": "2026-12-21 16:20",
+    "image": "https://cdn-3.expansion.mx/dims4/default/dca0a55/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F81%2Fbe%2Fd394a07e43098401b234d0bee555%2Fventas-juguetes-navidad-mexico.jpg"
   },
   {
     "title": "Caen 27 “halcones” de La Familia Michoacana; hacen quemas y bloqueos",
@@ -146,24 +1376,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.infobae.com/resizer/v2/ENNBFIOYT5FUJIUFUHENZTMZE4.png?auth=59c3351b12f49a2259ba815070d5e3df6456a14be64e8f5a05d462b32b02887b&smart=true&width=2752&height=1536"
   },
   {
-    "title": "Desde grabaciones en Morelos hasta referencias al Cártel de Sinaloa: así construyó Clint Eastwood una relación de décadas con México",
-    "summary": "El estadounidense filmó en tierras mexicanas, colaboró con Gabriel Figueroa y protagonizó una cinta inspirada en un caso real de narcotráfico",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/23/desde-grabaciones-multitudinarias-en-morelos-hasta-referencias-al-cartel-de-sinaloa-asi-construyo-clint-eastwood-una-relacion-de-decadas-con-mexico/",
-    "category": "Seguridad",
-    "date": "2026-12-23 00:27",
-    "image": "https://www.infobae.com/resizer/v2/STIKEQXNORHDNBHIYIQ474IAM4.png?auth=b26b966122b985c871788102034ffd5783e037c54644dc2ba4db2770478d7b57&smart=true&width=1920&height=1080"
-  },
-  {
-    "title": "Mejora la inversión, pero incumple metas de 2026",
-    "summary": "México cierra el 2026 con un crecimiento significativo de las importaciones y exportaciones de bienes y servicios, según los indicadores trimestrales de la oferta y demanda global del INEGI.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/opinion/victor-piz/2026/12/23/mejora-la-inversion-pero-incumple-metas-de-2026/",
-    "category": "Economía",
-    "date": "2026-12-23 00:11",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/c8mX1cw9kM_2k4QKDKZeT17Hw10=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/3NDIWK3ECJDGJGCPANUCY4UTWY.jpg"
-  },
-  {
     "title": "Temblor hoy en México: noticias actividad sísmica 23 de diciembre de 2026",
     "summary": "Sigue en vivo todas las actualizaciones sobre movimientos telúricos a lo largo y ancho del país",
     "source": "Infobae México",
@@ -190,16 +1402,6 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Economía",
     "date": "2026-12-23 00:03",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/07/23/6a6274fba2320.png"
-  },
-  {
-    "title": "EN VIVO | Clima México hoy miércoles 23 de diciembre: frente frío 14 y tormenta invernal provocarán heladas y fuertes vientos",
-    "summary": "Consulta en tiempo real actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en el país",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/23/en-vivo-clima-mexico-hoy-miercoles-23-de-diciembre-frente-frio-14-y-tormenta-invernal-provocaran-heladas-y-fuertes-vientos/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-23 00:01",
-    "image": "https://www.infobae.com/resizer/v2/DBIZH7H5HZDAHEWC5IP3RNH3QA.jpg?auth=33d18606f8f803ec93eaa8aa791736c5557767ba419e189f713768b1d85e98df&smart=true&width=1920&height=1080",
-    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country"
   },
   {
     "title": "Aplazan definición de persona coordinadora de la 4T en Miguel Hidalgo; reportan fallas en software de encuestas",
@@ -236,15 +1438,6 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Estados",
     "date": "2026-12-22 23:32",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/06/10/68489d6353f38.png"
-  },
-  {
-    "title": "¡Bicampeonato de infarto! América frena remontada de Rayadas y logra su cuarta estrella en la Liga MX Femenil",
-    "summary": "América conquistó el bicampeonato de la Liga MX Femenil tras empatar 3-3 con Rayadas. Scarlett Camberos y Priscila marcaron los goles decisivos.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/deportes/2026/12/22/rayadas-vs-america-quienes-son-las-campeonas-del-apertura-2026-liga-mx-femenil/",
-    "category": "Deportes",
-    "date": "2026-12-22 23:29",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/P_3JeNaPO8qr3cnyaH-SxNVs4lA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/FWYRWPTFNJHAJKYKXKZJVSJBNM.jpg"
   },
   {
     "title": "CAF se suma a la puja por vender trenes en México",
@@ -319,15 +1512,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/09/24/66f293bbbf1ca.jpeg"
   },
   {
-    "title": "CAMINOS DE SUEÑOS: Historias de lucha, identidad y talento que se encuentran a través del arte",
-    "summary": "La exposición CAMINOS DE SUEÑOS reúne a jóvenes deportistas con discapacidad y artesanas indígenas de Yucatán en una muestra fotográfica sobre inclusión, identidad y talento en Texcoco.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/culturas/2026/12/22/caminos-de-suenos-historias-de-lucha-identidad-y-talento-que-se-encuentran-a-traves-del-arte/",
-    "category": "Estados",
-    "date": "2026-12-22 23:07",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/v0tdMYNK9Ev9Z5LzGuFoBanKgJ4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XIGZVVS5KZCN5OJKZEG2K4VTUE.jpeg"
-  },
-  {
     "title": "‘Cry Macho’: el día que Clint Eastwood creó una historia ambientada en México y trabajó con un actor de la Rosa de Guadalupe",
     "summary": "El actor regresó al western en 2021 para la historia de Mike Milo, antiguo vaquero que abandona la violencia para replantear la imagen del pistolero invencible",
     "source": "Infobae México",
@@ -373,15 +1557,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/01/22/6791cab0f051e.jpeg"
   },
   {
-    "title": "Caso Manelick de la Parra: Secretaría de las Mujeres pide investigar acusaciones de abuso sexual infantil",
-    "summary": "La Secretaría de las Mujeres pidió investigar las acusaciones de abuso sexual infantil contra Manelick de la Parra Vargas.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/espectaculos/2026/12/22/secretaria-de-las-mujeres-pide-investigar-acusaciones-de-abuso-sexual-de-manelick-de-la-parra/",
-    "category": "Economía",
-    "date": "2026-12-22 22:49",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Kd10JOGgvs-3-gWOoyZpc-ndNmA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/XNVKPFU2UJDWXO7Q3KXPURARYE.jpg"
-  },
-  {
     "title": "Liga Femenil BBVA: Este es el calendario para el torneo Clausura 2027",
     "summary": "Una vez más, la campaña se jugará con un total de 14 jornadas, con los equipos divididos en los grupos A y B",
     "source": "El Universal",
@@ -416,15 +1591,6 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Cultura",
     "date": "2026-12-22 22:39",
     "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/22/6b2b5034e95ff.jpeg"
-  },
-  {
-    "title": "‘Un carro no define a una persona’: ‘El Tecmol’ se pasea en un ‘vochito’ tras presumir su McLaren en SLP",
-    "summary": "'El Tecmol', empresario mexicano y aspirante político, usó su 'vocho' y su McLaren para reflexionar sobre la importancia de ser buena persona antes que las pertenencias.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/estados/2026/12/22/un-carro-no-define-a-una-persona-el-tecmol-se-pasea-en-un-vochito-tras-presumir-su-mclaren-en-slp/",
-    "category": "Política",
-    "date": "2026-12-22 22:35",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/G3KyGlFujC-aHwd5XxD4-oo_zbQ=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/WTTOUAFR6VF2PHEI62DAERF4YI.jpeg"
   },
   {
     "title": "Sura Investments mantiene optimismo sobre el atractivo en México pese a la volatilidad global en el 2027",
@@ -600,15 +1766,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.eluniversal.com.mx/resizer/v2/M3QTIOACPNHC5C5OZQZYQ7RAZM.jpg?auth=2b375f3ffe8e52ecd203a8f718fc466948487a38f68c18cdc80e511d468767cb&smart=true&width=500"
   },
   {
-    "title": "Vinculan a proceso a operador financiero de ‘Los Rugrats’ del Cártel de Sinaloa",
-    "summary": "Navor coordinaba las operaciones financieras y logísticas.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/estados/2026/12/22/vinculan-a-proceso-a-operador-financiero-de-los-rugrats-del-cartel-de-sinaloa/",
-    "category": "Seguridad",
-    "date": "2026-12-22 21:31",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/9xXfJ6JW6r9I-k147pqzl23DPY4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/VH2TGRSBT5HANNCKJBN2IP3PQU.jpeg"
-  },
-  {
     "title": "Tamaulipas recibe a 68 mil personas durante operativo Héroes Paisanos; registra aumento de 10% en internamiento",
     "summary": "Durante el desarrollo del operativo, las autoridades han reportado un saldo sin incidentes de consideración",
     "source": "El Universal",
@@ -645,15 +1802,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.eluniversal.com.mx/resizer/v2/44Q2HT3LGBGK7LIR66LOVITUCM.jpg?auth=eadaeafc58d5034f39a834d4029bec2469f12ab7b58ca4cc1c67e444004f17ff&smart=true&width=500"
   },
   {
-    "title": "Muere la luchadora ‘Centella’ en choque en Michoacán; Octagón y Máscara Sagrada están lesionados",
-    "summary": "Katia Tlatelpa Becerra, ‘Centella’, murió a los 25 años tras sufrir un accidente automovilístico. AAA confirmó su fallecimiento.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/deportes/2026/12/22/muere-centella-luchadora-de-aaa-tras-choque-en-michoacan/",
-    "category": "Estados",
-    "date": "2026-12-22 21:09",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/9SUqL3i3joThdP1lMM5noFy9lX0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/RXBY7SR5BJBY7J7CNPJOW4TUWU.jpg"
-  },
-  {
     "title": "Aseguran 8 millones de cigarros apócrifos en la aduana de Michoacán; cargamento provenía de Camboya",
     "summary": "La mercancía fue detectada durante una inspección física en el puerto de Lázaro Cárdenas, antes de completar el despacho aduanero",
     "source": "El Universal",
@@ -663,15 +1811,6 @@ window.MEXICO_INFORMA_NEWS = [
     "image": "https://www.eluniversal.com.mx/resizer/v2/7YRDY2PP45GLDF5P33B4GPXOHQ.jpg?auth=c3b3d62cdac5a96cca480921e58832e8aff861798428127f1e9e2c6e454b0a5f&smart=true&width=500"
   },
   {
-    "title": "¿Cena de Año Nuevo saldrá más cara? Acapulco cobra 3 mil 500 a restaurantes que ofrezcan ese servicio",
-    "summary": "Autoridades de Acapulco justificaron el cobro de 3 mil 500 pesos para organizar fiestas de Navidad y Año Nuevo como parte de la legislación vigente.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/estados/2026/12/22/reclaman-cobro-de-3-mil-500-pesos-a-restaurantes-y-hoteles-de-acapulco-por-organizar-cenas-de-ano-nuevo/",
-    "category": "Economía",
-    "date": "2026-12-22 20:50",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/neENraMmyOz7lG7D2lHVbUZu1JE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/UKO67Y43NZCVRPAJOWXQIG4IAY.jpeg"
-  },
-  {
     "title": "Morena designa a Erika Rosales como coordinadora en Xochimilco; iría a encuesta con Circe Camacho para definir candidatura",
     "summary": "Citlalli Hernández, presidenta de la Comisión Nacional de Elecciones, precisó que este es un proceso interno de Morena",
     "source": "El Universal",
@@ -679,1145 +1818,5 @@ window.MEXICO_INFORMA_NEWS = [
     "category": "Política",
     "date": "2026-12-22 20:28",
     "image": "https://www.eluniversal.com.mx/resizer/v2/UVZ6EOC5NVG65GBOFU6TFD6VVY.jpg?auth=03b901287342a663f89749666cd99811903bbb2b80fae474f790b266ba3e1b4f&smart=true&width=500"
-  },
-  {
-    "title": "Hoteles para vivir más años: Larry Ellison vende su marca Sensei a Montage International",
-    "summary": "Un spa Sensei ubicado en un hotel Ritz-Carlton Reserve en Los Cabos, México, comenzará a cesar sus operaciones en enero.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/empresas/2026/12/22/hoteles-para-vivir-mas-anos-larry-ellison-vende-su-marca-sensei-a-montage-international/",
-    "category": "Economía",
-    "date": "2026-12-22 20:18",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/E0pCw15J1sVz8DHFFQQItgyJ_uA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/7X2MZXMV2NDPJEFU3DB3X5F23U.jpeg"
-  },
-  {
-    "title": "México se congela antes de Nochebuena: ¿Qué estados tendrán temperaturas de hasta a -15 grados?",
-    "summary": "Conagua prevé temperaturas de hasta -15 grados en zonas serranas de cuatro estados durante la madrugada del 24 de diciembre.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/22/mexico-se-congela-antes-de-nochebuena-que-estados-tendran-temperaturas-de-hasta-a-15-grados/",
-    "category": "Economía",
-    "date": "2026-12-22 20:03",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/3GyZN-6bWyXNvEJzO1_rHBq-81U=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/TQGU6NO63NGHLKYJKCCX24HT3A.jpg"
-  },
-  {
-    "title": "Indignación en Puebla: Titular de Búsqueda causa polémica por presumir pastel alusivo a desaparecidos",
-    "summary": "Un pastel relacionado con la Comisión de Búsqueda de Personas de Puebla provocó indignación, a lo que el titular de la institución salió a justificar los hechos.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/estados/2026/12/22/indignacion-en-puebla-titular-de-busqueda-causa-polemica-por-presumir-pastel-alusivo-a-desaparecidos/",
-    "category": "Seguridad",
-    "date": "2026-12-22 19:48",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/FfwAxXTslZHqD_ooqunJtX9r8B0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/BVUVHMRJ6JCFVMKCG5X7IQKGPM.jpg"
-  },
-  {
-    "title": "Navidad se acerca con viento: Activan alerta amarilla en CDMX por rachas de 55 km/h",
-    "summary": "Protección Civil también emitió una alerta especial por el pronóstico de bajas temperaturas y fuertes rachas de viento durante Nochebuena y Navidad.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/cdmx/2026/12/22/navidad-se-acerca-con-viento-activan-alerta-amarilla-en-cdmx-por-rachas-de-55-kmh/",
-    "category": "Estados",
-    "date": "2026-12-22 18:54",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/5-qFDHtZyls1ngRq6---rzZlWp0=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/KZIQYN3BTZDMDM5R4TZGFEL2HI.jpg"
-  },
-  {
-    "title": "Año nuevo, avenidas nuevas: CDMX anuncia la repavimentación de Eje Central, Zaragoza y Periférico Norte",
-    "summary": "CDMX invertirá 2 mil millones de pesos en repavimentar avenidas como Eje Central, Zaragoza, Periférico Norte y Ejército Nacional. Conoce los horarios de los trabajos.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/cdmx/2026/12/22/cdmx-anuncia-repavimentacion-en-eje-central-zaragoza-periferico-norte-oceania-y-ejercito-nacional/",
-    "category": "Estados",
-    "date": "2026-12-22 18:39",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/gVb2Dbu5udyAnn-d7kszoDgjLxw=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/LT4GK5UU7RGOLNACPPLAP7HZOI.jpeg"
-  },
-  {
-    "title": "Asesinato de Julieth Ríos Grajeda: ¿Qué sabemos del crimen por el que detuvieron a un escritor en Jalisco?",
-    "summary": "¿Qué relación encontró la Fiscalía entre una novela de vampiros y el asesinato de Daniela Julieth Ríos Grajeda? Esto se sabe del caso que llevó a detener a un escritor en Jalisco.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/estados/2026/12/22/que-sabemos-del-asesinato-de-julieth-rios-grajeda-caso-por-el-que-detuvieron-a-un-escritor-en-jalisco/",
-    "category": "Seguridad",
-    "date": "2026-12-22 18:39",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/YBnKzHQbVr98MADlhslqFKvh8Jk=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/LGP2DW5UZZBCJHW2FT2FZDNOMI.png"
-  },
-  {
-    "title": "América 3 vs Monterrey 3 - EN VIVO - Sigue aquí el minuto a minuto de la Final Femenil",
-    "summary": "Sigue aquí el minuto a minuto de la gran final del futbol femenil mexicano",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/america-vs-monterrey-en-vivo-sigue-aqui-el-minuto-a-minuto-de-la-final-femenil/",
-    "category": "Deportes",
-    "date": "2026-12-22 18:37",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/UFO4AYZCPNAOFODHCENDBNJMHM.jpeg?auth=c0ace239ed97061d0617826a74e12bbc947443f4de75b1c66c1518b1c5f51c0d&smart=true&width=500"
-  },
-  {
-    "title": "De 2,499 a solo 839 pesos: hermosos audífonos Samsung Galaxy Buds Core con Google Gemini ya tienen precio de remate en México",
-    "summary": "La tendencia e influencia tecnológica de Samsung es indiscutible. Ya sea con electrodomésticos, celulares o pantallas, la marca coreana ha sabido seguir entre los productos tecnológicos más vanguardistas año tras año. Por ello, a continuación te hablaremos un poco acerca de los maravillosos audífonos Samsung Galaxy Buds Core , especialmente porque Amazon…",
-    "source": "Xataka México",
-    "url": "https://www.xataka.com.mx/seleccion/2-499-a-solo-839-pesos-hermosos-audifonos-samsung-galaxy-buds-core-google-gemini-tienen-precio-remate-mexico",
-    "category": "Economía",
-    "date": "2026-12-22 18:33",
-    "image": ""
-  },
-  {
-    "title": "Hermano del ‘Canelo’ Álvarez se registra como precandidato de MC para una alcaldía de Jalisco",
-    "summary": "Gonzalo Álvarez Barragán, hermano del ‘Canelo’, se registró con Movimiento Ciudadano para buscar la alcaldía de El Salto, Jalisco, en 2027.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/deportes/2026/12/22/hermano-del-canelo-alvarez-se-registra-como-precandidato-de-mc-para-una-alcaldia-de-jalisco/",
-    "category": "Deportes",
-    "date": "2026-12-22 18:28",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/dHNvNxGsxB925e_M4e0Z3r3AzjE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/QUQGFD4WWBHRVB2F7OQUAKCP5Q.jpeg"
-  },
-  {
-    "title": "Hidalgo multará en 2027 a automovilistas de 25 estados sin Pase Turístico ni verificación local, aunque solo vayan de paso",
-    "summary": "A partir de 2027, el gobierno de Hidalgo , comenzará a multar a los automovilistas de 25 estados de México que circulen sin Pase Turístico ni verificación vehicular reconocida por la entidad. La disposición abarca los 84 municipios del estado y afecta incluso a quienes únicamente atraviesen su territorio para llegar a otro destino. La medida deja fuera a…",
-    "source": "Xataka México",
-    "url": "https://www.xataka.com.mx/automovil/hidalgo-multara-2027-a-automovilistas-25-estados-pase-turistico-verificacion-local-solo-vayan-paso",
-    "category": "Estados",
-    "date": "2026-12-22 18:05",
-    "image": ""
-  },
-  {
-    "title": "Dallas Mavericks vuelve a México con eventos GRATIS: Fechas, sedes, registro y todos los detalles",
-    "summary": "Los Mavericks tendrán eventos en tres ciudades de México, donde habrá actividades para fans, juegos y regalos exclusivos durante las watch parties.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/deportes/2026/12/22/dallas-mavericks-vuelve-a-mexico-con-eventos-gratis-fechas-sedes-registro-y-todos-los-detalles/",
-    "category": "Economía",
-    "date": "2026-12-22 17:01",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/k8HZDIryt7apP15aLSsVsrux7eU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/KYCEDT2G2BAE3H27M2FIKKNFZA.jpg"
-  },
-  {
-    "title": "¿Quién es Ricardo Salinas Méndez? Encabezará la coordinación de Morena en Acapulco",
-    "summary": "Ricardo Salinas Méndez ha sido oficial mayor de la Secretaría de Finanzas y Administración del Gobierno de Guerrero.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/estados/2026/12/22/quien-es-ricardo-salinas-mendez-encabezara-la-coordinacion-de-morena-en-acapulco/",
-    "category": "Estados",
-    "date": "2026-12-22 16:59",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ZOFAQqNVoNrcRrnWPCf4Pqg8Kto=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/K2VI4PYLWNHF5LY4K4LZVKAZBY.jpeg"
-  },
-  {
-    "title": "Pemex ‘cierra la llave’ del petróleo a Cuba: Reduce 97.4% sus envíos respecto al último año de AMLO",
-    "summary": "Pemex reportó el envío de 900 barriles diarios de petrolíferos entre enero y y septiembre de este año; la cifra implica una reducción en comparación con el último año del sexenio del expresidente Andrés Manuel López Obrador.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/economia/2026/12/22/pemex-cierra-la-llave-del-petroleo-a-cuba-reduce-974-sus-envios-respecto-al-ultimo-ano-de-amlo/",
-    "category": "Economía",
-    "date": "2026-12-22 16:35",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Wph7Ek3v0IzBzU83JOAGu6TOFXw=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/JI5KKGXW3RFLBKDBHQIQFAR64Y.jpeg"
-  },
-  {
-    "title": "La inflación y el jitomate amenazan la cena de Navidad y Año Nuevo con otro golpe al bolsillo familiar",
-    "summary": "Los mexicanos tendrán que desembolsar 17% más dinero que en 2025 si quieren pasar estas fechas entre la cena, bebidas, regalos, postres y adornos, revela la Anpec.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/finanzas-personales/2026/12/22/cuanto-costara-cena-de-navidad-ano-nuevo-bolsillo-familiar",
-    "category": "Economía",
-    "date": "2026-12-22 16:21",
-    "image": "https://cdn-3.expansion.mx/dims4/default/84af98c/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fc8%2F6b%2F6bb7fb054f58858c37f0c54ad577%2Fcostos-festejos-navidad-ano-nuevo-2026.jpg"
-  },
-  {
-    "title": "El Polo Norte ‘se muda’ a CDMX en Navidad: Prevén temperaturas de hasta 3 grados y lluvias",
-    "summary": "¡A sacar los abrigos para los renos! La CDMX registrará temperaturas de hasta 3 grados en zonas altas durante las celebraciones del 24 y 25 de diciembre, con posibilidad de heladas.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/cdmx/2026/12/22/el-polo-norte-se-muda-a-cdmx-en-navidad-preven-temperaturas-de-hasta-3-grados-y-lluvias/",
-    "category": "Estados",
-    "date": "2026-12-22 16:18",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/ovqwchoE9pgBMwS7Gj-lxCOq5z8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/QVD2QET435HM3J2UKXRUJGJ44U.png"
-  },
-  {
-    "title": "El ‘Tecmol’ llega ‘acelerando’ en un McLaren de 10 mdp a su registro con el Verde en SLP",
-    "summary": "José Luis Romero Calzada, ‘El Tecmol’, llegó en un McLaren 750S a su registro como precandidato del Partido Verde a la alcaldía de Ciudad Valles, San Luis Potosí.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/estados/2026/12/22/con-un-mclaren-de-10-mdp-jose-luis-romero-el-tecmol-llega-a-registrarse-como-precandidato-del-verde-en-slp/",
-    "category": "Estados",
-    "date": "2026-12-22 16:16",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/hQmt8NSaQZtB2_SXcEAZC3K7pTA=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/UBEVGVRGKZH45PGOQJ6QNL3WGA.png"
-  },
-  {
-    "title": "Riña en alcaldía Coyoacán deja un muerto y dos heridos por arma de fuego; SSC reporta dos detenidos",
-    "summary": "La Secretaría de Seguridad Ciudadana informó que los detenidos son dos sujetos de 31 y 59 años de edad",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/metropoli/rina-desata-balacera-en-alcaldia-coyoacan-reportan-una-persona-muerta-y-dos-heridas/",
-    "category": "Nación",
-    "date": "2026-12-22 15:51",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/TH2UE2FX7RC2FMVO65KQD2CWKA.jpg?auth=92887da9ab9463872dd85af92d41954bd6e65514ce9776bc042118b839eeaa05&smart=true&width=500"
-  },
-  {
-    "title": "Dulce Navidad 2026 gracias a Hershey’s: kit navideño con dulces, peluches y llaveros disponibles en Amazon México",
-    "summary": "La Navidad 2026 ya se respira en el aire. Esos momentos donde festejar y celebrar con amigos, familiares y seres queridos se convierten en magia pura. Ante esto, siempre es bueno dar un implemento acorde a la época, y por esta razón, Hershey's presenta nuevos kits navideños con Kisses que ya puedes comprar en Amazon México por 550 pesos . Hershey's -…",
-    "source": "Xataka México",
-    "url": "https://www.xataka.com.mx/seleccion/dulce-navidad-2026-gracias-a-hershey-s-kit-navideno-dulces-peluches-llaveros-disponibles-amazon-mexico",
-    "category": "Tecnología",
-    "date": "2026-12-22 15:31",
-    "image": ""
-  },
-  {
-    "title": "Flō Networks se retira de la puja por Axtel ante falta de respaldo corporativo",
-    "summary": "La empresa aumentó su oferta por Axtel 10%, cerca de 12,900 millones de pesos; sin embargo, la falta de apoyo de los órganos corporativos y de personas clave llevaron a que la empresa busque nuevas opciones para crecer.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/empresas/2026/12/22/flo-networks-retira-oferta-compra-axtel",
-    "category": "Economía",
-    "date": "2026-12-22 15:26",
-    "image": "https://cdn-3.expansion.mx/dims4/default/786fc5f/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F8a%2Fa9%2Fa56272014209a2b3fadb44256f0e%2Fsenales-corporativas-flo-networks-y-axtel.png"
-  },
-  {
-    "title": "Estas 14 playas de México tienen bacterias fecales: Cofepris pide evitar el agua este invierno",
-    "summary": "Las vacaciones de invierno llegan con una advertencia para quienes planean meterse al mar: 14 playas de México fueron clasificadas como no aptas para actividades recreativas por rebasar los niveles permitidos de bacterias asociadas con contaminación fecal . La Comisión Federal para la Protección contra Riesgos Sanitarios ( Cofepris ) detectó los puntos de…",
-    "source": "Xataka México",
-    "url": "https://www.xataka.com.mx/ecologia-y-naturaleza/estas-14-playas-mexico-tienen-bacterias-fecales-cofepris-pide-evitar-agua-este-invierno",
-    "category": "Medio Ambiente",
-    "date": "2026-12-22 15:01",
-    "image": ""
-  },
-  {
-    "title": "La esencia de Velas Resorts llega a la mesa de Grill de Origen",
-    "summary": "La colaboración entre la firma hotelera y el proyecto gastronómico Grill de Origen convirtió los sabores del Pacífico, el Caribe y Baja California en un menú de cuatro tiempos.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/tendencias/2026/12/22/la-esencia-de-velas-resorts-llega-a-la-mesa",
-    "category": "Estados",
-    "date": "2026-12-22 14:54",
-    "image": "https://cdn-3.expansion.mx/dims4/default/0a0aa8f/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fd8%2Ff7%2F3368e5a44cf1b37b6d51193e385e%2Fvelas-resorts.png"
-  },
-  {
-    "title": "Peso ya anda pensando en los regalos de Navidad: Pierde apenas 1 centavo ante el dólar",
-    "summary": "El tipo de cambio cotiza en las 19.95 unidades mientras los inversionistas esperan nuevos datos sobre la inflación en Estados Unidos. En Banamex, el dólar se vende en 20.43 pesos.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/mercados/2026/12/22/peso-dolar-precio-hoy-22-de-diciembre-de-2026/",
-    "category": "Economía",
-    "date": "2026-12-22 14:44",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/CBQfVrbZWkidvtQdTKvLhh4OPS8=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/33PV34HLQBB45BDKTYTJ74YEF4.png"
-  },
-  {
-    "title": "Del origen a la aduana: cómo QIMA y NYCE blindan las importaciones hacia México",
-    "summary": "La alianza entre QIMA y NYCE integra servicios de inspección, pruebas y certificación para acompañar a las empresas en el cumplimiento con las regulaciones del mercado mexicano.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/empresas/2026/12/22/qima-y-nyce-blindan-las-importaciones-hacia-mexico",
-    "category": "Economía",
-    "date": "2026-12-22 14:33",
-    "image": "https://cdn-3.expansion.mx/dims4/default/0ec1bed/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F8e%2F4c%2Fbaa444c04a58902de419720e858f%2Fqima-y-nyce.jpg"
-  },
-  {
-    "title": "México aprueba fusión de Viva Aerobus y Volaris: Precio por asiento deberá ser el más bajo de América",
-    "summary": "Volaris y Viva Aerobus conservarán sus marcas tras la creación de Grupo Más Vuelos, empresa que planea cotizar en la Bolsa Mexicana de Valores y Wall Street.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/empresas/2026/12/22/mexico-aprueba-fusion-de-viva-aerobus-y-volaris-con-condiciones/",
-    "category": "Economía",
-    "date": "2026-12-22 14:12",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/e8PBRNyMerlPOoIMmvzZ29rRwx4=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/UUWHE7SH4BATRE3KSVYXOUWGMI.png"
-  },
-  {
-    "title": "En México ponemos el árbol de Navidad desde principios de diciembre; en Alemania muchas familias esperan hasta Nochebuena",
-    "summary": "En México, diciembre puede comenzar con luces, esferas y un árbol de Navidad instalado en la sala. En Alemania, algunas familias prefieren esperar hasta los días cercanos a Nochebuena para sacar las decoraciones y montar el pino. La diferencia aparece en una encuesta de Statista Consumer Insights. De acuerdo con la encuesta recopilada por Real Estate Market…",
-    "source": "Xataka México",
-    "url": "https://www.xataka.com.mx/otros-1/mexico-ponemos-arbol-navidad-principios-diciembre-alemania-muchas-familias-esperan-nochebuena",
-    "category": "Tecnología",
-    "date": "2026-12-22 14:05",
-    "image": ""
-  },
-  {
-    "title": "Un ciberataque con Claude expuso 195 millones de registros del SAT y un año después el gobierno aún no muestra mejoras",
-    "summary": "Este caso demuestra cómo la IA está acelerando la velocidad de los ataques, al tiempo que “nadie puede afirmar con evidencia pública que las dependencias estén mejor protegidas”.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/tecnologia/2026/12/22/un-ano-ciberataque-sat-claude-sin-evidencia-mejor-proteccion",
-    "category": "Política",
-    "date": "2026-12-22 14:00",
-    "image": "https://cdn-3.expansion.mx/dims4/default/2929326/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F30%2F94%2F149c4ca044c79fe69863977e0c5b%2Fun-ano-ciberataque-sat-claude-ciberseguridad-gobierno-mexico.jpg"
-  },
-  {
-    "title": "México registra menos crédito bancario por habitante que Guatemala y Colombia",
-    "summary": "En una década, el saldo de crédito bancario aumentó 87.3%, al pasar de 1,834 dólares en 2015 a 3,435 dólares por persona en 2025. Sin embargo, otras economías de AL registraron un mayor dinamismo.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/economia/2026/12/22/mexico-registra-menos-credito-bancario-por-habitante-que-guatemala-y-colombia",
-    "category": "Economía",
-    "date": "2026-12-22 14:00",
-    "image": "https://cdn-3.expansion.mx/dims4/default/7505e04/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fd2%2F6f%2F2293948942869ba0ab8f19c2d9e9%2Femilio-romano-abm.jpeg"
-  },
-  {
-    "title": "Mejoravit sigue sin fecha de regreso: Infonavit mantiene detenidos más de 12,000 créditos",
-    "summary": "El Infonavit mantiene suspendido Mejoravit desde el 27 de octubre y todavía no informa cuándo reanudará el programa para financiar reparaciones y remodelaciones de viviendas. La pausa dejó sin dispersar 12,668 créditos ya autorizados y formalizados, por un total de 935.8 millones de pesos, según una respuesta del instituto a una solicitud de información…",
-    "source": "Xataka México",
-    "url": "https://www.xataka.com.mx/otros-1/mejoravit-sigue-fecha-regreso-infonavit-mantiene-detenidos-12-000-creditos",
-    "category": "Tecnología",
-    "date": "2026-12-22 13:03",
-    "image": ""
-  },
-  {
-    "title": "Expertos en nutrición confirman: \"para que las papas se mantengan frescas y sin brotes, no las guardes en la despensa, sino en el refrigerador\"",
-    "summary": "Las papas son un alimento básico en cualquier cocina mexicana: van en guisados, caldos, purés o como guarnición frita. Por eso es habitual comprarlas por kilo para que duren varios días. Sin embargo, la forma en que se almacenan determina tanto su sabor como su frescura a largo plazo. Durante años, las recomendaciones sanitarias desaconsejaban meter las…",
-    "source": "Xataka México",
-    "url": "https://www.xataka.com.mx/home/expertos-nutricion-confirman-papas-se-mantengan-frescas-brotes-no-guardes-despensa-sino-refrigerador",
-    "category": "Tecnología",
-    "date": "2026-12-22 12:33",
-    "image": ""
-  },
-  {
-    "title": "Aurrera está rematando el celular con mucha batería ideal para regalar: Motorola Moto G86 Power de 256 GB",
-    "summary": "Si te hace falta un celular con una poderosa batería que te dure más de dos días, entonces deberías prestarle atención a este Motorola Moto G86 Power , que además de tener un equilibrio de especificaciones, tiene una batería de 6,720 mAh que promete hasta 52 horas de uso. Puedes encontrarlo en Bodega Aurrera por solo 4,959 pesos . Se puede pagar a 18 meses…",
-    "source": "Xataka México",
-    "url": "https://www.xataka.com.mx/seleccion/aurrera-esta-rematando-celular-mucha-bateria-ideal-para-regalar-motorola-moto-g86-power-256-gb",
-    "category": "Tecnología",
-    "date": "2026-12-22 12:33",
-    "image": ""
-  },
-  {
-    "title": "Mientras el pavo roza los 150 pesos el kilo, el Pollo Navideño de Bachoco se vende por menos de 70 pesos",
-    "summary": "La Nochebuena está a la vuelta de la esquina, y entre las opciones para la cena, el pavo y el pollo suelen ser las preferidas de las familias mexicanas . Sin embargo, la diferencia de precios entre ambas aves suele ser bastante grande. De acuerdo con la Procuraduría Federal del Consumidor , el precio del pavo natural puede alcanzar los 148.70 pesos por…",
-    "source": "Xataka México",
-    "url": "https://www.xataka.com.mx/otros-1/pavo-roza-150-pesos-kilo-pollo-navideno-bachoco-70-pesos",
-    "category": "Economía",
-    "date": "2026-12-22 12:03",
-    "image": ""
-  },
-  {
-    "title": "Multiva fomenta la colaboración intersectorial para el desarrollo de México",
-    "summary": "Desde la perspectiva de la institución, la coordinación entre las autoridades, empresas y la banca será determinante para llevar a cabo los proyectos para el progreso en el país.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/economia/2026/12/22/multiva-fomenta-la-colaboracion-intersectorial-para-el-desarrollo-de-mexico",
-    "category": "Economía",
-    "date": "2026-12-22 08:20",
-    "image": "https://cdn-3.expansion.mx/dims4/default/e8fcc79/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fad%2F7d%2Fb226ef154d9cbf7fcdae668a2cbe%2F2-juan-gabriel-sanchez-alvarez-luis-de-la-fuente-joaquin-diaz-mena-jorge-ermilo-barrera-novelo-esteban-roche-rivero-1.jpg"
-  },
-  {
-    "title": "Warner reduce su oferta en televisión de paga y apuesta por concentrar contenidos en streaming",
-    "summary": "Warner retirará cuatro señales de México a partir de enero de 2027, una decisión que acentúa la reducción de contenidos lineales para la TV de paga frente al crecimiento del streaming.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/empresas/2026/12/22/fusion-paramount-warner-apaga-canales-tv-paga-mexico",
-    "category": "Economía",
-    "date": "2026-12-22 05:55",
-    "image": "https://cdn-3.expansion.mx/dims4/default/33606b9/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fb2%2Fb7%2Ff42e9fd646f5a49f690ff60b7bcc%2Fwarner-bros-historia.jpg"
-  },
-  {
-    "title": "Carlos Fernández-Vega: México SA",
-    "summary": "Hasta ahora, en América Latina México y Brasil han sido una suerte de muralla político-diplomática de contención contra la delirante pretensión imperial de Donald Trump de invadir Cuba, sin que él y sus halcones tomen en cuenta que en la isla no hay Delcys Rodríguez, porque todas están en Miami, el putrefacto punto de encuentro de la ultraderecha.",
-    "source": "La Jornada",
-    "url": "https://www.jornada.com.mx/2026/12/22/opinion/016o1eco?partner=rss",
-    "category": "Política",
-    "date": "2026-12-22 02:11",
-    "image": "",
-    "title_en": "Carlos Fernánezo-Vega: Mexico SA"
-  },
-  {
-    "title": "Preparan retorno gradual de militares a sus cuarteles",
-    "summary": "Tepic, Nay., El próximo año, la presidenta de México, Claudia Sheinbaum, buscará que el Congreso de la Unión apruebe una ley de seguridad interior para mejorar la gobernabilidad en el territorio nacional, garantizar los derechos de los ciudadanos y permitir que las fuerzas armadas sigan a cargo de la seguridad en las entidades donde se requiera.",
-    "source": "La Jornada",
-    "url": "https://www.jornada.com.mx/2026/12/22/politica/005n2pol?partner=rss",
-    "category": "Política",
-    "date": "2026-12-22 02:11",
-    "image": ""
-  },
-  {
-    "title": "Puertos de México recibieron a más de 10.9 millones de pasajeros en 2026",
-    "summary": "Los puertos mexicanos recibieron 10 millones 937 mil pasajeros de cruceros entre enero y noviembre de 2026, lo que representa un incremento de 11.3 por ciento respecto al mismo periodo de 2025, informó este lunes la Secretaría de Marina (Semar).",
-    "source": "La Jornada",
-    "url": "https://www.jornada.com.mx/2026/12/22/politica/008n1pol?partner=rss",
-    "category": "Nación",
-    "date": "2026-12-22 02:11",
-    "image": ""
-  },
-  {
-    "title": "Investigarán a ex fiscal de Chihuahua por ocultar informes sobre fosas en La Salada",
-    "summary": "Chihuahua, Chih., La Fiscalía General del Estado (FGE) investigará al ex titular de esa institución César Jáuregui Moreno y al vicefiscal de Operaciones Estratégicas y Antisecuestro, Arturo Zuany Portillo, por ocultar información relacionada con la existencia de fosas clandestinas en la comunidad La Salada, municipio de Ascensión, donde fueron localizadas…",
-    "source": "La Jornada",
-    "url": "https://www.jornada.com.mx/2026/12/22/estados/023n2est?partner=rss",
-    "category": "Seguridad",
-    "date": "2026-12-22 02:11",
-    "image": ""
-  },
-  {
-    "title": "Jalisco: acusan a escritor de provocar con su novela el asesinato de una nutrióloga",
-    "summary": "Guadalajara, Jal., En un hecho sin precedente, Sergio Jesús Rodríguez Méndez, novelista, cuentista, poeta y promotor local de la lectura, fue aprehendido por la Fiscalía de Jalisco y una jueza lo vinculó a proceso por su “presunta responsabilidad en la provocación o apología de un delito” tras publicar en 2013 su novela Expediente Is 34:14, la cual, a…",
-    "source": "La Jornada",
-    "url": "https://www.jornada.com.mx/2026/12/22/estados/021n2est?partner=rss",
-    "category": "Seguridad",
-    "date": "2026-12-22 02:11",
-    "image": ""
-  },
-  {
-    "title": "Desaceleró la manufactura en noviembre",
-    "summary": "La actividad manufacturera de México mostró una marcada desaceleración en la recta final de 2026, anticipó el indicador mensual oportuno de la actividad manufacturera (IMOAM) que calcula el Instituto Nacional de Estadística y Geografía (Inegi).",
-    "source": "La Jornada",
-    "url": "https://www.jornada.com.mx/2026/12/22/economia/016n1eco?partner=rss",
-    "category": "Nación",
-    "date": "2026-12-22 02:11",
-    "image": ""
-  },
-  {
-    "title": "Avanzan medidas en EU para endurecer el control de exportación de chips",
-    "summary": "La Cámara de Representantes aprobó ayer, con 331 votos a favor y cero en contra, los proyectos de ley destinados a endurecer los controles sobre las exportaciones de chips debido al escándalo de Nvidia. Las regulaciones, que desde el domingo habían sido aprobadas en el Senado, ya recibieron la respuesta de su principal destinatario.",
-    "source": "La Jornada",
-    "url": "https://www.jornada.com.mx/2026/12/22/economia/015n2eco?partner=rss",
-    "category": "Nación",
-    "date": "2026-12-22 02:11",
-    "image": ""
-  },
-  {
-    "title": "Operativo en penal de Acapulco deja un reo muerto y 27 agentes heridos",
-    "summary": "Acapulco, Gro., Un operativo de requisa realizado en el Centro de Reinserción Social (Cereso) de Acapulco, el cual inició el domingo por la noche, derivó en una agresión de internos contra elementos de seguridad que dejó 27 uniformados lesionados –23 de la Guardia Nacional y cuatro de la policía estatal–. Todos reciben atención médica y uno de los agentes…",
-    "source": "La Jornada",
-    "url": "https://www.jornada.com.mx/2026/12/22/estados/022n1est?partner=rss",
-    "category": "Seguridad",
-    "date": "2026-12-22 02:11",
-    "image": ""
-  },
-  {
-    "title": "Reportan disminución de 92% en homicidios dolosos en Nayarit",
-    "summary": "Tepic, Nay., Nayarit es la segunda entidad con el menor número de víctimas por homicidio doloso, únicamente por debajo de Yucatán, informó Marcela Figueroa Franco, titular del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública.",
-    "source": "La Jornada",
-    "url": "https://www.jornada.com.mx/2026/12/22/estados/023n1est?partner=rss",
-    "category": "Seguridad",
-    "date": "2026-12-22 02:11",
-    "image": ""
-  },
-  {
-    "title": "Los módulos de atención ciudadana del INE cerrarán hasta el 4 de enero",
-    "summary": "El Instituto Nacional Electoral (INE) informó que sus 841 Módulos de Atención Ciudadana (MAC) brindarán servicio de manera regular hasta el próximo 23 de diciembre y reanudarán actividades el 4 de enero, con motivo del periodo vacacional de fin de año.",
-    "source": "La Jornada",
-    "url": "https://www.jornada.com.mx/2026/12/22/politica/007n3pol?partner=rss",
-    "category": "Política",
-    "date": "2026-12-22 02:11",
-    "image": ""
-  },
-  {
-    "title": "Intentaré escribir mi propia historia en Toluca, dice Diego Alonso",
-    "summary": "Diego Alonso fue presentado oficialmente como nuevo director técnico del Toluca. El ex futbolista uruguayo definió su llegada a la institución como uno de los desafíos más importantes de su carrera y asumió la exigencia de títulos al frente de un plantel que, bajo el mando del argentino Antonio Mohamed, conquistó seis trofeos en dos años: dos Ligas, un…",
-    "source": "La Jornada",
-    "url": "https://www.jornada.com.mx/2026/12/22/deportes/a11n2dep?partner=rss",
-    "category": "Deportes",
-    "date": "2026-12-22 02:11",
-    "image": ""
-  },
-  {
-    "title": "El crédito al consumo superó 2 billones de pesos a octubre: CNBV",
-    "summary": "La cartera de la banca comercial en crédito al consumo alcanzó un saldo de 2 billones 92 mil 200 millones de pesos al cierre de octubre, un incremento de 12.5 por ciento respecto al mismo mes del año pasado, de acuerdo con cifras de la Comisión Nacional Bancaria y de Valores (CNBV).",
-    "source": "La Jornada",
-    "url": "https://www.jornada.com.mx/2026/12/22/economia/014n1eco?partner=rss",
-    "category": "Nación",
-    "date": "2026-12-22 02:11",
-    "image": ""
-  },
-  {
-    "title": "Luis Hernández Navarro: Puente sobre aguas turbulentas",
-    "summary": "Al terminar el evento conjunto –parte de la Gira por la Vida capítulo México– del EZLN, CNTE y familias buscadoras del 19 de diciembre, el subcomandante Moisés y el profesor Pedro Hernández, secretario general de la sección 9 democrática del SNTE/CNTE, intercambiaron los gafetes usados para la ocasión.",
-    "source": "La Jornada",
-    "url": "https://www.jornada.com.mx/2026/12/22/politica/011a2pol?partner=rss",
-    "category": "Nación",
-    "date": "2026-12-22 02:11",
-    "image": ""
-  },
-  {
-    "title": "Enrique Galván Ochoa: Dinero",
-    "summary": "La pregunta del billón es si el expediente del gobernador emecista de Nuevo León, Samuel García, terminará siendo otra llamarada de petate –como parecen haber sido los casos del ex gobernador morenista de Sinaloa, Rubén Rocha Moya, y de la ex presidenta del Instituto Nacional Electoral, Guadalupe Taddei–, o si realmente existe la intención de llevarlo ante…",
-    "source": "La Jornada",
-    "url": "https://www.jornada.com.mx/2026/12/22/opinion/008o1eco?partner=rss",
-    "category": "Estados",
-    "date": "2026-12-22 02:11",
-    "image": "",
-    "title_en": "Enrique Galvan Ochoa: Money"
-  },
-  {
-    "title": "Conjunto inédito de proust",
-    "summary": "La Biblioteca Nacional de Francia (BNF) adquirió, por una cantidad cercana a 164 millones 456 mil 600 pesos, un “conjunto excepcional” de casi 900 manuscritos y documentos del escritor Marcel Proust, varios de ellos relacionados con la novela En busca del tiempo perdido y el famoso episodio de la magdalena. El fondo, que se hallaba en manos de los herederos…",
-    "source": "La Jornada",
-    "url": "https://www.jornada.com.mx/2026/12/22/cultura/a04n2cul?partner=rss",
-    "category": "Cultura",
-    "date": "2026-12-22 02:11",
-    "image": ""
-  },
-  {
-    "title": "Ajustará el gobierno el Hoy No Circula y reforzará vigilancia a los verificentros",
-    "summary": "El Gobierno de la Ciudad de México informó que habrá ajustes al programa Hoy No Circula y se reforzará la supervisión en los centros de verificación vehicular, donde se establecerá prácticamente un supervisor por establecimiento para evitar actos de corrupción y que automóviles altamente contaminantes obtengan sus hologramas.",
-    "source": "La Jornada",
-    "url": "https://www.jornada.com.mx/2026/12/22/capital/025n3cap?partner=rss",
-    "category": "Estados",
-    "date": "2026-12-22 02:11",
-    "image": ""
-  },
-  {
-    "title": "En vigilancia, urge un compromiso claro de gobernadores y ediles: Murat",
-    "summary": "En el combate a la violencia debe haber un compromiso claro de los gobernadores y de los presidentes municipales, pues la Federación no puede hacerlo todo, señaló el senador de Morena, Alejandro Murat, al considerar que el retiro del Ejército y la Marina de las tareas de seguridad debe realizarse después de analizar la situación en cada entidad.",
-    "source": "La Jornada",
-    "url": "https://www.jornada.com.mx/2026/12/22/politica/005n3pol?partner=rss",
-    "category": "Seguridad",
-    "date": "2026-12-22 02:11",
-    "image": ""
-  },
-  {
-    "title": "Darán plazas permanentes a todos los trabajadores del IMSS-Bienestar",
-    "summary": "Tepic, Nay., Al reconocer que el rescate del sistema público de salud comenzó hasta 2022, después de la pandemia, la presidenta de México, Claudia Sheinbaum, también admitió que existe una precarización laboral entre el personal médico, por lo que se les otorgarán plazas permanentes en vez de los contratos temporales que han tenido.",
-    "source": "La Jornada",
-    "url": "https://www.jornada.com.mx/2026/12/22/politica/010n1pol?partner=rss",
-    "category": "Salud",
-    "date": "2026-12-22 02:11",
-    "image": ""
-  },
-  {
-    "title": "Pemex reconoce retrasos en la distribución de combustibles, pero descarta desabasto",
-    "summary": "La petrolera atribuyó las demoras a trabajos programados y al cierre temporal de puertos, pero aseguró que cuenta con gasolina y diésel suficientes para atender el mercado nacional.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/empresas/2026/12/21/pemex-reconoce-retrasos-distribucion-combustibles",
-    "category": "Economía",
-    "date": "2026-12-21 20:44",
-    "image": "https://cdn-3.expansion.mx/dims4/default/021f6a8/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Fb6%2F1b%2Fae180c644849a66809d28f53a2d4%2Fistock-2252097250.jpg"
-  },
-  {
-    "title": "Benavides lanza oferta para comprar sus acciones y concretar su salida de la Bolsa",
-    "summary": "La oferta contempla hasta 14.05 millones de títulos a un precio de 21.06 pesos por acción y estará vigente hasta el 19 de enero de 2027, mientras Farmacias del Ahorro espera LA autorización para adquirir la cadena.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/empresas/2026/12/21/farmacias-benavides-compra-acciones-salida-bolsa",
-    "category": "Economía",
-    "date": "2026-12-21 16:37",
-    "image": "https://cdn-3.expansion.mx/dims4/default/72993d6/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F2d%2F7f%2F29f4ad594954827887b36d3006f5%2Ffarmacias-benavides-salida-bolsa.png"
-  },
-  {
-    "title": "Dólar cierra en 19.93 pesos; moneda mexicana tiene su mejor jornada desde el 4 de noviembre",
-    "summary": "La Bolsa Mexicana de Valores arrancó la penúltima semana de 2026 con ligeras pérdidas mientras que en EU se registró una jornada positiva.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/mercados/2026/12/21/dolar-cierra-en-19-93-pesos-moneda-mexicana-tiene-su-mejor-jornada-desde-el-4-de-noviembre",
-    "category": "Deportes",
-    "date": "2026-12-21 16:29",
-    "image": "https://cdn-3.expansion.mx/dims4/default/1aa34da/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F8e%2F76%2F4c6dac1f4226b81b2da15b2bef3c%2Fpeso-dolar-tipo-de-cambio.jpeg"
-  },
-  {
-    "title": "Navidad y Reyes concentran 65% de las ventas de juguetes, pero los adultos sostienen el mercado",
-    "summary": "La industria juguetera mexicana moviliza cerca de 2,000 millones de dólares en un mes y contrata a 7,000 trabajadores adicionales para atender la demanda.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/empresas/2026/12/21/ventas-juguetes-navidad-reyes-mexico",
-    "category": "Economía",
-    "date": "2026-12-21 16:20",
-    "image": "https://cdn-3.expansion.mx/dims4/default/dca0a55/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F81%2Fbe%2Fd394a07e43098401b234d0bee555%2Fventas-juguetes-navidad-mexico.jpg"
-  },
-  {
-    "title": "Los hoteles tiran el 12% de sus alimentos, pero esta IA quiere frenar el desperdicio de comida en Navidad",
-    "summary": "Más de 200 cocinas en México utilizan inteligencia artificial de Winnow para identificar los alimentos que terminan en la basura, ajustar su producción y reducir costos.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/tecnologia/2026/12/21/ia-hoteles-desperdicio-alimentos-navidad",
-    "category": "Tecnología",
-    "date": "2026-12-21 14:00",
-    "image": "https://cdn-3.expansion.mx/dims4/default/d06a444/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F47%2F3c%2Fbaeb3dfe49caa5be97324bf709c9%2Fia-comida-hoteles.jpg"
-  },
-  {
-    "title": "La saturación logística de Pemex y menores proveedores provoca la escasez de gasolina",
-    "summary": "La saturación de la infraestructura logística de Pemex y la falta de autotanques han provocado retrasos de hasta cuatro días en las entregas a estaciones de servicio.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/empresas/2026/12/21/escasez-gasolina-temporada-navidena-saturacion-pemex",
-    "category": "Economía",
-    "date": "2026-12-21 12:29",
-    "image": "https://cdn-3.expansion.mx/dims4/default/724b4bd/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F14%2F95%2F33dae7d2415d8ece0ac471e41772%2Flas-desventajas-del-tope-de-24-pesos-por-litro-de-gasolina-analistas-advierten-riesgos.jpeg"
-  },
-  {
-    "title": "InDrive impulsa la movilidad con transparencia, seguridad y libertad de elegir",
-    "summary": "¿Se está convirtiendo inDrive en la nueva puerta de entrada a la movilidad digital en México? Uno de cada dos pasajeros encuestados por la Asociación de Internet MX dijo que fue su primera app.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/bespoke-ad/2026/12/21/indrive-impulsa-la-movilidad-con-transparencia-seguridad-y-libertad-de-elegir",
-    "category": "Tecnología",
-    "date": "2026-12-21 10:56",
-    "image": "https://cdn-3.expansion.mx/dims4/default/875f96d/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2Ffb%2F93%2F841f8ea14f1bab341b4a111999d9%2Fset-8-2013-copy-2.jpg"
-  },
-  {
-    "title": "La Conasami publica en el DOF aumento de 10.5% al salario mínimo para 2027",
-    "summary": "A partir del 1 de enero, los trabajadores deberán recibir un ingreso mínimo equivalente a 10,588.65 pesos mensuales, mientras que en la frontera norte será de 14,080.18 pesos.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/economia/2026/12/21/la-conasami-publica-en-el-dof-aumento-de-10-5-al-salario-minimo-para-2027",
-    "category": "Economía",
-    "date": "2026-12-21 10:36",
-    "image": "https://cdn-3.expansion.mx/dims4/default/bb703e0/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F66%2F9d%2Fa11460e74df5809a381f7b8bec64%2Fsalario-minimo-ajuste-sueldos-mexico.jpeg"
-  },
-  {
-    "title": "México invierte más en acciones, activos de fondos de renta variable crecen 18.7%",
-    "summary": "Los activos de los fondos de renta variable crecieron 18.7% anual en noviembre, el doble que los de deuda. Banxico también registró entradas de dinero a ese segmento.",
-    "source": "Expansión",
-    "url": "https://expansion.mx/mercados/2026/12/21/mexico-invierte-mas-acciones-activos-fondos-renta-variable",
-    "category": "Economía",
-    "date": "2026-12-21 10:19",
-    "image": "https://cdn-3.expansion.mx/dims4/default/76c2583/2147483647/resize/1280x/quality/90/?url=https%3A%2F%2Fcdn-3.expansion.mx%2F8c%2Fbd%2Fdd71418b4f6f9855a08eb11ddbd4%2Fcomo-invierten-los-mexicanos-en-fondos-de-inversion.jpg"
-  },
-  {
-    "title": "Inflación, informalidad y falta de empleos, el “talón de Aquiles” de la economía en Yucatán, advierte el IMEF",
-    "summary": "La economía de Yucatán afronta tres retos: una inflación de 4.87%, la pérdida de 1,719 empleos formales en 2026 respecto a 2025 y una pobreza laboral que afecta a 27 de cada 100 habitantes, cuyos ingresos no alcanzan para cubrir la canasta básica, advierte el IMEF. MÉRIDA.- La creciente informalidad, la alta inflación y falta […]",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/merida/2026/12/22/economia-yucatan-inflacion-informalidad-falta-empleos-imef-2026.html",
-    "category": "Estados",
-    "date": "2026-12-22 20:14",
-    "image": ""
-  },
-  {
-    "title": "Sheinbaum presenta a nueva directora del IPN; supervisa construcción de nuevo campus en Tlaxcala",
-    "summary": "El nuevo plantel ofrecerá cuatro carreras relacionadas con tecnología e ingeniería; tendrá capacidad para recibir a mil 920 alumnos en dos turnos",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/sheinbaum-presenta-a-nueva-directora-del-ipn-supervisa-construccion-de-nuevo-campus-en-tlaxcala/",
-    "category": "Tecnología",
-    "date": "2026-12-22 20:02",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/H2S7YY56NRFF3EBAKHRSDINHJE.png?auth=e0b0cbc3c6328a0005b1ce36402330d16ec7e48d6b9d95c824d2ff35137aac61&smart=true&width=500"
-  },
-  {
-    "title": "CNDH advierte censura por procesamiento de escritor en Jalisco; Artículo 19 acusa persecusión de expresiones artísticas",
-    "summary": "En un pronunciamiento, sostuvo que representa una grave vulneración a los derechos humanos de Sergio Jesús Rodríguez, específicamente a la creación artística",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/cndh-advierte-censura-por-procesamiento-de-escritor-en-jalisco-articulo-19-acusa-persecusion-de-expresiones-artisticas/",
-    "category": "Estados",
-    "date": "2026-12-22 20:02",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/CY7CG3VRXBA45FY4L65RQYHTJQ.jpg?auth=0c3abe03f1502cd25aa370963f5b4f06de8f2aaec8a29ba60c6e7f505182a4f5&smart=true&width=500"
-  },
-  {
-    "title": "Muere Katia Tlatelpa Becerra, Candy Swing, tras un accidente en carretera; regresaba de una función de lucha",
-    "summary": "MORELIA.- La luchadora Katia Tlatelpa Becerra, conocida como Candy Swing, falleció este martes en un accidente carretero ocurrido en la vía Zitácuaro-Tuzantla, en Michoacán. Tenía 25 años. Según los primeros reportes, un grupo de luchadores viajaba en una camioneta a la Ciudad de México, luego de una función que dieron la noche del lunes en […]",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/deportes/2026/12/22/muere-katia-tlatelpa-becerra-candy-swing-tras-un-accidente-en-carretera-regresaba-de-una-funcion-de-lucha.html",
-    "category": "Estados",
-    "date": "2026-12-22 20:02",
-    "image": ""
-  },
-  {
-    "title": "México y EU colaboraron en 20 investigaciones y 80 operativos; Seguridad destaca caída del Chapo Isidro, Ryan Wedding y líder de la Mara",
-    "summary": "",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/mexico-y-eu-colaboraron-en-20-investigaciones-y-80-operativos-seguridad-destaca-caida-del-chapo-isidro-ryan-wedding-y-lider-de-la-mara/",
-    "category": "Nación",
-    "date": "2026-12-22 20:00",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/ATFCZCFF3NCSBKCUJ6GSTPIW3I.jpg?auth=91375627f106ab2357174a13fc2d76147cfb5279b8a455dfe734e93b404bc9f6&smart=true&width=500"
-  },
-  {
-    "title": "EN VIVO | Clima CDMX y resto de México hoy martes 22 de diciembre: Frente frío 14 y Segunda Tormenta Invernal se desplazarán sobre el norte del país",
-    "summary": "Consulta en tiempo real actualizaciones, alertas, noticias y reportes sobre las condiciones meteorológicas en el país",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/22/en-vivo-clima-cdmx-y-resto-de-mexico-hoy-martes-22-de-diciembre/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-22 19:57",
-    "image": "https://www.infobae.com/resizer/v2/RG3DOHLOUBCRLKZ4OVOFPWJQSY.png?auth=1fcd931c01041961dd44c460c85136c2f652fef31488b3d8b74ee919584b12a5&smart=true&width=2752&height=1536",
-    "summary_en": "Consultation in real-time updates, alerts, news and reports about climate conditions in the country"
-  },
-  {
-    "title": "Refuerzan seguridad en penal de Acapulco tras motín que dejo un muerto y 5 heridos; trasladan 18 internos a penales federales",
-    "summary": "Mediante un comunicado, la dependencia informó que las actividades al interior del centro penitenciario se desarrollan de manera cotidiana",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/estados/refuerzan-seguridad-en-penal-de-acapulco-tras-motin-que-dejo-un-muerto-y-5-heridos-trasladan-18-internos-a-penales-federales/",
-    "category": "Nación",
-    "date": "2026-12-22 19:54",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/HJKS5FEKFNHQBEADQZFHO2MOZE.jpg?auth=e41421f53a2e03286243c3f3a01d1f5538eccbf6e97aad34458339878a36d370&smart=true&width=500"
-  },
-  {
-    "title": "Cumple más de 12 horas bloqueo de ambulantes en Av. Hidalgo; exigen permiso para instalar romería navideña en la Alameda",
-    "summary": "Los inconformes señalaron que desde septiembre comenzaron las gestiones ante autoridades capitalinas para la instalación de la romería",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/metropoli/cumple-mas-de-12-horas-bloqueo-de-ambulantes-en-av-hidalgo-exigen-permiso-para-instalar-romeria-navidena-en-la-alameda/",
-    "category": "Estados",
-    "date": "2026-12-22 19:52",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/UF4NTZVXTNGPNOEKKILVCP4B3E.jpg?auth=3a25c82fc8f9b3f334b41b4f631bdf7f2c2127ee133b0a6481a0a2eee597d972&smart=true&width=500"
-  },
-  {
-    "title": "Fraudes con servicios de paquetería falsos: pasos para evitar caer en una estafa",
-    "summary": "CIUDAD DE MÉXICO.- La Secretaría de Seguridad Ciudadana (SSC) de la Ciudad de México alertó sobre una modalidad de fraude digital en la que, mediante el envío de falsas notificaciones de servicios de paquetería, ciberdelincuentes buscan obtener información personal y bancaria de las personas que realizan compras por internet durante la temporada navideña.…",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/mexico/2026/12/22/fraudes-con-servicios-de-paqueteria-falsos-pasos-para-evitar-caer-en-una-estafa.html",
-    "category": "Tecnología",
-    "date": "2026-12-22 19:46",
-    "image": ""
-  },
-  {
-    "title": "Escritor Sergio Jesús Rodríguez detenido en Jalisco por una novela de vampiros pide no malinterpretar su obra",
-    "summary": "El autor compartió mensajes de apoyo en sus redes sociales, donde se explica la naturaleza de la historia que cuenta Expediente Is34:14",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/23/escritor-sergio-jesus-rodriguez-detenido-en-jalisco-por-una-novela-de-vampiros-pide-no-malinterpretar-su-obra/",
-    "category": "Tecnología",
-    "date": "2026-12-22 19:45",
-    "image": "https://www.infobae.com/resizer/v2/DOLT6QWLXJFL5JIB5ZE6JD6PGE.png?auth=6cf3f46aef00249611e395183d0a1d20634efdbffbf1f5d695667d1bd7f7f910&smart=true&width=1536&height=1024"
-  },
-  {
-    "title": "Edgar Núñez, chef mexicano: “Si vas a hacer bacalao a la vizcaína, hay una pregunta que te puede ahorrar pagar de más”",
-    "summary": "Ante la elevación de la demanda en temporada navideña muchos aprovechan para vender otros pescados como si fueran bacalao",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/23/edgar-nunez-chef-mexicano-si-vas-a-hacer-bacalao-a-la-vizcaina-hay-una-pregunta-que-te-puede-ahorrar-pagar-de-mas/",
-    "category": "Nación",
-    "date": "2026-12-22 19:40",
-    "image": "https://www.infobae.com/resizer/v2/PPI3NEWZXFCXRFIPWSBSVECPSY.png?auth=e65da402997a34a68703d33e8ed7834a259b366c9cf0f8f245025f165c046c87&smart=true&width=2752&height=1536"
-  },
-  {
-    "title": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy lunes 22 de diciembre: detención de 27 personas por extorsión y halconeo termina con bloqueos en Coatepec de Harinas",
-    "summary": "Sigue las noticias más destacadas sobre narcotráfico y seguridad en tiempo real en Infobae México",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/22/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-lunes-22-de-diciembre/",
-    "category": "Seguridad",
-    "date": "2026-12-22 19:38",
-    "image": "https://www.infobae.com/resizer/v2/4DCM3Y4JM5FKJO7QMZV5CG4ZXY.jpg?auth=c9beb85b56c22f09c237d58f6e10cfdc7aeba43b3dad1e95bd5a6f26e48bed5d&smart=true&width=1025&height=652",
-    "summary_en": "Following the most outstanding news about drug trafficking and real-time security in Infobae Mexico"
-  },
-  {
-    "title": "¿Qué está pasando en el Metro y Metrobús hoy 22 de diciembre? Una persona muere tras caer a las vías de la Línea 2 del Metro",
-    "summary": "Información y actualización del servicio de transporte público en la capital este martes en vivo minuto a minuto",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/22/que-esta-pasando-en-el-metro-y-metrobus-hoy-22-de-diciembre/",
-    "category": "Nación",
-    "date": "2026-12-22 19:38",
-    "image": "https://www.infobae.com/resizer/v2/2U4YW7BYKFA4VN4BHISP3REIUU.jpg?auth=804b5511f80a4dd1ecdfc573b06ef319ac13898f6e5b779acfc2ff1a2fdee7af&smart=true&width=1920&height=1281",
-    "summary_en": "Information and update of public transport service in the capital this Tuesday live minute by minute"
-  },
-  {
-    "title": "De Camboya a Michoacán: autoridades frenan la entrada de más de 8 millones de cigarros presuntamente pirata en Lázaro Cárdenas",
-    "summary": "Tres días antes, dependencias federales habían confirmado el aseguramiento de casi 36 millones de cigarrillos dentro del mismo punto aduanero del Pacífico mexicano",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/23/de-camboya-a-michoacan-autoridades-frenan-la-entrada-de-mas-de-8-millones-de-cigarros-presuntamente-pirata-en-lazaro-cardenas/",
-    "category": "Estados",
-    "date": "2026-12-22 19:37",
-    "image": "https://www.infobae.com/resizer/v2/65B7S2EUABF5XLWJJRYTZSWBPY.jpg?auth=891dbecf73424258918083553fd69456d88f7ad338fbd8fe35680abc1493e476&smart=true&width=1920&height=1080"
-  },
-  {
-    "title": "Taller clandestino de pirotecnia explota y causa daños en Jaltocán, Hidalgo",
-    "summary": "PACHUCA.- La explosión de material pirotécnico generó alarma entre los habitantes del barrio de Chalahuitzintla, en Jaltocán, Hidalgo. El estallido destruyó parte de una vivienda donde presuntamente operaba un taller clandestino y ocasionó daños materiales en las inmediaciones. El siniestro se registró la mañana de este martes sobre la calle Xochiyayo, sin…",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/mexico/2026/12/22/taller-clandestino-de-pirotecnia-explota-y-causa-danos-en-jaltocan-hidalgo.html",
-    "category": "Estados",
-    "date": "2026-12-22 19:30",
-    "image": ""
-  },
-  {
-    "title": "Somos pide al gobierno de Morelos proteger a la familia de Oswaldo Castañeda y realizar un mapa de riesgos electorales",
-    "summary": "El partido de oposición ya vio cómo la violencia política le quitó la vida a uno de sus militantes",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/23/somos-pide-al-gobierno-de-morelos-proteger-a-la-familia-de-oswaldo-castaneda-y-realizar-un-mapa-de-riesgos-electorales/",
-    "category": "Seguridad",
-    "date": "2026-12-22 19:26",
-    "image": "https://www.infobae.com/resizer/v2/JMUW7DOS4VCYLK2QEV6XHEFMSM.jpg?auth=93a0ad3215735415ac70cb7dc0c8a8043329494eb5126a1621c962d2a0886041&smart=true&width=1920&height=1080"
-  },
-  {
-    "title": "Morena cancela anuncio de candidato virtual en Miguel Hidalgo tras queja de aspirante en redes sociales",
-    "summary": "La dirigencia dio a conocer que este martes solo se anunciarán las designaciones de Xochimilco y Tláhuac",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/23/morena-cancela-anuncio-de-candidato-virtual-en-miguel-hidalgo-tras-queja-de-aspirante-en-redes-sociales/",
-    "category": "Tecnología",
-    "date": "2026-12-22 19:24",
-    "image": "https://www.infobae.com/resizer/v2/6N3JMK53HRF4HHXC5TYF7PTE3E.png?auth=abb8c82b567e408ba4467605189e4c7fa133b07d7ce29cc0f3c54cc93201f681&smart=true&width=1920&height=1080"
-  },
-  {
-    "title": "Gobierno de Yucatán analiza el agua de Telchac Puerto: enérgica respuesta del alcalde",
-    "summary": "MÉRIDA.— La calidad del agua de mar en una zona de Telchac Puerto se encuentra bajo evaluación de las autoridades sanitarias luego de que la Comisión Federal para la Protección contra Riesgos Sanitarios (Cofepris) la declaró no apta para bañarse por un registro elevado de enterococos. Según el Gobierno del Estado, en un muestreo reciente […]",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/yucatan/2026/12/22/gobierno-de-yucatan-analiza-el-agua-de-telchac-puerto-energica-respuesta-del-alcalde.html",
-    "category": "Estados",
-    "date": "2026-12-22 19:24",
-    "image": ""
-  },
-  {
-    "title": "Cambian las transferencias bancarias en México y estos son los riesgos que puede tener el uso de QR",
-    "summary": "Las disposiciones implican ajustes en la forma en que los usuarios autorizan movimientos, registran destinatarios y validan pagos desde las aplicaciones de sus bancos lo cual puede incrementar algunos riesgos como fraude o suplantación",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/23/cambian-las-transferencias-bancarias-en-mexico-y-estos-son-los-riesgos-que-puede-tener-el-usar-qr/",
-    "category": "Nación",
-    "date": "2026-12-22 19:17",
-    "image": "https://www.infobae.com/resizer/v2/OUQAZUVECFBTBHT77AMUK5SXBI.png?auth=d99ba41bf124e74dd2b4906855a73e2a8044f85b0bbbda58b753aaada2b96de1&smart=true&width=2752&height=1536"
-  },
-  {
-    "title": "Liga MX Femenil presenta calendario del Clausura 2027: cuándo inicia, clásicos y liguilla",
-    "summary": "El certamen comienza el 9 de enero y contempla partidos en 18 estadios del país para definir a quienes pelearán por el título",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/deportes/2026/12/23/liga-mx-femenil-presenta-calendario-del-clausura-2027-cuando-inicia-clasicos-y-liguilla/",
-    "category": "Deportes",
-    "date": "2026-12-22 19:05",
-    "image": "https://www.infobae.com/resizer/v2/TIWOBA5FY5FHLLL2XZFYDRYTTI.jpg?auth=8e1b80c9bf8031f3d6700f5a8a445baf7f719165622c3403f785067bcda71a7b&smart=true&width=1920&height=1080"
-  },
-  {
-    "title": "Localizan seis cuerpos con señales de tortura en camino rural de El Papayo, Guerrero",
-    "summary": "Los cadáveres fueron descubiertos en un camino de tierra de esta comunidad de la costa del Pacífico, detalló una fuente de la Secretaría de Seguridad.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/politica/localizan-seis-cuerpos-senales-tortura-camino-rural-papayo-guerrero-20261222-850330.html",
-    "category": "Estados",
-    "date": "2026-12-22 19:03",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/06/19/6a360158e7b76.webp"
-  },
-  {
-    "title": "ATY anuncia ajustes de horarios y rutas en el sistema del Va y Ven: así operará en Navidad y Año Nuevo",
-    "summary": "MÉRIDA.- La Agencia de Transporte de Yucatán (ATY) brinda los detalles sobre los horarios y ajustes en la operación del transporte público durante las fiestas decembrinas, así como las condiciones del servicio del Sistema Va-y-Ven para los días festivos y el periodo vacacional de invierno. Los días 24, 25 y 31 de diciembre, así como […]",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/merida/2026/12/22/aty-anuncia-ajustes-de-horarios-y-rutas-en-el-sistema-del-va-y-ven-asi-operara-en-navidad-y-ano-nuevo.html",
-    "category": "Estados",
-    "date": "2026-12-22 19:03",
-    "image": ""
-  },
-  {
-    "title": "José Madero abre su museo en CDMX; fans podrán ver sus guitarras y vestuarios icónicos",
-    "summary": "La muestra ofrece una inmersión en la carrera solista de José Madero con artículos personales y de gira",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/espectaculos/jose-madero-abre-su-museo-en-cdmx-fans-podran-ver-sus-guitarras-y-vestuarios-iconicos/",
-    "category": "Estados",
-    "date": "2026-12-22 18:56",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/O7C35X6ZUNFYXGW4ELU6ZWSMOM.jpg?auth=a7d29dc4283728a907148d8ed8bbcd66ebe6bc17ca719313e5f8c7d169c5a20d&smart=true&width=500"
-  },
-  {
-    "title": "México realiza 188 extradiciones a Estados Unidos desde que Trump asumió la presidencia, informa embajador Ronald Johnson",
-    "summary": "El diplomático estadounidense difundió los resultados como parte de una serie de 12 logros sobre cooperación bilateral",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/23/mexico-realiza-188-extradiciones-a-estados-unidos-desde-que-trump-asumio-la-presidencia-informa-embajador-ronald-johnson/",
-    "category": "Política",
-    "date": "2026-12-22 18:51",
-    "image": "https://www.infobae.com/resizer/v2/2256KT6S7JERVM4SUNXWGAS77U.JPG?auth=2d37360877eb8d42733936d3609eb4c3be4e4ac363fff10d309750e98fd17f73&smart=true&width=6366&height=4064"
-  },
-  {
-    "title": "¿De qué trata la novela Expediente Is 34:14?; detienen a escritor en Jalisco por novela de vampiros",
-    "summary": "La Fiscalía de Jalisco vinculó a proceso a Sergio Jesús Rodríguez Méndez por presunta apología del delito tras cateos y el aseguramiento de ejemplares de su obra",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/tendencias/de-que-trata-la-novela-expediente-is-3414-detienen-a-escritor-en-jalisco-por-novela-de-vampiros/",
-    "category": "Seguridad",
-    "date": "2026-12-22 18:49",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/RAV2F2ZTCFFBTHAMLUOLH2V43I.png?auth=a7c9020a3ebed1884f4cf2f58ebb500b14acdfc989bc1f9cbba1f58261749c1b&smart=true&width=500"
-  },
-  {
-    "title": "Precio de la mezcla mexicana de petróleo de este martes 22 de diciembre",
-    "summary": "Los precios de la mezcla mexicana de petróleo son actualizados diariamente por la página web de Pemex",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/23/precio-de-la-mezcla-mexicana-de-petroleo-de-este-martes-22-de-diciembre/",
-    "category": "Economía",
-    "date": "2026-12-22 18:46",
-    "image": "https://www.infobae.com/resizer/v2/33YTBUE3OBBPVLFWGLPV32LPWE.jpg?auth=3889e84da0417e29dec70095ad833c155ddf73f4af64314531229c0aae47fc2f&smart=true&width=1920&height=1080",
-    "summary_en": "Prices of Mexican oil mix are updated daily by pemex's website"
-  },
-  {
-    "title": "Jefe de la DEA afirma que es momento de ejercer “máxima presión” contra los cárteles mexicanos y sus facilitadores",
-    "summary": "Desde la llegada de Donald Trump a su segundo mandato, Estados Unidos ha designado a ocho organizaciones criminales mexicanas como terroristas",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/23/jefe-de-la-dea-afirma-que-es-momento-de-ejercer-maxima-presion-contra-los-carteles-mexicanos-y-sus-facilitadores/",
-    "category": "Política",
-    "date": "2026-12-22 18:44",
-    "image": "https://www.infobae.com/resizer/v2/OC5T5TRTJBBURCB6GWHY5RURTA.jpg?auth=5cdba640a1b2d889659c9a142d1a0e971cd81721077f4fc9cf0a4cf4eabea959&smart=true&width=516&height=327"
-  },
-  {
-    "title": "Tecmol cambia el McLaren por un vocho tras las críticas por llegar en un auto de 10 millones a su registro con el Partido Verde",
-    "summary": "El aspirante a la alcaldía de Ciudad Valles cambió el McLaren por un Volkswagen clásico y habló sobre los lujos, después de convertirse en tendencia por su registro con el PVEM en San Luis Potosí",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/23/tecmol-cambia-el-mclaren-por-un-vocho-tras-las-criticas-por-llegar-en-un-auto-de-10-millones-a-su-registro-con-el-partido-verde/",
-    "category": "Estados",
-    "date": "2026-12-22 18:44",
-    "image": "https://www.infobae.com/resizer/v2/FKUHRBV5KBBJ5LP6MDSY5NUA44.png?auth=295a0e81aa7a97f476a672ad4039dca3e1006b2ec2663700d0c5a2d8d95f1c15&smart=true&width=2752&height=1536"
-  },
-  {
-    "title": "Pobreza laboral alcanza al 27.3% de la población en Yucatán; alertan por rezago salarial",
-    "summary": "El presidente del Instituto Mexicano de Ejecutivos de Finanzas manifestó que el indicador muestra una ligera mejoría frente a mediciones intermedias del año",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/estados/pobreza-laboral-alcanza-al-273-de-la-poblacion-en-yucatan-alertan-por-rezago-salarial/",
-    "category": "Estados",
-    "date": "2026-12-22 18:42",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/6GBRXZJ3SFFCZG7AD7FMZX3DS4.jpg?auth=b8743522a6ebd34765d5bd13ddac8b67b6f6229d6ba834950a4873523fa7499a&smart=true&width=500"
-  },
-  {
-    "title": "Guatemala extradita a México al israelí Yoel Malka por trata: ¿qué es la secta Lev Tahor?",
-    "summary": "El gobierno de Guatemala extraditó a México al fugitivo Yoel Malka de origen israelí vinculado a la secta ultraortodoxa Lev Tahor, que enfrenta cargos por posible delincuencia organizada con fines de trata de personas, informó la FGR. Asimismo, indica que el extranjero era requerido por el juez de Distrito Especializado en el Sistema Penal Acusatorio […]",
-    "source": "Diario de Yucatán",
-    "url": "https://www.yucatan.com.mx/mexico/2026/12/22/guatemala-extradita-mexico-yoel-malka-trata-secta-lev-tahor.html",
-    "category": "Política",
-    "date": "2026-12-22 18:41",
-    "image": ""
-  },
-  {
-    "title": "Senado de Chile ratifica a Juan Andrés Fontaine como consejero del Banco Central",
-    "summary": "El Senado chileno aprobó la nominación de Juan Andrés Fontaine, exministro del fallecido expresidente Sebastián Piñera, como nuevo integrante del Consejo del Banco Central.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/economia/senado-chile-ratifica-juan-andres-fontaine-consejero-banco-central-20261222-850327.html",
-    "category": "Economía",
-    "date": "2026-12-22 18:39",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2024/12/17/6761f02ac1d16.r_d.1087-471-0.png"
-  },
-  {
-    "title": "Empresas estadounidenses buscan mayor certidumbre fiscal y regulatoria en México",
-    "summary": "La revisión de las reglas tributarias y el temor a impuestos retroactivos ponen en alerta a compañías de Estados Unidos que evalúan sus inversiones y contrataciones en México para 2027",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/23/empresas-estadounidenses-buscan-mayor-certidumbre-fiscal-y-regulatoria-en-mexico/",
-    "category": "Economía",
-    "date": "2026-12-22 18:39",
-    "image": "https://www.infobae.com/resizer/v2/DDT2MCA3JMBDSNCA76POHKYENM.jpg?auth=febd68c898e869ab73ca681e12b23da67306bff04f9038cf3ee766310bbad1aa&smart=true&width=5500&height=3667"
-  },
-  {
-    "title": "América vs Monterrey - EN VIVO - Sigue aquí el minuto a minuto de la Final Femenil",
-    "summary": "Sigue aquí el minuto a minuto de la gran final del futbol femenil mexicano",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/america-vs-monterrey-en-vivo-sigue-aqui-el-minuto-a-minuto-de-la-final-femenil/",
-    "category": "Deportes",
-    "date": "2026-12-22 18:37",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/LGRZXDPTA5CKTA473IN464GXPE.jpg?auth=8e41b3f0cd376d0c0599ccbecf18bb2e3d9aa88af5806994b2ec6e738803ce3b&smart=true&width=500"
-  },
-  {
-    "title": "Verificentros tendrán horario especial en CDMX por fiestas decembrinas; así operarán el 24 y 31 de diciembre",
-    "summary": "La Secretaría del Medio Ambiente precisó que esta medida responde a lo establecido en la Ley Federal del Trabajo",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/metropoli/verificentros-tendran-horario-especial-en-cdmx-por-fiestas-decembrinas-asi-operaran-el-24-y-31-de-diciembre/",
-    "category": "Medio Ambiente",
-    "date": "2026-12-22 18:35",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/2ZQAKXUXHFBQBKIRWVZF4YOGEY.jpg?auth=e9b2264dff5ba8a806e40b028342e22f68f6f0433d8affb7960e0fc08c210ed3&smart=true&width=500"
-  },
-  {
-    "title": "Embajador Johnson presume 188 extradiciones de México a EU; \"es un ejemplo de lo que podemos lograr trabajando juntos\"",
-    "summary": "Como parte de su informe \"12 logros que marcan la diferencia\", agregó que se cooperó en operaciones contra seis criminales de los más buscados por el FBI",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/embajador-johnson-presume-188-extradiciones-de-mexico-a-eu-es-un-ejemplo-de-lo-que-podemos-lograr-trabajando-juntos/",
-    "category": "Nación",
-    "date": "2026-12-22 18:32",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/A3VXIASCKVF4PE42J3EPY543WA.jpg?auth=936f366f493d72fa974c38fbad7925e9be7485e677f361ecf8c9e1ea1fe6224f&smart=true&width=500"
-  },
-  {
-    "title": "Somos exige a Morelos garantizar elecciones libres y pacíficas en 2027; pide protección para familiares de dirigente asesinado",
-    "summary": "Guadalupe Acosta Naranjo se reunió con la gobernadora Margarita González Saravia y entregó un documento con cinco peticiones",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/somos-exige-a-morelos-garantizar-elecciones-libres-y-pacificas-en-2027-pide-proteccion-para-familiares-de-dirigente-asesinado/",
-    "category": "Estados",
-    "date": "2026-12-22 18:29",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/WKQBQZB5JNAFDAF56XHPGVL25E.jpg?auth=28c5d4ee616ce21373a43bf1ad572ad6a3519add1cc89837e2dd8624b86b74f3&smart=true&width=500"
-  },
-  {
-    "title": "Octagón, Pimpinela, Hijo de Fishman y otros luchadores estarían graves tras accidente automovilístico en Michoacán",
-    "summary": "Una camioneta de transporte que viajaba hacia Zitácuaro impactó de frente contra un camión de gas; dos personas recibieron traslado al Hospital Regional",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/deportes/2026/12/22/octagon-pimpinela-hijo-de-fishman-y-otros-luchadores-estarian-graves-tras-accidente-automovilistico-en-michoacan/",
-    "category": "Salud",
-    "date": "2026-12-22 18:27",
-    "image": "https://www.infobae.com/resizer/v2/BAS2PMBMBFCMPDS4B5UZMLJONM.png?auth=87edb278b4b1d8a2adbac9dd830f1fcd66566541b048c51d602a3f4e4fc9369d&smart=true&width=2752&height=1536"
-  },
-  {
-    "title": "Condenan a más de 300 años de cárcel a tres de \"Los Petriciolet\"; banda secuestraba en CDMX y Edomex",
-    "summary": "De acuerdo con la Fiscalía General de la República (FGR), la organización criminal está relacionada con los asesinatos de los hijos de dos empresarios",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/condenan-a-mas-de-300-anos-de-carcel-a-tres-de-los-petriciolet-banda-secuestraba-en-cdmx-y-edomex/",
-    "category": "Seguridad",
-    "date": "2026-12-22 18:25",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/JKPS7JIGI5CFJEQKYVCVVRRUSY.jpg?auth=4d062c450e3a2e8a968091a0e8270a3e38fe1b23b9254576de88e8481145950b&smart=true&width=500"
-  },
-  {
-    "title": "Pemex apuesta por las empresas privadas para extraer hasta 450 mil barriles diarios de petróleo adicionales",
-    "summary": "La empresa pública del Estado considera que su unión con la inversión privada la hará más productiva en los próximos años",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/23/pemex-apuesta-por-las-empresas-privadas-para-extraer-hasta-450-mil-barriles-diarios-de-petroleo-adicionales/",
-    "category": "Economía",
-    "date": "2026-12-22 18:25",
-    "image": "https://www.infobae.com/resizer/v2/CSL5UDVYTNFXTDYPRZQ5GAB7O4.jpg?auth=eb745f80f50528adc2c057b863837813aff5657f7b1abd39777bcbd1266a6b96&smart=true&width=1920&height=1080"
-  },
-  {
-    "title": "Clima en CDMX para Nochebuena y Navidad: temperaturas mínimas, lluvias y rachas de viento",
-    "summary": "Consulta el pronóstico del clima en CDMX para Nochebuena y Navidad: temperaturas mínimas, posibles heladas en zonas serranas, lluvias aisladas y recomendaciones de Protección Civil.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/estados/clima-cdmx-nochebuena-navidad-temperaturas-minimas-lluvias-rachas-viento-20261222-850326.html",
-    "category": "Medio Ambiente",
-    "date": "2026-12-22 18:23",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/12/16/69423080e1808.png"
-  },
-  {
-    "title": "CDMX iniciará 2027 con cierres viales por obras de repavimentación: anuncian inversión de 2 mil millones de pesos para mejorar avenidas y calles",
-    "summary": "La administración capitalina destinará dos mil millones de pesos para rehabilitar arterias primarias en horarios nocturnos, reciclando asfalto viejo y modernizando vías como Circuito Interior antes del periodo de lluvias",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/22/cdmx-iniciara-2027-con-cierres-viales-por-obras-de-repavimentacion-anuncian-inversion-de-2-mil-millones-de-pesos-para-mejorar-avenidas-y-calles/",
-    "category": "Estados",
-    "date": "2026-12-22 18:20",
-    "image": "https://www.infobae.com/resizer/v2/7CWKFX4IPNAD5D3ZDTPQDMDYLM.jpg?auth=cb2f498054b5e6b639f6c7f4f14626831eca53f553c9541724799cbaa03c84f1&smart=true&width=6000&height=4000"
-  },
-  {
-    "title": "Diputada de Jalisco cuestiona al fiscal por caso de Sergio Jesús Rodríguez; pide revisar su permanencia",
-    "summary": "",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/cultura/diputada-de-jalisco-cuestiona-al-fiscal-por-caso-de-sergio-jesus-rodriguez-pide-revisar-su-permanencia/",
-    "category": "Estados",
-    "date": "2026-12-22 18:06",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/6FELCHLQTFELLLO7CPBNCJ4ZQI.png?auth=3a2d49a3fc2d260a6c43f1c796ca328a691518e95d608c110bfc35acd67237dc&smart=true&width=500"
-  },
-  {
-    "title": "Hombre asesina a sus padres y esposa en Acámbaro, Guanajuato; presunto agresor escapa en motocicleta",
-    "summary": "La FGE informó que inició una carpeta de investigación por el crimen suscitado alrededor de las 11:00 de la noche de este 21 de diciembre",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/estados/hombre-asesina-a-sus-padres-y-esposa-en-acambaro-guanajuato-presunto-agresor-escapa-en-motocicleta/",
-    "category": "Ciencia",
-    "date": "2026-12-22 17:55",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/6AVUCMEVO5BVFFIYOUNLQFUZ7I.jpg?auth=2a3b0abc4a67edba39f3967dc47b89e86d9d3db9edd290cf6aa52e649003afa3&smart=true&width=500"
-  },
-  {
-    "title": "La ley permite mantener escolta a Rubén Rocha Moya hasta por 3 años, justifica gobernadora de Sinaloa",
-    "summary": "El resguardo para el mandatario con licencia sigue vigente, se realiza con policías estatales",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/22/la-ley-permite-mantener-escolta-a-ruben-rocha-moya-hasta-por-3-anos-justifica-gobernadora-de-sinaloa/",
-    "category": "Estados",
-    "date": "2026-12-22 17:53",
-    "image": "https://www.infobae.com/resizer/v2/TORP46JM4ZG3BKUDKGYYCDG6EU.jpg?auth=88e77d63eaae751eb6cd3f1be9b044b559bda8a67ac038f61b5efb2109e9b5b1&smart=true&width=1920&height=1090"
-  },
-  {
-    "title": "El nuevo director técnico de Estados Unidos reconoció que \"enfrentar a México es una de las razones por las que acepté el reto\"",
-    "summary": "El nuevo estratega de las barras y las estrellas reconoció la importancia de enfrentar al Tri",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/deportes/el-nuevo-director-tecnico-de-estados-unidos-reconocio-que-enfrentar-a-mexico-es-una-de-las-razones-por-las-que-acepte-el-reto/",
-    "category": "Nación",
-    "date": "2026-12-22 17:51",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/55DWA2IC25AXJMEWE3SY4ZVPFY.jpg?auth=5c7cc408e936baa5731b84fa3b48657d2e6f330d9418d28a7b164d579868f4ca&smart=true&width=500"
-  },
-  {
-    "title": "Reviven video donde Mon Laferte fingió no ser ella para evitar a una fan en CDMX",
-    "summary": "Usuarios revivieron una grabación donde Mon Laferte confesó que negó su identidad ante una seguidora en el Centro Histórico para evitar aglomeraciones",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/22/reviven-video-donde-mon-laferte-fingio-no-ser-ella-para-evitar-a-una-fan-en-cdmx/",
-    "category": "Estados",
-    "date": "2026-12-22 17:48",
-    "image": "https://www.infobae.com/resizer/v2/4F5M3JMEMRAOHNX2IXLMUT7YRA.jpg?auth=9120814ac04e89ea1ab726db20f9ea350d1e48b9b72f89e91c9eef19a8a8d793&smart=true&width=1920&height=1171"
-  },
-  {
-    "title": "Alito Moreno se lanza contra Máynez: lo tacha de esquirol de Morena por negarse a formar bloque opositor",
-    "summary": "El dirigente de Movimiento Ciudadano exhibió a Vicente Fox cuando era opositor del PRI y la nueva postura del expresidente, la cual respalda el bloque opositor entre el tricolor y el blanquiazul",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/22/alito-moreno-se-lanza-contra-maynez-lo-tacha-de-esquirol-de-morena-por-negarse-a-formar-bloque-opositor/",
-    "category": "Deportes",
-    "date": "2026-12-22 17:46",
-    "image": "https://www.infobae.com/resizer/v2/GVJIUEBXEVHGBIKPEKMVNHT6RM.png?auth=c416ae2d132391eb2bd65af4b62890eacb7597387ebb5c8f8a899958394831b5&smart=true&width=1920&height=1080"
-  },
-  {
-    "title": "¡Justicia para Carolina Flores! Extraditan a suegra acusada de feminicidio",
-    "summary": "Ocho meses después del feminicidio de Carolina Flores Gómez, exreina de belleza de Baja California, su suegra, Erika María N., ha sido extraditada desde Venezuela para enfrentar la justicia mexicana. La joven fue asesinada en abril de 2026 en un departamento de Polanco. La Fiscalía Capitalina obtuvo una orden de aprehensión contra Erika María N., señalada…",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/videos/justicia-carolina-flores-extraditan-suegra-acusada-feminicidio-20261222-850320.html",
-    "category": "Seguridad",
-    "date": "2026-12-22 17:40",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/22/6b2b09ed40bfc.png"
-  },
-  {
-    "title": "Jobo mexicano: qué es y cuáles son los beneficios de este codiciado fruto que llegará a Estados Unidos",
-    "summary": "Desde el punto de vista alimentario, el principal interés del jobo está en que aporta agua, carbohidratos, fibra y compuestos vegetales como carotenoides y polifenoles",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/22/jobo-mexicano-que-es-y-cuales-son-los-beneficios-de-este-codiciado-fruto-que-llegara-a-estados-unidos/",
-    "category": "Nación",
-    "date": "2026-12-22 17:38",
-    "image": "https://www.infobae.com/resizer/v2/YV5NDBX4AFG2BJZHBFDQNEVYAM.png?auth=843b25d6451641f3d1f89204c7ba09f9d7f39b19e812f96e8585fdbaf3ff10bc&smart=true&width=2752&height=1536"
-  },
-  {
-    "title": "Un mexicano se encargó de distribuir metanfetamina entre California y Oregón: se declaró culpable ante una corte en Estados Unidos",
-    "summary": "Manuel Camacho Minjarez compraba metanfetamina barata en el sur y obtenía ganancias de hasta mil 100 dólares al revenderla",
-    "source": "Infobae México",
-    "url": "https://www.infobae.com/mexico/2026/12/22/un-mexicano-se-encargo-de-distribuir-metanfetamina-entre-california-y-oregon-se-declaro-culpable-ante-una-corte-en-estados-unidos/",
-    "category": "Nación",
-    "date": "2026-12-22 17:34",
-    "image": "https://www.infobae.com/resizer/v2/FBZJMFXY5ZD7XHJR7AG73BKPYE.jpg?auth=1eaa8ae9ba026c6d188c5e848734794e3bfdc676712f405cf84d0159c868e8de&smart=true&width=1920&height=1080"
-  },
-  {
-    "title": "Michoacán invierte 31,000 millones de pesos en infraestructura",
-    "summary": "El gobernador reporta una inversión histórica en obras, que incluye la rehabilitación de más de 2,900 kilómetros de carreteras estatales.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/estados/michoacan-invierte-31-000-millones-pesos-infraestructura-20261222-850317.html",
-    "category": "Estados",
-    "date": "2026-12-22 17:30",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/17/6b24a332bc4c6.jpeg"
-  },
-  {
-    "title": "QSM Semiconductores alista fábrica en Querétaro para el primer trimestre del 2027",
-    "summary": "QSM Semiconductores, empresa mexicana, alista la apertura de su primera planta en Querétaro; el inicio de operaciones está proyectado para el primer trimestre del 2027.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/estados/qsm-semiconductores-alista-fabrica-queretaro-primer-trimestre-20261222-850313.html",
-    "category": "Estados",
-    "date": "2026-12-22 17:14",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2024/01/29/66e8a48f1a14e.png"
-  },
-  {
-    "title": "CCIJ impulsará a Pymes como proveedoras de grandes empresas en Jalisco",
-    "summary": "En enero de 2027 arrancará un programa con apoyo de SEDECO para desarrollar capacidades y certificaciones que permitan a las pequeñas empresas integrarse a cadenas de suministro y sustituir importaciones.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/estados/ccij-impulsara-pymes-proveedoras-grandes-empresas-jalisco-20261222-850312.html",
-    "category": "Estados",
-    "date": "2026-12-22 17:06",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/02/25/67be91d7b916d.jpeg"
-  },
-  {
-    "title": "Isaac del Toro iniciará 2027 con defensa de título en el UAE Tour",
-    "summary": "La primera competencia oficial del ciclista mexicano en el próximo año será en Emiratos Árabes Unidos en febrero; fue campeón allí en 2026.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/deportes/isaac-toro-iniciara-2027-defensa-titulo-uae-tour-20261222-850311.html",
-    "category": "Economía",
-    "date": "2026-12-22 16:54",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/22/6b2aff902d1cb.jpeg"
-  },
-  {
-    "title": "Gabinete de Seguridad investigará mensajes contra cárteles, dice Sheinbaum; \"vamos a matarlos\", amenazó EU",
-    "summary": "",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/gabinete-de-seguridad-investigara-mensajes-contra-carteles-dice-sheinbaum-vamos-a-matarlos-amenazo-eu/",
-    "category": "Nación",
-    "date": "2026-12-22 16:36",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/MS6FUNNOKFG2JD4WX6PPRIWJIU.jpg?auth=47d46afd0c0068383810d53deef929e1db16f109752c5a823a0b2d0eb649e618&smart=true&width=500"
-  },
-  {
-    "title": "Bolsa mexicana sube a contracorriente de Wall Street",
-    "summary": "En el mercado de deuda, los rendimientos primarios de los Certificados de la Tesorería (Cetes) subieron en la subasta semanal de valores gubernamentales.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/mercados/bolsa-mexicana-sube-contracorriente-wall-street-20261222-850306.html",
-    "category": "Economía",
-    "date": "2026-12-22 16:06",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2025/02/20/67b7fc3b35457.jpeg"
-  },
-  {
-    "title": "¿Quiénes estarán en la fiesta tropical de Paseo de la Reforma?",
-    "summary": "La CDMX despedirá 2026 con un baile gratuito en el Ángel de la Independencia. Conoce qué artistas se presentarán y a qué hora comenzará.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/videos/quienes-estaran-fiesta-tropical-paseo-reforma-20261222-850304.html",
-    "category": "Estados",
-    "date": "2026-12-22 15:53",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/22/6b2af14c2a9e8.webp"
-  },
-  {
-    "title": "Localizan 15 áreas operadas por \"Los Mayos\" con precursores químicos en Sinaloa; aseguran 18 mil litros de sustancias",
-    "summary": "Defensa informó a través de un comunicado que las zonas están relacionadas al Cártel del Pacífico, facción “Los Mayos”",
-    "source": "El Universal",
-    "url": "https://www.eluniversal.com.mx/nacion/localizan-15-areas-operadas-por-los-mayos-con-precursores-quimicos-en-sinaloa-aseguran-18-mil-litros-de-sustancias/",
-    "category": "Seguridad",
-    "date": "2026-12-22 15:50",
-    "image": "https://www.eluniversal.com.mx/resizer/v2/6HI5423P7ZAB3GALDGEVI76B5A.jpg?auth=1fb0661557d6b0e7c25997e217cc363500e7b469b090509c2e906737c5050887&smart=true&width=500"
-  },
-  {
-    "title": "Peso mexicano se estabiliza por debajo de las 20 unidades por dólar en espera de datos de inflación",
-    "summary": "La atención se concentra en la brecha entre las tasas de México y Estados Unidos, que se ha reducido, deteriorando el atractivo del peso. Una menor ventaja de rendimiento podría mantener a la divisa vulnerable a cambios en el apetito global por riesgo.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/mercados/peso-mexicano-hoy-21-diciembre-cuanto-cerro-20261222-850303.html",
-    "category": "Economía",
-    "date": "2026-12-22 15:49",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/10/05/6ac44b6ff2b9b.png"
-  },
-  {
-    "title": "Delfina Gómez cierra 2026 con 67.5% de aprobación ciudadana en el Edoméx",
-    "summary": "La gobernadora del Estado de México, Delfina Gómez Álvarez, cierra 2026 con una aprobación ciudadana del 67.5%, de acuerdo con la más reciente encuesta de FactoMétrica, empresa que evalúa el desempeño de las gobernadoras y los gobernadores del país en áreas como bienestar social, desarrollo económico y seguridad, así como la gestión general de sus…",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/politica/delfina-gomez-cierra-2026-67-5-aprobacion-ciudadana-edomex-20261222-850302.html",
-    "category": "Estados",
-    "date": "2026-12-22 15:43",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/12/22/6b2aeee8cdcaa.jpeg"
-  },
-  {
-    "title": "Insumos al alza y menor consumo presionan márgenes de restaurantes en Querétaro",
-    "summary": "Ante un alza anual de 6.13% en servicios de alimentos según el Inegi, algunos negocios aumentan menús y otros sacrifican utilidades esperando recuperarse en 2027.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/estados/insumos-alza-menor-consumo-presionan-margenes-restaurantes-queretaro-20261222-850301.html",
-    "category": "Estados",
-    "date": "2026-12-22 15:42",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/uploads/2026/11/23/6b04965f669ca.png"
-  },
-  {
-    "title": "Sheinbaum apuesta por Cuba",
-    "summary": "Tiene razón la presidenta Sheinbaum al señalar que \"quien define el futuro de Cuba son los cubanos\" (21 de diciembre). Lo que no matizó la mandataria fue sobre qué cubanos definen el futuro: si el gobierno de Díaz Canel o la población. No son lo mismo.",
-    "source": "El Economista",
-    "url": "https://www.eleconomista.com.mx/opinion/sheinbaum-apuesta-cuba-20261222-850298.html",
-    "category": "Política",
-    "date": "2026-12-22 15:29",
-    "image": "https://imagenes.eleconomista.com.mx/files/og_thumbnail/files/fp/uploads/2025/05/14/68256546a0704.r_d.292-207-0.png"
-  },
-  {
-    "title": "¿Por qué Jalisco afirma que ‘Expediente Is34:14′, novela sobre vampiros, provocó un feminicidio?",
-    "summary": "La novela 'Expediente Is34:14' habla sobre un asesino serial en Jalisco y, por esa razón, la Fiscalía de Jalisco considera que el libro de Sergio Jesús Rodríguez habría provocado un feminicidio en esa entidad.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/22/por-que-jalisco-afirma-que-expediente-is3414-novela-sobre-vampiros-provoco-un-feminicidio/",
-    "category": "Seguridad",
-    "date": "2026-12-22 13:55",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/6zidlsDfeMLSXLVmgdWRNrL1uxU=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/66C66U5SVNEGLAB4QR6NRNIC5Q.png"
-  },
-  {
-    "title": "La realidad supera a la ficción: Detienen a escritor cuya novela habría sido ‘imitada’ en un feminicidio",
-    "summary": "El escritor mexicano Sergio Jesús Rodriguez, autor de la novela 'Expediente Is34:14', fue detenido y es acusado de apología del delito, ya que su obra podría haber provocado un feminicidio.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/22/la-realidad-supera-a-la-ficcion-detienen-a-escritor-de-novela-que-habria-inspirado-un-feminicidio/",
-    "category": "Seguridad",
-    "date": "2026-12-22 13:54",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/RsoeDNbfugivkSiQFSM0m2UB6PE=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/U7KD3RHWLBDMBOVHF6NPWVVBQA.jpeg"
-  },
-  {
-    "title": "¡A sacar los prohibidos! Los Yaguarú y Adolescentes Orquesta GRATIS en la Fiesta de Fin de Año en CDMX",
-    "summary": "La Gran Fiesta de Fin de Año de la Ciudad de México se realizará el 31 de diciembre desde el Ángel de la Independencia y se extenderá sobre Paseo de la Reforma.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/entretenimiento/2026/12/22/concierto-de-fin-de-ano-en-el-angel-de-la-independencia-cdmx-fecha-artistas-invitados-hora/",
-    "category": "Estados",
-    "date": "2026-12-22 12:11",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/Acqks9bQsrkLWsTpI8i44UjCATc=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/7B2X2ECS6NCVJFFFFJ4TO3MAHA.jpg"
-  },
-  {
-    "title": "‘Levantamos la voz por nuestros compatriotas’: Sheinbaum exige explicaciones a EU por muerte de migrante",
-    "summary": "La presidenta Claudia Sheinbaum solo dará conferencias de prensa hasta el miércoles 23 de diciembre, esto por la pausa de las vacaciones decembrinas.",
-    "source": "El Financiero",
-    "url": "https://www.elfinanciero.com.mx/nacional/2026/12/22/conferencia-claudia-sheinbaum-ultimas-noticias-en-vivo-hoy-22-de-diciembre/",
-    "category": "Economía",
-    "date": "2026-12-22 11:23",
-    "image": "https://elfinanciero-elfinanciero-prod.cdn.arcpublishing.com/resizer/x9RZQwxkKWgmzV93CydFvO4ljZk=/cloudfront-us-east-1.images.arcpublishing.com/elfinanciero/DXS7BIR4ZRGLNP6UNPVQOSTYHU.jpg"
   }
 ];
